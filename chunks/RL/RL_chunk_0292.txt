@@ -1,0 +1,20 @@
+[Company: RALPH LAUREN CORP | Ticker: RL | Filing: 10-K]
+
+|                                   |     |           | March 29, 
+      2025 |     |   | March 30, 
+      2024 |     |                                                |
+|:----------------------------------|:----|:----------|----------:|:----|:--|----------:|:----|:-----------------------------------------------|
+|                                   |     | -millions |           |     |   |           |     |                                                |
+| Assets:                           |     |           |           |     |   |           |     |                                                |
+| Operating leases                  |     | $         |   1,013.1 |     | $ |   1,014.6 |     | Operating lease right-of-use assets            |
+| Finance leases                    |     |           |     198.3 |     |   |     218.2 |     | Property and equipment, net                    |
+| Total lease assets                |     | $         |   1,211.4 |     | $ |   1,232.8 |     |                                                |
+| Liabilities:                      |     |           |           |     |   |           |     |                                                |
+| Operating leases:                 |     |           |           |     |   |           |     |                                                |
+| Current portion                   |     | $         |     225.4 |     | $ |     245.5 |     | Current operating lease liabilities            |
+| Non-current portion               |     |           |   1,044.7 |     |   |   1,014.0 |     | Long-termoperating lease liabilities           |
+| Total operating lease liabilities |     |           |   1,270.1 |     |   |   1,259.5 |     |                                                |
+| Finance leases:                   |     |           |           |     |   |           |     |                                                |
+| Current portion                   |     |           |      20.6 |     |   |      19.2 |     | Accrued expenses and other current liabilities |
+| Non-current portion               |     |           |     234.8 |     |   |     256.1 |     | Long-term finance lease liabilities            |
+| Total finance lease liabilities   |     |           |     255.4 |     |   |     275.3 |     |                                                |

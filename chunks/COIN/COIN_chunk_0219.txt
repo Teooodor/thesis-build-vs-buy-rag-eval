@@ -1,0 +1,22 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+#### Foreign currency translation
+Fluctuations in functional currencies from our net investment in international subsidiaries expose us to foreign currency translation risk, where changes in foreign currency exchange rates may adversely affect our results of operations upon translation into U.S. dollars. S ee our Consolidated Statements of Comprehensive income in Part II, Item 8 of this Annual Report on Form 10-K for translation adjustments for the years ended December 31, 2025, 2024, and 2023. As of December 31, 2025 and 2024, a 10% increase or decrease in foreign currency exchange rates used in translating the financial statements of subsidiaries with functional currencies other than our reporting currency would not have a material impact on our financial results.
+
+#### Derivatives
+We have exposure to derivatives measured and recorded at fair value. Market risk on derivatives is the exposure created by potential fluctuations in market prices and other factors and is a function of the
+
+<div align='center'>108</div>
+
+{109}------------------------------------------------
+
+type of derivative product, the volume of transactions, the tenor and terms of the agreement, and the underlying volatility.
+
+#### Strategic derivative positions
+In certain market conditions, we may opportunistically employ derivative strategies within a disciplined risk management framework to attempt to hedge our exposure to foreign currency or crypto assets held for investment. We did not have any such positions as of December 31, 2025 or 2024.
+
+Our remaining derivative positions, including all of those held during the periods presented, arise from our operations and reflect a strategy of largely mitigating these remaining exposures through naturally offsetting positions, regardless of whether hedge accounting is achieved. See below for a discussion of these derivatives.
+
+Borrowings and related collateral derivative positions
+
+Our market risk exposure on derivative crypto asset borrowings and obligations to return crypto asset collateral (when combined with their host contracts, “Gross Financing Derivatives”) is naturally offset, at least in part, by the associated non-derivative crypto assets borrowed, crypto assets held as collateral, and crypto asset loan receivables originated with borrowed assets, all of which are recorded and held at fair value. The following table summarizes our Gross Financing Derivatives and net exposures after considering the naturally offsetting non-derivative positions, related to our crypto asset borrowings and associated collateral (“Net Financing Positions”) (in thousands):

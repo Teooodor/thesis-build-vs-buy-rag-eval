@@ -1,0 +1,21 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+Consumer Financing Program
+
+Under the Consumer Financing Program, Vivint Smart Home pays a fee to Financing Providers; either at the time of origination or monthly while the loan is outstanding. For those paid monthly, it is based on either the average daily outstanding balance of the loans or the number of outstanding loans. For certain loans, Vivint Smart Home incurs fees at the time of the loan origination and receives proceeds that are net of these fees. Vivint Smart Home also shares the liability for credit losses on some of the loans. Due to the nature of certain provisions under the Consumer Financing Program, the Company records a derivative liability that is not designated as a hedging instrument and is adjusted to fair value, measured using the present value of the estimated future payments. Changes to the fair value are recorded through other income, net in the consolidated statement of operations. The following represent the contractual future payment obligations with the Financing Providers under the Consumer Financing Program that are components of the derivative:
+
+• Vivint Smart Home pays either a monthly fee based on the average daily outstanding balance of the loans, or the number of outstanding loans, depending on the Financing Provider;
+
+• Vivint Smart Home shares the liability for credit losses depending on the credit quality of the customer; and
+
+• Vivint Smart Home pays transactional fees associated with customer payment processing.
+
+The derivative is classified as a Level 3 instrument. The derivative positions are valued using a discounted cash flow model, with inputs consisting of available market data, such as market yield discount rates, as well as unobservable internally derived assumptions, such as collateral prepayment rates, collateral default rates and credit loss rates. In summary, the fair value represents an estimate of the present value of the cash flows Vivint Smart Home will be obligated to pay to the Financing Provider for each component of the derivative.
+
+<div align='center'>116</div>
+
+{116}------------------------------------------------
+
+Volumetric Underlying Derivative Transactions
+
+The following table summarizes the net notional volume buy/(sell) of NRG's open derivative transactions broken out by commodity, excluding those derivatives that qualified for the NPNS exception as of December 31, 2025 and 2024. Option contracts are reflected using delta volume. Delta volume equals the notional volume of an option adjusted for the probability that the option will be in-the-money at its expiration date.

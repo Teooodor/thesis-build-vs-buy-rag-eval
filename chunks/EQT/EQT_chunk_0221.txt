@@ -1,0 +1,15 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+| Cash flows from investing activities:                                             |     |             |            |     |      |            |     |      |            |
+| Capital expenditures                                                              |     |             | -2,288,425 |     |      | -2,253,709 |     |      | -2,019,037 |
+| Cash paid for acquisitions, net of cash acquired                                  |     |             |   -483,522 |     |      |   -874,265 |     |      | -2,271,881 |
+| Net cash received for sale/exchange of assets                                     |     |             |     10,234 |     |      |  1,696,121 |     |      |      4,200 |
+| Capital contributions to equity method investments                                |     |             |    -82,949 |     |      |   -148,049 |     |      |    -12,092 |
+| Other investing activities                                                        |     |             |       -245 |     |      |        -80 |     |      |    -14,845 |
+| Net cash used in investing activities                                             |     |             | -2,844,907 |     |      | -1,579,982 |     |      | -4,313,655 |
+| Cash flows from financing activities:                                             |     |             |            |     |      |            |     |      |            |
+| Proceeds from revolving credit facility borrowings                                |     |             |  3,529,000 |     |      |  6,887,000 |     |      |  1,007,000 |
+| Repayment of revolving credit facility borrowings                                 |     |             | -3,639,800 |     |      | -7,451,200 |     |      | -1,007,000 |
+| Proceeds from issuance of debt                                                    |     |             |          — |     |      |    750,000 |     |      |  1,250,000 |
+| Proceeds from net settlement of Capped Call Transactions (Note 7)                 |     |             |          — |     |      |     93,290 |     |      |          — |
+| Debt issuance costs                                                               |     |             |     -9,623 |     |      |    -18,854 |     |      |     -5,336 |

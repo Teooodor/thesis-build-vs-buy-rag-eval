@@ -1,0 +1,20 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+Approximately 98% of the fair value of "Fixed maturities" reported at December 31, 2025 was determined using data provided by third-party pricing services. Prices provided by these services are not binding offers but are estimated exit values. Third-party pricing services use proprietary pricing models to determine security values by discounting cash flows using a market-adjusted spread to a benchmark yield.
+
+For all asset classes within Globe Life's significant security types, third-party pricing services use a common valuation technique to model the price of the investments using observable market data. The foundation for these models consists of developing yield spreads based on multiple observable market inputs, including but not limited to: benchmark yield curves, actual trading activity, new issue yields, broker-dealer quotes, issuer spreads, two-sided markets, benchmark securities, bids, offers, sector-specific data, economic data, and other inputs that are corroborated in the market. Pricing vendors monitor and review their pricing data continuously with current market and economic data feeds, augmented by ongoing communication within the dealer community.
+
+Using the observable market inputs described above, spreads to an appropriate benchmark yield are further developed by the vendors for each security based on security-specific and/or sector-specific risk factors, such as a security’s terms and conditions (coupon, maturity, and call features), credit rating, sector, liquidity, collateral or other cash flow options, and other factors that could impact the risk of the security. Embedded repayment options, such as call and redemption features, are also taken into account in the pricing models. When the spread is determined, it is added to the security’s benchmark yield. The security's expected cash flows are discounted using this spread-adjusted yield, and the resulting present value of the discounted cash flows is the evaluated price.
+
+When third-party vendor prices are not available, the Company attempts to obtain valuations from other sources, including but not limited to broker/dealers, broker quotes, and prices on comparable securities.
+
+<div align='center'>64</div>
+
+GL 2025 FORM 10-K
+
+{67}------------------------------------------------
+
+#### Globe Life Inc.
+
+### Notes to Consolidated Financial Statements
+<div align='center'>(Dollar amounts in thousands, except per share data)</div>

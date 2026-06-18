@@ -1,0 +1,18 @@
+[Company: Hilton Worldwide Holdings Inc. | Ticker: HLT | Filing: 10-K]
+
+<div align='center'>81</div>
+
+{82}------------------------------------------------
+
+#### Note 11: Fair Value Measurements
+The fair values of certain financial instruments and the hierarchy level we used to estimate the fair values are shown below:
+
+|                    |     | December 31, 2025 |        |     |                 |       |     |         |   |     |         |       |
+|:-------------------|:----|:------------------|-------:|:----|:----------------|------:|:----|:--------|--:|:----|:--------|------:|
+|                    |     |                   |        |     | Hierarchy Level |       |     |         |   |     |         |       |
+|                    |     | Carrying Value(1) |        |     | Level 1         |       |     | Level 2 |   |     | Level 3 |       |
+|                    |     | -in millions      |        |     |                 |       |     |         |   |     |         |       |
+| Assets:            |     |                   |        |     |                 |       |     |         |   |     |         |       |
+| Interest rate swap |     | $                 |      7 |     | $               |     — |     | $       | 7 |     | $       |     — |
+| Liabilities:       |     |                   |        |     |                 |       |     |         |   |     |         |       |
+| Long-term debt(2)  |     |                   | 12,119 |     |                 | 8,922 |     |         | — |     |         | 3,142 |

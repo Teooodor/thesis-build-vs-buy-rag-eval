@@ -1,0 +1,15 @@
+[Company: REGENERON PHARMACEUTICALS, INC. | Ticker: REGN | Filing: 10-K]
+
+We use the Black-Scholes model to compute the estimated fair value of stock option awards. Using this model, fair value is calculated based on assumptions with respect to (i) expected volatility of our Common Stock price, (ii) the periods of time over which employees and members of our board of directors are expected to hold their options prior to exercise (expected lives), (iii) expected dividend yield on our Common Stock, which is based on our historical practice and expectation of future dividend payments, and (iv) risk-free interest rates, which are based on quoted U.S. Treasury rates for securities with maturities approximating the options' expected lives. Expected volatility is estimated based on actual movements in our stock price over the most recent historical periods equivalent to the options' expected lives. Expected lives are principally based on our historical exercise experience with previously issued employee and board of director option grants.
+
+We use a Monte Carlo simulation to compute the estimated fair value of performance-based restricted stock units that are subject to vesting based on the Company's attainment of pre-established criteria that include a market condition.
+
+For performance-based restricted stock units that contain a performance condition, we recognize stock-based compensation expense if and when we determine that it is probable the performance condition will be achieved (based on the number of shares expected to be vested and issued). We reassess the probability of achievement at each reporting period and adjust compensation cost, as necessary. If there are any changes in our probability assessment, we recognize a cumulative catch-up adjustment in the period of the change in estimate, with the remaining unrecognized expense recognized prospectively over the remaining requisite service period. If we subsequently determine that the performance criteria are not met or are not expected to be met, any amounts previously recognized as compensation expense are reversed in the period when such determination is made.
+
+See Note 13 to our Consolidated Financial Statements for stock-based compensation expense and related assumptions used in determining the fair value of our awards.
+
+<div align='center'>75</div>
+
+{76}------------------------------------------------
+
+Table of Contents

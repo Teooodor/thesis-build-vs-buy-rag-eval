@@ -1,0 +1,16 @@
+[Company: AT&T INC. | Ticker: T | Filing: 10-K]
+
+| Consolidated Statements of Cash Flows                                                
+ Operating Activities                                                                 |     | 2025 |         |     | 2024 |         |     | 2023 |         |
+|:-------------------------------------------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net Income                                                                           |     | $    |  23,386 |     | $    |  12,253 |     | $    |  15,623 |
+| Adjustments to reconcile net income to net cash provided by operating activities:    |     |      |         |     |      |         |     |      |         |
+| Depreciation and amortization                                                        |     |      |  20,886 |     |      |  20,580 |     |      |  18,777 |
+| Provision for uncollectible accounts                                                 |     |      |   2,271 |     |      |   1,969 |     |      |   1,969 |
+| Asset impairments and abandonments and restructuring                                 |     |      |     838 |     |      |   5,075 |     |      |   1,193 |
+| Pension and postretirement benefit expense (credit)                                  |     |      |  -1,588 |     |      |  -1,883 |     |      |  -2,552 |
+| Actuarial and settlement (gain) loss on pension and postretirement benefits – net    |     |      |     519 |     |      |      56 |     |      |   1,594 |
+| Net (gain) loss on investments                                                       |     |      |  -5,889 |     |      |      80 |     |      |     441 |
+| Changes in operating assets and liabilities:                                         |     |      |         |     |      |         |     |      |         |
+| Receivables                                                                          |     |      |  -1,526 |     |      |     123 |     |      |      82 |
+| Equipment installment receivables and related sales                                  |     |      |     324 |     |      |  -1,846 |     |      |    -133 |

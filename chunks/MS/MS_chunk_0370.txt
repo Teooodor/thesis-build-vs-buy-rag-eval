@@ -1,0 +1,18 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| Purchases                                      |     |      |    263 |     |      |     87 |     |      |     78 |
+| Issuances                                      |     |      |   -438 |     |      |   -153 |     |      |   -136 |
+| Settlements                                    |     |      |   -583 |     |      |  1,336 |     |      |   -701 |
+| Net transfers                                  |     |      |   -124 |     |      |    109 |     |      |     56 |
+| Ending balance                                 |     | $    |    920 |     | $    |  1,308 |     | $    |  1,290 |
+| Unrealized gains (losses)                      |     | $    |    540 |     | $    |   -142 |     | $    |    243 |
+| Deposits                                       |     |      |        |     |      |        |     |      |        |
+| Beginning balance                              |     | $    |      1 |     | $    |     33 |     | $    |     20 |
+| Realized and unrealized losses (gains)         |     |      |      — |     |      |      — |     |      |      1 |
+| Issuances                                      |     |      |      1 |     |      |      — |     |      |     25 |
+| Settlements                                    |     |      |     -1 |     |      |      — |     |      |      — |
+| Net transfers                                  |     |      |      — |     |      |    -32 |     |      |    -13 |
+| Ending balance                                 |     | $    |      1 |     | $    |      1 |     | $    |     33 |
+| Unrealized losses (gains)                      |     | $    |      — |     | $    |      — |     | $    |      1 |
+| Nonderivative trading liabilities              |     |      |        |     |      |        |     |      |        |
+| Beginning balance                              |     | $    |    110 |     | $    |     60 |     | $    |     74 |

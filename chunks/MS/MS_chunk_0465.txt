@@ -1,0 +1,25 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Gross Secured Financing Balances by Class of Collateral Pledged
+
+|                                                                            | $ in millions |   |                At 
+ December 31, 2025 |     |   |                At 
+ December 31, 2024 |
+|:---------------------------------------------------------------------------|:--------------|:--|------------------:|:----|:--|------------------:|
+| Securities sold under agreements to repurchase                             |               |   |                   |     |   |                   |
+| U.S. Treasury and agency securities                                        |               | $ |           209,470 |     | $ |           177,464 |
+| Other sovereign government obligations                                     |               |   |           159,444 |     |   |           135,806 |
+| Corporate equities                                                         |               |   |            32,919 |     |   |            14,993 |
+| Other                                                                      |               |   |            27,607 |     |   |            12,874 |
+| Total                                                                      |               | $ |           429,440 |     | $ |           341,137 |
+| Securities loaned                                                          |               |   |                   |     |   |                   |
+| Other sovereign government obligations                                     |               | $ |             1,208 |     | $ |             1,805 |
+| Corporate equities                                                         |               |   |            81,063 |     |   |            54,144 |
+| Other                                                                      |               |   |             1,884 |     |   |             1,060 |
+| Total                                                                      |               | $ |            84,155 |     | $ |            57,009 |
+| Total included in the offsetting disclosure                                |               | $ |           513,595 |     | $ |           398,146 |
+| Trading liabilities—Obligation to return securities received as collateral |               |   |                   |     |   |                   |
+| Corporate equities                                                         |               | $ |             7,017 |     | $ |            18,059 |
+| Other                                                                      |               |   |               312 |     |   |                 8 |
+| Total                                                                      |               | $ |             7,329 |     | $ |            18,067 |
+| Total                                                                      |               | $ |           520,924 |     | $ |           416,213 |

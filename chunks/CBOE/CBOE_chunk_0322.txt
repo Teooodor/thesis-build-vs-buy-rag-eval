@@ -1,0 +1,15 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+The following tables present the Company’s fair value hierarchy for those assets and liabilities measured at fair value on a recurring basis as of December 31, 2025 and 2024 (in millions):
+
+|                                     |     | December 31, 2025 |         |     |         |         |     |         |   |     |         |   |
+|:------------------------------------|:----|:------------------|--------:|:----|:--------|--------:|:----|:--------|:--|:----|:--------|:--|
+|                                     |     | Total             |         |     | Level 1 |         |     | Level 2 |   |     | Level 3 |   |
+| Assets:                             |     |                   |         |     |         |         |     |         |   |     |         |   |
+| U.S. and UK Treasury securities (1) |     | $                 | 1,294.1 |     | $       | 1,294.1 |     | $       | — |     | $       | — |
+| Money market funds (1)              |     |                   |   248.1 |     |         |   248.1 |     |         | — |     |         | — |
+| U.S. Treasury securities (2)        |     |                   |     0.3 |     |         |     0.3 |     |         | — |     |         | — |
+| Marketable securities (2):          |     |                   |         |     |         |         |     |         |   |     |         |   |
+| Mutual funds                        |     |                   |    28.5 |     |         |    28.5 |     |         | — |     |         | — |
+| Money market funds                  |     |                   |     7.3 |     |         |     7.3 |     |         | — |     |         | — |
+| Total assets                        |     | $                 | 1,578.3 |     | $       | 1,578.3 |     | $       | — |     | $       | — |

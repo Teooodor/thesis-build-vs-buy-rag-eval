@@ -1,0 +1,17 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+|                                |     | Cash Flow 
+ Hedges    |     |     | Pension andNon-PensionPostretirementBenefit PlanItems(a) |      |     | Total |      |
+|:-------------------------------|:----|:----------|----:|:----|:---------------------------------------------------------|-----:|:----|:------|-----:|
+| Balance at December 31, 2022   |     | $         |   2 |     | $                                                        | -640 |     | $     | -638 |
+| OCI before reclassifications   |     |           |  -4 |     |                                                          | -109 |     |       | -113 |
+| Amounts reclassified from AOCI |     |           |  -1 |     |                                                          |   26 |     |       |   25 |
+| Net current-period OCI         |     | $         |  -5 |     | $                                                        |  -83 |     | $     |  -88 |
+| Balance at December 31, 2023   |     | $         |  -3 |     | $                                                        | -723 |     | $     | -726 |
+| OCI before reclassifications   |     |           |  52 |     |                                                          |  -70 |     |       |  -18 |
+| Amounts reclassified from AOCI |     |           |  -4 |     |                                                          |   28 |     |       |   24 |
+| Net current-period OCI         |     | $         |  48 |     | $                                                        |  -42 |     | $     |    6 |
+| Balance at December 31, 2024   |     | $         |  45 |     | $                                                        | -765 |     | $     | -720 |
+| OCI before reclassifications   |     |           |  -7 |     |                                                          |  -52 |     |       |  -59 |
+| Amounts reclassified from AOCI |     |           |  -5 |     |                                                          |   22 |     |       |   17 |
+| Net current-period OCI         |     | $         | -12 |     | $                                                        |  -30 |     | $     |  -42 |

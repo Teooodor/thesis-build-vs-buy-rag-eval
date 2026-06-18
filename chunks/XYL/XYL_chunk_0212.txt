@@ -1,0 +1,31 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+<div align='center'>83</div>
+
+{83}------------------------------------------------
+
+Deferred taxes are classified in the Consolidated Balance Sheets as follows:
+
+|                                    | (in millions) | December 31, | 2025 |     |   | 2024 |
+|:-----------------------------------|:--------------|:-------------|-----:|:----|:--|-----:|
+| Non-current assets                 |               | $            |  141 |     | $ |  125 |
+| Non-current liabilities            |               |              | -405 |     |   | -497 |
+| Total net deferred tax liabilities |               | $            | -264 |     | $ | -372 |
+
+Tax attributes available to reduce future taxable income begin to expire as follows:
+
+| (in millions)                 
+ U.S. net operating loss       |     | December 31, 2025 |     2 |     | First Year of Expiration 
+ December 31, 2026        |
+|:------------------------------|:----|:------------------|------:|:----|:-------------------------|
+| U.S. tax credits              |     |                   |     7 |     | December 31, 2032        |
+| State net operating loss      |     |                   |    99 |     | December 31, 2026        |
+| State excess interest expense |     |                   |    26 |     | Indefinite               |
+| Foreign net operating loss    |     |                   | 1,359 |     | December 31, 2026        |
+| Foreign tax credits           |     |                   |     5 |     | December 31, 2030        |
+
+Unrecognized Tax Benefits
+
+We recognize tax benefits from uncertain tax positions only if it is more likely than not that the tax position will be sustained on examination by the taxing authorities or upon the completion of the litigation process, based on the technical merits of the position. The tax benefits recognized in the consolidated financial statements from such positions are measured based on the largest benefit that has a greater than 50% likelihood of being realized upon ultimate resolution.
+
+A reconciliation of the beginning and ending amount of unrecognized tax benefits is as follows:

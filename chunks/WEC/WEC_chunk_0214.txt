@@ -1,0 +1,17 @@
+[Company: WEC ENERGY GROUP, INC. | Ticker: WEC | Filing: 10-K]
+
+| Actuarial Assumption              
+ (in millions, except percentages) |     | Percentage-Point Change in Assumption |     | Impact on Postretirement 
+ Benefit Obligation       |       |     |     | Impact on 2025 Postretirement 
+ Benefit Cost                  |      |
+|:----------------------------------|:----|--------------------------------------:|:----|:-------------------------|------:|:----|:----|:------------------------------|-----:|
+| Discount rate                     |     |                                  -0.5 |     | $                        |  25.9 |     |     | $                             |  2.1 |
+| Discount rate                     |     |                                   0.5 |     |                          | -23.3 |     |     |                               | -2.4 |
+| Health care cost trend rate       |     |                                  -0.5 |     |                          | -15.4 |     |     |                               | -3.3 |
+| Health care cost trend rate       |     |                                   0.5 |     |                          |  17.4 |     |     |                               |  3.1 |
+| Rate of return on plan assets     |     |                                  -0.5 |     |                          |       | N/A |     |                               |  4.2 |
+| Rate of return on plan assets     |     |                                   0.5 |     |                          |       | N/A |     |                               | -4.2 |
+
+The discount rates are selected based on hypothetical bond portfolios consisting of noncallable, high-quality corporate bonds across the full maturity spectrum. From the hypothetical bond portfolios, a single rate is determined that equates the market value of the bonds purchased to the discounted value of the plans' expected future benefit payments.
+
+We establish our expected return on assets based on consideration of historical and projected asset class returns, as well as the target allocations of the benefit trust portfolios. The assumed long-term rate of return on pension plan assets was 6.61% in 2025 and 2024, and 6.62% in 2023. The actual rate of return on pension plan assets, net of fees, was 9.23%, 4.75%, and 9.23%, in 2025, 2024, and 2023, respectively.

@@ -1,0 +1,18 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+|                                                             | Pre-Tax Cash Flow Sensitivity |   | 2024 |     |   | 2025 |
+|:------------------------------------------------------------|:------------------------------|:--|-----:|:----|:--|-----:|
+| One percentage point instantaneousincreasein interest rates |                               | $ |  107 |     | $ |   38 |
+| One percentage point instantaneousdecreasein interest rates |                               |   | -107 |     |   |  -38 |
+
+While the sensitivity analysis presented is Ford Credit’s best estimate of the impacts of the specified assumed interest rate scenarios, its actual results could differ from those projected. The model Ford Credit uses to conduct this analysis is heavily dependent on numerous assumptions. Embedded in the model are assumptions regarding the reinvestment of maturing asset principal, refinancing of maturing debt, replacement of maturing derivatives, exercise of options embedded in debt and derivatives, and predicted repayment of retail financing and operating lease contracts ahead of contractual maturity. Ford Credit’s repayment projections ahead of contractual maturity are based on historical experience. If interest rates or other factors change, Ford Credit’s actual prepayment experience could be different than projected.
+
+<div align='center'>96</div>
+
+{99}------------------------------------------------
+
+Item 7A. Quantitative and Qualitative Disclosures About Market Risk (Continued)
+
+Foreign Currency Risk. Ford Credit’s policy is to minimize exposure to changes in currency exchange rates. To meet funding objectives, Ford Credit borrows in a variety of currencies, principally U.S. dollars, Canadian dollars, euros, sterling, and renminbi. Ford Credit faces exposure to currency exchange rates if a mismatch exists between the currency of receivables and the currency of the debt funding those receivables. When possible, receivables are funded with debt in the same currency, minimizing exposure to exchange rate movements. When a different currency is used, Ford Credit may use foreign currency swaps and foreign currency forwards to convert substantially all of its foreign currency debt obligations to the local country currency of the receivables. As a result of this policy, Ford Credit believes its market risk exposure, relating to changes in currency exchange rates at December 31, 2025, is insignificant.
+
+Derivative Fair Values. The net fair value of Ford Credit’s derivative financial instruments at December 31, 2025 was an asset of $581 million, compared to a liability of $1.2 billion at December 31, 2024.

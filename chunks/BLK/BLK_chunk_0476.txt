@@ -1,0 +1,21 @@
+[Company: BlackRock, Inc. | Ticker: BLK | Filing: 10-K]
+
+| (in millions)                                      
+ Deferred income tax assets:                        |     | December 31, 
+ 2025         |        |   |     | 2024 |        |   |
+|:---------------------------------------------------|:----|:-------------|-------:|:--|:----|:-----|-------:|:--|
+| Compensation and benefits                          |     | $            |    534 |   |     | $    |    354 |   |
+| Realized investment gains                          |     |              |     24 |   |     |      |      — |   |
+| Loss carryforwards                                 |     |              |    115 |   |     |      |    103 |   |
+| Foreign tax credit carryforward                    |     |              |    105 |   |     |      |     39 |   |
+| Capitalized costs                                  |     |              |    313 |   |     |      |    276 |   |
+| Outside basis differences on foreign subsidiaries  |     |              |    389 |   |     |      |      — |   |
+| Other                                              |     |              |    855 |   |     |      |    795 |   |
+| Gross deferred tax assets                          |     |              |  2,335 |   |     |      |  1,567 |   |
+| Less: Deferred tax valuation allowances            |     |              |   (181 | ) |     |      |    (69 | ) |
+| Deferred tax assets net of valuation allowances    |     |              |  2,154 |   |     |      |  1,498 |   |
+| Deferred income tax liabilities:                   |     |              |        |   |     |      |        |   |
+| Goodwill and acquired indefinite-lived intangibles |     |              |  4,943 |   |     |      |  4,199 |   |
+| Acquired finite-lived intangibles                  |     |              |  1,147 |   |     |      |     53 |   |
+| Unrealized investment gains                        |     |              |      — |   |     |      |     58 |   |
+| Other                                              |     |              |    493 |   |     |      |    341 |   |

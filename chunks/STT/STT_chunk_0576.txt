@@ -1,0 +1,23 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| (In millions)                                                     
+ Assets:                                                           |     | As of December 31, 
+ 2025               |        |     | 2024 |        |
+|:------------------------------------------------------------------|:----|:-------------------|-------:|:----|:-----|-------:|
+| Interest-bearing deposits with consolidated banking subsidiary    |     | $                  |    627 |     | $    |    438 |
+| Trading account assets                                            |     |                    |    539 |     |      |    499 |
+| Investment securities available-for-sale                          |     |                    |    428 |     |      |    378 |
+| Investments in:                                                   |     |                    |        |     |      |        |
+| Consolidated banking subsidiary                                   |     |                    | 28,919 |     |      | 27,504 |
+| Consolidated non-banking subsidiaries                             |     |                    | 11,584 |     |      | 10,487 |
+| Unconsolidated entities                                           |     |                    |    104 |     |      |    114 |
+| Notes and other receivables from:                                 |     |                    |        |     |      |        |
+| Consolidated banking subsidiary                                   |     |                    |    142 |     |      |    170 |
+| Consolidated non-banking subsidiaries and unconsolidated entities |     |                    | 10,805 |     |      |  9,211 |
+| Other assets                                                      |     |                    |    218 |     |      |    127 |
+| Total assets                                                      |     | $                  | 53,366 |     | $    | 48,928 |
+| Liabilities:                                                      |     |                    |        |     |      |        |
+| Notes and other payables to:                                      |     |                    |        |     |      |        |
+| Consolidated banking subsidiary                                   |     | $                  |      9 |     | $    |      — |
+| Consolidated non-banking subsidiaries and unconsolidated entities |     |                    |  2,082 |     |      |  2,063 |
+| Accrued expenses and other liabilities                            |     |                    |    679 |     |      |    652 |

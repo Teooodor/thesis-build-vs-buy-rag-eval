@@ -1,0 +1,14 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+|                                                  |     |   |        |     |                      |     | Option Budget(13)       |     |                             0% |     |      6% |     |         |     | Decrease |
+| Liabilities:                                     |     |   |        |     |                      |     |                         |     |                                |     |         |     |         |     |          |
+| Market risk benefit liabilities(6)               |     | $ |  4,623 |     | Discounted           
+ cash flow            |     | Lapse rate(8)           |     |                             1% |     |     20% |     |         |     | Decrease |
+|                                                  |     |   |        |     |                      |     | Spread over SOFR(9)     |     |                          0.38% |     |   1.61% |     |         |     | Decrease |
+|                                                  |     |   |        |     |                      |     | Utilization rate(10)    |     |                            37% |     |     94% |     |         |     | Increase |
+|                                                  |     |   |        |     |                      |     | Withdrawal rate         |     | See table footnote (11) below. |     |         |     |         |     |          |
+|                                                  |     |   |        |     |                      |     | Mortality rate(12)      |     |                             0% |     |     16% |     |         |     | Decrease |
+|                                                  |     |   |        |     |                      |     | Equity volatility curve |     |                            15% |     |     25% |     |         |     | Increase |
+| Policyholders’ account balances(7)               |     | $ | 18,716 |     | Discounted           
+ cash flow            |     | Lapse rate(8)           |     |                             0% |     |     80% |     |         |     | Decrease |
+|                                                  |     |   |        |     |                      |     | Spread over SOFR(9)     |     |                          0.38% |     |   1.61% |     |         |     | Decrease |

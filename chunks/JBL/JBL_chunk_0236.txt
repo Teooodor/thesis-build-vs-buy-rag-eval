@@ -1,0 +1,23 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+|                                                       |     |   | August 31, 2025 |     |   | August 31, 2024 |
+|:------------------------------------------------------|:----|:--|----------------:|:----|:--|----------------:|
+| Deferred tax assets:                                  |     |   |                 |     |   |                 |
+| Net operating loss carryforwards                      |     | $ |             227 |     | $ |             183 |
+| Inventories                                           |     |   |              28 |     |   |              18 |
+| Compensated absences                                  |     |   |              16 |     |   |              14 |
+| Accrued expenses                                      |     |   |             131 |     |   |             109 |
+| Property, plant and equipment                         |     |   |              34 |     |   |               2 |
+| Domestic tax credits                                  |     |   |              22 |     |   |              45 |
+| Foreign jurisdiction tax credits                      |     |   |               5 |     |   |               9 |
+| Equity compensation                                   |     |   |               8 |     |   |              11 |
+| Domestic interest carryforwards                       |     |   |              11 |     |   |              19 |
+| Capital loss carryforwards                            |     |   |              32 |     |   |              26 |
+| Revenue recognition                                   |     |   |              49 |     |   |              27 |
+| Operating and finance lease liabilities               |     |   |              35 |     |   |              40 |
+| Other                                                 |     |   |              45 |     |   |              39 |
+| Total deferred tax assets before valuation allowances |     |   |             643 |     |   |             542 |
+| Less valuation allowances                             |     |   |            -400 |     |   |            -368 |
+| Net deferred tax assets                               |     | $ |             243 |     | $ |             174 |
+| Deferred tax liabilities:                             |     |   |                 |     |   |                 |
+| Unremitted earnings of foreign subsidiaries           |     | $ |              38 |     | $ |              83 |

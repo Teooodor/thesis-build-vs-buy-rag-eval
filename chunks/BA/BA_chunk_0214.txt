@@ -1,0 +1,20 @@
+[Company: BOEING CO | Ticker: BA | Filing: 10-K]
+
+|                              |     |         | 2025 |     |         | 2024 |
+| Projected benefit obligation |     | $49,820 |      |     | $45,002 |      |
+| Fair value of plan assets    |     |  45,397 |      |     |  38,866 |      |
+
+Assumptions
+
+The following assumptions, which are the weighted average for all plans, are used to calculate the benefit obligation at December 31 of each year and the net periodic benefit cost for the subsequent year.
+
+| December 31,                                    |     |      | 2025 |     |      | 2024 |     |      | 2023 |
+|:------------------------------------------------|:----|-----:|:-----|:----|-----:|:-----|:----|-----:|:-----|
+| Discount rate:                                  |     |      |      |     |      |      |     |      |      |
+| Pension                                         |     | 5.30 | %    |     | 5.60 | %    |     | 5.10 | %    |
+| Other postretirement benefits                   |     | 5.00 | %    |     | 5.40 | %    |     | 5.00 | %    |
+| Expected return on plan assets                  |     | 6.00 | %    |     | 6.00 | %    |     | 6.00 | %    |
+| Rate of compensation increase                   |     | 4.80 | %    |     | 4.30 | %    |     | 4.30 | %    |
+| Interest crediting rates for cash balance plans |     | 5.00 | %    |     | 5.00 | %    |     | 5.00 | %    |
+
+The discount rate for each plan is determined based on the plans’ expected future benefit payments using a yield curve developed from high quality bonds that are rated as Aa or better by at least half of the four rating agencies utilized as of the measurement date. The yield curve is fitted to yields developed from bonds at various maturity points. Bonds with the 10 percent highest and the 10 percent lowest yields are omitted. The present value of each plan’s benefits is calculated by applying the discount rates to projected benefit cash flows.

@@ -1,0 +1,20 @@
+[Company: NISOURCE INC. | Ticker: NI | Filing: 10-K]
+
+We had forced outages during 2025, none of which had material impacts to our operations. See below for information on our owned generating facilities:
+
+| Facility Name                |     | Location             |     | Fuel Type         |     | Generating Capacity (MW)(1) |       |
+| R.M. Schahfer                |     | Wheatfield, IN       |     | Steam - Coal      |     |                             |   722 |
+| Michigan City                |     | Michigan City, IN    |     | Steam - Coal      |     |                             |   455 |
+| Sugar Creek                  |     | West Terre Haute, IN |     | CCGT              |     |                             |   665 |
+| R.M. Schahfer                |     | Wheatfield, IN       |     | Natural Gas       |     |                             |   155 |
+| Oakdale                      |     | Carroll County, IN   |     | Hydro             |     |                             |     9 |
+| Norway                       |     | White County, IN     |     | Hydro             |     |                             |     7 |
+| Rosewater(2)                 |     | White County, IN     |     | Wind              |     |                             |   102 |
+| Indiana Crossroads Wind(2)   |     | White County, IN     |     | Wind              |     |                             |   302 |
+| Dunns Bridge I(2)            |     | Jasper County, IN    |     | Solar             |     |                             |   265 |
+| Indiana Crossroads Solar(2)  |     | White County, IN     |     | Solar             |     |                             |   200 |
+| Cavalry Solar and Storage(3) |     | White County, IN     |     | Solar and Storage |     |                             |   200 |
+| Dunns Bridge II(3)           |     | Jasper County, IN    |     | Solar and Storage |     |                             |   435 |
+| Fairbanks Solar              |     | Sullivan County, IN  |     | Solar             |     |                             |   250 |
+| Gibson Solar                 |     | Gibson County, IN    |     | Solar             |     |                             |   200 |
+| Total MW Capacity            |     |                      |     |                   |     |                             | 3,967 |

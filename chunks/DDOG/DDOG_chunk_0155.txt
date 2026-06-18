@@ -1,0 +1,25 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+Revenue Recognition
+
+The Company generates revenue from the sale of subscriptions to customers using its cloud-based platform. The terms of the Company’s subscription agreements are primarily monthly, annual or multi-year. The Company’s customers can enter into (1) a subscription agreement for a committed contractual amount of usage that is apportioned ratably on a monthly basis over the term of the subscription period, (2) a subscription agreement for a committed contractual amount of usage that is delivered as used, or (3) a monthly subscription based on usage. The Company typically bills customers on an annual or multi-year subscription in advance, with any usage in excess of the committed contracted amount billed monthly in arrears. The Company typically bills customers on a monthly plan in arrears. Customers also have the option to purchase additional services priced at rates at or above the stand-alone selling price.
+
+The Company accounts for revenue contracts with customers through the following steps:
+
+(1) identify the contract with a customer;
+
+(2) identify the performance obligations in the contract;
+
+(3) determine the transaction price;
+
+(4) allocate the transaction price to the performance obligations in the contract; and
+
+(5) recognize revenue when or as the Company satisfies a performance obligation.
+
+The Company’s revenue arrangements may include infrastructure monitoring, application performance monitoring, log management, synthetics monitoring, security monitoring, continuous profiling, serverless monitoring, network monitoring, real user monitoring and incident management as well as secondary services including custom metrics in dashboard monitoring, docker container monitoring, and indexed spans. The Company has identified each service as a separate performance obligation.
+
+The transaction price is based on the fixed price for the contracted level of service plus variable consideration for additional optional purchases. Billing periods correspond to the periods over which services are performed and there are no discounts given on the purchase of future services.
+
+The Company allocates revenue to each performance obligation based on its relative standalone selling price. The Company generally determines standalone selling prices based on a range of actual prices charged to customers.
+
+Revenue is recognized when control of these services is transferred to customers, in an amount that reflects the consideration the Company expects to be entitled to receive in exchange for those services. The Company determined an output method, recognition over time, to be the most appropriate measure of progress because it most faithfully represents when the value of the services is simultaneously received and consumed by the customer, and control is transferred.

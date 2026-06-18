@@ -1,0 +1,16 @@
+[Company: MICROSOFT CORP | Ticker: MSFT | Filing: 10-K]
+
+| (In millions, except per share amounts) 
+ Year Ended June 30,                     |     | 2025 |         |   |     | 2024 |         |   |     | 2023 |         |
+|:----------------------------------------|:----|:-----|--------:|:--|:----|:-----|--------:|:--|:----|:-----|--------:|
+| Revenue:                                |     |      |         |   |     |      |         |   |     |      |         |
+| Product                                 |     | $    |  63,946 |   |     | $    |  64,773 |   |     | $    |  64,699 |
+| Service and other                       |     |      | 217,778 |   |     |      | 180,349 |   |     |      | 147,216 |
+| Total revenue                           |     |      | 281,724 |   |     |      | 245,122 |   |     |      | 211,915 |
+| Cost of revenue:                        |     |      |         |   |     |      |         |   |     |      |         |
+| Product                                 |     |      |  13,501 |   |     |      |  15,272 |   |     |      |  17,804 |
+| Service and other                       |     |      |  74,330 |   |     |      |  58,842 |   |     |      |  48,059 |
+| Total cost of revenue                   |     |      |  87,831 |   |     |      |  74,114 |   |     |      |  65,863 |
+| Gross margin                            |     |      | 193,893 |   |     |      | 171,008 |   |     |      | 146,052 |
+| Research and development                |     |      |  32,488 |   |     |      |  29,510 |   |     |      |  27,195 |
+| Sales and marketing                     |     |      |  25,654 |   |     |      |  24,456 |   |     |      |  22,759 |

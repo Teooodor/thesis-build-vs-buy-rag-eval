@@ -1,0 +1,14 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+|                                |     |            |     |         |     |            | August 31, 2025 |     |            |     |   |     |            | August 31, 2024 |     |            |     |   |
+|:-------------------------------|:----|:-----------|:----|:--------|:----|:-----------|----------------:|:----|:-----------|----:|:--|:----|:-----------|----------------:|:----|:-----------|----:|:--|
+|                                |     | Fair Value 
+ Hierarchy  |     |         |     | Fair Value |                 |     | Asset      
+ Allocation |     |   |     | Fair Value |                 |     | Asset      
+ Allocation |     |   |
+| Asset Category                 |     |            |     |         |     |            |                 |     |            |     |   |     |            |                 |     |            |     |   |
+| Cash and cash equivalents(1)   |     |            |     | Level 1 |     | $          |              16 |     |            |   3 | % |     | $          |              12 |     |            |   2 | % |
+| Equity Securities:             |     |            |     |         |     |            |                 |     |            |     |   |     |            |                 |     |            |     |   |
+| Global equity securities(2)(3) |     |            |     | Level 2 |     |            |             249 |     |            |  46 | % |     |            |             235 |     |            |  45 | % |
+| Debt Securities:               |     |            |     |         |     |            |                 |     |            |     |   |     |            |                 |     |            |     |   |
+| Corporate bonds(3)             |     |            |     | Level 2 |     |            |             232 |     |            |  42 | % |     |            |             223 |     |            |  43 | % |

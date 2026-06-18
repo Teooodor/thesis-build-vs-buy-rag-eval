@@ -1,0 +1,17 @@
+[Company: CME GROUP INC. | Ticker: CME | Filing: 10-K]
+
+The GIS Program includes a Cyber Defense team, which manages the Incident Response Plan (Response Plan), and consists of subject matter experts from GIS and Information Governance, who work together to monitor and respond to cybersecurity incidents.The Response Plan outlines our cyber and incident response policies and governs our incident response lifecycle, which divides overall incident response into serial phases. The Crisis Management Team is responsible for oversight during an incident, in conjunction with the Cyber Coordination Team. The Cyber Coordination Team manages responses to cybersecurity and compliance incidents, collaborating with subject matter experts from various departments in response to specific incidents. When an incident reaches a certain threshold of severity, our CISO and CIO escalate the matter to our Chief Operating Officer, who is a member of our Management Team, to determine next steps, as well as possible customer and external communications. Throughout the incident response process, the Legal team is engaged, as appropriate, and helps consider whether disclosure is required once a determination is made in connection with the company’s leadership and the Crisis Management Team.
+
+We identify, assess and manage material risks from cybersecurity threats through our GIS Program as follows:
+
+• We deploy a defense-in-depth strategy, acknowledging the importance of people, processes and technology in upholding information security. The strategy incorporates multiple layers of controls, including, monitoring, vulnerability management, identity and access management and security assessments.
+
+• Our program is aligned with the National Institute of Standards and Technology Cybersecurity Framework and other technical standards and frameworks.
+
+• We have a robust cybersecurity defense response plan that provides a documented framework for handling security incidents and facilitates coordination across multiple parts of the company.
+
+• We invest in threat intelligence and operate a Cyber Defense Center, which acts as our hub of information sharing and threat intelligence analysis.
+
+• We incorporate external expertise and reviews into our cybersecurity risk management program and continue to engage leading professional consulting firms to assist our company in incorporating cybersecurity best practices.
+
+• We provide annual cybersecurity awareness and ongoing phishing training, and we routinely conduct cybersecurity attack simulation exercises, which includes participation from various levels of management.

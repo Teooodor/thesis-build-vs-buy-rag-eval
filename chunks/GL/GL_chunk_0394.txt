@@ -1,0 +1,17 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+<div align='center'>Weighted Average Pension Plan Assumptions</div>
+
+| For Benefit Obligations at December 31: |     |      |      |   |     | 2025 |      |   |     | 2024 |      |   |
+| Discount rate                           |     |      |      |   |     |      | 5.81 | % |     |      | 5.81 | % |
+| Rate of compensation increase           |     |      |      |   |     |      | 4.44 |   |     |      | 4.46 |   |
+| For Periodic Benefit Cost for the Year: |     | 2025 |      |   |     | 2024 |      |   |     | 2023 |      |   |
+| Discount rate                           |     |      | 5.81 | % |     |      | 5.40 | % |     |      | 5.71 | % |
+| Expected long-term returns              |     |      | 7.33 |   |     |      | 7.18 |   |     |      | 6.98 |   |
+| Rate of compensation increase           |     |      | 4.46 |   |     |      | 4.40 |   |     |      | 4.40 |   |
+
+The discount rate is determined based on the expected duration of plan liabilities. A yield is then derived based on the current market yield of a hypothetical portfolio of high quality corporate bonds that match the liability's average life. The rate of compensation increase is projected based on Company experience, modified as appropriate for future expectations. The expected long-term rate of return on plan assets is management’s best estimate of the average rate of earnings expected to be received on the assets invested in the plan over the benefit period. In determining this assumption, consideration is given to the historical rate of return earned on the assets, the projected returns over future periods, and the discount rate used to compute benefit obligations.
+
+Net Periodic Benefit Cost: The following table presents the net periodic benefit cost for the defined benefit plans by expense component for the three years ended December 31, 2025 as follows:
+
+<div align='center'>Components of Net Periodic Benefit Cost</div>

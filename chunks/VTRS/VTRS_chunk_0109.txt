@@ -1,0 +1,13 @@
+[Company: Viatris Inc | Ticker: VTRS | Filing: 10-K]
+
+<div align='center'>45</div>
+
+{44}------------------------------------------------
+
+Similar initiatives could increase the cost of developing, implementing or maintaining our IT systems, require us to allocate more resources to compliance initiatives or increase our costs.
+
+A failure by us, or our third-party vendors, to comply with applicable data privacy and security laws may lead to government enforcement actions and private litigation, which could result in financial, legal, business, and reputational harm to us and could have a material adverse effect on the way we operate our business, our financial condition, results of operations, cash flows, ability to pay dividends or repurchase shares, and/or stock price.
+
+Incorporating ML, AI and other emerging technologies into our products, services and operations may result in legal and regulatory risks, reputational harm or have other adverse consequences to our business, financial condition or results of operations.
+
+ML and AI-based solutions, including generative AI, are increasingly being used in the pharmaceutical industry, including by us, and we expect to use other systems and tools that incorporate ML or AI-based technologies in the future. The rapidly evolving nature of these technologies presents risks and challenges, including with respect to opportunity costs, the establishment of durable governance frameworks, standards and best practices, and uncertainty around return on investment. For example, algorithms may be flawed; data sets may be insufficient, of poor quality or contain biased information; and inappropriate or controversial data practices could impair results. If the analyses that ML or AI-based software assist in producing are deficient or inaccurate, we could be subjected to competitive harm, potential legal liability and brand or reputational harm. In addition, the use of ML or AI solutions by our employees or third parties on which we rely could lead to the public disclosure of confidential information (including personal data or proprietary information) in contravention of our internal policies, data protection or other applicable laws, or contractual requirements.

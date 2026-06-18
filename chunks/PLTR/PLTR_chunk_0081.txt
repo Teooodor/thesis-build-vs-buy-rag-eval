@@ -1,0 +1,13 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+Some AI scenarios present ethical issues, and the enablement or integration of AI into our platforms may subject us to new or heightened legal, regulatory, ethical, or other challenges, the application or interpretation of which are complex and will likely continue to evolve. Moreover, AI, including our use of AI, may create additional cybersecurity risks or increase existing cybersecurity risks, and may result in, or increase impacts of, cyberattacks, security breaches, phishing attacks, personal data breaches, or other incidents. For example, threat actors are increasingly using tools and techniques that circumvent controls, evade detection, and remove forensic evidence, which means that we and others may be unable to anticipate, detect, deflect, contain or recover from cyberattacks in a timely or effective manner. As AI capabilities improve and are increasingly adopted, we may see cyberattacks crafted with an AI tool to attack information systems by creating more effective phishing emails or social engineering and by exploiting vulnerabilities in electronic security programs utilizing false image or voice recognition. In addition, enhanced risk of cyberattacks could be a result of us or a third party incorporating the output of an AI tool, such as malicious code from an AI generated source code.
+
+Our technologies and business practices are designed to mitigate many of these risks. For example, our platforms include data and AI use case governance, machine learning modeling, as well as model testing and evaluation tools which help to regulate
+
+<div align='center'>33</div>
+
+{33}------------------------------------------------
+
+and limit user access to data sets and develop, deploy, and manage more effective and responsible AI capabilities. However, if these controls are not properly implemented by, or for, our customers, or if we enable or offer AI solutions that are controversial or problematic because of their purported or real impact on fundamental rights, privacy, employment, or other societal issues, we may experience brand or reputational harm, as well as regulatory or legal scrutiny. There can be no assurance that the technologies and business practices we have designed will sufficiently mitigate the risks presented by the growing use of AI in our platforms and business.
+
+We depend on computing infrastructure operated by Amazon Web Services (“AWS”), Microsoft, and other third parties to support some of our customers and any errors, disruption, performance problems, or failure in their or our operational infrastructure could adversely affect our business, financial condition, and results of operations.

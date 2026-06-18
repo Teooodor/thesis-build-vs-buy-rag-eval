@@ -1,0 +1,19 @@
+[Company: BXP, Inc. | Ticker: BXP | Filing: 10-K]
+
+The following table shows information for LTIP units that were issued by BPLP during the years ended December 31, 2025, 2024 and 2023 (Issued value is shown in millions):
+
+| LTIP Units                      
+ Units Issued                    |     | 2025 | 406,646 |     |     | 2024 | 451,044 |     |     | 2023 | 430,824 |     |
+|:--------------------------------|:----|:-----|--------:|----:|:----|:-----|--------:|----:|:----|:-----|--------:|----:|
+| Issued value                    |     | $    |    26.9 |     |     | $    |    26.8 |     |     | $    |    29.9 |     |
+| Weighted-average price per unit |     | $    |   66.10 |     |     | $    |   59.41 |     |     | $    |   69.29 |     |
+| Monte Carlo assumptions (1):    |     |      |         |     |     |      |         |     |     |      |         |     |
+| Expected life (in years)        |     |      |         | 5.7 |     |      |         | 5.7 |     |      |         | 5.7 |
+| Risk free interest rate         |     |      |    4.45 |   % |     |      |    4.03 |   % |     |      |    3.67 |   % |
+| Expected price volatility       |     |      |    38.0 |   % |     |      |    36.0 |   % |     |      |    32.0 |   % |
+
+_______________
+
+(1) LTIP Units were valued using a Monte Carlo simulation method model in accordance with the provisions of ASC 718.
+
+The following table shows information for MYLTIP Units that were issued by BPLP during the years ended December 31, 2025, 2024 and 2023:

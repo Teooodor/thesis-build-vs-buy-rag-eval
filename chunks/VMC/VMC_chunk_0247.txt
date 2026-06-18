@@ -1,0 +1,17 @@
+[Company: Vulcan Materials CO | Ticker: VMC | Filing: 10-K]
+
+| SOSARs                  |     |   |        | 2025 |     |   |       | 2024 |     |   |       | 2023 |
+|:------------------------|:----|:--|-------:|-----:|:----|:--|------:|-----:|:----|:--|------:|-----:|
+| Fair value              |     | $ | 105.01 |      |     | $ | 86.32 |      |     | $ | 72.39 |      |
+| Risk-free interest rate |     |   |   4.50 |    % |     |   |  1.94 |    % |     |   |  3.90 |    % |
+| Dividend yield          |     |   |   0.88 |    % |     |   |  0.84 |    % |     |   |  0.79 |    % |
+| Volatility              |     |   |  28.06 |    % |     |   | 28.81 |    % |     |   | 28.88 |    % |
+| Expected term (years)   |     |   |        |  9.0 |     |   |       |  9.0 |     |   |       |  9.0 |
+
+The risk-free interest rate is based on the yield at the date of grant of a U.S. Treasury security with a maturity period approximating the SOSARs expected term. The dividend yield assumption is based on our historical dividend payouts adjusted for current expectations of future payouts. The volatility assumption is based on the historical volatility and expectations about future volatility of our common stock over a period equal to the SOSARs expected term. The expected term is based on historical experience and expectations about future exercises and represents the period of time that SOSARs granted are expected to be outstanding.
+
+#### 109Form 10-K
+{111}------------------------------------------------
+
+# Part II
+A summary of our SOSAR activity as of December 31, 2025 and changes during the year are presented below:

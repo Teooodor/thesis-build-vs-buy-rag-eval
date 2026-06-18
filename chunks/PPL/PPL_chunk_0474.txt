@@ -1,0 +1,13 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+RIE also utilizes gas option and purchase and capacity transactions, which are valued based on internally developed models. Industry-standard valuation techniques, such as the Black-Scholes pricing model, are used for valuing such instruments. For valuations that include both observable and unobservable inputs, if the unobservable input is determined to be significant to the overall inputs, the entire valuation is classified as Level 3. This includes derivative instruments valued using indicative price quotations whose contract tenure extends into unobservable periods. In instances where observable data is unavailable, consideration is given to the assumptions that market participants would use in valuing the asset or liability. This includes assumptions about market risks such as liquidity, volatility, and contract duration. Such instruments are classified as Level 3 as the model inputs generally are not observable. RIE considers non-performance risk and liquidity risk in the valuation of derivative instruments classified as Level 2 and Level 3.
+
+The significant unobservable inputs used in the fair value measurement of the gas derivative instruments are implied volatility and gas forward curves. A relative change in commodity price at various locations underlying the open positions can result in significantly different fair value estimates.
+
+<div align='center'>168</div>
+
+{182}------------------------------------------------
+
+Financial Instruments Not Recorded at Fair Value (All Registrants)
+
+The carrying amounts of long-term debt on the Balance Sheets and their estimated fair values are set forth below.Long-term debt is classified as Level 2. The effect of third-party credit enhancements is not included in the fair value measurement.

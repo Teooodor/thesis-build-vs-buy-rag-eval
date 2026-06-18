@@ -1,0 +1,5 @@
+[Company: Blackstone Inc. | Ticker: BX | Filing: 10-K]
+
+| 101.INS* |     | Inline XBRL Instance Document – the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document.                                                                                                                   |
+| 101.SCH* |     | Inline XBRL Taxonomy Extension Schema with Embedded Linkbases.                                                                                                                                                                                                                           |
+| 104*     |     | Cover Page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101).                                                                                                                                                                                                |

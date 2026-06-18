@@ -1,0 +1,20 @@
+[Company: Leidos Holdings, Inc. | Ticker: LDOS | Filing: 10-K]
+
+Construction-in-progress (“CIP”) is used to accumulate all costs for projects that are not yet complete. CIP balances are transferred to the appropriate asset account when the asset is ready for its intended use.
+
+When assets are sold or otherwise disposed of, the cost and related accumulated depreciation or amortization is removed from the accounts and any resulting gain or loss is recognized. Depreciation is recognized using the methods and estimated useful lives as follows:
+
+|                                                  |     | Depreciation method                |     | Estimated useful lives(in years)                        |
+| Computers and other equipment                    |     | Straight-line or declining-balance |     | 2-15                                                    |
+| Buildings                                        |     | Straight-line                      |     | Not to exceed40                                         |
+| Building improvements and leasehold improvements |     | Straight-line                      |     | Shorter of useful life of asset or remaining lease term |
+| Vehicles and transportation equipment            |     | Straight-line                      |     | 3-15                                                    |
+| Office furniture and fixtures                    |     | Straight-line or declining-balance |     | 6-9                                                     |
+
+We evaluate our long-lived assets for potential impairment whenever there is evidence that events or changes in circumstances indicate that the carrying value may not be recoverable and the carrying value of the asset exceeds its estimated fair value.
+
+LEASES
+
+Lessee
+
+We have facilities and equipment lease arrangements. An arrangement is determined to be a lease at inception if it conveys the right to control the use of identified property, plant, or equipment for a period of time in exchange for consideration. ROU assets represent the right to use an underlying asset over the lease term and lease liabilities represent the obligation to make lease payments arising from the lease.

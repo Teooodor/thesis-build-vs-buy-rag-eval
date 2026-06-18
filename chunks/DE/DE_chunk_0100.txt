@@ -1,0 +1,25 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+* Projected benefit obligation (PBO) for pension plans and accumulated postretirement benefit obligation (APBO) for OPEB plans. ** Pretax impact on service cost, interest cost, and amortization of gains or losses. Allowance for Credit Losses The allowance for credit losses is an estimate of the credit losses expected over the life of the receivable portfolio. The allowance is measured on a collective basis for receivables with similar risk characteristics. Receivables that do not share risk characteristics are evaluated on an individual basis. Risk characteristics include:
+
+| ● | finance product category |
+
+| ● | market |
+
+| ● | geography |
+
+| ● | credit risk |
+
+| ● | remaining balance |
+
+We utilize the following loss forecast models to estimate expected credit losses:
+
+| ● | Linear regression models are used for large and complex retail customer receivable pools, which represent more than 90% of retail customer receivables. These statistical models utilize independent variables, or predictive features, to estimate lifetime default rates, which are subsequently adjusted for expected recoveries to arrive at lifetime credit loss estimates. Independent variables include credit quality at time of application, remaining account balance, delinquency status, and various economic factors, such as commodity prices, employment levels, and housing data. The economic factors include forward-looking conditions over our reasonable and supportable forecast period. |
+
+| ● | Weighted average remaining maturity (WARM) models are used for smaller and less complex retail customer receivable pools. |
+
+| ● | Historical loss rate models are used on wholesale receivables, with consideration of current economic conditions and dealer financial risk. |
+
+39
+
+{40}------------------------------------------------

@@ -1,0 +1,15 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+Competition
+
+DCAI competitors include AMD, which utilizes the x86 architecture and competes with us across the full spectrum of CPUs, GPUs, accelerators and other products; providers of GPU systems such as NVIDIA, whose GPU systems have experienced the highest demand in the market as AI workloads have become the dominant source of compute demand; companies developing their own custom silicon, including many hyperscalers such as Amazon, Google, Meta and Microsoft; and both new entrants and incumbents developing ARM- and RISC-V-based products tailored to specific data center and AI workloads. We also compete with Broadcom in the custom ASICs development market. We expect this competitive landscape to continue to evolve and to become increasingly intense.
+
+Intel Foundry
+
+Overview
+
+Intel Foundry, comprised of technology development, manufacturing and foundry services, develops new leading-edge semiconductor process technologies and advanced packaging technologies and provides manufacturing, assembly and test and advanced packaging capacity and design enablement solutions across multiple nodes and platforms. We continue to innovate and advance leading-edge semiconductor process technology and manufacturing in the U.S., where we are the only company conducting both leading-edge logic R&D and high-volume manufacturing. We believe our foundry offerings benefit from our systems-of-chips capabilities, U.S.-based manufacturing leadership and global operational scale, supported by a robust design ecosystem. At present, nearly all of our Intel Foundry business supports internal manufacturing for Intel Products; however, we are offering our Intel Foundry services to external customers and aim to develop a more significant external foundry business in the future.
+
+Market Trends
+
+In 2025, the semiconductor foundry market was shaped by rapid growth in AI and high-performance computing workloads. These applications drove demand for higher computational performance and greater power efficiency, accelerating a shift in semiconductor designs from traditional monolithic chips to disaggregated architectures built on interconnected chiplets optimized for specific workloads and integrated through advanced packaging technologies to support increasingly complex systems. At the same time, customers and manufacturers are reconfiguring supply chains to enhance resiliency.

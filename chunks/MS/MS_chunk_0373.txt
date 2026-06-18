@@ -1,0 +1,13 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| $ in millions                                                          
+ Borrowings                                                             |     | 2025 |      |     | 2024 |       |     | 2023 |       |
+|:-----------------------------------------------------------------------|:----|:-----|-----:|:----|:-----|------:|:----|:-----|------:|
+| Beginning balance                                                      |     | $    |  947 |     | $    | 1,878 |     | $    | 1,587 |
+| Realized and unrealized losses (gains)                                 |     |      |   97 |     |      |     4 |     |      |   219 |
+| Issuances                                                              |     |      |  313 |     |      |   288 |     |      |   708 |
+| Settlements                                                            |     |      | -463 |     |      |  -255 |     |      |  -391 |
+| Net transfers                                                          |     |      | -286 |     |      |  -968 |     |      |  -245 |
+| Ending balance                                                         |     | $    |  608 |     | $    |   947 |     | $    | 1,878 |
+| Unrealized losses (gains)                                              |     | $    |   19 |     | $    |    16 |     | $    |   182 |
+| Portion of unrealized losses (gains) recorded in OCI—Change in net DVA |     |      |    — |     |      |     7 |     |      |    29 |

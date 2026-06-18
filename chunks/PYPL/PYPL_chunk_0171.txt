@@ -1,0 +1,16 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+In January 2025, the SEC released Staff Accounting Bulletin (“SAB”) No. 122 rescinding SAB No. 121, which required an entity to record a liability to reflect its obligation to safeguard the crypto assets held for its platform users with a corresponding asset and required disclosures related to the entity’s safeguarding obligations. SAB No. 122 is effective for annual periods beginning after December 15, 2024 and is required to be applied on a fully retrospective basis, with early adoption permitted. We adopted this guidance as of March 31, 2025 and derecognized the crypto asset safeguarding liability and corresponding safeguarding asset on our consolidated balance sheet as of December 31, 2024. Additionally, we derecognized the associated deferred tax asset and liability as of December 31, 2024. The adoption of this guidance did not impact our consolidated statements of income (loss), comprehensive income (loss), stockholders’ equity, or cash flows.
+
+The following table presents the effects of the changes on the presentation of our consolidated balance sheet:
+
+|                      |     | December 31, 2024         |        |     |             |        |     |             |        |
+|:---------------------|:----|:--------------------------|-------:|:----|:------------|-------:|:----|:------------|-------:|
+|                      |     | -In millions              |        |     |             |        |     |             |        |
+|                      |     | As Previously Reported(1) |        |     | Adjustments |        |     | As Adjusted |        |
+| Total assets(2)      |     | $                         | 81,611 |     | $           | -2,886 |     | $           | 78,725 |
+| Total liabilities(2) |     | $                         | 61,194 |     | $           | -2,886 |     | $           | 58,308 |
+
+(1) As reported in our 2024 Form 10-K filed with the SEC on February 4, 2025.
+
+(2) Financial statement lines impacted within total assets and total liabilities were “prepaid expenses and other current assets” and “accrued expenses and other current liabilities”, respectively.

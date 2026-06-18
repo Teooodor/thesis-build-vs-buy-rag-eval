@@ -1,0 +1,15 @@
+[Company: BEST BUY CO INC | Ticker: BBY | Filing: 10-K]
+
+‎
+
+<div align='center'>14</div>
+
+{14}------------------------------------------------
+
+We face a heightened risk of cybersecurity attacks or data security incidents, which could have a material adverse impact on our business.
+
+We utilize complex information technology platforms to operate our websites and mobile applications. If we fail to secure these systems against attacks, or fail to effectively configure, upgrade and maintain our hardware, software, network, and system infrastructure and improve the efficiency and resiliency of our systems, it could cause system interruptions and delays. Disruptions to these services, such as those caused by unforeseen traffic levels, malicious attacks by foreign governments, criminals or other non-state actors, other technical difficulties or events outside of our control, such as natural disasters, power or telecommunications failures or loss of critical data, could prevent us from accepting and fulfilling customer orders for products or services, which could have an adverse impact on our revenue, incur material costs and could adversely affect our reputation. If a cybersecurity event is related to data that is regulated, such as under HIPAA, GDPR or California Consumer Privacy Act, in addition to the direct business risks noted, we could be subject to additional regulatory investigations, penalties and fines.
+
+The integration of AI into our operations increases cybersecurity and privacy risks (including unauthorized or misuse of AI tools) and could lead to potential unauthorized access, misuse, acquisition, release, disclosure, alteration or destruction of company and customer data or other confidential or proprietary information and challenge the stability of our platforms. Further, threat actors may leverage AI to engage in automated, targeted and coordinated attacks of our systems.
+
+Failure to prevent or effectively respond to a breach of the privacy or security of our customer, employee, vendor or company information could expose us to substantial costs and reputational damage, as well as litigation and enforcement actions.

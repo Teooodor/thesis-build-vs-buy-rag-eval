@@ -1,0 +1,26 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+<div align='center'>106</div>
+
+{109}------------------------------------------------
+
+#### 18.
+
+#### Fair value disclosures
+A. Fair value measurements
+
+The guidance on fair value measurements defines fair value as the exchange price that would be received for an asset or paid to transfer a liability (an exit price) in the principal or most advantageous market for the asset or liability in an orderly transaction between market participants. This guidance also specifies a fair value hierarchy based upon the observability of inputs used in valuation techniques. Observable inputs (highest level) reflect market data obtained from independent sources, while unobservable inputs (lowest level) reflect internally developed market assumptions. In accordance with this guidance, fair value measurements are classified under the following hierarchy:
+
+• Level 1 — Quoted prices for identical instruments in active markets.
+
+• Level 2 — Quoted prices for similar instruments in active markets; quoted prices for identical or similar instruments in markets that are not active; and model-derived valuations in which all significant inputs or significant value-drivers are observable in active markets.
+
+• Level 3 — Model-derived valuations in which one or more significant inputs or significant value-drivers are unobservable.
+
+When available, we use quoted market prices to determine fair value, and we classify such measurements within Level 1. In some cases where market prices are not available, we make use of observable market based inputs to calculate fair value, in which case the measurements are classified within Level 2. If quoted or observable market prices are not available, fair value is based upon valuations in which one or more significant inputs are unobservable, including internally developed models that use, where possible, current market-based parameters such as interest rates, yield curves and currency rates. These measurements are classified within Level 3.
+
+We classify fair value measurements according to the lowest level input or value-driver that is significant to the valuation. We may therefore classify a measurement within Level 3 even though there may be significant inputs that are readily observable.
+
+Fair value measurement includes the consideration of nonperformance risk. Nonperformance risk refers to the risk that an obligation (either by a counterparty or Caterpillar) will not be fulfilled. For financial assets traded in an active market (Level 1 and certain Level 2), the nonperformance risk is included in the market price. For certain other financial assets and liabilities (certain Level 2 and Level 3), our fair value calculations have been adjusted accordingly.
+
+Investments in debt and equity securities

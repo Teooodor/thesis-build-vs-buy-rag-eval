@@ -1,0 +1,18 @@
+[Company: GENERAC HOLDINGS INC. | Ticker: GNRC | Filing: 10-K]
+
+The weighted-average assumptions used in the Black-Scholes-Merton option pricing model for 2025, 2024 and 2023 are as follows:
+
+|                                                  |     | Year Ended December 31, |  2025 |   |     |   |  2024 |   |     |   |  2023 |   |
+|:-------------------------------------------------|:----|:------------------------|------:|:--|:----|:--|------:|:--|:----|:--|------:|:--|
+| Weighted average grant date fair value per share |     | $                       | 72.16 |   |     | $ | 59.30 |   |     | $ | 57.73 |   |
+| Assumptions:                                     |     |                         |       |   |     |   |       |   |     |   |       |   |
+| Expected stock price volatility                  |     |                         |    50 | % |     |   |    49 | % |     |   |    45 | % |
+| Risk free interest rate                          |     |                         |  4.10 | % |     |   |  4.19 | % |     |   |  3.64 | % |
+| Expected annual dividend per share               |     | $                       |     - |   |     | $ |     - |   |     | $ |     - |   |
+| Expected life of options (years)                 |     |                         |  6.25 |   |     |   |  6.25 |   |     |   |  6.25 |   |
+
+<div align='center'>69</div>
+
+{72}------------------------------------------------
+
+A summary of the Company’s stock option activity and related information for the years ended December 31, 2025,2024 and 2023 is as follows:

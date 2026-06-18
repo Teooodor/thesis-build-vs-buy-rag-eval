@@ -1,0 +1,15 @@
+[Company: CENTENE CORP | Ticker: CNC | Filing: 10-K]
+
+| Assets                                                                                |     | Level I |        |     | Level II |        |     | Level III |   |     | Total |        |
+|:--------------------------------------------------------------------------------------|:----|:--------|-------:|:----|:---------|-------:|:----|:----------|:--|:----|:------|-------:|
+| Cash and cash equivalents                                                             |     | $       | 14,063 |     | $        |      — |     | $         | — |     | $     | 14,063 |
+| Investments:                                                                          |     |         |        |     |          |        |     |           |   |     |       |        |
+| U.S. Treasury securities and obligations of U.S. government corporations and agencies |     | $       |     58 |     | $        |      — |     | $         | — |     | $     |     58 |
+| Corporate securities                                                                  |     |         |      — |     |          | 10,505 |     |           | — |     |       | 10,505 |
+| Municipal securities                                                                  |     |         |      — |     |          |  3,272 |     |           | — |     |       |  3,272 |
+| Short-term time deposits                                                              |     |         |      — |     |          |    425 |     |           | — |     |       |    425 |
+| Asset-backed securities                                                               |     |         |      — |     |          |  1,812 |     |           | — |     |       |  1,812 |
+| Residential mortgage-backed securities                                                |     |         |      — |     |          |  1,679 |     |           | — |     |       |  1,679 |
+| Commercial mortgage-backed securities                                                 |     |         |      — |     |          |  1,239 |     |           | — |     |       |  1,239 |
+| Equity securities                                                                     |     |         |     13 |     |          |      1 |     |           | — |     |       |     14 |
+| Total investments                                                                     |     | $       |     71 |     | $        | 18,933 |     | $         | — |     | $     | 19,004 |

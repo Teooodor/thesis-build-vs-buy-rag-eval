@@ -1,0 +1,22 @@
+[Company: Monster Beverage Corp | Ticker: MNST | Filing: 10-K]
+
+Stock Options
+
+Under the Company’s stock-based compensation plans, all stock options granted through December 31, 2025 were granted at prices based on the fair value of the Company’s common stock on the date of grant. The Company records compensation expense for (i) employee stock options based on the estimated fair value of the options on the date of grant and (ii) for non-employee stock options based on the estimated fair value of the options as of the earlier of (1) the date at which a commitment for performance by the non-employee to earn the stock option is reached or (2) the date at which the non-employee’s performance is complete, in each case using the Black-Scholes-Merton option pricing formula with the assumptions included in the table below. The Company uses historical data to determine the exercise behavior, volatility and forfeiture rate of the options.
+
+The following weighted-average assumptions were used to estimate the fair value of options granted during:
+
+| ​                       | ​     |         ​ | ​     |         ​ | ​     |         ​ | ​ |
+| ​                       | ​ ​ ​ |      2025 | ​ ​ ​ |      2024 | ​ ​ ​ |      2023 |   |
+| Dividend yield          | ​     |       0.0 | %     |       0.0 | %     |       0.0 | % |
+| Expected volatility     | ​     |      26.7 | %     |      27.4 | %     |      27.6 | % |
+| Risk-free interest rate | ​     |      4.19 | %     |      4.18 | %     |      3.75 | % |
+| Expected term           | ​     | 6.2 Years | ​     | 6.4 Years | ​     | 6.3 Years | ​ |
+
+Expected Volatility: The Company uses historical volatility as it provides a reasonable estimate of the expected volatility. Historical volatility is based on the most recent volatility of the stock price over a period of time equivalent to the expected term of the option.
+
+Risk-Free Interest Rate: The risk-free interest rate is based on the U.S. treasury zero-coupon yield curve in effect at the time of grant for the expected term of the option.
+
+95
+
+{95}------------------------------------------------

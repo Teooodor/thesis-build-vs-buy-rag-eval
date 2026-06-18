@@ -1,0 +1,23 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+(1) See reconciliation of net investment (gains) losses to adjusted net investment (gains) losses below.
+
+(2) Prior period foreign currency impact reflected as “N/A” to isolate change for current period only.
+
+#### Reconciling Items
+
+#### Net Investment Gains and Losses
+The following table is a reconciliation of items impacting adjusted net investment (gains) losses to the most directly comparable U.S. GAAP financial measure of net investment (gains) losses for the years ended December 31.
+
+<div align='center'>Reconciliation of Net Investment (Gains) Losses to Adjusted Net Investment (Gains) Losses</div>
+
+|                                                                        | (In millions) |   | 2025 |     |   |   2024 |
+|:-----------------------------------------------------------------------|:--------------|:--|-----:|:----|:--|-------:|
+| Net investment (gains) losses                                          |               | $ |  572 |     | $ | -1,271 |
+| Items impacting net investment (gains) losses:                         |               |   |      |     |   |        |
+| Amortized hedge costs                                                  |               |   |  -45 |     |   |    -26 |
+| Amortized hedge income                                                 |               |   |   98 |     |   |    113 |
+| Net interest income (expense) from derivatives associated with certain 
+ investment strategies                                                  |               |   | -252 |     |   |   -338 |
+| Impact of interest from derivatives associated with notes payable      |               |   |    2 |     |   |     27 |
+| Adjusted net investment (gains) losses                                 |               | $ |  375 |     | $ | -1,495 |

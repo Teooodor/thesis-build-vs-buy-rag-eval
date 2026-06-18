@@ -1,0 +1,30 @@
+[Company: ORACLE CORP | Ticker: ORCL | Filing: 10-K]
+
+<div align='center'>93</div>
+
+{95}------------------------------------------------
+
+Stock options outstanding that have vested and that are expected to vest as of May 31, 2025 were as follows:
+
+|                     |     | Outstanding   
+ Stock Options 
+ (in millions) |    |     | Weighted-Average 
+ Exercise Price   |       |     | Weighted-Average        
+ Remaining Contract Term 
+ (in years)              |      |     | Aggregate          
+ Intrinsic Value(1) 
+ (in millions)      |       |
+|:--------------------|:----|:--------------|---:|:----|:-----------------|------:|:----|:------------------------|-----:|:----|:-------------------|------:|
+| Vested              |     |               | 19 |     | $                | 48.46 |     |                         | 0.86 |     | $                  | 2,230 |
+| Expected to vest(2) |     |               | 11 |     | $                | 57.10 |     |                         | 0.91 |     |                    | 1,198 |
+| Total               |     |               | 30 |     | $                | 51.63 |     |                         | 0.88 |     | $                  | 3,428 |
+
+(1) The aggregate intrinsic value was calculated based on the gross difference between our closing stock price on the last trading day of fiscal 2025 of $ 165.53 and the exercise prices for all “in-the-money” options outstanding, excluding tax effects.
+
+(2) The unrecognized compensation expense calculated under the fair value method for shares expected to vest as of May 31, 2025 was approximately $ 24 million and is expected to be recognized over a weighted-average period of 4.83 years. Approximately 11 million shares outstanding as of May 31, 2025 were not expected to vest.
+
+Stock-Based Compensation Expense and Valuations of Restricted Stock-Based Awards
+
+We estimated the fair values of our restricted stock-based awards that are solely subject to service-based vesting requirements based upon their market values as of the grant dates, discounted for the present values of expected dividends.
+
+Stock-based compensation expense was included in the following operating expense line items in our consolidated statements of operations:

@@ -1,0 +1,26 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+__________
+
+(a) The interest rate for long-term debt redemptions prior to October 2025 were based on SOFR + 2.25%. Beginning in October 2025, these redemptions are based on SOFR + 2.00%.
+
+(b) Represents funding to install energy conservation measures. The maturity dates represent the expected date of project completion, upon which the respective customer assumes the outstanding debt.
+
+<div align='center'>72</div>
+
+{76}------------------------------------------------
+
+During 2024, the following long-term debt was issued (redeemed):
+
+| Type                                   |     | Interest Rate           |     |               |     | Maturity                |     | Amount |     |
+|:---------------------------------------|:----|:------------------------|:----|:--------------|:----|:------------------------|:----|:-------|----:|
+| Green Senior Notes(a)                  |     |                         |     | 5.75%         |     | March 2054              |     | $      | 900 |
+| Energy Efficiency Project Financing(b) |     |                         |     | 2.20% - 5.51% |     | March 2025 - April 2028 |     |        |  21 |
+| CR Nonrecourse Debt                    |     | 3-month SOFR + 2.25%(c) |     |               |     | December 2027           |     |        | -22 |
+| Continental Wind Nonrecourse Debt      |     |                         |     | 6.00%         |     | February 2033           |     |        | -28 |
+| West Medway II Nonrecourse Debt        |     | 1-month SOFR + 3.225%   |     |               |     | March 2026              |     |        | -36 |
+| Antelope Valley DOE Nonrecourse Debt   |     |                         |     | 2.29% - 3.56% |     | January 2037            |     |        | -26 |
+| RPG Nonrecourse Debt                   |     |                         |     | 4.11%         |     | March 2035              |     |        |  -9 |
+| Total long-term debt issued (redeemed) |     |                         |     |               |     |                         |     | $      | 800 |
+
+__________

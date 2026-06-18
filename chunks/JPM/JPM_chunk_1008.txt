@@ -1,0 +1,14 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+The fair value of derivative guarantees reflects the probability, in the Firm’s view, of whether the Firm will be required to perform under the contract. The Firm reduces exposures to these contracts by entering into offsetting transactions, or by entering into contracts that hedge the market risk related to the derivative guarantees.
+
+The following table summarizes the derivatives qualifying as guarantees as of December 31, 2025 and 2024.
+
+| (in millions)                                                                  |     |   |        | December 31, 2025 |     |   |        | December 31, 2024 |
+|:-------------------------------------------------------------------------------|:----|:--|-------:|:------------------|:----|:--|-------:|:------------------|
+| Notional amounts                                                               |     |   |        |                   |     |   |        |                   |
+| Derivative guarantees                                                          |     | $ | 49,031 |                   |     | $ | 49,628 |                   |
+| Stable value contracts with contractually limited exposure                     |     |   | 35,462 |                   |     |   | 32,939 |                   |
+| Maximum exposure of stable value contracts with contractually limited exposure |     |   |  1,312 |                   |     |   |  1,740 |                   |
+| Fair value                                                                     |     |   |        |                   |     |   |        |                   |
+| Derivative guarantees                                                          |     |   |    -12 |                   |     |   |    113 |                   |

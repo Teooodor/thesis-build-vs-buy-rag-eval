@@ -1,0 +1,27 @@
+[Company: UNION PACIFIC CORP | Ticker: UNP | Filing: 10-K]
+
+<div align='center'>63</div>
+
+{63}------------------------------------------------
+
+Deferred income tax assets/(liabilities) were comprised of the following at December 31:
+
+| Millions                              
+ Deferred income tax liabilities:      |     |   |         | 2025 |   |         | 2024 |
+|:--------------------------------------|:----|:--|--------:|:-----|:--|--------:|:-----|
+| Property                              |     | $ | -13,260 |      | $ | -13,020 |      |
+| Operating lease assets                |     |   |    -248 |      |   |    -314 |      |
+| Other                                 |     |   |    -639 |      |   |    -581 |      |
+| Total deferred income tax liabilities |     |   | -14,147 |      |   | -13,915 |      |
+| Deferred income tax assets:           |     |   |         |      |   |         |      |
+| Operating lease liabilities           |     |   |     241 |      |   |     308 |      |
+| Accrued casualty costs                |     |   |     184 |      |   |     172 |      |
+| Accrued wages                         |     |   |      52 |      |   |      51 |      |
+| Stock compensation                    |     |   |      34 |      |   |      28 |      |
+| Other                                 |     |   |     215 |      |   |     205 |      |
+| Total deferred income tax assets      |     |   |     726 |      |   |     764 |      |
+| Net deferred income tax liability     |     | $ | -13,421 |      | $ | -13,151 |      |
+
+In 2025 and 2024, there were novaluation allowances against deferred tax assets.
+
+A reconciliation of changes in unrecognized tax benefits liabilities/(assets) from the beginning to the end of the reporting period is as follows:

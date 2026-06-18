@@ -1,0 +1,15 @@
+[Company: HERSHEY CO | Ticker: HSY | Filing: 10-K]
+
+| December 31,                                                                     |     | Pension Benefits 
+ 2025             |         |     | 2024 |          |     | Other Benefits 
+ 2025           |          |     | 2024 |         |
+|:---------------------------------------------------------------------------------|:----|:-----------------|--------:|:----|:-----|---------:|:----|:---------------|---------:|:----|:-----|--------:|
+| Change in benefit obligation                                                     |     |                  |         |     |      |          |     |                |          |     |      |         |
+| Projected benefit obligation at beginning of year                                |     | $                | 778,682 |     | $    |  822,035 |     | $              |   95,963 |     | $    | 100,311 |
+| Service cost                                                                     |     |                  |  13,897 |     |      |   15,323 |     |                |      114 |     |      |     131 |
+| Interest cost                                                                    |     |                  |  35,877 |     |      |   38,675 |     |                |    4,928 |     |      |   4,852 |
+| Actuarial (gain) loss                                                            |     |                  |  18,974 |     |      |   -5,337 |     |                |   20,668 |     |      |   4,845 |
+| Settlement                                                                       |     |                  | -70,647 |     |      |  -64,665 |     |                |   -2,762 |     |      |       — |
+| Currency translation and other                                                   |     |                  |   4,074 |     |      |   -5,008 |     |                |      515 |     |      |  -2,143 |
+| Benefits paid                                                                    |     |                  | -23,383 |     |      |  -22,341 |     |                |  -11,805 |     |      | -12,033 |
+| Projected benefit obligation at end of year                                      |     |                  | 757,474 |     |      |  778,682 |     |                |  107,621 |     |      |  95,963 |

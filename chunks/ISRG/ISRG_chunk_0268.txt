@@ -1,0 +1,17 @@
+[Company: INTUITIVE SURGICAL INC | Ticker: ISRG | Filing: 10-K]
+
+Risk-Free Interest Rate: The risk-free interest rate is based on the U.S. treasury yield curve in effect at the time of grant for the expected term of the stock option.
+
+Performance stock units . Performance stock units (“PSUs”) include predefined performance and market conditions. The fair value of performance stock units with performance conditions is based on the closing quoted price of the Company’s common stock on the date of the grant. The Company estimates the number of awards with performance conditions that will ultimately vest based on the probability of achievement each quarter to determine the amount of compensation expense to recognize each reporting period. The fair value of performance stock units that include a market condition is determined using a Monte Carlo simulation model.
+
+Employee stock purchase plan . The fair value of shares to be issued under the Company’s Employee Stock Purchase Plan (the “ESPP”) is computed using the Black-Scholes-Merton option-pricing model at the commencement of an offering period in February and August of each year utilizing the following inputs: (1) closing quoted price of the Company’s common stock on the initial date of the offering period; (2) expected term; (3) expected volatility; and (4) risk-free interest rate. Share-based compensation for the ESPP is recognized as expense on a straight-line basis over the two-year offering period.
+
+See “Note 10. Share-Based Compensation” for a detailed discussion of the Company’s stock plans and share-based compensation expense.
+
+<div align='center'>100</div>
+
+{100}------------------------------------------------
+
+Computation of Net Income per Share
+
+Basic net income per share attributable to Intuitive Surgical, Inc. is computed using the weighted-average number of shares outstanding during the period. Diluted net income per share attributable to Intuitive Surgical, Inc. is computed using the weighted-average number of the Company’s shares and dilutive potential shares outstanding during the period. Dilutive potential shares primarily consist of RSUs, stock options, PSUs, and shares to be purchased by employees under the ESPP.

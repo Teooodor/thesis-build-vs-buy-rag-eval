@@ -1,0 +1,11 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+| Darlington CT                         |     | Fossil     |     | Gas/Oil      |     | SC       |     |    262 |          |
+| Weatherspoon CT                       |     | Fossil     |     | Gas/Oil      |     | NC       |     |    164 |          |
+| L.V. Sutton CT                        |     | Fossil     |     | Gas/Oil      |     | NC       |     |     97 |          |
+| Blewett CT                            |     | Fossil     |     | Oil          |     | NC       |     |     68 |          |
+| Walters                               |     | Hydro      |     | Water        |     | NC       |     |    112 |          |
+| Other small facilities (three plants) |     | Hydro      |     | Water        |     | NC       |     |    116 |          |
+| Utility-Scale Solar (six sites)       |     | Renewable  |     | Solar        |     | NC       |     |    226 |          |
+| Battery Storage (four sites)          |     | Renewable  |     | Storage      |     | NC       |     |    165 |          |
+| Total Duke Energy Progress            |     |            |     |              |     |          |     | 14,068 |          |

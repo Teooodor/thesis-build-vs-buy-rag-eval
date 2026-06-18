@@ -1,0 +1,17 @@
+[Company: TARGET CORP | Ticker: TGT | Filing: 10-K]
+
+## Item 2. Properties
+| Stores as of         
+ January 31, 2026     |     | Stores |     |     | Retail Square Feet 
+ (in thousands)     |        |     | Stores as of     
+ January 31, 2026 |     | Stores |       |     | Retail Square Feet 
+ (in thousands)     |         |
+|:---------------------|:----|:-------|----:|:----|:-------------------|-------:|:----|:-----------------|:----|:-------|------:|:----|:-------------------|--------:|
+| Alabama              |     |        |  23 |     |                    |  3,153 |     | Montana          |     |        |     7 |     |                    |     777 |
+| Alaska               |     |        |   3 |     |                    |    504 |     | Nebraska         |     |        |    15 |     |                    |   2,163 |
+| Arizona              |     |        |  48 |     |                    |  6,377 |     | Nevada           |     |        |    18 |     |                    |   2,262 |
+| Arkansas             |     |        |   9 |     |                    |  1,165 |     | New Hampshire    |     |        |    10 |     |                    |   1,236 |
+| California           |     |        | 321 |     |                    | 38,067 |     | New Jersey       |     |        |    53 |     |                    |   6,542 |
+| Colorado             |     |        |  45 |     |                    |  6,361 |     | New Mexico       |     |        |    10 |     |                    |   1,185 |
+| Connecticut          |     |        |  24 |     |                    |  3,067 |     | New York         |     |        |   108 |     |                    |  11,285 |
+| Delaware             |     |        |   5 |     |                    |    699 |     | North Carolina   |     |        |    54 |     |                    |   6,945 |

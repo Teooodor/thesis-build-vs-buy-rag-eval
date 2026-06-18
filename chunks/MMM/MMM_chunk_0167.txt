@@ -1,0 +1,22 @@
+[Company: 3M CO | Ticker: MMM | Filing: 10-K]
+
+|                                                     | (Millions) |   | December 31, 2025 |     |   | December 31, 2024 |
+|:----------------------------------------------------|:-----------|:--|------------------:|:----|:--|------------------:|
+| Deferred tax assets:                                |            |   |                   |     |   |                   |
+| Employee benefit costs                              |            | $ |               250 |     | $ |               241 |
+| Product and other claims                            |            |   |             2,541 |     |   |             3,154 |
+| Investments                                         |            |   |               175 |     |   |               333 |
+| Miscellaneous accruals                              |            |   |               220 |     |   |               143 |
+| Stock-based compensation                            |            |   |               222 |     |   |               267 |
+| Net operating/capital loss/tax credit carryforwards |            |   |               275 |     |   |               130 |
+| Foreign tax credits                                 |            |   |               210 |     |   |               143 |
+| Research and experimentation capitalization         |            |   |               820 |     |   |               720 |
+| Lease liabilities                                   |            |   |               137 |     |   |               150 |
+| Intangible amortization                             |            |   |               176 |     |   |               104 |
+| Other                                               |            |   |               229 |     |   |                70 |
+| Gross deferred tax assets                           |            |   |             5,255 |     |   |             5,455 |
+| Valuation allowance(e)                              |            |   |            -1,052 |     |   |            -1,061 |
+| Total deferred tax assets                           |            | $ |             4,203 |     | $ |             4,394 |
+| Deferred tax liabilities:                           |            |   |                   |     |   |                   |
+| Depreciation                                        |            | $ |              -403 |     | $ |              -263 |
+| Right-of-use asset                                  |            |   |              -136 |     |   |              -151 |

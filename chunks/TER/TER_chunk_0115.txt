@@ -1,0 +1,20 @@
+[Company: TERADYNE, INC | Ticker: TER | Filing: 10-K]
+
+|                                                  |     | Amount         
+ (in thousands) |         |   |
+|:-------------------------------------------------|:----|:---------------|--------:|:--|
+| Balance at December 31, 2022                     |     | $              |  14,181 |   |
+| Accruals for warranties issued during the period |     |                |  21,644 |   |
+| Accruals related to pre-existing warranties      |     |                |  (1,576 | ) |
+| Settlements made during the period               |     |                | (18,551 | ) |
+| Balance at December 31, 2023                     |     |                |  15,698 |   |
+| Accruals for warranties issued during the period |     |                |  11,315 |   |
+| Accruals related to pre-existing warranties      |     |                |  (1,078 | ) |
+| Settlements made during the period               |     |                | (12,973 | ) |
+| Balance at December 31, 2024                     |     |                |  12,962 |   |
+| Accruals for warranties issued during the period |     |                |  24,020 |   |
+| Accruals related to pre-existing warranties      |     |                |    (291 | ) |
+| Settlements made during the period               |     |                | (17,541 | ) |
+| Balance at December 31, 2025                     |     | $              |  19,150 |   |
+
+When Teradyne receives revenue for extended warranties, beyond one year, it is deferred and recognized on a straight-line basis over the contract period. Related costs are expensed as incurred. The balance below is included in short and long-term deferred revenue and customer advances:

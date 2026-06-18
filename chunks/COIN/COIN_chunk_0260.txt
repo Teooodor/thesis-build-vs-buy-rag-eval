@@ -1,0 +1,16 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+### Notes to Consolidated Financial Statements
+assets, with revenue measured based on the amount of crypto assets received and the fair value of the crypto assets at the time of the transaction.
+
+Subscription and services revenue
+
+Stablecoin revenue
+
+The Company earns revenue through an arrangement, as updated in August 2023 and further updated in November 2024, with Circle Internet Financial, LLC (“Circle”). The Company’s revenue from this arrangement is determined based on the daily income generated from the reserves backing USDC, which is dependent on the total USDC market capitalization, defined as the total amount of USDC in circulatio n , less the management fees charged by non-affiliated third parties managing such reserves and certain other expenses (the “Payment Base”). From the Payment Base, (i) Circle retains a portion in consideration of its role as issuer of USDC, (ii) the Company and Circle earn an amount based on the share of USDC held on their respective platforms, (iii) other approved participants in the USDC ecosystem earn an amount based on terms agreed between the approved participant, Circle, and the Company, and (iv) the Company receives 50% of the remaining Payment Base. The arrangement is not within the scope of ASC 606, Revenue from Contracts with Customers (“ASC 606”) as Circle is not a customer of the Company. Revenue is accrued on a monthly basis as it becomes realizable.
+
+Blockchain rewards
+
+Blockchain rewards primarily comprises staking revenue, in which the Company participates in networks with proof-of-stake consensus algorithms through creating or validating blocks on the network using the staking validators that it controls. Blockchain protocols, or the participants that form the protocol networks, reward users for performing various activities on the blockchain. The Company considers itself the principal in transactions with the blockchain networks, and therefore presents such blockchain rewards earned on a gross basis. In exchange for participating in the consensus mechanism of these networks, the Company recognizes revenue in the form of the native token of the network. Each block creation or validation is a performance obligation. Revenue is recognized at the point when the block creation or validation is complete and the rewards are transferred into a digital wallet that the Company controls. Revenue is measured based on the number of tokens received and the fair value of the token at contract inception.
+
+Interest and finance fee income

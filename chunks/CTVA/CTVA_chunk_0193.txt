@@ -1,0 +1,11 @@
+[Company: Corteva, Inc. | Ticker: CTVA | Filing: 10-K]
+
+#### CONSOLIDATED STATEMENTS OF EQUITY
+| (In millions)                     |     | Common Stock |   |     | Additional Paid-in Capital |        |     | Retained Earnings (Accum. Deficit) |       |     | Accumulated Other Comp. Income (Loss) |        |     | Non-Controlling Interests |     |     | Total Equity |        |
+|:----------------------------------|:----|:-------------|--:|:----|:---------------------------|-------:|:----|:-----------------------------------|------:|:----|:--------------------------------------|-------:|:----|:--------------------------|----:|:----|:-------------|-------:|
+| Balance at January 1, 2023        |     | $            | 7 |     | $                          | 27,851 |     | $                                  |   250 |     | $                                     | -2,806 |     | $                         | 239 |     | $            | 25,541 |
+| Net income (loss)                 |     |              |   |     |                            |        |     |                                    |   735 |     |                                       |        |     |                           |  12 |     |              |    747 |
+| Other comprehensive income (loss) |     |              |   |     |                            |        |     |                                    |       |     |                                       |    129 |     |                           |     |     |              |    129 |
+| Share-based compensation          |     |              |   |     |                            |     28 |     |                                    |    -2 |     |                                       |        |     |                           |     |     |              |     26 |
+| Common dividends ($0.62per share) |     |              |   |     |                            |        |     |                                    |  -439 |     |                                       |        |     |                           |     |     |              |   -439 |
+| Repurchase of common stock        |     |              |   |     |                            |   -171 |     |                                    |  -585 |     |                                       |        |     |                           |     |     |              |   -756 |

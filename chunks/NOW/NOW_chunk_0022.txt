@@ -1,0 +1,18 @@
+[Company: ServiceNow, Inc. | Ticker: NOW | Filing: 10-K]
+
+#### 16
+{18}------------------------------------------------
+
+# Part I
+
+### Our Technology and Operations
+We operate a multi-instance architecture that provides each customer with a dedicated application layer and database. This architecture is designed to support availability, scalability, performance, security and customer control. Our cloud infrastructure consists primarily of industry-standard servers, networks and storage components. We deliver our software-as-a-service offering through our own private cloud as well as public cloud service providers, who provide infrastructure-as-a-service, including servers, storage, databases and networking.
+
+Our data centers, along with our environments hosted by public cloud service providers, have been configured in pairs to provide replication, redundancy and high availability. We currently operate data centers in North America, South America, Europe, Asia and Australia, and we regularly evaluate our data center operations and capacity needs in existing and new geographies. We also offer customers the option to deploy our services on dedicated hardware within our data centers.
+
+In addition, our architecture supports deployment in customer-managed data centers or third-party data centers, which may be required to meet certain regulatory or security requirements. While these alternatives may have some limitations relative to our managed cloud and public cloud offerings, a minority of customers use them. We provide standard and enhanced support for these deployments consistent with the support provided to customers using our managed data centers.
+
+#### Intellectual Property
+We rely on a combination of U.S. and international copyright, trade secret, patent and trademark laws, as well as contractual agreements, confidentiality protections and internal procedures, to protect and expand our intellectual property (“IP”) rights. We enter into confidentiality and proprietary rights agreements with employees, partners, vendors, consultants and other third parties, and we limit access to our IP and other proprietary information. We also purchase or license IP and technology for incorporation into our products or services.
+
+We continue to expand our global patent portfolio and other IP rights relevant to our business. Our ability to protect our core technology and IP is an important factor to our success. As of December 31, 2025, we had over 2,000 issued U.S. and foreign patents, including patents acquired from third parties, and had over 580 pending patent applications. We do not consider our business to be materially dependent on any single patent or group of related patents. For additional information, see “Risk Factors—We may not be able to protect or enforce our IP rights.”

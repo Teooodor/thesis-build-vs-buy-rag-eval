@@ -1,0 +1,19 @@
+[Company: ALEXANDRIA REAL ESTATE EQUITIES, INC. | Ticker: ARE | Filing: 10-K]
+
+{126}------------------------------------------------
+
+143
+
+Foreign currency exchange rate risk We have exposure to foreign currency exchange rate risk related to our operations in Canada. The functional currency of our Canadian subsidiaries is the Canadian dollar. Gains or losses resulting from the translation of these subsidiaries’ balance sheets and statements of operations are classified in accumulated other comprehensive income (loss) as a separate component of total equity and are excluded from net income (loss). Gains or losses will be reflected in our consolidated statements of operations when there is a sale or partial sale of our investment in these operations or upon a complete or substantially complete liquidation of the investment. The following tables illustrate the effect that a 10% change in Canadian dollar exchange rates relative to the USD would have on our potential future earnings and on the fair value of our net investment in Canadian subsidiaries, based on our current operating assets outside the U.S. as of December 31, 2025 and 2024 (in thousands):
+
+|                                                                                                          | December 31, |     |           |
+|                                                                                                          |         2025 |     |      2024 |
+| Effect on potential future earnings due to foreign currency exchange rate:                               |              |     |           |
+| Rate increase of 10%                                                                                     |         $182 |     |       $17 |
+| Rate decrease of 10%                                                                                     |       $(182) |     |     $(17) |
+| Effect on the fair value of net investment in foreign subsidiaries due to foreign currencyexchange rate: |              |     |           |
+| Rate increase of 10%                                                                                     |      $35,306 |     |   $36,644 |
+| Rate decrease of 10%                                                                                     |    $(35,306) |     | $(36,644) |
+| Change in the fair value of cross-currency swap agreements designated as a netinvestment hedge:(1)       |              |     |           |
+| Rate increase of 10% (USD weakening)                                                                     |    $(24,600) |     |    N/A(1) |
+| Rate decrease of 10% (USD strengthening)                                                                 |      $24,600 |     |    N/A(1) |

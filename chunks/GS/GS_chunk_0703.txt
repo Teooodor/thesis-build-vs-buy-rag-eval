@@ -1,0 +1,20 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| Series |     | Earliest Redemption Date |   |         | Liquidation 
+ Preference  | Redemption Value 
+ ($ in millions)  |        |
+|:-------|:----|:-------------------------|:--|--------:|:------------|:-----------------|-------:|
+| A      |     | Currently Redeemable     | $ |  25,000 |             | $                |    750 |
+| C      |     | Currently Redeemable     | $ |  25,000 |             |                  |    200 |
+| D      |     | Currently Redeemable     | $ |  25,000 |             |                  |  1,350 |
+| E      |     | Currently Redeemable     | $ | 100,000 |             |                  |    767 |
+| F      |     | Currently Redeemable     | $ | 100,000 |             |                  |    161 |
+| O      |     | November 10, 2026        | $ |  25,000 |             |                  |    650 |
+| Q      |     | Currently Redeemable     | $ |  25,000 |             |                  |    500 |
+| R      |     | Currently Redeemable     | $ |  25,000 |             |                  |    600 |
+| S      |     | Currently Redeemable     | $ |  25,000 |             |                  |    350 |
+| T      |     | May 10, 2026             | $ |  25,000 |             |                  |    675 |
+| U      |     | August 10, 2026          | $ |  25,000 |             |                  |    750 |
+| V      |     | November 10, 2026        | $ |  25,000 |             |                  |    750 |
+| W      |     | February 10, 2029        | $ |  25,000 |             |                  |  1,500 |
+| X      |     | May 10, 2029             | $ |  25,000 |             |                  |  2,250 |

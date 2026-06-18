@@ -1,0 +1,29 @@
+[Company: SIMON PROPERTY GROUP INC. | Ticker: SPG | Filing: 10-K]
+
+26
+
+{26}------------------------------------------------
+
+Item 1C. Cybersecurity
+
+Cybersecurity Risk Management and Strategy
+
+We have developed and implemented a cybersecurity risk management program intended to protect the confidentiality, integrity, and availability of our critical systems and information. We execute a risk-based approach to identify and assess the cybersecurity threats that could affect our business and information systems. Our cybersecurity risk management program includes a cybersecurity incident response plan and dedicated cybersecurity incident response team (“CSIRT”). We do not have actual or contractual access to the systems or information maintained by our tenants, who maintain their own cybersecurity risk management programs to protect their operations from various risks from cybersecurity threats.
+
+We use the National Institute of Standards and Technology Cybersecurity Framework and CIS Critical Security Controls as a guide to help us identify, assess, and manage cybersecurity risks relevant to our business. This does not imply that we meet any particular technical standards, specifications, or requirements.
+
+Our cybersecurity risk management program is with our overall enterprise risk management program, and shares common methodologies, reporting channels and governance processes that apply across the enterprise risk management program to other legal, compliance, strategic, operational, public relations and financial risk areas.
+
+Our cybersecurity risk management program includes the following key elements:
+
+| ● | risk assessments designed to help identify material cybersecurity risks to our critical systems, information, services, and our broader enterprise information technology (IT) environment; |
+
+| ● | a team comprised of IT security, infrastructure, and compliance personnel principally responsible for directing (1) our cybersecurity risk assessment processes, (2) our security processes, and (3) our response to cybersecurity incidents, supported by legal, human resources, corporate security and other internal resources; |
+
+| ● | the use of external cybersecurity service providers, where appropriate, to assess, test or otherwise assist with aspects of our security processes, which enable us to leverage specialized knowledge and insights, with the goal of ensuring our cybersecurity strategies and processes remain at the forefront of industry best practices; |
+
+| ● | cybersecurity awareness training of employees with access to our IT systems; |
+
+| ● | a cybersecurity incident response plan and Security Operations Center (“SOC”) to respond to cybersecurity incidents; and |
+
+| ● | a third-party risk management process for service providers. |

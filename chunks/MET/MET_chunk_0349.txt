@@ -1,0 +1,20 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+Market Risk Benefits
+
+Market risk benefits (“MRBs”) are contracts or contract features that guarantee benefits, such as guaranteed minimum benefits, in addition to an account balance, which expose insurance companies to other than nominal capital market risk (e.g., equity price, interest rate, and/or foreign currency exchange risk) and protect the contractholder from the same risk. Certain contracts may have multiple contract features that guarantee benefits. In these cases, each feature is separately evaluated to determine whether it meets the definition of an MRB at contract inception. If a contract includes multiple benefits that meet the definition of an MRB, those benefits are aggregated and measured as a single compound MRB.
+
+All identified MRBs are required to be measured at estimated fair value, whether the contract or contract feature represents a direct, assumed or ceded capital market risk. All MRBs in an asset position are aggregated and presented as an asset, and all MRBs in a liability position are aggregated and presented as a liability. Changes in the estimated fair value of MRBs are recognized in net income, except for the portion of the fair value change attributable to the change in
+
+<div align='center'>143</div>
+
+{144}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)
+1. Business, Basis of Presentation and Summary of Significant Accounting Policies (continued)
+
+nonperformance risk of the Company which is recorded as a separate component of OCI. The Company generally uses an attributed fee approach to value MRBs, where the attributed fee is determined at contract inception by estimating the fair value of expected future benefits and the expected future fees. The attributed fee percentage is the portion of the expected future fees from contractholders deemed necessary at contract inception to fund all future expected benefits. This typically results in a zero fair value for the MRB at inception. The estimated fair value of the expected future benefits is estimated using a stochastically-generated set of risk-neutral scenarios. Once calculated, the attributed fee percentage is fixed and does not change over the life of the contract. All fees due from contractholders (or payable to reinsurers in the case of ceded MRBs) in excess of the attributed fees are reported in universal life and investment-type product policy fees. The valuation of these MRBs also includes an adjustment for the Company’s (or counterparty’s in the case of ceded MRBs) nonperformance risk and risk margins for non-capital market inputs.
+
+Other Policy-Related Balances

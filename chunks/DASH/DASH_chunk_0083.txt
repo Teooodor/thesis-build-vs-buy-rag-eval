@@ -1,0 +1,11 @@
+[Company: DoorDash, Inc. | Ticker: DASH | Filing: 10-K]
+
+We primarily rely on a third-party payment processor, Stripe, to process payments made to merchants and Dashers and third-party payment processors to process payments made by consumers, primarily Stripe and PayPal. Under our commercial agreements with Stripe and PayPal, each of these parties may terminate our relationship with advanced notice. If both Stripe and PayPal terminate their relationship with us or refuse to renew their agreements with us on commercially reasonable terms, we would be required to find alternate payment processors and may not be able to secure similar terms or a suitable replacement in an acceptable time frame. Further, the software and services provided by a replacement for Stripe or PayPal may not meet our expectations, may contain errors or vulnerabilities, and could be compromised or experience outages. Any of these risks could cause us to lose our ability to accept online payments or other payment transactions, verify payment information, or make timely payments to merchants and Dashers, any of which could disrupt our business for an extended period of time, make our platform less convenient and attractive to users, result in losses and legal liability to us, and adversely affect our ability to attract and retain qualified merchants, consumers, and Dashers.
+
+We also provide Dashers in the U.S. with access to certain banking services that facilitate, among other things, immediate access to their earnings. Through this offering, we act as a service provider to a bank and are contractually bound to
+
+<div align='center'>36</div>
+
+{36}------------------------------------------------
+
+adhere to certain banking or financial regulations that could subject us to regulatory review, proceedings, or audits pursuant to federal or state laws, as well as the risk of contractual breach and indemnification.

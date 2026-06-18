@@ -1,0 +1,21 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+The Company calculates the fair value of these MRBs, which is estimated as the present value of projected future benefits minus the present value of projected attributed fees, using actuarial and capital market assumptions including expectations concerning policyholder behavior. The calculation is based on in-force business, projecting future cash flows from the MRB over multiple risk neutral stochastic scenarios using observable risk-free rates.
+
+Capital market assumptions, such as risk-free rates and implied volatilities, are based on market prices for publicly traded instruments to the extent that prices for such instruments are observable. Implied volatilities beyond the observable period are extrapolated based on observable implied volatilities and historical volatilities. Actuarial assumptions, including mortality, lapse, withdrawal and utilization, are unobservable and are reviewed at least annually based on actuarial studies of historical experience. See Note 13 for additional information on significant unobservable inputs.
+
+The valuation of these MRBs includes a nonperformance risk adjustment and adjustments for a risk margin related to non-capital market inputs. The nonperformance adjustment is determined by taking into consideration publicly available information relating to spreads in the secondary market for MetLife, Inc.’s debt, including related credit default swaps. These observable spreads are then adjusted, as necessary, to reflect the priority of these liabilities and the claims paying ability of the issuing insurance subsidiaries as compared to MetLife, Inc.
+
+Risk margins are established to capture the non-capital market risks of the instrument which represent the additional compensation a market participant would require to assume the risks related to the uncertainties of such actuarial assumptions at annuitization, premium persistency, partial withdrawal and surrenders. The establishment of risk margins requires the use of significant management judgment, including assumptions of the amount and cost of capital needed to cover the guarantees.
+
+These guarantees may be more costly than expected in volatile or declining equity markets. Market conditions, including changes in interest rates, equity indices, market volatility and foreign currency exchange rates; and variations in actuarial assumptions regarding policyholder behavior, mortality and risk margins related to non-capital market inputs, impact the estimated fair value of the guarantees and affect net income, and changes in nonperformance risk of the Company affect OCI.
+
+Other
+
+In addition to the disaggregated MRB product rollforward above, the Company offers other products with guaranteed minimum benefit features across various segments. These MRBs are measured at estimated fair value, with changes in
+
+<div align='center'>203</div>
+
+{204}------------------------------------------------
+
+#### MetLife, Inc.

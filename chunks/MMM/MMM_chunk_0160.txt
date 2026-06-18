@@ -1,0 +1,31 @@
+[Company: 3M CO | Ticker: MMM | Filing: 10-K]
+
+<div align='center'>55</div>
+
+{55}------------------------------------------------
+
+Note 9. Income Taxes
+
+Income (loss) from continuing operations before income taxes consisted of the following:
+
+|               | (Millions) |   |  2025 |     |   |  2024 |     |   |    2023 |
+|:--------------|:-----------|:--|------:|:----|:--|------:|:----|:--|--------:|
+| United States |            | $ | 1,870 |     | $ | 2,300 |     | $ | -13,272 |
+| International |            |   | 2,343 |     |   | 2,519 |     |   |   2,001 |
+| Total         |            | $ | 4,213 |     | $ | 4,819 |     | $ | -11,271 |
+
+Provision (benefit) for income taxes consisted of the following:
+
+| (Millions)    
+ Current       |     | 2025 |       |     | 2024 |     |     | 2023 |        |
+|:--------------|:----|:-----|------:|:----|:-----|----:|:----|:-----|-------:|
+| Federal       |     | $    |   -11 |     | $    | -75 |     | $    |    302 |
+| State         |     |      |    -1 |     |      |  -6 |     |      |     38 |
+| International |     |      |   597 |     |      | 583 |     |      |    494 |
+| Deferred      |     |      |       |     |      |     |     |      |        |
+| Federal       |     |      |   307 |     |      | 328 |     |      | -3,084 |
+| State         |     |      |    21 |     |      |   1 |     |      |   -495 |
+| International |     |      |    90 |     |      | -27 |     |      |   -122 |
+| Total         |     | $    | 1,003 |     | $    | 804 |     | $    | -2,867 |
+
+Cash income tax payments, net of refunds, consisted of the following:

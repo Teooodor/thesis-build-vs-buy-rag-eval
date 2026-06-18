@@ -1,0 +1,20 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+The following table presents the effect of cash flow hedge activity on the Statement of Income for the year ended December 31, 2023:
+
+|                                                                                                                            |     | Location and Amount of Gain (Loss) Recognized in Income on Hedging Relationships 
+ Interest Expense                                                                 |     |
+|:---------------------------------------------------------------------------------------------------------------------------|:----|:---------------------------------------------------------------------------------|----:|
+| Total income and expense line items presented in the income statement in which the effect of cash flow hedges are recorded |     | $                                                                                | 666 |
+| The effects of cash flow hedges:                                                                                           |     |                                                                                  |     |
+| Gain (Loss) on cash flow hedging relationships:                                                                            |     |                                                                                  |     |
+| Interest rate derivatives:                                                                                                 |     |                                                                                  |     |
+| Amount of gain (loss) reclassified from AOCI to income                                                                     |     |                                                                                  |  -3 |
+
+<div align='center'>173</div>
+
+{187}------------------------------------------------
+
+(LG&E)
+
+The following table presents the fair value and the location on the Balance Sheets of derivatives not designated as hedging instruments:

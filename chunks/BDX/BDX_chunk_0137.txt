@@ -1,0 +1,17 @@
+[Company: BECTON DICKINSON & CO | Ticker: BDX | Filing: 10-K]
+
+| Millions of dollars                                                                                                  
+ Operating Activities                                                                                                 |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:---------------------------------------------------------------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Net income                                                                                                           |     | $    |  1,678 |     | $    |  1,705 |     | $    |  1,484 |
+| Less: Loss from discontinued operations, net of tax                                                                  |     |      |      — |     |      |      — |     |      |    -46 |
+| Income from continuing operations, net of tax                                                                        |     |      |  1,678 |     |      |  1,705 |     |      |  1,530 |
+| Adjustments to net income from continuing operations to derive net cash provided by continuing operating activities: |     |      |        |     |      |        |     |      |        |
+| Depreciation and amortization                                                                                        |     |      |  2,462 |     |      |  2,286 |     |      |  2,288 |
+| Share-based compensation                                                                                             |     |      |    258 |     |      |    247 |     |      |    259 |
+| Deferred income taxes                                                                                                |     |      |   -474 |     |      |   -211 |     |      |   -622 |
+| Change in operating assets and liabilities:                                                                          |     |      |        |     |      |        |     |      |        |
+| Trade receivables, net                                                                                               |     |      |     71 |     |      |   -453 |     |      |   -290 |
+| Inventories                                                                                                          |     |      |   -410 |     |      |     98 |     |      |    -15 |
+| Prepaid expenses and other                                                                                           |     |      |   -276 |     |      |     23 |     |      |    192 |
+| Accounts payable, income taxes and other liabilities                                                                 |     |      |   -185 |     |      |    625 |     |      |   -517 |

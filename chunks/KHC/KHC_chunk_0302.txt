@@ -1,0 +1,18 @@
+[Company: Kraft Heinz Co | Ticker: KHC | Filing: 10-K]
+
+The components of our lease costs were (in millions):
+
+|                                     |     |   | December 27, 2025 |     |   | December 28, 2024 |     |   | December 30, 2023 |
+|:------------------------------------|:----|:--|------------------:|:----|:--|------------------:|:----|:--|------------------:|
+| Operating lease costs               |     | $ |               144 |     | $ |               141 |     | $ |               152 |
+| Finance lease costs:                |     |   |                   |     |   |                   |     |   |                   |
+| Amortization of right-of-use assets |     |   |                27 |     |   |                27 |     |   |                28 |
+| Interest on lease liabilities       |     |   |                 7 |     |   |                 7 |     |   |                 5 |
+| Short-term lease costs              |     |   |                 6 |     |   |                 9 |     |   |                12 |
+| Variable lease costs                |     |   |               388 |     |   |               334 |     |   |               659 |
+| Sublease income                     |     |   |                -8 |     |   |                -9 |     |   |               -10 |
+| Total lease costs                   |     | $ |               564 |     | $ |               509 |     | $ |               846 |
+
+Our variable lease costs primarily consist of inventory related costs, such as materials, labor, and overhead components in our manufacturing and distribution arrangements that also contain a fixed component related to an embedded lease. These variable lease costs are determined based on usage or output or may vary for other reasons such as changes in material prices, taxes, or insurance. Certain of our variable lease costs are based on fluctuating indices or rates. These leases are included in our ROU assets and lease liabilities based on the index or rate at the lease commencement date. The future variability in these indices and rates is unknown; therefore, it is excluded from our future minimum lease payments and is not a component of our ROU assets or lease liabilities.
+
+We had no losses/(gains) on sale and leaseback transactions in 2025, 2024, and 2023.

@@ -1,0 +1,26 @@
+[Company: ARCH CAPITAL GROUP LTD. | Ticker: ACGL | Filing: 10-K]
+
+Potential Variability in Loss Reserves The following tables summarize the effect of reasonably likely scenarios on the key actuarial assumptions used to estimate our Loss Reserves, net of unpaid losses and loss adjustment expenses recoverable, at December 31, 2025 by underwriting segment and reserving lines. See note 6, “Short Duration Contracts,” to our consolidated financial statements in Item 8 for a description of the lines of business included in each reserving line. The scenarios shown in the tables summarize the effect of (i) changes to the expected loss ratio selections used at December 31, 2025, which represent loss ratio point increases or decreases to the expected loss ratios used, and (ii) changes to the loss development patterns used in our reserving process at December 31, 2025, which represent claims reporting that is either slower or faster than the reporting patterns used. We believe that the illustrated sensitivities are indicative of the potential variability inherent in the estimation process of those parameters. The results show the impact of varying each key actuarial assumption using the chosen sensitivity on our Loss Reserves, on a net basis and across all accident years.
+
+| ARCH CAPITAL |     | 82 |     | 2025 FORM 10-K |
+
+{84}------------------------------------------------
+
+| INSURANCE SEGMENT                     
+ Reserving lines selected assumptions: 
+ Multi-line and other specialty        
+ Third party occurrence business       
+ Third party claims-made business      
+ Property, energy, marine and aviation 
+ Increase (decrease) in Loss Reserves: |     | Higher Expected Loss Ratios 
+ 10 points                   |     | 10 
+ 10 
+ 5  |     | Slower Loss Development Patterns 
+ 6 months                         |     | 6 
+ 6 
+ 3 |
+|:--------------------------------------|:----|:----------------------------|----:|:---|:----|:---------------------------------|----:|:--|
+| Multi-line and other specialty        |     | $                           | 600 |    |     | $                                | 370 |   |
+| Third party occurrence business       |     |                             | 453 |    |     |                                  | 248 |   |
+| Third party claims-made business      |     |                             | 244 |    |     |                                  | 275 |   |
+| Property, energy, marine and aviation |     |                             |  61 |    |     |                                  | 129 |   |

@@ -1,0 +1,14 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+#### b) Reinsurance covering the GLB risk only
+| (in millions of U.S. dollars) |     | Equity Shock | +20 | % |     |   |     | Flat |     |   |   -20 | % |     |   |   -40 | % |     |   |   -60 | % |     |   |   -80 | % |
+|:------------------------------|:----|:-------------|----:|:--|:----|:--|----:|:-----|:----|:--|------:|:--|:----|:--|------:|:--|:----|:--|------:|:--|:----|:--|------:|:--|
+| GLB net amount at risk        |     | $            | 648 |   |     | $ | 835 |      |     | $ | 1,123 |   |     | $ | 1,557 |   |     | $ | 1,794 |   |     | $ | 2,023 |   |
+
+The treaty limits cause the net amount at risk to increase at a declining rate as equity markets fall.
+
+88
+
+{90}------------------------------------------------
+
+c) Reinsurance covering both the GMDB and GLB risks on the same underlying policyholders

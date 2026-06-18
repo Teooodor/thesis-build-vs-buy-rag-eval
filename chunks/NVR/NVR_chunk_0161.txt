@@ -1,0 +1,23 @@
+[Company: NVR INC | Ticker: NVR | Filing: 10-K]
+
+To estimate the grant-date fair value of our Options, we use the Black-Scholes option-pricing model (the “Pricing Model”). The Pricing Model estimates the per share fair value of an option on its date of grant based on the following factors: the option’s exercise price; the price of the underlying stock on the date of grant; the estimated dividend yield; a risk-free interest rate; the estimated option term; and the expected volatility. For the risk-free interest rate, we use U.S. Treasury STRIPS which mature at approximately the same time as the option’s expected holding term. For expected volatility, we have concluded that our historical volatility over the option’s expected holding term provides the most reasonable basis for this estimate.
+
+The fair value of the Options granted during 2025, 2024 and 2023 was estimated on the grant date using the Pricing Model, based on the following assumptions:
+
+| Estimated option life (years)                                       
+ Risk free interest rate (range)                                     
+ Expected volatility (range)                                         
+ Expected dividend rate                                              |     | 2025          
+ 5.74          
+ 3.74%-4.72%   
+ 24.06%-29.61% |        — | % |     | 2024          
+ 6.03          
+ 3.94%-4.79%   
+ 24.16%-31.56% |        — | % |     | 2023          
+ 6.05          
+ 3.53%-4.69%   
+ 26.75%-30.01% |        — | % |
+|:--------------------------------------------------------------------|:----|:--------------|---------:|:--|:----|:--------------|---------:|:--|:----|:--------------|---------:|:--|
+| Weighted average grant-date fair value per share of options granted |     | $             | 2,567.56 |   |     | $             | 2,631.86 |   |     | $             | 1,936.08 |   |
+
+The weighted average grant date fair value per share of $ 7,626.05for the RSUs was determined based on the closing price of our common stock on the day immediately preceding the date of grant.

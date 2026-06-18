@@ -1,0 +1,21 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+<div align='center'>8</div>
+
+{9}------------------------------------------------
+
+• High Accuracy Machine-Learning Capabilities and Predictive Capabilities Powered by the Network Effect . Our multi-tenant cloud platform analyzes massive data sets ingested across our customers and their IT environments. It uses machine learning to predict and identify sources of performance or availability issues that customers share due to dependencies on common service providers or third-party services.
+
+• 1,000+ Fully Supported Integrations . We offer more than 1,000 out-of-the-box integrations including public cloud, private cloud, on-premise hardware, databases and third-party software.
+
+• Automated Alerts . We offer sophisticated real time alerting capabilities in the platform that detects issues, alerts users, and integrates with their service management systems.
+
+Our platform consists of products that can be used individually or as a unified solution, and includes a Marketplace where customers can access products built by our partners on top of the Datadog platform. Our products include:
+
+• Infrastructure Monitoring . Our Infrastructure Monitoring platform provides real-time monitoring of IT infrastructure across public cloud, private cloud and hybrid environments, as well as in containers and serverless architectures, ensuring performance, and availability of applications. All infrastructure data is located in one repository with automatic correlation, regardless of environment size or rate of change, to provide a fulsome view of everything that is occurring across the IT ecosystem.
+
+• Application Performance Monitoring (APM). APM provides full visibility into the health and functioning of applications regardless of the deployment environment. Code-level distributed tracing across microservices, hosts, containers and serverless computing functions allows our customers to gain deep insights into application and code performance.
+
+• Log Management. Log Management for applications, systems and cloud platforms ingests data, creates indexes and enables querying of logs with visualizations and alerting to provide immediate insight into any performance issues. Logging Without Limits ® decouples the cost of log ingestion from processing, allowing customers to cost effectively collect a massive volume of logs and selectively process those they need to monitor. Flex Logs decouples storage from query, so customers can adjust their retention and querying capacity independently and serve more use cases within the Datadog platform.
+
+• Observability Pipelines. Observability Pipelines enables IT and security teams to cost-effectively collect, transform, and route logs, metrics, and traces from any source to any destination at scale.

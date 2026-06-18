@@ -1,0 +1,12 @@
+[Company: Motorola Solutions, Inc. | Ticker: MSI | Filing: 10-K]
+
+The fair values of the Company’s financial assets and liabilities by level in the fair value hierarchy as of December 31, 2025 and December 31, 2024 were as follows:
+
+| December 31, 2025                          |     | Level 1 |    |     | Level 2 |    |     | Level 3 |    |     | Total |    |
+|:-------------------------------------------|:----|:--------|---:|:----|:--------|---:|:----|:--------|---:|:----|:------|---:|
+| Assets:                                    |     |         |    |     |         |    |     |         |    |     |       |    |
+| Foreign exchange derivative contracts      |     | $       |  — |     | $       | 10 |     | $       |  — |     | $     | 10 |
+| Common stock and equivalents               |     |         | 42 |     |         |  — |     |         |  — |     |       | 42 |
+| Liabilities:                               |     |         |    |     |         |    |     |         |    |     |       |    |
+| Foreign exchange derivative contracts      |     | $       |  — |     | $       | 19 |     | $       |  — |     | $     | 19 |
+| Contingent earnout consideration (Note 15) |     |         |  — |     |         |  — |     |         | 37 |     |       | 37 |

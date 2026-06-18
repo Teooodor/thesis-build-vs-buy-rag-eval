@@ -1,0 +1,15 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+Trading Book Risk Monitoring, Reporting and Analysis
+
+Northern Trust monitors several variations of the VaR measures to meet specific regulatory and internal management needs. Variations include different methodologies (historical simulation, Monte Carlo simulation and Taylor approximation), horizons of one day and ten days, confidence levels of 95% and 99%, subcomponent VaRs using only FX drivers, only IR drivers, and only volatility drivers, and look-back periods of one year, two years, and four years. Those alternative measures provide management an array of corroborating metrics and alternative perspectives on Northern Trust’s market risks.
+
+Automated daily reports are produced and distributed to business managers and risk managers. The Risk Management function also reviews and reports several variations of the VaR measures in historical time series format to provide management with a historical perspective on risk.
+
+| 842025 ANNUAL REPORT | NORTHERN TRUST CORPORATION |
+
+{89}------------------------------------------------
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+The following table presents the levels of total regulatory VaR and its subcomponents, covering GFX, foreign currency balances, and interest rate derivatives combined, in the years indicated below, based on the historical simulation methodology, a 99% confidence level, a one-day horizon and equally-weighted volatility. The total VaR is typically less than the sum of its three subcomponents due to diversification benefits derived from interactions among the three drivers.

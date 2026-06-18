@@ -1,0 +1,23 @@
+[Company: ORACLE CORP | Ticker: ORCL | Filing: 10-K]
+
+<div align='center'>7</div>
+
+{9}------------------------------------------------
+
+purchasing of consumer products, the stocking of retailer store shelves, credit fraud detection and financial modeling to stay within a business’ forecasts.
+
+Oracle customers and partners also utilize OCI offerings for highly scalable, available and secure compute, storage and networking services. OCI compute services range from virtual machines to graphics processing unit-based offerings to bare metal servers and include options for high I/O workloads and high-performance computing to run traditional compute-intensive workloads and AI models. OCI storage offerings include block, file, object and archive storage services. In addition, our OCI offerings include networking, connectivity and edge services that help connect customers’ data centers and third-party clouds with our OCI services for the creation of distributed and multicloud architectures.
+
+In addition to the full suite of OCI offerings delivered by Oracle public cloud regions across the globe and by our multicloud partnerships, we provide our customers with flexibility by offering certain OCI services within a customer’s own data center, such as:
+
+Oracle Exadata Cloud@Customer, which is designed to enable customers to run Oracle Autonomous Database and Oracle Exadata Database Service securely in their own data centers behind their firewalls while having the services managed by Oracle;
+
+OCI Dedicated Region, which is designed to enable customers to bring a self-contained OCI instance into their data centers while accessing a substantial portfolio of OCI and OCA offerings;
+
+OCI Sovereign Cloud, which is designed to enable customers to utilize OCI services while addressing restrictions imposed upon customers that operate in certain regulated industries, entities or jurisdictions. This capability now also allows us to offer sovereign AI to customers who want the latest in AI innovations while operating within their regulatory environments;
+
+Oracle Alloy, which is engineered to enable partners to control the commercial and customer experience to address their specific market needs for cloud services; and
+
+Oracle Compute Cloud@Customer and Oracle Roving Edge Infrastructure, which are designed to enable customers to access cloud computing and storage services at the edge of networks and in generally disconnected locations in order to accelerate deployment of cloud workloads outside of the data center.
+
+Oracle Autonomous Database

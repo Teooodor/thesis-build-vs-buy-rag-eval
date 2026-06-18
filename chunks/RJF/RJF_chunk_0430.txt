@@ -1,0 +1,24 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+| $ in millions                                                                
+ Deferred tax assets:                                                         |     | September 30, 
+ 2025          |      |     | 2024 |      |
+|:-----------------------------------------------------------------------------|:----|:--------------|-----:|:----|:-----|-----:|
+| Deferred compensation                                                        |     | $             |  455 |     | $    |  433 |
+| Allowances for credit losses                                                 |     |               |  143 |     |      |  140 |
+| Lease liabilities                                                            |     |               |  135 |     |      |  123 |
+| Unrealized loss associated with available-for-sale securities                |     |               |  131 |     |      |  161 |
+| Accrued expenses                                                             |     |               |   43 |     |      |   46 |
+| Net operating losses and credit carryforwards                                |     |               |   30 |     |      |   26 |
+| Unrealized loss associated with loan portfolios                              |     |               |   23 |     |      |   32 |
+| Property and equipment                                                       |     |               |    3 |     |      |    — |
+| Other                                                                        |     |               |   19 |     |      |   19 |
+| Total deferred tax assets                                                    |     |               |  982 |     |      |  980 |
+| Less: valuation allowance                                                    |     |               |   -9 |     |      |   -9 |
+| Total deferred tax assets, net of valuation allowance                        |     |               |  973 |     |      |  971 |
+| Deferred tax liabilities:                                                    |     |               |      |     |      |      |
+| ROU lease assets                                                             |     |               | -148 |     |      | -134 |
+| Goodwill and identifiable intangible assets                                  |     |               | -144 |     |      | -138 |
+| Property and equipment                                                       |     |               |    — |     |      |  -44 |
+| Other                                                                        |     |               |  -10 |     |      |   -8 |
+| Total deferred tax liabilities                                               |     |               | -302 |     |      | -324 |

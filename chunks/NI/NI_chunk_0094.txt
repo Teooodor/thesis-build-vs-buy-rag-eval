@@ -1,0 +1,15 @@
+[Company: NISOURCE INC. | Ticker: NI | Filing: 10-K]
+
+Third-party risk management. We perform cyber assessments periodically on all third-party vendors and service providers with whom we share data, rely on for critical business functions, or provide access to our network or systems. Our Supply Chain function works with the Legal and Cyber functions to periodically update cybersecurity contractual provisions in its vendor agreements, with deviations from such provisions requiring approval from the Legal and Cyber functions. Our Supplier Code of Business Conduct requires, among other things, that suppliers ensure safe and secure use of information assets, comply with applicable law relating to personal information, and adhering to standards relative to the use and protection of our information, including that of our employees, customers, vendors and other stakeholders. In addition, all vendors and contractors that have access and/or connectivity to our environment must complete cybersecurity training annually.
+
+Security controls. We have implemented a variety of security controls to mitigate cybersecurity risks. These controls include technical controls, such as firewalls and intrusion detection systems, as well as administrative controls, such as employee training and security awareness programs. To ensure cybersecurity controls, our operational technology within the electric business adheres to the NERC CIP. Within the natural gas business, cybersecurity controls are managed and monitored based on the TSA Security Directives.
+
+Incident response. We have a comprehensive incident response plan in place to respond to cybersecurity incidents. The plan includes steps for detection, analysis, containment, eradication, and recovery from incidents, as well as steps for notifying affected individuals and regulators.
+
+The Audit Committee of our Board has responsibility for oversight of the cybersecurity program and risks from cybersecurity threats. The Audit Committee regularly reviews our cybersecurity posture. The CISObriefs the Audit Committee on cybersecurity risks and risk mitigation initiatives and actions. In addition, the Boardremains informed of key and emerging cybersecurity risks and receives updates by the Audit Committee after each of its regularly scheduled meetings.
+
+At the management level, the CISO leads the cybersecurity program and is responsible for assessing and managing cybersecurity risks. Our CISO has expertise and experience in cybersecurity derived from over 15 years of cyber related work experience and possesses several certifications including CISSP, CRISC, and CISA. The CISO is supported by the NiSource Enterprise Security team which performs the cybersecurity function and engages directly on the prevention, detection, mitigation, and remediation of cybersecurity incidents.
+
+<div align='center'>39</div>
+
+{39}------------------------------------------------

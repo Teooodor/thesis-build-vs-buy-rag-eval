@@ -1,0 +1,14 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+Net other postretirement credit for DTE Energy includes the following components:
+
+|                                 |     | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------------------------|:----|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+|                                 |     | -In millions            |      |     |   |      |     |   |      |
+| Service cost                    |     | $                       |   15 |     | $ |   18 |     | $ |   17 |
+| Interest cost                   |     |                         |   61 |     |   |   62 |     |   |   65 |
+| Expected return on plan assets  |     |                         | -117 |     |   | -120 |     |   | -111 |
+| Amortization of:                |     |                         |      |     |   |      |     |   |      |
+| Net actuarial loss              |     |                         |    2 |     |   |    6 |     |   |   10 |
+| Prior service credit            |     |                         |    — |     |   |  -10 |     |   |  -19 |
+| Net other postretirement credit |     | $                       |  -39 |     | $ |  -44 |     | $ |  -38 |

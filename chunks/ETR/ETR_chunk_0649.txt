@@ -1,0 +1,21 @@
+[Company: ENTERGY CORP /DE/ | Ticker: ETR | Filing: 10-K]
+
+The fair values of Entergy’s derivative instruments not designated as hedging instruments on the consolidated balance sheets as of December 31, 2025 and 2024 are shown in the table below. Certain investments, including those not designated as hedging instruments, are subject to master netting agreements and are presented in the balance sheet on a net basis in accordance with accounting guidance for derivatives and hedging.
+
+| Instrument                    |     | Balance Sheet Location        |     | Gross Fair Value (a) |     | Offsetting Position (b) |     | Net Fair Value (c) (d) |
+|                               |     |                               |     |         -In Millions |     |                         |     |                        |
+| 2025                          |     |                               |     |                      |     |                         |     |                        |
+| Assets:                       |     |                               |     |                      |     |                         |     |                        |
+| Financial transmission rights |     | Prepayments and other         |     |                  $27 |     |                      $— |     |                    $27 |
+| Interest rate swaps           |     | Prepayments and other         |     |                   $1 |     |                      $— |     |                     $1 |
+| Liabilities:                  |     |                               |     |                      |     |                         |     |                        |
+| Natural gas swaps             |     | Other current liabilities     |     |                   $5 |     |                      $— |     |                     $5 |
+| Interest rate swaps           |     | Other non-current liabilities |     |                   $3 |     |                      $— |     |                     $3 |
+| 2024                          |     |                               |     |                      |     |                         |     |                        |
+| Assets:                       |     |                               |     |                      |     |                         |     |                        |
+| Natural gas swaps             |     | Prepayments and other         |     |                   $2 |     |                      $— |     |                     $2 |
+| Financial transmission rights |     | Prepayments and other         |     |                  $21 |     |                     -$1 |     |                    $20 |
+| Liabilities:                  |     |                               |     |                      |     |                         |     |                        |
+| Financial transmission rights |     | Other current liabilities     |     |                  -$— |     |                      $1 |     |                     $1 |
+
+(a) Represents the gross amounts of recognized assets/liabilities

@@ -1,0 +1,16 @@
+[Company: CIENA CORP | Ticker: CIEN | Filing: 10-K]
+
+For the periods indicated, the components of lease expense included in the Consolidated Statements of Operations were as follows (in thousands):
+
+|                                       |     |                   | Classification | Year Ended | November 1, 2025 |     | Year Ended | November 2, 2024 |     | Year Ended | October 28, 2023 |
+|:--------------------------------------|:----|:------------------|:---------------|:-----------|-----------------:|:----|:-----------|-----------------:|:----|:-----------|-----------------:|
+| Operating lease costs                 |     | Operating expense |                | $          |           13,607 |     | $          |           13,595 |     | $          |           16,080 |
+| Finance lease cost:                   |     |                   |                |            |                  |     |            |                  |     |            |                  |
+| Amortization of finance ROU asset     |     | Operating expense |                |            |            4,283 |     |            |            4,406 |     |            |            4,448 |
+| Interest on finance lease liabilities |     | Interest expense  |                |            |            3,356 |     |            |            3,769 |     |            |            4,069 |
+| Total finance lease cost              |     |                   |                |            |            7,639 |     |            |            8,175 |     |            |            8,517 |
+| Non-capitalized lease cost            |     | Operating expense |                |            |              736 |     |            |              954 |     |            |              910 |
+| Variable lease cost(1)                |     | Operating expense |                |            |            2,688 |     |            |            2,562 |     |            |            3,421 |
+| Net lease cost(2)                     |     |                   |                | $          |           24,670 |     | $          |           25,286 |     | $          |           28,928 |
+
+(1) Variable lease costs include expenses relating to insurance, taxes, maintenance and other costs required by the applicable operating lease. Variable lease costs are determined by whether they are to be included in base rent and if amounts are based on a consumer price index.

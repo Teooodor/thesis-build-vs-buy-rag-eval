@@ -1,0 +1,14 @@
+[Company: IQVIA HOLDINGS INC. | Ticker: IQV | Filing: 10-K]
+
+{87}------------------------------------------------
+
+The fair values of the Company’s derivative instruments, on a gross basis, and the line items on the accompanying consolidated balance sheets to which they were recorded are summarized in the following table:
+
+|                                                |     |                                            |     | December 31, 2025 |   |     |             |     |     |          |       |     | December 31, 2024 |    |     |             |   |     |          |       |
+|:-----------------------------------------------|:----|:-------------------------------------------|:----|:------------------|:--|:----|:------------|----:|:----|:---------|------:|:----|:------------------|---:|:----|:------------|--:|:----|:---------|------:|
+| (in millions)                                  |     | Balance Sheet Classification               |     | Assets            |   |     | Liabilities |     |     | Notional |       |     | Assets            |    |     | Liabilities |   |     | Notional |       |
+| Derivatives designated as hedging instruments: |     |                                            |     |                   |   |     |             |     |     |          |       |     |                   |    |     |             |   |     |          |       |
+| Interest rate swaps                            |     | Other current liabilities                  |     | $                 | — |     | $           |  45 |     | $        | 1,470 |     | $                 |  — |     | $           | 5 |     | $        | 2,485 |
+| Cross-currency swaps                           |     | Other assets and other current liabilities |     |                   | — |     |             | 322 |     |          | 2,720 |     |                   | 39 |     |             | — |     |          | 2,735 |
+| Foreign exchange forward contracts             |     | Other current liabilities                  |     |                   | — |     |             |   — |     |          |   127 |     |                   |  — |     |             | 2 |     |          |   108 |
+| Total derivatives                              |     |                                            |     | $                 | — |     | $           | 367 |     |          |       |     | $                 | 39 |     | $           | 7 |     |          |       |

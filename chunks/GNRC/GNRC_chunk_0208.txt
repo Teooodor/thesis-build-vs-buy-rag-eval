@@ -1,0 +1,11 @@
+[Company: GENERAC HOLDINGS INC. | Ticker: GNRC | Filing: 10-K]
+
+|                                                  |     | Year Ended December 31, |    2025 |   |     |   |    2024 |   |     |   |    2023 |   |
+|:-------------------------------------------------|:----|:------------------------|--------:|:--|:----|:--|--------:|:--|:----|:--|--------:|:--|
+| Balance at beginning of period                   |     | $                       | 110,987 |   |     | $ | 116,408 |   |     | $ | 138,011 |   |
+| Payments                                         |     |                         | (86,448 | ) |     |   | (88,990 | ) |     |   | (92,200 | ) |
+| Provision for warranty issued                    |     |                         | 100,589 |   |     |   |  77,802 |   |     |   |  67,104 |   |
+| Changes in estimates for pre-existing warranties |     |                         |   6,794 |   |     |   |   5,767 |   |     |   |   3,493 |   |
+| Balance at end of period                         |     | $                       | 131,922 |   |     | $ | 110,987 |   |     | $ | 116,408 |   |
+
+The Company also sells extended warranty coverage for certain products, which it accounts for as a service warranty. The sales of extended warranties are recorded as deferred revenue, and typically have a duration of five to ten years. The deferred revenue related to extended warranty coverage is amortized over the duration of the extended warranty contract period, following the standard warranty period, using the straight-line method. The Company believes the straight-line method is appropriate because the performance obligation is satisfied based on the passage of time. The amortization of deferred revenue is recorded to net sales in the consolidated statements of comprehensive income. The following is a tabular reconciliation of the deferred revenue related to extended warranty coverage:

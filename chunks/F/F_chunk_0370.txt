@@ -1,0 +1,32 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Allowance for credit losses |     | 2025     
+ Consumer |      |     | Non-Consumer |     |     | Total |      |
+|:----------------------------|:----|:---------|-----:|:----|:-------------|----:|:----|:------|-----:|
+| Beginning balance           |     | $        |  860 |     | $            |   4 |     | $     |  864 |
+| Charge-offs                 |     |          | -666 |     |              | -11 |     |       | -677 |
+| Recoveries                  |     |          |  177 |     |              |   3 |     |       |  180 |
+| Provision for credit losses |     |          |  516 |     |              |  12 |     |       |  528 |
+| Other (a)                   |     |          |   15 |     |              |   1 |     |       |   16 |
+| Ending balance              |     | $        |  902 |     | $            |   9 |     | $     |  911 |
+
+__________
+
+(a) Primarily represents amounts related to foreign currency translation adjustments.
+
+<div align='center'>141</div>
+
+{144}------------------------------------------------
+
+### FORD MOTOR COMPANY AND SUBSIDIARIES
+
+### NOTES TO THE FINANCIAL STATEMENTS
+
+#### NOTE 11. INVENTORIES
+All inventories are stated at the lower of cost or net realizable value. Cost of our inventories is determined by costing methods that approximate a first-in, first-out basis. Inventories at December 31 were as follows (in millions):
+
+|                                              |     |   |   2024 |     |   |   2025 |
+|:---------------------------------------------|:----|:--|-------:|:----|:--|-------:|
+| Raw materials, work-in-process, and supplies |     | $ |  5,394 |     | $ |  6,020 |
+| Finished products                            |     |   |  9,557 |     |   |  9,265 |
+| Total inventories                            |     | $ | 14,951 |     | $ | 15,285 |

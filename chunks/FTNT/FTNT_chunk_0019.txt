@@ -1,0 +1,27 @@
+[Company: Fortinet, Inc. | Ticker: FTNT | Filing: 10-K]
+
+We conduct a thorough security assessment of our key TSP partners to ensure they satisfactorily comply with applicable controls established by NIST SP 800-161, and work side by side with them to remediate gaps and monitor their security posture.
+
+#### Research and Development
+We focus our research and development efforts on developing new hardware and software products and services, and adding new features to existing products, services and operating systems. Our development strategy is to identify features, products and systems for both software and hardware that are, or are expected to be, important to our end-customers. Our success in designing, developing, manufacturing and selling new or enhanced products will depend on a variety of factors, including identification of market demand for new products or new features, components selection, timely implementation of product design and development, product performance, quality, ease of use, costs of development, bill of materials, delivery models, effective manufacturing and assembly processes and sales and marketing.
+
+#### Fortinet Secure Product Development Life Cycle
+We recognize that supply chain security is an increasingly important dimension of cybersecurity and enterprise risk management. We are committed to implementing a comprehensive approach to protecting the security and integrity of our products throughout the product design, development, manufacturing, delivery and support processes.
+
+We manage a coordinated program across our engineering, manufacturing, technical services teams, together with our suppliers and channel partners, to ensure the security of our supply chain.
+
+• We develop our own Network Processors, Content Processors and System-on-Chip Application-Specific Integrated Circuits technology in-house.
+
+• Our research and development is conducted primarily in the United States and Canada. We do not perform source code development or internal research and development in Russia or China.
+
+• We operate a Trusted Supplier Program with a rigorous selection and qualification of manufacturing partners, adhering to National Institute of Standards and Technology (“NIST”) 800-161.
+
+• We implement technical measures to prevent malware and rogue components that could compromise functionality.
+
+• We provide technical support from dedicated Fortinet regional centers.
+
+• We leverage application of secure development best practices (including NIST 800-53, NIST 800-160, NIST 800-218, US Executive Order 14028, and UK Telecoms Security Act).
+
+• We conduct regular patch release cycles and operate a notification service to support and encourage customers to apply security patches.
+
+We pursue and maintain a broad portfolio of product and information security certifications available at the Fortinet Trust Site.

@@ -1,0 +1,21 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+• VMware Cloud Foundation Edge : This solution is designed to deliver frictionless management of edge apps and infrastructure across many sites with limited resources.
+
+• VMware vSphere Foundation : This software-defined solution provides compute, storage, networking and intelligent operations to help customers run modern applications on their existing infrastructure without added complexity.
+
+• Telco Cloud Platform : This solution, built on VCF, supports network operations for telecom operators and communications service providers to modernize their infrastructure and allows them to create monetizable 5G and cloud services among others. This modernization is critical to enabling operational agility, onboarding and delivering services faster across domains while simplifying operations with automation.
+
+<div align='center'>5</div>
+
+{6}------------------------------------------------
+
+• VMware Private AI : This capability, when added to VCF, enables the use of generative AI technologies while addressing data privacy and compliance needs of our customers.
+
+• VMware Live Recovery : Our disaster and ransomware recovery advanced service helps VCF customers to combat the evolving threat landscape through solutions and technologies that enable organizational resilience through rapid recovery of applications, data and critical business services.
+
+• Application Networking and Security Portfolio : Our portfolio delivers zero-trust lateral security and modern load balancing solutions enabling global digital organizations to combat malware and ransomware as well as ensure resilient application delivery. These software-defined solutions provide distributed and scale-out architectures, deep application-level visibility, plug-and-play operations and self-service consumption. Customers can deploy our solutions at speed and operate them at scale across all their private cloud applications. Both VMware vDefend and VMware Avi Load Balancer solutions are available as advanced services for VCF.
+
+• Application Development and Data Services Portfolio : Our Tanzu solutions provide an AI application development platform with built-in best practices, configurations and optimizations that allow developers to focus on building and deploying applications. Our solutions further enable application and AI teams to gain access to low-latency, real-time data whether on-premises or in the cloud to build AI applications that drive business value. VMware Tanzu Platform is also available as an advanced service for VCF.
+
+Mainframe Software Portfolio. Our portfolio includes AIOps & Automation, Database & Data Management, DevX & DevOps, Cybersecurity & Compliance and Foundational & Open Mainframe solutions that enable customers to innovate with their mainframe as part of their hybrid environment, and amplify the value of their mainframe investments through open tools and technologies.

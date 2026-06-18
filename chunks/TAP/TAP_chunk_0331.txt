@@ -1,0 +1,20 @@
+[Company: MOLSON COORS BEVERAGE CO | Ticker: TAP | Filing: 10-K]
+
+The risk-free interest rates utilized for periods throughout the expected term of the stock options are based on a zero-coupon U.S. Department of Treasury security yield at the time of grant. Expected volatility is based on a combination of historical and implied volatility of our stock. The expected term of stock options is estimated based upon observations of historical employee option exercise patterns and trends of those employees granted options in the respective year.
+
+<div align='center'>118</div>
+
+{119}------------------------------------------------
+
+Table of Content s
+
+The fair values of each PSU granted during the years ended December 31, 2025 and December 31, 2024 and the fair value of the market metric for each PSU granted during the year ended December 31, 2023, were determined on the date of grant using a Monte Carlo model to simulate total stockholder return for MCBC and peer companies with the following weighted-average assumptions.
+
+|                                    |     | For the years ended 
+   December 31, 2025 |     | December 31, 2024 |     | December 31, 2023 |
+|:-----------------------------------|:----|--------------------:|:----|------------------:|:----|------------------:|
+| Risk-free interest rate            |     |               3.93% |     |             4.32% |     |             4.42% |
+| Volatility range                   |     |      15.73% -93.26% |     |    15.88% -66.30% |     |    17.19% -35.87% |
+| Weighted-average volatility        |     |              25.26% |     |            25.38% |     |            32.58% |
+| Expected term (years)              |     |                 2.8 |     |               2.8 |     |               2.8 |
+| Weighted-average fair market value |     |              $62.96 |     |            $64.83 |     |            $62.31 |

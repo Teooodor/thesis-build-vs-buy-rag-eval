@@ -1,0 +1,31 @@
+[Company: EOG RESOURCES INC | Ticker: EOG | Filing: 10-K]
+
+| Ethane Financial Price Swap Contracts 
+ Period                                |     | Settlement Index              |     | Contracts Sold 
+ Volume         
+ (MBbld)        |    |     | Weighted Average Price 
+ ($/Bbl)                |       |
+|:--------------------------------------|:----|:------------------------------|:----|:---------------|---:|:----|:-----------------------|------:|
+| August - December 2025 (closed)       |     | Mont Belvieu Ethane (non-Tet) |     |                | 11 |     | $                      | 10.46 |
+| January - December 2026               |     | Mont Belvieu Ethane (non-Tet) |     |                | 11 |     |                        | 10.94 |
+
+| Butane Financial Price Swap Contracts 
+ Period                                |     | Settlement Index              |     | Contracts Sold 
+ Volume         
+ (MBbld)        |   |     | Weighted Average Price 
+ ($/Bbl)                |       |
+|:--------------------------------------|:----|:------------------------------|:----|:---------------|--:|:----|:-----------------------|------:|
+| August - December 2025 (closed)       |     | Mont Belvieu Butane (non-Tet) |     |                | 7 |     | $                      | 36.28 |
+
+| Propane Financial Price Swap Contracts 
+ Period                                 |     | Settlement Index           |     | Contracts Sold 
+ Volume         
+ (MBbld)        |    |     | Weighted Average Price 
+ ($/Bbl)                |       |
+|:---------------------------------------|:----|:---------------------------|:----|:---------------|---:|:----|:-----------------------|------:|
+| August - December 2025 (closed)        |     | Mont Belvieu Propane (Tet) |     |                | 13 |     | $                      | 30.82 |
+| January - December 2026                |     | Mont Belvieu Propane (Tet) |     |                |  1 |     |                        | 30.24 |
+
+<div align='center'>F-32</div>
+
+{94}------------------------------------------------

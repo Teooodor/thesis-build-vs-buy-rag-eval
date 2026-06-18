@@ -1,0 +1,24 @@
+[Company: ONEOK INC /NEW/ | Ticker: OKE | Filing: 10-K]
+
+<div align='center'>75</div>
+
+{75}------------------------------------------------
+
+Table of C ontents
+
+The table below summarizes the various ways in which we account for our derivative instruments and the impact on our Consolidated Financial Statements:
+
+|                      |     |   | Recognition and Measurement                      |     |   |                                                                                                                                                                                   |
+| Accounting Treatment |     |   | Balance Sheet                                    |     |   | Income Statement                                                                                                                                                                  |
+| Normal purchases and 
+ normal sales         |     | - | Fair value not recorded                          |     | - | Change in fair value not recognized in earnings                                                                                                                                   |
+| Mark-to-market       |     | - | Recorded at fair value                           |     | - | Change in fair value recognized in earnings                                                                                                                                       |
+| Cash flow hedge      |     | - | The gain or loss on the                          
+ derivative instrument is reported initially as a 
+ component of accumulated other                   
+ comprehensive income (loss)                      |     | - | The gain or loss on the derivative instrument is reclassified out of accumulated other comprehensive income (loss) into earnings when the forecasted transaction affects earnings |
+| Fair value hedge     |     | - | Recorded at fair value                           |     | - | The gain or loss on the derivative instrument is                                                                                                                                  
+ recognized in earnings                                                                                                                                                            |
+|                      |     | - | Change in fair value of the hedged item is       
+ recorded as an adjustment to book value          |     | - | Change in fair value of the hedged item is                                                                                                                                        
+ recognized in earnings                                                                                                                                                            |

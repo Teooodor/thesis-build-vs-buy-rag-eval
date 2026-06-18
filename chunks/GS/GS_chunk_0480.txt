@@ -1,0 +1,15 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions, except inputs |     | As of December 2025 |        | Amount or 
+ Range     |                 |     | Average/ 
+ Median   |     | As of December 2024 |        | Amount or 
+ Range     |                  |     | Average/ 
+ Median   |
+|:-----------------------------|:----|:--------------------|-------:|:----------|:----------------|:----|:---------|:----|:--------------------|-------:|:----------|:-----------------|:----|:---------|
+| Interest rates, net          |     | $                   |   -104 |           |                 |     |          |     | $                   |   -112 |           |                  |     |          |
+| Correlation                  |     | (10)% to95%         |        |           | 34%/25%         |     |          |     | (10)% to95%         |        |           | 60%/72%          |     |          |
+| Volatility (bps)             |     | 31to151             |        |           | 69/57           |     |          |     | 31to101             |        |           | 63/59            |     |          |
+| Credit, net                  |     | $                   |  1,631 |           |                 |     |          |     | $                   |  1,218 |           |                  |     |          |
+| Credit spreads (bps)         |     | 9to1,065            |        |           | 135/106         |     |          |     | 8to1,328            |        |           | 134/91           |     |          |
+| Upfront credit points        |     | 0to100              |        |           | 19/10           |     |          |     | (10) to100          |        |           | 24/14            |     |          |
+| Recovery rates               |     | 25% to60%           |        |           | 43%/40%         |     |          |     | 20% to70%           |        |           | 46%/50%          |     |          |

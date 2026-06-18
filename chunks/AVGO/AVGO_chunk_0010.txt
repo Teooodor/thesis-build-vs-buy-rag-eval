@@ -1,0 +1,19 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+Wireless Device Connectivity Solutions. We provide leading edge connectivity solutions for the wireless device market. Our products include radio frequency (“RF”) front-end modules and filters, Wi-Fi/Bluetooth combination chips, custom touch controllers and inductive charging devices.
+
+• RF Semiconductor Devices : Our devices selectively filter, as well as amplify and route, RF signals. Filters enable modern wireless communication systems to support a large number of subscribers simultaneously by ensuring that the multiple transmissions and receptions of voice and data streams do not interfere with each other. Our RF devices include multi-chip front-end modules that integrate transmit/receive switching and filtering functions for multiple frequency bands, filter modules and discrete filters, all using our proprietary commercial film bulk acoustic resonator (“FBAR”) filter technology. Our expertise in FBAR technology, amplifier design, and module integration enables us to offer industry-leading performance in cellular RF transceiver applications.
+
+• Connectivity Solutions : Our solutions are designed for use in wireless devices including smartphones, tablets and wearable products. We offer a family of high performance, low power Wi-Fi chipsets, as well as Bluetooth silicon and software products. These solutions include combination chips that offer integrated Wi-Fi and Bluetooth functionality, which provides significant performance advantages over discrete solutions.
+
+• Custom Touch Controllers : Our touch controllers process signals from touch screens in wireless devices.
+
+• Inductive Charging ASICs : These products offer high efficiency and are highly integrated solutions for wireless and wearable devices.
+
+Servers and Storage System Solutions. Our solutions enable secure movement of digital data to and from host machines, such as servers, personal computers and storage systems, to the underlying storage devices, such as hard disk drives (“HDD”) and solid-state drives (“SSD”).
+
+• PCIe Switches : Our interconnect semiconductors support the peripheral component interconnect express (“PCIe”) communication standards in both AI and non-AI applications. PCIe is the primary interconnection mechanism inside modern computing systems.
+
+• SAS & RAID Products : Our serial attached small computer system interface (“SAS”) and redundant array of independent disks (“RAID”) controller and adapter products enable secure and high-speed data transmission between a host computer, such as a server, and storage peripheral devices, such as HDD and SSD. RAID technology is a critical part of our server storage connectivity solutions as it provides protection against the loss of critical data resulting from HDD failures.
+
+• Fibre Channel Products : We provide fibre channel host bus adapters that connect host computers such as servers to fibre channel storage area networking (“FC SAN”) products.

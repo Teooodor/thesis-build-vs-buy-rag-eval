@@ -1,0 +1,14 @@
+[Company: UNION PACIFIC CORP | Ticker: UNP | Filing: 10-K]
+
+The table below shows the annual weighted-average assumptions used for Black-Scholes valuation purposes:
+
+| Weighted-average assumptions                              |     |   |       | 2025 |   |       | 2024 |   |       | 2023 |
+| Risk-free interest rate                                   |     |   |   4.3 |    % |   |   4.2 |    % |   |   3.9 |    % |
+| Dividend yield                                            |     |   |   2.2 |    % |   |   2.1 |    % |   |   2.6 |    % |
+| Expected life (years)                                     |     |   |       |  4.3 |   |       |  4.4 |   |       |  4.5 |
+| Volatility                                                |     |   |  22.4 |    % |   |  28.7 |    % |   |  29.3 |    % |
+| Weighted-average grant-date fair value of options granted |     | $ | 48.70 |      | $ | 61.75 |      | $ | 48.31 |      |
+
+The risk-free rate is based on the U.S. Treasury yield curve in effect at the time of grant; the expected dividend yield is calculated as the ratio of dividends paid per share of common stock to the stock price on the date of grant; the expected life is based on historical and expected exercise behavior; and expected volatility is based on the historical volatility of our stock price over the expected life of the stock option.
+
+A summary of stock option activity during 2025 is presented below:

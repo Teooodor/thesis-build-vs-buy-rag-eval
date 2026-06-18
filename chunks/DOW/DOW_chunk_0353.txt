@@ -1,0 +1,29 @@
+[Company: DOW INC. | Ticker: DOW | Filing: 10-K]
+
+1. Notional amounts represent the absolute value of open derivative positions at the end of the period. Multi-leg option positions are reflected at the maximum notional position at expiration.
+
+<div align='center'>136</div>
+
+{136}------------------------------------------------
+
+The notional amounts of the Company's commodity derivatives at December 31, 2025 and 2024, were as follows:
+
+|                                                   | Commodity Notionals1 |     | Dec 31, 2025 |     |     | Dec 31, 2024 |     |                                   |
+|:--------------------------------------------------|:---------------------|:----|-------------:|:----|:----|-------------:|:----|:----------------------------------|
+| Derivatives designated as hedging instruments     |                      |     |              |     |     |              |     |                                   |
+| Hydrocarbon derivatives                           |                      |     |          9.5 |     |     |          3.2 |     | million barrels of oil equivalent |
+| Derivatives not designated as hedging instruments |                      |     |              |     |     |              |     |                                   |
+| Hydrocarbon derivatives                           |                      |     |          1.4 |     |     |          1.1 |     | million barrels of oil equivalent |
+
+1. Notional amounts represent the net volume of open derivative positions outstanding at the end of the period.
+
+| Maximum Maturity Dates of Derivatives Designated as Hedging Instruments |     | Year |     |      |
+| Interest rate contracts                                                 |     |      |     | 2027 |
+| Foreign currency contracts                                              |     |      |     | 2027 |
+| Commodity contracts                                                     |     |      |     | 2028 |
+
+Interest Rate Risk Management
+
+The main objective of interest rate risk management is to reduce the total funding cost to the Company and to alter the interest rate exposure to the desired risk profile. To achieve this objective, the Company hedges using interest rate swaps, “swaptions,” and exchange-traded instruments.
+
+Foreign Currency Risk Management

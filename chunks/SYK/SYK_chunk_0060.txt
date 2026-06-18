@@ -1,0 +1,15 @@
+[Company: STRYKER CORP | Ticker: SYK | Filing: 10-K]
+
+nm - not meaningful
+
+| Geographic and Segment Net Sales |         |     |         |     |         |               | Percentage Change |                  |               |            |                  |
+|                                  |         |     |         |     |         | 2025 vs. 2024 |                   |                  | 2024 vs. 2023 |            |                  |
+|                                  |    2025 |     |    2024 |     |    2023 |               |        AsReported | ConstantCurrency |               | AsReported | ConstantCurrency |
+| Geographic:                      |         |     |         |     |         |               |                   |                  |               |            |                  |
+| United States                    | $19,006 |     | $16,943 |     | $15,257 |               |             12.2% |            12.2% |               |      11.0% |            11.0% |
+| International                    |   6,110 |     |   5,652 |     |   5,241 |               |               8.1 |              6.4 |               |        7.9 |              9.8 |
+| Total                            | $25,116 |     | $22,595 |     | $20,498 |               |             11.2% |            10.7% |               |      10.2% |            10.7% |
+| Segment:                         |         |     |         |     |         |               |                   |                  |               |            |                  |
+| MedSurg and Neurotechnology      | $15,647 |     | $13,518 |     | $12,163 |               |             15.7% |            15.4% |               |      11.1% |            11.6% |
+| Orthopaedics                     |   9,469 |     |   9,077 |     |   8,335 |               |               4.3 |              3.8 |               |        8.9 |              9.4 |
+| Total                            | $25,116 |     | $22,595 |     | $20,498 |               |             11.2% |            10.7% |               |      10.2% |            10.7% |

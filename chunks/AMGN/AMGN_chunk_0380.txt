@@ -1,0 +1,9 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+| Liabilities:                                           |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| Derivatives:                                           |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| Foreign currency forward contracts                     |     | $                  |      — |     | $                 |     8 |     | $            |   — |     | $     |      8 |
+| Cross-currency swap contracts                          |     |                    |      — |     |                   |   483 |     |              |   — |     |       |    483 |
+| Interest rate swap contracts                           |     |                    |      — |     |                   |   531 |     |              |   — |     |       |    531 |
+| Contingent consideration obligations                   |     |                    |      — |     |                   |     — |     |              | 106 |     |       |    106 |
+| Total liabilities                                      |     | $                  |      — |     | $                 | 1,022 |     | $            | 106 |     | $     |  1,128 |

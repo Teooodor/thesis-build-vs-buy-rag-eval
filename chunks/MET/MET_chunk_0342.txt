@@ -1,0 +1,5 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+FPBs are measured as cohorts (e.g., groups of long-duration contracts), with the exception of pension risk transfer and longevity reinsurance solutions contracts, each of which is generally considered its own cohort. Contracts from different subsidiaries or branches, issue years, benefit currencies and product types are not grouped together in the same cohort.
+
+Such liabilities are established based on methods and underlying assumptions in accordance with GAAP and applicable actuarial standards. A net premium ratio (“NPR”) approach is utilized. Under this NPR approach, net premiums are calculated as the portion of gross premiums required to fund expected insurance benefits and claim settlement expenses. The NPR used to accrue the FPB in each period is determined by using the historical experience and present value of expected future benefits and claim settlement expenses for the cohort divided by the historical experience and present value of expected future gross premiums for the cohort.

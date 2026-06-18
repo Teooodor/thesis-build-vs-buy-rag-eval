@@ -1,0 +1,18 @@
+[Company: Eaton Corp plc | Ticker: ETN | Filing: 10-K]
+
+#### CONSOLIDATED STATEMENTS OF CASH FLOWS
+|                                                                        | (In millions) | Year ended December 31 |   2025 |     |   |   2024 |     |   |   2023 |
+|:-----------------------------------------------------------------------|:--------------|:-----------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+| Operating activities                                                   |               |                        |        |     |   |        |     |   |        |
+| Net income                                                             |               | $                      |  4,090 |     | $ |  3,798 |     | $ |  3,223 |
+| Adjustments to reconcile to net cash provided by operating activities  |               |                        |        |     |   |        |     |   |        |
+| Depreciation and amortization                                          |               |                        |  1,006 |     |   |    921 |     |   |    926 |
+| Deferred income taxes                                                  |               |                        |     45 |     |   |   -154 |     |   |   -182 |
+| Pension and other postretirement benefits expense                      |               |                        |     43 |     |   |     24 |     |   |     15 |
+| Contributions to pension plans                                         |               |                        |   -124 |     |   |   -110 |     |   |   -113 |
+| Contributions to other postretirement benefits plans                   |               |                        |    -16 |     |   |    -18 |     |   |    -20 |
+| Changes in working capital                                             |               |                        |        |     |   |        |     |   |        |
+| Accounts receivable - net                                              |               |                        |   -420 |     |   |   -215 |     |   |   -341 |
+| Inventory                                                              |               |                        |   -256 |     |   |   -566 |     |   |   -282 |
+| Unbilled receivables                                                   |               |                        |   -357 |     |   |    -52 |     |   |    -54 |
+| Accounts payable                                                       |               |                        |    332 |     |   |    399 |     |   |    256 |

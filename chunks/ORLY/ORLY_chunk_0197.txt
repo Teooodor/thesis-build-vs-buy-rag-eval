@@ -1,0 +1,23 @@
+[Company: O REILLY AUTOMOTIVE INC | Ticker: ORLY | Filing: 10-K]
+
+The fair value of each stock option award is estimated on the date of the grant using the Black-Scholes option pricing model. The Black-Scholes model requires the use of assumptions, including the risk-free rate, expected life, expected volatility, and expected dividend yield.
+
+| ● | Risk-Free Interest Rate – The United States Treasury rates in effect at the time the options are granted for the options’ expected life. |
+
+| ● | Expected Life – Represents the period of time that options granted are expected to be outstanding.  The Company uses historical experience to estimate the expected life of options granted. |
+
+| ● | Expected Volatility – Measure of the amount, by which the Company’s stock price is expected to fluctuate, based on a historical trend. |
+
+| ● | Expected Dividend Yield – The Company has not paid, nor does it have plans in the foreseeable future to pay, any dividends. |
+
+The table below identifies the weighted-average assumptions used for grants awarded during the years ended December 31, 2025, 2024, and 2023:
+
+| ​                       | ​     |            ​ | ​     | ​ |    ​ | ​     | ​ |    ​ | ​     |
+| ​                       | ​     | December 31, |       |   |      |       |   |      |       |
+| ​                       | ​ ​ ​ |         2025 |       | ​ | 2024 |       | ​ | 2023 |       |
+| Risk free interest rate |       |         4.18 | %     | ​ | 4.16 | %     | ​ | 3.96 | %     |
+| Expected life           |       |          6.6 | Years | ​ |  6.4 | Years | ​ |  6.3 | Years |
+| Expected volatility     |       |         26.7 | %     | ​ | 28.2 | %     | ​ | 29.0 | %     |
+| Expected dividend yield |       |            — | %     | ​ |    — | %     | ​ |    — | %     |
+
+The following table summarizes activity related to stock options awarded by the Company for the years ended December 31, 2025, 2024, and 2023:

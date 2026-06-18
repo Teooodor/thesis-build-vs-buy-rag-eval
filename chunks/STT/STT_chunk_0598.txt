@@ -1,0 +1,19 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| ESG            |     | Environmental, social and governance                              |     | SLB           |     | Stress Leverage Buffer                                             |
+| eSLR(1)        |     | Enhanced supplementary leverage ratio                             |     | SLR(1)        |     | Supplementary leverage ratio                                       |
+| ETF            |     | Exchange-Traded Fund                                              |     | SOFR          |     | Secured Overnight Financing Rate                                   |
+| EURIBOR        |     | Euro Interbank Offered Rate                                       |     | SPDR          |     | Spider; Standard and Poor's depository receipt                     |
+| E.U.           |     | European Union                                                    |     | SPOE Strategy |     | Single Point of Entry Strategy                                     |
+| EVE            |     | Economic value of equity                                          |     | SSIF          |     | State Street Intermediate Funding, LLC                             |
+| FDIC           |     | Federal Deposit Insurance Corporation                             |     | TLAC(1)       |     | Total loss-absorbing capacity                                      |
+| FHLB           |     | Federal Home Loan Bank of Boston                                  |     | TMRC          |     | Trading and Markets Risk Committee                                 |
+| FICC           |     | Fixed Income Clearing Corporation                                 |     | TOPS          |     | Technology and Operations Committee                                |
+| FTE            |     | Fully taxable-equivalent                                          |     | TORC          |     | Technology and Operational Risk Committee                          |
+| FSOC           |     | Financial Stability Oversight Council                             |     | UCITS         |     | Undertakings for Collective Investments in Transferable Securities |
+| FX             |     | Foreign exchange                                                  |     | U.K.          |     | United Kingdom                                                     |
+| GAAP           |     | Generally accepted accounting principles                          |     | UOM           |     | Unit of measure                                                    |
+| GBP            |     | British Pound Sterling                                            |     | U.S.          |     | United States of America                                           |
+| GCR            |     | Global credit review                                              |     | USD           |     | U.S. dollar                                                        |
+| GDPR           |     | General data protection regulation                                |     | VaR           |     | Value-at-Risk                                                      |
+| G-SIB          |     | Global systemically important bank                                |     | VIE           |     | Variable interest entity                                           |

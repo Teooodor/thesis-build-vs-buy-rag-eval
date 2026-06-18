@@ -1,0 +1,19 @@
+[Company: EVEREST GROUP, LTD. | Ticker: EG | Filing: 10-K]
+
+Fixed maturity securities listed in the tables have been categorized as Level 2, since a particular security may not have traded but the pricing services are able to use valuation models with observable market inputs such as interest rate yield curves and prices for similar fixed maturity securities in terms of issuer, maturity and seniority. For foreign government securities and foreign corporate securities, the fair values are provided by the third-party pricing services in local currencies, and where applicable, are converted to U.S. dollars using currency exchange rates from nationally recognized sources.
+
+In addition, some of the fixed maturities with fair values categorized as Level 3 result when prices are not available from the nationally recognized pricing services, are obtained from investment managers and are derived using unobservable inputs. The Company will value the securities with unobservable inputs using comparable market information or receive fair values from investment managers. The investment managers may obtain non-binding price quotes for the securities from brokers. The single broker quotes are provided by market makers or broker-dealers who are recognized as market participants in the markets in which they are providing the quotes. The prices received from brokers are reviewed for reasonableness by the third-party asset managers and the Company. If the broker quotes are for foreign denominated securities, the quotes are converted to U.S. dollars using currency exchange rates from nationally recognized sources.
+
+<div align='center'>F-25</div>
+
+{106}------------------------------------------------
+
+The composition and valuation inputs for the presented fixed maturities categories Level 1 and Level 2 are as follows:
+
+• U.S. Treasury securities and obligations of U.S. government agencies and corporations are primarily comprised of U.S. Treasury bonds, and the fair value is based on observable market inputs such as quoted prices, reported trades, quoted prices for similar issuances or benchmark yields;
+
+• Obligations of U.S. states and political subdivisions are comprised of state and municipal bond issuances and the fair values are based on observable market inputs such as quoted market prices, quoted prices for similar securities, benchmark yields and credit spreads;
+
+• Corporate securities are primarily comprised of U.S. corporate and public utility bond issuances and the fair values are based on observable market inputs such as quoted market prices, quoted prices for similar securities, benchmark yields and credit spreads;
+
+• Asset-backed and mortgage-backed securities fair values are based on observable inputs such as quoted prices, reported trades, quoted prices for similar issuances or benchmark yields and cash flow models using observable inputs such as prepayment speeds, collateral performance and default spreads;

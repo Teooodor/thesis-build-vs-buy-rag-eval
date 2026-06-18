@@ -1,0 +1,32 @@
+[Company: UNION PACIFIC CORP | Ticker: UNP | Filing: 10-K]
+
+<div align='center'>40</div>
+
+{40}------------------------------------------------
+
+Pension plans – See Note 5 to the Financial Statements and Supplementary Data, Item 8.
+
+The critical assumptions used to measure pension obligations and expenses are the discount rates and expected rate of return on pension assets.
+
+We evaluate our critical assumptions at least annually, and selected assumptions are based on the following factors:
+
+• We measure the service cost and interest cost components of our net periodic pension benefit/cost by using individual spot rates matched with separate cash flows for each future year. Discount rates are based on a Mercer yield curve of high-quality corporate bonds (rated AA by a recognized rating agency).
+
+• Expected return on plan assets is based on our asset allocation mix and our historical return, taking into consideration current and expected market conditions.
+
+The following tables present the key assumptions used to measure net periodic pension benefit/cost for 2026 and the estimated impact on 2026 net periodic pension benefit/cost relative to a change in those assumptions:
+
+| Assumptions                                       |     |      |   |
+| Discount rate for interest on benefit obligations |     | 4.94 | % |
+| Discount rate for service cost                    |     | 5.88 | % |
+| Discount rate for interest on service cost        |     | 5.64 | % |
+| Expected return on plan assets                    |     | 5.25 | % |
+
+| Sensitivities                                    
+ Millions                                         |     |   |    | Increase in  
+ pension cost |
+|:-------------------------------------------------|:----|:--|---:|:-------------|
+| 0.25% decrease in discount rates                 |     | $ |  - |              |
+| 0.25% decrease in expected return on plan assets |     | $ | 12 |              |
+
+The following table presents the net periodic pension benefit/cost for the years ended December 31:

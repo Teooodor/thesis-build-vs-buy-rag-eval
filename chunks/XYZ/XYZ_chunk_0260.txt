@@ -1,0 +1,10 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                                                   |     | Year Ended December 31, 2025 |           |     |            |         |     |       |         |     |       |           |
+|:--------------------------------------------------|:----|:-----------------------------|----------:|:----|:-----------|--------:|:----|:------|--------:|:----|:------|----------:|
+|                                                   |     | Consumer                     |           |     | Commercial |         |     | Other |         |     | Total |           |
+| Amortized cost basis                              |     | $                            | 3,182,624 |     | $          | 481,757 |     | $     | 101,437 |     | $     | 3,765,818 |
+| Allowance for credit losses                       |     |                              |  -340,117 |     |            | -33,602 |     |       |  -9,142 |     |       |  -382,861 |
+| Total loans held for investment, net of allowance |     | $                            | 2,842,507 |     | $          | 448,155 |     | $     |  92,295 |     | $     | 3,382,957 |
+
+The following table presents the Company's loans held for investment allowance for credit losses by category (in thousands):

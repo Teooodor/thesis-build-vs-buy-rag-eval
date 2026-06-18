@@ -1,0 +1,16 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+### Segment Operating Results
+|                         | Operating Income by Segment | Fiscal Year Ended                | November 2, 2025 |     |   | November 3, 2024 |     |   | $ Change |     |     | % Change |   |
+|:------------------------|:----------------------------|:---------------------------------|-----------------:|:----|:--|-----------------:|:----|:--|---------:|:----|:----|---------:|:--|
+|                         |                             | -In millions, except percentages |                  |     |   |                  |     |   |          |     |     |          |   |
+| Semiconductor solutions |                             | $                                |           21,232 |     | $ |           16,759 |     | $ |    4,473 |     |     |       27 | % |
+| Infrastructure software |                             |                                  |           20,765 |     |   |           13,977 |     |   |    6,788 |     |     |       49 | % |
+| Unallocated expenses    |                             |                                  |          -16,513 |     |   |          -17,273 |     |   |      760 |     |     |       -4 | % |
+| Total operating income  |                             | $                                |           25,484 |     | $ |           13,463 |     | $ |   12,021 |     |     |       89 | % |
+
+Operating income from our semiconductor solutions segment increased due to strong demand for our networking solutions, primarily custom AI accelerators and AI networking products.
+
+Higher operating income from our infrastructure software segment was primarily due to strong demand for our VCF product, including license revenue recognized on contracts where customers do not have the right to terminate and the transition to a subscription license model. In addition, labor costs were lower following our integration of the VMware business.
+
+Unallocated expenses include amortization of acquisition-related intangible assets, stock-based compensation expense, restructuring and other charges, and acquisition-related costs which are not used in evaluating the results of, or in allocating resources to, our segments. Unallocated expenses decreased 4% in fiscal year 2025, compared to the prior fiscal year, primarily due to lower amortization of acquisition-related intangible assets, restructuring and other charges, and acquisition-related costs, partially offset by higher stock-based compensation expense.

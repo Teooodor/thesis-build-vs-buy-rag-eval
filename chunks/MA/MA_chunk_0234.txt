@@ -1,0 +1,15 @@
+[Company: Mastercard Inc | Ticker: MA | Filing: 10-K]
+
+The changes in the balances of each component of accumulated other comprehensive income (loss), net of tax, for the years ended December 31, 2025 and 2024 were as follows:
+
+|                                                        |     |              | December 31, 2024 |     |   | Increase / (Decrease) |     |   | Reclassifications |     |   | December 31, 2025 |
+|:-------------------------------------------------------|:----|:-------------|------------------:|:----|:--|----------------------:|:----|:--|------------------:|:----|:--|------------------:|
+|                                                        |     | -in millions |                   |     |   |                       |     |   |                   |     |   |                   |
+| Foreign currency translation adjustments1              |     | $            |            -1,558 |     | $ |                   524 |     | $ |                 — |     | $ |            -1,034 |
+| Translation adjustments on net investment hedges2      |     |              |               295 |     |   |                  -169 |     |   |                 — |     |   |               126 |
+| Cash flow hedges                                       |     |              |                   |     |   |                       |     |   |                   |     |   |                   |
+| Foreign exchange contracts3                            |     |              |               -51 |     |   |                  -281 |     |   |               378 |     |   |                46 |
+| Interest rate contracts                                |     |              |              -113 |     |   |                     — |     |   |                 6 |     |   |              -107 |
+| Defined benefit pension and other postretirement plans |     |              |                -6 |     |   |                    -6 |     |   |                 — |     |   |               -12 |
+| Investment securities available-for-sale               |     |              |                 — |     |   |                     — |     |   |                 — |     |   |                 — |
+| Accumulated other comprehensive income (loss)          |     | $            |            -1,433 |     | $ |                    68 |     | $ |               384 |     | $ |              -981 |

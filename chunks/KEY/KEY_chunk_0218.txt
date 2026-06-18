@@ -1,0 +1,13 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+<div align='center'>80</div>
+
+{80}------------------------------------------------
+
+Table of contents
+
+The results of additional assessments indicate that net interest income could increase or decrease from the base simulation results presented in Figure 25. Net interest income is highly dependent on the timing, magnitude, frequency, and path of interest rate changes and the associated assumptions for deposit repricing relationships, lending spreads, and the balance behavior of transaction accounts. If fixed-rate assets increase by $1 billion, or fixed-rate liabilities decrease by $1 billion, then the potential benefit to declining rates would increase by approximately 21 basis points. A five percentage point increase or decrease in the interest-bearing deposit beta assumption changes the current simulation results by approximately 97 basis points.
+
+The current interest rate risk position could fluctuate to higher or lower levels of risk depending on the competitive environment and client behavior that may affect the actual volume, mix, maturity, and repricing characteristics of loan and deposit flows. Corporate Treasury’s discretionary activities related to funding, investing, and hedging may also change as a result of changes in customer business flows or changes in management’s desired interest rate risk positioning. As changes occur to both the configuration of the balance sheet and the outlook for the economy, management proactively evaluates hedging opportunities that may change the interest rate risk profile.
+
+Simulations are also conducted that measure the effect of changes in market interest rates in the second and third years of a three-year horizon. These simulations are conducted in a similar manner to those based on a 12-month horizon. To capture longer-term exposures, changes in the EVE are calculated as discussed in the following section.

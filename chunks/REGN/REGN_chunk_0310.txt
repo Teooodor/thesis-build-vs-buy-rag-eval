@@ -1,0 +1,13 @@
+[Company: REGENERON PHARMACEUTICALS, INC. | Ticker: REGN | Filing: 10-K]
+
+The Company uses the Black-Scholes model to compute the estimated fair value of stock option awards. Additionally, the Company uses a Monte Carlo simulation to compute the estimated fair value of performance-based restricted stock units that are subject to vesting based on the Company’s attainment of pre-established criteria that include a market condition.
+
+<div align='center'>F-13</div>
+
+{110}------------------------------------------------
+
+For performance-based restricted stock units that contain a performance condition, the Company recognizes stock-based compensation expense if and when the Company determines that it is probable the performance condition will be achieved (based on the number of shares expected to be vested and issued). The Company reassesses the probability of achievement at each reporting period and adjusts compensation cost, as necessary. If there are any changes in the Company's probability assessment, the Company recognizes a cumulative catch-up adjustment in the period of the change in estimate, with the remaining unrecognized expense recognized prospectively over the remaining requisite service period. If the Company subsequently determines that the performance criteria are not met or are not expected to be met, any amounts previously recognized as compensation expense are reversed in the period when such determination is made.
+
+Income Taxes
+
+The provision for income taxes includes U.S. federal, state, local, and foreign taxes. Income taxes are accounted for under the liability method. Deferred tax assets and liabilities are recognized for the expected future tax consequences of events that have been included in the financial statements or tax returns, including deferred tax assets and liabilities for expected amounts of Net CFC Tested Income (“NCTI”) (formerly known as global intangible low-taxed income ("GILTI")) inclusions. Deferred tax assets and liabilities are determined as the difference between the tax basis of assets and liabilities and their respective financial reporting amounts ("temporary differences") at enacted tax rates in effect for the years in which the differences are expected to reverse. A valuation allowance is established for deferred tax assets for which it is more likely than not that some portion or all of the deferred tax assets will not be realized.

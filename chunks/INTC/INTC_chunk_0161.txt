@@ -1,0 +1,12 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+| Income (loss) before taxes                                        |                                                     |   |        1,557 |     |   |      -11,210 |     |   |          762 |
+| Provision for (benefit from) taxes                                |                                                     |   |        1,531 |     |   |        8,023 |     |   |         -913 |
+| Net income (loss)                                                 |                                                     |   |           26 |     |   |      -19,233 |     |   |        1,675 |
+| Less: net income (loss) attributable to non-controlling interests |                                                     |   |          293 |     |   |         -477 |     |   |          -14 |
+| Net income (loss) attributable to Intel                           |                                                     | $ |         -267 |     | $ |      -18,756 |     | $ |        1,689 |
+| Earnings (loss) per share attributable to Intel—basic             |                                                     | $ |        -0.06 |     | $ |        -4.38 |     | $ |         0.40 |
+| Earnings (loss) per share attributable to Intel—diluted           |                                                     | $ |        -0.06 |     | $ |        -4.38 |     | $ |         0.40 |
+| Weighted average shares of common stock outstanding:              |                                                     |   |              |     |   |              |     |   |              |
+| Basic                                                             |                                                     |   |        4,530 |     |   |        4,280 |     |   |        4,190 |
+| Diluted                                                           |                                                     |   |        4,530 |     |   |        4,280 |     |   |        4,212 |

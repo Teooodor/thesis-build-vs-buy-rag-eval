@@ -1,0 +1,15 @@
+[Company: SHERWIN WILLIAMS CO | Ticker: SHW | Filing: 10-K]
+
+| Net periodic benefit credit:                                           |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:-----------------------------------------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Service cost                                                           |     | $    |   0.2 |     | $    |   0.5 |     | $    |   0.6 |
+| Interest cost                                                          |     |      |   6.7 |     |      |   6.8 |     |      |   7.4 |
+| Amortization of actuarial (gains) losses                               |     |      |  -2.4 |     |      |  -0.4 |     |      |   0.1 |
+| Amortization of prior service credit                                   |     |      | -14.3 |     |      | -23.9 |     |      | -23.9 |
+| Net periodic benefit credit                                            |     |      |  -9.8 |     |      | -17.0 |     |      | -15.8 |
+| Other changes in benefit obligation recognized in AOCI (before taxes): |     |      |       |     |      |       |     |      |       |
+| Net actuarial gain arising during the year                             |     |      |  -2.3 |     |      |  -8.6 |     |      |  -8.0 |
+| Amortization of actuarial gains (losses)                               |     |      |   2.4 |     |      |   0.4 |     |      |  -0.1 |
+| Amortization of prior service credit                                   |     |      |  14.3 |     |      |  23.9 |     |      |  23.9 |
+| Total recognized in AOCI                                               |     |      |  14.4 |     |      |  15.7 |     |      |  15.8 |
+| Total recognized in net periodic benefit cost (credit) and AOCI        |     | $    |   4.6 |     | $    |  -1.3 |     | $    |     — |

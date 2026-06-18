@@ -1,0 +1,11 @@
+[Company: Marathon Petroleum Corp | Ticker: MPC | Filing: 10-K]
+
+Performance Share Units
+
+We grant performance share unit awards to certain officer and non-officer employees. At grant, a performance share unit has a target value equal to the MPC common stock average 30-day closing price prior to the grant date. The actual payout value of a performance share unit is based on company performance (which can range from 0 percent to 200 percent) for the three-year performance period beginning January 1 of the year of grant, multiplied by, for the awards granted in 2022, MPC’s closing share price on the date the Committee certifies performance; and for the awards granted in 2023, 2024 and 2025, MPC’s average closing share price for the final thirty calendar days at the end of the performance period. For awards granted in 2022 through 2024, and for two-thirds of the value of the awards granted in 2025 Company performance for purposes of payout will be determined by the relative ranking of the total shareholder return (“TSR”) of MPC common stock over the three-year performance period compared to the TSR of a select group of peer companies, the Standard & Poor’s 500 Index, the Alerian MLP Index, as well as the median of MPC’s compensation reference group applicable for the year the award is granted. For the remaining one-third of the value of the awards granted in 2025, Company performance for purposes of payout will be determined by MPC’s relative change in free cash flow (“FCF”) per share generated during the performance period compared to the FCF of a select group of peer companies. These awards settle 100 percent in cash and are accounted for as liability awards. We expense liability-classified performance share unit awards at fair value over the requisite service period, with mark-to-market adjustments made each quarter until payout occurs. The fair value of the TSR service condition is determined using a Monte Carlo valuation
+
+<div align='center'>120</div>
+
+{122}------------------------------------------------
+
+model. The fair value of the FCF performance condition is valued using management’s current estimate of the most probable payout percentage.

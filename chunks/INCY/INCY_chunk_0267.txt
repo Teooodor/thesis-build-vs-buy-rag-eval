@@ -1,0 +1,20 @@
+[Company: INCYTE CORP | Ticker: INCY | Filing: 10-K]
+
+|                                                |     | Year Ended December 31, |    2025 |     |   |    2024 |
+|:-----------------------------------------------|:----|:------------------------|--------:|:----|:--|--------:|
+| Benefit obligation, beginning of year          |     | $                       | 195,487 |     | $ | 169,667 |
+| Employer service cost                          |     |                         |  16,428 |     |   |  12,121 |
+| Interest cost                                  |     |                         |   1,973 |     |   |   2,010 |
+| Plan participants’ contributions               |     |                         |   6,614 |     |   |   5,067 |
+| Actuarial (gain) loss                          |     |                         |  -5,251 |     |   |  17,443 |
+| Transfer of benefits net of payments from fund |     |                         |  -4,294 |     |   |   1,382 |
+| Expenses paid from assets                      |     |                         |    -121 |     |   |    -101 |
+| Translation loss (gain)                        |     |                         |  27,680 |     |   | -12,102 |
+| Benefit obligation, end of year                |     |                         | 238,516 |     |   | 195,487 |
+| Fair value of plan assets, beginning of year   |     |                         | 149,636 |     |   | 128,482 |
+| Actual return on plan assets                   |     |                         |  11,990 |     |   |  13,562 |
+| Employer contributions                         |     |                         |  12,344 |     |   |  10,278 |
+| Plan participants’ contributions               |     |                         |   6,614 |     |   |   5,067 |
+| Transfer of benefits net of payments from fund |     |                         |  -4,294 |     |   |   1,382 |
+| Expenses paid from assets                      |     |                         |    -121 |     |   |    -101 |
+| Translation gain (loss)                        |     |                         |  21,188 |     |   |  -9,034 |

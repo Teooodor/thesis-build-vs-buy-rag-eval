@@ -1,0 +1,15 @@
+[Company: MICROCHIP TECHNOLOGY INC | Ticker: MCHP | Filing: 10-K]
+
+Our portfolio of non-volatile FPGAs are recognized for their low power, high security and extended reliability. We market and sell our FPGA products and related solutions into a broad range of applications within the industrial, automotive, defense, aviation, space and communications markets.
+
+Our technology licensing business generates license fees and royalties associated with technology licenses for the use of our SuperFlash® embedded flash and other technologies. We also generate fees for engineering services related to these technologies. We license our Non-Volatile Memory technologies to foundries, integrated device manufacturers and design partners throughout the world for use in the manufacture of their advanced mixed-signal microcontroller products, gate array, RF, analog and neuromorphic compute products that require embedded non-volatile memory.
+
+Our memory products consist of EEPROMs, Serial Flash memories, Parallel Flash memories, Serial SRAM memories and EERAMs. Serial EEPROMs, Serial Flash memories, Serial SRAMs and EERAMs have a very low I/O pin requirement, permitting production of very small footprint devices. We sell our memory products primarily into the embedded control market, complementing our mixed-signal microcontroller offerings.
+
+Development Tools
+
+We offer a comprehensive set of low-cost and easy-to-learn application development tools. These tools enable system designers to quickly and easily program our mixed-signal microcontroller, FPGA and microprocessor products for specific applications and, we believe, they are an important factor for facilitating design wins.
+
+Our family of development tools for our mixed-signal microcontroller, FPGA and microprocessor products range from entry-level systems, which include an assembler or a compiler and programmer or in-circuit debugging hardware, to fully configured systems that provide in-circuit emulation capability. We also offer a complete suite of compilers, software code configurators and simulators. Customers moving from entry-level designs to those requiring real-time emulation are able to preserve their investment in learning and tools as they migrate to future mixed-signal microcontroller devices in our portfolio.
+
+Many independent companies also develop and market application development tools that support our mixed-signal microcontroller and microprocessor product architectures, including an extensive amount of third-party tool suppliers whose products support our mixed-signal microcontroller architectures.

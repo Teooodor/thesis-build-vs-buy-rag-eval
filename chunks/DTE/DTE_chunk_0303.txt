@@ -1,0 +1,14 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+Revenues and energy costs related to trading contracts are presented on a net basis in DTE Energy's Consolidated Statements of Operations. Commodity derivatives used for trading purposes, and financial non-trading commodity derivatives, are accounted for using the MTM method with unrealized and realized gains and losses recorded in Operating Revenues — Non-utility operations. Non-trading physical commodity sale and purchase derivative contracts are generally accounted for using the MTM method with unrealized and realized gains and losses for sales recorded in Operating Revenues — Non-utility operations and purchases recorded in Fuel, purchased power, gas, and other — non-utility.
+
+The following represents the cumulative gross volume of DTE Energy's derivative contracts outstanding as of December 31, 2025:
+
+| Commodity                           |     | Number of Units |               |
+| Natural gas (MMBtu)                 |     |                 | 2,451,423,819 |
+| Electricity (MWh)                   |     |                 |    39,287,109 |
+| Foreign currency exchange ($ CAD)   |     |                 |    67,058,920 |
+| FTR (MWh)                           |     |                 |        82,664 |
+| Renewable Energy Certificates (MWh) |     |                 |    11,860,903 |
+| Carbon emissions (Metric Ton)       |     |                 |     1,113,500 |
+| Interest rate contracts ($ USD)     |     |                 |   300,000,000 |

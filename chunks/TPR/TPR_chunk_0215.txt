@@ -1,0 +1,15 @@
+[Company: TAPESTRY, INC. | Ticker: TPR | Filing: 10-K]
+
+The fair value of each option grant is estimated on the date of grant using the Black-Scholes option pricing model and the following weighted-average assumptions:
+
+|                         |     |     | June 28, 
+     2025 |     |     |     | June 29, 
+     2024 |     |     |     | July 1, 
+    2023 |     |
+|:------------------------|:----|:----|---------:|----:|:----|:----|---------:|----:|:----|:----|--------:|----:|
+| Expected term (years)   |     |     |          | 4.9 |     |     |          | 5.0 |     |     |         | 4.9 |
+| Expected volatility     |     |     |     40.9 |   % |     |     |     44.8 |   % |     |     |    48.6 |   % |
+| Risk-free interest rate |     |     |      3.8 |   % |     |     |      4.5 |   % |     |     |     3.3 |   % |
+| Dividend yield          |     |     |      3.4 |   % |     |     |      4.2 |   % |     |     |     3.4 |   % |
+
+The expected term of options represents the period of time that the options granted are expected to be outstanding and is based on historical experience. Expected volatility is based on historical volatility of the Company’s stock as well as the implied volatility from publicly traded options on the Company's stock. The risk-free interest rate is based on the zero-coupon U.S. Treasury issue as of the date of the grant. Dividend yield is based on the expected annual dividend per share and the Company’s stock price as of the grant date.

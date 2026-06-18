@@ -1,0 +1,21 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+<div align='center'>85</div>
+
+{89}------------------------------------------------
+
+Information about the credit ratings of M&T and M&T Bank at December 31, 2025 is presented in Table 34.
+
+#### Table 34
+
+### DEBT RATINGS
+|                     |     | Moody’s |     | Standard   
+ and Poor’s |     | Fitch |     | Morningstar DBRS |
+| M&T:                |     |         |     |            |     |       |     |                  |
+| Senior debt         |     | Baa1    |     | BBB+       |     | A     |     | A                |
+| Subordinated debt   |     | Baa1    |     | BBB        |     | A-    |     | A (low)          |
+| M&T Bank:           |     |         |     |            |     |       |     |                  |
+| Short-term deposits |     | P-1     |     | A-2        |     | F1    |     | R-1 (middle)     |
+| Long-term deposits  |     | A1      |     | A-         |     | A+    |     | A (high)         |
+| Senior debt         |     | A3      |     | A-         |     | A     |     | A (high)         |
+| Subordinated debt   |     | A3      |     | BBB+       |     | A-    |     | A                |

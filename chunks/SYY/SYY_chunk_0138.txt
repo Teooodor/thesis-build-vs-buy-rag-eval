@@ -1,0 +1,15 @@
+[Company: SYSCO CORP | Ticker: SYY | Filing: 10-K]
+
+Details of our outstanding swap agreements as of June 28, 2025 are below:
+
+| Maturity Date of Swap |     | Notional Value 
+ (in millions)  |     |     | Fixed Coupon Rate on Hedged Debt |      |   |     | Floating Interest Rate on Swap |     | Floating Rate Reset Terms                                   |     | Location of Fair Value on Balance Sheet |     | Fair Value           
+ of Asset (Liability) 
+ (in millions)        |    |
+|:----------------------|:----|:---------------|----:|:----|:---------------------------------|-----:|:--|:----|:-------------------------------|:----|:------------------------------------------------------------|:----|:----------------------------------------|:----|:---------------------|---:|
+| January 17, 2034      |     | $              | 500 |     |                                  | 6.00 | % |     | USD-SOFR Compound              
+ USD-SOFR-OIS Compound          |     | Every six months on the last day of each calculation period |     | Other assets                            |     | $                    | 15 |
+| Accrued expenses      |     |                |  -1 |     |                                  |      |   |     |                                |     |                                                             |     |                                         |     |                      |    |
+| March 23, 2035        |     |                | 550 |     |                                  | 5.40 |   |     | USD-SOFR-OIS Compound          |     | Every six months on the last day of each calculation period |     | Other assets                            |     |                      | 16 |
+
+The following tables present our interest rate position as of June 28, 2025. All amounts are stated in U.S. dollar equivalents.

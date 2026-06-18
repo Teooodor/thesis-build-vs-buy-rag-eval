@@ -1,0 +1,24 @@
+[Company: MICROSOFT CORP | Ticker: MSFT | Filing: 10-K]
+
+{84}------------------------------------------------
+
+<div align='center'>PART II
+
+Item 8</div>
+
+Revenue, classified by significant product and service offerings, was as follows:
+
+| (In millions)                                        
+ Year Ended June 30,                                  |     | 2025 |         |     | 2024 |         |     | 2023 |         |
+|:-----------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Server products and cloud services                   |     | $    |  98,435 |     | $    |  79,828 |     | $    |  65,007 |
+| Microsoft 365 Commercial products and cloud services |     |      |  87,767 |     |      |  76,969 |     |      |  66,949 |
+| Gaming                                               |     |      |  23,455 |     |      |  21,503 |     |      |  15,466 |
+| LinkedIn                                             |     |      |  17,812 |     |      |  16,372 |     |      |  14,989 |
+| Windows and Devices                                  |     |      |  17,314 |     |      |  17,026 |     |      |  17,147 |
+| Search and news advertising                          |     |      |  13,878 |     |      |  12,306 |     |      |  12,125 |
+| Dynamics products and cloud services                 |     |      |   7,827 |     |      |   6,831 |     |      |   5,796 |
+| Enterprise and partner services                      |     |      |   7,760 |     |      |   7,594 |     |      |   7,900 |
+| Microsoft 365 Consumer products and cloud services   |     |      |   7,404 |     |      |   6,648 |     |      |   6,417 |
+| Other                                                |     |      |      72 |     |      |      45 |     |      |     119 |
+| Total                                                |     | $    | 281,724 |     | $    | 245,122 |     | $    | 211,915 |

@@ -1,0 +1,21 @@
+[Company: PRINCIPAL FINANCIAL GROUP INC | Ticker: PFG | Filing: 10-K]
+
+| (1) | The interest accretion rate and current discount rate are Chilean real rates, excluding inflation, in the local currency. |
+
+| (2) | The additional liability for certain benefit features for Life Insurance – Universal life is measured using the discount rate at contract inception. Therefore, the current discount rate is not applicable for this product. |
+
+161
+
+{161}------------------------------------------------
+
+Principal Financial Group, Inc. Notes to Consolidated Financial Statements – (continued) December 31, 2025
+
+11. Market Risk Benefits
+
+Contracts or contract features that provide protection to the policyholder from capital market risk, including equity, interest rate or foreign exchange risk, and expose us to other-than-nominal capital market risk are classified as MRBs. We issue certain annuity contracts that include MRBs that have been bifurcated from the host contract. The Retirement and Income Solutions segment offers variable annuity products with GMWB riders and GMDB riders, including return-of-premium GMDB and GMWB riders for its RILA products.
+
+MRBs are measured at fair value at the contract level and can be in either an asset or liability position, depending on certain inputs at the reporting date. MRB assets and liabilities are presented separately within the consolidated statements of financial position. Increases to an asset or decreases to a liability are described as favorable changes to fair value.
+
+Changes in fair value are reported in MRB remeasurement (gain) loss on the consolidated statements of operations. However, the change in fair value related to our own nonperformance risk is reported in OCI. For contracts that contain multiple MRB features, the MRBs are valued on a combined basis using an integrated model.
+
+MRBs are classified as Level 3 fair value measurements as the fair value is based on unobservable inputs. The key assumptions for calculating the fair value of the MRBs are market assumptions such as equity market returns, interest rate levels, market volatility and correlations and policyholder behavior assumptions such as lapse, mortality, utilization and withdrawal patterns. Risk margins are included in the policyholder behavior assumptions. The assumptions are based on a combination of historical data and actuarial judgment. The MRBs are valued using stochastic models that incorporate a spread reflecting our own nonperformance risk.

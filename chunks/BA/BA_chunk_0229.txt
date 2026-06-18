@@ -1,0 +1,15 @@
+[Company: BOEING CO | Ticker: BA | Filing: 10-K]
+
+|                                                   |     |      | January 1    
+ 2024 Balance |     | Net Realized and Unrealized (Losses)/Gains |     |     |      | Net Purchases, Issuances and Settlements |     |    | Net Transfers Into/(Out of) Level 3 |     |      | December 31  
+ 2024 Balance |
+|:--------------------------------------------------|:----|-----:|:-------------|:----|:-------------------------------------------|----:|:----|-----:|:-----------------------------------------|:----|---:|:------------------------------------|:----|-----:|:-------------|
+| Fixed income securities:                          |     |      |              |     |                                            |     |     |      |                                          |     |    |                                     |     |      |              |
+| Corporate                                         |     |  $59 |              |     |                                            | -$3 |     | -$22 |                                          |     |    |                                     |     |  $34 |              |
+| Mortgage backed and asset backed                  |     |  161 |              |     |                                            |   2 |     |    5 |                                          |     | $4 |                                     |     |  172 |              |
+| Sovereign                                         |     |      |              |     |                                            |     |     |    1 |                                          |     |    |                                     |     |    1 |              |
+| Other                                             |     |    3 |              |     |                                            |  -3 |     |      |                                          |     |    |                                     |     |      |              |
+| Cash equivalents and other short-term investments |     |      |              |     |                                            |     |     |    4 |                                          |     |    |                                     |     |    4 |              |
+| Equity securities:                                |     |      |              |     |                                            |     |     |      |                                          |     |    |                                     |     |      |              |
+| Non-U.S. common and preferred stock               |     |      |              |     |                                            |   1 |     |   -1 |                                          |     |    |                                     |     |      |              |
+| Real assets                                       |     |    3 |              |     |                                            |     |     |   -2 |                                          |     |  1 |                                     |     |    2 |              |

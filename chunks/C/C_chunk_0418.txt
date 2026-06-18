@@ -1,0 +1,12 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+(1) Represents the average unemployment rate for the rolling, forward-looking eight quarters in the forecast horizon.
+
+|                  |     | Year-over-year growth rate(1) |     |   |      |     |   |      |     |   |
+|                  |     |                     Full year |     |   |      |     |   |      |     |   |
+| U.S. real GDP    |     |                          2025 |     |   | 2026 |     |   | 2027 |     |   |
+| Forecast at 4Q24 |     |                               | 2.2 | % |      | 2.1 | % |      | 2.2 | % |
+| Forecast at 1Q25 |     |                               | 2.0 |   |      | 1.9 |   |      | 2.0 |   |
+| Forecast at 2Q25 |     |                               | 1.4 |   |      | 1.4 |   |      | 2.0 |   |
+| Forecast at 3Q25 |     |                               | 1.7 |   |      | 1.5 |   |      | 2.0 |   |
+| Forecast at 4Q25 |     |                               | 2.0 |   |      | 1.9 |   |      | 2.0 |   |

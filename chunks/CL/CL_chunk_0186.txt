@@ -1,0 +1,16 @@
+[Company: COLGATE PALMOLIVE CO | Ticker: CL | Filing: 10-K]
+
+|                                                       |     | Level of Valuation 
+ Input              |     | United States |     | Pension Plans |       |     | International |     |   |     |
+|:------------------------------------------------------|:----|:-------------------|:----|:--------------|:----|:--------------|------:|:----|:--------------|:----|:--|----:|
+| Cash and cash equivalents                             |     | Level 1            |     |               |     | $             |   226 |     |               |     | $ |  21 |
+| U.S. common stocks                                    |     | Level 1            |     |               |     |               |     1 |     |               |     |   |   2 |
+| International common stocks                           |     | Level 1            |     |               |     |               |     — |     |               |     |   |  15 |
+| Pooled funds(1)                                       |     | Level 1            |     |               |     |               |    35 |     |               |     |   | 103 |
+| Fixed income securities(2)                            |     | Level 2            |     |               |     |               |   624 |     |               |     |   |  75 |
+| Guaranteed investment contracts(3)                    |     | Level 2            |     |               |     |               |     — |     |               |     |   |  30 |
+|                                                       |     |                    |     |               |     |               |   886 |     |               |     |   | 246 |
+| Investments valued using NAV per share(4)             |     |                    |     |               |     |               |       |     |               |     |   |     |
+| Domestic, developed and emerging markets equity funds |     |                    |     |               |     |               |   223 |     |               |     |   |  28 |
+| Fixed income funds(5)                                 |     |                    |     |               |     |               |    68 |     |               |     |   | 222 |
+| Hedge funds(6)                                        |     |                    |     |               |     |               |     — |     |               |     |   |   7 |

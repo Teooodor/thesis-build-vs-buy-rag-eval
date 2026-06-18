@@ -1,0 +1,22 @@
+[Company: Gen Digital Inc. | Ticker: GEN | Filing: 10-K]
+
+Long-term income taxes payable:
+
+|                                                              | (In millions) |   | March 28, 2025 |     |   | March 29, 2024 |
+|:-------------------------------------------------------------|:--------------|:--|---------------:|:----|:--|---------------:|
+| Unrecognized tax benefits (including interest and penalties) |               | $ |          1,419 |     | $ |          1,346 |
+| Deemed repatriation tax payable                              |               |   |              — |     |   |            139 |
+| Other long-term income taxes                                 |               |   |              1 |     |   |              5 |
+| Total long-term income taxes payable                         |               | $ |          1,420 |     | $ |          1,490 |
+
+Other income (expense), net:
+
+|                                             | (In millions) | Year Ended | March 28, 2025 |     |   | March 29, 2024 |     |   | March 31, 2023 |
+|:--------------------------------------------|:--------------|:-----------|---------------:|:----|:--|---------------:|:----|:--|---------------:|
+| Interest income                             |               | $          |             28 |     | $ |             25 |     | $ |             15 |
+| Foreign exchange gain (loss)(1)             |               |            |              2 |     |   |              3 |     |   |             -8 |
+| Gain (loss) on early extinguishment of debt |               |            |              — |     |   |              — |     |   |             -9 |
+| Gain (loss) on equity investments           |               |            |            -30 |     |   |            -40 |     |   |             -7 |
+| Gain (loss) on sale of properties           |               |            |              — |     |   |              9 |     |   |              — |
+| Other                                       |               |            |             -3 |     |   |              9 |     |   |            -13 |
+| Total other income (expense), net           |               | $          |             -3 |     | $ |              6 |     | $ |            -22 |

@@ -1,0 +1,19 @@
+[Company: EMERSON ELECTRIC CO | Ticker: EMR | Filing: 10-K]
+
+| Operating activities                                                                |     |   |    2023 |     |   2024 |     |   2025 |
+|:------------------------------------------------------------------------------------|:----|:--|--------:|:----|-------:|:----|-------:|
+| Net earnings                                                                        |     | $ |  13,200 |     |  1,955 |     |  2,246 |
+| Earnings from discontinued operations, net of tax                                   |     |   | -10,939 |     |   -350 |     |     -8 |
+| Adjustments to reconcile net earnings to net cash provided by operating activities: |     |   |         |     |        |     |        |
+| Depreciation and amortization                                                       |     |   |   1,051 |     |  1,689 |     |  1,518 |
+| Stock compensation                                                                  |     |   |     250 |     |    260 |     |    263 |
+| Amortization of acquisition-related inventory step-up                               |     |   |       — |     |    231 |     |      — |
+| Pension expense (income)                                                            |     |   |     -71 |     |    -79 |     |    -12 |
+| Pension funding                                                                     |     |   |     -43 |     |    -38 |     |    -46 |
+| Gain on subordinated interest                                                       |     |   |    -161 |     |    -79 |     |      — |
+| Loss on Copeland note receivable                                                    |     |   |       — |     |    279 |     |      — |
+| Changes in operating working capital                                                |     |   |    -148 |     |   -151 |     |     -9 |
+| Other, net                                                                          |     |   |    -429 |     |   -400 |     |   -276 |
+| Cash from continuing operations                                                     |     |   |   2,710 |     |  3,317 |     |  3,676 |
+| Cash from discontinued operations                                                   |     |   |  -2,073 |     |     15 |     |   -578 |
+| Cash provided by operating activities                                               |     |   |     637 |     |  3,332 |     |  3,098 |

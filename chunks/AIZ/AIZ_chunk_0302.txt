@@ -1,0 +1,24 @@
+[Company: ASSURANT, INC. | Ticker: AIZ | Filing: 10-K]
+
+#### 12. Deferred Acquisition Costs
+Information about deferred acquisition costs is as follows as of the dates indicated:
+
+|                   |     | December 31, |     2025 |     |   |     2024 |     |   |     2023 |
+|:------------------|:----|:-------------|---------:|:----|:--|---------:|:----|:--|---------:|
+| Beginning balance |     | $            |  9,992.8 |     | $ |  9,967.2 |     | $ |  9,677.1 |
+| Costs deferred    |     |              |  4,292.8 |     |   |  3,991.2 |     |   |  4,409.8 |
+| Amortization      |     |              | -4,098.0 |     |   | -3,965.6 |     |   | -4,119.7 |
+| Ending balance    |     | $            | 10,187.6 |     | $ |  9,992.8 |     | $ |  9,967.2 |
+
+#### 13. Property and Equipment
+Property and equipment consisted of the following as of the dates indicated:
+
+|                                   |     | December 31, |    2025 |     |   |    2024 |
+|:----------------------------------|:----|:-------------|--------:|:----|:--|--------:|
+| Land                              |     | $            |     4.9 |     | $ |     6.2 |
+| Buildings and improvements        |     |              |   172.8 |     |   |   166.3 |
+| Furniture, fixtures and equipment |     |              |   167.3 |     |   |   117.6 |
+| Software                          |     |              | 1,145.7 |     |   |   979.0 |
+| Total                             |     |              | 1,490.7 |     |   | 1,269.1 |
+| Less accumulated depreciation     |     |              |  -649.0 |     |   |  -500.8 |
+| Total                             |     | $            |   841.7 |     | $ |   768.3 |

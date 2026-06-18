@@ -1,0 +1,26 @@
+[Company: GLOBAL PAYMENTS INC | Ticker: GPN | Filing: 10-K]
+
+<div align='center'>33</div>
+
+{33}------------------------------------------------
+
+## ITEM 1C - CYBERSECURITY
+Processes for the Identification, Assessment, and Management of Material Risks from Cybersecurity Threats
+
+Although Global Payments is unable to eliminate all risks associated with cybersecurity threats and we cannot provide full assurance that our cybersecurity risk management processes will be fully complied with or effective, we have adopted policies and procedures that are designed to facilitate the identification, assessment, and management of those risks, including any such risks that have the potential to be material.
+
+We use multiple mechanisms to identify risks associated with cybersecurity threats, including, but not limited to, the following:
+
+• Our information security program describes three levels of risk assessment exercises to be performed or obtained on a periodic basis by the Information Security function, ranging from enterprise-level to system-level risk assessments;
+
+• Our Information Security function also includes a threat intelligence team that performs continual threat monitoring activities;
+
+• Our Operations and Technology Solutions functions include teams that provide risk review, architectural review, security advisory and application testing services in connection with the development of new solutions, applications and integrations with the potential to create new information technology or information security risks;
+
+• Our Internal Audit function performs annual reviews designed to evaluate selected systems’ compliance with our information security program and/or recognized external control frameworks;
+
+• Independent consultants and auditors evaluate selected systems and applications on an annual basis; and
+
+• All team members are empowered to submit self-identified information security risks for analysis by our internal risk management professionals.
+
+Cybersecurity risks identified through any of the foregoing mechanisms and submitted to our governance, risk, and compliance platforms are assessed by our internal risk management professionals, in collaboration with appropriate subject-matter experts ("SMEs"), pursuant to standards established by our Global Risk Management ("GRM") organization.Our internal risk management professionals work with the SMEs and other stakeholders to establish remediation plans for identified information security risks and to determine when risk acceptance might be a reasonable and appropriate solution. Issues relating to cybersecurity identified by Internal Audit are reported to the Technology Committee of our Board of Directors ("Technology Committee").

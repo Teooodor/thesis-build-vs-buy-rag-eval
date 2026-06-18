@@ -1,0 +1,13 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                    |     | At December 31, 2024 |     |       |        |     |                     |         |     |       |         |
+|:-----------------------------------|:----|:---------------------|:----|:------|-------:|:----|:--------------------|--------:|:----|:------|--------:|
+| $ in millions                      |     |                      |     | Loans |        |     | Lending Commitments |         |     | Total |         |
+| Corporate                          |     |                      |     | $     |  6,889 |     | $                   | 105,824 |     | $     | 112,713 |
+| Secured lending facilities         |     |                      |     |       | 48,842 |     |                     |  20,971 |     |       |  69,813 |
+| Commercial real estate             |     |                      |     |       |  8,412 |     |                     |   1,249 |     |       |   9,661 |
+| Securities-based lending and Other |     |                      |     |       |  2,876 |     |                     |   1,504 |     |       |   4,380 |
+| Total, before ACL                  |     |                      |     | $     | 67,019 |     | $                   | 129,548 |     | $     | 196,567 |
+| ACL                                |     |                      |     | $     |   -730 |     | $                   |    -640 |     | $     |  -1,370 |
+
+Institutional Securities Commercial Real Estate Loans and Lending Commitments By Region

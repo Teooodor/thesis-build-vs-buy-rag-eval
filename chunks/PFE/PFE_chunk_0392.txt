@@ -1,0 +1,9 @@
+[Company: PFIZER INC | Ticker: PFE | Filing: 10-K]
+
+| Summary of the weighted-average assumptions used in the valuation of TSRUs and stock options:                                              
+ Year Ended December 31,                                                                                                                    |     | TSRUs |       | 2025 |     |       | 2024 |     |       | 2023 |     | Stock Options |       | 2025 |     |       | 2024 |     |       | 2023 |
+|:-------------------------------------------------------------------------------------------------------------------------------------------|:----|:------|------:|-----:|:----|------:|-----:|:----|------:|-----:|:----|:--------------|------:|-----:|:----|------:|-----:|:----|------:|-----:|
+| Expected dividend yield(based on a constant dividend yield during the expected term)                                                       |     |       |  6.47 |    % |     |  6.06 |    % |     |  3.80 |    % |     |               |  6.47 |    % |     |  6.06 |    % |     |  3.80 |    % |
+| Risk-free interest rate(based on interpolated yield on U.S. Treasury zero-coupon issues)                                                   |     |       |  4.06 |    % |     |  4.31 |    % |     |  4.08 |    % |     |               |  4.12 |    % |     |  4.32 |    % |     |  4.03 |    % |
+| Expected stock price volatility(based on implied volatility, after consideration of historical volatility)                                 |     |       | 22.39 |    % |     | 26.56 |    % |     | 23.23 |    % |     |               | 22.38 |    % |     | 26.56 |    % |     | 23.23 |    % |
+| TSRUs contractual/stock options expected term, years(based on historical exercise and post-vesting termination patterns for stock options) |     |       |       | 5.00 |     |       | 5.15 |     |       | 5.15 |     |               |       | 6.25 |     |       | 6.50 |     |       | 6.50 |

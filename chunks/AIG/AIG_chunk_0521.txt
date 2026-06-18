@@ -1,0 +1,22 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+• Bornhuetter-Ferguson method: The Bornhuetter-Ferguson method using premiums and paid losses is a combination of the Paid Development method and the Expected Loss Ratio method where the weight given to each method is the reciprocal of the loss development factor. This method normally determines expected loss ratios similar to the method used for the Expected Loss Ratio method. The Bornhuetter-Ferguson method using premiums and incurred losses is similar to the Bornhuetter-Ferguson method using premiums and paid losses except that it uses case-incurred losses.
+
+• Cape Cod method: The Cape Cod method is mechanically similar to the Bornhuetter-Ferguson method with the difference being that the Expected Loss Ratio estimates are determined based on a weighting of the loss estimates that come from the Paid/Incurred Development Methods. This method may be more responsive to recent loss trends than the Bornhuetter-Ferguson method.
+
+• Average Loss method: The Average Loss method multiplies a projected number of ultimate claims by an estimated ultimate severity average loss for each accident year to produce ultimate loss estimates. Since projections of the ultimate number of claims are often less variable than projections of ultimate loss, this method can provide more reliable results for reserve categories where loss development patterns are inconsistent or too variable to be relied on exclusively.
+
+#### AIG | 2025 Form 10-K133
+{134}------------------------------------------------
+
+TABLE OF CONTENTS
+
+ITEM 8 | Notes to Consolidated Financial Statements | 13. Insurance Liabilities
+
+In updating our loss reserve estimates, we consider and evaluate inputs from many sources, including actual claims data, the performance of prior reserve estimates, observed industry trends, our internal peer review processes, including challenges and recommendations from our Enterprise Risk Management group, as well as the views of third-party actuarial firms. We use these inputs to improve our evaluation techniques, and to analyze and assess the change in estimated ultimate loss for each accident year by product line. Our analyses produce a range of indications from various methods, from which we select our best estimate.
+
+In determining the actual carried loss reserves, we consider both the internal actuarial best estimate and numerous other internal and external factors, including:
+
+• an assessment of economic conditions, including real GDP growth, inflation, employment rates or unemployment duration, stock market volatility and changes in corporate bond spreads;
+
+• changes in the legal, regulatory, judicial and social environment, including changes in road safety, public health and cleanup standards;

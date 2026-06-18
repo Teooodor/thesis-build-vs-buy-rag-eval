@@ -1,0 +1,16 @@
+[Company: TARGET CORP | Ticker: TGT | Filing: 10-K]
+
+| Financial Instruments Measured on a Recurring Basis | (millions) |                              | Classification |     | Measurement Level |         |     | Fair Value as of | January 31, 2026 |     |   | February 1, 2025 |
+|:----------------------------------------------------|:-----------|:-----------------------------|:---------------|:----|:------------------|:--------|:----|:-----------------|-----------------:|:----|:--|-----------------:|
+| Assets                                              |            |                              |                |     |                   |         |     |                  |                  |     |   |                  |
+| Short-term investments(a)                           |            | Cash and Cash Equivalents    |                |     |                   | Level 1 |     | $                |            4,611 |     | $ |            3,893 |
+| Prepaid forward contracts(b)                        |            | Other Current Assets         |                |     |                   | Level 1 |     |                  |               18 |     |   |               23 |
+| Liabilities                                         |            |                              |                |     |                   |         |     |                  |                  |     |   |                  |
+| Interest rate swaps(c)                              |            | Other Current Liabilities    |                |     |                   | Level 2 |     |                  |                1 |     |   |                — |
+| Interest rate swaps(c)                              |            | Other Noncurrent Liabilities |                |     |                   | Level 2 |     |                  |               54 |     |   |              125 |
+
+(a) Carrying value approximates fair value because maturities are less than three months.
+
+(b) Initially valued at transaction price. Subsequently valued by reference to the market price of Target common stock.
+
+(c) Valuations are based on observable inputs to the valuation model (e.g., interest rates and credit spreads). See Note 18 for additional information on interest rate swaps.

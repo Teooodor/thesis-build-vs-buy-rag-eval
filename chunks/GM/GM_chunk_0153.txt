@@ -1,0 +1,25 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+<div align='center'>51</div>
+
+{54}------------------------------------------------
+
+|                                          |     | Auditing management’s estimate of the residual value of leased vehicles involved a high degree of judgment. Management’s estimate is based, in part, on third-party data which considers inputs including recent auction values and assumptions regarding the expected future volume of leased vehicles that will be returned to the Company, used vehicle prices, manufacturer incentive programs and fuel prices. Realization of the residual values is dependent on the future ability to market the vehicles under future prevailing market conditions. |
+| How we addressed the matter in our audit |     | We evaluated the design and tested the operating effectiveness of the Company’s controls over the lease residual estimation process, including controls over management’s review of residual value estimates obtained from the Company’s third-party provider and other significant assumptions.                                                                                                                                                                                                                                                            |
+|                                          |     | Our procedures also included, among others, independently recalculating depreciation related to equipment on operating leases and performing sensitivity analyses related to significant assumptions. We also performed hindsight analyses to assess the propriety of management’s estimate of residual values, as well as tested the completeness and accuracy of data from underlying systems, data warehouses and third parties that are used in the estimation models.                                                                                  |
+
+| /s/ Ernst & Young LLP                               |
+| We have served as the Company's auditor since 2017. |
+| Detroit, Michigan                                   |
+| January 27, 2026                                    |
+
+<div align='center'>52</div>
+
+{55}------------------------------------------------
+
+### REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+To the Shareholders and the Board of Directors of General Motors Company
+
+Opinion on Internal Control Over Financial Reporting
+
+We have audited General Motors Company and subsidiaries’ internal control over financial reporting as of December 31, 2025, based on criteria established in Internal Control-Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework) (the COSO criteria). In our opinion, General Motors Company and subsidiaries (the Company) maintained, in all material respects, effective internal control over financial reporting as of December 31, 2025, based on the COSO criteria.

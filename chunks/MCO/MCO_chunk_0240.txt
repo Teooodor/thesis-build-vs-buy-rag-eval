@@ -1,0 +1,27 @@
+[Company: MOODYS CORP /DE/ | Ticker: MCO | Filing: 10-K]
+
+The cumulative amount of net investment hedge and cash flow hedge gains (losses) remaining in AOCL is as follows:
+
+|                             |     | Cumulative Gains (Losses), net of tax | December 31, 2025 |     |   | December 31, 2024 |
+|:----------------------------|:----|:--------------------------------------|------------------:|:----|:--|------------------:|
+| Net investment hedges       |     |                                       |                   |     |   |                   |
+| Cross currency swaps        |     | $                                     |              -161 |     | $ |               178 |
+| FX forwards                 |     |                                       |                29 |     |   |                29 |
+| Long-term debt              |     |                                       |               -62 |     |   |                68 |
+| Total net investment hedges |     |                                       |              -194 |     |   |               275 |
+| Cash flow hedges            |     |                                       |                   |     |   |                   |
+| Interest rate contracts     |     |                                       |               -42 |     |   |               -43 |
+| Cross currency swaps        |     |                                       |                 1 |     |   |                 1 |
+| Total cash flow hedges      |     |                                       |               -41 |     |   |               -42 |
+| Total net gain in AOCL      |     | $                                     |              -235 |     | $ |               233 |
+
+#### 92MOODY'S2025 10-K
+{92}------------------------------------------------
+
+Derivatives not designated as accounting hedges:
+
+Foreign exchange forwards
+
+The Company also enters into foreign exchange forward contracts to mitigate the change in fair value on certain assets and liabilities denominated in currencies other than a subsidiary’s functional currency. These forward contracts are not designated as accounting hedges under the applicable sections of ASC Topic 815. Accordingly, changes in the fair value of these contracts are recognized immediately in other non-operating income, net in the Company’s consolidated statements of operations along with the FX gain or loss recognized on the assets and liabilities denominated in a currency other than the subsidiary’s functional currency. These contracts have expiration dates at various times through July 2025.
+
+The following table summarizes the notional amounts of the Company’s outstanding foreign exchange forwards:

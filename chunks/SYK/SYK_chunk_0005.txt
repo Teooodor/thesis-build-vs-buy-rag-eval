@@ -1,0 +1,30 @@
+[Company: STRYKER CORP | Ticker: SYK | Filing: 10-K]
+
+| PART I   |                                                                                                                  |    |
+| Item 1.  | Business                                                                                                         |  1 |
+| Item 1A. | Risk Factors                                                                                                     |  5 |
+| Item 1B. | Unresolved Staff Comments                                                                                        | 12 |
+| Item 1C. | Cybersecurity                                                                                                    | 12 |
+| Item 2.  | Properties                                                                                                       | 12 |
+| Item 3.  | Legal Proceedings                                                                                                | 12 |
+| Item 4.  | Mine Safety Disclosures                                                                                          | 12 |
+| PART II  |                                                                                                                  |    |
+| Item 5.  | Market for the Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities | 13 |
+| Item 6.  | Selected Financial Data                                                                                          | 14 |
+| Item 7.  | Management’s Discussion and Analysis of Financial Condition and Results of Operations                            | 15 |
+| Item 7A. | Quantitative and Qualitative Disclosures About Market Risk                                                       | 24 |
+| Item 8.  | Financial Statements and Supplementary Data                                                                      | 25 |
+|          | Report of Independent Registered Public Accounting Firm (PCAOB ID:42)                                            | 25 |
+|          | Consolidated Statements of Earnings                                                                              | 27 |
+|          | Consolidated Statements of Comprehensive Income                                                                  | 27 |
+|          | Consolidated Balance Sheets                                                                                      | 28 |
+|          | Consolidated Statements of Shareholders’ Equity                                                                  | 29 |
+|          | Consolidated Statements of Cash Flows                                                                            | 30 |
+|          | Notes to Consolidated Financial Statements                                                                       | 31 |
+| Item 9.  | Changes in and Disagreements With Accountants on Accounting and Financial Disclosure                             | 45 |
+| Item 9A. | Controls and Procedures                                                                                          | 45 |
+| Item 9B. | Other Information                                                                                                | 46 |
+| Item 9C. | Disclosure Regarding Foreign Jurisdictions That Prevent Inspections                                              | 46 |
+| PART III |                                                                                                                  |    |
+| Item 10. | Directors, Executive Officers and Corporate Governance                                                           | 46 |
+| Item 11. | Executive Compensation                                                                                           | 46 |

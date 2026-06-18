@@ -1,0 +1,22 @@
+[Company: PEPSICO INC | Ticker: PEP | Filing: 10-K]
+
+|                                                      |     |   |       | Amount |     |      | Tax Rate |
+|:-----------------------------------------------------|:----|:--|------:|:-------|:----|-----:|:---------|
+| U.S. Federal statutory tax                           |     | $ | 2,151 |        |     | 21.0 | %        |
+| State income tax, net of U.S. Federal tax benefit(a) |     |   |    25 |        |     |  0.2 |          |
+| Changes in valuation allowances                      |     |   |    12 |        |     |  0.1 |          |
+| Foreign tax effects                                  |     |   |       |        |     |      |          |
+| Ireland                                              |     |   |       |        |     |      |          |
+| Statutory income tax rate differential               |     |   |  -119 |        |     | -1.2 |          |
+| Other                                                |     |   |    24 |        |     |  0.2 |          |
+| Singapore                                            |     |   |       |        |     |      |          |
+| Tax incentive                                        |     |   |  -113 |        |     | -1.1 |          |
+| Other                                                |     |   |   -26 |        |     | -0.3 |          |
+| Switzerland                                          |     |   |       |        |     |      |          |
+| Changes in valuation allowances                      |     |   |  -149 |        |     | -1.5 |          |
+| Other                                                |     |   |    32 |        |     |  0.3 |          |
+| Bermuda                                              |     |   |       |        |     |      |          |
+| Statutory income tax rate differential               |     |   |  -310 |        |     | -3.0 |          |
+| Other foreign jurisdictions                          |     |   |    21 |        |     |  0.2 |          |
+| Effect of cross-border tax laws(b)                   |     |   |       |        |     |      |          |
+| Transfer pricing adjustments                         |     |   |   128 |        |     |  1.3 |          |

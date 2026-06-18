@@ -1,0 +1,25 @@
+[Company: PNC FINANCIAL SERVICES GROUP, INC. | Ticker: PNC | Filing: 10-K]
+
+The following table includes NII sensitivity results as of December 31, 2025 and 2024:
+
+### Table 33: Net Interest Income Sensitivity Analysis
+|                                                             |     |     | December 31, 2025 |     |      | December 31, 2024 |
+|:------------------------------------------------------------|:----|----:|:------------------|:----|-----:|:------------------|
+| Net Interest Income Sensitivity Simulation (a)              |     |     |                   |     |      |                   |
+| Effect on NII in the first year from shocked interest rate: |     |     |                   |     |      |                   |
+| 200 basis point instantaneous increase                      |     | 2.0 | %                 |     | -0.6 | %                 |
+| 200 basis point instantaneous decrease                      |     |     | (2.9)%            |     | -0.5 | %                 |
+
+(a) The effect on NII in the first year from a 100 basis point instantaneous increase or decrease is approximately half of the disclosed results for the 200 basis point scenarios.
+
+When forecasting NII, we make certain key assumptions that can materially impact the resulting sensitivities, including the following:
+
+Future Balance Sheet Composition: Our balance sheet composition is dynamic and based on our forecasted expectations. The projected balance sheet composition by the end of year one is generally consistent with the spot composition at December 31, 2025.
+
+Balance Sheet Forecast: Our balance sheet forecast is based on various assumptions that include key interest rate risk aspects such as loan and deposit growth, as well as mix, and is consistent with our guidance.
+
+Deposit Betas: Deposit pricing changes are primarily driven by changes in the Federal Funds rate. PNC’s cumulative deposit beta was 41% through December 2025. We define the cumulative deposit beta as the change in deposit rate paid on total interest-bearing deposits divided by the change in the upper level of the average stated Federal Funds rate range since August 2024, the start of the current easing rate cycle. For rate sensitivity purposes, PNC assumes the cumulative deposit beta will increase modestly
+
+from the current level. For interest rate risk modeling, PNC uses dynamic beta models to adjust assumed repricing sensitivity
+
+depending on market rate levels as well as other factors. The dynamic beta assumptions reflect historical experience as well as future

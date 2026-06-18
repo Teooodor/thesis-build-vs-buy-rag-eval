@@ -1,0 +1,15 @@
+[Company: AVALONBAY COMMUNITIES INC | Ticker: AVB | Filing: 10-K]
+
+<div align='center'>20</div>
+
+{22}------------------------------------------------
+
+We utilize third-party service providers to enhance our CSP, including engaging them annually to assess our CSP against the NIST CSF.We use one or more third-party managed security solution providers, who provide us with threat intelligence information and managed threat detection and response capabilities. We have also engaged a third party to assist with associate cybersecurity training.Additionally, we have engaged outside breach response legal counsel to assist the Company with cybersecurity counseling and incident response.
+
+Although we have not experienced any material cybersecurity incidents, a future incident could materially affect us.We rely on information technology to process, transmit and store electronic information, and to manage or support a variety of business processes, including financial transactions, PII, and resident and lease data. Our business requires us and some of our vendors to use and store PII and other confidential and sensitive information of our residents and associates. Any failure in or breach of our operational or information security systems or those of our vendors as a result of cyber-attacks or other security incidents could materially adversely impact our operations and financial position, including disruption of our operations caused by an inability to access network systems, disclosure or misuse of confidential or proprietary information (including PII of our residents and/or associates), damage to our reputation, and/or potentially significant legal and/or financial liabilities and penalties.
+
+You should carefully review Part I, Item 1A. "Risk Factors" of this Form 10-K for a discussion of the risks to the Company related to cybersecurity.
+
+Governance
+
+Our cybersecurity team is led by our Senior Director of Cybersecurity, who has over 15 years of experience with IT and cybersecurity.The cybersecurity team reports to our Senior Vice President-Chief Digital Officer. The Senior Director of Cybersecurity and the Senior Vice President-Chief Digital Officer are part of, and work with, a management Cybersecurity Steering Committee ("CSC"),which meets regularly. The CSC works to ensure strategic alignment of the CSP with our business objectives and priorities. The CSC is chaired by the Senior Director of Cybersecurity and is composed of our Chief Financial Officer, Chief Operating Officer, General Counsel and senior members of our finance, legal, IT, risk management and internal audit teams. The Company has designated an incident response team and defined criteria to guide responses to cybersecurity incidents.

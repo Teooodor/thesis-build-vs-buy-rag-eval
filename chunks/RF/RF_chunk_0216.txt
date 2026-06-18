@@ -1,0 +1,29 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+The interest-bearing deposit beta is calibrated using the experience from prior rate cycles and is dynamic across both interest rate level and time. The parallel, instantaneous +100 basis point and -100 basis point shock scenarios in Table 25 both incorporate an incremental beta between 35 and 40 percent when compared to the base case scenario. Incremental deposit pricing outperformance or underperformance of 5 percent in a parallel, instantaneous 100 basis point shock would increase or decrease net interest income by approximately $46 million.
+
+The table below summarizes Regions' positioning over the next 12 months in various parallel yield curve shifts (i.e., all yield curve tenors move by the same magnitude). The scenarios are inclusive of all interest rate hedging activities. More information regarding hedges is disclosed in Table 26 and its accompanying description.
+
+#### Table 25—Interest Rate Sensitivity
+| Gradual Change in Interest Rates       |     | Estimated Annual Change 
+ in Net Interest Income  
+ December 31, 2025(1)(2) 
+ (In millions)           |     |
+|:---------------------------------------|:----|:------------------------|----:|
+| + 200 basis points                     |     | $                       |  78 |
+| + 100 basis points                     |     |                         |  39 |
+| - 100 basis points                     |     |                         | -40 |
+| - 200 basis points                     |     |                         | -66 |
+| Instantaneous Change in Interest Rates |     |                         |     |
+| + 200 basis points                     |     | $                       |   5 |
+| + 100 basis points                     |     |                         |  11 |
+| - 100 basis points                     |     |                         | -18 |
+| - 200 basis points                     |     |                         | -13 |
+
+________
+
+(1) Disclosed interest rate sensitivity levels represent the 12-month forward looking net interest income changes as compared to market forward rate cases and include expected balance sheet growth and remixing.
+
+(2) Active hedges, including forward starting hedges, are included in the sensitivity analysis to the extent that they fall within the measurement horizon.
+
+While not depicted in the table above, interest rate movements may also have an impact on the value of Regions’ securities portfolio, which can directly impact the carrying value of shareholders’ equity.

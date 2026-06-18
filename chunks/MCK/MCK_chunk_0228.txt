@@ -1,0 +1,24 @@
+[Company: MCKESSON CORP | Ticker: MCK | Filing: 10-K]
+
+| (In millions)                                    
+ Change in benefit obligations                    |     | Years Ended March 31, 
+ 2025                  |     |     | 2024 |     |
+|:-------------------------------------------------|:----|:----------------------|----:|:----|:-----|----:|
+| Benefit obligation at beginning of period(1)     |     | $                     | 174 |     | $    | 172 |
+| Service cost                                     |     |                       |   2 |     |      |   2 |
+| Interest cost                                    |     |                       |   7 |     |      |   8 |
+| Actuarial loss                                   |     |                       |   2 |     |      |   — |
+| Benefits paid                                    |     |                       |  -8 |     |      |  -9 |
+| Curtailment/settlement(2)                        |     |                       | -96 |     |      |   — |
+| Divestitures(3)                                  |     |                       |  -6 |     |      |   — |
+| Foreign exchange impact and other                |     |                       |   2 |     |      |   1 |
+| Benefit obligation at end of period(1)           |     | $                     |  77 |     | $    | 174 |
+| Change in plan assets                            |     |                       |     |     |      |     |
+| Fair value of plan assets at beginning of period |     | $                     | 171 |     | $    | 174 |
+| Actual return on plan assets                     |     |                       |   — |     |      |  -1 |
+| Employer and participant contributions           |     |                       |   4 |     |      |   5 |
+| Benefits paid                                    |     |                       |  -8 |     |      |  -9 |
+| Settlement(2)                                    |     |                       | -96 |     |      |   — |
+| Divestitures(3)                                  |     |                       |  -6 |     |      |   — |
+| Foreign exchange impact and other                |     |                       |   1 |     |      |   2 |
+| Fair value of plan assets at end of period       |     | $                     |  66 |     | $    | 171 |

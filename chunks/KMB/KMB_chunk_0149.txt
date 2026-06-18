@@ -1,0 +1,14 @@
+[Company: KIMBERLY CLARK CORP | Ticker: KMB | Filing: 10-K]
+
+Components of Net Periodic Benefit Cost
+
+|                                      |     | Pension Benefits       
+ Year Ended December 31 | 2025 |     |   | 2024 |     |   | 2023 |     | Other Benefits | 2025 |     |   | 2024 |     |   | 2023 |
+|:-------------------------------------|:----|:-----------------------|-----:|:----|:--|-----:|:----|:--|-----:|:----|:---------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Service cost                         |     | $                      |   10 |     | $ |   11 |     | $ |   11 |     | $              |    4 |     | $ |    4 |     | $ |    4 |
+| Interest cost                        |     |                        |  116 |     |   |  114 |     |   |  120 |     |                |   29 |     |   |   28 |     |   |   30 |
+| Expected return on plan assets(a)    |     |                        | -123 |     |   | -123 |     |   | -127 |     |                |    — |     |   |    — |     |   |    — |
+| Recognized net actuarial (gain) loss |     |                        |   44 |     |   |   40 |     |   |   39 |     |                |   -4 |     |   |    — |     |   |   -3 |
+| Settlements and curtailments         |     |                        |    4 |     |   |    2 |     |   |   35 |     |                |    — |     |   |    — |     |   |    — |
+| Other                                |     |                        |    — |     |   |    — |     |   |    — |     |                |    — |     |   |    — |     |   |    1 |
+| Net periodic benefit cost            |     | $                      |   51 |     | $ |   44 |     | $ |   78 |     | $              |   29 |     | $ |   32 |     | $ |   32 |

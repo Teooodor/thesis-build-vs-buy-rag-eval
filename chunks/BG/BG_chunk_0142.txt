@@ -1,0 +1,15 @@
+[Company: Bunge Global SA | Ticker: BG | Filing: 10-K]
+
+|                                         |     |            |        Year Ended 
+ December 31, 2025 |     |             |      |     |            |        Year Ended 
+ December 31, 2024 |     |             |     |
+|:----------------------------------------|:----|:-----------|------------------:|:----|:------------|-----:|:----|:-----------|------------------:|:----|:------------|----:|
+| (US$ in millions)                       |     | Fair Value |                   |     | Market Risk |      |     | Fair Value |                   |     | Market Risk |     |
+| Highest daily aggregated position value |     | $          |             1,307 |     | $           | -131 |     | $          |               762 |     | $           | -76 |
+| Lowest daily aggregated position value  |     | $          |              -611 |     | $           |  -61 |     | $          |              -407 |     | $           | -41 |
+
+#### Ocean Freight Risk
+Ocean freight represents a significant portion of our operating costs. The market price for ocean freight varies depending on the supply and demand for ocean vessels, global economic conditions, inflationary pressure, and other factors. We enter into time charter agreements for time on ocean freight vessels based on forecasted requirements for the purpose of transporting agricultural commodities. Our time charter agreements generally have terms ranging from two months to approximately five years. We use financial derivatives, generally freight forward agreements, to hedge portions of our ocean freight costs. The ocean freight derivatives are included in Other current assets and Other current liabilities on the consolidated balance sheets at fair value.
+
+#### Energy Risk
+We purchase various energy commodities such as electricity, natural gas, and bunker fuel, which are used to operate our manufacturing facilities and ocean freight vessels. These energy commodities are subject to price risk, including inflationary pressures. We use financial derivatives, including exchange traded and OTC swaps and options for various purposes, including to manage our exposure to volatility in energy costs and market prices. These energy derivatives are included in Other current assets and Other current liabilities on the consolidated balance sheets at fair value.

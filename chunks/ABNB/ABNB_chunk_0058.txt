@@ -1,0 +1,15 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+We must comply with economic and trade sanctions from governments where we operate, including U.S. agencies like the U.S. Treasury Department’s Office of Foreign Assets Control (“OFAC”), the Council of the European Union, the Office of Financial Sanctions Implementation of His Majesty’s Treasury in the United Kingdom (“OFSI”), and Luxembourg's Ministry of Finance. These sanctions restrict transactions or dealings with certain countries, regions, and governments, and certain individuals or entities, such as those operating, organized, or resident in certain countries or regions or those listed on OFAC’s List of Specially Designated Nationals and Blocked Persons. Future sanctions in key business areas could materially impact our business, results of operations, and financial condition.
+
+<div align='center'>19</div>
+
+{21}------------------------------------------------
+
+To comply, we maintain and regularly update internal controls and report to OFAC, OFSI, and Luxembourg authorities on blocked or rejected payments and potential violations. These controls do not guarantee that transactions inconsistent with applicable sanctions laws will not occur. Any breaches or investigations could lead to claims or actions against us, affecting our business, results of operations, and financial condition. As we grow and as regulations evolve, we may need to invest further in our internal controls or adjust our operations.
+
+We are subject to payment network rules , and any material modification of our payment card acceptance privileges could have a material adverse effect on our business, results of operations, and financial condition.
+
+The loss of our credit and debit card acceptance privileges or the significant modification of the terms under which we obtain card acceptance privileges would significantly limit our business model since a vast majority of our guests pay using credit or debit cards. We must comply with payment card network rules, including the Payment Card Industry Data Security Standards (the “PCI DSS”), which requires robust internal controls over the use, storage, and transmission of card data to help prevent fraud. Compliance demands significant resources and ongoing attention, and any system failures could materially adversely affect our business, results of operations, and financial condition.
+
+Non-compliance with PCI DSS or payment network rules could breach our contracts with payment processors, leading to fines, penalties, and potential loss of card processing capabilities. Payment networks may also change rules, causing operational disruptions and compliance challenges. We cannot guarantee the maintenance of our card acceptance privileges or the prevention of data or security breaches, illegal or improper use of our payments platform, or the theft, loss, or misuse of card data or the maintenance of card acceptance privileges.

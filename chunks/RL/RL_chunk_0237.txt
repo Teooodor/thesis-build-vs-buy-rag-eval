@@ -1,0 +1,17 @@
+[Company: RALPH LAUREN CORP | Ticker: RL | Filing: 10-K]
+
+Cash Flow Hedges
+
+The Company uses forward foreign currency exchange contracts to mitigate its risk related to exchange rate fluctuations on inventory transactions made in an entity's non-functional currency. To the extent designated as cash flow hedges, related gains or losses on such instruments are initially deferred in equity as a component of AOCI and are subsequently recognized within cost of goods sold in the consolidated statements of operations when the related inventory is sold.
+
+If a derivative instrument is dedesignated or if hedge accounting is discontinued because the instrument is not expected to be highly effective in hedging the designated exposure, any further gains (losses) are recognized in earnings each period within other income (expense), net. Upon discontinuance of hedge accounting, the cumulative change in fair value of the derivative instrument recorded in AOCI is recognized in earnings when the related hedged item affects earnings, consistent with the hedging strategy, unless the related forecasted transaction is probable of not occurring, in which case the accumulated amount is immediately recognized within other income (expense), net.
+
+Hedges of Net Investments in Foreign Operations
+
+The Company periodically uses cross-currency swap contracts to reduce risk associated with exchange rate fluctuations on certain of its net investments in foreign subsidiaries. Changes in the fair values of such derivative instruments that are designated as hedges of net investments in foreign operations are recorded in equity as a component of AOCI in the same manner as foreign currency translation adjustments. In assessing the effectiveness of such hedges, the Company uses a method based on changes in spot rates to measure the impact of foreign currency exchange rate fluctuations on both its foreign subsidiary net investment and the related hedging instrument. Under this method, changes in the fair value of the hedging instrument other than those due to changes in the spot rate are initially recorded in AOCI as a translation adjustment and are amortized into earnings as interest expense using a systematic and rational method over the instrument's term. Changes in fair value associated with the effective portion (i.e., those due to changes in the spot rate) are recorded in AOCI as a translation adjustment and are released and recognized in earnings only upon the sale or liquidation of the hedged net investment.
+
+Undesignated Hedges
+
+The Company uses undesignated hedges primarily to hedge foreign currency exchange rate risk related to third-party and intercompany balances and exposures. Changes in the fair values of such instruments are recognized in earnings each period within other income (expense), net.
+
+See Note 13 for further discussion of the Company's derivative financial instruments.

@@ -1,0 +1,27 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+The Registrants manage their MTM risk on a portfolio basis based upon the delivery period of their contracts and the individual components of the risks within each contract. Accordingly, the Registrants record and manage the energy purchase and sale obligations under their contracts in separate components based on the commodity (e.g. electricity or natural gas), the product (e.g. electricity for delivery during peak or off-peak hours), the delivery location (e.g. by region), the risk profile (e.g. forward or option), and the delivery period (e.g. by month and year).
+
+The Registrants have established a fair value hierarchy that prioritizes the inputs to valuation techniques used to measure fair value in three broad levels. The fair value hierarchy gives the highest priority to quoted prices (unadjusted) in active markets for identical assets or liabilities (Level 1) and the lowest priority to unobservable inputs (Level 3). For further discussion of the fair value hierarchy, see Note 12 to the Consolidated Financial Statements, "Fair Value."
+
+The following table provides details on changes in DTE Energy's MTM net asset (or liability) position:
+
+|                                                          |     | Total         
+ (In millions) |      |
+|:---------------------------------------------------------|:----|:--------------|-----:|
+| MTM at December 31, 2024                                 |     | $             |   72 |
+| Reclassified to realized upon settlement                 |     |               | -369 |
+| Changes in fair value recorded to income                 |     |               |  373 |
+| Amounts recorded to unrealized income                    |     |               |    4 |
+| Changes in fair value recorded in Regulatory liabilities |     |               |   19 |
+| Amounts recorded in other comprehensive income, pretax   |     |               |  -17 |
+| Change in collateral                                     |     |               |  -13 |
+| Purchases                                                |     |               |   15 |
+| MTM at December 31, 2025                                 |     | $             |   80 |
+
+<div align='center'>50</div>
+
+{53}------------------------------------------------
+
+#### Table of Contents
+The table below shows the maturity of DTE Energy's MTM positions. The positions from 2029 and beyond principally represent longer tenor gas structured transactions:

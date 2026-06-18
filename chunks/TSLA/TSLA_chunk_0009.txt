@@ -1,0 +1,24 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+<div align='center'>2</div>
+
+{5}------------------------------------------------
+
+#### Energy Generation and Storage
+
+#### Energy Storage Products
+Powerwall and Megapack are our lithium-ion battery energy storage products. Powerwall, which we sell and lease to customers, as well as through channel partners, is designed to store energy at homes or small commercial facilities. Megapack is an energy storage solution for commercial, industrial, utility and energy generation customers, multiple of which may be grouped together to form larger installations of gigawatt hours (“GWh”) or greater capacity. As AI infrastructure drives rapid load growth, Megapack helps to, among other things, increase utilization of existing generation and transmission capacity, resulting in a more efficient use of the electric grid.
+
+We also continue to develop software capabilities for remotely controlling and dispatching our energy storage systems across a wide range of markets and applications, including through our real-time energy control and optimization platforms for Megapack batteries (Autobidder) and distributed energy resources like Powerwall (Powerhub).
+
+#### Energy Generation Offerings
+We sell energy generation systems directly to customers and also through channel partners. We design and manufacture certain components for our energy generation products, including solar panels and Solar Roof, which combines premium glass roof tiles with energy generation. We also purchase many components for our energy generation systems from various third-party manufacturers to provide for competitive pricing and adequate supply.
+
+#### Technology
+
+#### Automotive
+Self-Driving Development and Artificial Intelligence
+
+We use AI to develop real-world applications, such as autonomous driving solutions and robots. We utilize vision-based technologies, systems and software to train our artificial neural networks, which are accelerated by our own in-house, custom designed inference chips. We are also applying our artificial intelligence learnings from self-driving technology to Bots, such as Optimus, a general purpose, autonomous humanoid robot in development.
+
+Currently, we offer in our customer vehicles certain advanced driver assistance systems. Although at present, same as in the past, the driver is responsible for remaining fully engaged in the driving operation, these systems provide safety and convenience functionality that may relieve drivers of many tedious and potentially dangerous aspects of road travel much like the system that airplane pilots use, when conditions permit. As with other vehicle systems, we improve these functions in our customer vehicles through over-the-air software updates. Every Tesla vehicle delivered today is designed for autonomy, and we believe our capabilities and advancements in AI differentiate us from our competitors.

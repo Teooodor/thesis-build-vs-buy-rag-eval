@@ -1,0 +1,16 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+| ​                                                                     | ​ | ​      |    ​ | ​ | ​        |   ​ | ​ | ​      |    ​ | ​ |
+| ​                                                                     | ​ | Before |      | ​ | Tax      |     | ​ | After  |      |   |
+| ​                                                                     | ​ | Tax    |      | ​ | -Expense |     | ​ | Tax    |      |   |
+| ​                                                                     |   | Amount |      |   | Credit   |     |   | Amount |      |   |
+| 2024                                                                  |   | ​      |    ​ |   | ​        |   ​ |   | ​      |    ​ | ​ |
+| Cumulative translation adjustment                                     | ​ | $      | -147 | ​ | $        |  12 | ​ | $      | -135 | ​ |
+| Unrealized gain (loss) on derivatives:                                | ​ | ​      |    ​ | ​ | ​        |   ​ | ​ | ​      |    ​ | ​ |
+| Unrealized hedging gain (loss)                                        | ​ |        |  -10 | ​ | ​        |   2 | ​ |        |   -8 | ​ |
+| Reclassification of realized (gain) loss to Interest expense          | ​ | ​      |  -71 | ​ |          |  15 | ​ | ​      |  -56 | ​ |
+| Net unrealized gain (loss) on derivatives                             | ​ |        |  -81 | ​ |          |  17 | ​ |        |  -64 | ​ |
+| Unrealized gain (loss) on debt securities:                            | ​ | ​      |    ​ | ​ | ​        |   ​ | ​ | ​      |    ​ | ​ |
+| Unrealized holding gain (loss)                                        | ​ |        |   45 | ​ |          |  -8 | ​ |        |   37 | ​ |
+| Reclassification of realized (gain) loss to Other income              | ​ | ​      |   -1 | ​ |          |   ​ | ​ | ​      |   -1 | ​ |
+| Net unrealized gain (loss) on debt securities                         | ​ |        |   44 | ​ |          |  -8 | ​ |        |   36 | ​ |

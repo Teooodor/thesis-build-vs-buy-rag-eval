@@ -1,0 +1,14 @@
+[Company: Moderna, Inc. | Ticker: MRNA | Filing: 10-K]
+
+Targeting elements: Enabling tissue-targeted translation: All nucleated cells in the body are capable of translating mRNA, resulting in pharmacologic activity in any cell in which mRNA is delivered and translated. To minimize or prevent potential off-target effects, our platform employs technologies that regulate mRNA translation in select cell types. Cells often contain short RNA sequences, called microRNAs or miRNAs, that bind to mRNA to regulate protein translation at the mRNA level. Different cell types have different concentrations of specific microRNAs, in effect giving cells a microRNA signature. microRNA binding directly to mRNA effectively silences or reduces mRNA translation and promotes mRNA degradation. We design microRNA binding sites into the 3’-UTR of our potential mRNA medicines so that if our mRNA is delivered to cells with such microRNAs, it will be minimally translated and rapidly degraded.
+
+#### Our platform: Delivery science
+Our mRNA can, in specific instances, be delivered by direct injection to a tissue in a simple saline formulation without lipid nanoparticles (LNPs) to locally produce small amounts of pharmacologically active protein. However, the blood and interstitial fluids in humans contain significant RNA degrading enzymes that rapidly degrade any extracellular mRNA and prevent broader distribution without LNPs. Additionally, cell membranes tend to act as a significant barrier to entry of large, negatively-charged molecules such as mRNA. We have therefore invested heavily in delivery science and have developed LNP technologies to enable delivery of larger quantities of mRNA to target tissues.
+
+LNPs are generally composed of four components: an amino lipid, a phospholipid, cholesterol, and a pegylated-lipid (PEG-lipid). Each component, as well as the overall composition, or mix of components, contributes to the properties of each LNP system. LNPs containing mRNA injected into the body rapidly bind proteins that can drive uptake of LNPs into cells. Once internalized in endosomes within cells, the LNPs are designed to escape the endosome and release their mRNA cargo into the cell cytoplasm, where the mRNA can be translated to make a protein and have the desired therapeutic effect. Any mRNA and LNP components that do not escape the endosome are typically delivered to lysosomes where they are degraded by the natural process of cellular digestion.
+
+<div align='center'>9</div>
+
+{9}------------------------------------------------
+
+Table of Contents

@@ -1,0 +1,9 @@
+[Company: FASTENAL CO | Ticker: FAST | Filing: 10-K]
+
+<div align='center'>4</div>
+
+{6}------------------------------------------------
+
+Our weighted FMI measure combines signings and installations of FASTBin and FASTVend in a standardized machine equivalent unit (MEU) based on the expected output of each type of device. We do not include FASTStock in this measurement because scanned stocking locations can take many forms, such as bins, shelves, cabinets, pallets, etc., that cannot be converted into a standardized MEU. This conversion takes the targeted monthly throughput of each FMI device signed or installed and compares it to the $2,000 target monthly throughput of our FAST 5000 vending device. For example, an RFID enclosure, with target monthly sales of $2,000 would be counted as '1.00' machine equivalent ($2,000/$2,000 = 1.00). An infrared bin, with target monthly sales of $40, would be counted as '0.02' machine equivalent ($40/$2,000 = 0.02).
+
+The table below summarizes the signings and installations of, and sales through, our FMI devices.

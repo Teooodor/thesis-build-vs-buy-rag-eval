@@ -1,0 +1,20 @@
+[Company: Mastercard Inc | Ticker: MA | Filing: 10-K]
+
+PART II
+
+ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA - NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+
+Stock Options
+
+Options expire ten yearsfrom the date of grant and vest ratably over three years. For Options granted, a participant’s unvested awards are forfeited upon termination; however, in the event a participant terminates employment due to disability or retirement more than seven monthsafter receiving the award, the participant retains all of their awards without providing additional service to the Company. Retirement eligibility is dependent upon age and years of service. Compensation expense is recognized over the vesting period as stated in the LTIP.
+
+The fair value of each Option is estimated on the date of grant using a Black-Scholes option pricing model. The following table presents the weighted-average assumptions used in the valuation and the resulting weighted-average fair value per Option granted for the years ended December 31:
+
+|                                                |     | 2025 |        |      |     | 2024 |        |      |     | 2023 |        |      |
+| Risk-free rate of return                       |     |      |    4.1 |    % |     |      |    4.2 |    % |     |      |    4.2 |    % |
+| Expected term (in years)                       |     |      |        | 6.00 |     |      |        | 6.00 |     |      |        | 6.00 |
+| Expected volatility                            |     |      |   27.4 |    % |     |      |   28.7 |    % |     |      |   29.5 |    % |
+| Expected dividend yield                        |     |      |    0.5 |    % |     |      |    0.6 |    % |     |      |    0.6 |    % |
+| Weighted-average fair value per Option granted |     |    $ | 192.87 |      |     |    $ | 164.66 |      |     |    $ | 123.22 |      |
+
+The risk-free rate of return was based on the U.S. Treasury yield curve in effect on the date of grant. The expected term and the expected volatility were based on historical Mastercard information. The expected dividend yields were based on the Company’s expected annual dividend rate on the date of grant.

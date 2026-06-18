@@ -1,0 +1,21 @@
+[Company: EOG RESOURCES INC | Ticker: EOG | Filing: 10-K]
+
+(1) This settlement index is used to fix the differential between pricing at the Houston Ship Channel and NYMEX Henry Hub prices.
+
+<div align='center'>F-31</div>
+
+{93}------------------------------------------------
+
+| Natural Gas Collar Contracts     
+ Period                           |     | Settlement Index |     | Contracts Sold        
+ Volume                
+ (MMBtud in thousands) |     |     | Weighted Average Price 
+ ($/MMBtu)              
+ Ceiling Price          |      |     | Floor Price |      |
+|:---------------------------------|:----|:-----------------|:----|:----------------------|----:|:----|:-----------------------|-----:|:----|:------------|-----:|
+| September 2025 (closed)          |     | NYMEX Henry Hub  |     |                       |  50 |     | $                      | 4.65 |     | $           | 3.81 |
+| October - December 2025 (closed) |     | NYMEX Henry Hub  |     |                       |  60 |     |                        | 4.63 |     |             | 3.76 |
+| January 2026 (closed)            |     | NYMEX Henry Hub  |     |                       |  80 |     |                        | 4.28 |     |             | 3.72 |
+| February - June 2026             |     | NYMEX Henry Hub  |     |                       |  80 |     |                        | 4.28 |     |             | 3.72 |
+| July - December 2026             |     | NYMEX Henry Hub  |     |                       |  70 |     |                        | 4.23 |     |             | 3.71 |
+| January - December 2027          |     | NYMEX Henry Hub  |     |                       | 120 |     |                        | 4.41 |     |             | 3.42 |

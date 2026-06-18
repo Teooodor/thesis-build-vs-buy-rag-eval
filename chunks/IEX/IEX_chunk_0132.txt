@@ -1,0 +1,22 @@
+[Company: IDEX CORP /DE/ | Ticker: IEX | Filing: 10-K]
+
+#### 4. Balance Sheet Components
+| RECEIVABLES - NET                               |     | December 31, 
+ 2025         |         |     | 2024 |         |
+|:------------------------------------------------|:----|:-------------|--------:|:----|:-----|--------:|
+| Customers                                       |     | $            |   511.9 |     | $    |   461.0 |
+| Other                                           |     |              |    19.2 |     |      |    14.7 |
+| Total                                           |     |              |   531.1 |     |      |   475.7 |
+| Less: allowance for credit losses               |     |              |     9.4 |     |      |     9.8 |
+| Receivables - net                               |     | $            |   521.7 |     | $    |   465.9 |
+| INVENTORIES - NET                               |     |              |         |     |      |         |
+| Raw materials and components parts              |     | $            |   316.1 |     | $    |   285.5 |
+| Work in process                                 |     |              |    47.7 |     |      |    34.4 |
+| Finished goods                                  |     |              |   115.6 |     |      |   109.8 |
+| Inventories - net                               |     | $            |   479.4 |     | $    |   429.7 |
+| PROPERTY, PLANT AND EQUIPMENT - NET             |     |              |         |     |      |         |
+| Land and improvements                           |     | $            |    31.6 |     | $    |    30.0 |
+| Buildings and improvements                      |     |              |   287.5 |     |      |   268.9 |
+| Machinery, equipment and other                  |     |              |   657.3 |     |      |   607.9 |
+| Office and transportation equipment             |     |              |   107.9 |     |      |   108.6 |
+| Construction in progress                        |     |              |    38.0 |     |      |    34.9 |

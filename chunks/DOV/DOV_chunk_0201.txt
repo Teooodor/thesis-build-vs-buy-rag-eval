@@ -1,0 +1,13 @@
+[Company: DOVER Corp | Ticker: DOV | Filing: 10-K]
+
+|                                       |     | 2025 |       |         |     | 2024 |       |         |     | 2023 |       |         |
+| Risk-free interest rate               |     |      |  4.35 |       % |     |      |  4.13 |       % |     |      |  3.91 |       % |
+| Dividend yield                        |     |      |  1.02 |       % |     |      |  1.28 |       % |     |      |  1.32 |       % |
+| Expected life (years)                 |     |      |       |     5.5 |     |      |       |     5.5 |     |      |       |     5.4 |
+| Volatility                            |     |      | 30.50 |       % |     |      | 31.32 |       % |     |      | 30.65 |       % |
+| Grant price                           |     |      |       | $202.33 |     |      |       | $160.11 |     |      |       | $153.25 |
+| Fair value per share at date of grant |     |      |       |  $66.39 |     |      |       |  $51.17 |     |      |       |  $47.27 |
+
+Expected volatilities are based on Dover's stock price history, including implied volatilities from traded options on Dover stock. The Company uses historical data to estimate SAR exercise and employee termination patterns within the valuation model. The expected life of SARs granted is derived from the output of the option valuation model and represents the average period of time that SARs granted are expected to be outstanding. The interest rate for periods within the contractual life of the awards is based on the U.S. Treasury yield curve in effect at the time of grant.
+
+A summary of activity relating to SARs granted under the 2021 Plan and the 2012 Plan for the year ended December 31, 2025 is as follows:

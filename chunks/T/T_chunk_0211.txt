@@ -1,0 +1,12 @@
+[Company: AT&T INC. | Ticker: T | Filing: 10-K]
+
+|                                    |     | Level 1           |     |     | Level 2 |        |     | Level 3 |   |     | Total |        |
+| Equity Securities                  |     |                   |     |     |         |        |     |         |   |     |       |        |
+| Domestic equities                  |     | $                 | 484 |     | $       |      — |     | $       | — |     | $     |    484 |
+| International equities             |     |                   |   8 |     |         |      — |     |         | — |     |       |      8 |
+| Fixed income equities              |     |                   | 178 |     |         |      — |     |         | — |     |       |    178 |
+| Available-for-Sale Debt Securities |     |                   |   — |     |         |    689 |     |         | — |     |       |    689 |
+| Asset Derivatives                  |     |                   |     |     |         |        |     |         |   |     |       |        |
+| Cross-currency swaps               |     |                   |   — |     |         |     87 |     |         | — |     |       |     87 |
+| Liability Derivatives              |     |                   |     |     |         |        |     |         |   |     |       |        |
+| Cross-currency swaps               |     |                   |   — |     |         | -4,163 |     |         | — |     |       | -4,163 |

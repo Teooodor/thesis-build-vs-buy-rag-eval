@@ -1,0 +1,24 @@
+[Company: HP INC | Ticker: HPQ | Filing: 10-K]
+
+<div align='center'>109</div>
+
+{109}------------------------------------------------
+
+| Exhibit             
+ Number              |     |                                                                                                                                                                                   |     | Incorporated by Reference |     |            |     |             |
+| Exhibit Description |     | Form                                                                                                                                                                              |     | File No.                  |     | Exhibit(s) |     | Filing Date |
+| 101.INS             |     | XBRL Instance Document - the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document.†                  |     |                           |     |            |     |             |
+| 101.SCH             |     | Inline XBRL Taxonomy Extension Schema Document.†                                                                                                                                  |     |                           |     |            |     |             |
+| 101.CAL             |     | Inline XBRL Taxonomy Extension Calculation Linkbase Document.†                                                                                                                    |     |                           |     |            |     |             |
+| 101.DEF             |     | Inline XBRL Taxonomy Extension Definition Linkbase Document.†                                                                                                                     |     |                           |     |            |     |             |
+| 101.LAB             |     | Inline XBRL Taxonomy Extension Label Linkbase Document.†                                                                                                                          |     |                           |     |            |     |             |
+| 101.PRE             |     | Inline XBRL Taxonomy Extension Presentation Linkbase Document.†                                                                                                                   |     |                           |     |            |     |             |
+| 104                 |     | The cover page from the Company’s Annual Report on Form 10-K for the fiscal year ended October 31, 2025, formatted in Inline XBRL (included within the Exhibit 101 attachments).† |     |                           |     |            |     |             |
+
+* Indicates management contract or compensatory plan, contract or arrangement.
+
+** Certain schedules and exhibits to this agreement have been omitted pursuant to Item 601(a)(5) of Registration S-K. A copy of any omitted schedule and/or exhibit will be furnished supplementally to the SEC upon request.
+
+† Filed herewith.
+
+†† Furnished herewith.

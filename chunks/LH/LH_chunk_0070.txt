@@ -1,0 +1,17 @@
+[Company: LABCORP HOLDINGS INC. | Ticker: LH | Filing: 10-K]
+
+## Item 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## Item 1C. CYBERSECURITY
+Risk Management and Strategy
+
+Protecting the information maintained by the Company about its patients, customers, colleagues, and partners against external and internal threats is a priority for the Company. Accordingly, the Company maintains an enterprise-wide cybersecurity risk management program and invests in cybersecurity policies, control standards, and control procedures, including risk assessment activities, security and event monitoring capabilities, an IR plan, and other detection, prevention, and protection capabilities designed to monitor and mitigate external and insider threats. Through its OISwithin the Information Technology organization, the Company engages in a risk-based monitoring and assessment process that analyzes potential business impact of cybersecurity threats to its systems and data, and assesses the effectiveness of the controls in place.
+
+The Company has implemented a formal cybersecurity governance program aligned to elements of the NIST Cybersecurity Framework and the SCF. The governance program integrates controls from various regulations, standards, and best practices and supports a structured approach to identifying, protecting against, detecting, responding to, and recovering from cybersecurity threats. The Company’s program includes the evaluation of the cybersecurity posture of third-party suppliers and vendors that have access to the Company’s data or information technology systems. Consistent with business requirements, components of the Company’s information technology enlivenment and control activities are assessed by independent third parties against various frameworks and standards. The Company uses the results of these assessments to inform risk prioritization and remediation planning. With the assistance of these frameworks and standards, the Company assesses risks from cybersecurity threats, monitors its information systems for potential vulnerabilities, assesses those systems pursuant to the Company’s cybersecurity policies, control standards, and control procedures, and implements appropriate mitigation measures.
+
+Incident Response and Resilience
+
+The Company has implemented an IR Plan, which is integrated with the Company’s enterprise crisis management, business continuity, and disaster recovery programs. The IR Plan provides a framework for responding to and managing cybersecurity incidents and is designed to support timely escalation, coordinated decision-making, and effective recovery. The IR Plan outlines incident response requirements, reporting processes, protocols for incident evaluation, and procedures for notifying and escalating information to the Company’s senior management, and the Board and/or appropriate Board committees, as applicable. The IR Plan is reviewed, tested, and updated under the leadership of the Company’s CITO and CIRO.
+
+Employee Training

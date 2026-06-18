@@ -1,0 +1,16 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| SWEPCo                                   |     |       |     |       |     |                     |     |                |       |     |                            |
+| Plant Name                               |     | Units |     | State |     | Fuel Type           |     | Net Maximum    
+ Capacity (MWs) |       |     |                 Year Plant 
+ or First Unit Commissioned |
+| Mattison                                 |     |     4 |     | AR    |     | Natural Gas         |     |                |   314 |     |                       2007 |
+| Stall                                    |     |     3 |     | LA    |     | Natural Gas         |     |                |   535 |     |                       2010 |
+| Flint Creek (a)                          |     |     1 |     | AR    |     | Steam - Coal        |     |                |   259 |     |                       1978 |
+| Turk (a)                                 |     |     1 |     | AR    |     | Steam - Coal        |     |                |   477 |     |                       2012 |
+| Welsh (b)                                |     |     2 |     | TX    |     | Steam - Coal        |     |                | 1,056 |     |                       1977 |
+| Arsenal Hill                             |     |     1 |     | LA    |     | Steam - Natural Gas |     |                |   111 |     |                       1960 |
+| Knox Lee                                 |     |     1 |     | TX    |     | Steam - Natural Gas |     |                |   344 |     |                       1950 |
+| Lieberman                                |     |     2 |     | LA    |     | Steam - Natural Gas |     |                |   219 |     |                       1947 |
+| Wilkes                                   |     |     3 |     | TX    |     | Steam - Natural Gas |     |                |   889 |     |                       1964 |
+| Diversion Wind Farm                      |     |    NA |     | TX    |     | Wind                |     |                |   201 |     |                       2024 |

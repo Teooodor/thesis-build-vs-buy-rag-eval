@@ -1,0 +1,13 @@
+[Company: DIGITAL REALTY TRUST, INC. | Ticker: DLR | Filing: 10-K]
+
+<div align='center'>25</div>
+
+{30}------------------------------------------------
+
+Index to Financial Statements
+
+Further, our inability to adapt to changing customer requirements may make our data centers obsolete or unmarketable to such customers. Some of our customers operate at significant scale across numerous data center facilities and have designed cloud and computing networks with redundancies and fail-over capabilities across these facilities, which enhances the resiliency of their networks and applications. As a result, these customers may realize cost benefits by locating their data center operations in facilities with less electrical or mechanical infrastructure redundancy than is found in our existing data center facilities. Additionally, some of our customers have begun to operate their data centers using a wider range of humidity levels and at temperatures that are higher than servers customarily have operated at in the past, all of which may result in energy cost savings for these customers. We may not be able to operate our existing data centers under these environmental conditions, particularly in multi-tenant facilities with other customers who are not willing to operate under these conditions, and our data centers could be at a competitive disadvantage to facilities that satisfy such requirements. Because we may not be able to modify the redundancy levels or environmental systems of our existing data centers cost effectively, these or other changes in customer requirements could have a material adverse effect on our business, results of operations and financial condition.
+
+Additionally, due to regulations that apply to our customers as well as industry standards, such as ISO and SOC certifications which customers may deem desirable, they may seek specific requirements and certifications from their data centers that we are unable to provide. If new or different regulations or standards are adopted or such extra requirements are demanded by our customers, we could lose some customers or be unable to attract new customers in certain industries, which could materially and adversely affect our operations.
+
+We depend on third parties to provide network connectivity to the customers in our data centers and any delays or disruptions in connectivity may materially adversely affect our operating results and cash flow.

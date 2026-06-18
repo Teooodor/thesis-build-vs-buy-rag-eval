@@ -1,0 +1,23 @@
+[Company: Zoetis Inc. | Ticker: ZTS | Filing: 10-K]
+
+The components of Provision for taxes on income based on the location of the taxing authorities follow:
+
+|                                   | (MILLIONS OF DOLLARS) | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:----------------------------------|:----------------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| United States:                    |                       |                         |      |     |   |      |     |   |      |
+| Current income taxes:             |                       |                         |      |     |   |      |     |   |      |
+| Federal                           |                       | $                       |  223 |     | $ |  645 |     | $ |  341 |
+| State and local                   |                       |                         |   56 |     |   |   65 |     |   |   35 |
+| Deferred income taxes:            |                       |                         |      |     |   |      |     |   |      |
+| Federal                           |                       |                         |  116 |     |   | -297 |     |   |  -40 |
+| State and local                   |                       |                         |   14 |     |   |  -42 |     |   |   25 |
+| Total U.S. tax provision          |                       |                         |  409 |     |   |  371 |     |   |  361 |
+| International:                    |                       |                         |      |     |   |      |     |   |      |
+| Current income taxes              |                       |                         |  327 |     |   |  265 |     |   |  281 |
+| Deferred income taxes             |                       |                         |  -49 |     |   |    1 |     |   |  -46 |
+| Total international tax provision |                       |                         |  278 |     |   |  266 |     |   |  235 |
+| Provision for taxes on income     |                       | $                       |  687 |     | $ |  637 |     | $ |  596 |
+
+Tax Rate Reconciliation
+
+The reconciliation of provision for taxes on income computed at the U.S. statutory income tax rate to our effective tax rate by amount and percent follows:

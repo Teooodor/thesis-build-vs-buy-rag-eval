@@ -1,0 +1,18 @@
+[Company: TEXTRON INC | Ticker: TXT | Filing: 10-K]
+
+## Item 1B. Unresolved Staff Comments
+None.
+
+## Item 1C. Cybersecurity
+
+### Overview
+Our centrally defined cybersecurity policies and processes are based on industry best practices and are revisited regularly to ensure their appropriateness based on risk, threats and current technological capabilities. We use a multi-layered approach to security with processes and tools aligned with the National Institute of Standards and Technology Cybersecurity Framework. We monitor compliance with these policies and processes through frequent internal audits and a set of robust metrics that assist in protection of our environment. As a U.S. defense contractor, we are required to comply with extensive regulations, including requirements imposed by the Defense Federal Acquisition Regulation Supplement related to adequately safeguarding controlled unclassified information (CUI) and reporting cybersecurity incidents to the U.S. Department of War (DoW). We are required to achieve Cybersecurity Maturity Model Certification (CMMC) for our defense businesses, which will certify their compliance with the federally mandated CUI program. We have successfully achieved CMMC certification at one defense business and have scheduled formal evaluations for the other defense businesses in 2026.
+
+We maintain Information Systems Incident Management Standards applicable to all our businesses that are intended to ensure information security events and weaknesses associated with information systems are communicated and acted on in a timely manner. Our disclosure controls and procedures address cybersecurity and include processes intended to ensure that security breaches are reported to appropriate personnel and, if warranted, analyzed for potential disclosure. While we have experienced cybersecurity attacks, such attacks to date have not materially affected the Company or our business strategy, results of operations, or financial condition.For more information regarding the risks we face from cybersecurity threats, see Item 1A. Risk Factors.
+
+#### Governance
+Board Oversight of Cybersecurity Matters
+
+Oversight of information security matters is conducted by our full Board of Directors. The Board annually receives a comprehensive presentation on information security and controls from our Chief Information Officer (CIO) and, as may be necessary for specific topics, follow up occurs at additional Board meetings during the course of the year.
+
+Management of Cybersecurity Risks

@@ -1,0 +1,23 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+1 The difference between a stock award’s exercise price and the underlying stock’s closing market price at December 31, 2025, for awards with market price greater than the exercise price. Amounts are in millions of dollars.
+
+|                                       |     | RSUs   
+ Shares |          |     | Weighted-             
+ Average               
+ Grant Date Fair Value |        |     | PRSUs  
+ Shares |          |     | Weighted-             
+ Average               
+ Grant Date Fair Value |        |
+|:--------------------------------------|:----|:-------|---------:|:----|:----------------------|-------:|:----|:-------|---------:|:----|:----------------------|-------:|
+| Outstanding at January 1, 2025        |     |        |  776,637 |     | $                     | 284.36 |     |        |  390,013 |     | $                     | 321.58 |
+| Granted to officers and key employees |     |        |  530,834 |     | $                     | 357.02 |     |        |  203,491 |     | $                     | 345.60 |
+| Vested                                |     |        | -403,533 |     | $                     | 259.27 |     |        | -220,897 |     | $                     | 253.98 |
+| Forfeited / expired                   |     |        |  -25,108 |     | $                     | 316.72 |     |        |   -8,323 |     | $                     | 326.09 |
+| Outstanding at December 31, 2025      |     |        |  878,830 |     | $                     | 338.27 |     |        |  364,284 |     | $                     | 374.52 |
+
+The computations of weighted-average exercise prices and aggregate intrinsic values are not applicable to RSUs or PRSUs since these awards represent an agreement to issue shares of stock at the time of vesting. At December 31, 2025, there were 878,830outstanding RSUs with a weighted average remaining vesting period of 1.7years and 364,284outstanding PRSUs with a weighted-average remaining vesting period of 1.5years.
+
+<div align='center'>71</div>
+
+{74}------------------------------------------------

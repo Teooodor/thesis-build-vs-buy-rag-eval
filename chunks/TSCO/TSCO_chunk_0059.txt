@@ -1,0 +1,23 @@
+[Company: TRACTOR SUPPLY CO /DE/ | Ticker: TSCO | Filing: 10-K]
+
+Cybersecurity is among the most critical risks to the Company. For many activities important to its business, the Company depends on the confidentiality, integrity, and availability of information systems and data, some of which are provided or managed by third parties.
+
+The Company’s Information Security and Privacy teamsreduce first and third-party risk by maintaining a proactive security posture aligned with current threats, detecting cybersecurity events and responding quickly, and building procedures to rapidly recover.
+
+Internal and third-party risks are reviewed, monitored, and managed by the Company’s Cybersecurity and Privacy teams, audited by an Internal Audit team and various external experts, and tracked within an Enterprise Risk Management framework. The Company regularly engages third-party experts to assess the effectiveness of its cybersecurity programs. Biennially, an external independent consultancy team conducts a comprehensive review of the Company’s cybersecurity program using the NIST Cybersecurity Framework. Targeted assessments are conducted regularly by internal and third-party experts to ensure compliance with specific federal and state laws and regulations. Additionally, the Company is assessed annually by an independent third party for compliance with the PCI-DSS standard, for which the Company receives an attestation of compliance.
+
+The Company’s processes for identifying and managing first and third-party risks from cybersecurity threats include:
+
+• Continuous monitoring of the Company’s systems and network for cybersecurity events;
+
+• Regular testing of the Company’s Security Incident Response Plan, Business Continuity plans, and Disaster Recovery plans;
+
+• Required annual security training for team members with access to Company email, as well as tailored training for team members in more sensitive roles (and periodic testing to ensure the security training is effective).
+
+| 23 |
+
+{27}------------------------------------------------
+
+The Company’s security awareness program seeks to create a culture of shared responsibility for the security of sensitive data and systems. This is accomplished through mandatory annual security training for team members with access to Company email as well as tailored training for team members in more sensitive roles. Periodic testing ensures the training is effective. In addition, all team members have access to a variety of training materials on security topics through the Company’s training management system.
+
+Governance

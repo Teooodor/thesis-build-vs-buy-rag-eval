@@ -1,0 +1,23 @@
+[Company: PTC INC. | Ticker: PTC | Filing: 10-K]
+
+<div align='center'>28</div>
+
+{30}------------------------------------------------
+
+Contractual Obligations
+
+At September 30, 2025, our future contractual obligations were related to debt, leases, pension liabilities, unrecognized tax benefits, and purchase obligations. SeeNote 8. Debt, Note 16. Leases, Note 13. Pension Plans,andNote 7. Income Taxesof Notes to Consolidated Financial Statements in this Annual Report for information about those obligations, which Notes are incorporated by reference into this section. Our purchase obligations were approximately $188.8 million, with $91.9 million expected to be paid in FY'26 and $96.9 million thereafter. Purchase obligations represent minimum commitments due to third parties, including royalty contracts, research and development contracts, telecommunication contracts, information technology maintenance contracts in support of internal-use software and hardware, financing leases, operating leases with original terms of less than 12 months, and other marketing and consulting contracts. Contracts for which our commitment is variable or based on volumes with no fixed minimum quantities and contracts that can be canceled without payment penalties are not included in the purchase obligation amounts above. The purchase obligations included above are in addition to amounts included in Current liabilities and Prepaid expenses recorded on our September 30, 2025 Consolidated Balance Sheet.
+
+As of September 30, 2025, we had letters of credit and bank guarantees outstanding of approximately $15.6 million (of which $0.6 million was collateralized).
+
+<div align='center'>Operating and Non-GAAP Financial Measures</div>
+
+Operating Measure
+
+ARR
+
+ARR (Annual Run Rate) represents the annualized value of our portfolio of active subscription software, SaaS, hosting, and support contracts as of the end of the reporting period. We calculate ARR as follows:
+
+We consider a contract to be active when the product or service contractual term commences (the “start date”) until the right to use the product or service ends (the “expiration date”). Even if the contract with the customer is executed before the start date, the contract will not count toward ARR until the customer right to receive the benefit of the products or services has commenced.
+
+For contracts that include annual values that change over time, we include in ARR only the annualized value of components of the contract that are considered active as of the date of the ARR calculation. We do not include any future committed increases in the contract value as of the date of the ARR calculation .

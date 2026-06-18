@@ -1,0 +1,22 @@
+[Company: ESTEE LAUDER COMPANIES INC | Ticker: EL | Filing: 10-K]
+
+The fair value of each of the Company's option grants were estimated on the date of grant using the Black-Scholes option-pricing model with the following assumptions:
+
+|                                                  |     | Year Ended June 30, 
+ 2025                |     | 2024    |     | 2023    |
+|:-------------------------------------------------|:----|:--------------------|:----|:--------|:----|:--------|
+| Weighted-average expected stock-price volatility |     | 37.5%               |     | 33.8%   |     | 30.8%   |
+| Weighted-average expected option life            |     | 6 years             |     | 6 years |     | 6 years |
+| Average risk-free interest rate                  |     | 3.6%                |     | 4.3%    |     | 3.4%    |
+| Average dividend yield                           |     | 2.4%                |     | 1.5%    |     | 0.8%    |
+
+The Company uses a weighted-average expected stock-price volatility assumption that is a combination of both current and historical implied volatilities of the underlying stock. The implied volatilities were obtained from publicly available data sources. For the weighted-average expected option life assumption, the Company considers the exercise behavior for past grants and models the pattern of aggregate exercises. The average risk-free interest rate is based on the U.S. Treasury strip rate for the expected term of the options and the average dividend yield is based on historical experience.
+
+<div align='center'>F-68</div>
+
+{138}------------------------------------------------
+
+#### THE ESTÉE LAUDER COMPANIES INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Restricted Stock Units

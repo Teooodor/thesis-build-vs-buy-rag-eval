@@ -1,0 +1,22 @@
+[Company: WYNN RESORTS LTD | Ticker: WYNN | Filing: 10-K]
+
+|                                                                |     |                   | December 31, 2025 |     | Fair Value Measurements Using: |    Quoted 
+    Market 
+ Prices in 
+    Active 
+   Markets 
+ (Level 1) |     |            |      Other 
+ Observable 
+     Inputs 
+  (Level 2) |     |              | Unobservable 
+       Inputs 
+    (Level 3) |
+|:---------------------------------------------------------------|:----|:------------------|------------------:|:----|:-------------------------------|----------:|:----|:-----------|-----------:|:----|:-------------|-------------:|
+| Assets:                                                        |     |                   |                   |     |                                |           |     |            |            |     |              |              |
+| Cash equivalents                                               |     | $                 |           166,025 |     | $                              |     6,544 |     | $          |    159,481 |     | $            |            — |
+| Restricted cash                                                |     | $                 |            96,653 |     | $                              |     6,631 |     | $          |     90,022 |     | $            |            — |
+| Fixed deposits                                                 |     | $                 |           475,000 |     | $                              |         — |     | $          |    475,000 |     | $            |            — |
+| Foreign Currency Swaps (see Note 8)                            |     | $                 |            16,980 |     | $                              |         — |     | $          |     16,980 |     | $            |            — |
+| Interest rate swap                                             |     | $                 |               124 |     | $                              |         — |     | $          |        124 |     | $            |            — |
+| Liabilities:                                                   |     |                   |                   |     |                                |           |     |            |            |     |              |              |
+| WML Convertible Bond Conversion Option Derivative (see Note 8) |     | $                 |            32,586 |     | $                              |         — |     | $          |          — |     | $            |       32,586 |

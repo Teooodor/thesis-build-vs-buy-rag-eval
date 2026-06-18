@@ -1,0 +1,19 @@
+[Company: Norwegian Cruise Line Holdings Ltd. | Ticker: NCLH | Filing: 10-K]
+
+Property and Equipment, Net
+
+Property and equipment are recorded at cost. We determine the weighted average useful lives of our ships based primarily on our estimates of the costs and useful lives of the ships’ major component systems on the date of acquisition, such as cabins, main diesels, main electric, superstructure and hull, and their related proportional weighting to the ship as a whole. Ship improvement costs that we believe add value to our ships are capitalized to the ship and depreciated over the shorter of the improvements’ estimated useful lives or the remaining useful life of the ship while costs of repairs and maintenance, including Dry-dock costs, are charged to expense as incurred. During ship construction, certain interest is capitalized as a cost of the ship. Gains or losses on the sale of property and equipment are recorded as a component of operating income (expense) in our consolidated statements of operations. The useful lives of components of new ships and ship improvements are estimated based on the economic lives of the new components. In addition, to determine the useful lives of the major components of new ships and ship improvements, we consider the historical useful lives of similar assets, manufacturer recommended lives, planned maintenance programs and anticipated changes in technological conditions.
+
+F-9
+
+{91}------------------------------------------------
+
+Depreciation is computed on a straight-line basis over the estimated useful lives of the assets, after a -% reduction for the estimated residual values of ships as follows:
+
+| ​                              | ​     | ​                                         |
+| ​                              | ​ ​ ​ | Useful Life                               |
+| Ships                          |       | 30‑35 years                               |
+| Computer hardware and software |       | 3‑15 years                                |
+| Other property and equipment   |       | 3‑40 years                                |
+| Leasehold improvements         |       | Shorter of lease term or asset life       |
+| Ship improvements              |       | Shorter of asset life or life of the ship |

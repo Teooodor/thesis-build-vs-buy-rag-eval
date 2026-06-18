@@ -1,0 +1,16 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                               |     | December 31, 2025 |   |     |             |    |     | December 31, 2024 |   |     |             |    |
+|:------------------------------|:----|:------------------|--:|:----|:------------|---:|:----|:------------------|--:|:----|:------------|---:|
+|                               |     | Assets            |   |     | Liabilities |    |     | Assets            |   |     | Liabilities |    |
+| Current:                      |     |                   |   |     |             |    |     |                   |   |     |             |    |
+| Price Risk Management         |     |                   |   |     |             |    |     |                   |   |     |             |    |
+| Assets/Liabilities (a):       |     |                   |   |     |             |    |     |                   |   |     |             |    |
+| Interest rate derivatives (b) |     | $                 | — |     | $           |  1 |     | $                 | — |     | $           |  — |
+| Gas contracts                 |     |                   | 6 |     |             |  5 |     |                   | 7 |     |             | 10 |
+| Total current                 |     |                   | 6 |     |             |  6 |     |                   | 7 |     |             | 10 |
+| Noncurrent:                   |     |                   |   |     |             |    |     |                   |   |     |             |    |
+| Price Risk Management         |     |                   |   |     |             |    |     |                   |   |     |             |    |
+| Assets/Liabilities (a):       |     |                   |   |     |             |    |     |                   |   |     |             |    |
+| Interest rate derivatives (b) |     |                   | — |     |             |  4 |     |                   | — |     |             |  3 |
+| Gas contracts                 |     |                   | — |     |             |  5 |     |                   | 2 |     |             |  3 |

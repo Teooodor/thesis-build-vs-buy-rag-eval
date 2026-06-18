@@ -1,0 +1,22 @@
+[Company: INTERNATIONAL PAPER CO /NEW/ | Ticker: IP | Filing: 10-K]
+
+|                                                               | Amount Reclassified from AccumulatedOther Comprehensive Loss |       |        |    | Location of AmountReclassified from AOCL |
+| 2025                                                          |                                                         2024 |  2023 |        |    |                                          |
+| In millions                                                   |                                                              |       |        |    |                                          |
+| Defined benefit pension and postretirement items:             |                                                              |       |        |    |                                          |
+| Prior-service costs                                           |                                                        $(19) | $(13) |  $(23) | -a | Non-operating pension expense            |
+| Actuarial gains/(losses)                                      |                                                          -80 |   -78 |    -92 | -a | Non-operating pension expense            |
+| Total pre-tax amount                                          |                                                          -99 |   -91 |   -115 |    |                                          |
+| Tax (expense)/benefit                                         |                                                           24 |    22 |     29 |    |                                          |
+| Net of tax                                                    |                                                          -75 |   -69 |    -86 |    |                                          |
+| Change in cumulative foreign currency translationadjustments: |                                                              |       |        |    |                                          |
+| Business divestiture                                          |                                                            — |     — |   -517 | -b | Discontinued Operations, net oftaxes     |
+| Tax (expense)/benefit                                         |                                                            — |     — |      — |    |                                          |
+| Net of tax                                                    |                                                            — |     — |   -517 |    |                                          |
+| Net gains and losses on cash flow hedgingderivatives:         |                                                              |       |        |    |                                          |
+| Cash flow hedges- interest rate contracts                     |                                                           -1 |     — |      — |    | Interest expense, net                    |
+| Cash flow hedges- commodity contracts                         |                                                          -22 |     — |      — |    | Cost of products sold                    |
+| Total pre-tax amount                                          |                                                          -23 |     — |      — |    |                                          |
+| Tax (expense)/benefit                                         |                                                            5 |     — |      — |    |                                          |
+| Net of tax                                                    |                                                          -18 |     — |      — |    |                                          |
+| Total reclassifications for the period, net of tax            |                                                        $(93) | $(69) | $(603) |    |                                          |

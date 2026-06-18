@@ -1,0 +1,26 @@
+[Company: TARGET CORP | Ticker: TGT | Filing: 10-K]
+
+#### TARGET CORPORATION2025 Form 10-K70
+{71}------------------------------------------------
+
+| FINANCIAL STATEMENTS |     |                               |
+| NOTES                |     | Index to Financial Statements |
+
+| Fair Value Measurements                   | (millions) |     | Measurement Level |         | Fair Value as of | January 31, 2026 |     |   | January 31, 2025 |
+|:------------------------------------------|:-----------|:----|:------------------|:--------|:-----------------|-----------------:|:----|:--|-----------------:|
+| Cash and cash equivalents                 |            |     |                   | Level 1 | $                |                — |     | $ |                6 |
+| Government securities(a)                  |            |     |                   | Level 2 |                  |              543 |     |   |              488 |
+| Fixed income(b)                           |            |     |                   | Level 2 |                  |            1,290 |     |   |            1,163 |
+|                                           |            |     |                   |         |                  |            1,833 |     |   |            1,657 |
+| Investments valued using NAV per share(c) |            |     |                   |         |                  |                  |     |   |                  |
+| Fixed income                              |            |     |                   |         |                  |                6 |     |   |                6 |
+| Private equity funds                      |            |     |                   |         |                  |               45 |     |   |               55 |
+| Cash and cash equivalents                 |            |     |                   |         |                  |              117 |     |   |              218 |
+| Common collective trusts                  |            |     |                   |         |                  |              660 |     |   |              539 |
+| Balanced funds                            |            |     |                   |         |                  |              754 |     |   |              803 |
+| Other                                     |            |     |                   |         |                  |               98 |     |   |               93 |
+| Total plan assets                         |            |     |                   |         | $                |            3,513 |     | $ |            3,371 |
+
+(a) Investments in government securities and long-term government bonds.
+
+(b) Investments in corporate and municipal bonds.

@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+#### 16. ALLOWANCE FOR CREDIT LOSSES
+|                                                                                   | In millions of dollars |   |    2025 |     |   |    2024 |     |   |   2023 |
+|:----------------------------------------------------------------------------------|:-----------------------|:--|--------:|:----|:--|--------:|:----|:--|-------:|
+| Allowance for credit losses on loans (ACLL) at beginning of year                  |                        | $ |  18,574 |     | $ |  18,145 |     | $ | 16,974 |
+| Adjustments to opening balance                                                    |                        |   |         |     |   |         |     |   |        |
+| Financial instruments—TDRs and vintage disclosures(1)                             |                        |   |       — |     |   |       — |     |   |   -352 |
+| Adjusted ACLL at beginning of year                                                |                        | $ |  18,574 |     | $ |  18,145 |     | $ | 16,622 |
+| Gross credit losses on loans                                                      |                        | $ | -11,099 |     | $ | -10,694 |     | $ | -7,881 |
+| Gross recoveries on loans                                                         |                        |   |   2,002 |     |   |   1,694 |     |   |  1,444 |
+| Net credit losses on loans (NCLs)                                                 |                        | $ |  -9,097 |     | $ |  -9,000 |     | $ | -6,437 |
+| Replenishment of NCLs                                                             |                        | $ |   9,097 |     | $ |   9,000 |     | $ |  6,437 |
+| Net reserve builds (releases) for loans                                           |                        |   |     368 |     |   |     791 |     |   |  1,272 |
+| Net specific reserve builds (releases) for loans                                  |                        |   |      32 |     |   |     -65 |     |   |     77 |

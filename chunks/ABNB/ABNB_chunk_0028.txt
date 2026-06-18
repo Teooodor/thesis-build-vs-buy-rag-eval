@@ -1,0 +1,12 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+We track certain operational metrics, which are subject to inherent challenges in measurement, and real or perceived inaccuracies in such metrics may harm our reputation and materially adversely affect our stock price, business, results of operations, and financial condition.
+
+We track operational metrics such as Nights and Seats Booked, GBV, Average Daily Rate (“ADR”), active listings, active bookers, hosts, guest arrivals, greenhouse gas emissions, and other ESG metrics, which may differ from third-party estimates due to varying methodologies and assumptions. Our internal systems have limitations, and changes in tracking methods could lead to unexpected metric variations. Errors in these systems may result in inaccurate data reporting. Metrics like Nights and Seats Booked and GBV are adjusted for cancellations and alterations that happen in the reporting period, but such cancellations and alterations can occur beyond the reporting period and can affect future metrics. Calculating these operational metrics requires ongoing data collection on new offerings that are added to our platform over time. Our business is complex, and the methodology used to calculate these metrics may require adjustments to accurately represent the full value of new offerings.
+
+An active booker is a unique guest who has booked a stay, experience, or service in a given time period. Certain individuals may have more than one guest account and therefore may be counted more than once in our count of active bookers. We count the number of hosts on our platform based on the number of hosts with an available listing as of a certain date. Some individuals may have more than one host account and therefore may be counted more than once as hosts.
+
+Fraudulent activities not identified by our systems can also skew metrics, impacting their accuracy. Inaccurate metrics or perceptions of inaccuracy could harm our reputation, affect our stock price, lead to litigation, and materially adversely affect our business, results of operations, and financial condition.
+
+#### Industry, Financial, and Insurance Risks
+Any decline or disruption in the travel and hospitality industries or economic downturn could materially adversely affect our business, results of operations, and financial condition.

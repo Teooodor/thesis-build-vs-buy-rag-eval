@@ -1,0 +1,15 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                                                                     |     | Kentucky Regulated |     |     | Pennsylvania Regulated |     |     | Rhode Island Regulated |     |     | Total |       |
+| Less:                                                               |     |                    |     |     |                        |     |     |                        |     |     |       |       |
+| Fuel                                                                |     |                    | 783 |     |                        |   — |     |                        |   — |     |       |   783 |
+| Energy Purchases                                                    |     |                    | 176 |     |                        | 721 |     |                        | 782 |     |       | 1,679 |
+| Operation and maintenance                                           |     |                    | 803 |     |                        | 705 |     |                        | 731 |     |       | 2,239 |
+| Depreciation                                                        |     |                    | 710 |     |                        | 401 |     |                        | 165 |     |       | 1,276 |
+| Taxes, other than income                                            |     |                    |  99 |     |                        | 131 |     |                        | 144 |     |       |   374 |
+| Other (income) expense - net                                        |     |                    | -29 |     |                        | -45 |     |                        | -20 |     |       |   -94 |
+| Interest (income) from affiliate                                    |     |                    |   — |     |                        | -33 |     |                        |  -4 |     |       |   -37 |
+| Interest expense                                                    |     |                    | 240 |     |                        | 246 |     |                        |  95 |     |       |   581 |
+| Income taxes                                                        |     |                    | 160 |     |                        | 176 |     |                        |  22 |     |       |   358 |
+| Segment net income                                                  |     | $                  | 620 |     | $                      | 574 |     | $                      | 109 |     | $     | 1,303 |
+| Reconciliation of segment profit or loss to consolidated net income |     |                    |     |     |                        |     |     |                        |     |     |       |       |

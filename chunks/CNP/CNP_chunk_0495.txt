@@ -1,0 +1,13 @@
+[Company: CENTERPOINT ENERGY INC | Ticker: CNP | Filing: 10-K]
+
+| Registrant             |     | Issuance Date  |     | Debt Instrument                          
+ (in millions, except for interest rates) |     | Aggregate Principal Amount |       |     | Interest Rate  |     | Maturity Date |
+|:-----------------------|:----|:---------------|:----|:-----------------------------------------|:----|:---------------------------|------:|:----|:---------------|:----|--------------:|
+| Houston Electric (1)   |     | February 2025  |     | General Mortgage Bonds                   |     | $                          |   500 |     | 4.80%          |     |          2030 |
+| Houston Electric (2)   |     | August 2025    |     | General Mortgage Bonds                   |     |                            |   600 |     | 4.95%          |     |          2035 |
+| Houston Electric (3)   |     | September 2025 |     | Securitization Bonds                     |     |                            |   402 |     | 4.255% -4.826% |     |   2035 - 2040 |
+|                        |     |                |     | Total Houston Electric                   |     |                            | 1,502 |     |                |     |               |
+| CenterPoint Energy (4) |     | January 2025   |     | First Mortgage Bonds                     |     |                            |   165 |     | 5.69%          |     |          2055 |
+| CenterPoint Energy (5) |     | July 2025      |     | First Mortgage Bonds                     |     |                            |   100 |     | 5.09%          |     |          2031 |
+| CenterPoint Energy (5) |     | July 2025      |     | First Mortgage Bonds                     |     |                            |   105 |     | 5.52%          |     |          2035 |
+| CenterPoint Energy (6) |     | July 2025      |     | 2028 Convertible Senior Notes            |     |                            | 1,000 |     | 3.00%          |     |          2028 |

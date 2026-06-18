@@ -1,0 +1,23 @@
+[Company: BXP, Inc. | Ticker: BXP | Filing: 10-K]
+
+<div align='center'>166</div>
+
+{171}------------------------------------------------
+
+| Performance Tier |     | Dividend-Adjusted Stock Price Performance |     | Percentage of Award Earned |
+| Eight            |     |                                   $118.00 |     | 100.0%                     |
+| Seven            |     |                                   $114.00 |     | 87.5%                      |
+| Six              |     |                                   $110.00 |     | 75.0%                      |
+| Five             |     |                                   $106.00 |     | 62.5%                      |
+| Four             |     |                                   $102.00 |     | 50.0%                      |
+| Three            |     |                                    $98.00 |     | 37.5%                      |
+| Two              |     |                                    $94.00 |     | 25.0%                      |
+| One              |     |                                    $90.00 |     | 12.5%                      |
+
+There will be no linear interpolation if Dividend-Adjusted Stock Price Performance falls between performance tiers.
+
+Service-Based Vesting Requirements
+
+One-third of the LTIP Units granted under the OPP Awards will vest on the second anniversary of the Grant Date, with the remaining two-thirds of the LTIP units vesting ratably over the third and fourth years of the Performance Period, subject to continued service and the achievement of the performance-based vesting conditions described above. Prior to the second anniversary of the Grant Date, or in the event of a termination for “cause,” OPP Award recipients will not be eligible to earn any LTIP Units. Except in connection with a change in control as described below, the LTIP Units will not be eligible for any acceleration of vesting.
+
+If an Award recipient’s service terminates following the second anniversary of the Grant Date and before the end of the Performance Period for any reason other than termination by the Company for “cause,” the earned LTIP Units will vest based on the highest level of performance achieved during that OPP Award recipient’s service period as follows: in addition to the one-third of the earned LTIP Units that vested as of the first anniversary of the Grant Date, the vesting of the remaining two-thirds of the earned LTIP Units will be prorated based on the number of days elapsed between the second anniversary of the Grant Date and the fourth anniversary of the Grant Date.

@@ -1,0 +1,16 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| Goldman Sachs 2025 Form 10-K |     | 119 |
+
+{122}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+Our credit risk management systems capture credit exposure to individual counterparties and on an aggregate basis to counterparties and their subsidiaries. These systems also provide management with comprehensive information about our aggregate credit risk by product, internal credit rating, industry, country and region.
+
+#### Risk Measures
+We measure our credit risk based on the potential loss in the event of non-payment by a counterparty using current and potential exposure. For derivatives and securities financing transactions, current exposure represents the amount presently owed to us after taking into account applicable netting and collateral arrangements, while potential exposure represents our estimate of the future exposure that could arise over the life of a transaction based on market movements within a specified confidence level. Potential exposure also takes into account netting and collateral arrangements. For loans and lending commitments, the primary measure is a function of the notional amount of the position.
+
+#### Stress Tests
+We conduct regular stress tests to calculate the credit exposures, including potential concentrations that would result from applying shocks to counterparty credit ratings or credit risk factors (e.g., currency rates, interest rates, equity prices). These shocks cover a wide range of moderate and more extreme market movements, including shocks to multiple risk factors, consistent with the occurrence of a severe market or economic event. In the case of sovereign default, we estimate the direct impact of the default on our sovereign credit exposures, changes to our credit exposures arising from potential market moves in response to the default, and the impact of credit market deterioration on corporate borrowers and counterparties that may result from the sovereign default. Unlike potential exposure, which is calculated within a specified confidence level, stress testing does not generally assume a probability of these events occurring. We also perform firmwide stress tests. See “Overview and Structure of Risk Management” for information about firmwide stress tests.

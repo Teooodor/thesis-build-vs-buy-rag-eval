@@ -1,0 +1,12 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+|                                                   |     | AEP Texas |     | APCo |     | I&M |     | KGPCo |     | KPCo |     | OPCo |     | PSO |     | SWEPCo |     | WPCo |
+| Principal Industries Served:                      |     |           |     |      |     |     |     |       |     |      |     |      |     |     |     |        |     |      |
+| Petroleum and Coal Products Manufacturing         |     | X         |     |      |     |     |     |       |     | X    |     | X    |     | X   |     |        |     |      |
+| Chemical Manufacturing                            |     | X         |     | X    |     | X   |     | X     |     | X    |     | X    |     |     |     | X      |     | X    |
+| Oil and Gas Extraction                            |     | X         |     |      |     |     |     |       |     | X    |     |      |     | X   |     | X      |     |      |
+| Pipeline Transportation                           |     | X         |     | X    |     |     |     |       |     | X    |     | X    |     |     |     | X      |     | X    |
+| Primary Metal Manufacturing                       |     | X         |     | X    |     | X   |     |       |     |      |     | X    |     |     |     | X      |     | X    |
+| Data Processing (a)                               |     | X         |     |      |     | X   |     |       |     |      |     | X    |     |     |     |        |     |      |
+| Coal-Mining                                       |     |           |     | X    |     |     |     |       |     | X    |     |      |     |     |     |        |     | X    |
+| Paper Manufacturing                               |     |           |     |      |     |     |     | X     |     |      |     |      |     | X   |     | X      |     |      |

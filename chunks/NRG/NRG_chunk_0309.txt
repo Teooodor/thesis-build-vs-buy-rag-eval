@@ -1,0 +1,16 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+| (In millions)                    
+ As of December 31, 2024          |     | Gross Amounts Not Offset in the Statement of Financial Position 
+ Gross Amounts of Recognized Assets/Liabilities                  |        |     | Derivative Instruments |        |     | Cash Collateral (Held)/Posted |      |     | Net Amount |       |
+|:---------------------------------|:----|:----------------------------------------------------------------|-------:|:----|:-----------------------|-------:|:----|:------------------------------|-----:|:----|:-----------|------:|
+| Interest rate contracts:         |     |                                                                 |        |     |                        |        |     |                               |      |     |            |       |
+| Derivative assets                |     | $                                                               |      9 |     | $                      |     -3 |     | $                             |    — |     | $          |     6 |
+| Derivative liabilities           |     |                                                                 |     -3 |     |                        |      3 |     |                               |    — |     |            |     — |
+| Total interest rate contracts    |     |                                                                 |      6 |     |                        |      — |     |                               |    — |     |            |     6 |
+| Foreign exchange contracts:      |     |                                                                 |        |     |                        |        |     |                               |      |     |            |       |
+| Derivative assets                |     | $                                                               |     22 |     | $                      |     -1 |     | $                             |    — |     | $          |    21 |
+| Derivative liabilities           |     |                                                                 |     -1 |     |                        |      1 |     |                               |    — |     |            |     — |
+| Total foreign exchange contracts |     | $                                                               |     21 |     | $                      |      — |     | $                             |    — |     | $          |    21 |
+| Commodity contracts:             |     |                                                                 |        |     |                        |        |     |                               |      |     |            |       |
+| Derivative assets                |     | $                                                               |  4,365 |     | $                      | -2,992 |     | $                             | -168 |     | $          | 1,205 |

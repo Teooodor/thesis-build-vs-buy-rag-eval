@@ -1,0 +1,16 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| OTC derivatives counterparty credit exposure by counterparty credit rating | ($ in millions) |                           | December 31, 2025 |     |                    |    |     |                    |   |     |                                |   |     |                           | December 31, 2024 |     |                    |     |     |                    |    |     |                                |   |
+|:---------------------------------------------------------------------------|:----------------|:--------------------------|------------------:|:----|:-------------------|---:|:----|:-------------------|:--|:----|:-------------------------------|:--|:----|:--------------------------|------------------:|:----|:-------------------|----:|:----|:-------------------|---:|:----|:-------------------------------|--:|
+| Rating(1)                                                                  |                 | Number of counter-parties |                   |     | Notional amount(2) |    |     | Credit exposure(2) |   |     | Exposure, net of collateral(2) |   |     | Number of counter-parties |                   |     | Notional amount(2) |     |     | Credit exposure(2) |    |     | Exposure, net of collateral(2) |   |
+| AA-                                                                        |                 |                           |                 1 |     | $                  | 37 |     | $                  | — |     | $                              | — |     |                           |                 1 |     | $                  | 213 |     | $                  | 10 |     | $                              | 1 |
+| A+                                                                         |                 |                           |                 — |     |                    |  — |     |                    | — |     |                                | — |     |                           |                 3 |     |                    | 389 |     |                    | 10 |     |                                | 1 |
+| Total                                                                      |                 |                           |                 1 |     | $                  | 37 |     | $                  | — |     | $                              | — |     |                           |                 4 |     | $                  | 602 |     | $                  | 20 |     | $                              | 2 |
+
+(1) Allstate uses the lower of S&P’s or Moody’s long-term debt issuer ratings.
+
+(2) Only OTC derivatives with a net positive fair value are included for each counterparty.
+
+128 www.allstate.com
+
+{130}------------------------------------------------

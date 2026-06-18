@@ -1,0 +1,8 @@
+[Company: RALPH LAUREN CORP | Ticker: RL | Filing: 10-K]
+
+| FC — Cash flow hedges       |     | $                |   367.9 |     | $              |   319.4 |     | PP                |     | $     |  3.9 |     | PP        |     | $     |  4.8 |     | AE                     |     | $     |  6.2 |     | AE        |     | $     | 0.2 |
+| Net investment hedges(c)    |     |                  |   700.0 |     |                |   700.0 |     | PP                |     |       | 26.6 |     | ONCA      |     |       | 30.6 |     | ONCL                   |     |       |  2.4 |     | ONCL      |     |       | 5.2 |
+| Total Designated Hedges     |     |                  | 1,067.9 |     |                | 1,019.4 |     |                   |     |       | 30.5 |     |           |     |       | 35.4 |     |                        |     |       |  8.6 |     |           |     |       | 5.4 |
+| Undesignated Hedges:        |     |                  |         |     |                |         |     |                   |     |       |      |     |           |     |       |      |     |                        |     |       |      |     |           |     |       |     |
+| FC — Undesignated hedges(d) |     |                  |   247.5 |     |                |   153.2 |     | PP                |     |       |  0.4 |     | PP        |     |       |  1.2 |     | AE                     |     |       |  1.5 |     | AE        |     |       | 0.1 |
+| Total Hedges                |     | $                | 1,315.4 |     | $              | 1,172.6 |     |                   |     | $     | 30.9 |     |           |     | $     | 36.6 |     |                        |     | $     | 10.1 |     |           |     | $     | 5.5 |

@@ -1,0 +1,22 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+| Deferred tax assets:                                 |     | As of December 31, 
+ 2024               |         |     | 2025 |         |
+|:-----------------------------------------------------|:----|:-------------------|--------:|:----|:-----|--------:|
+| Accrued employee benefits                            |     | $                  |   1,834 |     | $    |   1,951 |
+| Accruals and reserves not currently deductible       |     |                    |   2,552 |     |      |   3,570 |
+| Tax credits                                          |     |                    |   6,384 |     |      |   7,314 |
+| Net operating losses                                 |     |                    |   3,472 |     |      |   4,953 |
+| Operating leases                                     |     |                    |   3,336 |     |      |   3,337 |
+| Capitalized research and development                 |     |                    |  25,903 |     |      |  24,758 |
+| Other                                                |     |                    |   1,376 |     |      |   2,143 |
+| Total deferred tax assets                            |     |                    |  44,857 |     |      |  48,026 |
+| Valuation allowance                                  |     |                    | -11,493 |     |      | -13,942 |
+| Total deferred tax assets net of valuation allowance |     |                    |  33,364 |     |      |  34,084 |
+| Deferred tax liabilities:                            |     |                    |         |     |      |         |
+| Property and equipment, net                          |     |                    |  -9,932 |     |      | -13,256 |
+| Net investment gains                                 |     |                    |  -2,978 |     |      |  -8,242 |
+| Operating leases                                     |     |                    |  -2,986 |     |      |  -3,103 |
+| Other                                                |     |                    |  -1,008 |     |      |  -1,289 |
+| Total deferred tax liabilities                       |     |                    | -16,904 |     |      | -25,890 |
+| Net deferred tax assets (liabilities)                |     | $                  |  16,460 |     | $    |   8,194 |

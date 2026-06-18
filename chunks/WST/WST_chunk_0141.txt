@@ -1,0 +1,20 @@
+[Company: WEST PHARMACEUTICAL SERVICES INC | Ticker: WST | Filing: 10-K]
+
+<div align='center'>61</div>
+
+{61}------------------------------------------------
+
+| ($ in millions)                  
+ Fair Value Hedges:               |     | Amount of (Gain) Loss Reclassified from Accumulated OCI into Income 
+ 2025                                                                |      |     | 2024 |      |     | 2023 |     |     | Location of (Gain) Loss Reclassified from Accumulated OCI into Income |
+|:---------------------------------|:----|:--------------------------------------------------------------------|-----:|:----|:-----|-----:|:----|:-----|----:|:----|:----------------------------------------------------------------------|
+| Foreign currency hedge contracts |     | $                                                                   |    — |     | $    | -0.7 |     | $    | 2.9 |     | Other expense (income)                                                |
+| Total                            |     | $                                                                   |    — |     | $    | -0.7 |     | $    | 2.9 |     |                                                                       |
+| Cash Flow Hedges:                |     |                                                                     |      |     |      |      |     |      |     |     |                                                                       |
+| Foreign currency hedge contracts |     | $                                                                   |  0.6 |     | $    | -0.5 |     | $    | 1.3 |     | Net sales                                                             |
+| Foreign currency hedge contracts |     |                                                                     | -0.1 |     |      |  4.2 |     |      | 2.2 |     | Cost of goods and services sold                                       |
+| Forward treasury locks           |     |                                                                     |  0.1 |     |      |  0.1 |     |      | 0.2 |     | Interest expense                                                      |
+| Total                            |     | $                                                                   |  0.6 |     | $    |  3.8 |     | $    | 3.7 |     |                                                                       |
+| Net Investment Hedges:           |     |                                                                     |      |     |      |      |     |      |     |     |                                                                       |
+| Cross-currency swap              |     |                                                                     |    — |     |      |    — |     |      |   — |     | Other expense (income)                                                |
+| Total                            |     | $                                                                   |    — |     | $    |    — |     | $    |   — |     |                                                                       |

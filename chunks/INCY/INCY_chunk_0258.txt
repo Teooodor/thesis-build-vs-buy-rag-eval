@@ -1,0 +1,21 @@
+[Company: INCYTE CORP | Ticker: INCY | Filing: 10-K]
+
+| Deferred tax assets:                             |     | December 31, 
+ 2025         |            |     | 2024 |            |
+|:-------------------------------------------------|:----|:-------------|-----------:|:----|:-----|-----------:|
+| Net operating loss carry forwards                |     | $            |    304,075 |     | $    |    315,969 |
+| Income tax credits                               |     |              |  1,482,932 |     |      |  1,398,495 |
+| Capitalized research and development             |     |              |    554,454 |     |      |    648,989 |
+| Deferred revenue and accruals                    |     |              |     96,463 |     |      |    190,446 |
+| Non-cash compensation                            |     |              |     92,482 |     |      |    100,788 |
+| Acquisition-related contingent consideration     |     |              |     17,426 |     |      |     27,796 |
+| Intangibles, net                                 |     |              |    219,005 |     |      |    229,741 |
+| Long term investments                            |     |              |      2,889 |     |      |      6,697 |
+| Other                                            |     |              |     24,582 |     |      |     20,814 |
+| Total gross deferred tax assets                  |     |              |  2,794,308 |     |      |  2,939,735 |
+| Less valuation allowance for deferred tax assets |     |              | -2,266,136 |     |      | -2,139,673 |
+| Net deferred tax assets                          |     | $            |    528,172 |     | $    |    800,062 |
+| Deferred tax liabilities:                        |     |              |            |     |      |            |
+| Property and equipment                           |     | $            |     -7,046 |     | $    |    -30,676 |
+| Other                                            |     |              |     -5,832 |     |      |     -7,315 |
+| Total gross deferred tax liabilities             |     |              |    -12,878 |     |      |    -37,991 |

@@ -1,0 +1,6 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+#### Dollar-Based Net Retention Rate (“DBNRR”)
+We consider DBNRR to be an important measure of our success in retaining and growing revenue from our existing customers. To calculate DBNRR for any period, we compare the ARR at the end of the prior comparable quarter (“base ARR”) to the ARR from that same cohort of customers at the end of the current quarter (“retained ARR”); we then divide the retained ARR by the base ARR to arrive at the DBNRR. Our calculation includes the positive impact among this cohort of customers of selling additional products, price increases and increases in usage-based fees, and the negative impact of customer attrition, price decreases, and decreases in usage-based fees during the period. However, the calculation does not include the positive impact from sales to any new customers acquired during the period. Our DBNRR may increase or decrease from period to period as a result of various factors, including the timing of new sales and customer renewal rates.
+
+The following table summarizes our DBNRR for on-premises and SaaS software exiting each of the dates presented:

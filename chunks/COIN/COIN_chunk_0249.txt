@@ -1,0 +1,24 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Preparation of the Consolidated Financial Statements in accordance with GAAP requires management to make estimates and assumptions in the Consolidated Financial Statements and notes thereto.
+
+Significant estimates and assumptions include the identification and valuation of assets acquired and liabilities assumed in business combinations; the valuation of goodwill and intangible assets, including impairments; the valuation of privately-held strategic investments, including impairments; the determination of the recognition, measurement, and valuation of current and deferred income taxes; the fair value of performance stock-based awards issued; the useful lives of long-lived assets; the impairment of long-lived assets; the fair value of derivatives and loss contingency identification and valuation, including assessing the likelihood of adverse outcomes from positions, claims, and disputes, recoveries of losses recorded, and associated timing.
+
+Actual results and outcomes may differ from management’s estimates and assumptions due to risks and uncertainties. To the extent that there are material differences between these estimates and actual results, the Consolidated Financial Statements will be affected. The Company bases its estimates on historical experience and on various other assumptions that are believed to be reasonable, the result of which forms the basis for making judgments about the carrying values of assets and liabilities.
+
+Certain prior period amounts in the Consolidated Financial Statements have been reclassified to conform to the current period’s presentation.
+
+Change in accounting principle
+
+Accounting for payment stablecoins
+
+Effective December 31, 2025, the Company voluntarily elected to change its method of accounting for payment stablecoins to classify them as cash equivalents and to apply the Company’s accounting policies for crypto lending, borrowing, and collateral to payment stablecoin lending, borrowing, and collateral. Payment stablecoins include USDC, EURC, and PYUSD. In prior periods, EURC and PYUSD balances were not material and were presented together with USDC; accordingly, references to “USDC” in prior
+
+<div align='center'>121</div>
+
+{122}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+period disclosures include these stablecoins. The Company previously accounted for payment stablecoins as financial instruments under Accounting Standards Codification (“ASC”) 310, Receivables, and applied the recognition and derecognition criteria under ASC 860, Transfers and Servicing, when transferring (or receiving) payment stablecoins.

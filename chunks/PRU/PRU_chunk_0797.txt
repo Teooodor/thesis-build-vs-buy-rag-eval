@@ -1,0 +1,21 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+For guarantees of accumulation balances, the net amount at risk is generally defined as the guaranteed minimum accumulation balance minus the current account balance. The Company’s primary risk exposures for these contracts relates to actual deviations from, or changes to, the assumptions used in the original pricing of these products, including equity market returns, interest rates, market volatility and contractholder behavior.
+
+The following tables present accompanying information to the rollforward table above.
+
+|                                                  |     | December 31, 2025     |       |    |     |                  |     |    |
+|:-------------------------------------------------|:----|:----------------------|------:|---:|:----|:-----------------|----:|---:|
+|                                                  |     | Retirement Strategies |       |    |     |                  |     |    |
+|                                                  |     | Individual Variable   |       |    |     | Individual Fixed |     |    |
+|                                                  |     | -$ in millions        |       |    |     |                  |     |    |
+| Net amount at risk(1)                            |     | $                     | 8,075 |    |     | $                | 513 |    |
+| Weighted-average attained age of contractholders |     |                       |       | 72 |     |                  |     | 68 |
+
+|                                                  |     | December 31, 2024     |       |    |     |                  |     |     |
+|:-------------------------------------------------|:----|:----------------------|------:|---:|:----|:-----------------|:----|:----|
+|                                                  |     | Retirement Strategies |       |    |     |                  |     |     |
+|                                                  |     | Individual Variable   |       |    |     | Individual Fixed |     |     |
+|                                                  |     | -$ in millions        |       |    |     |                  |     |     |
+| Net amount at risk(1)                            |     | $                     | 9,285 |    |     |                  |     | N/A |
+| Weighted-average attained age of contractholders |     |                       |       | 71 |     |                  |     | N/A |

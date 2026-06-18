@@ -1,0 +1,33 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+• Monitoring compliance with established market risk limits and reporting our exposures;
+
+• Diversifying exposures;
+
+• Controlling position sizes; and
+
+• Evaluating mitigants, such as economic hedges in related securities or derivatives.
+
+Our market risk management systems enable us to perform an independent calculation of VaR, Earnings-at-Risk (EaR) and other stress measures, capture risk measures at individual position levels, attribute risk measures to individual risk factors of each position, report many different views of the risk measures (e.g., by desk, business, product type or entity) and produce ad hoc analyses in a timely manner.
+
+#### Risk Measures
+We produce risk measures and monitor them against established market risk limits. These measures reflect an extensive range of scenarios and the results are aggregated at product, business and firmwide levels.
+
+We use a variety of risk measures to estimate the size of potential losses for small, moderate and more extreme market moves over both short- and long-term time horizons. Our primary risk measures are VaR, EaR and other stress tests.
+
+Our risk reports detail key risks, drivers and changes for each desk and business, and are distributed daily to senior management of both our revenue-producing units and Risk.
+
+Value-at-Risk. VaR is the potential loss in value due to adverse market movements over a defined time horizon with a specified confidence level. For assets and liabilities included in VaR, see “Financial Statement Linkages to Market Risk Measures.” We typically employ a one-day time horizon with a 95% confidence level. We use a single VaR model, which captures risks, including those related to interest rates, equity prices, currency rates and commodity prices. As such, VaR facilitates comparison across portfolios of different risk characteristics. VaR also captures the diversification of aggregated risk at the firmwide level.
+
+| 114 |     | Goldman Sachs 2025 Form 10-K |
+
+{117}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+We are aware of the inherent limitations to VaR and therefore use a variety of risk measures in our market risk management process. Inherent limitations to VaR include:
+
+• VaR does not estimate potential losses over longer time horizons where moves may be extreme;
+
+• VaR does not take account of the relative liquidity of different risk positions; and

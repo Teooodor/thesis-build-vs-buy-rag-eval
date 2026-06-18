@@ -1,0 +1,22 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Transaction revenue is recognized net of an allowance for estimated transaction fee reversals (such as credit card chargebacks or bank disputes). These estimates are determined using the most likely amount method, relying on historical experience and judgment regarding the probability of significant reversals. These estimates of variable consideration are reassessed each reporting period. While the reversal of the transaction fee is recorded as a reduction of net revenue, any loss of the underlying crypto asset resulting from the reversal is included in Transaction expense.
+
+The Company applies judgment to determine whether it is the principal or the agent in transactions. The Company evaluates the presentation of revenue on a gross or net basis based on whether it controls the crypto asset or derivative instrument before it is transferred to the customer (gross) or whether it acts as an agent by matching buyers and sellers of crypto assets or executing trades between customers (net). The Company does not control the crypto asset or derivative instrument provided before it is transferred to the buyer, does not have inventory risk, and is not responsible for fulfillment. The Company also does not set the price for the crypto asset or derivative instrument as the price is a market rate established by users of the platform. As a result, the Company has determined that it acts as an agent in transactions between customers.
+
+Other transaction revenue
+
+Other transaction revenue primarily comprises Base sequencer revenue and fees the Company charges customers at the transaction level to process deposits to, and withdrawals from, the Company’s platform. Generally, Other transaction revenue consists of a single performance obligation and is recognized at the time that a transaction is executed. Base sequencer revenue is denominated in crypto
+
+<div align='center'>124</div>
+
+{125}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+assets, with revenue measured based on the amount of crypto assets received and the fair value of the crypto assets at the time of the transaction.
+
+Subscription and services revenue
+
+Stablecoin revenue

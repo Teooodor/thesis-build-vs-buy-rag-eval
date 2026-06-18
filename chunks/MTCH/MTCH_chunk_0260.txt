@@ -1,0 +1,22 @@
+[Company: Match Group, Inc. | Ticker: MTCH | Filing: 10-K]
+
+Schedule II
+
+MATCH GROUP, INC. AND SUBSIDIARIES
+
+VALUATION AND QUALIFYING ACCOUNTS
+
+| Description                     | Balance atBeginning ofPeriod |     | Charges toIncome |    | Charges toOtherAccounts |    | Deductions |    | Balance atEnd of Period |
+|                                 |                -In thousands |     |                  |    |                         |    |            |    |                         |
+| 2025                            |                              |     |                  |    |                         |    |            |    |                         |
+| Allowance for credit losses     |                         $379 |     |               $— | -a |                   $(70) |    |       $(5) | -d |                    $304 |
+| Deferred tax valuationallowance |                      156,710 |     |            7,810 | -h |                   1,476 | -f |     -4,786 | -b |                 161,210 |
+| Other reserves                  |                        5,065 |     |                  |    |                         |    |            |    |                   3,978 |
+| 2024                            |                              |     |                  |    |                         |    |            |    |                         |
+| Allowance for credit losses     |                         $603 |     |              $75 | -a |                  $(300) |    |         $1 | -d |                    $379 |
+| Deferred tax valuationallowance |                      159,675 |     |            8,860 | -e |                  -1,109 | -f |    -10,716 | -c |                 156,710 |
+| Other reserves                  |                        7,466 |     |                  |    |                         |    |            |    |                   5,065 |
+| 2023                            |                              |     |                  |    |                         |    |            |    |                         |
+| Allowance for credit losses     |                         $387 |     |             $368 | -a |                  $(151) |    |       $(1) | -d |                    $603 |
+| Deferred tax valuationallowance |                       71,132 |     |          127,700 | -b |                    -142 | -f |    -39,015 | -g |                 159,675 |
+| Other reserves                  |                        6,563 |     |                  |    |                         |    |            |    |                   7,466 |

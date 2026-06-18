@@ -1,0 +1,13 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| As of December 31, 2024                                                      
+ Assets                                                                       |     | Fair value(1) 
+ (in millions) |       |     | Methodology         |     | Input                     |     | Low(2)(3) |        |            | High(2)(3) |           |            | Weighted   
+ average(4) |        |            |
+|:-----------------------------------------------------------------------------|:----|:--------------|------:|:----|:--------------------|:----|:--------------------------|:----|:----------|-------:|:-----------|:-----------|----------:|:-----------|:-----------|-------:|:-----------|
+| Securities borrowed and purchased under agreements to resell                 |     | $             |   128 |     | Model-based         |     | Credit spread             |     |           |        | 10 bps     |            |           | 10 bps     |            |        | 10 bps     |
+|                                                                              |     |               |       |     |                     |     | Interest rate             |     |           |   3.81 | %          |            |      3.81 | %          |            |   3.81 | %          |
+| Mortgage-backed securities                                                   |     | $             |   230 |     | Yield analysis      |     | Yield                     |     |           |   5.24 | %          |            |     18.43 | %          |            |   9.25 | %          |
+|                                                                              |     |               |   214 |     | Price-based         |     | Price                     |     | $         |   0.01 |            | $          |     99.81 |            | $          |  35.24 |            |
+| State and municipal, foreign government, corporate and other debt securities |     | $             |   560 |     | Price-based         |     | Price                     |     | $         |      — |            | $          |    173.20 |            | $          |  98.52 |            |
+|                                                                              |     |               |   489 |     | Model-based         |     | Credit spread             |     |           |        | 35 bps     |            |           | 550 bps    |            |        | 277 bps    |

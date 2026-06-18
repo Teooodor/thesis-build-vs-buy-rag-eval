@@ -1,0 +1,39 @@
+[Company: GE Vernova Inc. | Ticker: GEV | Filing: 10-K]
+
+fully vested in either 3 or 4years from the date of grant, and generally expire 10years from the grant date if not exercised. RSUs entitle the
+
+awardee to receive shares of GE Vernova common stock upon vesting. PSUs entitle an awardee to receive shares of GE Vernova common
+
+stock upon certification by the Company's Compensation and Human Capital Committee at the level of performance achievement of the
+
+applicable performance metrics over a defined performance period. We value stock options using a Black-Scholes option pricing model,
+
+RSUs using the market price of our common stock on the grant date, and PSUs using the market price of our common stock on the grant
+
+date and a Monte Carlo simulation as needed based on performance metrics.
+
+| WEIGHTED AVERAGE GRANT DATE FAIR VALUE(In dollars) |    2025 |   2024 |
+| Stock options                                      | $122.42 | $69.56 |
+| RSUs                                               |  360.53 | 167.57 |
+| PSUs                                               |  355.51 | 182.85 |
+
+| KEY ASSUMPTIONS USED IN THE BLACK-SCHOLES VALUATION FOR STOCK OPTIONS |    2025 |    2024 |
+| Risk-free interest rate                                               |    4.1% |    4.3% |
+| Dividend yield                                                        |    0.3% |      —% |
+| Expected volatility                                                   |     30% |     30% |
+| Expected term (in years)                                              |     6.0 |     6.8 |
+| Strike price (in dollars)                                             | $335.18 | $170.03 |
+
+For awards granted in 2024 and 2025, the expected volatility was derived from a peer group’s blended historical and implied volatility as
+
+GE Vernova does not have sufficient historical volatility based on the expected term of the underlying options. The expected term of the
+
+stock options was determined using the simplified method based on the awards' vest schedule and contractual term. The risk-free interest
+
+rate was determined using the implied yield currently available for zero-coupon U.S. government issues with a remaining term
+
+approximating the expected life of the options.
+
+{64}------------------------------------------------
+
+**2025 FORM 10-K 65**

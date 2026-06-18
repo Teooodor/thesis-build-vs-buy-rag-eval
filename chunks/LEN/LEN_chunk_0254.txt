@@ -1,0 +1,23 @@
+[Company: LENNAR CORP /NEW/ | Ticker: LEN | Filing: 10-K]
+
+| (In thousands)                                       
+ Deferred tax assets:                                 |     | At November 30, 
+ 2025            |         |     | 2024 |         |
+|:-----------------------------------------------------|:----|:----------------|--------:|:----|:-----|--------:|
+| Inventory valuation adjustments                      |     | $               |  26,212 |     |      |  22,979 |
+| Reserves and accruals                                |     |                 | 188,983 |     |      | 198,753 |
+| Net operating loss carryforwards                     |     |                 |  38,245 |     |      |  43,894 |
+| Capitalized expenses                                 |     |                 | 226,114 |     |      | 244,198 |
+| Investments in unconsolidated entities               |     |                 |  47,505 |     |      |  62,395 |
+| Employee stock incentive plan                        |     |                 |  35,734 |     |      |  49,655 |
+| Other assets                                         |     |                 |  23,347 |     |      |  39,011 |
+| Total deferred tax assets                            |     |                 | 586,140 |     |      | 660,885 |
+| Valuation allowance                                  |     |                 |  -2,546 |     |      |  -2,593 |
+| Total deferred tax assets after valuation allowance  |     |                 | 583,594 |     |      | 658,292 |
+| Deferred tax liabilities:                            |     |                 |         |     |      |         |
+| Capitalized expenses                                 |     |                 | 175,401 |     |      | 170,557 |
+| Deferred income                                      |     |                 | 209,642 |     |      | 181,145 |
+| Unrealized gains on investments in equity securities |     |                 |  33,513 |     |      |   5,358 |
+| Other liabilities                                    |     |                 |  30,113 |     |      |  28,855 |
+| Total deferred tax liabilities                       |     |                 | 448,669 |     |      | 385,915 |
+| Net deferred tax assets                              |     | $               | 134,925 |     |      | 272,377 |

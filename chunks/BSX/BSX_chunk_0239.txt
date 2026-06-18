@@ -1,0 +1,18 @@
+[Company: BOSTON SCIENTIFIC CORP | Ticker: BSX | Filing: 10-K]
+
+The following presents the impact of stock-based compensation on our consolidated statements of operations:
+
+|                                                 | (in millions, except per share data) | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:------------------------------------------------|:-------------------------------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Cost of products sold                           |                                      | $                       |   16 |     | $ |   14 |     | $ |   12 |
+| Selling, general and administrative expenses    |                                      |                         |  231 |     |   |  206 |     |   |  179 |
+| Research and development expenses               |                                      |                         |   53 |     |   |   46 |     |   |   42 |
+|                                                 |                                      |                         |  299 |     |   |  266 |     |   |  233 |
+| Income tax (benefit) expense                    |                                      |                         |  -42 |     |   |  -39 |     |   |  -35 |
+|                                                 |                                      | $                       |  257 |     | $ |  227 |     | $ |  198 |
+| Net impact per common share - basic             |                                      | $                       | 0.17 |     | $ | 0.15 |     | $ | 0.14 |
+| Net impact per common share - assuming dilution |                                      | $                       | 0.17 |     | $ | 0.15 |     | $ | 0.14 |
+
+Stock Options
+
+We use the Black-Scholes option-pricing model to calculate the grant-date fair value of stock options granted to employees under our stock incentive plans. We calculated the fair value for options granted using the following estimated weighted-average assumptions:

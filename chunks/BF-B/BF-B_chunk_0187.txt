@@ -1,0 +1,16 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+<div align='center'>77</div>
+
+{77}------------------------------------------------
+
+### 16. Derivative Financial Instruments and Hedging Activities
+We are subject to market risks, including the effect of fluctuations in foreign currency exchange rates, commodity prices, and interest rates. We use derivatives to help manage financial exposures that occur in the normal course of business. We formally document the purpose of each derivative contract, which includes linking the contract to the financial exposure it is designed to mitigate. We do not hold or issue derivatives for trading or speculative purposes.
+
+We use currency derivative contracts to limit our exposure to the foreign currency exchange risk that we cannot mitigate internally by using netting strategies. We designate most of these contracts as cash flow hedges of forecasted transactions (expected to occur within three years). We record all changes in the fair value of cash flow hedges in accumulated other comprehensive income (AOCI) until the underlying hedged transaction occurs, when we reclassify that amount into earnings.
+
+Some of our currency derivatives are not designated as hedges because we use them to partially offset the immediate earnings impact of changes in foreign currency exchange rates on existing assets or liabilities. We immediately recognize the change in fair value of these contracts in earnings.
+
+We had outstanding currency derivatives, related primarily to our euro, British pound, and Australian dollar exposures, with notional amounts for all hedged currencies totaling $ 566and $ 463at April 30, 2024 and 2025, respectively. The maximum term of outstanding derivative contracts was 24months at both April 30, 2024 and 2025.
+
+We also use foreign currency-denominated debt to help manage our foreign currency exchange risk. We designate a portion of those debt instruments as net investment hedges, which are intended to mitigate foreign currency exposure related to non-U.S. dollar net investments in certain foreign subsidiaries. Any change in value of the designated portion of the hedging instruments is recorded in AOCI, offsetting the foreign currency translation adjustment of the related net investments that is also recorded in AOCI. The amount of foreign currency-denominated debt designated as net investment hedges was $ 497and $ 531as of April 30, 2024 and 2025, respectively.

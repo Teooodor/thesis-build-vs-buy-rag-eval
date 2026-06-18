@@ -1,0 +1,17 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+The table below presents gross loans by tenor and for loans with tenors greater than one year, the distribution of such loans between fixed and floating interest rates.
+
+| $ in millions           |     | As of December 2025 |        | 1 year  
+ or less | More than one year |       | Fixed-rate |   |         | Floating-rate |   |         | Total |
+|:------------------------|:----|:--------------------|-------:|:--------|:-------------------|------:|:-----------|:--|--------:|:--------------|:--|--------:|:------|
+| Corporate               |     | $                   |  3,607 |         | $                  |   243 |            | $ |  26,826 |               | $ |  30,676 |       |
+| Commercial real estate  |     |                     |  5,075 |         |                    |   916 |            |   |  31,418 |               |   |  37,409 |       |
+| Residential real estate |     |                     |  5,853 |         |                    | 7,050 |            |   |  19,054 |               |   |  31,957 |       |
+| Securities-based        |     |                     | 16,405 |         |                    |    49 |            |   |   1,625 |               |   |  18,079 |       |
+| Other collateralized    |     |                     | 35,853 |         |                    |   573 |            |   |  62,573 |               |   |  98,999 |       |
+| Credit cards            |     |                     | 19,742 |         |                    |     – |            |   |       – |               |   |  19,742 |       |
+| Other                   |     |                     |    658 |         |                    |    22 |            |   |   2,340 |               |   |   3,020 |       |
+| Total                   |     | $                   | 87,193 |         | $                  | 8,853 |            | $ | 143,836 |               | $ | 239,882 |       |
+
+Allowance for Loan Losses The table below presents information about the allowance for loan losses.

@@ -1,0 +1,35 @@
+[Company: Match Group, Inc. | Ticker: MTCH | Filing: 10-K]
+
+ROU assets represent the Company’s right to use the underlying assets for the lease term and lease
+
+liabilities represent the present value of the Company’s obligation to make payments arising from leases. ROU
+
+assets and related lease liabilities are based on the present value of fixed lease payments over the lease term
+
+using the Company’s incremental borrowing rates on the lease commencement date. The Company combines
+
+the lease and non-lease components of lease payments in determining ROU assets and related lease liabilities. If
+
+the lease includes one or more options to extend the term of the lease, the renewal option is considered in the
+
+lease term if it is reasonably certain the Company will exercise the options. Lease expense is recognized on a
+
+straight-line basis over the term of the lease. Leases with an initial term of twelve months or less (“short-term
+
+leases”) are not recorded on the accompanying consolidated balance sheet.
+
+Variable lease payments consist primarily of common area maintenance, utilities, and taxes, which are not
+
+included in the recognition of ROU assets and related lease liabilities. The Company’s lease agreements do not
+
+contain any material residual value guarantees or material restrictive covenants.**
+
+| Leases                      |     | Balance Sheet Classification                  |     | December 31, 2025 |     | December 31, 2024 |
+|:----------------------------|:----|:----------------------------------------------|:----|------------------:|:----|------------------:|
+|                             |     |                                               |     |     -In thousands |     |                   |
+| Assets:                     |     |                                               |     |                   |     |                   |
+| Right-of-use assets         |     | Other non-current assets                      |     |          $101,932 |     |           $86,417 |
+| Liabilities:                |     |                                               |     |                   |     |                   |
+| Current lease liabilities   |     | Accrued expenses and other currentliabilities |     |           $16,644 |     |           $19,213 |
+| Long-term lease liabilities |     | Other long-term liabilities                   |     |           101,668 |     |            84,583 |
+| Total lease liabilities     |     |                                               |     |          $118,312 |     |          $103,796 |

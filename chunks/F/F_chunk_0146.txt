@@ -1,0 +1,20 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+The table below shows our full year 2024 net income/(loss) attributable to Ford and Company adjusted EBIT by segment (in millions).
+
+|                                  |     |   |   2023 |     |   |   2024 |     |   | H / (L) |
+|:---------------------------------|:----|:--|-------:|:----|:--|-------:|:----|:--|--------:|
+| Ford Blue                        |     | $ |  7,453 |     | $ |  5,269 |     | $ |  -2,184 |
+| Ford Model e                     |     |   | -4,778 |     |   | -5,105 |     |   |    -327 |
+| Ford Pro                         |     |   |  7,217 |     |   |  9,007 |     |   |   1,790 |
+| Ford Credit                      |     |   |  1,331 |     |   |  1,654 |     |   |     323 |
+| Corporate Other                  |     |   |   -807 |     |   |   -617 |     |   |     190 |
+| Company Adjusted EBIT (a)        |     |   | 10,416 |     |   | 10,208 |     |   |    -208 |
+| Interest on Debt                 |     |   | -1,302 |     |   | -1,115 |     |   |     187 |
+| Special Items                    |     |   | -5,147 |     |   | -1,860 |     |   |   3,287 |
+| Taxes / Noncontrolling Interests |     |   |    380 |     |   | -1,354 |     |   |  -1,734 |
+| Net Income/(Loss)                |     | $ |  4,347 |     | $ |  5,879 |     | $ |   1,532 |
+
+__________
+
+(a) See Non-GAAP Financial Measure Reconciliations section for reconciliation to GAAP.

@@ -1,0 +1,10 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+{98}------------------------------------------------
+
+| RAYMOND JAMES FINANCIAL, INC. AND SUBSIDIARIES 
+ Notes to Consolidated Financial Statements     |     | Index |
+
+Interest rate derivatives
+
+We enter into interest rate derivatives as part of our trading activities in our fixed income business to facilitate client transactions or to actively manage risk exposures that arise from our client activity, including a portion of our trading inventory. In addition, we enter into interest rate derivatives with clients of our Bank segment, including clients with whom we have entered into loans or other lending arrangements, to facilitate their respective interest rate risk management strategies. The majority of these derivatives are traded in the over-the-counter market and are executed directly with another counterparty with certain of these derivatives cleared and settled through a clearing organization. Gains or losses related to the change in fair value of derivatives, including due to interest rates, are recorded in “Principal transactions” on our Consolidated Statements of Income and Comprehensive Income. The fair values of these interest rate derivatives are obtained from internal or third-party pricing models that consider current market trading levels and the contractual prices for the underlying financial instruments, as well as time value, yield curve and other volatility factors underlying the positions. Since these model inputs can be observed in liquid markets and the models do not require significant judgment, such derivatives are classified within Level 2 of the fair value hierarchy. We corroborate the output of our internal pricing models by preparing an independent calculation using a third-party model. Our fixed income business also holds to-be-announced security contracts that are accounted for as derivatives, which are classified within Level 1 of the fair value hierarchy.

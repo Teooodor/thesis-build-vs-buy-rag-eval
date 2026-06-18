@@ -1,0 +1,23 @@
+[Company: ZEBRA TECHNOLOGIES CORP | Ticker: ZBRA | Filing: 10-K]
+
+#### Note 11 Derivative Instruments
+In the normal course of business, the Company is exposed to global market risks, including the effects of changes in foreign currency exchange rates and interest rates. The Company commonly uses derivative instruments to manage its exposure to such risks and may elect to designate certain derivatives as hedging instruments under ASC 815. The Company formally documents all relationships between designated hedging instruments and hedged items as well as its risk management objectives and strategies for undertaking hedge transactions. The Company does not hold or issue derivatives for trading or speculative purposes.
+
+In accordance with ASC 815, the Company recognizes derivative instruments as either assets or liabilities on the Consolidated Balance Sheets and measures them at fair value. The following table presents the fair value of its derivative instruments (in millions):
+
+<div align='center'>60</div>
+
+{60}------------------------------------------------
+
+| Derivative instruments designated as hedges:          |     | Asset (Liability)                         
+ Balance Sheets Classification             |     | Fair Values as of December 31, 
+ 2025                           |    |     | 2024 |    |
+|:------------------------------------------------------|:----|:------------------------------------------|:----|:-------------------------------|---:|:----|:-----|---:|
+| Foreign exchange contracts                            |     | Prepaid expenses and other current assets |     | $                              |  — |     | $    | 30 |
+| Foreign exchange contracts                            |     | Accrued liabilities                       |     |                                | -5 |     |      |  — |
+| Total derivative instruments designated as hedges     |     |                                           |     | $                              | -5 |     | $    | 30 |
+| Derivative instruments not designated as hedges:      |     |                                           |     |                                |    |     |      |    |
+| Foreign exchange contracts                            |     | Prepaid expenses and other current assets |     | $                              |  — |     | $    |  1 |
+| Foreign exchange contracts                            |     | Accrued liabilities                       |     |                                | -2 |     |      |  — |
+| Total derivative instruments not designated as hedges |     |                                           |     | $                              | -2 |     | $    |  1 |
+| Total net derivative (liability) asset                |     |                                           |     | $                              | -7 |     | $    | 31 |

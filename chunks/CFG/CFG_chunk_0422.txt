@@ -1,0 +1,25 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+(1) For MSRs, represents the sale of the excess servicing yield on MSRs.
+
+(2) For MSRs, represents changes in value of the MSRs due to i) the passage of time including the impact from both regularly scheduled loan principal payments and partial paydowns, and ii) loans that paid off during the period. For other derivative contracts, represents the closeout of interest rate lock commitments and other cash payments.
+
+(3) Represents changes in fair value primarily driven by market conditions. These changes are recorded in Mortgage banking fees and Other income in the Consolidated Statements of Operations.
+
+| Citizens Financial Group, Inc. | 138 |
+
+{139}------------------------------------------------
+
+The following table presents quantitative information about significant unobservable inputs utilized to measure the fair of Level 3 assets and liabilities:
+
+|                            |     |                             |     |                          |     | December 31, 2025           |     | December 31, 2024           |
+|:---------------------------|:----|:----------------------------|:----|:-------------------------|:----|:----------------------------|:----|:----------------------------|
+| Financial Instrument(1)    |     | Valuation Technique         |     | Unobservable Input       |     | Range (Weighted Average)    |     | Range (Weighted Average)    |
+| Mortgage servicing rights  |     | Discounted Cash Flow        |     | Constant prepayment rate |     | 5.51-14.62% CPR (7.00% CPR) |     | 5.08-16.32% CPR (6.70% CPR) |
+| Option adjusted spread     |     | 398-1,038bps (588bps)       |     |                          |     | 398-1,058bps (632bps)       |     |                             |
+| Other derivative contracts |     | Internal Model              |     | Pull through rate        |     | 8.10-99.88% (84.71%)        |     | 5.09-99.90% (83.06%)        |
+| MSR value                  |     | 24.53-177.00bps (134.25bps) |     |                          |     | 23.91-171.64bps (121.23bps) |     |                             |
+
+(1) Disclosures related to the fair value measurement of financial instruments deemed immaterial are not included.
+
+Nonrecurring Fair Value Measurements

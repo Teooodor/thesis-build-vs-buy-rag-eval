@@ -1,0 +1,18 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+N/A = not applicable
+
+For interest rate swap contracts that qualify for and are designated as fair value hedges, we recognize in Interest expense, net, in the Consolidated Statements of Income the unrealized gain or loss on the derivative resulting from the change in fair value during the period, as well as the offsetting unrealized loss or gain of the hedged item resulting from the change in fair value during the period attributable to the hedged risk. If a hedging relationship involving an interest rate swap contract is terminated, the gain or loss realized on contract termination is recorded as an adjustment to the carrying value of the debt and amortized into Interest expense, net, over the remaining term of the previously hedged debt.
+
+The hedged liabilities and related cumulative-basis adjustments for fair value hedges of those liabilities were recorded in the Consolidated Balance Sheets as follows (in millions):
+
+| Consolidated Balance Sheets locations |     | Carrying amounts of hedged liabilities(1) 
+ 2025                                      | December 31, |     | 2024 |       |     | Cumulative amounts of fair value hedging adjustments related to the carrying amounts of the hedged liabilities(2) 
+ 2025                                                                                                              | December 31, |     | 2024 |      |
+|:--------------------------------------|:----|:------------------------------------------|-------------:|:----|:-----|------:|:----|:------------------------------------------------------------------------------------------------------------------|-------------:|:----|:-----|-----:|
+| Current portion of long-term debt     |     | $                                         |        1,273 |     | $    | 1,045 |     | $                                                                                                                 |           23 |     | $    |   45 |
+| Long-term debt                        |     | $                                         |        5,112 |     | $    | 5,152 |     | $                                                                                                                 |         -184 |     | $    | -388 |
+
+____________
+
+(1) Current portion of long-term debt includes $ 47million and $ 56million of carrying value with discontinued hedging relationships as of December 31, 2025 and 2024, respectively. Long-term debt includes $ 185million and $ 232million of carrying value with discontinued hedging relationships as of December 31, 2025 and 2024, respectively.

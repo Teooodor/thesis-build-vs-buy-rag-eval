@@ -1,0 +1,19 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+A reconciliation of the denominator used in the calculation of basic and diluted net income per share is as follows (in millions):
+
+| 4                                                                    |     | Fiscal Year Ended January 31, |     |   |  2026 |     |   |  2025 |     |   |  2024 |
+|:---------------------------------------------------------------------|:----|:------------------------------|:----|:--|------:|:----|:--|------:|:----|:--|------:|
+| Numerator:                                                           |     |                               |     |   |       |     |   |       |     |   |       |
+| Net income                                                           |     |                               |     | $ | 7,457 |     | $ | 6,197 |     | $ | 4,136 |
+| Denominator:                                                         |     |                               |     |   |       |     |   |       |     |   |       |
+| Weighted-average shares outstanding for basic net income per share   |     |                               |     |   |   950 |     |   |   962 |     |   |   974 |
+| Effect of dilutive securities:                                       |     |                               |     |   |       |     |   |       |     |   |       |
+| Employee stock awards                                                |     |                               |     |   |     6 |     |   |    12 |     |   |    10 |
+| Weighted-average shares outstanding for diluted net income per share |     |                               |     |   |   956 |     |   |   974 |     |   |   984 |
+
+<div align='center'>89</div>
+
+{90}------------------------------------------------
+
+The weighted-average number of shares outstanding used in the computation of diluted net income per share does not include the effect of the following potentially outstanding common stock. The effects of these potentially outstanding shares were not included in the calculation of diluted net income per share because the effect would have been anti-dilutive (in millions):

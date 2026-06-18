@@ -1,0 +1,18 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+|                                            |     | As of December 31, 2025 |     |            |     |                                                      |
+|:-------------------------------------------|:----|------------------------:|:----|-----------:|:----|:-----------------------------------------------------|
+| Asset Management Segment Investments(1)    |     |                    Cost |     | Fair Value |     | Fair Value as a % ofTotal AssetManagementInvestments |
+|                                            |     |         -$ in thousands |     |            |     |                                                      |
+| Traditional Private Equity                 |     |              $1,359,880 |     | $3,313,869 |     | 38.4%                                                |
+| Growth Equity                              |     |                 238,152 |     |    984,220 |     | 11.4%                                                |
+| Private Equity Total                       |     |               1,598,032 |     |  4,298,089 |     | 49.8%                                                |
+| Real Estate                                |     |               1,427,054 |     |  1,196,271 |     | 13.9%                                                |
+| Infrastructure                             |     |                 267,116 |     |    527,916 |     | 6.1%                                                 |
+| Energy                                     |     |                  47,811 |     |    296,533 |     | 3.4%                                                 |
+| Real Assets Total                          |     |               1,741,981 |     |  2,020,720 |     | 23.4%                                                |
+| Leveraged Credit                           |     |               1,155,175 |     |  1,067,980 |     | 12.4%                                                |
+| Alternative Credit                         |     |                 491,730 |     |    592,315 |     | 6.9%                                                 |
+| Credit Total                               |     |               1,646,905 |     |  1,660,295 |     | 19.3%                                                |
+| Other                                      |     |                 684,723 |     |    651,073 |     | 7.5%                                                 |
+| Total Asset Management Segment Investments |     |              $5,671,641 |     | $8,630,177 |     | 100.0%                                               |

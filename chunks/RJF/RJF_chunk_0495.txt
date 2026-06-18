@@ -1,0 +1,23 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+| $ in millions                                                                         
+ Assets:                                                                               |     | September 30, 
+ 2025          |        |     | 2024 |        |
+|:--------------------------------------------------------------------------------------|:----|:--------------|-------:|:----|:-----|-------:|
+| Cash and cash equivalents                                                             |     | $             |  2,296 |     | $    |    761 |
+| Assets segregated for regulatory purposes and restricted cash ($1and $1at fair value) |     |               |     33 |     |      |     46 |
+| Intercompany receivables from subsidiaries (primarily non-bank subsidiaries)          |     |               |  1,738 |     |      |  1,682 |
+| Investments in consolidated subsidiaries:                                             |     |               |        |     |      |        |
+| Bank subsidiaries                                                                     |     |               |  5,806 |     |      |  4,829 |
+| Non-bank subsidiaries                                                                 |     |               |  6,064 |     |      |  6,322 |
+| Goodwill and identifiable intangible assets, net                                      |     |               |     85 |     |      |     68 |
+| All other                                                                             |     |               |  1,638 |     |      |  1,418 |
+| Total assets                                                                          |     | $             | 17,660 |     | $    | 15,126 |
+| Liabilities and equity:                                                               |     |               |        |     |      |        |
+| Accrued compensation, commissions and benefits                                        |     | $             |  1,347 |     | $    |  1,168 |
+| Intercompany payables to subsidiaries (non-bank subsidiaries)                         |     |               |     28 |     |      |      8 |
+| Senior notes payable                                                                  |     |               |  3,520 |     |      |  2,040 |
+| All other                                                                             |     |               |    262 |     |      |    237 |
+| Total liabilities                                                                     |     |               |  5,157 |     |      |  3,453 |
+| Equity                                                                                |     |               | 12,503 |     |      | 11,673 |
+| Total liabilities and equity                                                          |     | $             | 17,660 |     | $    | 15,126 |

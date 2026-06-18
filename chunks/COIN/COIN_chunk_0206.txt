@@ -1,0 +1,16 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+#### Capital requirements
+We are a highly regulated business subject to regulations on how we manage our liquidity, operations, and capital structure. As our primary operating subsidiary, Coinbase Inc. (“CB Inc.”) is subject to the most significant capital requirements, we seek to minimize surplus capital at other subsidiaries and hold surplus at CB Inc. See Business—Government Regulation and Risk Factors included in Part I, Item 1 and 1A, respectively, of this Annual Report on Form 10-K for additional details about these regulations.
+
+We are required to hold corporate liquid assets at our subsidiaries to meet capital requirements established by our regulators based on the value of crypto assets and payment stablecoins held in custody. Our money-transmitting subsidiary, CB Inc., and our custodian subsidiary, Coinbase Custody Trust Company, LLC (“CCTC”), which is a fiduciary under New York State Law and a qualified custodian under the Investment Advisers Act of 1940, are required to maintain minimum net capital requirements under agreements with the New York State Department of Financial Services (“NYDFS”). These subsidiaries and other subsidiaries are also subject to maintenance capital requirements by other regulators both within the United States and internationally. As of December 31, 2025, we were in compliance with these capital requirements.
+
+As of December 31, 2025, our net capital requirements by subsidiary consisted of the following (in millions):
+
+|          |     | Net Capital |       |     | Required Net Capital(1) |       |     | Capital Surplus |       |
+|:---------|:----|:------------|------:|:----|:------------------------|------:|:----|:----------------|------:|
+| CB Inc.  |     | $           | 2,795 |     | $                       | 1,166 |     | $               | 1,629 |
+| CCTC     |     |             |   745 |     |                         |   336 |     |                 |   409 |
+| Other(2) |     |             |   687 |     |                         |    74 |     |                 |   613 |
+
+(1) Depending on the agreement between the subsidiary and the regulator, may include corporate holdings of cash and cash equivalents, Bitcoin, and Ethereum. Due to the volatility of crypto assets, Net Capital and Required Net Capital can fluctuate.

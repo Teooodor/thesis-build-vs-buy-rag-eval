@@ -1,0 +1,13 @@
+[Company: DuPont de Nemours, Inc. | Ticker: DD | Filing: 10-K]
+
+For pension plan assets classified as Level 1 measurements (measured using quoted prices in active markets), total fair value is either the price of the most recent trade at the time of the market close or the official close price, as defined by the exchange on which the asset is most actively traded on the last trading day of the period, multiplied by the number of units held without consideration of transaction costs.
+
+<div align='center'>F-64</div>
+
+{131}------------------------------------------------
+
+Table of Contents
+
+For pension plan assets classified as Level 2 measurements, where the security is frequently traded in less active markets, fair value is based on the closing price at the end of the period; where the security is less frequently traded, fair value is based on the price a dealer would pay for the security or similar securities, adjusted for any terms specific to that asset or liability. Market inputs are obtained from well-established and recognized vendors of market data and subjected to tolerance and quality checks. For derivative assets and liabilities, standard industry models are used to calculate the fair value of the various financial instruments based on significant observable market inputs, such as foreign exchange rates, commodity prices, swap rates, interest rates and implied volatilities obtained from various market sources. For other pension plan assets for which observable inputs are used, fair value is derived through the use of fair value models, such as a discounted cash flow model or other standard pricing models.
+
+For pension plan assets classified as Level 3 measurements, total fair value is based on significant unobservable inputs including assumptions where there is little, if any, market activity for the investment. Valuations of the investments are provided by investment managers or fund managers. These valuations are reviewed for reasonableness based on applicable sector, benchmark and company performance. Valuations of insurance contracts are contractually determined and are based on exit price valuations or contract value. Adjustments to valuations are made where appropriate.

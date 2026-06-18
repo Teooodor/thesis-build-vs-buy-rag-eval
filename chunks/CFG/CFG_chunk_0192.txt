@@ -1,0 +1,17 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+| Table 28: Reconciliation of Return on Average Tangible Common Equity (non-GAAP)       | (dollars in millions) | Year Ended December 31, |    2025 |   |     |     |    2024 |   |
+|:--------------------------------------------------------------------------------------|:----------------------|:------------------------|--------:|:--|:----|:----|--------:|:--|
+| Return on average common equity(1)                                                    |                       |                         |    7.36 | % |     |     |    6.27 | % |
+| Net income available to common stockholders                                           |                       |                         |  $1,688 |   |     |     |  $1,372 |   |
+| Return on average tangible common equity:                                             |                       |                         |         |   |     |     |         |   |
+| Average common equity                                                                 |                       |                         | $22,954 |   |     |     | $21,881 |   |
+| Less: Average goodwill                                                                |                       |                         |   8,187 |   |     |     |   8,187 |   |
+| Less: Average other intangibles                                                       |                       |                         |     131 |   |     |     |     143 |   |
+| Add: Average deferred tax liabilities related to goodwill and other intangible assets |                       |                         |     439 |   |     |     |     433 |   |
+| Average tangible common equity (non-GAAP)(2)                                          |                       |                         | $15,075 |   |     |     | $13,984 |   |
+| Return on average tangible common equity (non-GAAP)(3)                                |                       |                         |   11.20 | % |     |     |    9.81 | % |
+
+(1) Represents the most directly comparable GAAP financial measure to return on average tangible common equity and is calculated based on net income available to common stockholders divided by average common equity.
+
+(2) Average tangible common equity is a non-GAAP financial measure that excludes the impact of intangible assets, net of deferred taxes.

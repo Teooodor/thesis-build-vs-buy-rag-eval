@@ -1,0 +1,21 @@
+[Company: HOST HOTELS & RESORTS, INC. | Ticker: HST | Filing: 10-K]
+
+Financing costs related to long-term debt are deferred and amortized over the remaining life of the debt using the effective interest method. These costs are presented as a direct deduction from the related long-term debt on the balance sheets.
+
+Foreign Currency Translation
+
+As of December 31, 2025, our foreign operations consist of hotels located in Brazil and Canada. The financial statements of these hotels and our investments therein are maintained in their functional currency, which generally is the local currency, and their operations are translated to U.S. dollars using the average exchange rates for the period. The assets and liabilities of the hotels and the investments therein are translated to U.S. dollars using the exchange rate in effect at the balance sheet date. The resulting translation adjustments are reflected in other comprehensive income (loss).
+
+Foreign currency transactions are recorded in the functional currency for each applicable foreign entity using the exchange rates prevailing at the dates of the transactions. Assets and liabilities denominated in foreign currencies are remeasured at period end exchange rates. The resulting exchange differences are recorded in other gains (losses) on the accompanying consolidated statements of operations, except when recorded in other comprehensive income (loss) as qualifying net investment hedges.
+
+Accumulated Other Comprehensive Loss
+
+The components of total accumulated other comprehensive loss in the balance sheets are as follows (in millions):
+
+|                                                                    |     | As of December 31, | 2025 |     |   | 2024 |
+|:-------------------------------------------------------------------|:----|:-------------------|-----:|:----|:--|-----:|
+| Gain on foreign currency forward contracts                         |     | $                  |    5 |     | $ |    6 |
+| Gain on interest rate swap cash flow hedges                        |     |                    |    1 |     |   |    — |
+| Foreign currency translation                                       |     |                    |  -75 |     |   |  -90 |
+| Other comprehensive loss attributable to non-controlling interests |     |                    |    1 |     |   |    1 |
+| Total accumulated other comprehensive loss                         |     | $                  |  -68 |     | $ |  -83 |

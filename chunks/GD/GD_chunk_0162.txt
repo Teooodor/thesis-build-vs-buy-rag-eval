@@ -1,0 +1,19 @@
+[Company: GENERAL DYNAMICS CORP | Ticker: GD | Filing: 10-K]
+
+| Year Ended December 31               |     | 2025       |      |    |     | 2024       |      |    |     | 2023       |      |    |
+|:-------------------------------------|:----|:-----------|-----:|---:|:----|:-----------|-----:|---:|:----|:-----------|-----:|---:|
+| Expected volatility                  |     | 22.5-22.7% |      |    |     | 23.2-23.3% |      |    |     | 22.7-22.9% |      |    |
+| Weighted average expected volatility |     |            | 22.5 |  % |     |            | 23.3 |  % |     |            | 22.8 |  % |
+| Expected term (in months)            |     |            |      | 72 |     |            |      | 60 |     |            |      | 60 |
+| Risk-free interest rate              |     | 3.9-4.6%   |      |    |     | 4.2-4.6%   |      |    |     | 3.6-4.7%   |      |    |
+| Expected dividend yield              |     |            |  2.2 |  % |     |            |  2.2 |  % |     |            |  2.3 |  % |
+
+We determine the above assumptions based on the following:
+
+• Expected volatility is based on the historical volatility of our common stock
+
+• Expected term is based on our historical experience
+
+• Risk-free interest rate is the yield on a U.S. Treasury zero-coupon issue with a remaining term equal to the expected term of the option at the grant date
+
+• Expected dividend yield is based on our historical dividend yield

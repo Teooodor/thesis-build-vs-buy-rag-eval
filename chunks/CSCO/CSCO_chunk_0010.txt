@@ -1,0 +1,13 @@
+[Company: CISCO SYSTEMS, INC. | Ticker: CSCO | Filing: 10-K]
+
+<div align='center'>2</div>
+
+{4}------------------------------------------------
+
+#### Products and Services
+Our products and services are grouped into the following categories:
+
+#### Networking
+Our networking business is built on a foundation of industry-leading technologies, including switching, routing, wireless, and servers, offered through a comprehensive suite of both hardware and software solutions. This portfolio, which features software licenses and software-as-a-service (SaaS) offerings, empowers customers to build, automate, modernize, and transform their network infrastructure to meet the demands of a rapidly evolving digital landscape. A central pillar of our networking strategy is the seamless convergence of our on-premise solutions with our cloud-managed offerings. By integrating these capabilities across our networking portfolio, we aim to deliver continuous value to our customers through enhanced flexibility, scalability, and operational efficiency. This unified approach positions us to address the diverse needs of businesses as they transition to hybrid and cloud-first environments.
+
+Our switching portfolio encompasses campus switching as well as data center switching offerings. Our campus switching offerings provide the foundation for converged data, voice, video, and Internet of Things (IoT) services. These switches offer enhanced security and reliability and are designed to scale efficiently as our customers grow. Within campus switching, our Catalyst 9000 family of switches includes hardware with embedded software, along with a software subscription referred to as Cisco DNA. Cisco DNA provides automation, analytics and security features which can be centrally monitored, managed, and configured. Also, within campus switching we have a range of Meraki cloud-managed switches for customers who prefer ease of management in lean-IT environments. Our switching portfolio now also includes the newly launched Cisco Smart Switches — Cisco 9350 and Cisco 9610— which represent the next generation of enterprise networking. These switches are AI-ready with advanced telemetry and assurance capabilities. They are built on Cisco Silicon One (which is our single, unified, and scalable networking silicon architecture) and are equipped with quantum-resistant security and post-quantum cryptography to protect against future threats. They also offer flexibility for one hardware to be managed via either the Cisco Catalyst Center or Meraki Dashboard user interface.

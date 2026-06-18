@@ -1,0 +1,21 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Operating expenses
+
+Certain prior period amounts have been reclassified to conform to the current period presentation.
+
+Transaction expense
+
+|                                             | (in thousands, except %) | Year Ended December 31, |     | Change |      2025 |     |   |    2024 |     |   |         |     |     |   % |
+|:--------------------------------------------|:-------------------------|:------------------------|:----|:-------|----------:|:----|:--|--------:|:----|:--|--------:|:----|:----|----:|
+| Blockchain rewards fees                     |                          |                         |     | $      |   427,506 |     | $ | 455,946 |     | $ | -28,440 |     |     |  -6 |
+| Transaction rebates and commissions         |                          |                         |     |        |   221,471 |     |   | 122,372 |     |   |  99,099 |     |     |  81 |
+| Payment processing and account verification |                          |                         |     |        |   194,587 |     |   | 150,897 |     |   |  43,690 |     |     |  29 |
+| Transaction reversal losses                 |                          |                         |     |        |   132,671 |     |   |  79,639 |     |   |  53,032 |     |     |  67 |
+| Other                                       |                          |                         |     |        |    43,995 |     |   |  88,853 |     |   | -44,858 |     |     | -50 |
+| Total transaction expense                   |                          |                         |     | $      | 1,020,230 |     | $ | 897,707 |     | $ | 122,523 |     |     |  14 |
+| % of net revenue                            |                          |                         |     |        |        15 |     |   |      14 |     |   |         |     |     |     |
+
+Transaction expense increased for the year ended December 31, 2025 as compared to 2024, reflecting:
+
+• higher transaction rebates and commissions, primarily those earned by institutional customers providing liquidity on our international exchange, driven by growth in volume; and

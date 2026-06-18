@@ -1,0 +1,26 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+<div align='center'>50</div>
+
+{54}------------------------------------------------
+
+## Item 6. [Reserved]
+<div align='center'>51</div>
+
+{55}------------------------------------------------
+
+## Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations
+You should read the following discussion and analysis of our financial condition and results of operations together with the consolidated financial statements and related notes that are included elsewhere in this Annual Report on Form 10-K. This discussion contains forward-looking statements based upon current plans, expectations and beliefs that involve risks and uncertainties. Our actual results may differ materially from those anticipated in these forward-looking statements as a result of various factors, including those set forth under “Risk Factors” and elsewhere in this Annual Report on Form 10-K.
+
+### Overview
+In a world where data is increasingly a precious commodity and competitive differentiator, Arista was founded to enable our customers to access all their centers of data in the quickest, most reliable, and secure manner. Over the last two decades, we have emerged as an industry leader, delivering data-driven, client-to-cloud networking-as-a-service. Our “Centers of Data” strategy is a fundamental pivot from legacy networking approaches that create incongruent silos to a unified, data-driven approach in which the network is a service that interconnects four primary domains: AI Centers, Data Centers, Campus Centers, and WAN Centers. Anchored by Arista’s state-oriented Extensible Operating System (EOS) and Network Data Lake (NetDL), our network-as-a-service platform delivers a seamless, consolidated networking experience regardless of data location
+
+Our solutions are differentiated because they:
+
+• offer uncompromising reliability derived from the foundation of robust quality assurance capabilities, and a suite of automated diagnostics;
+
+• are based on advanced open and standards-based technology that avoids what is often expensive vendor lock-in, and
+
+• provide consistent real-time telemetry and intelligent automation to decrease the manual workload on the operator.
+
+This strategy and differentiation have also allowed us to deliver our comprehensive suite of products, services, and technologies to a global customer base segmented into three primary categories: Cloud and AI Titans, AI and Specialty Providers, and Enterprise. Market research confirms that we continue to be a leader in high-speed Ethernet switching. The percentage of revenue derived from these customers during the current fiscal year was approximately 48% from Cloud and AI Titans, 32% from Enterprise and 20% from AI and Specialty Providers.

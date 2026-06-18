@@ -1,0 +1,18 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+|                                                                                  |     |   | Fair Value Level |   | December 31, 2025 |     |   | December 31, 2024 |
+|:---------------------------------------------------------------------------------|:----|--:|:-----------------|:--|------------------:|:----|:--|------------------:|
+| Cash and cash equivalents                                                        |     |   |                  |   |                   |     |   |                   |
+| Cash and time deposits                                                           |     |   |                  | $ |            10,884 |     | $ |            12,471 |
+| Available-for-sale debt securities                                               |     |   |                  |   |                   |     |   |                   |
+| U.S. government and agencies                                                     |     | 2 |                  |   |               451 |     |   |                26 |
+| Corporate debt                                                                   |     | 2 |                  |   |             3,317 |     |   |             1,541 |
+| Sovereign debt                                                                   |     | 2 |                  |   |               923 |     |   |               785 |
+| Total available-for-sale debt securities – cash equivalents                      |     |   |                  |   |             4,691 |     |   |             2,351 |
+| Money market funds                                                               |     | 1 |                  |   |             5,369 |     |   |             5,050 |
+| Total cash and cash equivalents                                                  |     |   |                  | $ |            20,945 |     | $ |            19,872 |
+| Marketable debt securities                                                       |     |   |                  |   |                   |     |   |                   |
+| U.S. government and agencies                                                     |     | 2 |                  | $ |             2,370 |     | $ |             3,082 |
+| Corporate debt and other                                                         |     | 2 |                  |   |             3,796 |     |   |             3,592 |
+| Mortgage and asset-backed                                                        |     | 2 |                  |   |               558 |     |   |               591 |
+| Total available-for-sale debt securities – marketable securities                 |     |   |                  | $ |             6,724 |     | $ |             7,265 |

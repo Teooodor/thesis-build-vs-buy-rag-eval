@@ -1,0 +1,11 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                  |     | Year Ended December 31, 2023 |     |   |                            |     |   |     |      |   |                         |     |   |               |     |   |       |       |   |
+|:---------------------------------|:----|:-----------------------------|----:|:--|:---------------------------|----:|:--|:----|-----:|:--|:------------------------|----:|:--|:--------------|----:|:--|:------|------:|:--|
+| $ in millions                    |     | Corporate                    |     |   | Secured Lending Facilities |     |   | CRE |      |   | Residential Real Estate |     |   | SBL and Other |     |   | Total |       |   |
+| ACL—Loans                        |     |                              |     |   |                            |     |   |     |      |   |                         |     |   |               |     |   |       |       |   |
+| Beginning balance                |     | $                            | 235 |   | $                          | 153 |   | $   |  275 |   | $                       |  87 |   | $             |  89 |   | $     |   839 |   |
+| Gross charge-offs                |     |                              | -34 |   |                            |   — |   |     | -129 |   |                         |   — |   |               |  -4 |   |       |  -167 |   |
+| Recoveries                       |     |                              |   1 |   |                            |   — |   |     |    — |   |                         |   1 |   |               |   — |   |       |     2 |   |
+| Net (charge-offs)/recoveries     |     |                              | -33 |   |                            |   — |   |     | -129 |   |                         |   1 |   |               |  -4 |   |       |  -165 |   |
+| Provision (release)              |     |                              |  37 |   |                            |   — |   |     |  314 |   |                         |  13 |   |               | 124 |   |       |   488 |   |

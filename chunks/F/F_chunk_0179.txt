@@ -1,0 +1,13 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+|                                                     |     |   | December 31, 2023 |   |     |   | December 31, 2024 |   |     |   | December 31, 2025 |   |
+|:----------------------------------------------------|:----|:--|------------------:|:--|:----|:--|------------------:|:--|:----|:--|------------------:|:--|
+| Adjusted Net Operating Profit/(Loss) After Cash Tax |     |   |                   |   |     |   |                   |   |     |   |                   |   |
+| Net income/(loss) attributable to Ford              |     | $ |               4.3 |   |     | $ |               5.9 |   |     | $ |              -8.2 |   |
+| Add:  Noncontrolling interest                       |     |   |                 — |   |     |   |                 — |   |     |   |                 — |   |
+| Less: Income tax                                    |     |   |               0.4 |   |     |   |              -1.3 |   |     |   |               3.7 |   |
+| Add:  Cash tax                                      |     |   |              -1.0 |   |     |   |              -1.2 |   |     |   |              -0.6 |   |
+| Less:  Interest on debt                             |     |   |              -1.3 |   |     |   |              -1.1 |   |     |   |              -1.3 |   |
+| Less:  Total pension / OPEB income / (cost)         |     |   |              -3.1 |   |     |   |              -0.1 |   |     |   |              -1.1 |   |
+| Add:  Pension / OPEB service costs                  |     |   |              -0.6 |   |     |   |              -0.6 |   |     |   |              -0.4 |   |
+| Net operating profit/(loss) after cash tax          |     | $ |               6.7 |   |     | $ |               6.7 |   |     | $ |             -10.6 |   |

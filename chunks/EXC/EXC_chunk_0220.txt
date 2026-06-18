@@ -1,0 +1,9 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+|                |     | At December 31, 2025           |     |                   |     |            |     |   |       |     |                 |     |                                         |     |        |     |                              |     |   |       |
+|:---------------|:----|:-------------------------------|:----|:------------------|:----|:-----------|:----|:--|------:|:----|:----------------|:----|:----------------------------------------|:----|:-------|:----|:-----------------------------|:----|:--|------:|
+|                |     | Short-term Financing Authority |     |                   |     |            |     |   |       |     |                 |     | Remaining Long-term Financing Authority |     |        |     |                              |     |   |       |
+| Commission     |     | Expiration Date                |     | Amount            |     | Commission |     |   |       |     | Expiration Date |     |                                         |     | Amount |     |                              |     |   |       |
+| ComEd(a)(b)    |     | FERC                           |     | December 31, 2025 |     |            |     | $ | 2,500 |     |                 |     | ICC                                     |     |        |     | January 1, 2027, May 1, 2027 |     | $ | 1,593 |
+| PECO(a)        |     | FERC                           |     | December 31, 2025 |     |            |     |   | 1,500 |     |                 |     | PAPUC                                   |     |        |     | December 31, 2027            |     |   | 1,850 |
+| BGE(a)         |     | FERC                           |     | December 31, 2025 |     |            |     |   |   700 |     |                 |     | MDPSC                                   |     |        |     | N/A                          |     |   | 1,850 |

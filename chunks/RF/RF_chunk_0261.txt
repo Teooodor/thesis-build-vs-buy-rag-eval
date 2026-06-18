@@ -1,0 +1,17 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+### CONSOLIDATED STATEMENTS OF CASH FLOWS
+|                                                                            |     | Year Ended December 31 |   2025 |     |   |   2024 |     |   |   2023 |
+|:---------------------------------------------------------------------------|:----|:-----------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+|                                                                            |     | -In millions           |        |     |   |        |     |   |        |
+| Operating activities:                                                      |     |                        |        |     |   |        |     |   |        |
+| Net income                                                                 |     | $                      |  2,156 |     | $ |  1,893 |     | $ |  2,074 |
+| Adjustments to reconcile net income to net cash from operating activities: |     |                        |        |     |   |        |     |   |        |
+| Provision for credit losses                                                |     |                        |    470 |     |   |    487 |     |   |    553 |
+| Depreciation, amortization and accretion, net                              |     |                        |     84 |     |   |    144 |     |   |    236 |
+| Securities (gains) losses, net                                             |     |                        |     53 |     |   |    208 |     |   |      5 |
+| Deferred income tax expense                                                |     |                        |     78 |     |   |     21 |     |   |     32 |
+| Originations and purchases of loans held for sale                          |     |                        | -5,453 |     |   | -6,487 |     |   | -4,496 |
+| Proceeds from sales of loans held for sale                                 |     |                        |  5,566 |     |   |  6,297 |     |   |  4,440 |
+| (Gain) loss on sale of loans, net                                          |     |                        |    -84 |     |   |    -49 |     |   |    -45 |
+| Early extinguishment of debt                                               |     |                        |      — |     |   |      — |     |   |     -4 |

@@ -1,0 +1,21 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+Stock option activity is summarized below:
+
+|                                                  |     | Number        
+ of Options    
+ (in millions) |    |     | Weighted- Average Exercise Price 
+ per Share                        |       |     | Weighted- Average Remaining Contractual 
+ Life (in years)                         |     |      |     | Aggregate Intrinsic 
+ Value               |     |
+|:-------------------------------------------------|:----|:--------------|---:|:----|:---------------------------------|------:|:----|:----------------------------------------|:----|-----:|:----|:--------------------|----:|
+| Outstanding at December 31, 2024                 |     |               | 16 |     | $                                | 52.50 |     |                                         |     | 5.04 |     | $                   | 358 |
+| Granted                                          |     |               |  1 |     |                                  | 78.65 |     |                                         |     |      |     |                     |     |
+| Exercised                                        |     |               | -4 |     |                                  | 40.61 |     |                                         |     |      |     |                     |     |
+| Forfeited(1)                                     |     |               |  — |     |                                  | 62.90 |     |                                         |     |      |     |                     |     |
+| Expired(1)                                       |     |               |  — |     |                                  | 62.83 |     |                                         |     |      |     |                     |     |
+| Outstanding at December 31, 2025                 |     |               | 13 |     | $                                | 57.77 |     |                                         |     | 4.90 |     | $                   | 567 |
+| Vested and expected to vest at December 31, 2025 |     |               | 13 |     | $                                | 57.77 |     |                                         |     | 4.90 |     | $                   | 567 |
+| Vested and exercisable at December 31, 2025      |     |               | 11 |     | $                                | 53.74 |     |                                         |     | 4.08 |     | $                   | 496 |
+
+(1) Number of options was less than 500thousand.

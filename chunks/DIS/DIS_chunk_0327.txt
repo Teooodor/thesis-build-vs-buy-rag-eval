@@ -1,0 +1,19 @@
+[Company: Walt Disney Co | Ticker: DIS | Filing: 10-K]
+
+The following amounts are included in “Interest expense, net” in the Consolidated Statements of Income:
+
+| Gain (loss) on:                                                 |     | 2025 |      |     | 2024 |      |     | 2023 |      |
+|:----------------------------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|:----|:-----|-----:|
+| Pay-floating swaps                                              |     | $    |  182 |     | $    |  799 |     | $    |  -14 |
+| Borrowings hedged with pay-floating swaps                       |     |      | -182 |     |      | -799 |     |      |   14 |
+| Expense associated with interest accruals on pay-floating swaps |     |      | -396 |     |      | -611 |     |      | -510 |
+
+The Company may designate pay-fixed interest rate swaps as cash flow hedges of interest payments on floating-rate borrowings. Pay-fixed interest rate swaps effectively convert floating-rate borrowings to fixed-rate borrowings. The unrealized gains or losses from these cash flow hedges are deferred in AOCI and recognized in interest expense as the interest payments occur. The Company did not have pay-fixed interest rate swaps that were designated as cash flow hedges of interest payments at September 27, 2025 or at September 28, 2024, and gains and losses related to pay-fixed interest rate swaps recognized in earnings for fiscal 2025, 2024 and 2023 were not material.
+
+Foreign Exchange Risk Management
+
+The Company transacts business globally and is subject to risks associated with foreign currency exchange rates. The Company’s objective is to reduce earnings and cash flow fluctuations associated with changes in foreign currency exchange rates, enabling management to focus on core business operations.
+
+<div align='center'>118</div>
+
+{120}------------------------------------------------

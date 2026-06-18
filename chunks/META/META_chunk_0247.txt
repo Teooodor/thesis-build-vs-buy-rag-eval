@@ -1,0 +1,26 @@
+[Company: Meta Platforms, Inc. | Ticker: META | Filing: 10-K]
+
+The following is a schedule, by years, of maturities of lease liabilities as of December 31, 2025 (in millions):
+
+|                                    |     | Operating Leases |        |     | Finance Leases |       |
+|:-----------------------------------|:----|:-----------------|-------:|:----|:---------------|------:|
+| 2026                               |     | $                |  3,211 |     | $              |   344 |
+| 2027                               |     |                  |  3,237 |     |                |    97 |
+| 2028                               |     |                  |  3,057 |     |                |    97 |
+| 2029                               |     |                  |  2,985 |     |                |    88 |
+| 2030                               |     |                  |  2,621 |     |                |    86 |
+| Thereafter                         |     |                  | 18,397 |     |                |   792 |
+| Total undiscounted cash flows      |     |                  | 33,508 |     |                | 1,504 |
+| Less: Imputed interest             |     |                  | -8,355 |     |                |  -320 |
+| Present value of lease liabilities |     | $                | 25,153 |     | $              | 1,184 |
+| Lease liabilities, current         |     | $                |  2,213 |     | $              |   308 |
+| Lease liabilities, non-current     |     |                  | 22,940 |     |                |   876 |
+| Present value of lease liabilities |     | $                | 25,153 |     | $              | 1,184 |
+
+<div align='center'>108</div>
+
+{108}------------------------------------------------
+
+The table above does not include lease payments that were not fixed at commencement or lease modification. As of December 31, 2025, we have additional operating and finance leases, that have not yet commenced, with total lease obligations of approximately $ 103.77billion, mostly for data centers, colocations, and network infrastructure. These operating and finance leases will commence between 2026 and 2030 with lease terms of greater than one yearto 30years.
+
+Supplemental cash flow information related to leases is as follows (in millions):

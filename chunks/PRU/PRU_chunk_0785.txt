@@ -1,0 +1,23 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+<div align='center'>232</div>
+
+{234}------------------------------------------------
+
+Unearned Revenue Reserve
+
+The balance of and changes in URR as of and for the periods ended are as follows:
+
+|                                        |     | Year Ended December 31, 2025 |       |     |                          |     |     |       |     |   |       |
+|:---------------------------------------|:----|:-----------------------------|------:|:----|:-------------------------|----:|:----|:------|:----|:--|------:|
+|                                        |     | Individual Life              |       |     | International Businesses |     |     |       |     |   |       |
+|                                        |     | Variable/ Universal Life     |       |     |                          |     |     | Total |     |   |       |
+|                                        |     | -in millions                 |       |     |                          |     |     |       |     |   |       |
+| Balance, beginning of period           |     | $                            | 5,245 |     | $                        | 505 |     |       |     | $ | 5,750 |
+| Unearned revenue                       |     |                              |   866 |     |                          | 195 |     |       |     |   | 1,061 |
+| Amortization expense                   |     |                              |  -255 |     |                          | -30 |     |       |     |   |  -285 |
+| Other adjustments                      |     |                              |     0 |     |                          |   0 |     |       |     |   |     0 |
+| Foreign currency adjustment            |     |                              |     0 |     |                          |  -4 |     |       |     |   |    -4 |
+| Balance, end of period                 |     | $                            | 5,856 |     | $                        | 666 |     |       |     |   | 6,522 |
+| Other                                  |     |                              |       |     |                          |     |     |       |     |   |    69 |
+| Total unearned revenue reserve balance |     |                              |       |     |                          |     |     |       |     | $ | 6,591 |

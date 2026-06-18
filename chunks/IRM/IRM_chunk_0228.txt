@@ -1,0 +1,18 @@
+[Company: IRON MOUNTAIN INC | Ticker: IRM | Filing: 10-K]
+
+|                            | STOCK OPTION GRANT ASSUMPTIONS | YEAR ENDED DECEMBER 31, | 2025 |            |     |     | 2024 |            |     |     | 2023 |            |
+|:---------------------------|:-------------------------------|:------------------------|-----:|:-----------|:----|:----|-----:|:-----------|:----|:----|-----:|:-----------|
+| Expected volatility(1)     |                                |                         | 28.6 | %          |     |     | 28.6 | %          |     |     | 29.1 | %          |
+| Risk-free interest rate(2) |                                |                         | 4.24 | %          |     |     | 4.25 | %          |     |     | 3.92 | %          |
+| Expected dividend yield(3) |                                |                         |  3.4 | %          |     |     |  3.2 | %          |     |     |  4.7 | %          |
+| Expected life(4)           |                                |                         |      | 10.0 years |     |     |      | 10.0 years |     |     |      | 10.0 years |
+
+(1) Expected volatility is calculated utilizing daily historical volatility over a period that equates to the expected life of the option.
+
+(2) Risk-free interest rate is based on the United States Treasury interest rates whose term is consistent with the expected life (estimated period of time outstanding) of the stock options.
+
+(3) Expected dividend yield is considered in the option pricing model and represents our annualized expected per share dividends over the trade price of our common stock at the date of grant.
+
+(4) Expected life of the stock options granted is estimated using the historical exercise behavior of employees.
+
+A summary of stock option activity for the year ended December 31, 2025 is as follows:

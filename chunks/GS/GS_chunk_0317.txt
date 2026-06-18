@@ -1,0 +1,23 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+• VaR does not estimate potential losses over longer time horizons where moves may be extreme;
+
+• VaR does not take account of the relative liquidity of different risk positions; and
+
+• Previous moves in market risk factors may not produce accurate predictions of all future market moves.
+
+To comprehensively capture our exposures and relevant risks in our VaR calculation, we use historical simulations with full valuation of market factors at the position level by simultaneously shocking the relevant market factors for that position. These market factors include spot prices, credit spreads, funding spreads, yield curves, volatility and correlation, and are updated periodically based on changes in the composition of positions, as well as variations in market conditions. We sample from five years of historical data to generate the scenarios for our VaR calculation. The historical data is weighted so that the relative importance of the data reduces over time. This gives greater importance to more recent observations and reflects current asset volatilities, which improves the accuracy of our estimates of potential loss. As a result, even if our positions included in VaR were unchanged, our VaR would increase with increasing market volatility and vice versa.
+
+Given its reliance on historical data, VaR is most effective in estimating risk exposures in markets in which there are no sudden fundamental changes or shifts in market conditions.
+
+Our VaR measure does not include:
+
+• Positions that are not accounted for at fair value, such as held-to-maturity securities and loans, deposits and unsecured borrowings that are accounted for at amortized cost;
+
+• Available-for-sale securities for which the related unrealized fair value gains and losses are included in accumulated other comprehensive income/(loss);
+
+• Positions that are best measured and monitored using sensitivity measures; and
+
+• The impact of changes in counterparty and our own credit spreads on derivatives, as well as changes in our own credit spreads on financial liabilities for which the fair value option was elected.
+
+We perform daily backtesting of our VaR model (i.e., comparing daily net revenues for positions included in VaR to the VaR measure calculated as of the prior business day) at the firmwide level and for each of our businesses and major regulated subsidiaries.

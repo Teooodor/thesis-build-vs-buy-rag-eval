@@ -1,0 +1,14 @@
+[Company: Cencora, Inc. | Ticker: COR | Filing: 10-K]
+
+A threat actor who is able to compromise the security measures of our networks and systems, or those of our service providers or third-party business partners, could misappropriate either proprietary business information or the personal data of our customers, patients, or personnel. Our use of AI, or the use of AI by our service providers or third-party business partners, could also result in the misappropriation of, unauthorized access to, or disclosure of such information. Any actual or perceived breach of proprietary business information or personal data could expose us to increased risk of lawsuits, regulatory penalties, loss of existing or potential customers, harm to our business relationships, damage relating to loss of proprietary information, harm to our reputation and increases in our security, legal, and insurance costs.
+
+The foregoing or other circumstances related to our collection, use, and transfer of proprietary business information or personal data could cause a loss of reputation in the market and/or adversely affect our business and financial position.
+
+<div align='center'>21</div>
+
+{25}------------------------------------------------
+
+Regulatory frameworks governing AI are rapidly evolving and may impose significant obligations on our development, deployment, and use of AI. In particular, the EU’s Artificial Intelligence Act imposes requirements on AI system providers, importers, distributors, and users, as well as on general-purpose AI systems. Non-compliance may be subject to fines. U.S. federal, state, and local laws and regulations applicable to AI and the expansion of existing laws and regulations to AI continue to increase and have focused, in particular, on the use and impact of AI in the healthcare industry. While we have an AI policy in place, the complicated and changing nature of AI technology and related laws and regulations increase our compliance costs and may result in changes to our operations, products and services, complicate compliance efforts, and increase risk of enforcement, penalties, or other legal proceedings.
+
+#### Other Risks
+Our third-party business partners are vulnerable to cybersecurity risks, and any cyber incident affecting our third-party business partners could significantly disrupt our operations.

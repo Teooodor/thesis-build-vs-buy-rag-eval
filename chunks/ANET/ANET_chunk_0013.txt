@@ -1,0 +1,15 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+Arista’s Cloud-Grade Routing platforms, powered by EOS, combine high-performance routing, high port density, deep buffers, integrated dense wavelength division multiplexing (DWDM), and wire-speed encryption. Our 7280R4 Universal Leaf and 7500R3 and 7800R4 Universal Spine platforms serve a variety of use cases, including high-speed multi-cloud connect, Data Center Interconnect (DCI), controller-based traffic engineering, peering, business VPNs, core routing, and secure enterprise edge routing.
+
+Software and Services: AI Ops, Management, Observability, Zero Trust Networking, and A-Care Services
+
+The Arista EOS network architecture provides a foundational set of services for continuous streamed device state, telemetry, packet, flow, alert, sensor, and third-party data into an aggregated Network Data Lake (“Arista NetDL™”). NetDL makes these diverse datasets available via a single service endpoint, enhancing Arista and third-party applications and enabling customer-specific private clouds.
+
+CloudVision is Arista’s modern, multi-domain AI Ops and management platform that leverages cloud networking principles to deliver a simplified end-to-end network operations experience for our Enterprise market. Unlike traditional domain-specific management solutions, CloudVision enables consistent, zero-touch network operations across data centers, campus wired and wireless networks, routing interconnects, and multi-cloud networks, thus helping to break down the complexity of siloed management approaches.
+
+Arista AVA (autonomous virtual assist) is an agentic AI-enabled decision-support system that provides unprecedented visibility and responsiveness for network and security operations. It combines cloud scalability with the codified expertise of real-world professionals to proactively identify issues such as unusual connectivity jitter, failing optics, a lack of disk space, or network security threats, while reducing operational noise so teams can focus on the most impactful issues. AVA capabilities also expand to include automating provisioning changes and running network audits. With AVA agents, our goal is to alert users about potential network problems and pre-compute answers by anticipating the operator’s questions. We thus attempt to significantly simplify network management for our customers and allow human operators to focus on high-level strategy and innovation, rather than mundane network operations.
+
+<div align='center'>4</div>
+
+{8}------------------------------------------------

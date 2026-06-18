@@ -1,0 +1,28 @@
+[Company: GE Vernova Inc. | Ticker: GEV | Filing: 10-K]
+
+dilutive effect of outstanding stock options, restricted stock units, and performance share units is reflected in the denominator for diluted
+
+earnings per share using the treasury stock method.
+
+| (In millions, except per share amounts)                    |   2025 |   2024 |    2023 |
+| Numerator:                                                 |        |        |         |
+| Net income (loss)                                          | $4,879 | $1,559 |  $(474) |
+| Net loss (income) attributable to noncontrolling interests |      4 |     -7 |      36 |
+| Net income (loss) attributable to GE Vernova               | $4,884 | $1,552 |  $(438) |
+| Denominator:                                               |        |        |         |
+| Basic weighted-average shares outstanding                  |    272 |    275 |     274 |
+| Dilutive effect of common stock equivalents                |      4 |      3 |       — |
+| Diluted weighted-average shares outstanding                |    276 |    278 |     274 |
+| Basic earnings (loss) per share                            | $17.92 |  $5.65 | $(1.60) |
+| Diluted earnings (loss) per share                          | $17.69 |  $5.58 | $(1.60) |
+| Antidilutive securities(a)                                 |      1 |      1 |       — |
+
+(a) Diluted earnings (loss) per share excludes certain shares issuable under share-based compensation plans because the effect would
+
+have been antidilutive.
+
+{65}------------------------------------------------
+
+**2025 FORM 10-K 66
+
+NOTE 19 . OTHER INCOME (EXPENSE) – NET**

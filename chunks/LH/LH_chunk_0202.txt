@@ -1,0 +1,14 @@
+[Company: LABCORP HOLDINGS INC. | Ticker: LH | Filing: 10-K]
+
+#### 7. PROPERTY, PLANT, AND EQUIPMENT, NET
+|                                           |     |    | Range of Useful Lives (in Years) |   |     |    |     | December 31, |     2025 |     |   |     2024 |
+|:------------------------------------------|:----|---:|:---------------------------------|:--|:----|---:|:----|:-------------|---------:|:----|:--|---------:|
+| Land                                      |     |    |                                  |   |     |    |     | $            |     87.5 |     | $ |    112.3 |
+| Buildings and building improvements       |     | 10 |                                  | - |     | 55 |     |              |  1,171.6 |     |   |  1,098.4 |
+| Machinery and equipment                   |     |  3 |                                  | - |     | 10 |     |              |  2,123.8 |     |   |  2,108.2 |
+| Software                                  |     |  3 |                                  | - |     | 10 |     |              |  1,100.8 |     |   |  1,023.1 |
+| Furniture and fixtures                    |     |  5 |                                  | - |     | 10 |     |              |    104.6 |     |   |    105.9 |
+| Leasehold improvements(1)                 |     |    |                                  |   |     |    |     |              |    577.9 |     |   |    550.6 |
+| Construction in progress                  |     |    |                                  |   |     |    |     |              |    381.5 |     |   |    333.4 |
+| Operating lease ROU assets                |     |    |                                  |   |     |    |     |              |    803.9 |     |   |    784.5 |
+| Total property, plant, and equipment      |     |    |                                  |   |     |    |     |              |  6,351.6 |     |   |  6,116.4 |

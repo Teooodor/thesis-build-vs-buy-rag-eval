@@ -1,0 +1,14 @@
+[Company: VALERO ENERGY CORP/TX | Ticker: VLO | Filing: 10-K]
+
+We have a cybersecurity Incident Response Plan (IRP) that sets forth a process designed to effectively respond to an incident by obtaining information, coordinating activities, assessing results, and communicating applicable developments to our stakeholders, including employees, law enforcement, other external parties and agencies, and our Board.The IRP includes the following major components: preparation, detection and analysis, containment, eradication, notification, recovery, reporting, and lessons learned. Specific technical and legal playbooks have also been developed for data breaches, malware, unauthorized remote access, ransomware, and ransom-related incidents. We have also retained certain third-party experts to assist us with various aspects of incident assessment and response in the event those services become necessary or useful.
+
+Typically, we (i) perform periodic tabletop exercises with a company-wide cross-functional team that are facilitated by a third-party expertand are intended to simulate a real-life security incident, (ii) conduct penetration testing as needed and annually conduct Payment Card Industry Data Security Standard testing and firewall reviews, and have periodically engaged a third-party expert to help therewith, (iii) hold annual cybersecurity awareness trainings, and (iv) periodically engage a third-party expert to conduct a review of our information security framework, which is designed to help identify existing and emerging risks, and mitigate such risks. These internal efforts and external third-party reviews also support our efforts to regularly assess our information security program and framework against emerging risks, market and industry developments and provide opportunities to make adjustments or enhancements when deemed prudent or necessary. In 2024, we established a company-wide cross-functional team to assess the risks and opportunities from conventional and generative AI. We continued these assessments in 2025 and expect to continue these efforts going forward. To date, there have been no cybersecurity incidents that have materially affected us, or that are reasonably likely to materially affect us, including our business strategy, financial condition, or results of operations.
+
+For additional information on the cybersecurity risks we face, see “ITEM 1A. RISK FACTORS—CYBERSECURITY AND PRIVACY RELATED RISKS— We are subject to risks arising from a significant breach of our information systems .”
+
+<div align='center'>32</div>
+
+{34}------------------------------------------------
+
+#### GOVERNANCE
+Our Board’s Role in Cybersecurity Oversight

@@ -1,0 +1,19 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+Securitizations
+
+As of December 31, 2025, the aggregate market value of on-balance sheet securitization positions subject to the Market Risk Rule, which were non-agency asset backed securities positions, was $94 million. Consistent with the Market Risk Rule requirements, the Company performs pre-purchase due diligence on each securitization position to identify the characteristics, including deal structure and the asset quality of the underlying assets, that materially affect valuation and performance. Securitization positions are subject to Truist’s risk management framework, which includes daily monitoring against a suite of limits. There were no off-balance sheet securitization positions during the reporting period.
+
+Correlation Trading Positions
+
+The trading portfolio of covered positions did not contain any correlation trading positions as of December 31, 2025.
+
+VaR-Based Measures
+
+VaR measures the potential loss of a given position or portfolio of positions at a specified confidence level and time horizon. Truist utilizes a historical VaR methodology to measure and aggregate risks across its covered trading positions. The VaR calculation is based on a historical simulation approach and measures the potential trading losses using a one-day holding period at a one-tail, 99% confidence level. For Market Risk Rule purposes, the Company calculates VaR using a 10-day holding period and a 99% confidence level. Due to inherent limitations of the VaR methodology, such as the assumption that past market behavior is indicative of future market performance, VaR is only one of several tools we use to measure and manage market risk. Other tools used to manage market risk include stress testing, scenario analysis, and stop loss limits.
+
+78 Truist Financial Corporation
+
+{81}------------------------------------------------
+
+The trading portfolio’s VaR profile is influenced by a variety of factors, including the size and composition of the portfolio, market volatility, and the correlation between different positions. A portfolio of trading positions is typically less risky than the sum of the risk from each of the individual sub-portfolios, because, under normal market conditions, risk within each category partially offsets the exposure to other risk categories. The following table summarizes certain VaR-based measures for the years ended December 31, 2025 and 2024. Average VaR measures in the year ended December 31, 2025 were higher compared to the year ended December 31, 2024, primarily due to elevated market volatility in April 2025.

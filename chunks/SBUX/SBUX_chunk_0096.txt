@@ -1,0 +1,18 @@
+[Company: STARBUCKS CORP | Ticker: SBUX | Filing: 10-K]
+
+#### Interest Rate Risk
+Long-term Debt
+
+We utilize short-term and long-term financing and may use interest rate hedges to manage our overall interest expense related to our existing fixed-rate debt, as well as to hedge the variability in cash flows due to changes in benchmark interest rates related to anticipated debt issuances. See Note 3 , Derivative Financial Instruments, and Note 9 , Debt, to the consolidated financial statements included in Item 8 of Part II of this 10-K for further discussion of our interest rate hedge agreements and details of the components of our long-term debt, respectively, as of September 28, 2025.
+
+The following table summarizes the impact of a change in interest rates as of September 28, 2025, on the fair value of Starbucks debt (in millions) :
+
+|                   |     | Fair Value |        |     | Decrease in Fair Value for a 100 Basis Point Increase in Underlying Rate |      |
+|:------------------|:----|:-----------|-------:|:----|:-------------------------------------------------------------------------|-----:|
+| Long-term debt(1) |     | $          | 14,968 |     | $                                                                        | -873 |
+
+(1) Amount disclosed is net of $12 million change in the fair value of our designated interest rate swaps. Refer to Note 3 , Derivative Financial Instruments, for additional information on our interest rate swap designated as a fair value hedge.
+
+Available-for-Sale Debt Securities
+
+Our available-for-sale securities comprise a diversified portfolio consisting mainly of investment-grade debt securities. The primary objective of these investments is to preserve capital and liquidity. Available-for-sale securities are recorded on the consolidated balance sheets at fair value with unrealized gains and losses reported as a component of accumulated other comprehensive income. We do not hedge the interest rate exposure on our investments. We performed a sensitivity analysis based on a 100 basis point change in the underlying interest rate of our available-for-sale securities as of September 28, 2025, and determined that such a change would not have a significant impact on the fair value of these instruments.

@@ -1,0 +1,19 @@
+[Company: Fox Corp | Ticker: FOXA | Filing: 10-K]
+
+<div align='center'>47</div>
+
+{49}------------------------------------------------
+
+highlights the sensitivity of the Company’s pension obligations and expense to changes in these assumptions, assuming all other assumptions remain constant:
+
+| Changes in Assumption                                               |     | Impact on Annual    
+ Pension Expense     |     | Impact on PBO        |
+| 0.25 percentage point decrease in discount rate                     |     | Increase $3 million |     | Increase $28 million |
+| 0.25 percentage point increase in discount rate                     |     | Decrease $3 million |     | Decrease $26 million |
+| 0.25 percentage point decrease in expected rate of return on assets |     | Increase $2 million |     | —                    |
+| 0.25 percentage point increase in expected rate of return on assets |     | Decrease $2 million |     | —                    |
+
+Fiscal 2026 net periodic pension expense for the Company’s pension plans is expected to be approximately $35 million, consistent with the amount recognized in fiscal 2025.
+
+#### Legal Matters
+The Company establishes an accrued liability for legal claims and indemnification claims when the Company determines that a loss is both probable and the amount of the loss can be reasonably estimated. Once established, accruals are adjusted from time to time, as appropriate, in light of additional information. The amount of any loss ultimately incurred in relation to matters for which an accrual has been established may be higher or lower than the amounts accrued for such matters. Any fees, expenses, fines, penalties, judgments or settlements which might be incurred by the Company in connection with the various proceedings could affect the Company’s results of operations and financial condition. See Note 14—Commitments and Contingencies to the accompanying Financial Statements under the heading “Contingencies” for a discussion of the Company’s legal proceedings.

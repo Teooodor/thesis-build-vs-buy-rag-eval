@@ -1,0 +1,20 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+|                                                 | (Dollars in millions) |   | December 31, 2025 |     |   | December 31, 2024 |     |
+|:------------------------------------------------|:----------------------|:--|------------------:|:----|:--|------------------:|----:|
+| Deferred tax assets:                            |                       |   |                   |     |   |                   |     |
+| Allowance for credit losses                     |                       | $ |             5,469 |     | $ |             3,730 |     |
+| Net unrealized loss on securities               |                       |   |             1,909 |     |   |             2,527 |     |
+| Rewards programs                                |                       |   |             1,013 |     |   |               898 |     |
+| Premises, equipment and software                |                       |   |               105 |     |   |               607 |     |
+| Net operating loss and tax credit carryforwards |                       |   |               371 |     |   |               519 |     |
+| Net unrealized loss on derivatives              |                       |   |               128 |     |   |               505 |     |
+| Compensation and employee benefits              |                       |   |               646 |     |   |               479 |     |
+| Lease Liabilities                               |                       |   |               300 |     |   |               305 |     |
+| Partnership Investments                         |                       |   |               334 |     |   |               290 |     |
+| Other assets                                    |                       |   |               839 |     |   |               402 |     |
+| Subtotal                                        |                       |   |            11,114 |     |   |            10,262 |     |
+| Valuation allowance                             |                       |   |              -320 |     |   |              -529 |     |
+| Total deferred tax assets                       |                       |   |            10,794 |     |   |             9,733 |     |
+| Deferred tax liabilities:                       |                       |   |                   |     |   |                   |     |
+| Right-of-use assets                             |                       |   |               242 |     |   |               248 |     |

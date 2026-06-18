@@ -1,0 +1,16 @@
+[Company: EQUIFAX INC | Ticker: EFX | Filing: 10-K]
+
+<div align='center'>19</div>
+
+{21}------------------------------------------------
+
+#### Operational Risks
+Our use of cloud-based and other technologies that are outsourced to third parties could expose us to operational disruptions.
+
+We rely on the efficient and uninterrupted operation of complex information technology systems and networks, some of which are managed internally within the Company and some of which are outsourced to third parties. As part of our technology transformation, we upgraded a significant portion of the information technology systems used to operate our business and replaced them with cloud-based solutions. Our information technology applications and systems consist primarily of outsourced, cloud-based infrastructure, platforms and software-as-a-service solutions not under our direct management or control. Any disruption to either the outsourced systems or the communication links between us and the outsourced supplier could negatively affect our ability to operate our data systems and could impair our ability to provide services to our customers. We may incur additional costs to remedy the damages caused by these disruptions.
+
+Our customers' decisioning may be adversely affected if we provide inaccurate or unreliable data, which could adversely affect our financial condition, cause loss of customer trust and contribute to non-compliance with certain laws and regulations.
+
+Data accuracy is an essential component of data quality and is the foundation of our business model. Accurate data increases predictive ability and improves confidence in decisions for our customers. Inaccurate or unreliable data could adversely affect customer decisioning and poses reputational, regulatory compliance, litigation and financial risk to our company. Although we have developed internal processes and controls to maintain and continually improve data accuracy, these processes and controls cannot ensure absolute accuracy and we have previously experienced data accuracy issues in the course of our business. Any future data accuracy issues could have a material adverse effect on our business or results of operations, including through the incurrence of additional costs or the loss of customers and harm to our reputation.
+
+If our systems do not meet customer requirements for response time or high availability, or we experience system constraints or failures, or if our customers do not modify and/or upgrade their systems to accept new releases of our products and services, our services to our customers could be delayed or interrupted, which could result in lost revenues or customers, lower margins, service level penalties or other harm to our business and reputation.

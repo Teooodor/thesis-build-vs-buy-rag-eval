@@ -1,0 +1,13 @@
+[Company: Hewlett Packard Enterprise Co | Ticker: HPE | Filing: 10-K]
+
+<div align='center'>8</div>
+
+{10}------------------------------------------------
+
+Table of Content
+
+In Networking, we are investing in a broad portfolio of networking and security capabilities, addressing campus, branch, data center, wide area networking, and cloud use cases. We are leveraging AI to enhance network performance and reliability through predictive analytics, automated fault detection, and intelligent traffic management—supporting scalable, self-optimizing infrastructure aligned with customer demands. We are expanding our wireless access portfolio to include new Wi-Fi (e.g., Wi-Fi 7) and private cellular (4G, LTE, and 5G) products to complement our existing portfolio. We have expanded our security capabilities delivering stand-alone SSE; and integrating security with our software-defined wide area network (“SD-WAN”) capabilities to deliver a single-vendor SASE solution. As part of that, we are also expanding our extensive Firewall portfolio. We are also expanding our wide area networking product offering, and leveraging the same AI platform as our wireless and wired switching portfolio. In our Ethernet Switch portfolio, we are investing in new Data Center Networking platforms and features to expand our total addressable market to complement the campus and branch segment. Our high-throughput, low-latency networking solutions are foundational to AI workloads, enabling efficient data movement across distributed systems and accelerating model training and inference at scale. We also are investing in automation, machine learning, and AI-based network operations to optimize user experience and improve operator efficiency, which is expected to provide manageability across our entire portfolio, including Wireless LAN, Ethernet switching, SD-WAN, and security.
+
+At Hewlett Packard Labs, we drive disruptive innovation and applied research in collaboration with HPE business groups and a broader innovation ecosystem. Our goal is to deliver differentiated and impactful intellectual property. Our research agenda focuses on developing technologies in the areas of AI, networking and fabrics, security, novel accelerators, quantum computing, future system architectures, and sustainability.
+
+For a discussion of risks attendant to our R&D activities, see “Risk Factors” in Item 1A of Part I of this Annual Report on Form 10-K under the heading “Our success depends on our ability to successfully execute our go-to-market strategy, including offering solutions as-a-Service, effectively planning and managing our resources, and continuing to develop and manage our offerings to integrate new features and solutions.”

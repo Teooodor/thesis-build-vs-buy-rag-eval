@@ -1,0 +1,13 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+A key risk mitigation measure we utilize is ensuring that wallet private keys are never stored in plaintext format in any location. The cryptographic consensus of multiple human approvers is required to decrypt a private key for both hot and cold wallets. No single individual can control or operate Coinbase’s wallet private keys. To the extent a customer withdrawal requires movement of assets from a cold wallet, authority to release proceeds from the cold wallet resides with a geographically distributed team of professionals, all of whom are subject to enhanced background checks.
+
+We perform internal audits of the private key management process and reconciliations between Coinbase wallets and third-party blockchain data. Coinbase, Inc. and CCTC, the two subsidiaries that custody the majority of crypto assets on platform, are periodically examined by regulators, including the
+
+<div align='center'>12</div>
+
+{13}------------------------------------------------
+
+New York State Department of Financial Services (“NYDFS”) and various states in which such entities hold money transmission licenses. In the event of an insurable loss of assets for which we file a claim, we may be expected to provide insurance claim investigators access to inspect the assets under custody and supporting systems.
+
+We do not use third-party sub-custodians, where one custodian holds assets on behalf of another custodian, for the management and storage of digital assets. In accordance with applicable state money transmitter laws, we hold U.S. customers’ USD cash at FDIC-insured depository institutions, NCUSIF-insured credit unions, and in money market funds in accounts explicitly named to further demonstrate that we are holding the funds as custodian. We believe the terms of the relevant account agreements to be comparable to those offered to similar companies.

@@ -1,0 +1,46 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+| 234 |     | Capital One Financial Corporation (COF) |
+
+{235}------------------------------------------------
+
+### CAPITAL ONE FINANCIAL CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+| (Dollars in millions)                    
+ Securities available for sale:           |     | Quantitative Information about Level 3 Fair Value Measurements 
+ Fair Value at                                                  
+ December 31,                                                   
+ 2024                                                           |     |     | Significant                            
+ Valuation                              
+ Techniques                             |     | Significant                  
+ Unobservable                 
+ Inputs                       |     | Range   |     | Weighted   
+ Average(1) |
+|:-----------------------------------------|:----|:---------------------------------------------------------------|----:|:----|:---------------------------------------|:----|:-----------------------------|:----|:--------|:----|:-----------|
+| RMBS                                     |     | $                                                              | 116 |     | Discounted cash flows (vendor pricing) |     | Yield                        
+ Voluntary prepayment rate    
+ Default rate                 
+ Loss severity                |     | 6-10%   
+ 0-12%   
+ 0-6%    
+ 25-80%  |     | 6%         
+ 7%         
+ 1%         
+ 61%        |
+| CMBS                                     |     |                                                                |   2 |     | Discounted cash flows (vendor pricing) |     | Yield                        |     | 5-7%    |     | 7%         |
+| Other assets:                            |     |                                                                |     |     |                                        |     |                              |     |         |     |            |
+| Retained interests in securitizations(2) |     |                                                                |  34 |     | Discounted cash flows                  |     | Life of receivables (months) 
+ Voluntary prepayment rate    
+ Discount rate                
+ Default rate                 
+ Loss severity                |     | 31-81   
+ 7-9%    
+ 5-15%   
+ 1%      
+ 44-155% |     | N/A        |
+| Net derivative assets (liabilities)      |     |                                                                |  69 |     | Discounted cash flows                  |     | Swap rates                   |     | 4%      |     | 4%         |
+
+__________
+
+(1) Weighted averages are calculated by using the product of the input multiplied by the relative fair value of the instruments.

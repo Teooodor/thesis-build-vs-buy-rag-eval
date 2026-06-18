@@ -1,0 +1,18 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+We manage the market risk associated with our trading activities on a Firmwide basis, on a worldwide trading division level and on an individual product basis. We manage and monitor our market risk exposures in such a way as to maintain a portfolio that we believe is well diversified in the aggregate with respect to market risk factors and that reflects our aggregate risk tolerance as established by our senior management.
+
+Aggregate market risk limits have been approved for the Firm across all divisions worldwide. Additional market risk limits are assigned to trading desks and, as appropriate, products and regions. Trading division risk managers, desk risk managers, traders and the Market Risk Department monitor market risk measures against limits in accordance with policies set by our senior management.
+
+#### Value-at-Risk
+The statistical technique known as VaR is one of the tools we use to measure, monitor and review the market risk exposures of our trading portfolios. The Market Risk Department calculates and distributes daily VaR-based risk measures to various levels of management.
+
+We estimate VaR using a model based on a one-year equal-weighted historical simulation for general market risk factors and name-specific risk in corporate equities and related derivatives, and Monte Carlo simulation for name-specific risk in bonds, loans and related derivatives. The model constructs a distribution of hypothetical daily changes in the value of trading portfolios based on historical observation of daily changes in key market indices or other market risk factors, and information on the sensitivity of the portfolio values to these market risk factor changes.
+
+VaR for risk management purposes (“Management VaR”) is computed at a 95% level of confidence over a one-day time horizon, which is a useful indicator of possible trading losses resulting from adverse daily market moves. The 95%/one-day VaR corresponds to the unrealized loss in portfolio value that, based on historically observed market risk factor movements, would have been exceeded with a frequency of 5%, or five times in every 100 trading days, if the portfolio were held constant for one day.
+
+Our VaR model generally takes into account linear and non-linear exposures to equity and commodity price risk, interest rate risk, credit spread risk and foreign exchange rates. The model also takes into account linear exposures to implied volatility risks for all asset classes and non-linear exposures to implied volatility risks for equity, commodity and foreign
+
+| December 2025 Form 10-K |     | 62 |
+
+{62}------------------------------------------------

@@ -1,0 +1,18 @@
+[Company: KINDER MORGAN, INC. | Ticker: KMI | Filing: 10-K]
+
+The following sensitivity analysis shows the estimated impact of a 1% change in the primary assumptions used in our actuarial calculations associated with our pension and OPEB plans for the year ended December 31, 2025:
+
+| One percent increase in:       |     | Pension Benefits          
+ Net benefit cost (credit) 
+ (In millions)             |     |     | Funded status |      |     | OPEB                      
+ Net benefit cost (credit) |    |     | Funded status(a) |     |
+|:-------------------------------|:----|:--------------------------|----:|:----|:--------------|-----:|:----|:--------------------------|---:|:----|:-----------------|----:|
+| Discount rates                 |     | $                         |  -1 |     | $             |  118 |     | $                         |  — |     | $                |   9 |
+| Expected return on plan assets |     |                           | -16 |     |               |    — |     |                           | -3 |     |                  |   — |
+| Rate of compensation increase  |     |                           |   2 |     |               |  -10 |     |                           |  — |     |                  |   — |
+| One percent decrease in:       |     |                           |     |     |               |      |     |                           |    |     |                  |     |
+| Discount rates                 |     |                           |   9 |     |               | -136 |     |                           |  — |     |                  | -10 |
+| Expected return on plan assets |     |                           |  16 |     |               |    — |     |                           |  3 |     |                  |   — |
+| Rate of compensation increase  |     |                           |  -2 |     |               |    9 |     |                           |  — |     |                  |   — |
+
+(a) Includes amounts deferred as either accumulated other comprehensive income (loss) or as a regulatory asset or liability for certain of our regulated operations.

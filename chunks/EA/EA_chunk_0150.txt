@@ -1,0 +1,17 @@
+[Company: ELECTRONIC ARTS INC. | Ticker: EA | Filing: 10-K]
+
+There were an insignificant number of stock options granted during fiscal years 2025, 2024, and 2023.
+
+The estimated assumptions used in the Black-Scholes valuation model to value our ESPP purchase rights were as follows:
+
+|                             |     | ESPP Purchase Rights 
+ Year Ended March 31, 
+ 2025                 |     | 2024       |     |   |     | 2023       |     |   |
+|:----------------------------|:----|:---------------------|:----|:-----------|----:|:--|:----|:-----------|----:|:--|
+| Risk-free interest rate     |     | 4.2-5.0%             |     | 5.0-5.5%   |     |   |     | 3.1% -5.0% |     |   |
+| Expected volatility         |     | 21-30%               |     | 19-24%     |     |   |     | 27-31%     |     |   |
+| Weighted-average volatility |     | 28%                  |     | 23%        |     |   |     | 29%        |     |   |
+| Expected term               |     | 6-12months           |     | 6-12months |     |   |     | 6-12months |     |   |
+| Expected dividends          |     | 0.7%                 |     |            | 0.8 | % |     |            | 0.8 | % |
+
+The assumptions used in the Monte-Carlo simulation model to value our market-based restricted stock units were as follows:

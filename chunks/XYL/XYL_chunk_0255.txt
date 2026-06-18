@@ -1,0 +1,9 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+|                                          |     | 2025 |      |    |     |       |      |   |     | 2024 |      |    |     |       |      |   |     | 2023 |      |    |     |       |      |   |
+|                                          |     | U.S. |      |    |     | Int’l |      |   |     | U.S. |      |    |     | Int’l |      |   |     | U.S. |      |    |     | Int’l |      |   |
+| Benefit Obligation Assumptions           |     |      |      |    |     |       |      |   |     |      |      |    |     |       |      |   |     |      |      |    |     |       |      |   |
+| Discount rate                            |     |      | 5.42 | %  |     |       | 3.95 | % |     |      | 5.65 | %  |     |       | 3.62 | % |     |      | 5.00 | %  |     |       | 3.55 | % |
+| Rate of future compensation increase     |     |      |      | NM |     |       | 2.87 | % |     |      |      | NM |     |       | 2.85 | % |     |      |      | NM |     |       | 2.87 | % |
+| Net Periodic Benefit Cost Assumptions    |     |      |      |    |     |       |      |   |     |      |      |    |     |       |      |   |     |      |      |    |     |       |      |   |
+| Discount rate                            |     |      | 5.65 | %  |     |       | 3.62 | % |     |      | 5.00 | %  |     |       | 3.55 | % |     |      | 5.25 | %  |     |       | 4.13 | % |

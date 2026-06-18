@@ -1,0 +1,16 @@
+[Company: REGENCY CENTERS CORP | Ticker: REG | Filing: 10-K]
+
+(2) Performance-based awards are earned subject to performance measurements. Once the performance criteria are achieved and the actual number of shares earned is determined, shares vest over a required service period. The Company considers the likelihood of meeting the performance criteria based upon management's estimates from which it determines the amounts recognized as expense on a periodic basis.
+
+(3) Market-based awards are earned dependent upon the Company's total shareholder return in relation to the shareholder return of a NAREIT index over a three-year period. Once the performance criteria are met and the actual number of shares earned is determined, the shares are immediately vested and distributed. The probability of meeting the criteria is considered when calculating the estimated fair value on the date of grant using a Monte Carlo simulation. These awards are accounted for as awards with market criteria, with compensation cost recognized over the service period, regardless of whether the performance criteria are achieved and the awards are ultimately earned. The significant assumptions underlying determination of fair values for market-based awards granted were as follows:
+
+|                         |     | Year ended December 31, | 2025 |   |     |     |  2024 |   |     |     |  2023 |   |
+|:------------------------|:----|:------------------------|-----:|:--|:----|:----|------:|:--|:----|:----|------:|:--|
+| Expected volatility     |     |                         | 23.8 | % |     |     | 25.50 | % |     |     | 45.50 | % |
+| Risk free interest rate |     |                         | 4.25 | % |     |     |  4.14 | % |     |     |  3.75 | % |
+
+(4) The weighted-average grant price for restricted stock granted during the years is summarized below:
+
+|                                                             |     | Year ended December 31, |  2025 |     |   |  2024 |     |   |  2023 |
+|:------------------------------------------------------------|:----|:------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Weighted-average grant date fair value for restricted stock |     | $                       | 77.26 |     | $ | 60.36 |     | $ | 68.28 |

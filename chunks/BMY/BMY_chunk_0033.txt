@@ -1,0 +1,47 @@
+[Company: BRISTOL MYERS SQUIBB CO | Ticker: BMY | Filing: 10-K]
+
+--1L NSCLC                             
+ --1L PDAC                              
+ --2L NSCLC                             |     | Additional Indications     
+ KRAZATI                    
+ --1L NSCLC PD-L1≥50%       
+ --1L NSCLC                 
+ --2L CRC                   
+ OPDIVOª                    
+ --Adjuvant HCC             
+ --Peri-adjuvant MIUC       
+ Investigational Compounds  
+ AR LDD                     
+ --mCRPC                    
+ atigotatug + nivolumab     
+ --1L ES-SCLC               
+ nivolumab + relatlimab HDª 
+ --1L NSCLC PD-L1≥1%        
+ pumitamigª                 
+ --1L ES-SCLC#              
+ --1L NSCLC#                
+ --1L NSCLC PD-L1≥50%       
+ --1L TNBC#                 
+ --Stage III NSCLC          
+ RYZ101                     
+ --2L+ SSTR2+ GEP-NETs      |     | ABRAXANE                                                                                                             
+ --1L Metastatic Adenocarcinoma of the Pancreas                                                                       
+ --Locally Advanced or Metastatic NSCLC                                                                               
+ --Metastatic Breast Cancer                                                                                           
+ AUGTYROª                                                                                                             
+ --ROS1+ NSCLC                                                                                                        
+ --NTRK-Positive Locally Advanced or Metastatic Solid Tumors                                                          
+ KRAZATI                                                                                                              
+ --2L+ KRASG12C-mutated Advanced NSCLC                                                                                
+ --KRASG12C-mutated CRC after prior treatment with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy 
+ OPDIVOª                                                                                                              
+ --Metastatic Melanoma                                                                                                
+ --1L Metastatic Gastric, Gastroesophageal Junction, and Esophageal Adenocarcinoma                                    
+ --1L Metastatic Esophageal                                                                                           
+ --1L MIUC cis-eligible                                                                                               
+ --Adjuvant Melanoma                                                                                                  
+ --Adjuvant Urothelial Carcinoma                                                                                      
+ --Adjuvant Esophageal/Gastroesophageal                                                                               
+ --Neoadjuvant NSCLC                                                                                                  
+ --Perioperative NSCLC                                                                                                
+ --Previously treated advanced RCC

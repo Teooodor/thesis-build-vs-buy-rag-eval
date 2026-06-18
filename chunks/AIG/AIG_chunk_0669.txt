@@ -1,0 +1,23 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+TABLE OF CONTENTS
+
+ITEM 8 | Notes to Consolidated Financial Statements | 19. Share-Based Compensation Plans
+
+The following weighted-average assumptions were used for stock options granted:
+
+|                                   |     |       | 2025 |       |     |       | 2024 |       |     |       | 2023 |       |
+| Expected annual dividend yield(a) |     |  2.12 |      | %     |     |  2.11 |      | %     |     |  2.14 |      | %     |
+| Expected volatility(b)            |     | 25.05 |      | %     |     | 25.27 |      | %     |     | 25.17 |      | %     |
+| Risk-free interest rate(c)        |     |  4.39 |      | %     |     |  4.21 |      | %     |     |  4.06 |      | %     |
+| Expected term(d)                  |     |       | 6.00 | years |     |       | 6.00 | years |     |       | 6.00 | years |
+
+(a) The dividend yield is the last dividend from Bloomberg times 4 divided by stock price based on Bloomberg Professional service as of the valuation date.
+
+(b) The expected volatility is based on the implied volatility of 24months stock option estimated by the Bloomberg Professional service as of the valuation date.
+
+(c) We converted the semi-annual zero-coupon U.S. Treasury rates as of the valuation date to continuously compounded rates. We then chose the continuously compounded risk-free rate that is commensurate with the length of the remaining performance period as of the valuation date and interpolated between the yields of the two-yearand the three-yearcontinuously compounded rates to determine the yield.
+
+(d) The contractual term is 10years from the date of grant.
+
+The following table provides a rollforward of stock option activity:

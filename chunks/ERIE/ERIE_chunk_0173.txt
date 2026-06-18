@@ -1,0 +1,23 @@
+[Company: ERIE INDEMNITY CO | Ticker: ERIE | Filing: 10-K]
+
+(1) The current portion of pension liabilities for the unfunded plan is included in accounts payable and accrued liabilities.
+
+<div align='center'>61</div>
+
+{61}------------------------------------------------
+
+Benefit obligations
+
+Benefit obligations are described in the following tables. Accumulated and projected benefit obligations represent the obligations of a pension plan for past service as of the measurement date. The accumulated benefit obligation is the present value of pension benefits earned as of the measurement date based on employee service and compensation prior to that date. It differs from the projected benefit obligation in that the accumulated benefit obligation includes no assumptions to reflect expected future compensation. The following table sets forth a reconciliation of beginning and ending balances of the projected benefit obligation, as well as the accumulated benefit obligation at December 31:
+
+| (in thousands)                                  |     |   |      2025 |     |   |      2024 |
+|:------------------------------------------------|:----|:--|----------:|:----|:--|----------:|
+| Projected benefit obligation, beginning of year |     | $ | 1,013,767 |     | $ |   993,554 |
+| Service cost for benefits earned                |     |   |    35,471 |     |   |    34,554 |
+| Interest cost on benefit obligation             |     |   |    58,748 |     |   |    52,688 |
+| Plan amendments                                 |     |   |     1,935 |     |   |     1,146 |
+| Actuarial loss (gain)                           |     |   |    36,300 |     |   |   -28,250 |
+| Benefits paid                                   |     |   |   -39,887 |     |   |   -35,924 |
+| Settlements                                     |     |   |    -3,252 |     |   |    -4,001 |
+| Projected benefit obligation, end of year       |     | $ | 1,103,082 |     | $ | 1,013,767 |
+| Accumulated benefit obligation, end of year     |     | $ |   935,049 |     | $ |   860,855 |

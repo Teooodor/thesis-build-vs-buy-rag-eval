@@ -1,0 +1,17 @@
+[Company: MONOLITHIC POWER SYSTEMS INC | Ticker: MPWR | Filing: 10-K]
+
+<div align='center'>51</div>
+
+{51}------------------------------------------------
+
+Leases
+
+The Company determines if an arrangement is a lease at inception. Lease terms may include options to extend or terminate the lease when it is reasonably certain that the Company will exercise that option. Operating lease right-of-use (“ROU”) assets represent the Company’s right to use an underlying asset for the lease term, and operating lease liabilities represent the Company’s obligation to make lease payments arising from the lease. Operating lease ROU assets and liabilities are recognized at the commencement date based on the present value of remaining lease payments over the lease term. ROU assets also include any initial direct costs incurred and prepaid lease payments, less lease incentives received. Because the implicit rate in each lease is not readily determinable, the Company uses its estimated incremental borrowing rate to determine the present value of the remaining lease payment. The Company recognizes operating lease costs on a straight-line basis over the lease term.
+
+The Company does not record short-term leases with a term of 12 months or less at the commencement date on the Consolidated Balance Sheets. For lease arrangements that contain lease and non-lease components, the Company accounts for them as single lease components.
+
+Stock-Based Compensation
+
+The Company’s restricted stock units (“RSUs”) include time-based RSUs, RSUs with performance conditions (“PSUs”), and RSUs with market conditions (“MSUs”). The Company measures the cost of employee services received in exchange for an award of equity instruments based on the grant-date fair value of the award. The fair value of time-based RSUs is determined based on the grant date stock price. The fair value of all other awards, including PSUs that have a purchase price adjustment and MSUs, is determined based on the Monte Carlo simulation model.
+
+The valuation model considers inputs including stock price, expected volatility, expected term of awards, risk-free interest rate, and expected dividend yield. Expected volatility used in the model is determined based on historical volatility of the Company’s stock price for the period, which corresponds to the expected term of the awards, immediately preceding the granting of the awards.

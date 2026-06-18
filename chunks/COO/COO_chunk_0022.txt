@@ -1,0 +1,17 @@
+[Company: COOPER COMPANIES, INC. | Ticker: COO | Filing: 10-K]
+
+As a manufacturer of connected medical devices, we are subject to evolving cybersecurity regulations and guidance issued by the FDA, including the final guidance titled Cybersecurity in Medical Devices: Quality System Considerations and Content of Premarket Submissions (September 2023, updated June 2025). Under Section 524B of the FDCA, effective March 29, 2023, all new premarket submissions and previously authorized devices undergoing new FDA review must comply with enhanced cybersecurity requirements. These include:
+
+• A comprehensive cybersecurity risk management plan;
+
+• A detailed Software Bill of Materials (SBOM), listing all software components—including third-party and open-source elements—to support vulnerability tracking;
+
+• Documentation of secure and reliable update mechanisms;
+
+• Evidence of integration of cybersecurity into the device’s quality system as a core design control; and
+
+• Consideration of both premarket and postmarket cybersecurity risks throughout the product lifecycle.
+
+These requirements reflect FDA’s emphasis on “security by design” and the implementation of a Secure Product Development Framework to ensure resilience against emerging threats. We are following leading cybersecurity standards and practices to guide our strategies, processes, technologies and controls. Our goal is to support the safety, security, and reliability of our connected medical devices while adapting to evolving threats and regulatory expectations.
+
+Human cells, tissues, and cellular and tissue-based products

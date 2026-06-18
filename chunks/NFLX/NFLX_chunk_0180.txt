@@ -1,0 +1,21 @@
+[Company: NETFLIX INC | Ticker: NFLX | Filing: 10-K]
+
+<div align='center'>65</div>
+
+{67}------------------------------------------------
+
+|                                                         |     | Year Ended December 31, |      2024 |   |     |   |      2023 |   |
+|:--------------------------------------------------------|:----|:------------------------|----------:|:--|:----|:--|----------:|:--|
+|                                                         |     | -in thousands           |           |   |     |   |           |   |
+| Expected tax expense at U.S. federal statutory tax rate |     | $                       | 2,092,710 |   |     | $ | 1,303,123 |   |
+| State income taxes, net of federal income tax effect    |     |                         |   166,311 |   |     |   |   104,717 |   |
+| Foreign earnings at other than U.S. rates               |     |                         |    13,909 |   |     |   |   -32,292 |   |
+| Research and development tax credit                     |     |                         |  -185,312 |   |     |   |   -87,036 |   |
+| Excess tax benefits on stock-based compensation         |     |                         |  -435,909 |   |     |   |  -119,043 |   |
+| Foreign-derived intangible income deduction             |     |                         |  -502,968 |   |     |   |  -426,597 |   |
+| Nontaxable and nondeductible items                      |     |                         |    70,386 |   |     |   |    41,782 |   |
+| Other                                                   |     |                         |    34,899 |   |     |   |    12,761 |   |
+| Provision for income taxes                              |     | $                       | 1,254,026 |   |     | $ |   797,415 |   |
+| Effective Tax Rate                                      |     |                         |        13 | % |     |   |        13 | % |
+
+The components of deferred tax assets and liabilities were as follows:

@@ -1,0 +1,25 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+| (Dollars in millions)                             
+ Assets                                            
+ Due from consolidated bank subsidiaries:          |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:--------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Cash and due from banks                           |     | $            |    450 |     | $    |    234 |
+| Money-market savings                              |     |              |  3,340 |     |      |  3,409 |
+| Notes receivable                                  |     |              |  2,750 |     |      |  2,000 |
+| Other                                             |     |              |     20 |     |      |      1 |
+| Total due from consolidated bank subsidiaries     |     |              |  6,560 |     |      |  5,644 |
+| Investments in consolidated subsidiaries:         |     |              |        |     |      |        |
+| Banks                                             |     |              | 29,003 |     |      | 28,171 |
+| Other                                             |     |              |    414 |     |      |    389 |
+| Investments in trust preferred entities (note 18) |     |              |     16 |     |      |     17 |
+| Other assets                                      |     |              |    159 |     |      |    105 |
+| Total assets                                      |     | $            | 36,152 |     | $    | 34,326 |
+| Liabilities                                       |     |              |        |     |      |        |
+| Due to consolidated bank subsidiaries             |     | $            |     22 |     | $    |     14 |
+| Accrued expenses and other liabilities            |     |              |    220 |     |      |    142 |
+| Long-term borrowings                              |     |              |  6,733 |     |      |  5,143 |
+| Total liabilities                                 |     |              |  6,975 |     |      |  5,299 |
+| Shareholders’ equity                              |     |              | 29,177 |     |      | 29,027 |
+| Total liabilities and shareholders’ equity        |     | $            | 36,152 |     | $    | 34,326 |

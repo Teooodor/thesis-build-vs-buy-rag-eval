@@ -1,0 +1,23 @@
+[Company: ATMOS ENERGY CORP | Ticker: ATO | Filing: 10-K]
+
+|                                                |     | 2025           
+ (In thousands) |         |     | 2024 |         |
+|:-----------------------------------------------|:----|:---------------|--------:|:----|:-----|--------:|
+| Accumulated benefit obligation                 |     | $              |  73,570 |     | $    |  71,003 |
+| Change in projected benefit obligation:        |     |                |         |     |      |         |
+| Benefit obligation at beginning of year        |     | $              |  71,944 |     | $    |  75,898 |
+| Service cost                                   |     |                |   1,302 |     |      |      55 |
+| Interest cost                                  |     |                |   3,488 |     |      |   4,024 |
+| Actuarial loss                                 |     |                |   2,547 |     |      |   5,853 |
+| Benefits paid                                  |     |                |  -4,761 |     |      |  -4,285 |
+| Settlements                                    |     |                |       — |     |      |  -9,601 |
+| Benefit obligation at end of year              |     |                |  74,520 |     |      |  71,944 |
+| Change in plan assets:                         |     |                |         |     |      |         |
+| Fair value of plan assets at beginning of year |     |                |       — |     |      |       — |
+| Employer contribution                          |     |                |       — |     |      |       — |
+| Benefits paid                                  |     |                |       — |     |      |       — |
+| Settlements                                    |     |                |       — |     |      |       — |
+| Fair value of plan assets at end of year       |     |                |       — |     |      |       — |
+| Reconciliation:                                |     |                |         |     |      |         |
+| Funded status                                  |     |                | -74,520 |     |      | -71,944 |
+| Unrecognized prior service cost                |     |                |       — |     |      |       — |

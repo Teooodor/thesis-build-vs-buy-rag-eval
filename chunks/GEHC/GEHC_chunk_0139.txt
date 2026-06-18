@@ -1,0 +1,16 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+Our pension plan assets contain financial instruments that are measured at fair value. While the majority of these assets are valued based on quoted prices for identical or similar instruments in active markets, the fair value of certain assets is estimated using significant unobservable inputs (Level 3). These assets primarily relate to an annuity contract, real estate, and private equity investments.
+
+We disclose in the following table postretirement plans with assets or obligations that exceed $50 million as of December 31, 2025. Refer to Note 10, “Postretirement Benefit Plans” for further details related to these plans. The value of the assets and liabilities as of December 31, 2025, are summarized in the table below.
+
+|                                                            |     | Projected benefit obligations |        |     | Fair value of plan assets |        |     | Funded status - surplus (deficit) |        |
+|:-----------------------------------------------------------|:----|:------------------------------|-------:|:----|:--------------------------|-------:|:----|:----------------------------------|-------:|
+| GE HealthCare Pension Plan                                 |     | $                             | 15,519 |     | $                         | 13,988 |     | $                                 | -1,531 |
+| GE HealthCare Supplementary Pension Plan                   |     |                               |  1,672 |     |                           |      — |     |                                   | -1,672 |
+| Other U.S. Pension Plans                                   |     |                               |  1,378 |     |                           |    743 |     |                                   |   -635 |
+| Total U.S. Plans                                           |     |                               | 18,569 |     |                           | 14,731 |     |                                   | -3,838 |
+| International Plans                                        |     |                               |  3,148 |     |                           |  3,528 |     |                                   |    380 |
+| OPEB Plans(1)                                              |     |                               |    908 |     |                           |      — |     |                                   |   -908 |
+| Total                                                      |     | $                             | 22,625 |     | $                         | 18,259 |     | $                                 | -4,365 |
+| (1) As defined in Note 10, “Postretirement Benefit Plans.” |     |                               |        |     |                           |        |     |                                   |        |

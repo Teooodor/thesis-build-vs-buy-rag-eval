@@ -1,0 +1,13 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+|                                |     | Gains (losses) on Cash Flow Hedges |     |     | Pension and OPEB Items(a) |        |     | Foreign Currency Items |     |     | Total |        |
+|:-------------------------------|:----|:-----------------------------------|----:|:----|:--------------------------|-------:|:----|:-----------------------|----:|:----|:------|-------:|
+| Balance at December 31, 2022   |     | $                                  |  -9 |     | $                         | -1,725 |     | $                      | -26 |     | $     | -1,760 |
+| OCI before reclassifications   |     |                                    |  -2 |     |                           |   -453 |     |                        |   2 |     |       |   -453 |
+| Amounts reclassified from AOCI |     |                                    |   1 |     |                           |     21 |     |                        |   — |     |       |     22 |
+| Net current-period OCI         |     |                                    |  -1 |     |                           |   -432 |     |                        |   2 |     |       |   -431 |
+| Balance at December 31, 2023   |     | $                                  | -10 |     | $                         | -2,157 |     | $                      | -24 |     | $     | -2,191 |
+| OCI before reclassifications   |     |                                    |   — |     |                           |   -176 |     |                        | -10 |     |       |   -186 |
+| Amounts reclassified from AOCI |     |                                    |   4 |     |                           |     71 |     |                        |   — |     |       |     75 |
+| Net current-period OCI         |     |                                    |   4 |     |                           |   -105 |     |                        | -10 |     |       |   -111 |
+| Balance at December 31, 2024   |     | $                                  |  -6 |     | $                         | -2,262 |     | $                      | -34 |     | $     | -2,302 |

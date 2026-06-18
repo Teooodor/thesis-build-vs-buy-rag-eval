@@ -1,0 +1,31 @@
+[Company: LyondellBasell Industries N.V. | Ticker: LYB | Filing: 10-K]
+
+While management is responsible for assessing and managing our day-to-day risks and control systems, the Audit Committee of the Board oversees our information technology and cybersecurity risks. The Committee conducts a comprehensive review of cybersecurity topics and reviews our programs and practices with management at least annually, and receives management’s report on our cybersecurity dashboard, which summarizes key security metrics and activities, at each quarterly Committee meeting.
+
+To further advance cybersecurity awareness, we adopted behavior-based education that helps improve employee’s performance identifying and reporting fraudulent email and voice fraud.
+
+Our cybersecurity program includes, but is not limited to:
+
+• annual cybersecurity education for all company computer users on relevant policies and standards, best practices at work and at home;
+
+• communication processes including how to identify, respond, and report threats or potential vulnerabilities;
+
+• protective software installed and configured on Company systems and mobile devices, updated and patched on a regular basis, to provide the highest level of protection against malicious threats;
+
+• an established program based on the MITRE ATT&CK framework for managing ransomware and other cybersecurity incidents;
+
+• regular internal audits of our IT infrastructure and information security management systems to ensure compliance and continuous improvement;
+
+• penetration, discovery and vulnerability assessments conducted daily;
+
+• mobile threat protection mechanisms and policies;
+
+• business continuity plans that are well documented and tested regularly; disaster recovery plans that are also well documented and tested at least annually; certain key financial applications that are tested at least semi-annually; and
+
+• coverage for non-damage business interruption or liability for data breaches as a part of the Company’s combined insurance programs.
+
+<div align='center'>31</div>
+
+{32}------------------------------------------------
+
+In addition, in 2025, we performed an external maturity assessment of our cybersecurity program to align and compare against our industry and peers. We continued to conduct ransomware simulation exercises and engaged outside consultants to perform external perimeter penetration testing.

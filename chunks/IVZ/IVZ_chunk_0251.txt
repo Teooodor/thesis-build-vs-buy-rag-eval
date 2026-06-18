@@ -1,0 +1,26 @@
+[Company: Invesco Ltd. | Ticker: IVZ | Filing: 10-K]
+
+The components of the deferred tax assets and liabilities reflected in the Consolidated Balance Sheets at December 31, 2025 and 2024 included the following:
+
+| (in millions)                                   
+ Deferred tax assets:                            |     | 2025 |          |     | 2024 |          |
+|:------------------------------------------------|:----|:-----|---------:|:----|:-----|---------:|
+| Compensation and benefits                       |     | $    |    108.5 |     | $    |    118.3 |
+| Lease obligations                               |     |      |     75.0 |     |      |     85.5 |
+| Net operating loss carryforwards                |     |      |    154.3 |     |      |    165.0 |
+| Fixed assets                                    |     |      |      7.1 |     |      |     24.9 |
+| Accrued liabilities                             |     |      |     28.2 |     |      |     38.0 |
+| Other                                           |     |      |      1.8 |     |      |      4.7 |
+| Total deferred tax assets                       |     |      |    374.9 |     |      |    436.4 |
+| Valuation allowance                             |     |      |    -96.1 |     |      |    -99.2 |
+| Deferred tax assets, net of valuation allowance |     |      |    278.8 |     |      |    337.2 |
+| Deferred tax liabilities:                       |     |      |          |     |      |          |
+| Goodwill and intangibles                        |     |      | -1,081.3 |     |      | -1,522.1 |
+| Leased assets                                   |     |      |    -51.7 |     |      |    -60.0 |
+| Other                                           |     |      |    -38.7 |     |      |    -27.3 |
+| Total deferred tax liabilities                  |     |      | -1,171.7 |     |      | -1,609.4 |
+| Net deferred tax liability                      |     | $    |   -892.9 |     | $    | -1,272.2 |
+
+<div align='center'>93</div>
+
+{97}------------------------------------------------

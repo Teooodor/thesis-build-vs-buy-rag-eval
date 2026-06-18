@@ -1,0 +1,24 @@
+[Company: HARTFORD INSURANCE GROUP, INC. | Ticker: HIG | Filing: 10-K]
+
+<div align='center'>Deferred Tax Assets (Liabilities)</div>
+
+| Deferred tax assets                                              |     | As of December 31, 
+ 2025               |       |     | 2024 |       |
+|:-----------------------------------------------------------------|:----|:-------------------|------:|:----|:-----|------:|
+| Loss reserves and tax discount                                   |     | $                  |   587 |     | $    |   550 |
+| Unearned premium reserve and other underwriting related reserves |     |                    |   556 |     |      |   517 |
+| Employee benefits                                                |     |                    |   206 |     |      |   181 |
+| Net unrealized losses on investments                             |     |                    |   170 |     |      |   394 |
+| Net operating loss carryover                                     |     |                    |    25 |     |      |    41 |
+| Total deferred tax assets                                        |     |                    | 1,544 |     |      | 1,683 |
+| Valuation allowance                                              |     |                    |     — |     |      |     — |
+| Deferred tax assets, net of valuation allowance                  |     |                    | 1,544 |     |      | 1,683 |
+| Deferred tax liabilities                                         |     |                    |       |     |      |       |
+| Deferred acquisition costs                                       |     |                    |  -200 |     |      |  -183 |
+| Investment-related items                                         |     |                    |  -242 |     |      |  -167 |
+| Other depreciable and amortizable assets                         |     |                    |  -192 |     |      |   -91 |
+| Other                                                            |     |                    |    -9 |     |      |   -13 |
+| Total deferred tax liabilities                                   |     |                    |  -643 |     |      |  -454 |
+| Net deferred tax asset                                           |     | $                  |   901 |     | $    | 1,229 |
+
+A deferred tax valuation allowance has not been recorded because the Company believes its deferred tax assets are more

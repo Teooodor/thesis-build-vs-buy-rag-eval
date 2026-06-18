@@ -1,0 +1,19 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+<div align='center'>F-30</div>
+
+{81}------------------------------------------------
+
+The Company derives revenues from a variety of customized and integrated service arrangements. These contracts may be in the form of time-and-materials or fixed-price arrangements.
+
+The following tables present the disaggregation of the Company’s revenues by contract type, including a reconciliation of the disaggregated revenues with the Company’s reportable segments (Note 19 “Segment Information”) for the years ended December 31, 2025, 2024 and 2023:
+
+|                              |     | Year Ended December 31, 2025 |           |     |        |           |     |                       |           |
+|:-----------------------------|:----|:-----------------------------|----------:|:----|:-------|----------:|:----|:----------------------|----------:|
+|                              |     | Reportable Segments          |           |     |        |           |     |                       |           |
+|                              |     | Americas                     |           |     | Europe |           |     | Consolidated Revenues |           |
+| Contract Types               |     |                              |           |     |        |           |     |                       |           |
+| Time-and-materials           |     | $                            | 2,608,351 |     | $      | 1,756,062 |     | $                     | 4,364,413 |
+| Fixed-price                  |     |                              |   534,046 |     |        |   529,164 |     |                       | 1,063,210 |
+| Licensing and other revenues |     |                              |    23,719 |     |        |     5,714 |     |                       |    29,433 |
+| Revenues                     |     | $                            | 3,166,116 |     | $      | 2,290,940 |     | $                     | 5,457,056 |

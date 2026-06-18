@@ -1,0 +1,13 @@
+[Company: Arthur J. Gallagher & Co. | Ticker: AJG | Filing: 10-K]
+
+Our Chief Information Security Officer (which we refer to as our CISO), working together with our Chief Information Officer (which we refer to as our CIO), oversees a team of employees dedicated to cybersecurity. Our cybersecurity team includes Business Information Security Officers (which we refer to as BISOs) in each region to lead the cybersecurity program, and to communicate ongoing updates from the cybersecurity team regarding the prevention, detection, mitigation, and remediation of cybersecurity incidents.
+
+Our CISO regularly reports to the CIO and is an active member of our management-level enterprise risk management committee, which has broad oversight of the company’s enterprise risks, including cybersecurity risks. In addition, our CIO and CISO both attend regular meetings of the executive officer team, including our Chief Executive Officer, Chief Financial Officer, General Counsel and other senior executive officers, dedicated to compliance and risk, and report on cybersecurity matters as appropriate. Our Boardof Directors has delegated primary responsibility for the oversight of cybersecurity matters to its Risk and Compliance Committee; however, the full board reviews significant cybersecurity matters as appropriate. Our CIO and CISO report on cybersecurity and information security at each quarterly meeting of the Risk and Compliance Committee.
+
+Our cybersecurity program leverages people, processes, and technology to identify and respond to cybersecurity threats. We have a global incident response capability supported by our Security Operations Center (which we refer to as SOC) team, a managed security service provider (MSSP), ReliaQuest, and our global Cybersecurity Incident Response Team (which we refer to as CSIRT), which provides threat detection and incident response. ReliaQuest supports the operation of Gallagher’s SOC, and performs triage and escalation of event data from the security information and event management (which we refer to as SIEM) solution. This support enables 24x7 monitoring and allows Gallagher to address threats and/or detections with urgency. We have rolled out additional security technologies for new acquisitions and extended our SOC to monitor acquisitions prior to integration. We have bolstered our internal cyber forensics capability to augment our Security
+
+<div align='center'>30</div>
+
+{31}------------------------------------------------
+
+Operations capability to strengthen our ability to detect incidents, as well as to accelerate our response in parallel with our external partners.

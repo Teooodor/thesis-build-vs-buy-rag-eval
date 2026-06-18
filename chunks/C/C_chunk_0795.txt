@@ -1,0 +1,17 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars                                                            |     | Corporate |         |     | Consumer |         |     | Total |         |
+|:----------------------------------------------------------------------------------|:----|:----------|--------:|:----|:---------|--------:|:----|:------|--------:|
+| ACLL at beginning of year                                                         |     | $         |   2,714 |     | $        |  15,431 |     | $     |  18,145 |
+| Charge-offs                                                                       |     |           |    -493 |     |          | -10,201 |     |       | -10,694 |
+| Recoveries                                                                        |     |           |      96 |     |          |   1,598 |     |       |   1,694 |
+| Replenishment of NCLs                                                             |     |           |     397 |     |          |   8,603 |     |       |   9,000 |
+| Net reserve builds (releases)                                                     |     |           |     -67 |     |          |     858 |     |       |     791 |
+| Net specific reserve builds (releases)                                            |     |           |     -63 |     |          |      -2 |     |       |     -65 |
+| Initial allowance for credit losses on newly purchased credit-deteriorated assets 
+ during the year(1)                                                                |     |           |       — |     |          |      23 |     |       |      23 |
+| Other                                                                             |     |           |     -28 |     |          |    -292 |     |       |    -320 |
+| Ending balance                                                                    |     | $         |   2,556 |     | $        |  16,018 |     | $     |  18,574 |
+| ACLL                                                                              |     |           |         |     |          |         |     |       |         |
+| Collectively evaluated                                                            |     | $         |   2,254 |     | $        |  15,967 |     | $     |  18,221 |
+| Individually evaluated                                                            |     |           |     302 |     |          |      38 |     |       |     340 |

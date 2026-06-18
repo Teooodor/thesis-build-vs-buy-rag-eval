@@ -1,0 +1,15 @@
+[Company: GARTNER INC | Ticker: IT | Filing: 10-K]
+
+(1) The Company has foreign exchange transaction risk because it typically enters into transactions in the normal course of business that are denominated in foreign currencies that differ from the local functional currency. The Company enters into short-term foreign currency forward exchange contracts to mitigate the cash flow risk associated with changes in foreign currency rates on forecasted foreign currency transactions. These contracts are accounted for at fair value with realized and unrealized gains and losses recognized in Other income, net because the Company does not designate these contracts as hedges for accounting purposes. All of the outstanding foreign currency forward exchange contracts at December 31, 2025 matured before January 27, 2026.
+
+(2) The Company de-designated all of its interest rate swaps effective June 30, 2020. Accordingly, hedge accounting is not applicable, and subsequent changes to fair value of the interest rate swaps were recorded in Other income, net. The amounts previously recorded in Accumulated other comprehensive loss were amortized into Interest expense over the terms of the hedged forecasted interest payments. Note 6 — Debt provides additional information regarding the Company’s interest rate swap contract.
+
+(3) See Note 14 — Fair Value Disclosures for the determination of the fair values of these instruments.
+
+At December 31, 2025, all of the Company’s derivative counterparties were investment grade financial institutions. The Company did not have any collateral arrangements with its derivative counterparties and none of the derivative contracts contained credit-risk related contingent features. The table below provides information regarding amounts recognized in the Consolidated Statements of Operations for derivative contracts for the years ended December 31 (in thousands).
+
+|                                 | Amount Recorded In |   |   2025 |     |   |   2024 |     |   |   2023 |
+|:--------------------------------|:-------------------|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| Interest expense (1)            |                    | $ | 13,205 |     | $ | 19,056 |     | $ | 20,062 |
+| Other expense (income), net (2) |                    |   |  2,911 |     |   | -6,380 |     |   | -5,836 |
+| Total expense, net              |                    | $ | 16,116 |     | $ | 12,676 |     | $ | 14,226 |

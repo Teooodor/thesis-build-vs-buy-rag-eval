@@ -1,0 +1,18 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+{11}------------------------------------------------
+
+(Scope 1, 2 and 3). Calendar year data for 2025 will become available in Q2 2026 and will be published in our annual Sustainability Report located on our corporate website.
+
+#### Energy Management: Energy Consumption
+| Year       |     | Energy Consumption Data as a % of Floor Area |     | Total Energy Consumed by Portfolio Area with Data Coverage (MWh)(1) |     | Like-for-Like Change in Energy Consumption of Portfolio Area with Data Coverage (MWh)(2) |     | Grid Electricity Consumption as a % of Energy Consumption |     | Energy Consumption from Renewable Sources (MWh)(3) |     | Renewable Energy as a % of Energy Consumption |     | Like-for-Like Change in Energy Consumption from Renewable Sources as a % of Portfolio Area with Data Coverage(2) (3) |     | Renewable Energy as a % of Electricity Consumption |
+| 2023(4)(5) |     | 92.2%                                        |     |                                                           8,217,000 |     | 4.9%                                                                                     |     | 94.7%                                                     |     |                                          7,770,000 |     | 95%                                           |     | 5.2%                                                                                                                 |     | 96%                                                |
+| 2024(6)(7) |     | 99.6%                                        |     |                                                           8,868,053 |     | 13%                                                                                      |     | 92.7%                                                     |     |                                          8,229,552 |     | 92.8%                                         |     | 13.3%                                                                                                                |     | 96%                                                |
+
+(1) The scope of energy includes energy used onsite and energy procured.
+
+(2) Like-for-like computed for stabilized asset list for the overlapping list of sites designated as stabilized in 2023 and 2024.
+
+(3) Equinix procures renewable energy to cover for the entire electricity consumption of sites.
+
+(4) Recently constructed or acquired sites for which no utility data is available are excluded. These include BG2, DC16, FR13, IL4, JH1, JN1, KL1, MB4, MD6, NY3, SL4 and TY15. Reseller sites are also excluded in both the gross floor area and the energy metrics (DA99, OS99, SH1).

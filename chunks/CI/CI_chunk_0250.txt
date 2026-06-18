@@ -1,0 +1,11 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+Information about Derivative Instruments. Derivative instruments associated with certain equity securities are valued each reporting period using a Monte Carlo simulation of enterprise value and are recorded in Other assets and Other non-current liabilities in the Consolidated Balance Sheets. The estimation of enterprise value is derived from a discounted cash flow model utilizing management's forecasts and industry benchmarks. The significant unobservable Level 3 measurement inputs used as of December 31, 2025 are: volatility of adjusted earnings before interest, taxes, depreciation and amortization ("adjusted EBITDA") ( 55%), volatility of equity ( 85%), correlation ( 35%), purchaser credit spread ( 0.7%) and weighted average cost of capital ( 13.5%). Changes in these assumptions could increase or decrease the fair value measurements. See Note 11A to the Consolidated Financial Statements for further information.
+
+<div align='center'>84</div>
+
+{87}------------------------------------------------
+
+Changes in Level 3 Financial Assets and Financial Liabilities Carried at Fair Value
+
+The following table summarizes the changes in financial assets and financial liabilities classified in Level 3. Gains and losses reported in the table may include net changes in fair value that are attributable to both observable and unobservable inputs.

@@ -1,0 +1,17 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+• employee or contractor errors, omissions or intentional acts that compromise our security systems.
+
+Although we devote significant resources to protecting our data and IT systems, we can provide no assurances that our security measures, including systems and processes designed to protect the confidentiality, integrity and availability of our customers’ and our customers’ customers’ proprietary and sensitive data, will be effective or that a material cybersecurity incident will not occur. Our ability to mitigate these risks may be impacted by the following:
+
+• evolving and increasingly sophisticated techniques used to breach or disrupt IT systems and infrastructure, including the use or exploitation of AI technologies by threat actors to accelerate, scale or personalize cyberattacks, which may increase speed and effectiveness and limit our ability to anticipate, detect or mitigate such threats;
+
+• the increasing complexity of our internal IT systems as we integrate acquired businesses and adopt new technologies and data-sharing models; and
+
+• our limited control over our customers, partners, and third-party vendors (including those authorized by customers to access their data), or over the processing of data by such third parties, which may limit our ability to maintain the integrity or security of such transmissions or processing.
+
+In the normal course of business, we and our customers are and have been the target of malicious cyberattacks and other security threats. Although to date we have not identified any security incidents involving our systems that have had a material financial impact on us, there can be no assurance that future incidents will not be material or significant. As our market presence grows, we may face increased risks of cyberattacks and other security threats. Additionally, as AI technologies, including generative and agentic AI, continue to evolve, threat actors are using and exploiting these technologies to enhance the sophistication, scale, speed and effectiveness of security threats that may be more difficult to detect and defend against. Any delay in detecting, containing, or remediating a cybersecurity incident may result in additional harm, and in certain cases the full scope and impact of any such incident may not be immediately apparent.
+
+<div align='center'>13</div>
+
+{14}------------------------------------------------

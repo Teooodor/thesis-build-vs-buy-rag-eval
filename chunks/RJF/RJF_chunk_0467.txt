@@ -1,0 +1,10 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+| Brokerage client payables                                       |               |                          |    66 |     |   |    83 |     |   |    78 |
+| Other borrowings                                                |               |                          |    28 |     |   |    30 |     |   |    37 |
+| Senior notes payable                                            |               |                          |    96 |     |   |    92 |     |   |    92 |
+| All other                                                       |               |                          |    65 |     |   |    73 |     |   |    50 |
+| Total interest expense                                          |               |                          | 1,847 |     |   | 2,102 |     |   | 1,373 |
+| Net interest income                                             |               |                          | 2,147 |     |   | 2,130 |     |   | 2,375 |
+| Less: Bank loan provision for credit losses                     |               |                          |    37 |     |   |    45 |     |   |   132 |
+| Net interest income after bank loan provision for credit losses |               | $                        | 2,110 |     | $ | 2,085 |     | $ | 2,243 |

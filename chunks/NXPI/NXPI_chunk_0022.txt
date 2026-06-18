@@ -1,0 +1,15 @@
+[Company: NXP Semiconductors N.V. | Ticker: NXPI | Filing: 10-K]
+
+The manufacturing of a semiconductor involves several phases of production, which can be broadly divided into “front-end” and “back-end” processes. Front-end processes take place at highly complex wafer manufacturing facilities (called fabrication plants or “wafer fabs”), and involve the imprinting of substrate silicon wafers with the precise circuitry required for semiconductors to function. The front-end production cycle requires high levels of precision and involves as many as 300 process steps. Back-end processes involve the assembly, test and packaging of semiconductors in a form suitable for distribution. In contrast to the highly complex front-end process, back-end processing is generally less complicated, and as a result we tend to determine the location of our back-end facilities based more on cost factors than on technical considerations.
+
+We primarily focus our internal and joint venture wafer manufacturing operations on running proprietary specialty process technologies that enable us to differentiate our products on key performance features, and we generally outsource wafer manufacturing in process technologies that are available at third-party wafer foundries when it is economical to do so.
+
+Our front-end manufacturing facilities use a broad range of production processes and proprietary design methods, including complementary metal oxide semiconductor (CMOS), bipolar, bipolar CMOS (BiCMOS) and double-diffused metal on silicon oxide semiconductor (DMOS) technologies. Our wafer fabs produce semiconductors with line widths ranging from 90 nanometers to 3 microns for integrated circuits and 0.5 microns to greater than 4 microns for discretes. This broad technology portfolio enables us to meet increasing demand from customers for system solutions, which require a variety of technologies.
+
+As part of executing our hybrid manufacturing model, we have initiated the consolidation of our internal wafer fabs to 300 millimeter factories. We believe this will enable economic and manufacturing efficiencies in the future. As part of this consolidation, we have made equity investments in the following joint venture manufacturing companies with the aim of facilitating this transition:
+
+• European Semiconductor Manufacturing Company (ESMC) GmbH will build and operate a new 300mm semiconductor wafer manufacturing facility in Dresden, Germany. ESMC is 70% owned by TSMC, with
+
+<div align='center'>8</div>
+
+{11}------------------------------------------------

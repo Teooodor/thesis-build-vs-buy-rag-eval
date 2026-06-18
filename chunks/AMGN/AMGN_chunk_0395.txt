@@ -1,0 +1,13 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+|                                                         |     | Derivative assets                             |     |             |     |     | Derivative liabilities                            |     |             |       |
+| December 31, 2024                                       |     | Consolidated Balance Sheets locations         |     | Fair values |     |     | Consolidated Balance Sheets locations             |     | Fair values |       |
+| Derivatives designated as hedging instruments:          |     |                                               |     |             |     |     |                                                   |     |             |       |
+| Foreign currency forward contracts                      |     | Other current assets/ Other noncurrent assets |     | $           | 420 |     | Accrued liabilities/ Other noncurrent liabilities |     | $           |     8 |
+| Cross-currency swap contracts                           |     | Other current assets/ Other noncurrent assets |     |             |   — |     | Accrued liabilities/ Other noncurrent liabilities |     |             |   483 |
+| Interest rate swap contracts                            |     | Other current assets/ Other noncurrent assets |     |             |   — |     | Accrued liabilities/ Other noncurrent liabilities |     |             |   531 |
+| Total derivatives designated as hedging instruments     |     |                                               |     |             | 420 |     |                                                   |     |             | 1,022 |
+| Derivatives not designated as hedging instruments:      |     |                                               |     |             |     |     |                                                   |     |             |       |
+| Foreign currency forward contracts                      |     | Other current assets                          |     |             |   — |     | Accrued liabilities                               |     |             |     — |
+| Total derivatives not designated as hedging instruments |     |                                               |     |             |   — |     |                                                   |     |             |     — |
+| Total derivatives                                       |     |                                               |     | $           | 420 |     |                                                   |     | $           | 1,022 |

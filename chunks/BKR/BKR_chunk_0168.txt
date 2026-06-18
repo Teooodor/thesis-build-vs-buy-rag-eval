@@ -1,0 +1,23 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+| Change in benefit obligation:                  |     | Pension Benefits 
+ 2025             |       |     | 2024 |       |
+|:-----------------------------------------------|:----|:-----------------|------:|:----|:-----|------:|
+| Benefit obligation at beginning of year        |     | $                | 2,084 |     | $    | 2,443 |
+| Service cost                                   |     |                  |    18 |     |      |    16 |
+| Interest cost                                  |     |                  |   106 |     |      |   107 |
+| Actuarial (gain)/loss(1)                       |     |                  |    19 |     |      |  -148 |
+| Benefits paid                                  |     |                  |  -107 |     |      |   -92 |
+| Settlements                                    |     |                  |   -26 |     |      |  -227 |
+| Settlement due to plan termination(2)          |     |                  |  -117 |     |      |     — |
+| Foreign currency translation adjustments       |     |                  |    99 |     |      |   -15 |
+| Benefit obligation at end of year              |     |                  | 2,076 |     |      | 2,084 |
+| Change in plan assets:                         |     |                  |       |     |      |       |
+| Fair value of plan assets at beginning of year |     |                  | 1,708 |     |      | 2,080 |
+| Actual return on plan assets                   |     |                  |    28 |     |      |   -73 |
+| Employer contributions                         |     |                  |    54 |     |      |    66 |
+| Benefits paid                                  |     |                  |  -107 |     |      |   -92 |
+| Settlements                                    |     |                  |   -26 |     |      |  -227 |
+| Settlement due to plan termination(2)          |     |                  |  -117 |     |      |     — |
+| Other                                          |     |                  |    -2 |     |      |   -39 |
+| Foreign currency translation adjustments       |     |                  |    75 |     |      |    -7 |

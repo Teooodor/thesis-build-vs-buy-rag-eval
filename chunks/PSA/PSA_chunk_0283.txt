@@ -1,0 +1,13 @@
+[Company: Public Storage | Ticker: PSA | Filing: 10-K]
+
+| Amounts for the year:                                                                                                     |     | 2025                          
+ (Dollar Amounts in Thousands) |        |       |     | 2024 |        |       |     | 2023 |        |       |
+|:--------------------------------------------------------------------------------------------------------------------------|:----|:------------------------------|-------:|------:|:----|:-----|-------:|------:|:----|:-----|-------:|------:|
+| Fair value of vested shares and vested LTIP units on vesting date                                                         |     | $                             | 36,864 |       |     | $    | 41,848 |       |     | $    | 41,999 |       |
+| Cash paid for taxes upon vesting in lieu of issuing common shares                                                         |     | $                             |  8,646 |       |     | $    | 12,667 |       |     | $    | 13,950 |       |
+| Common shares issued upon vesting                                                                                         |     |                               | 50,016 |       |     |      | 63,840 |       |     |      | 96,657 |       |
+| Vested LTIP units issued upon vesting                                                                                     |     |                               | 54,136 |       |     |      | 40,396 |       |     |      |      — |       |
+| Average assumptions used in valuing restricted share units with market conditions with the Monte-Carlo simulation method: |     |                               |        |       |     |      |        |       |     |      |        |       |
+| Time from the valuation date to the end of the Performance Period                                                         |     |                               |        |     3 |     |      |        |     3 |     |      |        |     3 |
+| Risk-free interest rate                                                                                                   |     |                               |        |  4.0% |     |      |        |  4.2% |     |      |        |  3.8% |
+| Expected volatility, based upon historical volatility                                                                     |     |                               |        | 24.9% |     |      |        | 23.8% |     |      |        | 28.2% |

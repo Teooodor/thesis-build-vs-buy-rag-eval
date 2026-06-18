@@ -1,0 +1,16 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+|                                                   | (Dollars in millions) | Year Ended December 31, |     |   | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------------------------------------------|:----------------------|:------------------------|:----|:--|-----:|:----|:--|-----:|:----|:--|-----:|
+| Investment securities:                            |                       |                         |     |   |      |     |   |      |     |   |      |
+| Amounts related to settlements(1)                 |                       |                         |     | $ |  284 |     | $ |  505 |     | $ |  470 |
+| Recognized on derivatives                         |                       |                         |     |   | -603 |     |   |  978 |     |   | -651 |
+| Recognized on hedged items                        |                       |                         |     |   |  606 |     |   | -976 |     |   |  651 |
+| Interest income gain (loss) recognized(2)         |                       |                         |     |   |  287 |     |   |  507 |     |   |  470 |
+| Loans and leases:                                 |                       |                         |     |   |      |     |   |      |     |   |      |
+| Amounts related to settlements(1)                 |                       |                         |     |   |   -2 |     |   |   -2 |     |   |   -3 |
+| Long-term debt:                                   |                       |                         |     |   |      |     |   |      |     |   |      |
+| Amounts related to settlements(1)                 |                       |                         |     |   | -212 |     |   | -246 |     |   | -195 |
+| Recognized on derivatives                         |                       |                         |     |   |  188 |     |   |  -45 |     |   | -136 |
+| Recognized on hedged items                        |                       |                         |     |   | -188 |     |   |  -15 |     |   |  152 |
+| Interest expense gain (loss) recognized           |                       |                         |     |   | -212 |     |   | -306 |     |   | -179 |

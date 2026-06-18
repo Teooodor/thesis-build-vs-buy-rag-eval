@@ -1,0 +1,19 @@
+[Company: CBRE GROUP, INC. | Ticker: CBRE | Filing: 10-K]
+
+## Item 1B. Unresolved Staff Comments.
+None.
+
+## Item 1C. Cybersecurity.
+Risk Management and Strategy
+
+We recognize the importance of developing, implementing and maintaining cybersecurity measures to safeguard our information systems and protect the confidentiality, integrity, and availability of data. We have integrated cybersecurity risk management into our broader risk management framework. Our risk management team works with management and our digital & technology organization to evaluate and address cybersecurity risks in alignment with our business objectives and operational needs.
+
+Our cybersecurity program is focused on the following areas:
+
+• Governance: We leverage multiple cybersecurity frameworks (e.g., ISO 27001 and NIST CSF) and regulatory requirements to form our Information Security Management System (ISMS), which is defined through policies and standards. Policies are applicable to all employees globally. These policies are reviewed periodically to ensure they remain relevant. For additional information regarding governance of our cybersecurity program, see the sections below entitled “Board Oversight of Cybersecurity Risks” and “Management’s Role in Assessing and Managing Cybersecurity Risks.”
+
+• Technical Safeguards: We deploy technical and procedural measures to protect our and our clients’ technology and data. Protection measures include, but are not limited to, network firewalls, network intrusion detection and prevention, penetration testing, attack surface management, vulnerability assessments and remediation processes, threat intelligence, anti-malware and access controls, plus data loss prevention and monitoring.
+
+• Security Awareness and Training: All employees are required to adhere to our Standards of Business Conduct, which identifies an employee’s responsibility for information security, confidentiality, and acceptable use of information and technology. We provide annual cybersecurity training for all employees, as well as enhanced role-specific information security training for certain employees. In addition to this training, security awareness articles are disseminated periodically throughout the year. We also sponsor a “Cybersecurity Awareness Month” in October each year and conduct regular phishing detection and response exercises.
+
+• Incident Response Plans: We maintain and update incident response plans that address the life cycle of a cybersecurity incident and routinely evaluate the effectiveness of such plans. Incident response plans focus on cybersecurity risk issues, including detection, response and recovery; cybersecurity threats, including external communication and legal compliance; and breach simulations and penetration testing through internal and external exercises. We have previously engaged a third-party expert to oversee a cybersecurity incident response exercise to test pre-planned response actions from our incident response plan and to facilitate group discussions regarding the effectiveness of our cybersecurity incident response strategies and tactics.

@@ -1,0 +1,20 @@
+[Company: CIENA CORP | Ticker: CIEN | Filing: 10-K]
+
+|                                                                                                                        |     |       Year Ended 
+ November 1, 2025 |     | November 2, 2024 |     | October 28, 2023 |
+|:-----------------------------------------------------------------------------------------------------------------------|:----|-----------------:|:----|-----------------:|:----|-----------------:|
+| Expected volatility of Ciena common stock, which is a weighted average of implied volatility and historical volatility |     |           41.89% |     |           36.00% |     |           40.37% |
+| Historical volatility of Ciena common stock                                                                            |     |           39.90% |     |           36.74% |     |           43.11% |
+| Volatility of S&P Networking Index(1)                                                                                  |     |           47.99% |     |           44.94% |     |           30.93% |
+| Correlation coefficient                                                                                                |     |           0.3039 |     |           0.3665 |     |           0.7781 |
+| Expected life in years                                                                                                 |     |             2.87 |     |             2.89 |     |             2.89 |
+| Risk-free interest rate                                                                                                |     |            4.18% |     |            4.41% |     |            3.95% |
+| Expected dividend yield                                                                                                |     |             0.0% |     |             0.0% |     |             0.0% |
+
+<div align='center'>77</div>
+
+{77}------------------------------------------------
+
+(1) For fiscal 2023, reflects the volatility of the S&P Networking Index as a whole. For fiscal 2024 and fiscal 2025, reflects the volatility of the median company within the S&P Networking Index as of the date of the award, measured as of the last day of the prior fiscal year.
+
+The following table is a summary of Ciena’s restricted stock unit activity for the period indicated, with the aggregate fair value of the balance outstanding at the end of each period, based on Ciena’s closing stock price on the last trading day of the relevant period (shares and aggregate fair value in thousands):

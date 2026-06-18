@@ -1,0 +1,15 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+<div align='center'>85</div>
+
+{85}------------------------------------------------
+
+| RAYMOND JAMES FINANCIAL, INC. AND SUBSIDIARIES |     | Index |
+
+estimates of probability of default (PD), loss given default (LGD) and exposure at default. The Company uses third-party historical information combined with macroeconomic variables over the reasonable and supportable forecast periods based on a single economic forecast scenario to estimate the PDs and LGDs. After the reasonable and supportable forecast periods, for the C&I portfolio segment, the Company reverts to historical loss information over a one-year period using a straight-line reversion approach. For the CRE portfolio segment, the Company incorporates a reasonable and supportable forecast of various macroeconomic variables over the remaining life of the assets. The estimated PDs and LGDs are applied to estimated exposure at default considering the contractual loan term adjusted for expected prepayments to estimate expected losses. Adjustments are made to the collective ACL to reflect certain qualitative factors that are not incorporated into the quantitative models and related estimate.
+
+We identified the assessment of the September 30, 2025 collective ACL on Raymond James Bank loans related to the C&I and CRE portfolio segments as a critical audit matter. A high degree of audit effort, including specialized skills and knowledge, and subjective and complex auditor judgment was involved in the assessment due to significant measurement uncertainty. Specifically, the assessment encompassed the evaluation of the September 30, 2025 collective ACL methodology, including the methods and models used to estimate the PDs and LGDs and their significant assumptions. Such significant assumptions included portfolio segmentation, risk ratings, the selection of the single economic forecast scenario and macroeconomic variables, the reasonable and supportable forecast periods and the reversion periods, and third-party historical information. The assessment also included the evaluation of the qualitative factors by portfolio segment. The assessment also included an evaluation of the conceptual soundness and performance of the PD and LGD models. In addition, auditor judgment was required to evaluate the sufficiency of audit evidence obtained.
+
+The following are the primary procedures we performed to address this critical audit matter. We evaluated the design and tested the operating effectiveness of certain internal controls related to the Company’s measurement of the September 30, 2025 collective ACL estimate on Raymond James Bank loans related to the C&I and CRE portfolio segments, including controls over the:
+
+• development of the collective ACL methodology on Bank loans related to the C&I and CRE portfolio segments

@@ -1,0 +1,29 @@
+[Company: Walt Disney Co | Ticker: DIS | Filing: 10-K]
+
+The estimated maximum potential one-day loss in fair value, calculated using the VAR model, is as follows (unaudited, in millions):
+
+| Fiscal 2025              |     | Interest Rate 
+ Sensitive     
+ Financial     
+ Instruments   |     |     |     | Currency    
+ Sensitive   
+ Financial   
+ Instruments |     |    |     | Equity      
+ Sensitive   
+ Financial   
+ Instruments |     |    |     | Commodity Sensitive Financial Instruments |     |   |     | Combined  
+ Portfolio |     |     |
+|:-------------------------|:----|:--------------|:----|----:|:----|:------------|:----|---:|:----|:------------|:----|---:|:----|:------------------------------------------|:----|--:|:----|:----------|:----|----:|
+| Year end fiscal 2025 VAR |     | $             |     | 164 |     | $           |     | 57 |     | $           |     |  4 |     | $                                         |     | 2 |     | $         |     | 201 |
+| Average VAR              |     |               |     | 217 |     |             |     | 55 |     |             |     |  6 |     |                                           |     | 2 |     |           |     | 242 |
+| Highest VAR              |     |               |     | 243 |     |             |     | 80 |     |             |     | 11 |     |                                           |     | 2 |     |           |     | 269 |
+| Lowest VAR               |     |               |     | 164 |     |             |     | 41 |     |             |     |  4 |     |                                           |     | 1 |     |           |     | 201 |
+| Year end fiscal 2024 VAR |     |               |     | 235 |     |             |     | 40 |     |             |     |  7 |     |                                           |     | 2 |     |           |     | 255 |
+
+The VAR for Asia Theme Parks is immaterial as of September 27, 2025 and has been excluded from the above table.
+
+<div align='center'>57</div>
+
+{59}------------------------------------------------
+
+#### TABLE OF CONTENTS

@@ -1,0 +1,20 @@
+[Company: AbbVie Inc. | Ticker: ABBV | Filing: 10-K]
+
+| years ended December 31 (in millions)               
+ Foreign currency forward exchange contracts         |     | Statement of earnings caption |     |                           | 2025 |      |     | 2024 |     |     | 2023 |     |
+|:----------------------------------------------------|:----|:------------------------------|:----|:--------------------------|:-----|-----:|:----|:-----|----:|:----|:-----|----:|
+| Designated as cash flow hedges                      |     |                               |     | Cost of products sold     | $    |   66 |     | $    |  73 |     | $    |  77 |
+| Designated as net investment hedges                 |     |                               |     | Interest expense, net     |      |  145 |     |      | 123 |     |      | 112 |
+| Not designated as hedges                            |     |                               |     | Net foreign exchange loss |      |  -31 |     |      |   6 |     |      |  33 |
+| Interest rate swap contracts                        |     |                               |     |                           |      |      |     |      |     |     |      |     |
+| Designated as fair value hedges                     |     |                               |     | Interest expense, net     |      |  134 |     |      |  62 |     |      |  98 |
+| Debt designated as hedged item in fair value hedges |     |                               |     | Interest expense, net     |      | -134 |     |      | -62 |     |      | -98 |
+| Other                                               |     |                               |     | Interest expense, net     |      |   21 |     |      |  23 |     |      |  18 |
+
+Fair Value Measures
+
+The fair value hierarchy consists of the following three levels:
+
+• Level 1—Valuations based on unadjusted quoted prices in active markets for identical assets that the company has the ability to access;
+
+• Level 2—Valuations based on quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active and model-based valuations in which all significant inputs are observable in the market; and

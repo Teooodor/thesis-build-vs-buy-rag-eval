@@ -1,0 +1,20 @@
+[Company: TYLER TECHNOLOGIES INC | Ticker: TYL | Filing: 10-K]
+
+<div align='center'>F-30</div>
+
+{78}------------------------------------------------
+
+A reconciliation of the provision for income taxes to the amount computed by applying the 21% U.S. statutory income tax rate to our effective income tax expense rate for operations before the adoption of ASU 2023-09 is as follows:
+
+|                                                     |     | Years Ended December 31, |    2024 |     |   |    2023 |
+|:----------------------------------------------------|:----|:-------------------------|--------:|:----|:--|--------:|
+| Federal income tax expense at statutory rate        |     | $                        |  64,715 |     | $ |  41,630 |
+| State income tax, net of federal income tax benefit |     |                          |   8,917 |     |   |   6,881 |
+| Excess tax benefits of share-based compensation     |     |                          | -21,143 |     |   |  -9,325 |
+| Tax credits                                         |     |                          | -22,095 |     |   | -20,494 |
+| Non-deductible business expenses                    |     |                          |   4,786 |     |   |   5,191 |
+| Uncertain tax positions                             |     |                          |  10,109 |     |   |   7,647 |
+| Other, net                                          |     |                          |    -148 |     |   |     787 |
+|                                                     |     | $                        |  45,141 |     | $ |  32,317 |
+
+The tax effects of the major items recorded as deferred tax assets and liabilities as of December 31 are:

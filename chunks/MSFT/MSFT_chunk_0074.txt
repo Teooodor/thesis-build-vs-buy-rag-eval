@@ -1,0 +1,19 @@
+[Company: MICROSOFT CORP | Ticker: MSFT | Filing: 10-K]
+
+| (In millions, except percentages)   
+ Productivity and Business Processes |     | 2025 |         |     | 2024 |         |     | Percentage 
+ Change     |     |
+|:------------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----------|:----|
+| Revenue                             |     | $    | 120,810 |     | $    | 106,820 |     |            | 13% |
+| Cost of revenue                     |     |      |  22,422 |     |      |  19,611 |     |            | 14% |
+| Operating expenses                  |     |      |  28,615 |     |      |  27,548 |     |            | 4%  |
+| Operating Income                    |     | $    |  69,773 |     | $    |  59,661 |     |            | 17% |
+| Intelligent Cloud                   |     |      |         |     |      |         |     |            |     |
+| Revenue                             |     | $    | 106,265 |     | $    |  87,464 |     |            | 21% |
+| Cost of revenue                     |     |      |  40,171 |     |      |  29,611 |     |            | 36% |
+| Operating expenses                  |     |      |  21,505 |     |      |  20,040 |     |            | 7%  |
+| Operating Income                    |     | $    |  44,589 |     | $    |  37,813 |     |            | 18% |
+| More Personal Computing             |     |      |         |     |      |         |     |            |     |
+| Revenue                             |     | $    |  54,649 |     | $    |  50,838 |     |            | 7%  |
+| Cost of revenue                     |     |      |  25,238 |     |      |  24,892 |     |            | 1%  |
+| Operating expenses                  |     |      |  15,245 |     |      |  13,987 |     |            | 9%  |

@@ -1,0 +1,22 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+Scenario analysis is used to quantify the impact of a specified event, including how the event impacts multiple risk factors simultaneously. For example, for sovereign stress testing we calculate potential direct exposure associated with our sovereign positions, as well as the corresponding debt, equity and currency exposures associated with our non-sovereign positions that may be impacted by the sovereign distress. When conducting scenario analysis, we often consider a number of possible outcomes for each scenario, ranging from moderate to severely adverse market impacts. In addition, these stress tests are constructed using both historical events and forward-looking hypothetical scenarios.
+
+Unlike VaR measures, which have an implied probability because they are calculated at a specified confidence level, there may not be an implied probability that our stress testing scenarios will occur. Instead, stress testing is used to model both moderate and more extreme moves in underlying market factors. When estimating potential loss, we generally assume that our positions cannot be reduced or hedged (although experience demonstrates that we are generally able to do so).
+
+#### Limits
+We use market risk limits at various levels to manage the size of our market exposures. These limits are set based on VaR, EaR and on a range of stress tests relevant to our exposures. See “Overview and Structure of Risk Management” for information about the limit approval process.
+
+Limits are monitored by Corporate Treasury and Risk. Risk is responsible for identifying and escalating to senior management and/or the appropriate risk committee, on a timely basis, instances where limits have been exceeded (e.g., due to positional changes or changes in market conditions, such as increased volatilities or changes in correlations). Such instances are remediated by a reduction in the positions we hold and/or a temporary or permanent increase to the limit, if warranted.
+
+#### Metrics
+We analyze VaR at the firmwide level and a variety of more detailed levels, including by risk category, business and region. Diversification effect in the tables below represents the difference between total VaR and the sum of the VaR for the four risk categories. This effect arises because the four market risk categories are not perfectly correlated. Substantially all positions in VaR are included within Global Banking & Markets.
+
+| 116 |     | Goldman Sachs 2025 Form 10-K |
+
+{119}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+The table below presents our average daily VaR.

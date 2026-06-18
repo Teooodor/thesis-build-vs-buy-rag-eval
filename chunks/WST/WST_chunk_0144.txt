@@ -1,0 +1,17 @@
+[Company: WEST PHARMACEUTICAL SERVICES INC | Ticker: WST | Filing: 10-K]
+
+| ($ in millions)                   |     | Balance at   
+ December 31, 
+ 2025         |       |     | Basis of Fair Value Measurements 
+ Level 1                          |       |     | Level 2 |      |     | Level 3 |     |
+|:----------------------------------|:----|:-------------|------:|:----|:---------------------------------|------:|:----|:--------|-----:|:----|:--------|----:|
+| Assets:                           |     |              |       |     |                                  |       |     |         |      |     |         |     |
+| Deferred compensation assets      |     | $            |  10.0 |     | $                                |  10.0 |     | $       |    — |     | $       |   — |
+| Money market funds                |     |              | 443.9 |     |                                  | 443.9 |     |         |    — |     |         |   — |
+| Time deposits                     |     |              |  41.6 |     |                                  |     — |     |         | 41.6 |     |         |   — |
+| Foreign currency contracts        |     |              |   0.2 |     |                                  |     — |     |         |  0.2 |     |         |   — |
+| Cross-currency swap               |     |              |  24.7 |     |                                  |     — |     |         | 24.7 |     |         |   — |
+| Commodity call options            |     |              |   0.3 |     |                                  |     — |     |         |  0.3 |     |         |   — |
+|                                   |     | $            | 520.7 |     | $                                | 453.9 |     | $       | 66.8 |     | $       |   — |
+| Liabilities:                      |     |              |       |     |                                  |       |     |         |      |     |         |     |
+| Contingent consideration          |     | $            |   2.2 |     | $                                |     — |     | $       |    — |     | $       | 2.2 |

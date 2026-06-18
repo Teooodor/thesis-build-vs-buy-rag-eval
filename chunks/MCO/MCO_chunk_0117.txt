@@ -1,0 +1,22 @@
+[Company: MOODYS CORP /DE/ | Ticker: MCO | Filing: 10-K]
+
+The effects of revaluing assets and liabilities that are denominated in currencies other than a subsidiary’s functional currency are charged to other non-operating income, net in the Company’s consolidated statements of operations. Accordingly, the Company enters into foreign exchange forward contracts to partially mitigate the change in fair value on certain assets and liabilities denominated in currencies other than a subsidiary’s functional currency. The following table shows the impact to the fair value of the forward contracts if currencies being purchased were to weaken by 10%:
+
+| Foreign Currency Forwards(1) |     |                  |     | Impact on fair value of contract |
+| Sell                         |     | Buy              |     |                                  |
+| U.S. dollar                  |     | British pound    |     | $64 million unfavorable impact   |
+| U.S. dollar                  |     | Euro             |     | $10 million unfavorable impact   |
+| U.S. dollar                  |     | Singapore dollar |     | $4 million unfavorable impact    |
+| U.S. dollar                  |     | Canadian dollar  |     | $4 million unfavorable impact    |
+| U.S. dollar                  |     | Japanese yen     |     | $2 million unfavorable impact    |
+| U.S. dollar                  |     | Indian rupee     |     | $2 million unfavorable impact    |
+| Euro                         |     | U.S. dollar      |     | $2 million unfavorable impact    |
+|                              |     |                  |     | $88 million unfavorable impact   |
+
+(1) Refer to Note 6 to the consolidated financial statements in Item 8 of this Form 10-K for further detail on the forward contracts.
+
+The change in fair value of the foreign exchange forward contracts would be offset by FX revaluation gains or losses on underlying assets and liabilities denominated in currencies other than a subsidiary’s functional currency.
+
+Derivatives and non-derivatives designated as net investment hedges:
+
+The Company designates derivative instruments and foreign currency-denominated debt as hedges of foreign currency risk of net investments in certain foreign subsidiaries (net investment hedges) under ASC Topic 815, Derivatives and Hedging .

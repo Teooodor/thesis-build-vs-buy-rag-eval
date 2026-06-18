@@ -1,0 +1,13 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+#### MATURITY DISTRIBUTION OF LOANS (a)
+| December 31, 2025                      
+ (Dollars in millions)                  |     | Demand |       |     | 2026 |        |     | 2027 - 2030 |        |     | 2031 - 2040 |        |     | After 2040 |        |
+|:---------------------------------------|:----|:-------|------:|:----|:-----|-------:|:----|:------------|-------:|:----|:------------|-------:|:----|:-----------|-------:|
+| Commercial and industrial              |     | $      | 8,866 |     | $    | 16,348 |     | $           | 33,414 |     | $           |  4,297 |     | $          |     96 |
+| Real estate - commercial               |     |        |    62 |     |      |  7,859 |     |             | 12,329 |     |             |  3,218 |     |            |     18 |
+| Real estate - residential              |     |        |     8 |     |      |  1,280 |     |             |  3,475 |     |             |  8,738 |     |            | 11,109 |
+| Consumer                               |     |        |   651 |     |      |  2,128 |     |             |  8,289 |     |             |  9,783 |     |            |  5,482 |
+| Total                                  |     | $      | 9,587 |     | $    | 27,615 |     | $           | 57,507 |     | $           | 26,036 |     | $          | 16,705 |
+| Floating or adjustable interest rates: |     |        |       |     |      |        |     |             |        |     |             |        |     |            |        |
+| Commercial and industrial              |     |        |       |     |      |        |     | $           | 23,425 |     | $           |  1,937 |     | $          |     38 |

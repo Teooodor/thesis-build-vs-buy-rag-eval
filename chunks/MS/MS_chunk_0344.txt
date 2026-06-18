@@ -1,0 +1,12 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| Derivative and other contracts:                |     |                      |         |     |         |          |     |         |       |     |          |         |     |       |          |
+| Interest rate                                  |     |                      |   3,615 |     |         |  114,179 |     |         |   396 |     |          |       — |     |       |  118,190 |
+| Credit                                         |     |                      |       — |     |         |    9,302 |     |         |   270 |     |          |       — |     |       |    9,572 |
+| Foreign exchange                               |     |                      |     147 |     |         |  104,793 |     |         |    31 |     |          |       — |     |       |  104,971 |
+| Equity                                         |     |                      |   3,241 |     |         |   90,639 |     |         | 1,594 |     |          |       — |     |       |   95,474 |
+| Commodity and other                            |     |                      |   1,461 |     |         |   11,215 |     |         |   887 |     |          |       — |     |       |   13,563 |
+| Netting1                                       |     |                      |  -6,471 |     |         | -251,771 |     |         |  -645 |     |          | -44,953 |     |       | -303,840 |
+| Total derivative and other contracts           |     |                      |   1,993 |     |         |   78,357 |     |         | 2,533 |     |          | -44,953 |     |       |   37,930 |
+| Total trading liabilities                      |     |                      | 104,875 |     |         |   91,199 |     |         | 2,643 |     |          | -44,953 |     |       |  153,764 |
+| Securities sold under agreements to repurchase |     |                      |       — |     |         |      512 |     |         |   444 |     |          |       — |     |       |      956 |

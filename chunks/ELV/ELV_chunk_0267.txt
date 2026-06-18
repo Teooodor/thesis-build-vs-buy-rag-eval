@@ -1,0 +1,23 @@
+[Company: Elevance Health, Inc. | Ticker: ELV | Filing: 10-K]
+
+| Deferred income tax assets:                       |     | 2025 |       |     | 2024 |       |
+|:--------------------------------------------------|:----|:-----|------:|:----|:-----|------:|
+| Accrued expenses                                  |     | $    |   652 |     | $    |   826 |
+| Bad debt reserves                                 |     |      |   465 |     |      |   434 |
+| Insurance reserves                                |     |      |   122 |     |      |   192 |
+| Lease liabilities                                 |     |      |   137 |     |      |   170 |
+| Retirement liabilities                            |     |      |   107 |     |      |   126 |
+| Deferred compensation                             |     |      |    42 |     |      |    45 |
+| Federal and state carryforwards                   |     |      |   617 |     |      |   428 |
+| Foreign (including Puerto Rico) carryforwards     |     |      |   236 |     |      |   139 |
+| Other                                             |     |      |    53 |     |      |    51 |
+| Subtotal                                          |     |      | 2,431 |     |      | 2,411 |
+| Less: valuation allowance                         |     |      |  -311 |     |      |  -294 |
+| Total deferred income tax assets                  |     |      | 2,120 |     |      | 2,117 |
+| Deferred income tax liabilities:                  |     |      |       |     |      |       |
+| U.S. federal and state intangible assets          |     |      | 2,447 |     |      | 2,584 |
+| Foreign (including Puerto Rico) intangible assets |     |      |   125 |     |      |   194 |
+| Capitalized software                              |     |      |   439 |     |      |   513 |
+| Depreciation and amortization                     |     |      |    20 |     |      |    38 |
+| Investment basis                                  |     |      |   276 |     |      |    11 |
+| Retirement assets                                 |     |      |   295 |     |      |   330 |

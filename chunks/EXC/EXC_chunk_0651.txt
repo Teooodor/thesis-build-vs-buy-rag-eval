@@ -1,0 +1,36 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+_________
+
+(a) See Note 2—Regulatory Matters for additional information.
+
+(b) The fair value of the DPL economic hedge is not material as of December 31, 2025 and 2024.
+
+The fair value of derivative economic hedges is presented in Other current assets and current and noncurrent Mark-to-market derivative liabilities in Exelon's and ComEd's Consolidated Balance Sheets.
+
+Interest Rate Risk (Exelon)
+
+Exelon Corporate uses a combination of fixed-rate and variable-rate debt to manage interest rate exposure. Exelon Corporate may utilize interest rate derivatives to lock in rate levels in anticipation of future financings, which are typically designated as cash flow hedges. A hypothetical 50 basis point change in the interest rates associated with Exelon's interest rate swaps as of December 31, 2025 would result in an immaterial impact to Exelon's Consolidated Net Income.
+
+Below is a summary of the interest rate hedge balances at December 31, 2025 and 2024.
+
+|                                                             |     | Derivatives Designated 
+ as Hedging Instruments | December 31, 2025 |     |   | December 31, 2024 |
+|:------------------------------------------------------------|:----|:-----------------------|------------------:|:----|:--|------------------:|
+| Other current assets                                        |     | $                      |                 3 |     | $ |                14 |
+| Other deferred debits (noncurrent assets)                   |     |                        |                 — |     |   |                12 |
+| Total derivative assets                                     |     |                        |                 3 |     |   |                26 |
+| Mark-to-market derivative liabilities (current liabilities) |     |                        |                -4 |     |   |                -1 |
+| Total mark-to-market derivative liabilities                 |     |                        |                -4 |     |   |                -1 |
+| Total mark-to-market derivative net (liabilities) assets    |     | $                      |                -1 |     | $ |                25 |
+
+<div align='center'>228</div>
+
+{234}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, except per share data unless otherwise noted)</div>
+
+Note 13 — Derivative Financial Instruments
+
+Cash Flow Hedges (Interest Rate Risk)

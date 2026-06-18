@@ -1,0 +1,20 @@
+[Company: COMCAST CORP | Ticker: CMCSA | Filing: 10-K]
+
+| Components of Net Deferred Tax Liability           
+ December 31 (in millions)                          
+ Deferred Tax Assets:                               |     |   |        | 2025 |     |   |        | 2024 |
+|:---------------------------------------------------|:----|:--|-------:|:-----|:----|:--|-------:|:-----|
+| Net operating loss and other loss carryforwards(a) |     | $ |  5,278 |      |     | $ |  4,415 |      |
+| Advance on sale of investment (see Note 8)         |     |   |      — |      |     |   |  2,437 |      |
+| Nondeductible accruals and other                   |     |   |  4,493 |      |     |   |  4,232 |      |
+| Less: Valuation allowance(a)                       |     |   |  5,271 |      |     |   |  4,498 |      |
+|                                                    |     |   |  4,500 |      |     |   |  6,586 |      |
+| Deferred Tax Liabilities:                          |     |   |        |      |     |   |        |      |
+| Property and equipment and intangible assets       |     |   | 29,561 |      |     |   | 28,590 |      |
+| Investments                                        |     |   |    563 |      |     |   |    934 |      |
+| Debt                                               |     |   |  1,880 |      |     |   |  2,055 |      |
+| Other                                              |     |   |    147 |      |     |   |    125 |      |
+|                                                    |     |   | 32,152 |      |     |   | 31,704 |      |
+| Net deferred tax liability                         |     | $ | 27,652 |      |     | $ | 25,118 |      |
+
+(a) Includes net operating loss and other loss carryforwards of $ 2.1billion related to assets classified as held for sale as of December 31, 2025, for which a full valuation allowance is recognized.

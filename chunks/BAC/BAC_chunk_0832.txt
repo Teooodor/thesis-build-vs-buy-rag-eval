@@ -1,0 +1,17 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| RMBS   |     | Residential mortgage-backed securities                                                |
+| RSU    |     | Restricted stock unit                                                                 |
+| RWA    |     | Risk-weighted assets                                                                  |
+| SBLC   |     | Standby letter of credit                                                              |
+| SCB    |     | Stress capital buffer                                                                 |
+| SEC    |     | Securities and Exchange Commission                                                    |
+| SIFI   |     | Systemically important financial institution                                          |
+| SLR    |     | Supplementary leverage ratio                                                          |
+| SOFR   |     | Secured Overnight Financing Rate                                                      |
+| TLAC   |     | Total loss-absorbing capacity                                                         |
+| UDAAP  |     | Unfair, deceptive, or abusive acts or practices                                       |
+| UTB    |     | Unrecognized tax benefits                                                             |
+| VA     |     | U.S. Department of Veterans Affairs                                                   |
+| VaR    |     | Value-at-Risk                                                                         |
+| VIE    |     | Variable interest entity                                                              |

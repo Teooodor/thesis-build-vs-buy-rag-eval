@@ -1,0 +1,15 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+Cboe Clear Europe generally requires all clearing members to deposit collateral to help mitigate Cboe Clear Europe’s exposure to credit risk in the event that a clearing member fails to meet a financial or contractual obligation.
+
+Margin Deposits
+
+Margin deposits, which are predominantly in the form of cash and cash equivalents, are deposits made by each clearing member to Cboe Clear Europe to cover the credit risk of its failure to fulfill its obligations in the trade. Cboe Clear Europe maintains and manages all cash deposits related to margin deposits. Substantially all risks and rewards of cash and cash equivalents margin deposit ownership, including net interest income, belong to Cboe Clear Europe and are recorded in cash and spot markets on the consolidated statements of income. In the event of a default, Cboe Clear Europe can access the defaulting participant’s margin deposits to cover the defaulting participant’s losses. For more information, see “Default and Liquidity Waterfalls” below.
+
+Clearing Funds
+
+The clearing fund mutualizes the risk of default among all clearing members. Depending on their membership, clearing members contribute to the cash-equity and/or derivatives segment of the clearing fund. Although the entire clearing fund is available to cover potential losses in the event that the margin deposits and the clearing fund deposits of a defaulting clearing member are inadequate to fulfill that clearing member’s outstanding financial obligations, the clearing fund first uses the product class segment of the Clearing Fund in which the defaulting participants were active (see “Default and Liquidity Waterfalls” below). In the event of a default, Cboe Clear Europe is generally required to liquidate the defaulting clearing member’s open positions. To the extent that the positions remain open, Cboe Clear Europe is required to assume the defaulting clearing member’s obligations related to the open positions. Clearing members are required to make contributions to the clearing fund that are proportional to their risk exposure in the form of cash or non-cash contributions, which generally consist of highly liquid securities.
+
+Interoperability Fund
+
+For the cash equity business line, Cboe Clear Europe has entered interoperable arrangements with twoother central counterparties (“CCPs”). Under these arrangements, margin is pledged to and from interoperable CCPs. The interoperability fund consists of collateral provided by clearing members that is pledged by Cboe Clear Europe to the other interoperable CCPs, to cover margin calls Cboe Clear Europe receives from such interoperable CCPs.

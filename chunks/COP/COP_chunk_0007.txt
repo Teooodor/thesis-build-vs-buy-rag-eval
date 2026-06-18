@@ -1,0 +1,22 @@
+[Company: CONOCOPHILLIPS | Ticker: COP | Filing: 10-K]
+
+| Currencies           |     |                                    |     | Accounting    |     |                                      |
+| $ or USD             |     | U.S. dollar                        |     | ARO           |     | asset retirement obligation          |
+| CAD                  |     | Canadian dollar                    |     | ASC           |     | accounting standards codification    |
+| EUR                  |     | Euro                               |     | ASU           |     | accounting standards update          |
+| GBP                  |     | British pound                      |     | DD&A          |     | depreciation, depletion and          |
+| NOK                  |     | Norwegian kroner                   |     |               |     | amortization                         |
+|                      |     |                                    |     | EPS           |     | earnings per share                   |
+| Units of Measurement |     |                                    |     | FASB          |     | Financial Accounting Standards       |
+| BBL                  |     | barrel                             |     |               |     | Board                                |
+| BCF                  |     | billion cubic feet                 |     | FIFO          |     | first-in, first-out                  |
+| BOE                  |     | barrels of oil equivalent          |     | G&A           |     | general and administrative           |
+| MBD                  |     | thousands of barrels per day       |     | GAAP          |     | generally accepted accounting        |
+| MCF                  |     | thousand cubic feet                |     |               |     | principles                           |
+| MM                   |     | million                            |     | LIFO          |     | last-in, first-out                   |
+| MMBOE                |     | million barrels of oil equivalent  |     | NPNS          |     | normal purchase normal sale          |
+| MBOED                |     | thousand barrels of oil equivalent |     | PP&E          |     | properties, plants and equipment     |
+|                      |     | per day                            |     | VIE           |     | variable interest entity             |
+| MMBOED               |     | million barrels of oil equivalent  |     |               |     |                                      |
+|                      |     | per day                            |     | Miscellaneous |     |                                      |
+| MMBTU                |     | million British thermal units      |     | CERCLA        |     | Federal Comprehensive                |

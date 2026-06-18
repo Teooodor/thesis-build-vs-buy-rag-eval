@@ -1,0 +1,31 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+<div align='center'>46</div>
+
+{50}------------------------------------------------
+
+## Item 1B. Unresolved Staff Comments
+Not applicable.
+
+## Item 1C. Cybersecurity
+
+#### Cybersecurity Risk Management and Strategy
+We have developed and implemented a cybersecurity risk management program intended to protect the confidentiality, integrity, and availability of our critical systems and information. In addition, our Legal and Information Technology ("IT")/Information Security ("IS") teams work together to oversee our compliance with applicable laws and regulations and coordinate with subject matter experts throughout our business to identify, monitor and mitigate risk including information security risk management and cyber defense programs.
+
+Our cybersecurity risk management program is aligned with our overall enterprise risk management programs and shares common methodologies, reporting channels and governance processes that apply across the enterprise risk management programs to other legal, compliance, strategic, operational, and financial risk areas.
+
+Our cybersecurity risk management program includes:
+
+• an information security management systems policy, including a business continuity policy, acceptable use and physical security policies, and an incident response policy and plan for responding to cybersecurity incidents, among others;
+
+• risk assessments designed to help identify material cybersecurity risks to our critical systems, information, products, services, and our broader enterprise IT environment;
+
+• a security team principally responsible for managing (1) our cybersecurity risk assessment processes, (2) our security controls, and (3) our response to cybersecurity incidents;
+
+• the use of internal audit teams and external service providers, where appropriate, to assess, test or otherwise assist with aspects of our security controls;
+
+• cybersecurity awareness, data protection, and privacy training of our employees, incident response personnel, and senior management; and
+
+• a vetting and management process for third party service providers, suppliers, and vendors
+
+Through this program, our IT/Cybersecurity team identifies and executes improvements based upon its own assessments, public cybersecurity events and the identification of new risks by third parties, including our external cybersecurity consultants. As part of these continuous improvement efforts, there may be times when the IT/Cybersecurity team prioritizes certain cybersecurity fixes or program improvements over other measures, which could lead to new known or unknown risks being identified on an ongoing basis. Cybersecurity threat actors are often highly sophisticated and nimble in their attacks. Despite these efforts, we cannot guarantee that our priorities and efforts will prevent any cybersecurity incident from happening.

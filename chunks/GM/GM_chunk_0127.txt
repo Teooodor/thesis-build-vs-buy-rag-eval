@@ -1,0 +1,21 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+{44}------------------------------------------------
+
+#### GENERAL MOTORS COMPANY AND SUBSIDIARIES
+The following table illustrates the sensitivity to a change in certain assumptions for the pension plans, holding all other assumptions constant:
+
+|                                                 |     | U.S. Plans(a)                   
+ Effect on 2026 Pension  Expense |     |      |     | Effect on December 31, 2025 PBO |     |       |     | Non-U.S. Plans(a)               
+ Effect on 2026 Pension  Expense |     |      |     | Effect on December 31, 2025 PBO |     |       |
+|:------------------------------------------------|:----|:--------------------------------|:----|-----:|:----|:--------------------------------|:----|------:|:----|:--------------------------------|:----|-----:|:----|:--------------------------------|:----|------:|
+| 25 basis point decrease in discount rate        |     |                                 |     | -$53 |     |                                 |     | +$737 |     |                                 |     |  +$2 |     |                                 |     | +$251 |
+| 25 basis point increase in discount rate        |     |                                 |     | +$51 |     |                                 |     | -$712 |     |                                 |     |  -$2 |     |                                 |     | -$241 |
+| 25 basis point decrease in expected rate of ROA |     |                                 |     | +$94 |     |                                 |     |   N/A |     |                                 |     | +$23 |     |                                 |     |   N/A |
+| 25 basis point increase in expected rate of ROA |     |                                 |     | -$94 |     |                                 |     |   N/A |     |                                 |     | -$23 |     |                                 |     |   N/A |
+
+__________
+
+(a) The sensitivity does not include the effects of the individual annual yield curve rates applied for the calculation of the service and interest cost.
+
+Refer to Note 15 to our consolidated financial statements for additional information on pension contributions, investment strategies, assumptions, the change in benefit obligations and related plan assets, pension funding requirements, and future net benefit payments. Refer to Note 2 to our consolidated financial statements for a discussion of the inputs used to determine fair value for each significant asset class or category.

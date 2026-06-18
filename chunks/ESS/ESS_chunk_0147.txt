@@ -1,0 +1,15 @@
+[Company: ESSEX PROPERTY TRUST, INC. | Ticker: ESS | Filing: 10-K]
+
+| Cash flow hedges:                   |     | Notional 
+ Amount   |         |     |  Maturity 
+      Date |     | +50          
+ Basis Points |     | Carrying and 
+ Estimated    
+ Fair Value   |       |     | -50          
+ Basis Points |     | Estimated Carrying Value |       |     |   |        |
+|:------------------------------------|:----|:---------|--------:|:----|----------:|:----|:-------------|:----|:-------------|------:|:----|:-------------|:----|:-------------------------|------:|:----|:--|-------:|
+| Interest rate swaps                 |     | $        | 497,500 |     | 2026-2030 |     |              |     | $            | 1,270 |     |              |     | $                        | 5,293 |     | $ | -2,820 |
+| Forward starting interest rate swap |     |          | 150,000 |     |      2030 |     |              |     |              |   703 |     |              |     |                          | 3,521 |     |   | -2,169 |
+| Total cash flow hedges              |     | $        | 647,500 |     | 2026-2030 |     |              |     | $            | 1,973 |     |              |     | $                        | 8,814 |     | $ | -4,989 |
+
+Additionally, the Company has entered into total return swap contracts, with an aggregate notional amount of $258.8 million that effectively convert $258.8 million of fixed mortgage notes payable to a floating interest rate based on the SIFMA plus a spread and had a carrying value of zero as of December 31, 2025. The Company is exposed to insignificant interest rate risk on these total return swaps as the related mortgages are callable, at par, by the Company, co-terminus with the termination of any related swap. These derivatives do not qualify for hedge accounting.

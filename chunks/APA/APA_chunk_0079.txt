@@ -1,0 +1,21 @@
+[Company: APA Corp | Ticker: APA | Filing: 10-K]
+
+### GENERAL RISK FACTORS
+Certain anti-takeover provisions in the Company’s charter and Delaware law could delay or prevent a hostile takeover.
+
+The Company’s charter authorizes the Board of Directors to issue preferred stock in one or more series and to determine the voting rights and dividend rights, dividend rates, liquidation preferences, conversion rights, redemption rights, including sinking fund provisions and redemption prices, and other terms and rights of each series of preferred stock. In addition, Delaware law imposes restrictions on mergers and other business combinations between the Company and any holder of 15 percent or more of APA’s outstanding common stock. These provisions may deter hostile takeover attempts that could result in an acquisition of the Company that would have been financially beneficial to APA’s shareholders.
+
+| ITEM 1B. |     | UNRESOLVED STAFF COMMENTS |
+
+None.
+
+| ITEM 1C. |     | CYBERSECURITY |
+
+<div align='center'>29</div>
+
+{34}------------------------------------------------
+
+### Risk Management and Strategy
+The Company maintains a cybersecurity program that establishes safeguards for protecting the confidentiality, integrity, and availability of the Company’s data, technology, and information systems, and the material risks associated with the threats identified from time to time under the cybersecurity program are incorporated into the Company’s corporate risk register. The program includes general controls for managing changes in and access to the Company’s information technology environment, cybersecurity awareness and training programs to help employees identify and mitigate against cybersecurity threats, cybersecurity incident response plans and third-party incident response retainers to help expedite the Company’s response in the event of a cybersecurity incident, and guidelines regarding system vulnerability management, third-party threat intelligence, endpoint detection and response solutions, and network security measures.
+
+The program also establishes protocols for identifying and managing material risks related to cybersecurity threats associated with the Company’s use of third-party service providers. The Company monitors and oversees the material risks related to vulnerabilities, threats, and incidents impacting its third-party service providers via onboarding reviews, threat intelligence reports, and annual assessments. As an example of the Company’s efforts to manage third-party cybersecurity risks, when third parties are engaged to provide software-as-a-service offerings, the Company’s standard licensing terms require such third parties to utilize safeguards to protect the Company’s data, in compliance with applicable standards from the International Organization for Standardization (ISO) regarding security techniques, and to notify the Company within 24 hours of becoming aware of a cybersecurity incident impacting the Company’s data.

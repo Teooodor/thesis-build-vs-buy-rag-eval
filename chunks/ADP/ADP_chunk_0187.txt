@@ -1,0 +1,23 @@
+[Company: AUTOMATIC DATA PROCESSING INC | Ticker: ADP | Filing: 10-K]
+
+<div align='center'>75</div>
+
+{75}------------------------------------------------
+
+The provision (benefit) for income taxes consists of the following components:
+
+| Years ended June 30,             |     | 2025 |         |     | 2024 |         |     | 2023 |         |
+|:---------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Current:                         |     |      |         |     |      |         |     |      |         |
+| Federal                          |     | $    |   880.5 |     | $    |   847.4 |     | $    |   840.0 |
+| Foreign                          |     |      |   136.0 |     |      |   132.8 |     |      |   104.6 |
+| State                            |     |      |   176.9 |     |      |   177.5 |     |      |   161.1 |
+| Total current                    |     |      | 1,193.4 |     |      | 1,157.7 |     |      | 1,105.7 |
+| Deferred:                        |     |      |         |     |      |         |     |      |         |
+| Federal                          |     |      |     0.7 |     |      |   -18.7 |     |      |   -77.4 |
+| Foreign                          |     |      |    19.4 |     |      |    -6.6 |     |      |     4.3 |
+| State                            |     |      |    16.9 |     |      |   -12.1 |     |      |    -7.0 |
+| Total deferred                   |     |      |    37.0 |     |      |   -37.4 |     |      |   -80.1 |
+| Total provision for income taxes |     | $    | 1,230.4 |     | $    | 1,120.3 |     | $    | 1,025.6 |
+
+A reconciliation between the Company's effective tax rate and the U.S. federal statutory rate is as follows:

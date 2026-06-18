@@ -1,0 +1,14 @@
+[Company: RESMED INC | Ticker: RMD | Filing: 10-K]
+
+#### Governance
+Role of the Board of Directors and the Audit Committee
+
+As part of the board of directors’ role in overseeing our enterprise risk management program, which includes our cybersecurity risk management framework, the board of directors is responsible for exercising oversight of management’s identification and management of, and planning for, material cybersecurity risks that may reasonably be expected to impact us. The audit committee is responsible for reviewing proposed disclosures in connection with any material cybersecurity incident consistent with our disclosure obligations under Item 1.05 of Form 8-K. The board of directors is informedof our cybersecurity risk management and receives an overview of our cybersecurity program from the Chief Information Security Officer, or CISO, at least annually. That overview covers, among other topics, the cybersecurity risk landscape and trends, data security posture, results from third-party assessments, training and vulnerability testing, our incident response plan, material cybersecurity risks, whether developing or actual, as well as the steps management has taken to respond to such risks, emerging cybersecurity regulations, technologies and best practices.
+
+Role of Management
+
+Our CISO, Chief Financial Officer, Global General Counsel, internal audit, and privacy teamsare responsible for management’s oversight of cybersecurity governance, awareness, and security compliance.Our CISO meets regularly with this group to review the cybersecurity program designed to protect our information systems from cybersecurity threats and to respond to incidents in accordance with our incident response plan.
+
+The CISO manages a team that is responsible for day-to-day tracking, assessing and management of threats. Through ongoing communications, the CISO and key stakeholders are informed about and monitor the prevention, detection, mitigation and remediation of cybersecurity incidents and progress on cybersecurity infrastructure initiatives. In the event of a material cybersecurity incident or investigation, management will, in compliance with escalation protocols in place, promptly report to the board of directors, as appropriate, in accordance with our incident response plan and other policies, and determine the timing of action, and necessary response.
+
+Our CISO has over 20 years of experience in various roles in information technology and information security, including serving as CISO at Mattel and Universal Music Group. He holds an MBA degree and several relevant certifications, including Certified Information Security Manager, Certified Information Systems Security Professional, Certified in Risk and Information System Control, and Certified Information Privacy Professional.

@@ -1,0 +1,22 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                     
+ Year Ended December 2025          |     |   |         | Standardized |   |         | Advanced |
+|:----------------------------------|:----|:--|--------:|:-------------|:--|--------:|:---------|
+| RWAs                              |     |   |         |              |   |         |          |
+| Beginning balance                 |     | $ | 688,541 |              | $ | 674,812 |          |
+| Credit RWAs                       |     |   |         |              |   |         |          |
+| Change in:                        |     |   |         |              |   |         |          |
+| Derivatives                       |     |   |   7,459 |              |   |  12,097 |          |
+| Commitments, guarantees and loans |     |   |  31,575 |              |   |  21,509 |          |
+| Securities financing transactions |     |   |  10,098 |              |   |   6,625 |          |
+| Equity investments                |     |   |  -1,906 |              |   |    -469 |          |
+| Other                             |     |   |   3,880 |              |   |   3,355 |          |
+| Change in Credit RWAs             |     |   |  51,106 |              |   |  43,117 |          |
+| Market RWAs                       |     |   |         |              |   |         |          |
+| Change in:                        |     |   |         |              |   |         |          |
+| Regulatory VaR                    |     |   |  -5,279 |              |   |  -5,279 |          |
+| Stressed VaR                      |     |   |  -5,060 |              |   |  -5,060 |          |
+| Incremental risk                  |     |   |  -1,937 |              |   |  -1,937 |          |
+| Comprehensive risk                |     |   |     139 |              |   |     139 |          |
+| Specific risk                     |     |   |    -172 |              |   |    -172 |          |

@@ -1,0 +1,15 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+• Traded credit default swap index: Represents a position on a basket or portfolio of reference entities.
+
+• Risk participation agreement: A transaction in which the lead participant has a swap agreement with a customer. The lead participant (purchaser of protection) then enters into a risk participation agreement with a counterparty (seller of protection), under which the counterparty receives a fee to accept a portion of the lead participant’s
+
+<div align='center'>143</div>
+
+{143}------------------------------------------------
+
+Table of contents
+
+credit risk. If the customer defaults on the swap contract, the counterparty to the risk participation agreement must reimburse the lead participant for the counterparty’s percentage of the positive fair value of the customer swap as of the default date. If the customer swap has a negative fair value, the counterparty has no reimbursement requirements. If the customer defaults on the swap contract and the seller fulfills its payment obligations under the risk participation agreement, the seller is entitled to a pro rata share of the lead participant’s claims against the customer under the terms of the swap agreement.
+
+The following table provides information on the types of credit derivatives sold by us and held on the balance sheet at December 31, 2025, and December 31, 2024. The notional amount represents the amount that the seller could be required to pay. The payment/performance risk shown in the table represents a weighted average of the default probabilities for all reference entities in the respective portfolios. These default probabilities are implied from observed credit indices in the credit default swap market, which are mapped to reference entities based on Key’s internal risk rating.

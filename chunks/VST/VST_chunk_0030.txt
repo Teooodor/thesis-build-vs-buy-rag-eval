@@ -1,0 +1,12 @@
+[Company: Vistra Corp. | Ticker: VST | Filing: 10-K]
+
+Because ERCOT has one of the highest concentrations of wind and solar capacity generation and battery energy storage among U.S. markets, the ERCOT market is more susceptible to fluctuations in wholesale electricity supply due to intermittent wind and solar production and state of charge limitation from battery energy storage. Periods of extreme weather, including prolonged high temperatures during summer months or severe cold during winter months, can materially increase electricity demand and reduce available generation, particularly when combined with variability in renewable output, making ERCOT more vulnerable to periods of generation scarcity. Large load flexibility during high demand periods could be an important mechanism to maintain reliability. In 2025, the Texas legislature passed Senate Bill 6 (SB 6) that requires certain co-located large loads and some front-of-the-meter large loads to provide load flexibility during emergencies. SB 6 requires these load curtailments to not interfere with energy price formation.
+
+<div align='center'>3</div>
+
+{11}------------------------------------------------
+
+#### VISTRA CORP.
+ERCOT uses ancillary services to maintain system reliability, including regulation service, responsive reserve service, ERCOT contingency reserve service, and non-spinning reserve service. These ancillary services are provided by generators, energy storage, and qualified loads to help maintain the stable voltage and frequency requirements of the transmission system and to create operating reserves to manage load and intermittent resource output uncertainty. Under real-time co-optimization, as energy prices rise ERCOT will go short on ancillary services based on the ASDCs, converting that reserve capacity to energy and reflecting that scarcity value in energy prices.
+
+ERCOT is developing a proposed ancillary service, the Dispatchable Reliability Reserve Service (DRRS), to address inter-hour operations challenges, reduce the use of reliability unit commitments, and support the reliability standard. While stakeholders have disagreed on the degree to which DRRS should support the reliability standard, in December 2024, the PUCT expressed a preference to have ERCOT develop DRRS so it can both address operational issues and be flexible to help address resource adequacy issues without significant additional effort. ERCOT is continuing work on DRRS, and it has not been implemented and remains subject to ongoing stakeholder review and regulatory approval.

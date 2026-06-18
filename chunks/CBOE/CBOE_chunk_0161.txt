@@ -1,0 +1,31 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+_______________________________________________________
+
+* Not meaningful
+
+Note, the percent change listed represents the change in the unrounded metrics figures.
+
+Note, in the third quarter of 2025, the Company replaced U.S. Equities - Exchange total touched shares with total matched shares for each period presented, aligning the metric with externally reported volume summaries. The impact of this change is immaterial.
+
+Note, the former Digital segment is not included as results were not material for the year ended December 31, 2024. In the second quarter of 2025, Digital futures products were transitioned to Cboe Futures Exchange. Futures metrics prior to the second quarter of 2025 exclude Digital futures products.
+
+Note, as of January 2025, European equities market share cleared excludes market volume not cleared within the Cboe Clear Europe pan-European equities market space. Prior periods have been recast in accordance with this methodology.
+
+<div align='center'>62</div>
+
+{62}------------------------------------------------
+
+(1) Touched volume represents the total number of shares of equity securities and ETFs internally matched on our exchanges or routed to and executed on an external market center.
+
+(2) Average revenue per contract, for options and futures, represents total net transaction fees recognized for the period divided by total contracts traded during the period.
+
+(3) Net capture per one hundred touched shares refers to transaction fees less liquidity payments and routing and clearing costs divided by the product of one-hundredth ADV of touched shares on BZX, BYX, EDGX, and EDGA and the number of trading days.
+
+(4) Net capture per one hundred touched shares refers to transaction fees less order and execution management system (OMS/EMS) fees and clearing costs divided by the product of one-hundredth ADV of touched shares on BIDS Trading and the number of trading days for the period.
+
+(5) Matched volume represents the total number of shares of equity securities and ETFs activity executed on our exchanges.
+
+(6) Net capture per 10,000 touched shares refers to transaction fees divided by the product of one-ten thousandth ADV of shares of Cboe Canada and the number of trading days.
+
+(7) Matched ADNV represents the average daily notional value of shares or contracts executed on our exchanges.

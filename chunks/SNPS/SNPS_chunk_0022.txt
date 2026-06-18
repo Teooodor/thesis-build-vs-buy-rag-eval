@@ -1,0 +1,25 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+<div align='center'>9</div>
+
+{12}------------------------------------------------
+
+#### Table of Contents
+
+#### Revenue Attributable to Product Groups
+Revenue from our products and services is categorized into four groups:
+
+• EDA, which includes digital and custom IC design software, verification hardware and software products, manufacturing-related design products, FPGA design software, AI driven EDA solutions and professional services;
+
+• Design IP, which includes our interface, foundation, security, and embedded processor IP, IP subsystems, and IP implementation services;
+
+• Ansys, which includes SoC and IC analysis and simulation solutions, solutions used to virtually test and optimize designs across various physics domains, such as structural analysis, thermal analysis, and CFD; and
+
+• Other, which includes university programs, mechatronic simulation and the impact of gains and losses from foreign currency hedges. Our Other product group also includes revenue from Synopsys’ Optical Solutions Group through October 17, 2025, the date it was divested to Keysight Technologies, Inc.
+
+#### Product Sales and Licensing Agreements
+We typically license our software to customers under non-exclusive license agreements that restrict use of our software to specified purposes within specified geographical areas. The majority of licenses to our EDA products and Ansys semiconductor products are network licenses that allow a number of individual users to access the software on a defined network, including, in some cases, regional or global networks. License fees depend on the type of license, product mix, and number of copies of each product licensed. Our hardware products, which principally consist of our emulation and prototyping systems, are either sold or leased to our customers.
+
+Our S&A software solutions are offered as subscription solutions and also as perpetual licenses. Software subscription arrangements include bundles of time-based software licenses with support services, which includes rights to technical support and software updates that are provided over the support term and are transferred to the customer over time. Perpetual license arrangements typically include a perpetual license sold with support services, which includes a stand-ready obligation to provide technical support and software updates over the support term.
+
+We typically license Synopsys IP products under nonexclusive license agreements that provide usage rights for a specific number of designs. Fees under these licenses are typically charged on a per design basis plus, in some cases, royalties. See Note 2. Significant Accounting Policies and Bases of Presentation of the Notes to Consolidated Financial Statements in this Annual Report for further information.

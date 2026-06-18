@@ -1,0 +1,41 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+The following is a discussion of the determination of fair value of the Company's remaining financial instruments.
+
+Derivatives
+
+The Company uses derivative instruments to manage the risk associated with certain assets. However, the derivative instrument may not be classified in the same fair value hierarchy level as the associated asset. The significant inputs to pricing derivatives are generally observable in the market or can be derived from observable market data. When these inputs are observable, the derivatives are classified as Level 2.
+
+The Company uses present value techniques to value non-option based derivatives. It also uses option pricing models to value option based derivatives. Key inputs are as follows:
+
+| Instrument Type                                                            |     | Level 2                             |
+| Interest rate derivatives                                                  |     | Swap yield curves                   
+ Basis curves                        
+ Interest rate volatility(1)         |
+| Foreign exchange rate derivatives - Non-VIEs (forwards, swaps and options) |     | Foreign currency forward rates      
+ Swap yield curves                   
+ Basis curves                        
+ Foreign currency spot rates         
+ Foreign cross-currency basis curves 
+ Foreign currency volatility(1)      |
+| Foreign exchange rate derivatives - VIEs (swaps)                           |     | Foreign currency spot rates         
+ Swap yield curves                   
+ Credit default swap curves          
+ Basis curves                        
+ Recovery rates                      
+ Foreign currency forward rates      
+ Foreign cross-currency basis curves |
+
+(1) Option-based only
+
+The fair values of the foreign currency forwards and options are based on observable market inputs, therefore they are classified as Level 2.
+
+<div align='center'>142</div>
+
+{144}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data
+
+The Parent Company had cross-currency swap agreements related to certain of its U.S. dollar-denominated senior notes to effectively convert a portion of the interest on the notes from U.S. dollar to Japanese yen. These swaps matured in March 2025. Their fair values were based on observable market inputs; therefore, they were classified as Level 2.
+
+To determine the fair value of its interest rate derivatives, the Company uses inputs that are generally observable in the market or can be derived from observable market data. Interest rate swaps are cleared trades. In a cleared swap contract, the clearinghouse provides benefits to the counterparties similar to contracts listed for investment traded on an exchange since it maintains a daily margin to mitigate counterparties' credit risk. These derivatives are priced using observable inputs, accordingly, they are classified as Level 2.

@@ -1,0 +1,17 @@
+[Company: IDEXX LABORATORIES INC /DE | Ticker: IDXX | Filing: 10-K]
+
+#### NOTE 9. PROPERTY AND EQUIPMENT, NET
+Property and equipment are stated at cost, net of accumulated depreciation and amortization. The costs of additions and improvements are capitalized, while maintenance and repairs are charged to expense as incurred. When an item is sold or retired, the cost and related accumulated depreciation are relieved, and the resulting gain or loss, if any, is recognized in the consolidated statements of income. We evaluate our property and equipment for impairment as changes in circumstances or the occurrence of events suggest the remaining value is not recoverable from future cash flows. If the carrying value of our property and equipment is impaired, an impairment charge is recorded for the amount by which the carrying value of the property and equipment exceeds its fair value. We provide for depreciation and amortization, primarily using the straight-line method, by charges to the consolidated statements of income in amounts that allocate the cost of property and equipment over their estimated useful lives as follows:
+
+| Asset Classification           |     | Estimated Useful Life                                          |
+| Buildings and improvements     |     | 10to40years                                                    |
+| Leasehold improvements         |     | Shorter of remaining lease term or useful life of improvements |
+| Machinery and equipment        |     | 3to8years                                                      |
+| Office furniture and equipment |     | 3to7years                                                      |
+| Computer hardware and software |     | 3to7years                                                      |
+
+We capitalize interest on the costs of acquiring and constructing significant assets that require a substantial period of time to be made ready for use. The capitalized interest is included in the cost of the completed asset and depreciated over the estimated useful life of the asset. The amount of interest capitalized during the years ended December 31, 2025, and 2024, was not material.
+
+We capitalize certain costs incurred in connection with developing or obtaining software designated for internal use. Qualifying costs incurred during application development consist primarily of internal payroll, direct fringe benefits, and external direct project costs, including labor and travel. The capitalized costs are amortized on a straight-line basis over the estimated useful life of the asset. Costs incurred during the preliminary project and post-implementation and operation phases are expensed as incurred. These costs relate primarily to the determination of performance requirements, data conversion, and training. Software developed to deliver hosted services to our customers has been designated as internal use.
+
+Property and equipment, net, consisted of the following:

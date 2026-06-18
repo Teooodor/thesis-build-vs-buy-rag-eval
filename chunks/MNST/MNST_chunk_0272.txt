@@ -1,0 +1,14 @@
+[Company: Monster Beverage Corp | Ticker: MNST | Filing: 10-K]
+
+| ​                                    | ​     | ​    |        ​ | ​     | ​    |        ​ |
+| Deferred tax liabilities:            | ​     | ​    |        ​ | ​     | ​    |        ​ |
+| Amortization of intangibles          |       | $    | -107,473 |       | $    |  -93,511 |
+| Operating lease ROU assets           | ​     | ​    |  -13,078 | ​     | ​    |  -13,201 |
+| Bang transaction gain                | ​     | ​    |  -11,672 | ​     | ​    |  -11,740 |
+| Depreciation                         | ​     | ​    |  -56,344 | ​     | ​    |  -57,168 |
+| Other deferred tax liabilities       | ​     | ​    |  -13,749 | ​     | ​    |  -12,741 |
+| Total gross deferred tax liabilities | ​     | $    | -202,316 | ​     | $    | -188,361 |
+| ​                                    | ​     | ​    |        ​ | ​     | ​    |        ​ |
+| Valuation allowance                  | ​     | ​    |  -45,245 | ​     | ​    |  -38,665 |
+| ​                                    | ​     | ​    |        ​ | ​     | ​    |        ​ |
+| Net deferred tax assets              |       | $    |  134,574 |       | $    |  137,241 |

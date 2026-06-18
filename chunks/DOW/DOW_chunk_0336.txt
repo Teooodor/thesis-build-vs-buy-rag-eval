@@ -1,0 +1,17 @@
+[Company: DOW INC. | Ticker: DOW | Filing: 10-K]
+
+The Company uses the Black-Scholes option valuation model to estimate the fair value of stock options. The weighted-average assumptions used to calculate total stock-based compensation are included in the following table:
+
+| Weighted-Average Assumptions                                 |     | 2025 |       |      | 2024 |       |      | 2023 |       |      |
+| Dividend yield1                                              |     |      |  5.20 |    % |      |  5.08 |    % |      |  4.74 |    % |
+| Expected volatility                                          |     |      | 29.77 |    % |      | 29.70 |    % |      | 30.30 |    % |
+| Risk-free interest rate                                      |     |      |  4.44 |    % |      |  4.24 |    % |      |  3.83 |    % |
+| Expected life of stock options granted during period (years) |     |      |       | 6.50 |      |       | 6.00 |      |       | 6.00 |
+
+1. Beginning in 2025, the Company revised its method for determining the dividend yield assumption used in valuing stock options. The Company now uses the average historical dividend yield over the prior three years rather than the grant-date yield. This change was made to better reflect the historical stability of dividend payments and available information at the valuation date.
+
+<div align='center'>130</div>
+
+{130}------------------------------------------------
+
+The dividend yield assumption was equal to the average historical dividend yield over the past three years, which reflected the Company's quarterly dividend payments of $ 0.70per share in 2024, 2023 and 2022 on Dow Inc. common stock. The expected volatility assumptions for the 2025, 2024 and 2023 stock options were based on an equal weighting of the historical daily volatility for the expected term of the awards and current implied volatility from exchange-traded options. The expected volatility assumption for the market portion of the 2025, 2024 and 2023 PSU awards were based on historical daily volatility for the term of the award. The risk-free interest rate was based on the U.S. Treasury strip rates over the expected life of the 2025, 2024 and 2023 options. The expected life of stock options granted was based on an analysis of historical exercise patterns.

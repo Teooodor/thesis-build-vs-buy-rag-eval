@@ -1,0 +1,21 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+(a) Represents both the impact of changes in estimated future prepayments due to changes in market interest rates, and the difference between actual and expected prepayments. (b) Represents the aggregate impact of changes in model inputs and assumptions such as projected cash flows (e.g., cost to service), discount rates and changes in prepayments other than those attributable to changes in market interest rates (e.g., changes in prepayments due to changes in home prices).
+
+Changes in fair value based on variations in assumptions generally cannot be easily extrapolated, because the relationship of the change in the assumptions to the change in fair value are often highly interrelated and may not be linear. In the following table, the effect that a change in a particular assumption may have on the fair value is calculated without changing any other assumption. In reality, changes in one factor may result in changes in another, which would either magnify or counteract the impact of the initial change.
+
+The table below outlines the key economic assumptions used to determine the fair value of the Firm’s MSRs at December 31, 2025 and 2024, and outlines the sensitivities of those fair values to immediate adverse changes in those assumptions, as defined below.
+
+| December 31,                                                            
+ (in millions, except rates)                                             
+ Weighted-average prepayment speed assumption (constant prepayment rate) |     |   | 6.77 | 2025 
+ %    |     |   | 6.19 | 2024 
+ %    |
+|:------------------------------------------------------------------------|:----|:--|-----:|:-----|:----|:--|-----:|:-----|
+| Impact on fair value of 10% adverse change                              |     | $ | -181 |      |     | $ | -209 |      |
+| Impact on fair value of 20% adverse change                              |     |   | -353 |      |     |   | -406 |      |
+| Weighted-average option adjusted spread(a)                              |     |   | 6.14 | %    |     |   | 5.97 | %    |
+| Impact on fair value of 100 basis points adverse change                 |     | $ | -394 |      |     | $ | -391 |      |
+| Impact on fair value of 200 basis points adverse change                 |     |   | -757 |      |     |   | -751 |      |
+
+(a) Includes the impact of operational risk and regulatory capital.

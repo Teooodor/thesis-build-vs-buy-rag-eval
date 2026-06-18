@@ -1,0 +1,17 @@
+[Company: Targa Resources Corp. | Ticker: TRGP | Filing: 10-K]
+
+We record all derivative instruments at fair value with the exception of those that we apply the normal purchases and normal sales election.
+
+The table below summarizes the accounting treatment for our derivative instruments, and the impact on our consolidated financial statements:
+
+| Recognition and Measurement       |                                                                                                               |                                                                                                                             |
+| Derivative Treatment              | Balance Sheet                                                                                                 | Income Statement                                                                                                            |
+| Normal Purchases and Normal Sales | Fair value not recorded                                                                                       | Earnings recognized when volumes are physically delivered or received                                                       |
+| Mark-to-Market                    | Recorded at fair value                                                                                        | Change in fair value recognized currently in earnings                                                                       |
+| Cash Flow Hedge                   | Recorded at fair value with changes in fair value deferred in Accumulated Other Comprehensive Income (“AOCI”) | The gain/loss on the derivative instrument is reclassified out of AOCI into earnings when the forecasted transaction occurs |
+
+We will discontinue cash flow hedge accounting on a prospective basis when a hedge instrument is terminated, ceases to be highly effective or the forecasted transaction is no longer probable to occur. Gains and losses deferred in AOCI related to cash flow hedges for which hedge accounting has been discontinued remain deferred until the forecasted transaction occurs. If it is probable that a hedged forecasted transaction will not occur, deferred gains or losses on the hedging instrument in AOCI are reclassified to earnings immediately.
+
+<div align='center'>F-13</div>
+
+{100}------------------------------------------------

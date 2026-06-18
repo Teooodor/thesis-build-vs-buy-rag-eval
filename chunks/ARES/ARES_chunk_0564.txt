@@ -1,0 +1,11 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+| Fixed income investments              |     |            |         |     |                                                   |     |                                   |     |              |     |                  |
+|                                       |     |            |  22,283 |     | Transaction price(1)                              |     | N/A                               |     | N/A          |     | N/A              |
+|                                       |     |            |  19,040 |     | Broker quotes and/or third-party pricing services |     | N/A                               |     | N/A          |     | N/A              |
+|                                       |     |            |     510 |     | Other                                             |     | N/A                               |     | N/A          |     | N/A              |
+| Total assets                          |     | $          | 453,012 |     |                                                   |     |                                   |     |              |     |                  |
+| Liabilities                           |     |            |         |     |                                                   |     |                                   |     |              |     |                  |
+| Contingent consideration              |     | $          | -17,550 |     | Monte Carlo simulation                            |     | Discount rate                     |     | 6.6% -6.9%   |     | 6.8%             |
+|                                       |     |            |         |     |                                                   |     | Volatility                        |     | 11.1%        |     | 11.1%            |
+| Total liabilities                     |     | $          | -17,550 |     |                                                   |     |                                   |     |              |     |                  |

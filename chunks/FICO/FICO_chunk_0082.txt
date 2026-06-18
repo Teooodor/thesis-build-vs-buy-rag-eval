@@ -1,0 +1,12 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+ACV Bookings is calculated by dividing the total expected contract value by the contract term in years. The expected contract value equals the fixed amount — including guaranteed minimums, if any — stated in the contract, plus estimates of future usage-based fees. We develop estimates from discussions with our customers and examinations of historical data from similar products and customer arrangements. Differences between estimates and actual results occur due to variability in the estimated usage. This variability can be the result of the economic trends in our customers’ industries, individual performance of our customers relative to their competitors, and regulatory and other factors that affect the business environment in which our customers operate. For the periods presented, ACV Bookings related to estimates of future usage-based fees was approximately 30% of the total ACV Bookings amount on an annualized basis. Differences between the initial estimates of future usage-based fees and actual results historically have not been material and we do not currently expect that they will be materially different in the future.
+
+We disclose estimated revenue expected to be recognized in the future related to remaining performance obligations in Note 9 to the accompanying consolidated financial statements. However, we believe ACV Bookings is a useful supplemental measure of our business as it includes estimated revenues and future billings excluded from Note 9, such as usage-based fees and guaranteed minimums derived from our on-premises software licenses, among others.
+
+The following table summarizes our ACV Bookings during the periods indicated:
+
+|                                     |     | 2025         | Quarter Ended September 30, |     | 2024 |      |     | 2025 | Year Ended September 30, |     | 2024 |      |
+|:------------------------------------|:----|:-------------|----------------------------:|:----|:-----|-----:|:----|:-----|-------------------------:|:----|:-----|-----:|
+|                                     |     | -In millions |                             |     |      |      |     |      |                          |     |      |      |
+| Total on-premises and SaaS software |     | $            |                        32.7 |     | $    | 22.1 |     | $    |                    102.4 |     | $    | 84.7 |

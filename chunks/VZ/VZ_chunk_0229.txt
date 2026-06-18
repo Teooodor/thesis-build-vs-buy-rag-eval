@@ -1,0 +1,18 @@
+[Company: VERIZON COMMUNICATIONS INC | Ticker: VZ | Filing: 10-K]
+
+| Years Ended December 31,                                                   |     |   |        | 2025 |     |   |        | (dollars in millions) 
+ 2024                  |
+|:---------------------------------------------------------------------------|:----|:--|-------:|:-----|:----|:--|-------:|:----------------------|
+| Interest Rate Swaps:                                                       |     |   |        |      |     |   |        |                       |
+| Notional value entered into                                                |     | $ |    634 |      |     | $ |      — |                       |
+| Notional value settled                                                     |     |   |    985 |      |     |   |  2,046 |                       |
+| Pre-tax gain (loss) recognized in Interest expense                         |     |   |    -10 |      |     |   |      4 |                       |
+| Cross Currency Swaps:                                                      |     |   |        |      |     |   |        |                       |
+| Notional value entered into                                                |     |   |  6,191 |      |     |   |  2,146 |                       |
+| Notional value settled                                                     |     |   |  2,170 |      |     |   |  3,619 |                       |
+| Pre-tax gain (loss) on cross currency swaps recognized in Interest expense |     |   |  3,476 |      |     |   | -1,839 |                       |
+| Pre-tax gain (loss) on hedged debt recognized in Interest expense          |     |   | -3,476 |      |     |   |  1,839 |                       |
+| Excluded components recognized in Other comprehensive income (loss)        |     |   | -1,131 |      |     |   |    730 |                       |
+| Initial value of the excluded component amortized into Interest expense    |     |   |     92 |      |     |   |     96 |                       |
+| Treasury Rate Locks:                                                       |     |   |        |      |     |   |        |                       |
+| Notional value entered into                                                |     |   |  6,000 |      |     |   |  1,000 |                       |

@@ -1,0 +1,23 @@
+[Company: Trade Desk, Inc. | Ticker: TTD | Filing: 10-K]
+
+The following summarizes stock option activity:
+
+|                                     |     | Shares         
+ Under Options  
+ (in thousands) |        |     | Weighted-      
+ Average        
+ Exercise Price |       |     | Weighted-    
+ Average      
+ Contractual  
+ Life (years) |     |     |     | Aggregate       
+ Intrinsic Value 
+ (in thousands)  |        |
+|:------------------------------------|:----|:---------------|-------:|:----|:---------------|------:|:----|:-------------|:----|----:|:----|:----------------|-------:|
+| Outstanding as of December 31, 2024 |     |                |  9,813 |     | $              | 43.31 |     |              |     |     |     |                 |        |
+| Granted                             |     |                |  4,583 |     |                | 52.11 |     |              |     |     |     |                 |        |
+| Exercised                           |     |                | -1,501 |     |                | 16.11 |     |              |     |     |     |                 |        |
+| Expired/Forfeited                   |     |                | -1,686 |     |                | 66.30 |     |              |     |     |     |                 |        |
+| Outstanding as of December 31, 2025 |     |                | 11,209 |     | $              | 47.09 |     |              |     | 6.2 |     | $               | 85,680 |
+| Exercisable as of December 31, 2025 |     |                |  6,394 |     | $              | 38.41 |     |              |     | 4.2 |     | $               | 85,654 |
+
+The fair value of options on the date of grant was estimated based on the Black-Scholes option pricing model. The weighted-average assumptions used to value options granted to employees for the periods presented were as follows:

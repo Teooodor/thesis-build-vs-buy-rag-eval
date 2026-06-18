@@ -1,0 +1,11 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Residential Mortgage – Credit Quality Indicators By Vintage   | (Dollars in millions) |   |  Total as of 
+ December 31, 
+         2024 |     | Term Loans by Origination Year |   2024 |     |   |   2023 |     |   |   2022 |     |   |   2021 |     |   |   2020 |     |   |  Prior |
+|:--------------------------------------------------------------|:----------------------|:--|-------------:|:----|:-------------------------------|-------:|:----|:--|-------:|:----|:--|-------:|:----|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| Residential Mortgage                                          |                       |   |              |     |                                |        |     |   |        |     |   |        |     |   |        |     |   |        |     |   |        |
+| Refreshed LTV                                                 |                       |   |              |     |                                |        |     |   |        |     |   |        |     |   |        |     |   |        |     |   |        |
+| Less than or equal to 90 percent                              |                       | $ |      215,575 |     | $                              | 18,115 |     | $ | 12,910 |     | $ | 36,748 |     | $ | 71,912 |     | $ | 32,504 |     | $ | 43,386 |
+| Greater than 90 percent but less than or equal to 100 percent |                       |   |        1,848 |     |                                |    724 |     |   |    463 |     |   |    471 |     |   |    122 |     |   |     31 |     |   |     37 |
+| Greater than 100 percent                                      |                       |   |          863 |     |                                |    428 |     |   |    195 |     |   |    144 |     |   |     56 |     |   |     15 |     |   |     25 |

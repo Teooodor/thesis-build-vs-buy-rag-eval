@@ -1,0 +1,13 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Net liability for FPBs                                                                       |     |                          |  7,913 |          |     |      |  9,406 |          |     |      | 10,712 |          |
+| Less: Reinsurance recoverables                                                               |     |                          |    111 |          |     |      |    142 |          |     |      |    142 |          |
+| Net liability for FPBs, net of reinsurance                                                   |     | $                        |  7,802 |          |     | $    |  9,264 |          |     | $    | 10,570 |          |
+| Undiscounted:                                                                                |     |                          |        |          |     |      |        |          |     |      |        |          |
+| Expected future gross premiums                                                               |     | $                        | 36,643 |          |     | $    | 36,908 |          |     | $    | 41,734 |          |
+| Expected future benefit payments                                                             |     | $                        | 43,479 |          |     | $    | 43,016 |          |     | $    | 47,046 |          |
+| Discounted (at current discount rate at balance sheet date):                                 |     |                          |        |          |     |      |        |          |     |      |        |          |
+| Expected future gross premiums                                                               |     | $                        | 26,671 |          |     | $    | 29,436 |          |     | $    | 34,356 |          |
+| Expected future benefit payments                                                             |     | $                        | 23,153 |          |     | $    | 26,565 |          |     | $    | 30,480 |          |
+| Weighted-average duration of the liability                                                   |     |                          |        | 19 years |     |      |        | 23 years |     |      |        | 25 years |
+| Weighted-average interest accretion (original locked-in) rate                                |     |                          |    1.8 | %        |     |      |    1.7 | %        |     |      |    1.7 | %        |

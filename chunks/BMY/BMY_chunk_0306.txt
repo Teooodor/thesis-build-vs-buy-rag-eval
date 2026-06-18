@@ -1,0 +1,20 @@
+[Company: BRISTOL MYERS SQUIBB CO | Ticker: BMY | Filing: 10-K]
+
+<div align='center'>112</div>
+
+{114}------------------------------------------------
+
+Weighted-average actuarial assumptions used to determine defined benefit pension plan net periodic benefit cost were as follows:
+
+|                                          |     | Year Ended December 31, | 2025 |   |     |     | 2024 |   |     |     | 2023 |   |
+|:-----------------------------------------|:----|:------------------------|-----:|:--|:----|:----|-----:|:--|:----|:----|-----:|:--|
+| Discount rate                            |     |                         |  3.5 | % |     |     |  3.4 | % |     |     |  4.0 | % |
+| Expected long-term return on plan assets |     |                         |  4.1 | % |     |     |  4.8 | % |     |     |  4.1 | % |
+| Rate of compensation increase            |     |                         |  1.4 | % |     |     |  1.4 | % |     |     |  1.2 | % |
+| Interest crediting rate                  |     |                         |  2.4 | % |     |     |  2.5 | % |     |     |  2.5 | % |
+
+The yield on high quality corporate bonds matching the duration of the benefit obligations is used in determining the discount rate. The FTSE Pension Discount Curve is used in developing the discount rate for the U.S. plans.
+
+The expected return on plan assets assumption for each plan is based on management’s expectations of long-term average rates of return to be achieved by the underlying investment portfolio. Several factors are considered in developing the expected return on plan assets, including long-term historical returns and input from external advisors. Individual asset class return forecasts were developed based upon market conditions, for example, price-earnings levels and yields and long-term growth expectations. The expected long-term rate of return is the weighted-average of the target asset allocation of each individual asset class.
+
+Actuarial gains and losses resulted from changes in actuarial assumptions (such as changes in the discount rate and revised mortality rates) and from differences between assumed and actual experience (such as differences between actual and expected return on plan assets). Actuarial gains and losses related to plan benefit obligations primarily resulted from changes in discount rates.

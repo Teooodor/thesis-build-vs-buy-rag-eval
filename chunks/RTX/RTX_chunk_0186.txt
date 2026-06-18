@@ -1,0 +1,17 @@
+[Company: RTX Corp | Ticker: RTX | Filing: 10-K]
+
+| (dollars in millions)                                                                                      
+ Operating Activities:                                                                                      |     | 2025 |        |     | 2024 |        |     | 2023 |         |
+|:-----------------------------------------------------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|--------:|
+| Net income                                                                                                 |     | $    |  7,069 |     | $    |  5,013 |     | $    |   3,380 |
+| Adjustments to reconcile net income to net cash flows provided by operating activities:                    |     |      |        |     |      |        |     |      |         |
+| Depreciation and amortization                                                                              |     |      |  4,378 |     |      |  4,364 |     |      |   4,211 |
+| Deferred income tax provision (benefit)                                                                    |     |      |    789 |     |      |    -47 |     |      |    -402 |
+| Stock compensation cost                                                                                    |     |      |    519 |     |      |    437 |     |      |     425 |
+| Net periodic pension and other postretirement income                                                       |     |      | -1,011 |     |      | -1,326 |     |      |  -1,555 |
+| Share-based 401(k) matching contributions                                                                  |     |      |    573 |     |      |    353 |     |      |     261 |
+| Gain on sale of Cybersecurity, Intelligence and Services (CIS) business, net of transaction costs (Note 2) |     |      |      — |     |      |   -415 |     |      |       — |
+| Change in:                                                                                                 |     |      |        |     |      |        |     |      |         |
+| Accounts receivable                                                                                        |     |      | -3,235 |     |      |   -175 |     |      |  -1,805 |
+| Contract assets                                                                                            |     |      | -2,643 |     |      | -2,414 |     |      |    -753 |
+| Inventory                                                                                                  |     |      |   -532 |     |      | -1,474 |     |      |  -1,104 |

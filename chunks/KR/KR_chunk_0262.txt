@@ -1,0 +1,15 @@
+[Company: KROGER CO | Ticker: KR | Filing: 10-K]
+
+| ● | Collective Trusts: The collective trust funds are public investment vehicles valued using a Net Asset Value (NAV) provided by the manager of each fund.  These assets have been valued using NAV as a practical expedient. |
+
+| ● | Hedge Funds: The Hedge funds classified as Level 3 include investments that are not readily tradeable and have valuations that are not based on readily observable data inputs. The fair value of these assets is estimated based on information provided by the fund managers or the general partners. Therefore, these assets are classified as Level 3.  Certain other hedge funds are private investment vehicles valued using a NAV provided by the manager of each fund.  These assets have been valued using NAV as a practical expedient. |
+
+93
+
+{94}------------------------------------------------
+
+| ● | Private Equity: Private Equity investments are valued based on the fair value of the underlying securities within the fund, which include investments both traded on an active market and not traded on an active market. For those investments that are traded on an active market, the values are based on the closing price reported on the active market on which those individual securities are traded.  For investments not traded on an active market, or for which a quoted price is not publicly available, a variety of unobservable valuation methodologies, including discounted cash flow, market multiple and cost valuation approaches, are employed by the fund manager to value investments.  Fair values of all investments are adjusted annually, if necessary, based on audits of the private equity fund financial statements; such adjustments are reflected in the fair value of the plan’s assets. |
+
+| ● | Real Estate: Real estate investments include investments in real estate funds managed by a fund manager.  These investments are valued using a variety of unobservable valuation methodologies, including discounted cash flow, market multiple and cost valuation approaches.  The valuations for these investments are not based on readily observable inputs and are classified as Level 3 investments.  Certain other real estate investments are valued using a NAV provided by the manager of each fund.  These assets have been valued using NAV as a practical expedient. |
+
+The methods described above may produce a fair value calculation that may not be indicative of net realizable value or reflective of future fair values. Furthermore, while the Company believes its valuation methods are appropriate and consistent with other market participants, the use of different methodologies or assumptions to determine the fair value of certain financial instruments could result in a different fair value measurement.

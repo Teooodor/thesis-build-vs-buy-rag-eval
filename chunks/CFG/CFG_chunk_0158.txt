@@ -1,0 +1,13 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+VaR Overview
+
+The market risk measurement model is based on historical simulation. The VaR measure estimates the extent of any fair value losses on trading positions that may occur due to broad market movements (General VaR) such as changes in the level of interest rates, foreign exchange rates, equity prices, and commodity prices. It is calculated on the basis that current positions remain relatively unaltered over the course of a given holding period with the assumption that markets are sufficiently liquid to allow the business to close its positions, if required, within this holding period. Based on the composition of our “covered positions,” we also use a standardized add-on approach for the loan trading and high yield bond desks’ Specific Risk capital, which estimates the extent of any losses that may occur from factors other than broad market movements. The General VaR approach is expressed in terms of a confidence level over the past 500 trading days. The internal VaR measure, used as the basis of the main VaR trading limits, is a 99% confidence level with a one-day holding period, indicating that a loss greater than the VaR is expected to occur, on average, on only one day in 100 trading days (i.e., 1% of the time). Theoretically, there should be a loss event greater than VaR two to three times per year. The regulatory measure of VaR is a 99% confidence level with a ten-day holding period. The historical market data applied to calculate the VaR is updated on a two-business day lag. Refer to “Market Risk Regulatory Capital” below for details of our ten-day VaR metrics for the quarters ended December 31, 2025 and 2024.
+
+| Citizens Financial Group, Inc. | 65 |
+
+{66}------------------------------------------------
+
+Market Risk Regulatory Capital
+
+The U.S. banking regulators’ “Market Risk Rule” covers the calculation of market risk capital. Under this rule, all of our client facing trades and associated hedges maintain a low net risk and qualify as “covered positions.” The internal management VaR measure is calculated based on the same population of trades that is utilized for regulatory VaR.

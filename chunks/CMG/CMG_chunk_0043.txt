@@ -1,0 +1,16 @@
+[Company: CHIPOTLE MEXICAN GRILL INC | Ticker: CMG | Filing: 10-K]
+
+<div align='center'>20</div>
+
+{20}------------------------------------------------
+
+In addition to our cybersecurity incident response plan, we conduct tabletop exercises to enhance our incident response preparedness. We maintain business continuity and disaster recovery plans to prepare for and respond to the potential for a disruption in the technology we rely on.
+
+Chipotle (or the third parties it relies on) may not be able to fully, continuously, or effectively implement security controls as intended. As described above, we utilize a risk-based approach and judgment to determine whether and how to implement certain security controls and it is possible that we may not implement the necessary controls if we are unable to recognize or underestimate a particular risk. In addition, security controls, no matter how well designed or implemented, may only mitigate and not fully eliminate cybersecurity risks. Cybersecurity events, when detected by security tools or third parties, may not always be identified immediately or addressed in the manner intended by our cybersecurity incident response plan.
+
+Impact of cybersecurity risks on business strategy, results of operations or financial condition
+
+Based on the information available as of the date of this Annual Report, we have no reason to believe any risks from cybersecurity threats, including as a result of any previous cybersecurity incidents, have materially affected or are reasonably likely to materially affect us, including our business strategy, results of operations or financial condition.For additional information, see “Risks Related to Cybersecurity, Data Privacy and IT Systems,” in Item 1A, “Risk Factors” in this Annual Report.
+
+#### Cybersecurity Governance
+Our cybersecurity risk management and strategy processes are led by our CISO and our CSTO.These individuals have collectively over 50 years of professional experience in various roles across multiple industries involving managing information security, developing cybersecurity strategy, implementing effective information and cybersecurity programs and managing multiple industry and regulatory compliance environments. Both individuals previously held positions similar to their current roles at other large publicly traded organizations.

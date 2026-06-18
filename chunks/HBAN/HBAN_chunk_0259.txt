@@ -1,0 +1,11 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+#### Allowance for Credit Losses
+Our ACL at December 31, 2025 represents our current estimate of the lifetime credit losses expected from our loan and lease portfolio and our unfunded lending commitments. Management estimates the ACL by projecting probability of default, loss given default, and exposure at default, conditional on economic parameters, for the remaining contractual term. Internal factors that impact the quarterly allowance estimate include the level of outstanding balances, the portfolio performance, and assigned risk ratings. We utilize statistically based models that employ assumptions about current and future economic conditions throughout the contractual life of our loan portfolio. As part of our model risk oversight, we perform ongoing monitoring of model performance to assess modeling approaches and identify potential model enhancements, which may result in updates to our statistically based models from time to time.
+
+One of the most significant judgments influencing the ACL estimate is the macroeconomic forecasts. Key external economic parameters that directly impact our loss modeling framework include forecasted unemployment rates and GDP. Changes in the economic forecasts could significantly affect the estimated credit losses, which could potentially lead to materially different allowance levels from one reporting period to the next.
+
+Given the dynamic relationship between macroeconomic variables within our modeling framework, it is difficult to estimate the impact of a change in any one individual variable on the allowance. As a result, management uses a probability-weighted approach that incorporates a baseline, an adverse, and a more favorable economic scenario when formulating the quantitative estimate.
+
+#### 2025 Form 10-K95
+{95}------------------------------------------------

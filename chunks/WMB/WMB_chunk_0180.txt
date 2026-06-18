@@ -1,0 +1,24 @@
+[Company: WILLIAMS COMPANIES, INC. | Ticker: WMB | Filing: 10-K]
+
+(2) Commodity derivative assets and liabilities exclude $189 million of net cash collateral in Level 1.
+
+(3) Commodity derivative assets and liabilities exclude $288 million of net cash collateral in Level 1.
+
+#### Value at Risk (VaR)
+VaR is the maximum predicted loss in portfolio value over a specified time period that is not expected to be exceeded within a given degree of probability. Williams’ VaR may not be comparable to that of other companies due to differences in the factors used to calculate VaR. Williams’ VaR is determined using parametric models with 95 percent confidence intervals and one-day holding periods, which means that 95 percent of the time, the risk of loss in a day from a portfolio of positions is expected to be less than or equal to the amount of VaR calculated. Williams’ open exposure is managed in accordance with established policies that limit market risk and require daily reporting of predicted financial loss to management. Because Williams generally manages physical gas assets and economically protects its positions by hedging in the futures markets, its open exposure is generally mitigated. Williams employs daily risk testing, using both VaR and stress testing, to evaluate the risk of its positions.
+
+Williams actively monitors open commodity marketing positions and the resulting VaR and maintains a relatively small risk exposure as total buy volume is close to sell volume, with minimal open natural gas price risk.
+
+<div align='center'>90</div>
+
+{93}------------------------------------------------
+
+The VaR associated with Williams’ integrated natural gas trading operations was $11 million at December 31, 2025 and $4 million at December 31, 2024. Williams had the following VaRs for the period shown:
+
+|         |     |           |        Year Ended 
+ December 31, 2025 |     |   | Year Ended December 31, 2024 |
+|:--------|:----|:----------|------------------:|:----|:--|-----------------------------:|
+|         |     | -Millions |                   |     |   |                              |
+| Average |     | $         |                 9 |     | $ |                            3 |
+| High    |     |           |                18 |     |   |                           15 |
+| Low     |     |           |                 4 |     |   |                            1 |

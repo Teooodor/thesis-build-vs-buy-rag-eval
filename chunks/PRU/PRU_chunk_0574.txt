@@ -1,0 +1,17 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+The majority of the Company’s derivative agreements are with highly rated major international financial institutions. To reflect the market’s perception of its own and the counterparty’s NPR, the Company incorporates additional spreads over SOFR
+
+<div align='center'>191</div>
+
+{193}------------------------------------------------
+
+into the discount rate used in determining the fair value of OTC derivative liabilities after netting of collateral. Rates used to discount expected cash flows to value OTC derivative assets reflect the terms of the Credit Support Annex (“CSA”).
+
+Derivatives classified as Level 3 include look-back equity options and other structured products. These derivatives are valued based upon models, such as Monte Carlo simulation models and other techniques that utilize significant unobservable inputs. Level 3 methodologies are validated through periodic comparison of the Company’s fair values to external broker-dealer values.
+
+Cash Equivalents and Short-Term Investments —Cash equivalents and short-term investments include money market instruments, commercial paper and other highly liquid debt instruments. Certain money market instruments are valued using unadjusted quoted prices in active markets that are accessible for identical assets and are primarily classified as Level 1. The remaining instruments in this category are generally fair valued based on market observable inputs and these investments have primarily been classified within Level 2.
+
+Separate Account Assets —Separate account assets include mutual funds, fixed maturity securities, treasuries, equity securities, real estate and commercial mortgage loans for which values are determined consistent with similar instruments described above under “Fixed Maturity Securities,” “Equity Securities” and “Commercial Mortgage and Other Loans.”
+
+Market Risk Benefits —Market risk benefit liabilities (or assets) represent contracts or contract features that provide protection to the contractholder and expose the insurance entity to other than nominal capital market risk, primarily related to deferred annuities with guaranteed minimum benefits in the Retirement Strategies segment including GMDB, GMIB, GMAB, GMWB and GMIWB. The benefits are bundled together and accounted for as single compound market risk benefits using a fair value measurement framework.

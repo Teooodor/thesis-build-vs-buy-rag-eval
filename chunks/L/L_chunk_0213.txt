@@ -1,0 +1,19 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+#### CONSOLIDATED STATEMENTS OF CASH FLOWS
+| Year Ended December 31                                      |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| (In millions)                                               |     |      |        |     |      |        |     |      |        |
+| Operating Activities:                                       |     |      |        |     |      |        |     |      |        |
+| Net income                                                  |     | $    |  1,772 |     | $    |  1,494 |     | $    |  1,545 |
+| Adjustments to reconcile net income to net cash provided by 
+ operating activities:                                       |     |      |        |     |      |        |     |      |        |
+| Investment losses                                           |     |      |     81 |     |      |     81 |     |      |     53 |
+| Equity method investees                                     |     |      |      9 |     |      |    -66 |     |      |     18 |
+| Amortization of investments                                 |     |      |   -208 |     |      |   -200 |     |      |   -191 |
+| Depreciation and amortization                               |     |      |    610 |     |      |    583 |     |      |    538 |
+| Provision for deferred income taxes                         |     |      |    112 |     |      |    -45 |     |      |    127 |
+| Other non-cash items                                        |     |      |    122 |     |      |     98 |     |      |    109 |
+| Changes in operating assets and liabilities, net:           |     |      |        |     |      |        |     |      |        |
+| Receivables                                                 |     |      |   -408 |     |      |   -929 |     |      |   -268 |
+| Deferred acquisition costs                                  |     |      |    -17 |     |      |    -69 |     |      |    -85 |

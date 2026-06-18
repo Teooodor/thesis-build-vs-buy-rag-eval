@@ -1,0 +1,19 @@
+[Company: Vulcan Materials CO | Ticker: VMC | Filing: 10-K]
+
+| in millions                                                  
+ Change in Benefit Obligation                                 |     |   |       | 2025 |     |   |       | 2024 |
+|:-------------------------------------------------------------|:----|:--|------:|:-----|:----|:--|------:|:-----|
+| Projected benefit obligation at beginning of year            |     | $ | 640.8 |      |     | $ | 693.3 |      |
+| Service cost                                                 |     |   |   1.9 |      |     |   |   2.3 |      |
+| Interest cost                                                |     |   |  33.3 |      |     |   |  32.9 |      |
+| Actuarial (gain) loss                                        |     |   |  27.8 |      |     |   | -40.2 |      |
+| Benefits paid                                                |     |   | -45.4 |      |     |   | -47.5 |      |
+| Projected benefit obligation at end of year                  |     | $ | 658.4 |      |     | $ | 640.8 |      |
+| Change in Fair Value of Plan Assets                          |     |   |       |      |     |   |       |      |
+| Fair value of assets at beginning of year                    |     | $ | 607.1 |      |     | $ | 647.9 |      |
+| Actual return on plan assets                                 |     |   |  49.5 |      |     |   |  -2.0 |      |
+| Employer contribution                                        |     |   |  14.6 |      |     |   |   8.7 |      |
+| Benefits paid                                                |     |   | -45.4 |      |     |   | -47.5 |      |
+| Fair value of assets at end of year                          |     | $ | 625.8 |      |     | $ | 607.1 |      |
+| Funded status                                                |     |   | -32.6 |      |     |   | -33.7 |      |
+| Net amount recognized                                        |     | $ | -32.6 |      |     | $ | -33.7 |      |

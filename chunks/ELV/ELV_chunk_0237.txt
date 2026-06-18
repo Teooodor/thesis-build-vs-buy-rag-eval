@@ -1,0 +1,19 @@
+[Company: Elevance Health, Inc. | Ticker: ELV | Filing: 10-K]
+
+| December 31, 2025                       |     | Contractual/ 
+ Notional     
+ Amount       
+ Asset        |       |     | Balance Sheet Location         
+ (Liability)                    |     | Carrying Value |     |     |   |      |
+|:----------------------------------------|:----|:-------------|------:|:----|:-------------------------------|:----|:---------------|----:|:----|:--|-----:|
+| Hedging instruments                     |     |              |       |     |                                |     |                |     |     |   |      |
+| Interest rate swaps - fixed to floating |     | $            | 6,875 |     | Other assets/other liabilities |     | $              |  83 |     | $ |  -44 |
+| Foreign currency forwards               |     |              |   251 |     | Other current liabilities      |     |                |   — |     |   |   -5 |
+| Subtotal hedging                        |     |              | 7,126 |     |                                |     |                |  83 |     |   |  -49 |
+| Non-hedging instruments                 |     |              |       |     |                                |     |                |     |     |   |      |
+| Futures/Forwards                        |     |              |    35 |     | Equity securities/other assets |     |                |   — |     |   |    — |
+| Subtotal non-hedging                    |     |              |    35 |     | Subtotal non-hedging           |     |                |   — |     |   |    — |
+| Total derivatives                       |     | $            | 7,161 |     | Total derivatives              |     |                |  83 |     |   |  -49 |
+|                                         |     |              |       |     | Amounts netted                 |     |                | -21 |     |   |   21 |
+|                                         |     |              |       |     | Net derivatives                |     | $              |  62 |     | $ |  -28 |
+| December 31, 2024                       |     |              |       |     |                                |     |                |     |     |   |      |

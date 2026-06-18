@@ -1,0 +1,18 @@
+[Company: PAYCHEX INC | Ticker: PAYX | Filing: 10-K]
+
+The amortized cost and fair value of AFS securities that had stated maturities as of May 31, 2025 are shown below by expected maturity.
+
+<div align='center'>34</div>
+
+{37}------------------------------------------------
+
+|                                          |     | May 31, 2025 |     |         |     |       |     |         |
+|:-----------------------------------------|:----|:-------------|:----|--------:|:----|:------|:----|--------:|
+|                                          |     | Amortized    |     |         |     | Fair  |     |         |
+| In millions                              |     | cost         |     |         |     | value |     |         |
+| Maturity date:                           |     |              |     |         |     |       |     |         |
+| Due in one year or less                  |     | $            |     |   624.4 |     | $     |     |   618.6 |
+| Due after one year through three years   |     |              |     | 2,128.2 |     |       |     | 2,086.2 |
+| Due after three years through five years |     |              |     |   770.7 |     |       |     |   762.9 |
+| Due after five years                     |     |              |     |   285.8 |     |       |     |   287.8 |
+| Total                                    |     | $            |     | 3,809.1 |     | $     |     | 3,755.5 |

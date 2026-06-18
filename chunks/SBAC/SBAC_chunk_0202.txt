@@ -1,0 +1,14 @@
+[Company: SBA COMMUNICATIONS CORP | Ticker: SBAC | Filing: 10-K]
+
+The Company’s expected credit loss allowance methodology for accounts receivable is developed using historical collection experience, current and future economic and market conditions, and a review of the current status of customers’ trade accounts receivables. Due to the short-term nature of such receivables, the estimate of the amount of accounts receivable that may not be collected considers aging of the accounts receivable balances and the financial condition of customers. Additionally, specific allowance amounts are established to record the appropriate provision for customers that have a higher probability of default. The Company’s monitoring activities include timely account reconciliation, dispute resolution, payment confirmation, consideration of customers’ financial condition, and macroeconomic conditions. Balances are written off when determined to be uncollectible. The Company is exposed to credit losses primarily through the site development business segment which provides consulting and construction related services.
+
+The following is a rollforward of the allowance for doubtful accounts for the Company’s site leasing and site development businesses:
+
+|                                 |     | For the year ended December 31, |          2025 |     |   |   2024 |     |   |   2023 |
+|:--------------------------------|:----|:--------------------------------|--------------:|:----|:--|-------:|:----|:--|-------:|
+|                                 |     |                                 | -in thousands |     |   |        |     |   |        |
+| Beginning balance               |     | $                               |        14,687 |     | $ | 12,838 |     | $ |  9,166 |
+| Provision for doubtful accounts |     |                                 |         9,371 |     |   |  3,680 |     |   |  3,731 |
+| Write-offs                      |     |                                 |        -6,060 |     |   |   -637 |     |   |   -220 |
+| Currency translation adjustment |     |                                 |           786 |     |   | -1,194 |     |   |    161 |
+| Ending balance                  |     | $                               |        18,784 |     | $ | 14,687 |     | $ | 12,838 |

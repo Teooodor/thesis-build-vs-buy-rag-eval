@@ -1,0 +1,14 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+|                         | (Dollars in millions) |   | Dec 31, 2025 |     |   | Dec 31, 2024 |
+|:------------------------|:----------------------|:--|-------------:|:----|:--|-------------:|
+| Total return swaps:     |                       |   |              |     |   |              |
+| VIE assets              |                       | $ |        2,117 |     | $ |        1,854 |
+| Trading loans and bonds |                       |   |        1,909 |     |   |        1,473 |
+| VIE liabilities         |                       |   |          285 |     |   |          356 |
+
+The Company concluded that the associated VIEs should be consolidated because the Company has (i) the power to direct the activities that most significantly impact the economic performance of the VIEs and (ii) the obligation to absorb losses and the right to receive benefits, which could potentially be significant. The activities of the VIEs are restricted to buying and selling the reference assets, and the risks/benefits of any such assets owned by the VIEs are passed to the third-party clients via the TRS contracts.
+
+Other Commitments
+
+Truist holds public funds in certain states that do not require 100% collateralization on public fund bank deposits. In these states, should the failure of another public fund depository institution result in a loss for the public entity, the resulting uncollateralized deposit shortfall would have to be absorbed on a pro-rata basis (based upon the public deposits held by each bank within the respective state) by the remaining financial institutions holding public funds in that state. Truist monitors deposit levels relative to the total public deposits held by all depository institutions within these states. The likelihood that the Company would have to perform under this guarantee is dependent on whether any financial institutions holding public funds default, as well as the adequacy of collateral coverage.

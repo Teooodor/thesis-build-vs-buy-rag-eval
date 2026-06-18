@@ -1,0 +1,16 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                  
+ As of December 2025            
+ Assets                         |     |   |   | Level 1 |   |          | Level 2 |   |         | Level 3 |   |          | Total |
+|:-------------------------------|:----|:--|:--|:--------|:--|---------:|:--------|:--|--------:|:--------|:--|---------:|:------|
+| Resale agreements              |     | $ | – |         | $ |  126,007 |         | $ |       – |         | $ |  126,007 |       |
+| Securities borrowed            |     |   | – |         |   |   51,581 |         |   |       – |         |   |   51,581 |       |
+| Customer and other receivables |     |   | – |         |   |      315 |         |   |       – |         |   |      315 |       |
+| Other assets                   |     |   | – |         |   |        – |         |   |     180 |         |   |      180 |       |
+| Total                          |     | $ | – |         | $ |  177,903 |         | $ |     180 |         | $ |  178,083 |       |
+| Liabilities                    |     |   |   |         |   |          |         |   |         |         |   |          |       |
+| Deposits                       |     | $ | – |         | $ |  -73,344 |         | $ |  -3,225 |         | $ |  -76,569 |       |
+| Repurchase agreements          |     |   | – |         |   | -223,384 |         |   |       – |         |   | -223,384 |       |
+| Securities loaned              |     |   | – |         |   |  -11,995 |         |   |       – |         |   |  -11,995 |       |
+| Other secured financings       |     |   | – |         |   |  -27,340 |         |   |    -493 |         |   |  -27,833 |       |

@@ -1,0 +1,23 @@
+[Company: AKAMAI TECHNOLOGIES INC | Ticker: AKAM | Filing: 10-K]
+
+# PART I
+
+## Item 1. Business
+
+#### Overview
+Akamai's mission is to power and protect life online.
+
+Since 1998, Akamai has developed and provided solutions for global enterprises to build, secure and accelerate their applications and digital experiences. As of December 31, 2025, our massively distributed global infrastructure was comprised of core and distributed compute sites, more than 4,300 edge points-of-presence in over 130 countries and approximately 700 cities, and our underlying global network integrated with roughly 1,200 network partners. With this scale and distribution, Akamai has visibility and insight into traffic volumes, congestion, attack patterns, vulnerabilities and other activities across the internet's complex intersections of networks and systems. Leveraging these insights, Akamai offers solutions designed to protect our customers from threats and attacks, along with full-stack compute solutions to build and deliver high-performance, low-latency applications across our uniquely distributed architecture and edge network.
+
+Today, billions of people go online to work, learn, shop, bank, communicate and more. We firmly believe that the internet’s role in transforming the way we exchange ideas and information and conduct business is more vital than ever, especially as those interactions are increasingly driven by AI. Our strategy is to help continue to power and protect business online by offering security, compute, delivery and AI infrastructure services with the industry-leading reliability, scale and expertise our customers need to grow their business with confidence.
+
+#### Our Solutions
+We provide solutions in three core offerings: security, cloud computing and delivery. We also provide services and support for our customers as they utilize our solutions. As AI is a major focus of corporate initiatives for enterprises across the globe, we are committed to helping our customers seize on its power and potential. We provide cloud computing infrastructure that they can use to build low-latency, AI-powered applications; cybersecurity solutions, powered by adaptive AI and automation, designed to defend against prompt injections, data exfiltration and toxic outputs; generative AI to improve the speed and efficiency of identifying and investigating malicious or suspicious activity; and throughput on our global intelligent network to enable the large volumes of data required to power AI-powered applications and facilitate effective real-time protections.
+
+Security
+
+Our security solutions, threat intelligence and global operations team work to provide defense in depth to safeguard enterprise data and applications across hybrid cloud environments. Akamai operates two security platforms – Application
+
+<div align='center'>3</div>
+
+{3}------------------------------------------------

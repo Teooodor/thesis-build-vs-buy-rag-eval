@@ -1,0 +1,21 @@
+[Company: FACTSET RESEARCH SYSTEMS INC | Ticker: FDS | Filing: 10-K]
+
+<div align='center'>87</div>
+
+{87}------------------------------------------------
+
+The following is a reconciliation of our Basic and Diluted EPS computations:
+
+| (in thousands, except per share data)                                   
+ Numerator                                                               |     | Years Ended August 31, 
+ 2025                   |         |     | 2024 |         |     | 2023 |         |
+|:------------------------------------------------------------------------|:----|:-----------------------|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net income used for calculating Basic EPS and Diluted EPS               |     | $                      | 597,040 |     | $    | 537,126 |     | $    | 468,173 |
+| Denominator                                                             |     |                        |         |     |      |         |     |      |         |
+| Weighted average common shares used in the calculation of Basic EPS     |     |                        |  37,924 |     |      |  38,059 |     |      |  38,194 |
+| Common stock equivalents associated with stock-based compensation plans |     |                        |     461 |     |      |     559 |     |      |     704 |
+| Shares used in the calculation of Diluted EPS                           |     |                        |  38,385 |     |      |  38,618 |     |      |  38,898 |
+| Basic EPS                                                               |     | $                      |   15.74 |     | $    |   14.11 |     | $    |   12.26 |
+| Diluted EPS                                                             |     | $                      |   15.55 |     | $    |   13.91 |     | $    |   12.04 |
+
+The following table presents the potential common shares that were excluded from Diluted EPS as they relate to stock-based awards that were antidilutive or subject to performance conditions which have not been satisfied by the end of each fiscal year:

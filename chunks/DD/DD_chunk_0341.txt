@@ -1,0 +1,14 @@
+[Company: DuPont de Nemours, Inc. | Ticker: DD | Filing: 10-K]
+
+2. See Note 21 for the classification of derivatives in the Consolidated Balance Sheets.
+
+3. Assets and liability derivatives subject to an enforceable master netting arrangement with the same counterparty are presented on a net basis in the Consolidated Balance Sheets. The offsetting counterparty and cash collateral amounts were $ 2million and zero, respectively, for both assets and liabilities as of December 31, 2025. The offsetting counterparty and cash collateral amounts were $ 15million and zero, respectively, for both assets and liabilities as of December 31, 2024.
+
+As part of the Donatelle Acquisition, the purchase agreement includes annual contingent earn-out payments based upon customer specific revenue generated through December 31, 2029, with total accumulated earn-out payments of up to $ 85million. The contingent earn-out liability was established using a Monte Carlo simulation and the significant assumption used is the estimated likelihood the customer specific revenue is earned. The contingent earn-out liability estimate represents a recurring fair value measurement with significant unobservable inputs. The fair value of the contingent earn-out liability is sensitive to changes in the interest rates, discount rates and the timing of the future payments, which are based upon estimates of future achievement of the customer specific revenue. Changes in the fair values of the contingent earn-out liability will be recognized in "Sundry income (expense) – net" in the Consolidated Statements of Operations. The fair value of the contingent earn-out liability is reflected in “Other noncurrent obligations” on the Consolidated Balance Sheets. See Note 3 for additional information.
+
+|                                 | Basis of Fair Value Measurements on a Recurring Basis of Significant Unobservable Inputs (Level 3) |   | December 31, 2025 |     |   | December 31, 2024 |
+|:--------------------------------|:---------------------------------------------------------------------------------------------------|:--|------------------:|:----|:--|------------------:|
+| In millions                     |                                                                                                    |   |                   |     |   |                   |
+| Liabilities at fair value:      |                                                                                                    |   |                   |     |   |                   |
+| Contingent earn-out liabilities |                                                                                                    | $ |                21 |     | $ |                40 |
+| Total liabilities at fair value |                                                                                                    | $ |                21 |     | $ |                40 |

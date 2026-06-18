@@ -1,0 +1,19 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+| Derivatives Not Designated as Hedging Instruments |     | Financial Statement Line Item Impacted1   |     | Fair Value1,2 |     | December 31, 
+ 2025         |   |     | December 31, 
+ 2024         |
+|:--------------------------------------------------|:----|:------------------------------------------|:----|:--------------|----:|:-------------|:--|----:|:-------------|
+| Assets:                                           |     |                                           |     |               |     |              |   |     |              |
+| Foreign currency contracts                        |     | Prepaid expenses and other current assets |     | $             | 115 |              | $ | 152 |              |
+| Foreign currency contracts                        |     | Other noncurrent assets                   |     |               |  18 |              |   |   8 |              |
+| Commodity contracts                               |     | Prepaid expenses and other current assets |     |               |   7 |              |   |   7 |              |
+| Commodity contracts                               |     | Assets held for sale                      |     |               |   3 |              |   |   — |              |
+| Total assets                                      |     |                                           |     | $             | 143 |              | $ | 167 |              |
+| Liabilities:                                      |     |                                           |     |               |     |              |   |     |              |
+| Foreign currency contracts                        |     | Accounts payable and accrued expenses     |     | $             |  66 |              | $ |  86 |              |
+| Foreign currency contracts                        |     | Other noncurrent liabilities              |     |               |   5 |              |   |  12 |              |
+| Foreign currency contracts                        |     | Liabilities held for sale                 |     |               |   5 |              |   |   — |              |
+| Commodity contracts                               |     | Accounts payable and accrued expenses     |     |               |  10 |              |   |  40 |              |
+| Commodity contracts                               |     | Other noncurrent liabilities              |     |               |   1 |              |   |   — |              |
+| Commodity contracts                               |     | Liabilities held for sale                 |     |               |   1 |              |   |   — |              |

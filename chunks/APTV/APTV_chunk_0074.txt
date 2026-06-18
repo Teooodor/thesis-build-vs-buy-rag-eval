@@ -1,0 +1,20 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+Third-party service providers are also utilized by the Enterprise Cybersecurity team to play a supporting role in incident response, threat intelligence, firewall management, vulnerability management and endpoint management and detection.
+
+Aptiv is also exposed to cybersecurity risks at third-parties, such as suppliers, customers, service providers and consultants. Third-party risk to the Company is identified through an internal third-party risk management process, which involves analyzing third parties for cybersecurity risk at onboarding and throughout the duration of their relationship with the Company. For third-parties with a high cyber risk, we also utilize external firms to monitor such third-parties for threats and to provide remediation support as needed.
+
+Product Cybersecurity
+
+The Company’s Product Cybersecurity team, led by the Product Cybersecurity Officer (“PCSO”), is responsible for assessing and managing the Company’s cybersecurity risk as it relates to Aptiv’s product portfolio. Risks are identified through threat intelligence, security testing, including penetration testing, audits and other processes defined by the Company’s product cybersecurity GRC program. The processes by which the Product Cybersecurity team manages automotive product security risks have been audited, assessed and certified as compliant with various applicable international regulatory standards by independent third-party auditors.
+
+#### Governance
+
+#### Enterprise Cybersecurity
+The Company’s Enterprise Cybersecurity Security Operation’s Center (“SOC”), which is supervised by the CISO, is responsible for identifying, assessing and managing the Company’s risks from cybersecurity threats, as well as for responding to cybersecurity incidents. The SOC management team carries a diverse array of applicable cybersecurity and information technology credentials and generally has over twenty years of experience in cybersecurity. When an infrastructure cybersecurity incident occurs, the SOC initiates communications to the appropriate groups within the Company, which may include various members of the Company’s management, including the Chief Executive Officer, Chief Financial Officer, Chief Legal Officer and Chief Operating Officer.
+
+<div align='center'>32</div>
+
+{32}------------------------------------------------
+
+Depending on the severity and the nature of the incident, an investigation and impact mitigation protocols may be triggered. External experts or agencies may also be engaged in accordance with the Company’s policies and procedures. Upon conclusion of the active investigation of an incident, the SOC is required to identify the cause of the incident, formally report to Company leadership, and initiate changes to protect against a recurrence of the incident, among other procedures.

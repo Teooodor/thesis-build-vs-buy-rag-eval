@@ -1,0 +1,36 @@
+[Company: NEWMONT Corp /DE/ | Ticker: NEM | Filing: 10-K]
+
+| ASSETS                                       |     |   |        |
+|:---------------------------------------------|:----|:--|-------:|
+| Cash and cash equivalents                    |     | $ |    668 |
+| Trade receivables                            |     |   |    212 |
+| Inventories                                  |     |   |    723 |
+| Stockpiles and ore on leach pads             |     |   |    113 |
+| Derivative assets                            |     |   |     42 |
+| Other current assets                         |     |   |    193 |
+| Current assets                               |     |   |  1,951 |
+| Property, plant and mine development, net(1) |     |   | 13,504 |
+| Investments(2)                               |     |   |    990 |
+| Stockpiles and ore on leach pads(3)          |     |   |    219 |
+| Deferred income tax assets(4)                |     |   |     75 |
+| Goodwill(5)                                  |     |   |  2,401 |
+| Derivative assets                            |     |   |    362 |
+| Other non-current assets(6)                  |     |   |    398 |
+| Total assets                                 |     |   | 19,900 |
+| LIABILITIES                                  |     |   |        |
+| Accounts payable                             |     |   |    344 |
+| Employee-related benefits                    |     |   |    143 |
+| Lease and other financing obligations        |     |   |     16 |
+| Debt                                         |     |   |  1,923 |
+| Other current liabilities                    |     |   |    333 |
+| Current liabilities                          |     |   |  2,759 |
+| Debt(7)                                      |     |   |  1,373 |
+| Lease and other financing obligations        |     |   |     35 |
+| Reclamation and remediation liabilities(8)   |     |   |    745 |
+| Deferred income tax liabilities(4)           |     |   |  1,236 |
+| Employee-related benefits                    |     |   |    192 |
+| Other non-current liabilities                |     |   |     11 |
+| Total liabilities                            |     |   |  6,351 |
+| Net assets acquired                          |     | $ | 13,549 |
+
+____________________________

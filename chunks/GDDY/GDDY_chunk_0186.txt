@@ -1,0 +1,15 @@
+[Company: GoDaddy Inc. | Ticker: GDDY | Filing: 10-K]
+
+|                                                                                 |     | Year Ended December 31, |  2025 |     |   |  2024 |     |   |    2023 |
+|:--------------------------------------------------------------------------------|:----|:------------------------|------:|:----|:--|------:|:----|:--|--------:|
+| Net income                                                                      |     | $                       | 875.0 |     | $ | 936.9 |     | $ | 1,375.6 |
+| Foreign exchange forward contracts gain (loss), net(1)                          |     |                         | -47.2 |     |   |  32.1 |     |   |   -24.3 |
+| Unrealized swap gain (loss), net(1)                                             |     |                         | -42.6 |     |   | -18.9 |     |   |   -43.3 |
+| Change in foreign currency translation adjustment(1)                            |     |                         | -13.5 |     |   |   8.1 |     |   |     0.6 |
+| Comprehensive income                                                            |     |                         | 771.7 |     |   | 958.2 |     |   | 1,308.6 |
+| Less: comprehensive income attributable to non-controlling interests            |     |                         |     — |     |   |     — |     |   |     1.0 |
+| Comprehensive income attributable to GoDaddy Inc.                               |     | $                       | 771.7 |     | $ | 958.2 |     | $ | 1,307.6 |
+| (1)Amounts are net of the provision (benefit) for income taxes reflected below: |     |                         |       |     |   |       |     |   |         |
+| Foreign exchange forward contracts gain (loss), net                             |     | $                       | -14.3 |     | $ |  10.0 |     | $ |    -5.5 |
+| Unrealized swap gain (loss), net                                                |     | $                       | -13.0 |     | $ |  -6.1 |     | $ |   -15.8 |
+| Foreign currency translation adjustment (net investment hedges)                 |     | $                       | -18.5 |     | $ |   8.0 |     | $ |    -9.2 |

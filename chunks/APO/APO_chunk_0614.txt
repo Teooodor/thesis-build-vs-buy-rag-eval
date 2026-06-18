@@ -1,0 +1,36 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+Option Model
+
+When an option model is used to determine fair value, the significant input used in the valuation model is the volatility rate applied to present value the projected cash flows. Increases in the volatility rate can significantly lower the fair value of an investment; conversely decreases in the volatility rate can significantly increase the fair value of an investment.
+
+Consolidated VIEs’ Investments
+
+The significant unobservable inputs used in the fair value measurement of the equity securities, bank loans and bonds are the discount rate and volatility rates applied in the valuation models. These inputs in isolation can cause significant increases or decreases in fair value, which would result in a significantly lower or higher fair value measurement. The discount and volatility rates are determined based on the market rates an investor would expect for a similar investment with similar risks.
+
+NAV
+
+Certain investments and investments of VIEs are valued using the NAV per share equivalent calculated by the investment manager as a practical expedient to determine an independent fair value.
+
+Retirement Services
+
+AFS, trading and equity securities
+
+Athene uses discounted cash flow models to calculate the fair value for certain fixed maturity and equity securities. The discount rate is a significant unobservable input because the credit spread includes adjustments made to the base rate. The base rate represents a market comparable rate for securities with similar characteristics. This excludes assets for which fair value is provided by independent broker quotes.
+
+<div align='center'>208</div>
+
+{208}------------------------------------------------
+
+#### APOLLO GLOBAL MANAGEMENT, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Mortgage loans
+
+Athene uses discounted cash flow models from independent commercial pricing services to calculate the fair value of its mortgage loan portfolio. The discount rate is a significant unobservable input. This approach uses market transaction information and client portfolio-oriented information, such as prepayments or defaults, to support the valuations. For mortgage loans that Athene has entered into an agreement to sell at a specified price, the fair value is based on the estimated proceeds of the sale.
+
+Interest sensitive contract liabilities – embedded derivative
+
+Significant unobservable inputs used in the indexed annuities embedded derivative of the interest sensitive contract liabilities valuation include:
+
+1. Nonperformance risk – For contracts Athene issues, it uses the credit spread, relative to the U.S. Treasury curve based on Athene’s public credit rating as of the valuation date. This represents Athene’s credit risk used in the fair value estimate of embedded derivatives.

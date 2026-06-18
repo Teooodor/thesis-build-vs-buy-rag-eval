@@ -1,0 +1,27 @@
+[Company: EQUIFAX INC | Ticker: EFX | Filing: 10-K]
+
+Our retirement and post-retirement pension plans are subject to financial market risks that could adversely affect our future results of operations and cash flows.
+
+We have significant retirement and post-retirement pension plan assets and obligations. The performance of the financial markets and interest rates impact our plan expenses, expected returns, and funding obligations. Significant decreases in interest rates, decreases in the fair value of plan assets and investment losses on plan assets will increase our funding obligations, and adversely impact our results of operations and cash flows.
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## ITEM 1C. CYBERSECURITY
+
+#### Risk Management and Strategy
+We are a global data, analytics and technology company. In the ordinary course of business, we collect, process, transmit and store sensitive data, including intellectual property, proprietary business information and personal information of consumers, employees and strategic partners. The secure operation of our information technology networks and systems, and of the processing and maintenance of this information, is critical to our business operations and strategy.
+
+Equifax has invested significantly to develop and maintain an information security program with processes, technology and controls to protect the information, systems and resources of the Company. We have a global Security team that operates under the leadership of our Chief Information Security Officer (“CISO”), including approximately 450cybersecurity professionals. The key elements of our information security program, including our cybersecurity risk management strategy, are described below.
+
+Security Controls Framework
+
+Equifax has implemented a unified security and privacy controls framework as our primary mechanism to establish strategic priorities related to cybersecurity, assess cybersecurity risk across the enterprise, comply with regulatory requirements and
+
+<div align='center'>25</div>
+
+{27}------------------------------------------------
+
+enhance security program maturity. Our unified security and privacy controls framework is based upon the National Institute of Standards and Technology's Cybersecurity Framework (NIST CSF) and Privacy Framework (NIST PF).
+
+Cybersecurity Incident Detection and Response Process

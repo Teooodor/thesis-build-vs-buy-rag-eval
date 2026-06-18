@@ -1,0 +1,17 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+| Adjusted net revenues (in millions)                                 |     | Year-Ended December 31, 
+ 2025                    |             |     | 2024 |             |     | 2023 |             |
+|:--------------------------------------------------------------------|:----|:------------------------|------------:|:----|:-----|------------:|:----|:-----|------------:|
+| Net revenues - GAAP                                                 |     | $                       |       6,205 |     | $    |       5,185 |     | $    |       4,340 |
+| Non-GAAP adjustments                                                |     |                         |             |     |      |             |     |      |             |
+| Currency diversification strategy, net                              |     |                         |           4 |     |      |          15 |     |      |          80 |
+| Mark-to-market on investments                                       |     |                         |         -56 |     |      |          48 |     |      |         -46 |
+| Remeasurement of TRA liability                                      |     |                         |           3 |     |      |           9 |     |      |          -7 |
+| Total non-GAAP adjustments                                          |     |                         |         -49 |     |      |          72 |     |      |          27 |
+| Adjusted net revenues                                               |     | $                       |       6,156 |     | $    |       5,257 |     | $    |       4,367 |
+| Adjusted income before income taxes (in millions)                   |     |                         |             |     |      |             |     |      |             |
+| Income before income taxes - GAAP                                   |     | $                       |       4,771 |     | $    |       3,695 |     | $    |       3,069 |
+| Non-GAAP adjustments                                                |     |                         |             |     |      |             |     |      |             |
+| Currency diversification strategy, net                              |     |                         |           4 |     |      |          15 |     |      |          80 |
+| Mark-to-market on investments                                       |     |                         |         -56 |     |      |          48 |     |      |         -46 |

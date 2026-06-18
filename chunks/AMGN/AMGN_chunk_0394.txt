@@ -1,0 +1,16 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+| December 31, 2025                                       |     | Derivative assets                             
+ Consolidated Balance Sheets locations         |     | Fair values |     |     | Derivative liabilities                            
+ Consolidated Balance Sheets locations             |     | Fair values |       |
+|:--------------------------------------------------------|:----|:----------------------------------------------|:----|:------------|----:|:----|:--------------------------------------------------|:----|:------------|------:|
+| Derivatives designated as hedging instruments:          |     |                                               |     |             |     |     |                                                   |     |             |       |
+| Foreign currency forward contracts                      |     | Other current assets/ Other noncurrent assets |     | $           | 195 |     | Accrued liabilities/ Other noncurrent liabilities |     | $           |   213 |
+| Cross-currency swap contracts                           |     | Other current assets/ Other noncurrent assets |     |             |  48 |     | Accrued liabilities/ Other noncurrent liabilities |     |             |   320 |
+| Interest rate swap contracts                            |     | Other current assets/ Other noncurrent assets |     |             |   — |     | Accrued liabilities/ Other noncurrent liabilities |     |             |   293 |
+| Total derivatives designated as hedging instruments     |     |                                               |     |             | 243 |     |                                                   |     |             |   826 |
+| Derivatives not designated as hedging instruments:      |     |                                               |     |             |     |     |                                                   |     |             |       |
+| Foreign currency forward contracts                      |     | Other current assets                          |     |             |   1 |     | Accrued liabilities                               |     |             |     1 |
+| Total derivatives not designated as hedging instruments |     |                                               |     |             |   1 |     |                                                   |     |             |     1 |
+| Total derivatives                                       |     |                                               |     | $           | 244 |     |                                                   |     | $           |   827 |
+|                                                         |     | Derivative assets                             |     |             |     |     | Derivative liabilities                            |     |             |       |

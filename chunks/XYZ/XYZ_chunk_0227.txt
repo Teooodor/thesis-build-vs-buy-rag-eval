@@ -1,0 +1,21 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+The Company’s bitcoin for operating purposes is initially recorded at cost, inclusive of transaction costs, and the Company uses ‘first-in, first-out’ as its method of determining the cost basis. Subsequent to purchase, any sales related to bitcoin occur at its current market price, plus a small margin. As such, any change in fair value of bitcoin purchased and sold for customer orders is captured within bitcoin ecosystem revenue. Given the small amount of bitcoin for operating purposes held at any time, and that the bitcoin is held for a relatively short period of time, typically being purchased and sold within a day, the changes in fair value are not material to the Company.
+
+Bitcoin trades in an active market which is not centrally managed or provided by one particular exchange. We determine the fair value of bitcoin at each period end in accordance with ASC 820, Fair Value Measurement, based on observed prices from active exchanges that the Company has determined are its principal market for bitcoin.
+
+Refer to Note 12, Other Consolidated Balance Sheet Components (Non-Current) and Note 13, Bitcoin , for more information.
+
+Bitcoin Held for Other Parties
+
+The Company adopted the SEC's Staff Accounting Bulletin No. 121 ("SAB 121"), in June 2022. SAB 121 expressed the views of the SEC staff regarding the accounting for obligations to safeguard crypto-assets an entity holds for users of its crypto platform and requires entities that hold crypto-assets on behalf of platform users to recognize a liability to reflect the entity’s obligation to safeguard the crypto-assets held for its platform users.
+
+In January 2025, the SEC staff released Staff Accounting Bulletin No. 122 (“SAB 122”), which rescinded SAB 121. The Company early adopted SAB 122 as of December 31, 2024, resulting in the Company derecognizing the previously recognized safeguarding obligation liability related to bitcoin held for other parties and the corresponding safeguarding asset related to bitcoin held for other parties. Refer to the Recent Accounting Pronouncements section below for further information.
+
+<div align='center'>107</div>
+
+{107}------------------------------------------------
+
+Property and Equipment
+
+Property and equipment are recorded at historical cost less accumulated depreciation, which is computed on a straight-line basis over the asset’s estimated useful life. The estimated useful lives of property and equipment are described below:

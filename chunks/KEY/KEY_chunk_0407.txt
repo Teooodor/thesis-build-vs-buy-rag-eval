@@ -1,0 +1,19 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| As of December 31, 2023            
+ Dollars in millions                
+ LOAN TYPE                          |     | Current |     |     | 30-89 Days 
+ Past Due   |    |     | 90 and Greater 
+ Days Past Due  |   |     | Total |     |
+|:-----------------------------------|:----|:--------|----:|:----|:-----------|---:|:----|:---------------|--:|:----|:------|----:|
+| Commercial and Industrial          |     | $       | 238 |     | $          | 25 |     | $              | — |     | $     | 263 |
+| Commercial real estate             |     |         |     |     |            |    |     |                |   |     |       |     |
+| Commercial mortgage                |     |         |   6 |     |            |  — |     |                | — |     |       |   6 |
+| Total commercial real estate loans |     | $       | 244 |     | $          | 25 |     | $              | — |     | $     | 269 |
+| Total commercial loans             |     | $       | 244 |     | $          | 25 |     | $              | — |     | $     | 269 |
+| Real estate — residential mortgage |     | $       |   9 |     | $          |  1 |     | $              | — |     | $     |  10 |
+| Home equity loans                  |     |         |   8 |     |            |  — |     |                | 1 |     |       |   9 |
+| Other consumer loans               |     |         |   3 |     |            |  — |     |                | — |     |       |   3 |
+| Credit cards                       |     |         |   3 |     |            |  1 |     |                | — |     |       |   4 |
+| Total consumer loans               |     | $       |  23 |     | $          |  2 |     | $              | 1 |     | $     |  26 |
+| Total loans                        |     | $       | 267 |     | $          | 27 |     | $              | 1 |     | $     | 295 |

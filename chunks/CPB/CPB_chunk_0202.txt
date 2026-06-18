@@ -1,0 +1,30 @@
+[Company: CAMPBELL'S Co | Ticker: CPB | Filing: 10-K]
+
+The following table shows the effects of our derivative instruments not designated as hedges in the Consolidated Statements of Earnings:
+
+|                                 | (Millions) |                         | Location of Loss (Gain) 
+ Recognized in Earnings  |   | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------------------------|:-----------|:------------------------|:------------------------|:--|-----:|:----|:--|-----:|:----|:--|-----:|
+| Foreign exchange contracts      |            | Cost of products sold   |                         | $ |   -3 |     | $ |   -1 |     | $ |    — |
+| Commodity contracts             |            | Cost of products sold   |                         |   |  -10 |     |   |   14 |     |   |  -27 |
+| Deferred compensation contracts |            | Administrative expenses |                         |   |   -9 |     |   |   -8 |     |   |   -4 |
+| Total                           |            |                         |                         | $ |  -22 |     | $ |    5 |     | $ |  -31 |
+
+#### 15. Fair Value Measurements
+We categorize financial assets and liabilities based on the following fair value hierarchy:
+
+• Level 1: Observable inputs that reflect quoted prices (unadjusted) for identical assets or liabilities in active markets.
+
+• Level 2: Inputs other than quoted prices included in Level 1 that are observable for the asset or liability through corroboration with observable market data.
+
+• Level 3: Unobservable inputs, which are valued based on our estimates of assumptions that market participants would use in pricing the asset or liability.
+
+Fair value is defined as the exit price, or the amount that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants as of the measurement date. When available, we use unadjusted quoted market prices to measure the fair value and classify such items as Level 1. If quoted market prices are not available, we base fair value upon internally developed models that use current market-based or independently sourced market parameters such as
+
+<div align='center'>72</div>
+
+{72}------------------------------------------------
+
+interest rates and currency rates. Included in the fair value of derivative instruments is an adjustment for credit and nonperformance risk.
+
+Assets and Liabilities Measured at Fair Value on a Recurring Basis

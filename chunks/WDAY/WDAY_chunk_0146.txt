@@ -1,0 +1,25 @@
+[Company: Workday, Inc. | Ticker: WDAY | Filing: 10-K]
+
+Derivative Financial Instruments and Hedging Activities
+
+We use derivative financial instruments to manage foreign currency exchange risk. Derivative instruments are measured at fair value and recorded as either an asset or liability on the Consolidated Balance Sheets. Gains and losses resulting from changes in fair value are accounted for depending on the use of the derivative and whether it is designated and qualifies for hedge accounting. For derivative instruments designated as cash flow hedges (“cash flow hedges”), which we use to hedge a portion of our forecasted foreign currency revenue and expense transactions, the gains or losses are recorded in AOCI on the Consolidated Balance Sheets and subsequently reclassified to the same line item as the hedged transaction on the Consolidated Statements of Operations in the same period that the hedged transaction affects earnings. The effectiveness of the cash flow hedges is assessed quantitatively using regression at inception of the hedge and on an ongoing basis. For derivative instruments not designated as hedging instruments (“non-designated hedges”), which we use to hedge a portion of our net outstanding monetary assets and liabilities, the gains or losses are recorded in Other income, net on the Consolidated Statements of Operations in the period incurred. Cash flows from the settlement of forward contracts designated as cash flow hedges and non-designated hedges are classified as operating activities on the Consolidated Statements of Cash Flows.
+
+Our foreign currency contracts are classified within Level 2 of the fair value hierarchy because the valuation inputs are based on quoted prices and market observable data of similar instruments in active markets, such as currency spot and forward rates.
+
+Property and Equipment
+
+Property and equipment are stated at cost less accumulated depreciation, except for land which is stated at cost. Depreciation is recorded using the straight-line method over the estimated useful lives of the assets as shown in the table below.
+
+| Computers, equipment, and software                |     | 2-10years                                     |
+| Buildings                                         |     | 10-60years                                    |
+| Leasehold improvements                            |     | shorter of the related lease term orten years |
+| Furniture, fixtures, and transportation equipment |     | 5-12years                                     |
+| Land improvements                                 |     | 15years                                       |
+
+<div align='center'>65</div>
+
+{67}------------------------------------------------
+
+Table of Contents
+
+Business Combinations

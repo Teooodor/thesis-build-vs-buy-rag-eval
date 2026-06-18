@@ -1,0 +1,18 @@
+[Company: FIRST SOLAR, INC. | Ticker: FSLR | Filing: 10-K]
+
+The following table presents the pretax amounts reclassified from accumulated other comprehensive loss into our consolidated statements of operations for the years ended December 31, 2025, 2024, and 2023 (in thousands):
+
+| Comprehensive Income Components                 
+ Foreign currency translation adjustment:        |     | Income Statement Line Item |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:------------------------------------------------|:----|:---------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Foreign currency translation adjustment         |     | Cost of sales              |     | $    |      — |     | $    |      — |     | $    |    146 |
+| Foreign currency translation adjustment         |     | Other expense, net         |     |      | -2,191 |     |      | -4,664 |     |      | -1,766 |
+| Total foreign currency translation adjustment   |     |                            |     |      | -2,191 |     |      | -4,664 |     |      | -1,620 |
+| Unrealized gain (loss) on marketable securities |     | Other expense, net         |     |      |      — |     |      |     11 |     |      |     -9 |
+| Unrealized loss on derivative instruments:      |     |                            |     |      |        |     |      |        |     |      |        |
+| Commodity swap contracts                        |     | Cost of sales              |     |      |   -366 |     |      | -2,323 |     |      | -6,726 |
+| Total loss reclassified                         |     |                            |     | $    | -2,557 |     | $    | -6,976 |     | $    | -8,355 |
+
+21. Segment and Geographical Information
+
+First Solar operates as onebusiness, which involves the design, manufacture, and sale of CdTe solar modules, which convert sunlight into electricity. Third-party customers of this segment include system developers, independent power producers, utilities, commercial and industrial companies, large corporate energy buyers, and other system owners and operators. Our business is managed by our Chief Executive Officer, who is also considered our chief operating decision maker(“CODM”).

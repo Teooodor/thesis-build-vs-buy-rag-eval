@@ -1,0 +1,12 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+| Facility Name                 |     | Location   |     | Commodity Handled                     |     | Interest |     |   |     | Gross Storage Capacity (MBbl) |        |     | Gross Rack Capacity (MB/D) |    |     |
+| Albuquerque                   |     | New Mexico |     | Refined Petroleum Products            |     |          | 100 | % |     |                               |    274 |     |                            | 20 |     |
+| Amarillo                      |     | Texas      |     | Refined Petroleum Products            |     |          | 100 |   |     |                               |    296 |     |                            | 23 |     |
+| Beaumont                      |     | Texas      |     | Crude Oil, Refined Petroleum Products |     |          | 100 |   |     |                               | 16,800 |     |                            |  8 |     |
+| Billings                      |     | Montana    |     | Refined Petroleum Products            |     |          | 100 |   |     |                               |     81 |     |                            | 12 |     |
+| Billings Crude                |     | Montana    |     | Crude Oil                             |     |          | 100 |   |     |                               |    236 |     |                            |    | N/A |
+| Borger                        |     | Texas      |     | Crude Oil                             |     |          | 100 |   |     |                               |  1,068 |     |                            |    | N/A |
+| Bozeman                       |     | Montana    |     | Refined Petroleum Products            |     |          | 100 |   |     |                               |    134 |     |                            |  5 |     |
+| Buffalo Crude                 |     | Montana    |     | Crude Oil                             |     |          | 100 |   |     |                               |    303 |     |                            |    | N/A |
+| Casper                        |     | Wyoming    |     | Refined Petroleum Products            |     |          | 100 |   |     |                               |    365 |     |                            |  7 |     |

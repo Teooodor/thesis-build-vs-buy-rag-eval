@@ -1,0 +1,17 @@
+[Company: Ingersoll Rand Inc. | Ticker: IR | Filing: 10-K]
+
+| Tax Attributes to be Carried Forward      |     | Tax Benefit |       |     | Valuation Allowance |        |     | Carryforward Period Ends |
+|:------------------------------------------|:----|:------------|------:|:----|:--------------------|-------:|:----|-------------------------:|
+| U.S. federal net operating loss           |     | $           |   1.9 |     | $                   |   -0.1 |     |                2032-2038 |
+| U.S. federal capital loss                 |     |             |   0.6 |     |                     |   -0.6 |     |                     2028 |
+| U.S. federal tax credit                   |     |             |  50.9 |     |                     |  -50.9 |     |                2026-2035 |
+| Alternative minimum tax credit            |     |             |   0.4 |     |                     |   -0.4 |     |                Unlimited |
+| U.S. state and local net operating losses |     |             |   6.2 |     |                     |   -0.7 |     |                2027-2042 |
+| U.S. state capital loss                   |     |             |   0.3 |     |                     |   -0.1 |     |                     2028 |
+| Non U.S. net operating losses             |     |             |  70.3 |     |                     |  -36.8 |     |           2026-Unlimited |
+| Non U.S. capital losses                   |     |             |   0.7 |     |                     |      — |     |                Unlimited |
+| Excess interest                           |     |             |  14.1 |     |                     |  -12.9 |     |                Unlimited |
+| Other deferred tax assets                 |     |             |   4.9 |     |                     |   -4.9 |     |                Unlimited |
+| Total tax carryforwards                   |     | $           | 150.3 |     | $                   | -107.4 |     |                          |
+
+A reconciliation of the changes in the valuation allowance for deferred tax assets for the years ended December 31, 2025, 2024 and 2023 are as follows.

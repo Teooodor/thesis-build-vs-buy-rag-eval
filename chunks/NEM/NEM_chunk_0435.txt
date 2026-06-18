@@ -1,0 +1,28 @@
+[Company: NEWMONT Corp /DE/ | Ticker: NEM | Filing: 10-K]
+
+<div align='center'>99</div>
+
+{101}------------------------------------------------
+
+Our financial position was as follows:
+
+|                                                               |     |   | At December 31, 2025 |     |   | At December 31, 2024 |
+|:--------------------------------------------------------------|:----|:--|---------------------:|:----|:--|---------------------:|
+| Cash and cash equivalents                                     |     | $ |                7,647 |     | $ |                3,619 |
+| Cash and cash equivalents included in assets held for sale(1) |     |   |                    — |     |   |                   45 |
+| Available borrowing capacity on revolving credit facilities   |     |   |                4,000 |     |   |                4,000 |
+| Total liquidity                                               |     | $ |               11,647 |     | $ |                7,664 |
+| Net debt (cash)(2)                                            |     | $ |               -2,058 |     | $ |                5,308 |
+
+#### ____________________________
+
+(1) During the first quarter of 2024, certain non-core assets were determined to meet the criteria for assets held for sale. As a result, the related Cash and cash equivalents was reclassified to Assets held for sale . At December 31, 2025, no amounts relating to Cash and cash equivalents and restricted cash remained in Assets held for sale . Refer to Note 3 to the Consolidated Financial Statements for additional information.
+
+(2) Net debt is a non-GAAP financial measure. Refer to Non-GAAP Financial Measures, below.
+
+#### Cash Flows
+|                                                                              |     | Year Ended December 31, |   2025 |     |   |   2024 |
+|:-----------------------------------------------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|
+| Net cash provided by (used in) operating activities of continuing operations |     | $                       | 10,334 |     | $ |  6,318 |
+| Net cash provided by (used in) investing activities of continuing operations |     | $                       |    606 |     | $ | -2,855 |
+| Net cash provided by (used in) financing activities                          |     | $                       | -7,040 |     | $ | -2,953 |

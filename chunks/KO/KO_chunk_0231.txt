@@ -1,0 +1,25 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+<div align='center'>82</div>
+
+{84}------------------------------------------------
+
+The following table summarizes the pretax impact that changes in the fair values of derivatives designated as fair value hedges had on income (in millions):
+
+| Hedging Instruments and Hedged Items         
+ 2025                                         |     | Financial Statement Line Item Impacted |     |   |      | Gain (Loss)          
+ Recognized in Income |
+|:---------------------------------------------|:----|:---------------------------------------|:----|:--|-----:|:---------------------|
+| Interest rate contracts                      |     | Interest expense                       |     | $ |  303 |                      |
+| Fixed-rate debt                              |     | Interest expense                       |     |   | -292 |                      |
+| Net impact of fair value hedging instruments |     |                                        |     | $ |   11 |                      |
+| 2024                                         |     |                                        |     |   |      |                      |
+| Interest rate contracts                      |     | Interest expense                       |     | $ |  173 |                      |
+| Fixed-rate debt                              |     | Interest expense                       |     |   | -170 |                      |
+| Net impact of fair value hedging instruments |     |                                        |     | $ |    3 |                      |
+| 2023                                         |     |                                        |     |   |      |                      |
+| Interest rate contracts                      |     | Interest expense                       |     | $ |  609 |                      |
+| Fixed-rate debt                              |     | Interest expense                       |     |   | -591 |                      |
+| Net impact of fair value hedging instruments |     |                                        |     | $ |   18 |                      |
+
+The following table summarizes the amounts recorded in our consolidated balance sheets related to hedged items in fair value hedging relationships (in millions):

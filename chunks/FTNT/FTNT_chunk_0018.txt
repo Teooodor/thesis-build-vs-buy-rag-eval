@@ -1,0 +1,17 @@
+[Company: Fortinet, Inc. | Ticker: FTNT | Filing: 10-K]
+
+The components included in our products are sourced from various suppliers by us or, more frequently, by our contract manufacturers. Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.
+
+We have no long-term contracts related to the manufacturing of our ASICs or other components that guarantee any capacity or pricing terms.
+
+Additionally, we manage global memory component supply through diversified sourcing arrangements, strategic inventory planning and coordination with key supply chain partners. Memory components are obtained from multiple suppliers, and we continuously monitor availability, lead times and logistics conditions to support manufacturing continuity and delivery schedules. These actions are intended to mitigate supply volatility and maintain operational flexibility.
+
+<div align='center'>6</div>
+
+{9}------------------------------------------------
+
+Our supply chain plays a critical role in providing safety for our customers and protection for our brand. Supply chain security management begins with establishing control of a qualified supplier base, which provides qualified and trusted components for use in design, development, manufacturing and post-sale product support.
+
+Our Trusted Supplier Program (“TSP”) was developed in accordance with the requirements defined in National Institute of Standards and Technology Special Publications (“NIST SP”) 800-161 Supply Chain Risk Management Practices for Federal Information Systems and Organizations and other directives as periodically established by the U.S. government for securing the Information and Communication Technology Services supply chain, in response to increasing customer demand for transparency in the security of the hardware, firmware and software that is included in our products and to comply with U.S. government directives.
+
+We conduct a thorough security assessment of our key TSP partners to ensure they satisfactorily comply with applicable controls established by NIST SP 800-161, and work side by side with them to remediate gaps and monitor their security posture.

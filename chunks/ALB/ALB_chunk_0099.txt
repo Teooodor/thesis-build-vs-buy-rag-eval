@@ -1,0 +1,27 @@
+[Company: ALBEMARLE CORP | Ticker: ALB | Filing: 10-K]
+
+• Mineral reserves are reported exclusive of mineral resources.
+
+• Mineral reserves are reported on a dry basis
+
+• Mineral reserves are reported considering a nominal set of assumptions for reporting purposes:
+
+• Based on a selling price of $1,300/metric tonne for chemical grade concentrate (6% Li2O), and concentrate transport and selling cost of $44.4/metric tonne. The selling price represents the Fastmarkets cost, insurance and freight (“CIF”) China/Korea/Japan (“CKJ”) low-case 10-year average price.
+
+• Mineral reserves modifying factors result in ore loss of approximately 3% and dilution of approximately 6.3%.
+
+• Material with a Li2O grade greater than or equal to 0.5% is included in the life of mine plan as potential plant feed. A blended feed to meet the iron oxide specifications is schedule as part of the life of mine plan and only material that is fed into the plant is reported as mineral reserves.
+
+• The economic cut-off grade calculation is based on $1.85/metric tonne-ore incremental ore mining cost, $34.44/metric tonne-ore processing cost, $9.33/metric tonne-ore general and administrative cost and $12.62/metric tonne sustaining capital cost.
+
+• The price, cost and mass yield parameters produce a calculated economic cut-off grade of 0.5% Li2O.
+
+<div align='center'>40</div>
+
+{41}------------------------------------------------
+
+| Albemarle Corporation and Subsidiaries |
+
+• The mass yield for ore processed through the chemical and technical plants is estimated based on formulas that vary depending on the Li2O%. For chemical grade plant 1, the formula is mass yield % = 9.362 × Feed Li2O%^1.319. For chemical grade plant 2 and chemical grade plant 3, the formula is mass yield % = (9.362 × Feed Li2O%^1.319) + (Feed Li2O% × 0.57). The tailings storage facility formula is mass yield % = 41.4 and the TRP formula is mass yield % = 9.7.
+
+• Costs estimated in Australian Dollars were converted to U.S. dollars based on an exchange rate of AUD 1.00:$0.66.

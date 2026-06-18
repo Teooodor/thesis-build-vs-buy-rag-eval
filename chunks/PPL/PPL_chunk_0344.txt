@@ -1,0 +1,15 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Income Tax Expense (Benefit)                    |     | 2025 |    |     | 2024 |     |     | 2023 |     |
+|:------------------------------------------------|:----|:-----|---:|:----|:-----|----:|:----|:-----|----:|
+| Current - Federal                               |     | $    | 83 |     | $    |  87 |     | $    |  73 |
+| Current - State                                 |     |      | 16 |     |      |  17 |     |      |  13 |
+| Total Current Expense (Benefit)                 |     |      | 99 |     |      | 104 |     |      |  86 |
+| Deferred - Federal                              |     |      | -4 |     |      | -15 |     |      | -11 |
+| Deferred - State                                |     |      |  6 |     |      |   2 |     |      |   4 |
+| Total Deferred Expense (Benefit)                |     |      |  2 |     |      | -13 |     |      |  -7 |
+| Amortization of investment tax credit - Federal |     |      | -2 |     |      |  -2 |     |      |  -2 |
+| Total income tax expense (benefit)              |     | $    | 99 |     | $    |  89 |     | $    |  77 |
+| Total income tax expense (benefit) - Federal    |     | $    | 77 |     | $    |  70 |     | $    |  60 |
+| Total income tax expense (benefit) - State      |     |      | 22 |     |      |  19 |     |      |  17 |
+| Total income tax expense (benefit)              |     | $    | 99 |     | $    |  89 |     | $    |  77 |

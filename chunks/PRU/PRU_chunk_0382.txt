@@ -1,0 +1,13 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+2. SIGNIFICANT ACCOUNTING POLICIES AND PRONOUNCEMENTS
+
+ASSETS
+
+Fixed maturities, available-for-sale, at fair value (“AFS debt securities”) includes bonds, notes and redeemable preferred stock that are carried at fair value. See Note 6 for additional information regarding the determination of fair value. The purchased cost of fixed maturities is adjusted for amortization of premiums and accretion of discounts to maturity or, if applicable, call date.
+
+AFS debt securities, where fair value is below amortized cost, are reviewed quarterly to determine whether the amortized cost basis of the security is recoverable. For mortgage-backed and asset-backed AFS debt securities, a credit impairment will be recognized in earnings as an allowance for credit losses and reported in “Realized investment gains (losses), net,” to the extent the amortized cost exceeds the net present value of projected future cash flows (the “net present value”) for the security.
+
+For all other AFS debt securities, qualitative factors are first considered including, but not limited to, the extent of the decline and the reasons for the decline in value (e.g., credit events, currency or interest-rate related, including general credit spread widening), and the financial condition of the issuer. If analysis of these qualitative factors results in the security needing to be impaired, a credit impairment will be recognized in earnings as an allowance for credit losses and reported in “Realized investment gains (losses), net,” to the extent the amortized cost exceeds the net present value of projected future cash flows (the “net present value”) for the security.
+
+A credit impairment recorded cannot exceed the difference between the amortized cost and fair value of the respective security. The net present value used to measure a credit impairment is calculated by discounting the Company’s best estimate of projected future cash flows at the effective interest rate implicit in the AFS debt security at the date of acquisition. Once the Company has deemed all or a portion of the amortized cost uncollectible, the allowance is removed from the balance sheet by writing down the amortized cost basis of the AFS debt security. Any amount of an AFS debt security’s change in fair value not recorded as an allowance for credit losses will be recorded in Other Comprehensive Income (loss) (“OCI”).

@@ -1,0 +1,16 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+The following is a rollforward of the Company’s goodwill by segment:
+
+| ($ in millions)                        |     | Water Quality |       |     | Product Quality & Innovation |       |     | Total |       |
+|:---------------------------------------|:----|:--------------|------:|:----|:-----------------------------|------:|:----|:------|------:|
+| Balance, January 1, 2024               |     | $             | 1,305 |     | $                            | 1,228 |     | $     | 2,533 |
+| Attributable to 2024 acquisitions      |     |               |     — |     |                              |   243 |     |       |   243 |
+| Foreign currency translation and other |     |               |   -49 |     |                              |   -34 |     |       |   -83 |
+| Balance, December 31, 2024             |     |               | 1,256 |     |                              | 1,437 |     |       | 2,693 |
+| Attributable to 2025 acquisitions      |     |               |    23 |     |                              |     — |     |       |    23 |
+| Attributable to 2025 divestitures      |     |               |     — |     |                              |    -2 |     |       |    -2 |
+| Foreign currency translation and other |     |               |    63 |     |                              |    61 |     |       |   124 |
+| Balance, December 31, 2025             |     | $             | 1,342 |     | $                            | 1,496 |     | $     | 2,838 |
+
+Finite-lived intangible assets are amortized over their legal or estimated useful life. The following summarizes the gross carrying value and accumulated amortization for each major category of intangible assets as of December 31:

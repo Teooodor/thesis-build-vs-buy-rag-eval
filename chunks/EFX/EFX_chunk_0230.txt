@@ -1,0 +1,9 @@
+[Company: EQUIFAX INC | Ticker: EFX | Filing: 10-K]
+
+The total income tax benefit recognized for stock-based compensation expense was $ 19.0million, $ 19.6million and $ 17.3million for the twelve months ended December 31, 2025, 2024 and 2023, respectively.
+
+Stock Options. The Omnibus Plans provide that qualified and nonqualified stock options may be granted to officers and other employees. The Omnibus Plans require that stock options be granted at exercise prices not less than market value on the date of grant. Generally, stock options are subject to ratable vesting for periods of up to three yearsbased on service, with 33.3% vesting for each year of completed service, and expire ten yearsfrom the grant date.
+
+We use the binomial model to calculate the fair value of stock options granted. The binomial model incorporates assumptions regarding anticipated employee exercise behavior, expected stock price volatility, dividend yield and risk-free interest rate. Anticipated employee exercise behavior and expected post-vesting cancellations over the contractual term used in the binomial model were primarily based on historical exercise patterns. These historical exercise patterns indicated there was not significantly different exercise behavior between employee groups. For our expected stock price volatility assumption, we weighted historical volatility and implied volatility. We used daily observations for historical volatility, while our implied volatility assumption was based on actively traded options related to our common stock. The expected term is derived from the binomial model based on assumptions incorporated into the binomial model as described above.
+
+The fair value for stock options granted during the twelve months ended December 31, 2025, 2024 and 2023 was estimated at the date of grant using the binomial model with the following weighted-average assumptions:

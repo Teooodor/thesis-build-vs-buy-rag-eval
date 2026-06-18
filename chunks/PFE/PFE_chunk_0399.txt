@@ -1,0 +1,20 @@
+[Company: PFIZER INC | Ticker: PFE | Filing: 10-K]
+
+(a) Market price of our underlying common stock less exercise price.
+
+(b) The number of options expected to vest takes into account an estimate of expected forfeitures.
+
+Note 14. Earnings Per Common Share Attributable to Pfizer Inc. Common Shareholders
+
+| The following presents the detailed calculation of EPS:                           
+ (MILLIONS)                                                                        |     | Year Ended December 31, |       | 2025 |     |   |       | 2024 |     |   |       | 2023 |
+|:----------------------------------------------------------------------------------|:----|:------------------------|------:|:-----|:----|:--|------:|:-----|:----|:--|------:|:-----|
+| EPS Numerator                                                                     |     |                         |       |      |     |   |       |      |     |   |       |      |
+| Income from continuing operations attributable to Pfizer Inc. common shareholders |     | $                       | 7,745 |      |     | $ | 8,020 |      |     | $ | 2,134 |      |
+| Discontinued operations––net of tax                                               |     |                         |    25 |      |     |   |    11 |      |     |   |   -15 |      |
+| Net income attributable to Pfizer Inc. common shareholders                        |     | $                       | 7,771 |      |     | $ | 8,031 |      |     | $ | 2,119 |      |
+| EPS Denominator                                                                   |     |                         |       |      |     |   |       |      |     |   |       |      |
+| Weighted-average common shares outstanding––Basic                                 |     |                         | 5,683 |      |     |   | 5,664 |      |     |   | 5,643 |      |
+| Common-share equivalents                                                          |     |                         |    31 |      |     |   |    36 |      |     |   |    66 |      |
+| Weighted-average common shares outstanding––Diluted                               |     |                         | 5,713 |      |     |   | 5,700 |      |     |   | 5,709 |      |
+| Anti-dilutive common stock equivalents(a)                                         |     |                         |    11 |      |     |   |    24 |      |     |   |     9 |      |

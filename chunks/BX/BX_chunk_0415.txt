@@ -1,0 +1,23 @@
+[Company: Blackstone Inc. | Ticker: BX | Filing: 10-K]
+
+| • |     | Level III — Pricing inputs are unobservable for the financial instruments and includes situations where there is little, if any, market activity for the financial instrument. The inputs into the determination of fair value require significant management judgment or estimation. Financial instruments that are included in this category generally include private investments in the equity of operating companies, real estate properties, distressed debt andnon-investmentgrade residual interests in securitizations, investments innon-consolidatedCLOs and certainover-the-counterderivatives where the fair value is based on unobservable inputs. For certain investments where the fair value is not readily determinable, net asset value (“NAV”) is applied as a practical expedient. |
+
+In certain cases, the inputs used to measure fair value may fall into different levels of the fair value hierarchy. In such cases, the determination of which category within the fair value hierarchy is appropriate for any given financial instrument is based on the lowest level of input that is significant to the fair value measurement. Blackstone’s assessment of the significance of a particular input to the fair value measurement in its entirety requires judgment and considers factors specific to the financial instrument.
+
+1 64
+
+{328}------------------------------------------------
+
+{329}------------------------------------------------
+
+**Blackstone Inc. Notes to Consolidated Financial Statements—Continued (All Dollars are in Thousands, Except Share and Per Share Data, Except Where Noted)
+
+Level II Valuation Techniques
+
+Financial instruments classified within Level II of the fair value hierarchy comprise debt instruments, debt securities sold, not yet purchased and certain equity securities and derivative instruments valued using observable inputs.
+
+The valuation techniques used to value financial instruments classified within Level II of the fair value hierarchy are as follows:**
+
+| • |     | Debt Instruments and Equity Securities are valued on the basis of prices from an orderly transaction between market participants including those provided by reputable dealers or pricing services. In determining the value of a particular investment, pricing services may use certain information with respect to transactions in such investments, quotations from dealers, pricing matrices and market transactions in comparable investments and various relationships between investments. The valuation of certain equity securities is based on an observable price for an identical security adjusted for the effect of a restriction. |
+
+| • |     | Freestanding Derivatives are valued using contractual cash flows and observable inputs comprising yield curves, foreign currency rates and credit spreads. |

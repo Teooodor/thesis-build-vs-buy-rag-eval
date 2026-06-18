@@ -1,0 +1,23 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+| o | Comparing historical and current sales incentive data for eligible products in the following manner: |
+
+| ◾ | Type and number of programs |
+
+| ◾ | Geography |
+
+| ◾ | Program size and duration. |
+
+Allowance for Credit Losses – Refer to Notes 2 and 11 to the financial statements Critical Audit Matter Description The allowance for credit losses is an estimate of the credit losses expected over the life of the Company’s receivable portfolio. Non-performing receivables are included in the estimate of expected credit losses. The allowance is measured on a collective basis for receivables with similar risk characteristics. Receivables that do not share risk characteristics are evaluated on an individual basis. Risk characteristics include:
+
+| ● | finance product category |
+
+| ● | market |
+
+| ● | geography |
+
+| ● | credit risk |
+
+| ● | remaining balance |
+
+The Company utilizes linear regression models to estimate the expected credit losses for large and complex retail customer receivable pools, which represent more than 90 percent of retail customer receivables. These statistical models utilize independent variables, or predictive features, to estimate lifetime default rates, which are subsequently adjusted for expected recoveries to arrive at lifetime credit loss estimates. Independent variables included in the models vary by product, but can include credit quality at time of application, remaining account balance, delinquency status, and various economic factors, such as commodity prices, employment levels, and housing data. The economic factors include forward-looking conditions over the reasonable and supportable forecast period. Management reviews each model’s output quarterly, and qualitative adjustments are incorporated as necessary. We identified the allowance for credit losses estimated by the linear regression models and related independent variables and qualitative adjustments used in determining the Company’s United States and Canada retail customer receivable portfolios as a critical audit matter because determining the appropriate methodology and assumptions used in the estimate requires significant judgment by management. Given the subjective nature and judgment applied by management to determine the allowance for credit losses, auditing the methodology and assumptions requires a high degree of auditor judgment and an increased extent of effort, including the need to involve credit specialists. How the Critical Audit Matter Was Addressed in the Audit Our audit procedures to test the allowance for credit losses estimated for the Company’s United States and Canada retail customer receivable portfolio by the linear regression models and related independent variables and qualitative adjustments included the following, among others:

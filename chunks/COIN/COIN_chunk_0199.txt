@@ -1,0 +1,20 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+The following table provides a reconciliation of net income to Adjusted EBITDA (in thousands):
+
+|                                                          |     | Year Ended December 31, |     |   |      2025 |     |   |      2024 |
+|:---------------------------------------------------------|:----|:------------------------|:----|:--|----------:|:----|:--|----------:|
+| Net income                                               |     |                         |     | $ | 1,260,327 |     | $ | 2,579,066 |
+| Adjusted to exclude the following:                       |     |                         |     |   |           |     |   |           |
+| Provision for income taxes                               |     |                         |     |   |   261,738 |     |   |   363,578 |
+| Interest expense                                         |     |                         |     |   |    85,413 |     |   |    80,645 |
+| Depreciation and amortization                            |     |                         |     |   |   188,428 |     |   |   127,518 |
+| Stock-based compensation expense                         |     |                         |     |   |   839,440 |     |   |   912,838 |
+| Data Theft Incident losses, net                          |     |                         |     |   |   345,179 |     |   |         — |
+| Losses (gains) on crypto assets held for investment, net |     |                         |     |   |   528,857 |     |   |  -687,055 |
+| Other income, net(1)                                     |     |                         |     |   |  -700,894 |     |   |   -29,074 |
+| Adjusted EBITDA                                          |     |                         |     | $ | 2,808,488 |     | $ | 3,347,516 |
+
+__________________
+
+(1) See Note 17. Other Consolidated Statements of Operations Details of the Notes to our Consolidated Financial Statements included in Part II, Item 8 of this Annual Report on Form 10-K for additional details.

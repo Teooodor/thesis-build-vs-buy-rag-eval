@@ -1,0 +1,12 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+|                                |     | Year Ended September 30, 2023 |         |     |          |         |     |       |           |     |            |     |   |
+|:-------------------------------|:----|:------------------------------|--------:|:----|:---------|--------:|:----|:------|----------:|:----|:-----------|----:|:--|
+|                                |     | Scores                        |         |     | Software |         |     | Total |           |     | Percentage |     |   |
+|                                |     | -Dollars in thousands         |         |     |          |         |     |       |           |     |            |     |   |
+| Americas                       |     | $                             | 763,874 |     | $        | 523,076 |     | $     | 1,286,950 |     |            |  85 | % |
+| Europe, Middle East and Africa |     |                               |   5,802 |     |          | 135,562 |     |       |   141,364 |     |            |   9 | % |
+| Asia Pacific                   |     |                               |   4,152 |     |          |  81,091 |     |       |    85,243 |     |            |   6 | % |
+| Total                          |     | $                             | 773,828 |     | $        | 739,729 |     | $     | 1,513,557 |     |            | 100 | % |
+
+The following table provides information about disaggregated revenue for on-premises and SaaS software within our Software segment by deployment method:

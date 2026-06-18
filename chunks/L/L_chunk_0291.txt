@@ -1,0 +1,19 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+{119}------------------------------------------------
+
+The most frequently utilized methods to project ultimate losses include the following:
+
+• Paid development : The paid development method estimates ultimate losses by reviewing paid loss patterns and applying them to accident years with further expected changes in paid losses.
+
+• Incurred development : The incurred development method is similar to the paid development method, but it uses case incurred losses instead of paid losses.
+
+• Loss ratio : The loss ratio method multiplies premiums by an expected loss ratio to produce ultimate loss estimates for each accident year.
+
+• Bornhuetter-Ferguson paid loss : The Bornhuetter-Ferguson paid loss method is a combination of the paid development approach and the loss ratio approach. This method normally determines expected loss ratios similar to the approach used to estimate the expected loss ratio for the loss ratio method.
+
+• Bornhuetter-Ferguson incurred loss : The Bornhuetter-Ferguson incurred loss method is similar to the Bornhuetter-Ferguson using premiums and paid loss method except that it uses case incurred losses.
+
+• Frequency times severity : The frequency times severity method multiplies a projected number of ultimate claims by an estimated ultimate average loss for each accident year to produce ultimate loss estimates.
+
+• Stochastic modeling : The stochastic modeling method produces a range of possible outcomes based on varying assumptions related to the particular product being modeled.

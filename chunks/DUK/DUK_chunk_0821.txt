@@ -1,0 +1,12 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+Cash flows from sales of receivables are reflected within Cash Flows From Operating Activities and Cash Flows from Investing Activities on Duke Energy Ohio’s and Duke Energy Indiana’s Consolidated Statements of Cash Flows.
+
+Collection fees received in connection with servicing transferred accounts receivable were included in Operation, maintenance and other on Duke Energy Ohio’s and Duke Energy Indiana’s Consolidated Statements of Operations and Comprehensive Income. The loss recognized on sales of receivables was calculated monthly by multiplying receivables sold during the month by the required discount. The required discount was derived monthly utilizing a three-year weighted average formula that considered charge-off history, late charge history and turnover history on the sold receivables, as well as a component for the time value of money. The discount rate, or component for the time value of money, was the prior month-end Daily Simple SOFR plus a fixed rate of 1%.
+
+#### 19. REVENUE
+Duke Energy recognizes revenue consistent with amounts billed under tariff offerings or at contractually agreed upon rates based on actual physical delivery of electric or natural gas service, including estimated volumes delivered when billings have not yet occurred. As such, the majority of Duke Energy’s revenues have fixed pricing based on the contractual terms of the published tariffs. Absent decoupling mechanisms, the variability in expected cash flows of the majority of Duke Energy's revenue is attributable to the customer’s volumetric demand and ultimate quantities of energy or natural gas supplied and used during the billing period. The stand-alone selling price of related sales are designed to support recovery of prudently incurred costs and an appropriate return on invested assets and are primarily governed by published tariff rates or contractual agreements approved by relevant regulatory bodies. As described in Note 1, certain excise taxes and franchise fees levied by state or local governments are required to be paid even if not collected from the customer. These taxes are recognized on a gross basis as part of revenues. Duke Energy elects to account for all other taxes net of revenues.
+
+<div align='center'>204</div>
+
+{204}------------------------------------------------

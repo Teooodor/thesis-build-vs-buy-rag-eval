@@ -1,0 +1,15 @@
+[Company: CARNIVAL CORP | Ticker: CCL | Filing: 10-K]
+
+| Selling and administrative expense            |     |                          |  3,402 |     |   |  3,252 |     |   |  2,950 |
+| Depreciation and amortization expense         |     |                          |  2,790 |     |   |  2,557 |     |   |  2,370 |
+| Operating Income                              |     |                          |  4,483 |     |   |  3,574 |     |   |  1,956 |
+| Interest income                               |     |                          |     51 |     |   |     93 |     |   |    233 |
+| Interest expense, net of capitalized interest |     |                          | -1,349 |     |   | -1,755 |     |   | -2,066 |
+| Debt extinguishment and modification costs    |     |                          |   -409 |     |   |    -79 |     |   |   -111 |
+| Other income (expense), net                   |     |                          |     -4 |     |   |     83 |     |   |    -75 |
+| Income (Loss) Before Income Taxes             |     |                          |  2,772 |     |   |  1,915 |     |   |    -62 |
+| Income tax benefit (expense), net             |     |                          |    -12 |     |   |      1 |     |   |    -13 |
+| Net Income (Loss)                             |     | $                        |  2,760 |     | $ |  1,916 |     | $ |    -74 |
+| Earnings Per Share                            |     |                          |        |     |   |        |     |   |        |
+| Basic                                         |     | $                        |   2.10 |     | $ |   1.50 |     | $ |  -0.06 |
+| Diluted                                       |     | $                        |   2.02 |     | $ |   1.44 |     | $ |  -0.06 |

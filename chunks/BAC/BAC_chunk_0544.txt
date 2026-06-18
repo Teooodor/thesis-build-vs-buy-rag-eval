@@ -1,0 +1,9 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Refreshed FICO score                                          |     |                   |     |       |        |     |                                            |     |     |                 |        |     |                                         |       |
+| Less than 620                                                 |     |                   |     | $     |    645 |     | $                                          |  72 |     | $               |    320 |     | $                                       |   253 |
+| Greater than or equal to 620 and less than 660                |     |                   |     |       |    577 |     |                                            |  46 |     |                 |    339 |     |                                         |   192 |
+| Greater than or equal to 660 and less than 740                |     |                   |     |       |  4,911 |     |                                            | 198 |     |                 |  3,779 |     |                                         |   934 |
+| Greater than or equal to 740                                  |     |                   |     |       | 19,604 |     |                                            | 471 |     |                 | 17,088 |     |                                         | 2,045 |
+| Total Home Equity                                             |     |                   |     | $     | 25,737 |     | $                                          | 787 |     | $               | 21,526 |     | $                                       | 3,424 |
+| Gross charge-offs for the year ended December 31, 2024        |     |                   |     | $     |     21 |     | $                                          |   6 |     | $               |      9 |     | $                                       |     6 |

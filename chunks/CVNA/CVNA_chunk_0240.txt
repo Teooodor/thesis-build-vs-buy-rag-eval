@@ -1,0 +1,22 @@
+[Company: CARVANA CO. | Ticker: CVNA | Filing: 10-K]
+
+The amount of income taxes paid in Indiana and Maryland during the years ending December 31, 2024 and 2023 does not meet the 5% disaggregation threshold.
+
+Deferred income taxes reflect the net tax effects of temporary differences between the tax basis in an asset or liability and its reported amount under GAAP. These temporary differences result in taxable or deductible amounts in future years. The components of the Company’s deferred tax assets are as follows:
+
+| Deferred tax assets:                                  |     | Years Ended December 31, 
+ 2025                     
+ (in millions)            |       |     | 2024 |        |
+|:------------------------------------------------------|:----|:-------------------------|------:|:----|:-----|-------:|
+| Investment in Carvana Group                           |     | $                        | 1,712 |     | $    |  1,510 |
+| Net operating loss carryforward                       |     |                          |   354 |     |      |    299 |
+| Interest expense carryforward                         |     |                          |   136 |     |      |    164 |
+| Tax credit carryforward                               |     |                          |    13 |     |      |      6 |
+| Cancellation of debt income                           |     |                          |   276 |     |      |    241 |
+| Tax receivable agreement liability                    |     |                          |   566 |     |      |     20 |
+| Other                                                 |     |                          |    10 |     |      |      4 |
+| Total gross deferred tax assets                       |     |                          | 3,067 |     |      |  2,244 |
+| Valuation allowance                                   |     |                          |    -3 |     |      | -2,241 |
+| Total deferred tax assets, net of valuation allowance |     | $                        | 3,064 |     | $    |      3 |
+| Deferred tax liabilities                              |     | $                        |     — |     | $    |      — |
+| Total deferred tax assets and liabilities             |     | $                        | 3,064 |     | $    |      3 |

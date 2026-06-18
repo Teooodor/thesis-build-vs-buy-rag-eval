@@ -1,0 +1,11 @@
+[Company: ASSURANT, INC. | Ticker: AIZ | Filing: 10-K]
+
+Commercial mortgage loans on real estate are reported at unpaid principal balances, adjusted for amortization of premium or discount, less any allowance for credit losses. The allowance for the Company’s commercial mortgage loans is based on the present value of expected future cash flows discounted at the loan’s effective interest rate, utilizing a probability-of-default and loss given default methodologies, which incorporate various probability weighted economic scenarios. The probability of default is estimated using macroeconomic factors as well as individual loan characteristics, including loan-to-value (“LTV”) and debt service coverage ratios (“DSC”), loan term, collateral type, geography and underlying credit. The loss given default is driven primarily by the type and value of underlying collateral, and to a lesser extent by expected liquidation costs and time to recovery. Each loan is analyzed individually based on loan-specific data elements to estimate the expected loss and then aggregated.
+
+<div align='center'>F-10</div>
+
+{82}------------------------------------------------
+
+The Company places loans on nonaccrual status after 90days of delinquent payments (unless the loans are secured and in the process of collection). A loan may be placed on nonaccrual status before this time if information is available that suggests collection is unlikely. The Company charges off loan and accrued interest balances that are deemed uncollectible. Charge offs are recorded to net income in the period deemed uncollectible. Refer to Note 4 for further details on the allowance for credit losses on commercial mortgage loans.
+
+Short-term investments include securities and other investments with durations of one year or less, but greater than three months, between the date of purchase and maturity. These amounts are reported at cost or amortized cost, which approximates fair value.

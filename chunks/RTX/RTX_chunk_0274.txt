@@ -1,0 +1,22 @@
+[Company: RTX Corp | Ticker: RTX | Filing: 10-K]
+
+<div align='center'>95</div>
+
+{95}------------------------------------------------
+
+The following table summarizes the fair value and presentation in the Consolidated Balance Sheet for derivative instruments as of December 31:
+
+| (dollars in millions)                              
+ Derivatives designated as hedging instruments:     |     | Balance Sheet Location    |     | 2025 |     |     | 2024 |     |
+|:---------------------------------------------------|:----|:--------------------------|:----|:-----|----:|:----|:-----|----:|
+| Foreign exchange contracts                         |     | Other assets, current     |     | $    | 357 |     | $    | 177 |
+|                                                    |     | Other accrued liabilities |     |      | 254 |     |      | 350 |
+| Derivatives not designated as hedging instruments: |     |                           |     |      |     |     |      |     |
+| Foreign exchange contracts                         |     | Other assets, current     |     | $    |  79 |     | $    |  10 |
+|                                                    |     | Other accrued liabilities |     |      |  11 |     |      | 101 |
+
+At December 31, 2025, all derivative contracts accounted for as cash flow hedges will mature b y May 2036. Cash receipts or payments on derivatives designated as cash flow hedges are recorded in Other operating activities, net within the Consolidated Statement of Cash Flows. The Company utilizes the critical terms match method for cash flow hedges in assessing derivatives for hedge effectiveness. Gains or losses attributable to cash flow hedging contract activity are primarily recorded as a component of Products sales when reclassified from Accumulated other comprehensive loss.
+
+The Company enters into forward exchange contracts to partially hedge its net investment in certain foreign subsidiaries denominated in EUR and CAD. The Company assesses the effectiveness of its net investment hedges using the spot method. Cash receipts or payments on derivatives designated as net investment hedges are recorded as investing cash flows within the Consolidated Statement of Cash Flows.
+
+As of December 31 2024, we had € 320million of our € 500million principal value of euro-denominated long-term debt designated as a net investment hedge against our investments in European businesses. After March 31, 2025, this was no longer designated as a net investment hedge and subsequent effects are reflected within Other income (expense), net.

@@ -1,0 +1,15 @@
+[Company: CINCINNATI FINANCIAL CORP | Ticker: CINF | Filing: 10-K]
+
+| (Dollars in millions) 
+ At December 31, 2025  |     | Net loss and loss expense range of reserves 
+ Carried reserves                            |        |     | Low point |        |     | High point |        |     | Standard error |     |     | Net income 
+ effect     |     |
+|:----------------------|:----|:--------------------------------------------|-------:|:----|:----------|-------:|:----|:-----------|-------:|:----|:---------------|----:|:----|:-----------|----:|
+| Total                 |     | $                                           | 11,012 |     | $         | 10,073 |     | $          | 11,141 |     | $              | 534 |     | $          | 422 |
+| Commercial casualty   |     | $                                           |  3,837 |     | $         |  3,498 |     | $          |  4,047 |     | $              | 274 |     | $          | 217 |
+| Commercial property   |     |                                             |    495 |     |           |    368 |     |            |    520 |     |                |  76 |     |            |  60 |
+| Commercial auto       |     |                                             |  1,085 |     |           |  1,003 |     |            |  1,116 |     |                |  57 |     |            |  45 |
+| Workers' compensation |     |                                             |  1,013 |     |           |    855 |     |            |  1,047 |     |                |  96 |     |            |  76 |
+| Personal auto         |     |                                             |    580 |     |           |    533 |     |            |    620 |     |                |  44 |     |            |  35 |
+| Homeowners            |     |                                             |    571 |     |           |    484 |     |            |    580 |     |                |  48 |     |            |  38 |
+| Excess and surplus    |     |                                             |  1,268 |     |           |  1,081 |     |            |  1,384 |     |                | 152 |     |            | 120 |

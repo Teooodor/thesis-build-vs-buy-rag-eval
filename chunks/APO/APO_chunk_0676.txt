@@ -1,0 +1,14 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+Policyholder behavior assumptions are unobservable inputs and are established using accepted actuarial valuation methods to estimate withdrawals (surrender rate) and income rider utilization. Assumptions are generally based on industry data and pricing assumptions which are updated for actual experience, if necessary. Actual experience may be limited for recently issued products.
+
+<div align='center'>226</div>
+
+{226}------------------------------------------------
+
+#### APOLLO GLOBAL MANAGEMENT, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+All inputs are used to project excess benefits and fees over a range of risk-neutral, stochastic interest rate scenarios. For indexed annuities, stochastic equity return scenarios are also included within the range. A risk margin is incorporated within the discount rate to reflect uncertainty in the projected cash flows such as variations in policyholder behavior, as well as a credit spread to reflect nonperformance risk, which is considered an unobservable input. Athene uses its public credit rating relative to the U.S. Treasury curve as of the valuation date to reflect its nonperformance risk in the fair value estimate of market risk benefits.
+
+The following summarizes the unobservable inputs for market risk benefits:

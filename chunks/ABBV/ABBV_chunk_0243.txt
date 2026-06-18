@@ -1,0 +1,22 @@
+[Company: AbbVie Inc. | Ticker: ABBV | Filing: 10-K]
+
+Income Tax Expense
+
+| years ended December 31 (in millions) 
+ Current                               |     | 2025 |       |     | 2024 |        |     | 2023 |        |
+|:--------------------------------------|:----|:-----|------:|:----|:-----|-------:|:----|:-----|-------:|
+| Domestic                              |     | $    | 1,230 |     | $    |   -331 |     | $    |  3,272 |
+| Foreign                               |     |      | 1,626 |     |      |  1,210 |     |      |    994 |
+| Total current taxes                   |     | $    | 2,856 |     | $    |    879 |     | $    |  4,266 |
+| Deferred                              |     |      |       |     |      |        |     |      |        |
+| Domestic                              |     | $    |   -61 |     | $    | -1,303 |     | $    | -2,324 |
+| Foreign                               |     |      |  -431 |     |      |   -146 |     |      |   -565 |
+| Total deferred taxes                  |     | $    |  -492 |     | $    | -1,449 |     | $    | -2,889 |
+| Total income tax expense (benefit)    |     | $    | 2,364 |     | $    |   -570 |     | $    |  1,377 |
+
+#### 91|2025 Form 10-K
+{93}------------------------------------------------
+
+Effective Tax Rate Reconciliation
+
+ASU 2023-09 was adopted on a prospective basis for the year ended December 31, 2025, accordingly the following table has been included which reconciles the U.S. federal statutory tax rate and expense to the effective tax rate:

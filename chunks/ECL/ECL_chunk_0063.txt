@@ -1,0 +1,23 @@
+[Company: ECOLAB INC. | Ticker: ECL | Filing: 10-K]
+
+Since 2014, when the Ecolab Cybersecurity program was established, we have continuously matured our cybersecurity program to proactively address evolving cybersecurity trends and risks. Ecolab has an Information Security Steering Committee (“ISSC”), a cross-functional team chaired by our
+
+Our CISO, who holds a CISO certification, has been our CISO since 2024 and has more than 25 years of information systems experience in total, including in the financial services and defense sectors and the U.S. military, as well as serving in information security and other information technology leadership positions at Ecolab since 2017.
+
+Senior management provides in-depth reviews of cybersecurity matters to the Board and the Audit Committee. Cybersecurity is also considered in the annual enterprise risk assessment presented to the Board by management as part of the Board’s oversight of our enterprise risk management (“ERM”) program.
+
+Ecolab’s cybersecurity policies, standards, processes, and practices areand are based on recognized frameworks established by the National Institute of Standards and Technology (“NIST”) Cybersecurity Framework (“CSF”), the International Organization for Standardization and other applicable industry standards. We are formally assessed by an independent third party against NIST CSF and industry standards, including peer benchmarking.
+
+Risk Management and Strategy
+
+Cybersecurity presents strategic and operating risks and is an area of continued focus for our Board and management under its ERM program. Ecolab’s cybersecurity program addresses the following key areas:
+
+| ● | Governance: As discussed in more detail under the heading “Cybersecurity Governance,” the Audit Committee and the Board of Directors provide oversight of cybersecurity risk management. |
+
+22
+
+{22}------------------------------------------------
+
+| ● | Technical Safeguards: We have implemented multi-layer controls designed to protect our information systems from cybersecurity threats, including general, backup, recovery, resiliency, processing, access, change and risk controls. These controls are evaluated by Ecolab’s cybersecurity team and enhanced through controls audits and assessments, internal testing, and third-party cybersecurity threat intelligence. |
+
+| ● | Incident Response and Recovery Planning: We have established and maintain comprehensive cybersecurity incident response and recovery plans that coordinate multidisciplinary internal teams and cybersecurity partners to assess, triage, escalate, contain, mitigate, investigate, remediate, and recover from a potential cybersecurity incident. Through ongoing communications with these teams, management monitors the incidents and reports incidents to the Audit Committee when appropriate. Management is responsible for timely disclosure of cybersecurity incidents as required by law. |

@@ -1,0 +1,22 @@
+[Company: UNITED PARCEL SERVICE INC | Ticker: UPS | Filing: 10-K]
+
+The following table provides an analysis of activity relating to options to purchase shares of class A common stock:
+
+|                                     |     | Options        
+ (in thousands) |       |     | Weighted-Average 
+ Exercise         
+ Price            |        |     |     | Weighted-Average Remaining 
+ Contractual Term           
+ (in years)                 |     |      |     | Aggregate Intrinsic 
+ Value               
+ (in millions)       |   |
+|:------------------------------------|:----|:---------------|------:|:----|:-----------------|-------:|:----|:----|:---------------------------|:----|-----:|:----|:--------------------|--:|
+| Outstanding as of January 1, 2025   |     |                | 1,452 |     | $                | 130.08 |     |     |                            |     |      |     |                     |   |
+| Exercised                           |     |                |   -24 |     |                  | 101.93 |     |     |                            |     |      |     |                     |   |
+| Granted                             |     |                |   290 |     |                  |  95.89 |     |     |                            |     |      |     |                     |   |
+| Forfeited / Expired                 |     |                |   -42 |     |                  |        | N/A |     |                            |     |      |     |                     |   |
+| Outstanding as of December 31, 2025 |     |                | 1,676 |     | $                | 124.55 |     |     |                            |     | 5.06 |     | $                   | 1 |
+| Options Vested and Expected to Vest |     |                | 1,676 |     | $                | 124.55 |     |     |                            |     | 5.06 |     | $                   | 1 |
+| Exercisable as of December 31, 2025 |     |                | 1,194 |     | $                | 123.78 |     |     |                            |     | 3.65 |     | $                   | — |
+
+The fair value of each option grant is estimated using the Black-Scholes option pricing model. The weighted-average assumptions used by year, and the calculated weighted-average fair values of options, are as follows:

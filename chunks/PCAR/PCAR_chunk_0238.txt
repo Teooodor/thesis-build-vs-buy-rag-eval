@@ -1,0 +1,16 @@
+[Company: PACCAR INC | Ticker: PCAR | Filing: 10-K]
+
+| At December 31, 2025                               |     | LEVEL 1 |       |     | LEVEL 2 |         |     | TOTAL |         |
+|:---------------------------------------------------|:----|:--------|------:|:----|:--------|--------:|:----|:------|--------:|
+| Assets:                                            |     |         |       |     |         |         |     |       |         |
+| Marketable debt securities                         |     |         |       |     |         |         |     |       |         |
+| U.S. tax-exempt securities                         |     |         |       |     | $       |   344.5 |     | $     |   344.5 |
+| U.S. taxable municipal / non-U.S. provincial bonds |     |         |       |     |         |   421.6 |     |       |   421.6 |
+| U.S. corporate securities                          |     |         |       |     |         |   940.3 |     |       |   940.3 |
+| U.S. government securities                         |     | $       | 436.2 |     |         |         |     |       |   436.2 |
+| Non-U.S. corporate securities                      |     |         |       |     |         |   639.7 |     |       |   639.7 |
+| Non-U.S. government securities                     |     |         |       |     |         |   213.8 |     |       |   213.8 |
+| Other debt securities                              |     |         |       |     |         |   207.8 |     |       |   207.8 |
+| Total marketable debt securities                   |     | $       | 436.2 |     | $       | 2,767.7 |     | $     | 3,203.9 |
+| Marketable equity securities                       |     | $       |   3.8 |     |         |         |     | $     |     3.8 |
+| Total marketable securities                        |     | $       | 440.0 |     | $       | 2,767.7 |     | $     | 3,207.7 |

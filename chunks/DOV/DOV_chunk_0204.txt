@@ -1,0 +1,13 @@
+[Company: DOVER Corp | Ticker: DOV | Filing: 10-K]
+
+The grant date fair value of the 2025 and 2024 market condition portion, and all 2023 PSAs, is determined using the Monte Carlo simulation model. The amount of expense recognized over the vesting period is not subject to change based on future market conditions. The assumptions used in the Monte Carlo model to determine the fair value of the PSAs granted in the respective periods were as follows:
+
+|                                       |     | 2025 |       |         |     | 2024 |       |         |     | 2023 |       |         |
+| Risk-free interest rate               |     |      |  4.21 |       % |     |      |  4.37 |       % |     |      |  4.28 |       % |
+| Dividend yield                        |     |      |  1.02 |       % |     |      |  1.15 |       % |     |      |  1.32 |       % |
+| Expected life (years)                 |     |      |       |     2.9 |     |      |       |     2.8 |     |      |       |     2.9 |
+| Volatility                            |     |      | 23.10 |       % |     |      | 23.30 |       % |     |      | 27.30 |       % |
+| Grant price                           |     |      |       | $202.33 |     |      |       | $177.19 |     |      |       | $153.25 |
+| Fair value per share at date of grant |     |      |       | $318.38 |     |      |       | $287.62 |     |      |       | $249.48 |
+
+A summary of activity for PSAs for the year ended December 31, 2025 is as follows:

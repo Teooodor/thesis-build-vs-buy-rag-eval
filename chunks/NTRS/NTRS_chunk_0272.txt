@@ -1,0 +1,19 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+#### TABLE 43: MARKET VALUE OF EQUITY SENSITIVITY
+| INCREASE (DECREASE) ESTIMATED IMPACT ON MARKET VALUE OF EQUITY 
+ (In Millions)                                                  |     |   |        | DECEMBER 31, 2025 |   |      | DECEMBER 31, 2024 |
+|:---------------------------------------------------------------|:----|:--|-------:|:------------------|:--|-----:|:------------------|
+| INCREASE IN INTEREST RATES ABOVE MARKET IMPLIED FORWARD RATES  |     |   |        |                   |   |      |                   |
+| 100 Basis Points                                               |     | $ |   -537 |                   | $ | -374 |                   |
+| 200 Basis Points                                               |     |   | -1,186 |                   |   | -808 |                   |
+| DECREASE IN INTEREST RATES BELOW MARKET IMPLIED FORWARD RATES  |     |   |        |                   |   |      |                   |
+| 100 Basis Points                                               |     | $ |    534 |                   | $ |  508 |                   |
+| 200 Basis Points                                               |     |   |    920 |                   |   |  951 |                   |
+
+The MVE simulations do not incorporate certain management actions that may be used to mitigate adverse effects of actual interest rate movements. For that reason and others, the estimated impacts do not reflect the likely actual results but serve as estimates of interest rate risk. MVE sensitivity is not comparable to actual results disclosed elsewhere or directly predictive of future values of other measures provided.
+
+#### Foreign Currency Market Risk
+Foreign Currency Non-Trading Risk Overview
+
+Northern Trust’s balance sheet is exposed to non-trading foreign currency risk as a result of its holdings of non-U.S.-dollar-denominated assets and liabilities, investment in non-U.S. subsidiaries, and future non-U.S.-dollar-denominated revenue and expense. To manage currency exposures on the balance sheet, Northern Trust attempts to match its assets and liabilities by currency. If those currency offsets do not exist on the balance sheet, Northern Trust will use foreign exchange derivative contracts to mitigate its currency exposure.

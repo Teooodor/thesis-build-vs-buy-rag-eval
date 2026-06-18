@@ -1,0 +1,15 @@
+[Company: UNION PACIFIC CORP | Ticker: UNP | Filing: 10-K]
+
+Security policy and requirements
+
+As part of the Company’s Crisis Management Plan, the Company's cybersecurity Incident Response Plan (the IRP) provides a framework for responding to cybersecurity incidents. The IRP sets out a coordinated approach to discovering, investigating, containing, tracking, mitigating, and remediating cybersecurity incidents, including a framework for elevating and reporting findings and keeping senior management and other key stakeholders informed and involved, based on assessments regarding the scope or significance of incidents. The IRP applies to the Company’s extended computing environment, including electronic information resources that are owned or used by the Company and are routinely relied on to support our operations. Additionally, in 2025, certain management employees participated in a tabletop exercise to simulate a response to a cybersecurity incident, and the teams incorporated the findings of this exercise into our Business Sustainment Plans
+
+The Internal Cybersecurity Team has robust processes and redundancies in place designed with the objective of deterring, detecting, mitigating, and responding to potential cybersecurity threats, which includes a vulnerability assessment, prioritization, and remediation program. The Internal Cybersecurity Team also performs regular system penetration testing to validate our security controls and assess our infrastructure and applications. All management employees take mandatory security awareness training on the Company’s data security policies and procedures, which is supplemented by Company-wide testing initiatives, including periodic phishing tests.
+
+<div align='center'>20</div>
+
+{20}------------------------------------------------
+
+Our information security program is designed to align our defenses and resources to identify, assess, and address more likely and more damaging cyber events, to provide support for our organizational mission and operational objectives, and to position us to deter, detect, mitigate, and respond to a wide variety of potential attacks in a timely fashion. Our information security program employs quantitative and qualitative approaches to evaluate the effectiveness of controls and assess the resiliency of critical computing resources. This data is combined with knowledge of common attack techniques to assess the likelihood of components being compromised and assess potential financial implications under different scenarios. The results are used to help identify potentially material risks and provide insights which are taken into account when prioritizing our security initiatives.
+
+Material cybersecurity risks, threats, and incidents

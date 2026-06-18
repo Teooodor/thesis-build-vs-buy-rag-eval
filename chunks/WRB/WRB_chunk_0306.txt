@@ -1,0 +1,23 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+<div align='center'>99</div>
+
+{99}------------------------------------------------
+
+The reconciliation of the net incurred and paid claims development tables to the reserves for losses and loss expenses in the consolidated balance sheet is as follows:
+
+| (In thousands)                                                             |     |                               |     | December 31, 2025 |            |
+|:---------------------------------------------------------------------------|:----|:------------------------------|:----|:------------------|-----------:|
+| Undiscounted reserves for loss and loss expenses, net of reinsurance:      |     |                               |     |                   |            |
+|                                                                            |     | Other liability               |     | $                 |  8,170,871 |
+|                                                                            |     | Workers' compensation         |     |                   |  1,846,244 |
+|                                                                            |     | Professional liability        |     |                   |  2,259,544 |
+|                                                                            |     | Auto                          |     |                   |  1,850,341 |
+|                                                                            |     | Short-tail lines              |     |                   |  1,193,501 |
+|                                                                            |     | Other                         |     |                   |    222,930 |
+|                                                                            |     | Insurance                     |     |                   | 15,543,431 |
+|                                                                            |     | Casualty                      |     |                   |  2,260,596 |
+|                                                                            |     | Monoline excess               |     |                   |  1,160,922 |
+|                                                                            |     | Property                      |     |                   |    409,127 |
+|                                                                            |     | Reinsurance & Monoline Excess |     |                   |  3,830,645 |
+| Total undiscounted reserves for loss and loss expenses, net of reinsurance |     |                               |     | $                 | 19,374,076 |

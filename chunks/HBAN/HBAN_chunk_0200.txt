@@ -1,0 +1,15 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+(1) Represents the federal funds rate in month 12 given a gradual, parallel “ramp” relative to the base implied forward scenario.
+
+The NII at Risk shows that the balance sheet is asset-sensitive at both December 31, 2025 and December 31, 2024. The primary drivers to the change in sensitivity during 2025 are current and projected balance sheet composition over the simulation horizon and market rates.
+
+EVE at Risk is used by management to measure the impact of interest rate changes on the net present value of assets and liabilities, including derivative exposures, using a wide range of scenarios. The EVE results included in the table below present select immediate -200, -100, +100 and +200 basis point parallel “shock” scenarios from the yield curve term points at the specific point in time that EVE sensitivity is measured.
+
+| Table 19 - Economic Value of Equity at Risk |     |                                      |     |      |     |     |      |     |      |      |     |       |      |
+|                                             |     | Economic Value of Equity at Risk (%) |     |      |     |     |      |     |      |      |     |       |      |
+| Basis point change scenario                 |     |                                      |     | -200 |     |     | -100 |     |      | +100 |     |       | +200 |
+| At December 31, 2025                        |     |                                      | 0.3 |      |     | 1.7 |      |     | -3.5 |      |     |  -8.3 |      |
+| At December 31, 2024                        |     |                                      | 5.9 |      |     | 4.3 |      |     | -5.8 |      |     | -12.6 |      |
+
+The change in sensitivity from December 31, 2024 was driven primarily by market rates and changes to actual balance sheet composition.

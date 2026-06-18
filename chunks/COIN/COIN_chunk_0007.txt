@@ -1,0 +1,29 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+• Hot wallet : A wallet that is connected to the internet, enabling it to broadcast transactions.
+
+• Layer 1 (L1) Blockchain : The foundational blockchain that provides essential services like recording transactions and ensuring security.
+
+• Layer 2 (L2) Blockchain : This refers to network protocols layered on top of a L1 Blockchain. L2 Blockchains utilize the infrastructure of L1 Blockchains but offer greater flexibility in scaling, transaction processing and improving overall network throughput.
+
+• Miner : Individuals or entities who operate a computer or group of computers that add new transactions to blocks and verify blocks created by other miners. Miners collect transaction fees and are rewarded with new tokens for their services.
+
+• Mining : The process by which new blocks are created, and thus new transactions are added to the blockchain.
+
+<div align='center'>2</div>
+
+{3}------------------------------------------------
+
+• Network : The collection of all nodes that use computing power to maintain the ledger and add new blocks to the blockchain. Most networks are decentralized, reducing the risk of a single point of failure.
+
+• Node : A computer or group of computers that supports the operations of a blockchain network, by validating blocks, executing smart contracts, or storing copies of the blockchain available for other nodes in the network to establish consensus.
+
+• Onchain : Onchain typically refers to activities or processes that occur directly on a blockchain. It involves transactions, smart contracts, or any other operations that are recorded and executed within the blockchain network itself, as opposed to offchain activities that might occur outside the blockchain system.
+
+• Onchain economy : A new open financial system built onchain.
+
+• Protocol : A type of algorithm or software that governs how a blockchain operates.
+
+• Public key or private key : Each public address has a corresponding public key and private key that are cryptographically generated. A private key allows the recipient to access any funds belonging to the address, similar to a bank account password. A public key helps validate transactions that are broadcasted to and from the address. Addresses are shortened versions of public keys, which are derived from private keys.
+
+• Security token : A crypto asset that is a security under the U.S. federal securities laws. This includes digital forms of traditional equity or fixed income securities, or may be assets deemed to be a security based on their characterization as an investment contract or note.

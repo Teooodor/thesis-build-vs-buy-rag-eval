@@ -1,0 +1,24 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+| Company/Facility Type(a)/Facility Name/ 
+ Ownership Percentage                    |     | Location                 |     |           | Nameplate      
+ Capacity (KWs) |    |
+| Southern Power                          |     |                          |     |           |                |    |
+| Natural Gas                             |     |                          |     |           |                |    |
+| Combined Cycle:                         |     |                          |     |           |                |    |
+| Franklin                                |     | Smiths, AL               |     | 1,857,820 |                |    |
+| Harris                                  |     | Autaugaville, AL         |     | 1,318,920 |                |    |
+| Rowan Unit 4                            |     | Salisbury, NC            |     |   530,550 |                |    |
+| Wansley Units 6 and 7                   |     | Carrollton, GA           |     | 1,073,000 |                |    |
+| Combustion Turbine:                     |     |                          |     |           |                |    |
+| Addison                                 |     | Thomaston, GA            |     |   668,800 |                |    |
+| Cleveland                               |     | Cleveland County, NC     |     |   720,000 |                |    |
+| Dahlberg                                |     | Jackson County, GA       |     |   756,000 |                |    |
+| Rowan Units 1 through 3                 |     | Salisbury, NC            |     |   455,250 |                |    |
+| Total Natural Gas                       |     |                          |     | 7,380,340 |                |    |
+| Solar                                   |     |                          |     |           |                |    |
+| Adobe                                   |     | Kern County, CA          |     |    20,000 |                |    |
+| Apex                                    |     | North Las Vegas, NV      |     |    20,000 |                |    |
+| Boulder I                               |     | Clark County, NV         |     |   100,000 |                |    |
+| Butler                                  |     | Taylor County, GA        |     |   104,000 |                |    |
+| Butler Solar Farm                       |     | Taylor County, GA        |     |    22,000 |                |    |

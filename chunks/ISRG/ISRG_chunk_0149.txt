@@ -1,0 +1,27 @@
+[Company: INTUITIVE SURGICAL INC | Ticker: ISRG | Filing: 10-K]
+
+CHANGES TO FINANCIAL ACCOUNTING STANDARDS MAY AFFECT OUR REPORTED RESULTS OF OPERATIONS.
+
+A change in accounting standards can have a significant effect on our reported results and may retroactively affect previously reported results. New accounting pronouncements and varying interpretations of accounting pronouncements have occurred and may occur in the future. Changes to existing standards or the reevaluation of current practices may adversely affect our reported financial results or the way we conduct our business.
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## ITEM 1C. CYBERSECURITY
+
+#### CYBERSECURITY RISK MANAGEMENT AND STRATEGY
+We have developed and implemented a cybersecurity risk management program intended to protect the confidentiality, integrity, and availability of our critical systems and information. We design and assess our program based on various cybersecurity frameworks, such as the National Institute of Standards and Technology (“NIST”) and the Center for Internet Security (“CIS”), as well as information security standards issued by the International Organization for Standardization, including ISO 27001 and ISO 27002. Our cybersecurity systems and processes are ISO 27001 certified. We use these cybersecurity frameworks and information security standards as a guide to help us identify, assess, and manage cybersecurity risks relevant to our business. We reference these recognized frameworks (e.g., NIST, CIS, ISO 27001/27002) as guides to inform our processes; however, this does not imply that we meet any particular technical standards, only that these frameworks inform, but do not by themselves define, the scope of our program.
+
+Our cybersecurity risk management program is integrated into our overall enterprise risk management program and shares common methodologies, reporting channels, and governance processes that apply across the enterprise risk management program to other legal, compliance, strategic, operational, and financial risk areas.
+
+Our cybersecurity risk management program includes:
+
+• risk assessments designed to help identify material cybersecurity risks to our critical systems, information, products, services, and our broader enterprise information technology environment;
+
+• a security team principally responsible for managing (1) our cybersecurity risk assessment processes, (2) our security controls, and (3) our response to cybersecurity incidents;
+
+• the use of external service providers, where appropriate, to assess, test, or otherwise assist with aspects of our security controls;
+
+• cybersecurity awareness training for our employees, incident response personnel, and senior management;
+
+• a cybersecurity incident response plan that includes procedures for responding to cybersecurity incidents; and

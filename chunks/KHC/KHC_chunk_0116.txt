@@ -1,0 +1,10 @@
+[Company: Kraft Heinz Co | Ticker: KHC | Filing: 10-K]
+
+|                                     |     | Discount Rate  
+ 50-Basis-Point | Increase |     |   | Decrease |     | Long-Term Growth Rate 
+ 25-Basis-Point        | Increase |     |   | Decrease |     | Royalty Rate    
+ 100-Basis-Point | Increase |     |   | Decrease |
+|:------------------------------------|:----|:---------------|---------:|:----|:--|---------:|:----|:----------------------|---------:|:----|:--|---------:|:----|:----------------|---------:|:----|:--|---------:|
+| Reporting units                     |     | $              |     -3.5 |     | $ |      4.0 |     | $                     |      1.7 |     | $ |     -1.6 |     |                 |          |     |   |          |
+| Brands (excess earnings method)     |     |                |     -0.8 |     |   |      1.0 |     |                       |      0.4 |     |   |     -0.3 |     |                 |          |     |   |          |
+| Brands (relief from royalty method) |     |                |     -0.3 |     |   |      0.3 |     |                       |      0.1 |     |   |     -0.1 |     | $               |      0.4 |     | $ |     -0.4 |

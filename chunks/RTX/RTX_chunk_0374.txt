@@ -1,0 +1,36 @@
+[Company: RTX Corp | Ticker: RTX | Filing: 10-K]
+
+<div align='center'>121</div>
+
+{121}------------------------------------------------
+
+| 101.SCH | Inline XBRL Taxonomy Extension Schema Document.*                                                                                                          |
+| 101.CAL | Inline XBRL Taxonomy Extension Calculation Linkbase Document.*                                                                                            |
+| 101.DEF | Inline XBRL Taxonomy Extension Definition Linkbase Document.*                                                                                             |
+| 101.LAB | Inline XBRL Taxonomy Extension Label Linkbase Document.*                                                                                                  |
+| 101.PRE | Inline XBRL Taxonomy Extension Presentation Linkbase Document.*                                                                                           |
+| 104     | The cover page from the Company’s Annual Report on Form 10-K for the year ended December 31, 2025, formatted in Inline XBRL and contained in Exhibit 101. |
+
+(Exhibits marked with an asterisk (*) are filed electronically herewith.)
+
+## ITEM 16. FORM 10-K SUMMARY
+Not applicable.
+
+<div align='center'>122</div>
+
+{122}------------------------------------------------
+
+### SIGNATURES
+Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.
+
+| Dated: |     | February 6, 2026 |     | RTX CORPORATION 
+ (Registrant)    
+ By:             |     | /s/ NEIL G. MITCHILL, JR.                                                         |
+|:-------|:----|:-----------------|:----|:----------------|:----|:----------------------------------------------------------------------------------|
+|        |     |                  |     |                 |     | Neil G. Mitchill, Jr.                                                             |
+|        |     |                  |     |                 |     | Executive Vice President and Chief Financial Officer                              |
+|        |     |                  |     |                 |     | -on behalf of the Registrant and as the Registrant’s Principal Financial Officer  |
+| Dated: |     | February 6, 2026 |     | By:             |     | /s/ AMY L. JOHNSON                                                                |
+|        |     |                  |     |                 |     | Amy L. Johnson                                                                    |
+|        |     |                  |     |                 |     | Senior Vice President and Controller                                              |
+|        |     |                  |     |                 |     | -on behalf of the Registrant and as the Registrant’s Principal Accounting Officer |

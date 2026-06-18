@@ -1,0 +1,17 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+### CONSOLIDATED STATEMENTS OF CASH FLOWS
+|                                                                                  | (In millions) | Year Ended December 31, |   2025 |     |   |   2024 |     |   |   2023 |
+|:---------------------------------------------------------------------------------|:--------------|:------------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+| Cash flows from operating activities:                                            |               |                         |        |     |   |        |     |   |        |
+| Net income                                                                       |               | $                       |  2,624 |     | $ |  3,008 |     | $ |  1,970 |
+| Adjustments to reconcile net income to net cash flows from operating activities: |               |                         |        |     |   |        |     |   |        |
+| Depreciation and amortization                                                    |               |                         |  1,188 |     |   |  1,136 |     |   |  1,087 |
+| Benefit for deferred income taxes                                                |               |                         |   -702 |     |   |   -671 |     |   |    -59 |
+| Change in fair value of equity securities                                        |               |                         |    103 |     |   |   -367 |     |   |   -555 |
+| Stock-based compensation cost                                                    |               |                         |    203 |     |   |    202 |     |   |    197 |
+| (Gain) loss on business dispositions                                             |               |                         |      — |     |   |      — |     |   |    -40 |
+| Changes in operating assets and liabilities:                                     |               |                         |        |     |   |        |     |   |        |
+| Current receivables                                                              |               |                         |    358 |     |   |   -159 |     |   |   -986 |
+| Inventories                                                                      |               |                         |     79 |     |   |   -102 |     |   |   -461 |
+| Accounts payable                                                                 |               |                         |     11 |     |   |     91 |     |   |     61 |

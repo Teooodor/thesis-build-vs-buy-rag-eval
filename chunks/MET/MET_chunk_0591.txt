@@ -1,0 +1,16 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Direct policyholder benefits and claims                       |     | $                        | 54,464 |     | $    | 45,662 |     | $    | 44,155 |
+| Reinsurance assumed                                           |     |                          |  4,202 |     |      |  3,614 |     |      |  2,904 |
+| Reinsurance ceded                                             |     |                          | -8,948 |     |      | -4,548 |     |      | -2,469 |
+| Net policyholder benefits and claims                          |     | $                        | 49,718 |     | $    | 44,728 |     | $    | 44,590 |
+| Policyholder liability remeasurement (gains) losses           |     |                          |        |     |      |        |     |      |        |
+| Direct policyholder liability remeasurement (gains) losses    |     | $                        |    -21 |     | $    |   -169 |     | $    |    -54 |
+| Reinsurance assumed                                           |     |                          |      — |     |      |    -13 |     |      |    -20 |
+| Reinsurance ceded                                             |     |                          |   -129 |     |      |    -24 |     |      |     29 |
+| Net policyholder liability remeasurement (gains) losses       |     | $                        |   -150 |     | $    |   -206 |     | $    |    -45 |
+| MRB remeasurement (gains) losses                              |     |                          |        |     |      |        |     |      |        |
+| Direct MRB (gains) losses                                     |     | $                        |   -490 |     | $    |   -992 |     | $    |   -785 |
+| Reinsurance assumed                                           |     |                          |    -89 |     |      |   -123 |     |      |   -214 |
+| Reinsurance ceded                                             |     |                          |     71 |     |      |      6 |     |      |      5 |
+| Net MRB (gains) losses                                        |     | $                        |   -508 |     | $    | -1,109 |     | $    |   -994 |

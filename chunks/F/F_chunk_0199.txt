@@ -1,0 +1,18 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+Net Cash Provided by/(Used in) Operating Activities Reconciliation to Company Adjusted Free Cash Flow ($M)
+
+|                                                                |     |   |   2023 |     |   |   2024 |     |   |   2025 |
+|:---------------------------------------------------------------|:----|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| Net cash provided by/(used in) operating activities (GAAP)     |     | $ | 14,918 |     | $ | 15,423 |     | $ | 21,282 |
+| Less:  Items not included in company adjusted free cash flows  |     |   |        |     |   |        |     |   |        |
+| Ford Credit operating cash flows                               |     | $ |  1,180 |     | $ |  3,600 |     | $ | 12,931 |
+| Funded pension contributions                                   |     |   |   -592 |     |   | -1,073 |     |   |   -720 |
+| Restructuring (including separations) (a)                      |     |   | -1,025 |     |   |   -799 |     |   |   -436 |
+| Ford Credit tax payments/(refunds) under tax sharing agreement |     |   |    169 |     |   |    -15 |     |   |      — |
+| Other, net                                                     |     |   |    240 |     |   |   -877 |     |   |   -996 |
+| Add:  Items included in company adjusted free cash flows       |     |   |        |     |   |        |     |   |        |
+| Company excluding Ford Credit capital spending                 |     | $ | -8,152 |     | $ | -8,590 |     | $ | -8,694 |
+| Ford Credit distributions                                      |     |   |      — |     |   |    500 |     |   |  1,650 |
+| Settlement of derivatives                                      |     |   |      7 |     |   |    175 |     |   |     54 |
+| Company adjusted free cash flow (Non-GAAP)                     |     | $ |  6,801 |     | $ |  6,672 |     | $ |  3,513 |

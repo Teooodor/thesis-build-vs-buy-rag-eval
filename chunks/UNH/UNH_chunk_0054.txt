@@ -1,0 +1,27 @@
+[Company: UNITEDHEALTH GROUP INC | Ticker: UNH | Filing: 10-K]
+
+Incident Management and Response
+
+The Company has established an incident management and response program that continuously monitors information systems for vulnerabilities, threats, and incidents. This program is designed to respond to and manage incidents as they arise, remediate vulnerabilities, and communicate significant threats or incidents to management, including the Chief Security Officer (CSO), the Chief Digital and Technology Officer (CDTO), and executive leadership. Under the incident response plan, incidents are reported to the Audit and Finance Committee and, when necessary, to appropriate government agencies, based on their impact, significance, and scope.
+
+Third-Party Risk Management
+
+We require third-party partners and contractors to handle data in accordance with the Company’s data privacy and cybersecurity requirements, as well as applicable laws. The Company maintains ongoing engagement with suppliers, partners, contractors, and service providers to identify and remediate vulnerabilities, and monitors system upgrades to mitigate future risks. Through our third-party risk management program, we evaluate whether third parties use effective controls and business continuity plans, and drive the remediation of any identified issues or risks.
+
+Auditing, Certifications, and Continuous Improvement
+
+We engage both internal and external advisors and auditors to review and audit our infrastructure and information systems to enhance the program’s design and operational effectiveness. The Company maintains various certifications from industry-recognized organizations. We conduct regular vulnerability assessments and penetration tests to improve system security and address emerging security threats. The internal audit team independently assesses cybersecurity controls against enterprise policies, using a combination of auditing and cybersecurity frameworks to evaluate the application of leading practices. Audit results and remediation progress are reported to, and monitored by, senior management and the Audit and Finance Committee. We also engage external cybersecurity and audit firms to provide an evaluation of the program’s maturity.
+
+<div align='center'>21</div>
+
+{23}------------------------------------------------
+
+Enterprise Risk Assessment
+
+As part of the overall enterprise cybersecurity risk management program, we complete regular enterprise information risk assessments. Overseen by the CSO, these assessments address unexpected or unforeseen changes in the risk environment by reviewing internal and external threats and evaluating changes to the cybersecurity risk landscape. The results of these assessments inform future investments and program enhancements and are communicated as part of the Company’s broader enterprise risk management program.
+
+Engagement with Third-Party Experts
+
+In addition to in-house cybersecurity capabilities, the Company engages assessors, consultants, and other third parties to assist with a range of cybersecurity matters, including red team testing, auditing, and strategic advisory services.
+
+Leadership and Governance

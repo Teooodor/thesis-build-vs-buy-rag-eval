@@ -1,0 +1,13 @@
+[Company: DEXCOM INC | Ticker: DXCM | Filing: 10-K]
+
+To be placed on the EU/EEA market, all medical devices must undergo a conformity assessment and bear the CE Mark, indicating that the device conforms to the essential requirements of the MDR. As a general rule, demonstration of conformity of medical devices must be based on clinical data supporting the safety and performance of the products. Specifically, a manufacturer must demonstrate that the device achieves its intended performance during normal conditions of use, that the known and foreseeable risks, and any adverse events, are minimized and acceptable when weighed against the benefits of its intended performance, and that any claims made about the performance and safety of the device are supported by suitable evidence. The method of assessing conformity varies depending on the class of the product. For low-risk medical devices (Class I with no measuring function and which are not sterile), the manufacturer can perform a self-assessment. For all other devices (Class IIa, IIb, and III), the conformity assessment requires the intervention of a Notified Body, i.e. an independent third-party organization designated by the competent authority of an EU/EEA member state. Depending on the applicable conformity assessment route, the Notified Body assesses and audits the manufacturer’s technical documentation and quality management system, covering the manufacture, design, and final inspection of the devices. Upon successful completion of the conformity assessment procedure, the Notified Body issues the CE Certificate of Conformity, which entitles the manufacturer to affix the CE Mark.
+
+On December 16, 2025, the European Commission, or EC, published a proposal to revise the MDR. The proposal introduces several measures that would have a significant impact on the medical device industry, including:
+
+• Amendments to classification rules, which may result in a lower risk classification for certain products, including medical device software. These changes could also reduce the number of AI-enabled medical devices classified as “high-risk” under the EU AI Act (Regulation (EU) 2024/1689);
+
+• Clarification of the interplay with the AI Act, providing that most requirements applicable to high-risk AI systems under the AI Act would not apply to AI-based medical devices, in order to avoid regulatory overlaps;
+
+• Extension of CE Certificate validity, by removing the current five-year maximum validity period for CE Certificates of Conformity issued by Notified Bodies.
+
+The proposal will now undergo the ordinary legislative procedure and be examined by the European Parliament and the Council, which may introduce amendments to the text proposed by the EC.

@@ -1,0 +1,22 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+<div align='center'>51</div>
+
+{53}------------------------------------------------
+
+#### Critical Audit Matter
+The critical audit matter communicated below is a matter arising from the current-period audit of the financial statements that was communicated or required to be communicated to the audit committee and that (1) relates to accounts or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the financial statements, taken as a whole, and we are not, by communicating the critical audit matter below, providing a separate opinion on the critical audit matter or on the accounts or disclosures to which it relates.
+
+Revenue Recognition – Contracts with Customers – Refer to Note 1 and Note 9 to the financial statements
+
+Critical Audit Matter Description
+
+Revenue is recognized when control of the promised goods or services is transferred to the Company’s customers, in an amount that reflects the consideration to which the Company expects to be entitled to in exchange for those goods or services. The Company’s revenue is primarily derived from on-premises software and software-as-a-service (SaaS) subscriptions, professional services, and scoring services.
+
+For contracts with customers that contain various combinations of products and services, the Company evaluates whether the products or services are distinct — distinct products or services will be accounted for as separate performance obligations, while non-distinct products or services are combined with others to form a single performance obligation.
+
+For on-premises software, which includes a term-based license and post-contract support or maintenance, the transaction price is either a fixed fee, or a usage-based fee — sometimes subject to a guaranteed minimum. Any usage-based fees not subject to a guaranteed minimum or earned in excess of the minimum amount are recognized when the subsequent usage occurs.
+
+For SaaS products, the Company estimates the total variable consideration at contract inception — subject to any constraints that may apply — and updates the estimates as new information becomes available and recognizes the amount ratably over the SaaS service period, unless the Company determines it is appropriate to allocate the variable amount to each distinct service period and recognize revenue as each distinct service period is performed.
+
+The Company’s professional services include software implementation, consulting, model development and training. The transaction price can be a fixed amount or a variable amount based upon the time and materials expended. Revenue on fixed-price services is recognized using an input method based on labor hours expended, which the Company believes provides a faithful depiction of the transfer of services.

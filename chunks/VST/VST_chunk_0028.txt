@@ -1,0 +1,14 @@
+[Company: Vistra Corp. | Ticker: VST | Filing: 10-K]
+
+<div align='center'>2</div>
+
+{10}------------------------------------------------
+
+#### VISTRA CORP.
+Our commodity risk management group enters into electricity, natural gas, and other commodity derivative contracts to reduce exposure to price fluctuations with the goal of reducing volatility of future revenues and fuel costs for our generation facilities and purchased power costs for our Retail segment.
+
+Independent System Operators (ISOs) and Regional Transmission Organizations (RTOs) — ISOs and RTOs manage the transmission infrastructure and markets across regions, separate from our operations. They dispatch generation facilities, ensuring efficient and reliable transmission system operation. ISOs/RTOs administer short-term energy and ancillary service markets, typically day-ahead and real-time, and some also manage long-term planning reserves through various capacity markets. They impose bid and price limits in wholesale power markets. NERC regions, which are responsible for enforcing mandatory electric reliability standards applicable to generation owners and operators, and ISOs/RTOs often have different geographic footprints, and while there may be geographic overlap between NERC regions and ISOs/RTOs, their respective roles and responsibilities do not generally overlap. An independent market monitor continually monitors ISO and RTO markets to ensure a robust, competitive market and to identify improper behavior by any entity.
+
+In centrally dispatched market structures (e.g., ERCOT, PJM, ISO-NE, NYISO, MISO, CAISO), all generators receive the same price for energy based on the bid price of the last MWh needed to balance supply and demand. Prices vary within different zones due to transmission losses and congestion. For example, if a less efficient natural gas unit is needed to meet demand, its offer price sets the market clearing price for all dispatched generation in that market, regardless of other units' offer prices. Generators receive the location-based marginal price for their output.
+
+ERCOT — ERCOT is an ISO that manages the flow of electricity from approximately 83,707 MW of 2025 peak demand to approximately 27 million Texas customers, representing approximately 90% of the state's electric load.

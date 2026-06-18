@@ -1,0 +1,18 @@
+[Company: TYLER TECHNOLOGIES INC | Ticker: TYL | Filing: 10-K]
+
+Income tax provision on income from operations consists of the following:
+
+| Current:                                          |     | Years Ended December 31, 
+ 2025                     |        |     | 2024 |         |     | 2023 |         |
+|:--------------------------------------------------|:----|:-------------------------|-------:|:----|:-----|--------:|:----|:-----|--------:|
+| Federal                                           |     | $                        | 10,053 |     | $    |  60,612 |     | $    |  85,715 |
+| State                                             |     |                          | 20,004 |     |      |  14,807 |     |      |  19,803 |
+| Foreign                                           |     |                          |    807 |     |      |     385 |     |      |     503 |
+| Total current provision for taxes                 |     |                          | 30,864 |     |      |  75,804 |     |      | 106,021 |
+| Deferred                                          |     |                          |        |     |      |         |     |      |         |
+| Federal                                           |     |                          | 41,996 |     |      | -27,089 |     |      | -63,649 |
+| State                                             |     |                          |  1,855 |     |      |  -3,574 |     |      | -10,055 |
+| Total deferred provision for (benefit from) taxes |     |                          | 43,851 |     |      | -30,663 |     |      | -73,704 |
+| Income tax provision                              |     | $                        | 74,715 |     | $    |  45,141 |     | $    |  32,317 |
+
+A reconciliation of the provision for income taxes to the amount computed by applying the 21% U.S. statutory income tax rate to our effective income tax expense rate for operations after the adoption of ASU 2023-09 is as follows:

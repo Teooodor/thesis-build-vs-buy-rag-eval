@@ -1,0 +1,27 @@
+[Company: TRIMBLE INC. | Ticker: TRMB | Filing: 10-K]
+
+<div align='center'>58</div>
+
+{62}------------------------------------------------
+
+#### Index to FinancialStatements
+Supplemental cash flow information related to leases was as follows:
+
+| (In millions)                                                             |     | 2025 |      |     | 2024 |      |     | 2023 |      |
+|:--------------------------------------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|:----|:-----|-----:|
+| Cash paid for operating leases(1)                                         |     | $    | 29.1 |     | $    | 30.3 |     | $    | 31.0 |
+| Right-of-use assets obtained in exchange for Operating lease liabilities: |     | $    | 39.2 |     | $    | 44.1 |     | $    | 47.0 |
+
+(1) Excludes cash payments for short-term leases that are not capitalized.
+
+Supplemental balance sheet information related to leases was as follows:
+
+| At the End of Year                    
+ (In millions)                         |     | Classification                |     | 2025 |       |         |     | 2024 |       |         |
+|:--------------------------------------|:----|:------------------------------|:----|:-----|------:|:--------|:----|:-----|------:|:--------|
+| Operating lease right-of-use assets   |     | Other non-current assets      |     | $    | 145.6 |         |     | $    | 123.5 |         |
+| Current operating lease liabilities   |     | Other current liabilities     |     | $    |  27.8 |         |     | $    |  21.2 |         |
+| Non-current operating liabilities     |     | Other non-current liabilities |     |      | 141.1 |         |     |      | 123.4 |         |
+| Total operating lease liabilities     |     |                               |     | $    | 168.9 |         |     | $    | 144.6 |         |
+| Weighted-average discount rate        |     |                               |     |      |  4.63 | %       |     |      |  4.58 | %       |
+| Weighted-average remaining lease term |     |                               |     |      |       | 7 years |     |      |       | 7 years |

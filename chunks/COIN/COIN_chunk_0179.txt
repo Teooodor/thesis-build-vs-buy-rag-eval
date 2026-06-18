@@ -1,0 +1,17 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+(4) S ee Non-GAAP Financial Measure below for a reconciliation of net income to Adjusted EBITDA and an explanation for why we consider Adjusted EBITDA to be a helpful metric for investors.
+
+#### Monthly Transacting Users
+We define a Monthly Transacting User (“MTU”) as a consumer who actively or passively transacts in one or more products on our platform at least once during the rolling 28-day period ending on the date of measurement. MTUs engage in transactions that generate transaction revenue or subscription and services revenue. Revenue-generating transactions include active transactions, such as buying or selling crypto assets or passive transactions such as earning staking rewards and USDC rewards. MTUs also engage in transactions that are non-revenue generating, such as consumers sending and receiving crypto assets between wallets and off-platform accounts on a non-expedited basis. MTUs may overstate the number of unique consumers due to differences in product architecture or user behavior.
+
+MTUs increased for the year ended December 31, 2025 as compared to 2024, primarily due to an increase in users participating in rewards programs, by holding USDC or staking their assets, influenced by deeper integration of USDC across our products and expanded staking services.
+
+#### Assets on Platform
+We define Assets on Platform (“AOP”) as the total United States (“U.S.”) dollar equivalent value of crypto assets and payment stablecoins held or managed on behalf of customers in digital wallets on our platform, including our custody services but excluding assets for which the customer holds full or partial keys, calculated based on the market price on the date of measurement. AOP demonstrates the scale of balances held across our suite of products and services, the trust customers place in us to securely store their assets, and the underlying growth of the onchain economy. AOP also represents a monetization opportunity through our products and services, including from trading and the adoption and use of payment stablecoins, staking, custody, and institutional financing, when customers use these assets to engage with these products and services.
+
+<div align='center'>90</div>
+
+{91}------------------------------------------------
+
+The following table sets forth the value of AOP by asset (in millions, except percentages):

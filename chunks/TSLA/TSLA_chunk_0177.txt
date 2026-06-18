@@ -1,0 +1,16 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+|                                |     | Net Carrying Value |       |     |           |       |     | Unpaid    
+ Principal 
+ Balance   |       |     | Unused     
+ Committed  
+ Amount (1) |       |     | Contractual    
+ Interest Rates |     |                |     | Contractual                 
+ Maturity Date               |
+|                                |     | Current            |       |     | Long-Term |       |     |           |       |     |            |       |     |                |     |                |     |                             |
+| Recourse debt:                 |     |                    |       |     |           |       |     |           |       |     |            |       |     |                |     |                |     |                             |
+| RCF Credit Agreement           |     |                    |     — |     |           |     — |     |           |     — |     |            | 5,000 |     |                |     | Not applicable |     | January 2028                |
+| Other                          |     |                    |     1 |     |           |     2 |     |           |     3 |     |            |     — |     | 4.70-5.75%     |     |                |     | January 2026-January 2031   |
+| Total recourse debt            |     |                    |     1 |     |           |     2 |     |           |     3 |     |            | 5,000 |     |                |     |                |     |                             |
+| Non-recourse debt:             |     |                    |       |     |           |       |     |           |       |     |            |       |     |                |     |                |     |                             |
+| Automotive Asset-backed Notes  |     |                    | 1,492 |     |           | 1,745 |     |           | 3,249 |     |            |     — |     | 2.47-6.57%     |     |                |     | October 2026-June 2035      |

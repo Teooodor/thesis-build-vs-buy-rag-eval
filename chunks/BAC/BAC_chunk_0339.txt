@@ -1,0 +1,17 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Table 45                       
+ (Dollars in billions)          
+ Parallel Shifts                |     | Estimated Banking Book Net Interest Income Sensitivity to Curve Changes |     | Short      
+ Rate (bps) |      |      |     | Long        
+ Rate (bps)  
+ December 31 
+ 2025        |   |      |     | 2024 |      |     |   |      |
+|:-------------------------------|:----|:------------------------------------------------------------------------|:----|:-----------|-----:|-----:|:----|:------------|:--|-----:|:----|:-----|-----:|:----|:--|-----:|
+| +100 bps instantaneous shift   |     |                                                                         |     |            |      | +100 |     |             |   | +100 |     | $    |  0.7 |     | $ |  1.1 |
+| -100 bps instantaneous shift   |     |                                                                         |     |            |      | -100 |     |             |   | -100 |     |      | -2.0 |     |   | -2.3 |
+| +200 bps instantaneous shift   |     |                                                                         |     |            |      | +200 |     |             |   | +200 |     |      |  0.8 |     |   |  2.0 |
+| -200 bps instantaneous shift   |     |                                                                         |     |            |      | -200 |     |             |   | -200 |     |      | -4.9 |     |   | -5.4 |
+| Flatteners                     |     |                                                                         |     |            |      |      |     |             |   |      |     |      |      |     |   |      |
+| Short-end instantaneous change |     |                                                                         |     |            |      | +100 |     |             | — |      |     |      |  0.5 |     |   |  1.1 |
+| Long-end instantaneous change  |     |                                                                         |     |            |    — |      |     |             |   | -100 |     |      | -0.3 |     |   | -0.1 |

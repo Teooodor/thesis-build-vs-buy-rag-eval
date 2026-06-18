@@ -1,0 +1,16 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+| (Dollars in millions)                    
+ December 31, 2025                        |     | Fair Value Amount in Consolidated 
+ Balance Sheet                     |     |     |     | Master Netting Agreements |     |     | Collateral (a) |      |     | Net    
+ Amount |     |     |
+|:-----------------------------------------|:----|:----------------------------------|----:|----:|:----|:--------------------------|----:|:----|:---------------|-----:|:----|:-------|----:|----:|
+| Derivative assets                        |     |                                   |     |     |     |                           |     |     |                |      |     |        |     |     |
+| Clearinghouse settlements (b)            |     | $                                 |   8 |     |     | $                         |   — |     | $              |    — |     | $      |   8 |     |
+| Subject to master netting agreements     |     |                                   |  98 |     |     |                           | -33 |     |                |  -49 |     |        |     |  16 |
+| Not subject to master netting agreements |     |                                   |     | 139 |     |                           |   — |     |                |    — |     |        |     | 139 |
+| Total                                    |     | $                                 | 245 |     |     | $                         | -33 |     | $              |  -49 |     | $      | 163 |     |
+| Derivative liabilities                   |     |                                   |     |     |     |                           |     |     |                |      |     |        |     |     |
+| Clearinghouse settlements (b)            |     | $                                 |  16 |     |     | $                         |   — |     | $              |    — |     | $      |  16 |     |
+| Subject to master netting agreements     |     |                                   |     |  38 |     |                           | -33 |     |                |   -7 |     |        |  -2 |     |
+| Not subject to master netting agreements |     |                                   |     | 400 |     |                           |   — |     |                |   -1 |     |        |     | 399 |

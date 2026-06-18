@@ -1,0 +1,13 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+| Commodity derivative contracts(a):                         |     | Maturities Within 
+ 2026              |     |     | 2027 |      |     | 2028 |     |     | 2029 |     |     | 2030 |     |     | 2031 and Beyond |    |     | Total Fair Value |     |
+|:-----------------------------------------------------------|:----|:------------------|----:|:----|:-----|-----:|:----|:-----|----:|:----|:-----|----:|:----|:-----|----:|:----|:----------------|---:|:----|:-----------------|----:|
+| Actively quoted prices (Level 1)                           |     | $                 | 145 |     | $    |   26 |     | $    | -17 |     | $    | -12 |     | $    |   — |     | $               |  — |     | $                | 142 |
+| Prices provided by external sources (Level 2)              |     |                   |  86 |     |      |   99 |     |      |  31 |     |      |   6 |     |      |   — |     |                 |  — |     |                  | 222 |
+| Prices based on model or other valuation methods (Level 3) |     |                   | 236 |     |      | -130 |     |      |  14 |     |      | -10 |     |      | -28 |     |                 | 58 |     |                  | 140 |
+| Total                                                      |     | $                 | 467 |     | $    |   -5 |     | $    |  28 |     | $    | -16 |     | $    | -28 |     | $               | 58 |     | $                | 504 |
+
+__________
+
+(a) Amounts are shown net of collateral paid to and received from counterparties (and offset against derivative assets and liabilities) of $1,352 million at December 31, 2025.

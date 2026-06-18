@@ -1,0 +1,15 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+{211}------------------------------------------------
+
+### CAPITAL ONE FINANCIAL CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Table 10.3: Offsetting of Financial Assets and Financial Liabilities
+
+| (Dollars in millions)   
+ As of December 31, 2025 |     | Gross Amounts |       |     | Financial Instruments |     | Gross Amounts Offset in the Balance Sheet |      |     | Cash Collateral Received |     |   |      |     | Net Amounts as Recognized |       |     | Securities Collateral Held Under Master Netting Agreements |     |     | Net Exposure |       |
+|:------------------------|:----|:--------------|------:|:----|:----------------------|:----|:------------------------------------------|-----:|:----|:-------------------------|:----|:--|-----:|:----|:--------------------------|------:|:----|:-----------------------------------------------------------|----:|:----|:-------------|------:|
+| Derivative assets(1)    |     | $             | 2,201 |     |                       |     | $                                         | -302 |     |                          |     | $ | -106 |     | $                         | 1,793 |     | $                                                          |   0 |     | $            | 1,793 |
+| As of December 31, 2024 |     |               |       |     |                       |     |                                           |      |     |                          |     |   |      |     |                           |       |     |                                                            |     |     |              |       |
+| Derivative assets(1)    |     |               | 2,232 |     |                       |     |                                           | -202 |     |                          |     |   | -854 |     |                           | 1,176 |     |                                                            | -22 |     |              | 1,154 |

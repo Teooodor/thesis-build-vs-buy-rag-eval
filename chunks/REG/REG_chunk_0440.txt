@@ -1,0 +1,25 @@
+[Company: REGENCY CENTERS CORP | Ticker: REG | Filing: 10-K]
+
+(1) Includes unsecured public and private debt and unsecured credit facilities.
+
+The Company was in compliance as of December 31, 2025, with all debt covenants.
+
+9. Derivative Instruments
+
+The Company may use derivative financial instruments, including interest swaps, caps, options, floors, and other interest rate derivative contracts, to hedge all or a portion of the interest rate risk associated with its borrowings. The Company does not intend to utilize derivative instruments for speculative transactions or purposes other than mitigation of interest rate risk. The use of derivative financial instruments carries certain risks, including the risk that the counterparties to these contractual arrangements are not able to perform under the agreements. To mitigate this risk, the Company only enters into derivative financial instruments with counterparties that meet the Company's stringent standards for creditworthiness. The Company does not anticipate that any of the counterparties will fail to meet their obligations.
+
+Detail on the Company's interest rate derivatives outstanding is as follows:
+
+| (in thousands, except number of instruments data) | Interest Rate Swaps | December 31, |    2025 |     |     |    2024 |
+|:--------------------------------------------------|:--------------------|:-------------|--------:|:----|:----|--------:|
+| Notional amount                                   |                     | $            | 299,375 |     |     | 301,444 |
+| Number of instruments                             |                     |              |      15 |     |     |      14 |
+
+Detail on the fair value of the Company's interest rate derivatives is as follows:
+
+| (in thousands)         | Interest rate swaps classified as: | December 31, |   2025 |   |     |     |   2024 |   |
+|:-----------------------|:-----------------------------------|:-------------|-------:|:--|:----|:----|-------:|:--|
+| Derivative assets      |                                    | $            |  6,778 |   |     |     | 12,781 |   |
+| Derivative liabilities |                                    |              | (1,606 | ) |     |     |   (423 | ) |
+
+Derivatives in an asset position are included within Other assets in the accompanying Consolidated Balance Sheets, while those in a liability position are included within Accounts payable and other liabilities.

@@ -1,0 +1,10 @@
+[Company: DEVON ENERGY CORP/DE | Ticker: DVN | Filing: 10-K]
+
+|                                 |                  | December 31, 2025 |   |                |    |   |                |     |   |                  | December 31, 2024 |   |                |     |   |                |     |   |                              |
+|:--------------------------------|:-----------------|------------------:|:--|:---------------|---:|:--|:---------------|----:|:--|:-----------------|------------------:|:--|:---------------|----:|:--|:---------------|----:|:--|:-----------------------------|
+|                                 | Gross Fair Value |                   |   | Amounts Netted |    |   | Net Fair Value |     |   | Gross Fair Value |                   |   | Amounts Netted |     |   | Net Fair Value |     |   | Balance Sheet Classification |
+| Commodity derivatives:          |                  |                   |   |                |    |   |                |     |   |                  |                   |   |                |     |   |                |     |   |                              |
+| Short-term derivative asset     | $                |               199 |   | $              | (7 | ) | $              | 192 |   | $                |                78 |   | $              | (23 | ) | $              |  55 |   | Other current assets         |
+| Long-term derivative asset      |                  |                 2 |   |                |  — |   |                |   2 |   |                  |                 5 |   |                |  (4 | ) |                |   1 |   | Other long-term assets       |
+| Short-term derivative liability |                  |                (8 | ) |                |  7 |   |                |  (1 | ) |                  |               (37 | ) |                |  23 |   |                | (14 | ) | Other current liabilities    |
+| Long-term derivative liability  |                  |                 — |   |                |  — |   |                |   — |   |                  |               (23 | ) |                |   4 |   |                | (19 | ) | Other long-term liabilities  |

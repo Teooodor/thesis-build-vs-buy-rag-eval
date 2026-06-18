@@ -1,0 +1,22 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+| 78 |
+
+{78}------------------------------------------------
+
+Trading portfolio:
+
+| December 31, 2024        |     | Fair Value Asset (Liability) |       |     | Increase (Decrease) 
+ Interest Rate       
+ Risk                |    |     | Equity Price 
+ Risk         |      |
+|:-------------------------|:----|:-----------------------------|------:|:----|:--------------------|---:|:----|:-------------|-----:|
+| (In millions)            |     |                              |       |     |                     |    |     |              |      |
+| Fixed maturities – long  |     | $                            |   716 |     | $                   | -6 |     |              |      |
+| Equity securities – long |     |                              |   403 |     |                     |    |     | $            | -101 |
+| – short                  |     |                              |   -88 |     |                     |    |     |              |   22 |
+| Options – purchased      |     |                              |     2 |     |                     |    |     |              |   44 |
+| Other invested assets    |     |                              |    10 |     |                     |    |     |              |      |
+| Short-term investments   |     |                              | 2,180 |     |                     | -5 |     |              |      |
+
+Other than trading portfolio:

@@ -1,0 +1,18 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+The following table presents the 12-month estimated impact to Citi’s net interest income, AOCI and the CET1 Capital ratio, each assuming an unanticipated parallel instantaneous 100 bps increase in interest rates:
+
+|                                                                          | In millions of dollars, except as otherwise noted |   | Dec. 31, 2025 |   |   | Sep. 30, 2025 |   |   | Dec. 31, 2024 |   |
+|:-------------------------------------------------------------------------|:--------------------------------------------------|:--|--------------:|:--|:--|--------------:|:--|:--|--------------:|:--|
+| Parallel interest rate shock +100 bps                                    |                                                   |   |               |   |   |               |   |   |               |   |
+| Interest rate exposure(1)(2)                                             |                                                   |   |               |   |   |               |   |   |               |   |
+| U.S. dollar                                                              |                                                   | $ |           -33 |   | $ |          -252 |   | $ |           -93 |   |
+| All other currencies                                                     |                                                   |   |         1,402 |   |   |         1,529 |   |   |         1,068 |   |
+| Total net interest income                                                |                                                   | $ |         1,369 |   | $ |         1,277 |   | $ |           975 |   |
+| As a percentage of average interest-earning assets                       |                                                   |   |          0.05 | % |   |          0.05 | % |   |          0.04 | % |
+| Estimated initial negative impact toAOCI(after-tax)(2)                   |                                                   | $ |        -2,597 |   | $ |        -2,381 |   | $ |        -1,111 |   |
+| Estimated initial impact on CET1 Capital ratio (bps) fromAOCIscenario(3) |                                                   |   |           -19 |   |   |           -18 |   |   |           -13 |   |
+
+(1) Excludes trading book and fair value option banking book portfolios and replaces them with the associated transfer pricing.
+
+(2) Includes the effect of changes in interest rates on AOCI related to investment securities, cash flow hedges and pension plans.

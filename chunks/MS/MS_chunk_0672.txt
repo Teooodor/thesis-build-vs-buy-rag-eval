@@ -1,0 +1,17 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                                                 | $ in millions |   |    2025 |     |   |    2024 |     |   |    2023 |
+|:----------------------------------------------------------------|:--------------|:--|--------:|:----|:--|--------:|:----|:--|--------:|
+| Net cash provided by (used for) operating                       
+ activities                                                      |               | $ |  18,578 |     | $ |  10,688 |     | $ |  24,914 |
+| Cash flows from investing activities                            |               |   |         |     |   |         |     |   |         |
+| Proceeds from (payments for):                                   |               |   |         |     |   |         |     |   |         |
+| AFS securities:                                                 |               |   |         |     |   |         |     |   |         |
+| Purchases                                                       |               |   |  -8,542 |     |   |  -7,806 |     |   |  -9,362 |
+| Proceeds from sales                                             |               |   |     550 |     |   |       — |     |   |     300 |
+| Proceeds from paydowns and maturities                           |               |   |   8,249 |     |   |   7,444 |     |   |   5,479 |
+| HTM securities:                                                 |               |   |         |     |   |         |     |   |         |
+| Purchases                                                       |               |   |       — |     |   |  -1,729 |     |   |       — |
+| Proceeds from paydowns and maturities                           |               |   |   4,674 |     |   |   4,402 |     |   |   4,003 |
+| Securities purchased under agreements to resell with affiliates |               |   |  -8,601 |     |   |  -2,037 |     |   |  -1,706 |
+| Securities sold under agreements to repurchase with affiliates  |               |   | -12,391 |     |   |  -6,529 |     |   |  -8,389 |

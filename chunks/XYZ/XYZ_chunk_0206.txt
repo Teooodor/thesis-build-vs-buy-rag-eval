@@ -1,0 +1,19 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>96</div>
+
+{96}------------------------------------------------
+
+Significant Accounting Policies
+
+Principles of Consolidation
+
+The accompanying consolidated financial statements reflect our accounts and operations and those of our subsidiaries in which we have a controlling financial interest. In accordance with the provisions of Accounting Standards Codification ("ASC") 810, Consolidation (“ASC 810”), there are two models for determining whether a subsidiary is to be consolidated. Under the voting interest model, we consolidate entities where we are deemed to have a controlling financial interest. We also consolidate any variable interest entity (“VIE”) where we are deemed to be the primary beneficiary. The primary beneficiary is the party that has the power to direct the activities of the VIE that most significantly impact the VIE’s economic performance and the obligation to absorb losses of the VIE that could potentially be significant to the VIE or the right to receive benefits from the VIE that could potentially be significant to the VIE. As described in Note 14, Indebtedness , we have formed wholly owned Warehouse Special Purpose Entities ("SPEs"), which qualify as VIEs under ASC 810. We have determined that we are the primary beneficiary of all Warehouse SPEs, which we therefore consolidate. We evaluate our relationships with all the VIEs on an ongoing basis to determine if we continue to be the primary beneficiary. As of December 31, 2025 and 2024, the Company had $ 426.9million and $ 402.9million, respectively, in restricted cash related to VIE's. All intercompany transactions and balances have been eliminated upon consolidation.
+
+Revenue Recognition
+
+Revenue is recognized when control of the promised goods or services is transferred to customers, in an amount that reflects the consideration the Company expects to be entitled to in exchange for those goods or services. The Company has elected a policy to exclude from the transaction price all sales taxes assessed by governmental authorities and, as a result, revenue is presented net of tax. For the Company's lending products, revenue is recognized over the life of the loan or receivable.
+
+Commerce Enablement Revenue
+
+Commerce enablement revenue is primarily comprised of revenue the Company generates from transaction fees related to Square payments, software, and hardware, Cash App Card, Cash App Pay, the Company’s BNPL products, Cash App Business accounts, TIDAL, and various other software as a service (“SaaS”) products.

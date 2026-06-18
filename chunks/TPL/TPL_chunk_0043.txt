@@ -1,0 +1,41 @@
+[Company: Texas Pacific Land Corp | Ticker: TPL | Filing: 10-K]
+
+<div align='center'>17</div>
+
+{20}------------------------------------------------
+
+Collaboration
+
+We have integrated cybersecurity risk management into our overall risk management framework by (i) maintaining disaster recovery, business continuity and security incident recovery plans, (ii) conducting annual enterprise and IT risk assessments, (iii) implementing periodic key risk indicator tracking, and (iv) holding regular cross-departmental meetings to address cybersecurity risks.
+
+Risk Assessment
+
+Our risk management activities and cybersecurity strategy include IT policies, standards, procedures and systems to address and mitigate risks for critical system availability, network integrity, information protection, and operational continuity.
+
+We perform vulnerability and threat monitoring mitigation activities on a regular basis and perform a cybersecurity risk assessment at least annually. Our cybersecurity risk assessment program includes the following assessments and activities:
+
+• ensure program alignment with the NIST Cybersecurity framework;
+
+• prioritize, remediate, and ensure effectiveness of critical applications, infrastructure, and information; and
+
+• continually evaluate emerging threats and improved mitigation methods, including but not limited to, generative and agentic artificial intelligence and machine learning.
+
+We regularly collaborate with the Company’s internal audit department and third parties with security and infrastructure expertise for review and evaluation of the Company’s cybersecurity risk program and the associated IT control environment. We engage third-party service providers to perform annual external and internal penetration testing, disaster recovery testing, and security incident simulations.
+
+Infrastructure: Network and Physical Security
+
+Our IT infrastructure is secured and continually monitored using a number of tools to effect physical and logical security. We strictly regulate and limit access to servers and networks. Network access is controlled by the network firewall and restricted by stringent access control lists. We also employ (i) network and endpoint intrusion prevention and detection throughout our infrastructure, (ii) systems that monitor our infrastructure and alert our management of potential cybersecurity issues and vulnerabilities, and (iii) a seasoned process for managing and installing patches for third-party applications.
+
+We have also implemented the following protective and preventative measures:
+
+• identity management and access control safeguards;
+
+• encryption of data in transit and at rest;
+
+• system and network security and monitoring;
+
+• information protection and governance; and
+
+• ongoing systems and equipment maintenance.
+
+Incident Response and Recovery Planning

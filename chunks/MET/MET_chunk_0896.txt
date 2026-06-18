@@ -1,0 +1,25 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Deferred income tax assets:                |     | December 31,  
+ 2025          
+ (In millions) |        |     | 2024 |        |
+|:-------------------------------------------|:----|:--------------|-------:|:----|:-----|-------:|
+| Policyholder liabilities and receivables   |     | $             |  4,500 |     | $    |  4,233 |
+| Net operating loss carryforwards (1)       |     |               |    298 |     |      |    247 |
+| Employee benefits                          |     |               |    575 |     |      |    519 |
+| Capital loss carryforwards                 |     |               |     27 |     |      |     31 |
+| Tax credit carryforwards (2)               |     |               |    406 |     |      |    299 |
+| Net unrealized investment losses           |     |               |  5,447 |     |      |  5,879 |
+| Litigation-related and government mandated |     |               |    107 |     |      |    103 |
+| Other                                      |     |               |    277 |     |      |    260 |
+| Total gross deferred income tax assets     |     |               | 11,637 |     |      | 11,571 |
+| Less: Valuation allowance (3)              |     |               |    601 |     |      |    685 |
+| Total net deferred income tax assets       |     |               | 11,036 |     |      | 10,886 |
+| Deferred income tax liabilities:           |     |               |        |     |      |        |
+| Investments, including derivatives         |     |               |  3,991 |     |      |  3,469 |
+| Intangibles                                |     |               |    933 |     |      |    836 |
+| DAC                                        |     |               |  4,063 |     |      |  3,719 |
+| Total deferred income tax liabilities      |     |               |  8,987 |     |      |  8,024 |
+| Net deferred income tax asset (liability)  |     | $             |  2,049 |     | $    |  2,862 |
+
+__________________

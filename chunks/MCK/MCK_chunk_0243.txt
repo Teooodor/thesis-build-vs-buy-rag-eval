@@ -1,0 +1,18 @@
+[Company: MCKESSON CORP | Ticker: MCK | Filing: 10-K]
+
+Derivative Instruments
+
+At March 31, 2025 and 2024, the notional amounts of the Company’s outstanding derivatives were as follows:
+
+|                                                     |     |          |     |                  |     |          | March 31, 2025 |     |    | March 31, 2024 |
+|:----------------------------------------------------|:----|:---------|:----|:-----------------|:----|:---------|---------------:|:----|:---|---------------:|
+| (In millions)                                       |     | Currency |     | Maturity Date(1) |     | Notional |                |     |    |                |
+| Derivatives designated as net investment hedges:(2) |     |          |     |                  |     |          |                |     |    |                |
+| Cross-currency swaps(3)                             |     | CAD      |     | Dec-26 to Mar-27 |     | C$       |          6,500 |     | C$ |          1,500 |
+| Derivatives designated as fair value hedges:(2)     |     |          |     |                  |     |          |                |     |    |                |
+| Cross-currency swaps(3)                             |     | GBP      |     | Nov-28           |     | £        |            450 |     | £  |            450 |
+| Cross-currency swaps(3)                             |     | EUR      |     | Aug-25 to Jul-26 |     | €        |          1,100 |     | €  |          1,100 |
+| Floating interest rate swaps(4)                     |     | USD      |     | Aug-27 to Sep-29 |     | $        |            750 |     | $  |          1,250 |
+| Derivatives designated as cash flow hedges:(2)      |     |          |     |                  |     |          |                |     |    |                |
+| Foreign currency forwards(5)                        |     | GBP      |     | Apr-25 to Jul-25 |     | £        |             11 |     | £  |             39 |
+| Interest rate swap locks(6)                         |     | USD      |     | Aug-30 to Aug-35 |     | $        |            850 |     | $  |              — |

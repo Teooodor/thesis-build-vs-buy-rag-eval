@@ -1,0 +1,23 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+Small changes in assumptions, which depend heavily on our judgment and foresight, can have a significant impact on the modeled outputs. For example, catastrophe models that simulate loss estimates based on a set of assumptions are important tools used to estimate our exceedance probability curves. These assumptions address a number of factors that impact loss potential including, but not limited to, the characteristics of a given natural catastrophe event; the increase in claim costs resulting from limited supply of labor and materials needed for repairs following a catastrophe event (demand surge); the types, function, location and characteristics of exposed risks; susceptibility of exposed risks to damage from an event with specific characteristics; and the financial and contractual provisions of the (re)insurance contracts that cover losses arising from an event. We run many model simulations in order to understand the impact of these assumptions on a catastrophe’s loss potential.
+
+<div align='center'>35</div>
+
+{35}------------------------------------------------
+
+Furthermore, there are risks associated with catastrophe events, which are either poorly represented or not represented at all by catastrophe models. Each modeling assumption or un-modeled risk introduces uncertainty into estimated modeled losses that management must consider. These uncertainties can include, but are not limited to, the following:
+
+• The models do not address all the possible hazard characteristics of a catastrophe peril (e.g. the precise path and wind speed of a hurricane);
+
+• The models may not accurately reflect the true frequency of events;
+
+• The models may not accurately reflect a risk's vulnerability or susceptibility to damage for a given event characteristic;
+
+• The models may not accurately represent loss potential to insurance or reinsurance contract coverage limits, terms and conditions; and
+
+• The models may not accurately reflect the impact on the economy of the area affected or the financial, judicial, political, or regulatory impact on insurance claim payments during or following a catastrophe event.
+
+As a result of these factors and contingencies, our reliance on assumptions and data used to estimate exceedance probability curves and modeled scenario losses is subject to a high degree of uncertainty that could result in actual losses that are materially different from our modeled estimates and our financial results could be adversely affected.
+
+We are subject to credit risk relating to our policyholders, independent agents and brokers.

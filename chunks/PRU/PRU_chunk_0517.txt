@@ -1,0 +1,23 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+<div align='center'>179</div>
+
+{181}------------------------------------------------
+
+|                                                          |     |                                                    | December 31, 2025 |     |                                               |     |     |                                                    | December 31, 2024 |     |                                               |     |
+|:---------------------------------------------------------|:----|:---------------------------------------------------|------------------:|:----|:----------------------------------------------|----:|:----|:---------------------------------------------------|------------------:|:----|:----------------------------------------------|----:|
+| Balance Sheet Line Item in which Hedged Item is Recorded |     | Carrying Amount of the Hedged Assets (Liabilities) |                   |     | Cumulative Amount of                          
+ Fair Value Hedging Adjustment Included in the 
+ Carrying Amount of the Hedged                 
+ Assets (Liabilities)(1)                       |     |     | Carrying Amount of the Hedged Assets (Liabilities) |                   |     | Cumulative Amount of                          
+ Fair Value Hedging Adjustment Included in the 
+ Carrying Amount of the Hedged                 
+ Assets (Liabilities)(1)                       |     |
+|                                                          |     | -in millions                                       |                   |     |                                               |     |     |                                                    |                   |     |                                               |     |
+| Fixed maturities, available-for-sale, at fair value      |     | $                                                  |               594 |     | $                                             |  11 |     | $                                                  |               216 |     | $                                             |  11 |
+| Policyholders’ account balances                          |     | $                                                  |            -1,588 |     | $                                             | 299 |     | $                                                  |            -1,510 |     | $                                             | 327 |
+| Future policy benefits                                   |     | $                                                  |            -2,405 |     | $                                             | 300 |     | $                                                  |            -2,280 |     | $                                             | 423 |
+
+__________
+
+(1) There were no material fair value hedging adjustments for hedged assets and liabilities for which hedge accounting has been discontinued.

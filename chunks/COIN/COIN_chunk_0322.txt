@@ -1,0 +1,13 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+|                                   |     | December 31, 2025 |            |     |         |         |     | December 31, 2024 |     |         |            |     |         |         |
+|:----------------------------------|:----|:------------------|-----------:|:----|:--------|--------:|:----|:------------------|:----|:--------|-----------:|:----|:--------|--------:|
+|                                   |     | Level 1           |            |     | Level 2 |         |     |                   |     | Level 1 |            |     | Level 2 |         |
+| Assets                            |     |                   |            |     |         |         |     |                   |     |         |            |     |         |         |
+| Cash equivalents(1)               |     | $                 |  6,088,290 |     | $       |       — |     |                   |     | $       |  6,607,023 |     | $       |       — |
+| Restricted cash equivalents(2)    |     |                   |      1,472 |     |         |       — |     |                   |     |         |      1,415 |     |         |       — |
+| Customer custodial funds(3)       |     |                   |  3,438,375 |     |         |       — |     |                   |     |         |  4,269,410 |     |         |       — |
+| Crypto assets held for operations |     |                   |    120,831 |     |         |       — |     |                   |     |         |     82,781 |     |         |       — |
+| Crypto asset loan receivables     |     |                   |          — |     |         |  14,479 |     |                   |     |         |          — |     |         |  92,619 |
+| Crypto assets held as collateral  |     |                   |    822,827 |     |         |       — |     |                   |     |         |    767,484 |     |         |       — |
+| Crypto assets borrowed            |     |                   |    318,849 |     |         |       — |     |                   |     |         |    261,052 |     |         |       — |

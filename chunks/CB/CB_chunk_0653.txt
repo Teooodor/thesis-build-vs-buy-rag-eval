@@ -1,0 +1,12 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+| (Intrinsic Value in millions of U.S. dollars) |     |            | Number of Options |     |   |        | Weighted-Average Exercise Price |     |   |       | Weighted-Average Fair Value |     |   |       | Total Intrinsic Value |
+|:----------------------------------------------|:----|-----------:|:------------------|:----|:--|-------:|:--------------------------------|:----|:--|------:|:----------------------------|:----|:--|------:|:----------------------|
+| Options outstanding, December 31, 2022        |     | 10,410,278 |                   |     | $ | 146.81 |                                 |     |   |       |                             |     |   |       |                       |
+| Granted                                       |     |  1,540,002 |                   |     | $ | 208.60 |                                 |     | $ | 51.32 |                             |     |   |       |                       |
+| Exercised                                     |     | -1,249,350 |                   |     | $ | 127.45 |                                 |     |   |       |                             |     | $ |   107 |                       |
+| Forfeited and expired                         |     |   -220,046 |                   |     | $ | 191.57 |                                 |     |   |       |                             |     |   |       |                       |
+| Options outstanding, December 31, 2023        |     | 10,480,884 |                   |     | $ | 157.24 |                                 |     |   |       |                             |     |   |       |                       |
+| Granted                                       |     |  1,360,644 |                   |     | $ | 254.84 |                                 |     | $ | 64.15 |                             |     |   |       |                       |
+| Exercised                                     |     | -2,173,668 |                   |     | $ | 136.82 |                                 |     |   |       |                             |     | $ |   265 |                       |
+| Forfeited and expired                         |     |   -156,141 |                   |     | $ | 218.64 |                                 |     |   |       |                             |     |   |       |                       |

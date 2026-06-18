@@ -1,0 +1,15 @@
+[Company: Smurfit Westrock plc | Ticker: SW | Filing: 10-K]
+
+Income (GILTI) as a period cost and to account for the income tax effect(s) of investment tax credits under the flow-through method.
+
+{64}------------------------------------------------
+
+65
+
+Pension Obligations The determination of pension obligations and pension expense requires various assumptions that can significantly affect liability and expense amounts, such as the expected long-term rate of return on plan assets, discount rates, projected future compensation increases and mortality rates for each of Smurfit Westrock’s plans. These assumptions are determined annually in conjunction with Smurfit Westrock’s actuary. The accounting for these matters involves the making of estimates based on current facts, circumstances and assumptions that, in management’s judgment, could change in a manner that would materially affect management’s future estimates with respect to such matters and, accordingly, could cause Smurfit Westrock’s future reported financial condition and results of operations to differ materially from those that Smurfit Westrock is currently reporting based on management’s current estimates. A 50-basis point change in the discount rate, compensation level and expected long-term rate of return on plan assets, factoring in our corridor as appropriate, would have had the following effect on Smurfit Westrock’s pension expense for the year ended December 31, 2025 , (in millions):
+
+|                                                  | Defined Benefit Pension Plans |     |                        |
+|                                                  |        50 Basis PointIncrease |     | 50 Basis PointDecrease |
+| Discount rate                                    |                            $8 |     |                   $(8) |
+| Compensation level                               |                             1 |     |                     -1 |
+| Expected long-term rate of return on plan assets |                           -35 |     |                     35 |

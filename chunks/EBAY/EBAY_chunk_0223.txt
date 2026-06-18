@@ -1,0 +1,21 @@
+[Company: EBAY INC | Ticker: EBAY | Filing: 10-K]
+
+| Deferred tax assets:                            |     | As of December 31, 
+ 2025               |        |     | 2024 |        |
+|:------------------------------------------------|:----|:-------------------|-------:|:----|:-----|-------:|
+| Net operating loss, capital loss and credits    |     | $                  |    220 |     | $    |    181 |
+| Accruals and allowances                         |     |                    |    524 |     |      |    554 |
+| Capitalized research expense                    |     |                    |    435 |     |      |    475 |
+| Stock-based compensation                        |     |                    |      8 |     |      |     10 |
+| Net unrealized loss on investments              |     |                    |      1 |     |      |      — |
+| Amortizable tax basis in intangibles            |     |                    |  2,741 |     |      |  2,701 |
+| Total deferred tax assets                       |     |                    |  3,929 |     |      |  3,921 |
+| Less: valuation allowance                       |     |                    |   -196 |     |      |   -163 |
+| Deferred tax assets, net of valuation allowance |     |                    |  3,733 |     |      |  3,758 |
+| Deferred tax liabilities:                       |     |                    |        |     |      |        |
+| Outside basis differences                       |     |                    | -1,959 |     |      | -1,970 |
+| Acquisition-related intangibles                 |     |                    |    -69 |     |      |    -57 |
+| Depreciation and amortization                   |     |                    |   -218 |     |      |   -197 |
+| Net unrealized gain on investments              |     |                    |      — |     |      |     -3 |
+| Total deferred tax liabilities                  |     |                    | -2,246 |     |      | -2,227 |
+| Net deferred tax assets                         |     | $                  |  1,487 |     | $    |  1,531 |

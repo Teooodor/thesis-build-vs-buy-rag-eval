@@ -1,0 +1,19 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Cleared                                                                |     |                                          |    3,672 |     |             |    3,877 |
+| Exchange traded                                                        |     |                                          |        3 |     |             |        2 |
+| Foreign exchange contracts                                             |     | $                                        |  160,791 |     | $           |  151,782 |
+| Over-the-counter                                                       |     | $                                        |   23,600 |     | $           |   35,370 |
+| Cleared                                                                |     |                                          |        — |     |             |        — |
+| Exchange traded                                                        |     |                                          |   45,707 |     |             |   43,831 |
+| Equity contracts                                                       |     | $                                        |   69,307 |     | $           |   79,201 |
+| Over-the-counter                                                       |     | $                                        |   22,131 |     | $           |   23,989 |
+| Exchange traded                                                        |     |                                          |      557 |     |             |      593 |
+| Commodity and other contracts                                          |     | $                                        |   22,688 |     | $           |   24,582 |
+| Over-the-counter                                                       |     | $                                        |    7,499 |     | $           |    8,952 |
+| Cleared                                                                |     |                                          |    2,224 |     |             |    2,280 |
+| Credit derivatives                                                     |     | $                                        |    9,723 |     | $           |   11,232 |
+| Total derivatives instruments not designated as ASC 815 hedges         |     | $                                        |  488,026 |     | $           |  483,883 |
+| Total derivatives                                                      |     | $                                        |  489,313 |     | $           |  485,251 |
+| Less: Netting agreements(3)                                            |     | $                                        | -406,408 |     | $           | -406,408 |
+| Less: Netting cash collateral received/paid(4)                         |     |                                          |  -27,471 |     |             |  -20,629 |

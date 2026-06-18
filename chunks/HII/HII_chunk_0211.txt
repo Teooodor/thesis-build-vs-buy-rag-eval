@@ -1,0 +1,25 @@
+[Company: HUNTINGTON INGALLS INDUSTRIES, INC. | Ticker: HII | Filing: 10-K]
+
+| ($ in millions)                                           
+ Deferred Tax Assets                                       |     | December 31 
+ 2025        |       |     | 2024 |       |
+|:----------------------------------------------------------|:----|:------------|------:|:----|:-----|------:|
+| Workers' compensation                                     |     | $           |   154 |     | $    |   150 |
+| Operating lease liabilities                               |     |             |    71 |     |      |    67 |
+| Reserves not currently deductible for tax purposes        |     |             |    72 |     |      |    71 |
+| Stock compensation                                        |     |             |     9 |     |      |     8 |
+| Net operating losses, tax credit and other carry-forwards |     |             |    30 |     |      |    33 |
+| Capitalized research and development expenses             |     |             |   152 |     |      |   315 |
+| Other                                                     |     |             |    15 |     |      |    11 |
+| Gross deferred tax assets                                 |     |             |   503 |     |      |   655 |
+| Less valuation allowance                                  |     |             |    25 |     |      |    26 |
+| Net deferred tax assets                                   |     |             |   478 |     |      |   629 |
+| Deferred Tax Liabilities                                  |     |             |       |     |      |       |
+| Depreciation and amortization                             |     |             |   465 |     |      |   457 |
+| Contract accounting differences                           |     |             |    57 |     |      |    47 |
+| Purchased intangibles                                     |     |             |   198 |     |      |   212 |
+| Operating lease assets                                    |     |             |    67 |     |      |    62 |
+| Retirement benefits                                       |     |             |   248 |     |      |   216 |
+| Other                                                     |     |             |    15 |     |      |    13 |
+| Gross deferred tax liabilities                            |     |             | 1,050 |     |      | 1,007 |
+| Total net deferred tax liabilities                        |     | $           |  -572 |     | $    |  -378 |

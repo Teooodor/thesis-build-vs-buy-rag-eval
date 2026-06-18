@@ -1,0 +1,30 @@
+[Company: OMNICOM GROUP INC. | Ticker: OMC | Filing: 10-K]
+
+<div align='center'>F-36</div>
+
+{79}------------------------------------------------
+
+Future lease payments:
+
+|                                    |     | December 31      
+ Operating Leases |         |     | Finance Leases |       |
+|:-----------------------------------|:----|:-----------------|--------:|:----|:---------------|------:|
+| 2026                               |     | $                |   528.6 |     | $              |  46.2 |
+| 2027                               |     |                  |   446.2 |     |                |  31.5 |
+| 2028                               |     |                  |   354.9 |     |                |  18.6 |
+| 2029                               |     |                  |   277.5 |     |                |   8.1 |
+| 2030                               |     |                  |   193.5 |     |                |   1.7 |
+| Thereafter                         |     |                  |   659.0 |     |                |   0.7 |
+| Total lease payments               |     |                  | 2,459.7 |     |                | 106.8 |
+| Less: Interest                     |     |                  |   412.3 |     |                |   2.3 |
+| Present Value of Lease Liabilities |     | $                | 2,047.4 |     | $              | 104.5 |
+
+Balance sheet classification of operating leases:
+
+|                                        |     | December 31, |    2025 |     |   |    2024 |
+|:---------------------------------------|:----|:-------------|--------:|:----|:--|--------:|
+| Operating Lease ROU Assets             |     | $            | 1,379.8 |     | $ | 1,043.6 |
+| Operating lease liability:             |     |              |         |     |   |         |
+| Other current liabilities              |     | $            |   430.4 |     | $ |   204.5 |
+| Long-term liability - operating leases |     |              | 1,617.0 |     |   |   814.2 |
+| Total Operating Lease Liability        |     | $            | 2,047.4 |     | $ | 1,018.7 |

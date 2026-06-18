@@ -1,0 +1,13 @@
+[Company: COMFORT SYSTEMS USA INC | Ticker: FIX | Filing: 10-K]
+
+Commitment fees are payable on the portion of the revolving loan capacity not in use for borrowings or letters of credit at any given time. Letter of credit fees and commitment fees are based on the Net Leverage Ratio.
+
+| ​                                                                                                                              | ​     |                  ​ | ​     |                      ​ | ​     |                      ​ | ​     |                      ​ | ​ |               ​ | ​ |
+| ​                                                                                                                              | ​     | Net Leverage Ratio |       |                        |       |                        |       |                        |   |                 | ​ |
+| ​                                                                                                                              | ​ ​ ​ |          Less than 
+               1.00 | ​ ​ ​ | 1.00 to less than 1.75 | ​ ​ ​ | 1.75 to less than 2.50 | ​ ​ ​ | 2.50 to less than 3.00 |   | 3.00 or greater | ​ |
+| Additional Per Annum Interest Margin Added Under:                                                                              | ​     |                  ​ | ​     |                      ​ | ​     |                      ​ | ​     |                      ​ | ​ |               ​ | ​ |
+| Base Rate Loan Option                                                                                                          | ​     |               0.00 | %     |                   0.25 | %     |                   0.50 | %     |                   0.75 | % |            1.00 | % |
+| SOFR Loan Option                                                                                                               | ​     |               1.00 | %     |                   1.25 | %     |                   1.50 | %     |                   1.75 | % |            2.00 | % |
+| Letter of credit fees                                                                                                          | ​     |               1.00 | %     |                   1.25 | %     |                   1.50 | %     |                   1.75 | % |            2.00 | % |
+| Commitment fees on any portion of the Revolving Loan capacity not in use for borrowings or letters of credit at any given time | ​     |               0.15 | %     |                  0.175 | %     |                   0.20 | %     |                  0.225 | % |            0.25 | % |

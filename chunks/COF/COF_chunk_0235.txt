@@ -1,0 +1,20 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+|                                                                           | (Dollars in millions) |   | December 31, 2025 |     |   | December 31, 2024 |
+|:--------------------------------------------------------------------------|:----------------------|:--|------------------:|:----|:--|------------------:|
+| Regulatory capital under Basel III standardized approach                  |                       |   |                   |     |   |                   |
+| Common equity excluding AOCI                                              |                       | $ |           113,677 |     | $ |            65,823 |
+| Adjustments and deductions:                                               |                       |   |                   |     |   |                   |
+| AOCI, net of tax(1)                                                       |                       |   |                81 |     |   |                 1 |
+| Goodwill, net of related deferred tax liabilities                         |                       |   |           -28,217 |     |   |           -14,786 |
+| Other intangible and deferred tax assets, net of deferred tax liabilities |                       |   |           -12,493 |     |   |              -231 |
+| Common equity Tier 1 capital                                              |                       |   |            73,048 |     |   |            50,807 |
+| Tier 1 capital instruments                                                |                       |   |             5,407 |     |   |             4,845 |
+| Tier 1 capital                                                            |                       |   |            78,455 |     |   |            55,652 |
+| Tier 2 capital instruments                                                |                       |   |             2,940 |     |   |             1,307 |
+| Qualifying allowance for credit losses                                    |                       |   |             6,605 |     |   |             4,846 |
+| Tier 2 capital                                                            |                       |   |             9,545 |     |   |             6,153 |
+| Total capital                                                             |                       | $ |            88,000 |     | $ |            61,805 |
+| Regulatory capital metrics                                                |                       |   |                   |     |   |                   |
+| Risk-weighted assets                                                      |                       | $ |           511,794 |     | $ |           377,145 |
+| Adjusted average assets(2)                                                |                       |   |           629,997 |     |   |           480,794 |

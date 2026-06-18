@@ -1,0 +1,15 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| Dollars in millions                     
+ December 31, 2025                       |     | Actual 
+ Amount |        |     | Ratio |       |   |     | Regulatory Minimum 
+ Ratio              |      |   | Regulatory Minimum with Stress Capital Buffer 
+ Ratio                                         |       |   |     | Well Capitalized 
+ Ratio            |       |     |
+|:----------------------------------------|:----|:-------|-------:|:----|:------|------:|:--|:----|:-------------------|-----:|:--|:----------------------------------------------|------:|:--|:----|:-----------------|------:|:----|
+| Total risk-based capital                |     |        |        |     |       |       |   |     |                    |      |   |                                               |       |   |     |                  |       |     |
+| Key                                     |     | $      | 22,910 |     |       | 15.70 | % |     |                    | 8.00 | % |                                               | 11.20 | % |     |                  |       | N/A |
+| KeyBank (consolidated)                  |     |        | 21,198 |     |       | 14.71 |   |     |                    | 8.00 |   |                                               | 11.20 |   |     |                  | 10.00 | %   |
+| Common equity Tier 1 risk-based capital |     |        |        |     |       |       |   |     |                    |      |   |                                               |       |   |     |                  |       |     |
+| Key                                     |     | $      | 17,195 |     |       | 11.78 | % |     |                    | 4.50 | % |                                               |  7.70 | % |     |                  |       | N/A |
+| KeyBank (consolidated)                  |     |        | 18,376 |     |       | 12.75 |   |     |                    | 4.50 |   |                                               |  7.70 |   |     |                  |  6.50 | %   |

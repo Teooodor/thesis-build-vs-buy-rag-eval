@@ -1,0 +1,23 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+#### AIG | 2025 Form 10-K155
+{156}------------------------------------------------
+
+TABLE OF CONTENTS
+
+ITEM 8 | Notes to Consolidated Financial Statements | 19. Share-Based Compensation Plans
+
+RSUs and stock options are earned based solely on continued service by the participant. In addition, PSUs and RSUs accrue dividend equivalent rights (DERs) during the specified service period as AIG’s dividends are declared. These DERs are settled in cash only if the vesting conditions of the underlying units are met.
+
+Vesting for the PSUs occurs on January 1 of the year immediately following the end of the three-yearperformance and service period, while vesting for RSUs and stock options occur in three equal installments on the first, second and third anniversary of the grant date. Recipients must be employed at each vesting date to be entitled to share delivery, except upon the occurrence of an accelerated vesting event, such as an involuntary termination without cause, disability, retirement eligibility or death during the vesting period. For involuntarily terminated employees hired after April 1, 2022 unvested RSUs and options are forfeited on the termination date, while PSUs are pro-rated based on the number of completed years in the performance period.
+
+Unit Valuation
+
+The fair value of time-vesting RSUs as well as PSUs that are earned based on certain company-specific metrics was based on the closing price of AIG Common Stock on the grant date; while the fair value of PSUs that are earned based on AIG’s relative total shareholder return (TSR) was determined on the grant date using a Monte Carlo simulation.
+
+The following table presents the assumptions used to estimate the fair value of PSUs that vest based on AIG’s TSR:
+
+|                            |     |       | 2025 |     |       | 2024 |     |       | 2023 |
+| Expected dividend yield(a) |     |     — |    % |     |     — |    % |     |     — |    % |
+| Expected volatility(b)     |     | 25.73 |    % |     | 28.72 |    % |     | 37.98 |    % |
+| Risk-free interest rate(c) |     |  4.28 |    % |     |  4.36 |    % |     |  4.42 |    % |

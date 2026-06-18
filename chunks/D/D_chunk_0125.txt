@@ -1,0 +1,21 @@
+[Company: DOMINION ENERGY, INC | Ticker: D | Filing: 10-K]
+
+| Nuclear                            |     |                          |     |                 |    |                   |   |
+| Surry                              |     | Surry, VA                |     |           1,676 |    |                   |   |
+| North Anna                         |     | Mineral, VA              |     |           1,672 | -1 |                   |   |
+| Total Nuclear                      |     |                          |     |           3,348 |    |                17 |   |
+| Coal                               |     |                          |     |                 |    |                   |   |
+| Mt. Storm                          |     | Mt. Storm, WV            |     |           1,614 |    |                   |   |
+| Virginia City Hybrid Energy Center |     | Wise County, VA          |     |             610 |    |                   |   |
+| Clover                             |     | Clover, VA               |     |             439 | -2 |                   |   |
+| Total Coal                         |     |                          |     |           2,663 |    |                13 |   |
+| Hydro                              |     |                          |     |                 |    |                   |   |
+| Bath County                        |     | Warm Springs, VA         |     |           1,758 | -3 |                   |   |
+| Gaston                             |     | Roanoke Rapids, NC       |     |             220 |    |                   |   |
+| Roanoke Rapids                     |     | Roanoke Rapids, NC       |     |              95 |    |                   |   |
+| Other                              |     |                          |     |               1 |    |                   |   |
+| Total Hydro                        |     |                          |     |           2,074 |    |                11 |   |
+| Oil                                |     |                          |     |                 |    |                   |   |
+| Gravel Neck (CT)                   |     | Surry, VA                |     |             198 |    |                   |   |
+| Darbytown (CT)                     |     | Richmond, VA             |     |             168 |    |                   |   |
+| Rosemary (CC)                      |     | Roanoke Rapids, NC       |     |             155 |    |                   |   |

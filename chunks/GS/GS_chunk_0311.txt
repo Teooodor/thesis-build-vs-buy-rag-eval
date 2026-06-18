@@ -1,0 +1,20 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+|                          |     | As of December 2025 |     |        |     |         |     |        |
+|                          |     |                     |     | Fitch  |     | Moody’s |     | S&P    |
+| GS Bank USA              |     |                     |     |        |     |         |     |        |
+| Short-term debt          |     |                     |     | F1     |     | P-1     |     | A-1    |
+| Long-term debt           |     |                     |     | A+     |     | A1      |     | A+     |
+| Short-term bank deposits |     |                     |     | F1+    |     | P-1     |     | N/A    |
+| Long-term bank deposits  |     |                     |     | AA-    |     | A1      |     | N/A    |
+| Ratings outlook          |     |                     |     | Stable |     | Stable  |     | Stable |
+| GSIB                     |     |                     |     |        |     |         |     |        |
+| Short-term debt          |     |                     |     | F1     |     | P-1     |     | A-1    |
+| Long-term debt           |     |                     |     | A+     |     | A1      |     | A+     |
+| Short-term bank deposits |     |                     |     | F1     |     | P-1     |     | N/A    |
+| Long-term bank deposits  |     |                     |     | A+     |     | A1      |     | N/A    |
+| Ratings outlook          |     |                     |     | Stable |     | Stable  |     | Stable |
+| GSBE                     |     |                     |     |        |     |         |     |        |
+| Short-term debt          |     |                     |     | F1     |     | P-1     |     | A-1    |
+| Long-term debt           |     |                     |     | A+     |     | A1      |     | A+     |
+| Short-term bank deposits |     |                     |     | N/A    |     | P-1     |     | N/A    |

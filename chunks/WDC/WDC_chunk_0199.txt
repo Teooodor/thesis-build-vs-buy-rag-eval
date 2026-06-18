@@ -1,0 +1,31 @@
+[Company: WESTERN DIGITAL CORP | Ticker: WDC | Filing: 10-K]
+
+RSUs and PSUs are generally settled in an equal number of shares of the Company’s common stock at the time of vesting of the units.
+
+Fair Value Valuation Assumptions
+
+RSU and PSU Grants
+
+The fair value of the Company’s RSU and PSU awards is determined based upon the closing price of the Company’s stock price on the date of grant. The fair value of PSU awards with a market condition is estimated using a Monte Carlo simulation model on the date of grant.
+
+ESPP – Black-Scholes-Merton Model
+
+The fair value of ESPP purchase rights issued is estimated at the date of grant of the purchase rights using the Black-Scholes-Merton option pricing model. The Black-Scholes-Merton option pricing model requires the input of assumptions such as the expected stock price volatility and the expected period until options are exercised. Purchase rights under the ESPP are generally granted on either June 1st or December 1st of each year.
+
+<div align='center'>90</div>
+
+{90}------------------------------------------------
+
+### WESTERN DIGITAL CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued)
+The fair values of ESPP purchase rights have been estimated at the date of grant using a Black-Scholes-Merton option pricing model with the following weighted average assumptions:
+
+|                                           |     |   2025 |     |   2024 |     |  2023 |
+| Weighted-average expected term (in years) |     |   1.16 |     |   1.25 |     |  1.25 |
+| Risk-free interest rate                   |     |  4.19% |     |  4.93% |     | 4.52% |
+| Stock price volatility                    |     |   0.39 |     |   0.39 |     |  0.46 |
+| Dividend yield                            |     |  0.01% |     |     —% |     |    —% |
+| Fair value                                |     | $13.32 |     | $15.08 |     | $9.70 |
+
+Convertible Preferred Stock

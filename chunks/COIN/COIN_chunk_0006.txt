@@ -1,0 +1,36 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+<div align='center'>1</div>
+
+{2}------------------------------------------------
+
+#### Glossary
+Throughout this Annual Report on Form 10-K, we use a number of industry terms and concepts which are defined as follows:
+
+• Address : An alphanumeric reference to where crypto assets can be sent or stored.
+
+• Bitcoin : The first peer-to-peer electronic cash system of global, decentralized, scarce, digital money as initially introduced in a white paper titled Bitcoin: A Peer-to-Peer Electronic Cash System by Satoshi Nakamoto.
+
+• Block : A structured batch of transactions, analogous to a digital page in a ledger. Blocks that are added to an existing blockchain as transactions are processed and ordered by network. For example, depending on the blockchain, blocks may be produced by miners, validators, or sequencers.
+
+• Blockchain : A cryptographically secure digital ledger that maintains a record of all transactions that occur on the network and follows a consensus protocol for confirming new blocks to be added to the blockchain.
+
+• Cold storage : The storage of private keys in any fashion that is disconnected from the internet. Common cold storage examples include offline computers, USB drives, or paper records.
+
+• Crypto : A broad term for any cryptography-based market, system, application, or decentralized network.
+
+• Crypto asset or token : Any digital asset built using blockchain technology, including cryptocurrencies, stablecoins, and security tokens.
+
+• Cryptocurrency : Bitcoin and alternative coins, or “altcoins,” launched after the success of Bitcoin. This category of crypto asset is designed to work as a medium of exchange, store of value, or to power applications and excludes security tokens.
+
+• Decentralized applications : Applications that run on a decentralized network, typically using blockchain technology.
+
+• DeFi : Short for Decentralized Finance. Peer-to-peer software-based network of protocols that can be used to facilitate traditional financial services like borrowing, lending, trading derivatives, insurance, and more through smart contracts.
+
+• Ethereum : A decentralized global computing platform that supports smart contract transactions and peer-to-peer applications.
+
+• Fork : A fundamental change to the software underlying a blockchain which results in two different blockchains, the original, and the new version. In some instances, the fork results in the creation of a new token.
+
+• Hot wallet : A wallet that is connected to the internet, enabling it to broadcast transactions.
+
+• Layer 1 (L1) Blockchain : The foundational blockchain that provides essential services like recording transactions and ensuring security.

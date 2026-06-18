@@ -1,0 +1,15 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+|                              |     | At December 31, 2025 |        |     |                  |        |     |                 |     |     |       |        |
+|:-----------------------------|:----|:---------------------|-------:|:----|:-----------------|-------:|:----|:----------------|----:|:----|:------|-------:|
+| (dollar amounts in millions) |     | Fair Value Hedges    |        |     | Cash Flow Hedges |        |     | Economic Hedges |     |     | Total |        |
+| Instruments associated with: |     |                      |        |     |                  |        |     |                 |     |     |       |        |
+| Investment securities        |     | $                    |  5,147 |     | $                |      — |     | $               |   — |     | $     |  5,147 |
+| Loans                        |     |                      |      — |     |                  | 28,250 |     |                 |  28 |     |       | 28,278 |
+| Long-term debt               |     |                      | 10,599 |     |                  |      — |     |                 |   — |     |       | 10,599 |
+| Total notional value         |     | $                    | 15,746 |     | $                | 28,250 |     | $               |  28 |     | $     | 44,024 |
+|                              |     | At December 31, 2024 |        |     |                  |        |     |                 |     |     |       |        |
+| (dollar amounts in millions) |     | Fair Value Hedges    |        |     | Cash Flow Hedges |        |     | Economic Hedges |     |     | Total |        |
+| Instruments associated with: |     |                      |        |     |                  |        |     |                 |     |     |       |        |
+| Investment securities        |     | $                    | 10,987 |     | $                |      — |     | $               |   — |     | $     | 10,987 |
+| Loans                        |     |                      |      — |     |                  | 23,300 |     |                 | 175 |     |       | 23,475 |

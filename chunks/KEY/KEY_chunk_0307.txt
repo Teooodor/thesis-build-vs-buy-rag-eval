@@ -1,0 +1,55 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+<div align='center'>109</div>
+
+{109}------------------------------------------------
+
+Table of contents
+
+Asset Specific / Individual Component
+
+Loans that do not share risk characteristics are evaluated on an individual basis. Loans evaluated individually are not included in the collective evaluation. We have elected to apply the practical expedient to measure expected credit losses of a collateral dependent asset using the fair value of the collateral, less any costs to sell, when foreclosure is not probable, when repayment of the loan is expected to be provided substantially through the operation or sale of the collateral, and the borrower is experiencing financial difficulty.
+
+Individual reserves are determined as follows:
+
+• For commercial non-accruing loans greater than or equal to a defined dollar threshold, individual reserves
+
+are determined based on an analysis of the present value of the loan's expected future cash flows or the fair
+
+value of the collateral less costs to sell.
+
+• For commercial non-accruing loans below the defined dollar threshold, an established LGD percentage is
+
+multiplied by the loan balance and the results are aggregated for purposes of measuring specific reserve
+
+impairment.
+
+• The population of individually assessed consumer loans includes loans deemed collateral dependent. These loans are written down based on the collateral's fair market value less costs to sell.
+
+Quantitative Component
+
+We use a non-DCF factor-based approach to estimate expected credit losses that include component PD/LGD/EAD
+
+models as well as less complex estimation methods for smaller loan portfolios.
+
+• PD: This component model is used to estimate the likelihood that a borrower will cease making payments
+
+as agreed. The major contributors to this are the borrower credit attributes and macro-economic trends. The
+
+objective of the PD model is to produce default likelihood forecasts based on the observed loan-level
+
+information and projected paths of macroeconomic variables.
+
+• LGD: This component model is used to estimate the loss on a loan once a loan is in default.
+
+• EAD: This component model estimates the loan balance at the time the borrower stops making payments.
+
+For all term loans, an amortization based formulaic approach is used for account level EAD estimates. We
+
+calculate EAD using a portfolio specific method in each of our revolving product portfolios. For line products
+
+that are unconditionally cancellable, the balances will either use a paydown curve or be held flat through the
+
+life of the loan.
+
+Qualitative Component

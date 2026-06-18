@@ -1,0 +1,15 @@
+[Company: WYNN RESORTS LTD | Ticker: WYNN | Filing: 10-K]
+
+The following table sets forth the inputs to the lattice models that were used to value the embedded derivative:
+
+|                         |     |     | December 31, 2025 |     |     |     | December 31, 2024 |     |
+|:------------------------|:----|:----|------------------:|----:|:----|:----|------------------:|----:|
+| WML stock price         |     | HK$ |              5.94 |     |     | HK$ |              5.39 |     |
+| Estimated volatility    |     |     |              29.2 |   % |     |     |              31.2 |   % |
+| Risk-free interest rate |     |     |               2.7 |   % |     |     |               3.6 |   % |
+| Expected term (years)   |     |     |                   | 3.2 |     |     |                   | 4.2 |
+| Dividend yield          |     |     |               0.0 |   % |     |     |               0.0 |   % |
+
+In connection with the completion of the offering of the WML Convertible Bonds in March 2023, the Company recognized a debt discount and a corresponding liability for the embedded derivative, based on an estimated fair value of $ 123.5million. The debt discount will be amortized to interest expense over the term of the WML Convertible Bonds using the effective interest method. As of December 31, 2025 and 2024, the estimated fair value of the embedded derivative was a liability of $ 32.6million and $ 33.0million, recorded within Long-term debtwithin the accompanying Consolidated Balance Sheet. In connection with the change in fair value, the Company recorded a gain of $ 0.4million, $ 40.7million, and $ 49.7million within Change in derivatives fair value in the accompanying Consolidated Statements of Income for the years ended December 31, 2025, 2024, and 2023.
+
+Foreign Currency Swaps

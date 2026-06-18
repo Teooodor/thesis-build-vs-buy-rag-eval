@@ -1,0 +1,23 @@
+[Company: BERKSHIRE HATHAWAY INC | Ticker: BRK-B | Filing: 10-K]
+
+|                             | Property |        |     | Casualty |        |     | Total |        |
+|:----------------------------|:---------|-------:|:----|:---------|-------:|:----|:------|-------:|
+| Case liabilities            | $        |  6,990 |     | $        | 11,374 |     | $     | 18,364 |
+| IBNR liabilities            |          |  8,740 |     |          | 24,823 |     |       | 33,563 |
+| Gross unpaid losses and LAE |          | 15,730 |     |          | 36,197 |     |       | 51,927 |
+| Reinsurance recoverable     |          |    688 |     |          |  1,323 |     |       |  2,011 |
+| Net unpaid losses and LAE   | $        | 15,042 |     | $        | 34,874 |     | $     | 49,916 |
+
+Gross unpaid losses and LAE consist primarily of traditional property and casualty coverages written under excess-of-loss and quota-share treaties. Under certain contracts, coverage can apply to multiple lines of business written and the ceding company may not report loss data by such lines consistently, if at all. In those instances, we judgmentally allocate losses to property and casualty coverages based on internal estimates. The nature, extent, timing and perceived reliability of loss information received from ceding companies varies widely depending on the type of coverage and the contractual reporting terms. Reinsurance contract (or policy) terms, conditions and coverages also tend to lack standardization and may change relatively quickly compared to primary insurance policies.
+
+<div align='center'>K-57</div>
+
+{59}------------------------------------------------
+
+Management’s Discussion and Analysis
+
+Critical Accounting Estimates
+
+Property and casualty insurance unpaid losses
+
+The loss information provided under many facultative (individual risk) or per occurrence excess-of-loss contracts may be comparable to the information received under a primary insurance contract. However, loss information with respect to aggregate excess-of-loss and quota-share contracts is often in a summary form rather than on an individual claim basis. Loss data includes currently recoverable paid losses, as well as case loss estimates. Ceding companies infrequently provide reliable IBNR loss estimates.

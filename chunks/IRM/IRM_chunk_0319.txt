@@ -1,0 +1,20 @@
+[Company: IRON MOUNTAIN INC | Ticker: IRM | Filing: 10-K]
+
+(1) Represents the gross book value of racking structures installed in our 1,111leased facilities, which are included in the historical book value of racking structures in Note 2.i., but excluded from Schedule III.
+
+(2) Represents the gross book value of buildings, building improvements and data center infrastructure that are subject to financing leases, which are included in the historical book value of buildings, building improvements and data center infrastructure in Note 2.i., but excluded from Schedule III.
+
+(3) Represents the gross book value of non-real estate assets, which are included in the historical book value of construction in progress assets in Note 2.i., but excluded from Schedule III. The historical book value of real estate assets associated with owned buildings that are related to construction in progress as of December 31, 2025 are included in Schedule III.
+
+The following table presents a reconciliation of the accumulated depreciation of real estate assets, as presented in Schedule III below, to the total accumulated depreciation for all property, plant and equipment presented on our Consolidated Balance Sheet as of December 31, 2025:
+
+| Accumulated Depreciation of Real Estate Assets, As Reported on Schedule III |     | $ | 1,675,548 |
+| Add (Deduct) Reconciling Items:                                             |     |   |           |
+| Accumulated Depreciation - non-real estate assets(1)                        |     |   | 1,858,802 |
+| Accumulated Depreciation - racking structures in leased facilities(2)       |     |   | 1,176,364 |
+| Accumulated Depreciation - financing leases(3)                              |     |   |   185,363 |
+| Accumulated Depreciation - other                                            |     |   |    14,933 |
+| Total Reconciling Items                                                     |     |   | 3,235,462 |
+| Accumulated Depreciation, As Reported on Consolidated Balance Sheet         |     | $ | 4,911,010 |
+
+(1) Represents the accumulated depreciation of non-real estate assets that is included in the total accumulated depreciation of property, plant and equipment on our Consolidated Balance Sheet, but excluded from Schedule III as the assets to which this accumulated depreciation relates are not considered real estate assets associated with owned buildings.

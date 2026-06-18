@@ -1,0 +1,17 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+▪ Edge Computing. We offer versions of our client CPUs, including both Intel Core and Intel Core Ultra processors, to customers for various edge computing applications across a range of industries, including manufacturing, healthcare, retail and education. In 2025, we introduced an open software platform, Open Edge, designed to make it easier for businesses to run AI and other applications at the edge and accelerate AI deployments within the x86 edge ecosystem.
+
+▪ Connectivity. We offer wireless (Wi-Fi, Bluetooth) and wired (Thunderbolt, Ethernet) products for PCs and edge systems. In 2025, we launched our third-generation Wi-Fi 7 and Bluetooth 6 solutions and updated our Thunderbolt 5 solution for our latest platforms and accessories.
+
+Our software portfolio supports the functionality and optimization of our hardware platforms across workloads and architectures. We provide support for AI frameworks such as PyTorch, TensorFlow, Hugging Face, vLLM, and WebNN for execution on CPUs, GPUs and accelerators.
+
+DCAI
+
+The key product offerings of our DCAI operating segment are as follows:
+
+▪ Server CPUs. Intel’s data center business is anchored by the Intel ® Xeon ® series of processors, a family of x86-based server and network CPUs that for decades have provided foundational compute for data center, cloud, networking and intelligent edge deployments. The Intel Xeon installed base represents a significant portion of global server infrastructure, and this scale, combined with our broader portfolio of accelerators, networking solutions and software, positions Intel Xeon processors as a central category to enable AI and other data-intensive workloads from cloud to edge. In 2025, sales were distributed across four generations of Intel Xeon processors:
+
+▪ Intel Xeon Scalable Processors. 3rd, 4th and 5th Gen Intel Xeon Scalable processors are manufactured using our Intel 7 process technology, represented a majority of DCAI product sales by revenue in 2025 and are expected to be a somewhat smaller majority of our DCAI product sales by revenue in 2026.
+
+▪ 3rd Gen. The 3rd Gen Intel Xeon Scalable processors, introduced in 2021, incorporate enhanced security features such as Intel ® Software Guard Extensions (SGX) for confidential computing and Intel ® Crypto Acceleration for faster encryption.

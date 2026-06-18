@@ -1,0 +1,36 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+There are four commonly recognized types of structural interest rate risk in the banking book:
+
+• repricing risk, which arises from differences in the maturity and repricing terms of assets and liabilities;
+
+• yield curve risk, which arises from changes in the shape of the yield curve;
+
+• basis risk, which arises from imperfect correlation in the adjustment of the rates earned and paid on different financial instruments with otherwise similar repricing characteristics; and
+
+• embedded optionality risk, which arises from client or counterparty behavior in response to interest rate changes.
+
+Interest Rate Risk Analysis, Monitoring, and Reporting
+
+Northern Trust uses two primary measurement techniques to manage interest rate risk: NII and MVE sensitivity. NII sensitivity provides management with a short-term view of the impact of interest rate changes on NII. MVE sensitivity provides management with a long-term view of interest rate changes on MVE based on the period-end balance sheet.
+
+| 2025 ANNUAL REPORT | NORTHERN TRUST CORPORATION81 |
+
+{86}------------------------------------------------
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+Northern Trust limits aggregate interest rate risk (as measured by the NII sensitivity and MVE sensitivity simulation techniques) to an acceptable level within the context of risk appetite. A variety of actions may be used to implement risk management strategies to modify interest rate risk including:
+
+• purchase of investment securities;
+
+• sale of investment securities that are classified as available for sale;
+
+• issuance of senior notes and subordinated notes;
+
+• collateralized borrowings from the Federal Home Loan Bank; and
+
+• hedging with various types of derivative financial instruments.
+
+#### NII Sensitivity
+The modeling of NII sensitivity incorporates on-balance sheet positions, as well as derivative financial instruments (principally interest rate swaps) that are used to manage interest rate risk. Northern Trust uses market implied forward interest rates as the base case and measures the sensitivity (i.e., change) of a static balance sheet to changes in interest rates. Stress testing of interest rates is performed to include such scenarios as immediate parallel shocks to rates, nonparallel (i.e., twist) changes to yield curves that result in their becoming steeper or flatter, and changes to the relationship among the yield curves (i.e., basis risk).

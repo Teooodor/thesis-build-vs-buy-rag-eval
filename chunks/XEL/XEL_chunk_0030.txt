@@ -1,0 +1,21 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+PPAs — Solar PPAs capacity by type:
+
+| Type                   |     | Utility Subsidiary |     | Capacity (MW) |       |
+| Distributed Generation |     | NSP System         |     |               | 1,405 |
+| Utility-Scale          |     | NSP System         |     |               |   454 |
+| Distributed Generation |     | PSCo               |     |               | 1,184 |
+| Utility-Scale(a)       |     | PSCo               |     |               | 1,530 |
+| Distributed Generation |     | SPS                |     |               |    57 |
+| Utility-Scale          |     | SPS                |     |               |   192 |
+| Total                  |     |                    |     |               | 4,822 |
+
+(a) Includes battery storage capacity of 225 MW. Average Cost — Average cost per MWh of solar energy under existing distributed and utility-scale generation PPAs:
+
+|                         | Type |            | Utility Subsidiary |   | 2025 |     |     | 2024 |     |
+|:------------------------|:-----|:-----------|:-------------------|:--|-----:|:----|:----|-----:|:----|
+| Owned Generation(a) (b) |      | NSP System |                    | $ |   54 |     |     |      | N/A |
+| PPA                     |      | NSP System |                    |   |   97 |     |     |  100 |     |
+| PPA                     |      | PSCo       |                    |   |   31 |     |     |   31 |     |
+| PPA                     |      | SPS        |                    |   |   69 |     |     |   68 |     |

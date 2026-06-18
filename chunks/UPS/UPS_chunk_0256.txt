@@ -1,0 +1,13 @@
+[Company: UNITED PARCEL SERVICE INC | Ticker: UPS | Filing: 10-K]
+
+| Unrealized (Loss) Gain on Cash Flow Hedges, Net of Tax:                                                                                                       |     |      |        |     |      |        |     |      |        |
+| Balance at beginning of year                                                                                                                                  |     | $    |     91 |     | $    |    -76 |     | $    |    167 |
+| Current period changes in fair value (net of tax effect of $(104), $93and $(28))                                                                              |     |      |   -330 |     |      |    296 |     |      |    -89 |
+| Reclassification to earnings (net of tax effect of $(5), $(41) and $(48))                                                                                     |     |      |    -14 |     |      |   -129 |     |      |   -154 |
+| Balance at end of year                                                                                                                                        |     | $    |   -253 |     | $    |     91 |     | $    |    -76 |
+| Unrecognized Pension and Postretirement Benefit Costs, Net of Tax:                                                                                            |     |      |        |     |      |        |     |      |        |
+| Balance at beginning of year                                                                                                                                  |     | $    | -2,813 |     | $    | -2,432 |     | $    |   -259 |
+| Net actuarial gain (loss) and prior service cost resulting from remeasurements of plan assets and liabilities (net of tax effect of $(65), $(315) and $(793)) |     |      |   -204 |     |      | -1,005 |     |      | -2,530 |
+| Reclassification to earnings (net of tax effect of $38, $195and $111)                                                                                         |     |      |    120 |     |      |    624 |     |      |    357 |
+| Balance at end of year                                                                                                                                        |     | $    | -2,897 |     | $    | -2,813 |     | $    | -2,432 |
+| Accumulated other comprehensive loss at end of year                                                                                                           |     | $    | -4,208 |     | $    | -4,309 |     | $    | -3,758 |

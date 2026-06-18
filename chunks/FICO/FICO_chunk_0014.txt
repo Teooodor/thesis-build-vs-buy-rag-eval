@@ -1,0 +1,22 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+FICO provides software solutions to business customers in more than 80 countries around the world. Our software can be deployed in the cloud utilizing third-party cloud services, or on-premises using our customers’ IT infrastructure. We typically sell our software as multi-year subscriptions, with payments based on usage metrics such as the number of accounts, transactions or decisioning use cases deployed, often subject to contracted minimum payments.
+
+A significant and growing number of our software solutions run natively on FICO ® Platform, a modular software offering designed to support advanced analytics and decisioning use cases. While not all our software runs on FICO Platform today, we are continuing to invest significant development resources to enable substantially all of our software to run on FICO Platform in the future.
+
+<div align='center'>4</div>
+
+{6}------------------------------------------------
+
+#### Principal Areas of Expertise
+We specialize in solutions that empower businesses to operationalize analytics to uncover new opportunities, make timely decisions that matter, and execute them at scale. With more than 65 years of analytics and software experience, we have found that bringing human and digital intelligence together allows our customers to target and acquire customers more efficiently, increase customer value, reduce fraud and credit losses, lower operating expenses, and enter new markets more profitably.
+
+Our principal areas of research and development expertise are focused on the following four analytic domains.
+
+• Predictive Modeling
+
+Predictive modeling identifies and mathematically represents underlying relationships in historical data to make predictions or classifications about future events. Predictive models typically analyze current and historical data about individuals to produce easily understood metrics such as scores. These scores rank-order individuals or specific transactions against a particular variable such as the likelihood of making credit payments on time, the likelihood of a transaction being fraudulent or the probability of responding to a particular offer for services. Our predictive models are frequently used in mission-critical transactional systems and drive decisions and actions in near real time.
+
+Several analytic methodologies underlie our products in this area. These include proprietary applications of both linear and nonlinear optimization algorithms, advanced neural systems, machine learning and artificial intelligence (“AI”). We also apply various statistical techniques for analysis and pattern detection within large datasets and can derive insights and predictive features from various forms of data, including unstructured data.
+
+• Decision Analysis and Optimization

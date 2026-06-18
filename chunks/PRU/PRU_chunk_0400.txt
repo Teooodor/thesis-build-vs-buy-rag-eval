@@ -1,0 +1,11 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+<div align='center'>145</div>
+
+{147}------------------------------------------------
+
+negative NTG ratio would be applied going forward to gross premiums received, effectively amortizing the gain into income and reducing the liability over time.
+
+In addition, for limited-payment contracts, the liability for future policy benefits also includes a Deferred Profit Liability (“DPL”) representing gross premiums received in excess of net premiums and is generally recognized in revenue in a constant relationship with insurance in force for life contracts or with the amount of expected future benefit payments for annuity contracts. The DPL is subject to a retrospective unlocking adjustment consistent with the liability for future policy benefits discussed above. The DPL cannot be less than zero (i.e., a contra-liability) at the cohort level and thus the balance is floored at zero (i.e., “flooring”).
+
+• Discount Rate Assumption. The locked-in discount rate is generally based on expected investment returns at contract inception for contracts issued prior to January 1, 2021 and the upper-medium grade fixed income corporate instrument yield (i.e., global single A) at contract inception for contracts issued on or after January 1, 2021. The discount rate in effect at contract inception is locked-in for the calculation of the NTG ratio and accretion of interest cost on the liability through net income. However, for balance sheet remeasurement purposes, the discount rate is updated using the current single A rate at each reporting period, with the effect on the liability resulting from such update recorded in “Interest rate remeasurement of future policy benefits” in OCI.

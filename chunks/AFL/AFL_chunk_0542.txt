@@ -1,0 +1,18 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+The Company estimates the fair value of each stock option granted using the Black-Scholes-Merton multiple option approach. Expected volatility is based on historical periods generally commensurate with the estimated terms of the options. The Company uses historical data to estimate option exercise and termination patterns within the model. Separate groups of employees that have similar historical exercise patterns are stratified and considered separately for valuation purposes. The expected term of options granted is derived from the output of the Company's option model and represents the weighted-average period of time that options granted are expected to be outstanding. The Company bases the risk-free interest rate on the Treasury note rate with a term comparable to that of the estimated term of the options.
+
+The following table presents the assumptions used in valuing options granted, if applicable, during the years ended December 31.
+
+|                         |     | 2025 |     |      |     |   |     | 2024 |     |      |     |   |     | 2023 |     |      |     |   |
+| Expected term (years)   |     |      |     |      | 8.0 |   |     |      |     |      | 8.0 |   |     |      |     |      | 8.0 |   |
+| Expected volatility     |     |      |     | 27.2 |     | % |     |      |     | 26.8 |     | % |     |      |     | 26.7 |     | % |
+| Annual forfeiture rate  |     |      |     |  4.4 |     |   |     |      |     |  4.4 |     |   |     |      |     |  4.2 |     |   |
+| Risk-free interest rate |     |      |     |  4.2 |     |   |     |      |     |  4.0 |     |   |     |      |     |  3.0 |     |   |
+| Dividend yield          |     |      |     |  2.2 |     |   |     |      |     |  2.4 |     |   |     |      |     |  2.3 |     |   |
+
+<div align='center'>176</div>
+
+{178}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data

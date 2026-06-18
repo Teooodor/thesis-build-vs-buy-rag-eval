@@ -1,0 +1,57 @@
+[Company: CORPAY, INC. | Ticker: CPAY | Filing: 10-K]
+
+{17}------------------------------------------------
+
+17
+
+ITEM 1A. RISK FACTORS
+
+You should carefully consider the following risks applicable to us. If any of the following risks actually occur, our business,
+
+operating results, financial condition and the trading price of our common stock could be materially adversely affected. The
+
+risks discussed below also include forward-looking statements, and our actual results may differ substantially from those
+
+discussed in these forward-looking statements. See “Note Regarding Forward-Looking Statements” in this report.
+
+Risks related to information technology and security
+
+We are dependent on the efficient and uninterrupted operation of interconnected computer systems, telecommunications,
+
+data centers and call centers, including technology and network systems managed by multiple third parties, which could
+
+result in our inability to prevent disruptions in our services.
+
+Our ability to provide reliable service to customers, cardholders and other network participants depends upon uninterrupted
+
+operation of our data centers and call centers as well as third-party labor and services providers. Incidents affecting these third
+
+parties, including disruptions, system outages, technology failures or vulnerabilities, capacity constraints, insolvency, or other
+
+cybersecurity incidents could disrupt our services and extend recovery times beyond our control. Our business involves
+
+processing large numbers of transactions, the movement of large sums of money and the management of large amounts of data.
+
+We rely on the ability of our employees, contractors, suppliers, systems and processes to complete these transactions in a
+
+secure, uninterrupted and error-free manner.
+
+Our subsidiaries operate in various countries and country-specific factors, such as power availability, telecommunications
+
+carrier redundancy, embargoes and regulations can adversely impact our information processing by, or for, our local
+
+subsidiaries.
+
+We engage backup facilities for each of our processing centers for key systems and data. However, there could be material
+
+delays in fully activating backup facilities depending on the nature of the breakdown, security breach, cyberattack or
+
+catastrophic event (such as fire, explosion, flood, pandemic, natural disaster, power loss, telecommunications failure or physical
+
+break-in). Although, we have controls and documented measures to mitigate these risks, these mitigating controls might not
+
+reduce the duration, scope or severity of an outage in time to avoid adverse effects. Disruptions could result in transaction
+
+delays or failure, financial losses, contractual penalties, regulatory scrutiny and damage to our reputation. In addition, evolving
+
+regulatory frameworks focused on operational resilience and incident reporting may increase our obligations and potential

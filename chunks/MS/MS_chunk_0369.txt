@@ -1,0 +1,18 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+#### Notes to Consolidated Financial Statements
+| $ in millions                                  
+ Net derivatives: Equity                        |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:-----------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Beginning balance                              |     | $    | -1,148 |     | $    | -1,102 |     | $    |   -736 |
+| Realized and unrealized gains (losses)         |     |      |   -775 |     |      |    225 |     |      |    -91 |
+| Purchases                                      |     |      |    392 |     |      |    214 |     |      |    221 |
+| Issuances                                      |     |      | -1,124 |     |      |   -710 |     |      |   -572 |
+| Settlements                                    |     |      |    729 |     |      |    132 |     |      |     87 |
+| Net transfers                                  |     |      |    493 |     |      |     93 |     |      |    -11 |
+| Ending balance                                 |     | $    | -1,433 |     | $    | -1,148 |     | $    | -1,102 |
+| Unrealized gains (losses)                      |     | $    |   -886 |     | $    |    308 |     | $    |   -201 |
+| Net derivatives: Commodity and other           |     |      |        |     |      |        |     |      |        |
+| Beginning balance                              |     | $    |  1,308 |     | $    |  1,290 |     | $    |  1,083 |
+| Realized and unrealized gains (losses)         |     |      |    494 |     |      | -1,361 |     |      |    910 |
+| Purchases                                      |     |      |    263 |     |      |     87 |     |      |     78 |

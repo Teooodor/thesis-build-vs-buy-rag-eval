@@ -1,0 +1,21 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+* Attributable to Deere & Company .
+
+45
+
+{46}------------------------------------------------
+
+FINANCIAL INSTRUMENT MARKET RISK INFORMATION We are naturally exposed to various interest rate and foreign currency risks. As a result, we enter into derivative transactions to manage this exposure and not for speculative purposes. From time to time, we enter into interest rate swap agreements to manage our interest rate exposure. We also have entered into derivative agreements related to the management of foreign currency transaction risks. Interest Rate Risk Results of Operations– Interest rates volatility impacts us in several ways, primarily affecting the demand for our products, financing spreads for the financial services operations, and the value of our investments. Fair Value Measurement– Quarterly, we use a combination of cash flow models to assess the sensitivity of our financial instruments with interest rate exposure to changes in market interest rates. The models calculate the effect of adjusting interest rates as follows:
+
+| ● | cash flows for financing receivables are discounted at the current prevailing rate for each receivable portfolio |
+
+| ● | cash flows for marketable securities are discounted at the applicable benchmark yield curve plus market credit spreads |
+
+| ● | cash flows for unsecured borrowings are discounted at the applicable benchmark yield curve plus market credit spreads for similarly rated borrowers |
+
+| ● | cash flows for securitized borrowings are discounted at the swap yield curve plus a market credit spread for similarly rated borrowers |
+
+| ● | cash flows for interest rate swaps are projected and discounted using forward rates from the swap yield curve at the repricing dates |
+
+The net impact on these financial instruments’ fair values, which would be caused by decreasing or increasing the interest rates by 10% from the market rates at November 2, 2025, and October 27, 2024, would have been approximately $150 and $75, respectively.

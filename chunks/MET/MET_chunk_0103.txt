@@ -1,0 +1,15 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+The following table compares the most relevant interest rate assumptions for the dates indicated:
+
+|                       |     | Years Ended December 31, |     |                        |     |                               |     |               |     |                        |     |                               |     |               |     |                        |     |                               |
+|                       |     |                     2026 |     |                        |     |                               |     |          2027 |     |                        |     |                               |     |          2028 |     |                        |     |                               |
+|                       |     |            Base Scenario |     | Declining              
+ Interest Rate Scenario |     | Rising Interest Rate Scenario |     | Base Scenario |     | Declining              
+ Interest Rate Scenario |     | Rising Interest Rate Scenario |     | Base Scenario |     | Declining              
+ Interest Rate Scenario |     | Rising Interest Rate Scenario |
+| SOFR                  |     |                    3.11% |     | 2.61%                  |     | 3.61%                         |     |         3.19% |     | 2.69%                  |     | 3.69%                         |     |         3.31% |     | 2.81%                  |     | 3.81%                         |
+| 10-year U.S. Treasury |     |                    4.40% |     | 3.90%                  |     | 4.90%                         |     |         4.63% |     | 4.13%                  |     | 5.13%                         |     |         4.84% |     | 4.34%                  |     | 5.34%                         |
+| 30-year U.S. Treasury |     |                    4.93% |     | 4.43%                  |     | 5.43%                         |     |         5.03% |     | 4.53%                  |     | 5.53%                         |     |         5.12% |     | 4.62%                  |     | 5.62%                         |
+
+Hypothetical Impact to Net Derivative Gains (Losses), Market Risk Benefit Remeasurement (Gains) Losses and Adjusted Earnings

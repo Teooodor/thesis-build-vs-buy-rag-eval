@@ -1,0 +1,15 @@
+[Company: Vistra Corp. | Ticker: VST | Filing: 10-K]
+
+| Permian Basin       |     | Monahans, TX        |     | ERCOT   |     | CT            |     | Natural Gas  |     |                       |    404 |
+| Graham              |     | Graham, TX          |     | ERCOT   |     | ST            |     | Natural Gas  |     |                       |    630 |
+| Lake Hubbard        |     | Dallas, TX          |     | ERCOT   |     | ST            |     | Natural Gas  |     |                       |    921 |
+| Stryker Creek       |     | Rusk, TX            |     | ERCOT   |     | ST            |     | Natural Gas  |     |                       |    685 |
+| Trinidad            |     | Trinidad, TX        |     | ERCOT   |     | ST            |     | Natural Gas  |     |                       |    244 |
+| Coleto Creek        |     | Goliad, TX          |     | ERCOT   |     | ST            |     | Coal         |     |                       |    650 |
+| Martin Lake         |     | Tatum, TX           |     | ERCOT   |     | ST            |     | Coal         |     |                       |  2,455 |
+| Oak Grove           |     | Franklin, TX        |     | ERCOT   |     | ST            |     | Coal         |     |                       |  1,710 |
+| Comanche Peak       |     | Glen Rose, TX       |     | ERCOT   |     | Nuclear       |     | Uranium      |     |                       |  2,400 |
+| Brightside          |     | Live Oak County, TX |     | ERCOT   |     | Solar         |     | Renewable    |     |                       |     50 |
+| Emerald Grove       |     | Crane County, TX    |     | ERCOT   |     | Solar         |     | Renewable    |     |                       |    108 |
+| Oak Hill            |     | Rusk County, TX     |     | ERCOT   |     | Solar         |     | Renewable    |     |                       |    200 |
+| Upton 2             |     | Upton County, TX    |     | ERCOT   |     | Solar/Battery |     | Renewable    |     |                       |    190 |

@@ -1,0 +1,14 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+| Assets and liabilities measured at fair value on a recurring basis                
+ December 31, 2025 (in millions)                                                   |     | Fair value hierarchy 
+ Level 1              |         |     | Level 2 |           |     | Level 3 |        |     | Derivative netting adjustments(f) |          |     | Total fair value |           |
+|:----------------------------------------------------------------------------------|:----|:---------------------|--------:|:----|:--------|----------:|:----|:--------|-------:|:----|:----------------------------------|---------:|:----|:-----------------|----------:|
+| Federal funds sold and securities purchased under resale agreements               |     | $                    |       — |     | $       |   327,018 |     | $       |      — |     | $                                 |        — |     | $                |   327,018 |
+| Securities borrowed                                                               |     |                      |       — |     |         |    98,111 |     |         |      — |     |                                   |        — |     |                  |    98,111 |
+| Trading assets:                                                                   |     |                      |         |     |         |           |     |         |        |     |                                   |          |     |                  |           |
+| Debt instruments:                                                                 |     |                      |         |     |         |           |     |         |        |     |                                   |          |     |                  |           |
+| Mortgage-backed securities:                                                       |     |                      |         |     |         |           |     |         |        |     |                                   |          |     |                  |           |
+| U.S. GSEs and government agencies(a)                                              |     |                      |       — |     |         |   157,834 |     |         |    307 |     |                                   |        — |     |                  |   158,141 |
+| Residential – nonagency                                                           |     |                      |       — |     |         |     2,002 |     |         |      5 |     |                                   |        — |     |                  |     2,007 |
+| Commercial – nonagency                                                            |     |                      |       — |     |         |     1,937 |     |         |      — |     |                                   |        — |     |                  |     1,937 |

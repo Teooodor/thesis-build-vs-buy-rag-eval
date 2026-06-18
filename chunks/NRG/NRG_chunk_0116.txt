@@ -1,0 +1,20 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+|                         | Region | Average On-Peak Power Price ($/MWh) 
+ Year Ended December 31,             |  2025 |     |   |  2024 |     | 2025 vs 2024 | Change % |   |
+|:------------------------|:-------|:------------------------------------|------:|:----|:--|------:|:----|:-------------|---------:|:--|
+| Texas                   |        |                                     |       |     |   |       |     |              |          |   |
+| ERCOT - Houston(a)      |        | $                                   | 38.04 |     | $ | 32.05 |     |              |       19 | % |
+| ERCOT - North(a)        |        |                                     | 36.21 |     |   | 30.71 |     |              |       18 | % |
+| East                    |        |                                     |       |     |   |       |     |              |          |   |
+| NY J/NYC(b)             |        |                                     | 76.55 |     |   | 45.25 |     |              |       69 | % |
+| NEPOOL(b)               |        |                                     | 75.58 |     |   | 46.59 |     |              |       62 | % |
+| COMED (PJM)(b)          |        |                                     | 46.24 |     |   | 31.86 |     |              |       45 | % |
+| PJM West Hub(b)         |        |                                     | 60.09 |     |   | 40.75 |     |              |       47 | % |
+| West                    |        |                                     |       |     |   |       |     |              |          |   |
+| CAISO - SP15(b)         |        |                                     | 28.56 |     |   | 29.95 |     |              |       -5 | % |
+| MISO - Louisiana Hub(b) |        |                                     | 44.05 |     |   | 30.26 |     |              |       46 | % |
+
+(a) Average on-peak power prices based on real time settlement prices as published by the respective ISOs
+
+(b) Average on-peak power prices based on day-ahead settlement prices as published by the respective ISOs

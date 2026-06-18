@@ -1,0 +1,12 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+The following table provides the VaR only for Markets , excluding the CVA relating to derivative counterparties, hedges of CVA, fair value option loans and hedges of the loan portfolio: Markets VaR
+
+| In millions of dollars                                             |     | December 31, 2025 |     |
+|:-------------------------------------------------------------------|:----|:------------------|----:|
+| Total—all market risk factors, including general and specific risk |     |                   |     |
+| Average—during year                                                |     | $                 | 115 |
+| High—during year                                                   |     |                   | 141 |
+| Low—during year                                                    |     |                   |  94 |
+
+VaR Model Review and Validation Generally, Citi’s VaR review and model validation process entails reviewing the model framework, major assumptions and implementation of the mathematical algorithm. In addition, product-specific back-testing on portfolios is periodically completed as part of the ongoing model performance monitoring process and reviewed with Citi’s U.S. banking regulators. Furthermore, Regulatory VaR back-testing (as described below) is performed against buy-and-hold profit and loss on a monthly basis for multiple sub-portfolios across the organization (trading desk level and total Citigroup) and the results are shared with U.S. banking regulators. Material VaR model and assumption changes must be independently validated within Citi’s Independent Risk Management organization. All model changes, including those for the VaR model, are validated by the model validation group within Citi’s Model Risk Management. In the event of significant model changes, parallel model runs are undertaken prior to implementation. In addition, significant model and assumption changes are subject to the periodic reviews and approval by Citi’s U.S. banking regulators. Citi uses the same independently validated VaR model for both Regulatory VaR and Risk Management VaR and, as such, the model review and validation process for both purposes is as described above. Regulatory VaR, which is calculated in accordance with Basel III, differs from Risk Management VaR because certain

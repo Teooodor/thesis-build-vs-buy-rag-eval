@@ -1,0 +1,22 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>68</div>
+
+{68}------------------------------------------------
+
+#### Provision for (Benefit from) Income Taxes
+The provision for (benefit from) income taxes consists primarily of federal, state, local, and foreign tax. Our effective tax rate fluctuates from period to period due to changes in the mix of income and losses in jurisdictions with a wide range of tax rates, the effect of acquisitions, changes resulting from the amount of recorded valuation allowance, permanent differences between U.S. generally accepted accounting principles and local tax laws, certain one-time items, and changes in tax contingencies.
+
+<div align='center'>69</div>
+
+{69}------------------------------------------------
+
+#### Results of Operations
+Revenue (in thousands, except for percentages)
+
+|                             |     | Year Ended December 31, |       2025 |     |   |       2024 |     |   |   $ Change |     |     | % Change |   |
+|:----------------------------|:----|:------------------------|-----------:|:----|:--|-----------:|:----|:--|-----------:|:----|:----|---------:|:--|
+| Commerce enablement revenue |     | $                       | 11,514,162 |     | $ | 10,512,453 |     | $ |  1,001,709 |     |     |       10 | % |
+| Financial solutions revenue |     |                         |  4,176,734 |     |   |  3,250,817 |     |   |    925,917 |     |     |       28 | % |
+| Bitcoin ecosystem revenue   |     |                         |  8,502,787 |     |   | 10,357,783 |     |   | -1,854,996 |     |     |      -18 | % |
+| Total net revenue           |     | $                       | 24,193,683 |     | $ | 24,121,053 |     | $ |     72,630 |     |     |        — | % |

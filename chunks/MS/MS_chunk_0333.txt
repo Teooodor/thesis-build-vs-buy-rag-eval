@@ -1,0 +1,12 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                        |     | At December 31, 2025 |         |     |         |          |     |         |        |     |          |         |     |       |          |
+|:---------------------------------------|:----|:---------------------|--------:|:----|:--------|---------:|:----|:--------|-------:|:----|:---------|--------:|:----|:------|---------:|
+| $ in millions                          |     | Level 1              |         |     | Level 2 |          |     | Level 3 |        |     | Netting1 |         |     | Total |          |
+| Assets at fair value                   |     |                      |         |     |         |          |     |         |        |     |          |         |     |       |          |
+| Trading assets:                        |     |                      |         |     |         |          |     |         |        |     |          |         |     |       |          |
+| U.S. Treasury and agency securities    |     | $                    |  70,801 |     | $       |   48,504 |     | $       |      — |     | $        |       — |     | $     |  119,305 |
+| Other sovereign government obligations |     |                      |  44,790 |     |         |      359 |     |         |     59 |     |          |       — |     |       |   45,208 |
+| State and municipal securities         |     |                      |       — |     |         |    3,740 |     |         |      — |     |          |       — |     |       |    3,740 |
+| MABS                                   |     |                      |       — |     |         |    2,326 |     |         |    317 |     |          |       — |     |       |    2,643 |
+| Loans and lending commitments2         |     |                      |       — |     |         |    9,520 |     |         |  1,424 |     |          |       — |     |       |   10,944 |

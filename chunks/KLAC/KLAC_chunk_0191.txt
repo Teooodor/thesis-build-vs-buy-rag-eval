@@ -1,0 +1,16 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+| As of June 30, 2024 (In thousands)                  |     | Total |           |     | Quoted Prices in Active Markets for Identical Assets (Level 1) |           |     | Significant Other Observable Inputs (Level 2) |           |
+|:----------------------------------------------------|:----|:------|----------:|:----|:---------------------------------------------------------------|----------:|:----|:----------------------------------------------|----------:|
+| Assets                                              |     |       |           |     |                                                                |           |     |                                               |           |
+| Cash equivalents:                                   |     |       |           |     |                                                                |           |     |                                               |           |
+| Corporate debt securities                           |     | $     |     2,312 |     | $                                                              |         — |     | $                                             |     2,312 |
+| Money market funds and other                        |     |       | 1,585,832 |     |                                                                | 1,585,832 |     |                                               |         — |
+| U.S. Treasury securities                            |     |       |    35,158 |     |                                                                |         — |     |                                               |    35,158 |
+| Marketable securities:                              |     |       |           |     |                                                                |           |     |                                               |           |
+| Corporate debt securities                           |     |       |   771,920 |     |                                                                |         — |     |                                               |   771,920 |
+| Municipal securities                                |     |       |    41,159 |     |                                                                |         — |     |                                               |    41,159 |
+| U.S. Government agency securities                   |     |       |   105,874 |     |                                                                |   105,874 |     |                                               |         — |
+| U.S. Treasury securities                            |     |       |   716,148 |     |                                                                |   476,230 |     |                                               |   239,918 |
+| Equity securities                                   |     |       |    25,566 |     |                                                                |    25,566 |     |                                               |         — |
+| Total cash equivalents and marketable securities(1) |     |       | 3,283,969 |     |                                                                | 2,193,502 |     |                                               | 1,090,467 |

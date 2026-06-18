@@ -1,0 +1,13 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+The distribution of our commercial mortgage loan portfolios totaling $42.4 billion at amortized cost at December 31, 2025 by key credit quality indicators of LTV and DSCR was as follows:
+
+|           |     | December 31, 2025 |      |   |     |          |     |   |     |        |     |   |     |       |       |   |
+|:----------|:----|:------------------|-----:|:--|:----|:---------|----:|:--|:----|:-------|----:|:--|:----|:------|------:|:--|
+|           |     | DSCR              |      |   |     |          |     |   |     |        |     |   |     |       |       |   |
+| LTV       |     | > 1.2x            |      |   |     | 1.0-1.2x |     |   |     | < 1.0x |     |   |     | Total |       |   |
+| <65%      |     |                   | 53.7 | % |     |          | 0.7 | % |     |        | 1.6 | % |     |       |  56.0 | % |
+| 65% - 75% |     |                   | 12.2 | % |     |          | 1.8 | % |     |        | 1.5 | % |     |       |  15.5 | % |
+| 76% - 80% |     |                   |  4.8 | % |     |          | 0.2 | % |     |        | 0.4 | % |     |       |   5.4 | % |
+| >80%      |     |                   | 13.3 | % |     |          | 5.8 | % |     |        | 4.0 | % |     |       |  23.1 | % |
+| Total     |     |                   | 84.0 | % |     |          | 8.5 | % |     |        | 7.5 | % |     |       | 100.0 | % |

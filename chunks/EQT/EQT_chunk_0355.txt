@@ -1,0 +1,16 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+The following table summarizes the Company's lease payment obligations as of December 31, 2025.
+
+|                                    |     | Operating Lease 
+ (Thousands)     |        |     | Finance Lease |        |     | Total Lease |         |
+|:-----------------------------------|:----|:----------------|-------:|:----|:--------------|-------:|:----|:------------|--------:|
+| 2026                               |     | $               | 53,639 |     | $             |  8,722 |     | $           |  62,361 |
+| 2027                               |     |                 | 10,859 |     |               |  8,355 |     |             |  19,214 |
+| 2028                               |     |                 |  7,915 |     |               |  7,058 |     |             |  14,973 |
+| 2029                               |     |                 |  5,972 |     |               |  5,879 |     |             |  11,851 |
+| 2030                               |     |                 |  4,885 |     |               |  4,697 |     |             |   9,582 |
+| Thereafter                         |     |                 |    350 |     |               |  7,705 |     |             |   8,055 |
+| Total lease payment obligations    |     |                 | 83,620 |     |               | 42,416 |     |             | 126,036 |
+| Less: Imputed interest             |     |                 |  5,209 |     |               |  5,361 |     |             |  10,570 |
+| Present value of lease liabilities |     | $               | 78,411 |     | $             | 37,055 |     | $           | 115,466 |

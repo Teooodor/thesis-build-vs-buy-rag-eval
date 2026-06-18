@@ -1,0 +1,13 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+|                                       |     |      |         |     |      |         |     | 2025 vs. 2024 |        |     |          |       |   |
+| (GWhs)                                |     | 2025 |         |     | 2024 |         |     | Change        |        |     | % Change |       |   |
+| Nuclear Generation(a)                 |     |      |         |     |      |         |     |               |        |     |          |       |   |
+| Mid-Atlantic                          |     |      |  52,914 |     |      |  52,898 |     |               |     16 |     |          |     — | % |
+| Midwest                               |     |      |  93,866 |     |      |  95,321 |     |               | -1,455 |     |          |  -1.5 | % |
+| New York                              |     |      |  26,339 |     |      |  25,134 |     |               |  1,205 |     |          |   4.8 | % |
+| ERCOT                                 |     |      |   9,571 |     |      |   8,358 |     |               |  1,213 |     |          |  14.5 | % |
+| Total Nuclear Generation              |     |      | 182,690 |     |      | 181,711 |     |               |    979 |     |          |   0.5 | % |
+| Natural Gas, Oil and Renewables(a)    |     |      |         |     |      |         |     |               |        |     |          |       |   |
+| Mid-Atlantic                          |     |      |   1,966 |     |      |   2,137 |     |               |   -171 |     |          |  -8.0 | % |
+| Midwest                               |     |      |   1,121 |     |      |   1,116 |     |               |      5 |     |          |   0.4 | % |

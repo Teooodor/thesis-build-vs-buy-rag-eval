@@ -1,0 +1,15 @@
+[Company: Verisk Analytics, Inc. | Ticker: VRSK | Filing: 10-K]
+
+Data Centers
+
+In 2023, with our migration to cloud computing, we closed our Lehi, Utah Data Center, and in 2024, we closed our Somerset, New Jersey facility. We will continue to maintain other data centers dedicated to other businesses we acquired recently.
+
+Disaster Recovery
+
+We are committed to a framework for business continuity management and carry out annual reviews of the state of preparedness of each business unit. As we migrate our applications to the public cloud, we also evaluate the level of redundancy required for each application. We leverage native cloud capabilities with regards to availability and use both zones and regions in public cloud based on availability requirements. Business continuity planning is in place for all of our critical business processes to provide for the prompt and effective continuation of critical services in the event of a business disruption. Our business continuity program adheres to ISO 22301:2019, which is an international standard for business continuity. All business impact analyses and business continuity plans are reviewed and updated, at a minimum, annually or when significant business changes occur.
+
+Security
+
+We have adopted a wide range of measures to secure our information technology ("IT") infrastructure and data. Security measures generally cover the following key areas: security policies and governance committees, physical security, logical security of the perimeter, network security, logical access to applications and operating systems, deployment of endpoint security software, email security, cloud security, data security, and appropriate procedures relating to removable media such as laptops, which are also encrypted. Our commitment to security has earned ISO 27001:2022 Certification for our core enterprise security services, which is an international standard for best practices associated with our Information Security Management System. See also "Item 1C. Cybersecurity."
+
+Intellectual Property

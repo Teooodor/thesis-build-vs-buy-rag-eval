@@ -1,0 +1,18 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+| Discount Rate Sensitivity                        
+ 50 bps increase in discount rate                 |     | U.S. Plans |      |     | International Plans |      |     | Other Postretirement Plans |     |
+|:-------------------------------------------------|:----|:-----------|-----:|:----|:--------------------|-----:|:----|:---------------------------|----:|
+| Impact on PBO/APBO as of December 31, 2025       |     | $          | -827 |     | $                   | -192 |     | $                          | -29 |
+| Impact on service cost and interest cost in 2026 |     |            |   40 |     |                     |    3 |     |                            |   3 |
+| 50 bps decrease in discount rate                 |     |            |      |     |                     |      |     |                            |     |
+| Impact on PBO/APBO as of December 31, 2025       |     | $          |  902 |     | $                   |  214 |     | $                          |  31 |
+| Impact on service cost and interest cost in 2026 |     |            |  -45 |     |                     |   -4 |     |                            |  -2 |
+
+The sensitivity of the net deficit to the discount rate would be lower than the projected benefit obligation sensitivity as a result of the liability hedging program incorporated in the plan’s asset allocation.
+
+<div align='center'>49</div>
+
+{49}------------------------------------------------
+
+To determine the expected long-term rate of return on pension plan assets, we consider current and target asset allocations, as well as historical and expected returns on various categories of plan assets. In developing future long-term return expectations for our principal benefit plans’ assets, we formulate views on the future economic environment, both in the U.S. and abroad. We evaluate general market trends and historical relationships among a number of key variables that impact asset class returns such as expected earnings growth, inflation, valuations, yields, and spreads, using both internal and external sources. We also consider expected volatility by asset class and diversification across classes to determine expected overall portfolio results given current and target allocations. A 1% change in the assumed expected long-term rate of return on plan assets would increase or decrease the 2026 net periodic benefit costs of these plans by $188 million.

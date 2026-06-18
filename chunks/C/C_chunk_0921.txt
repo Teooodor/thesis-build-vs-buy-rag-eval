@@ -1,0 +1,18 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars at December 31, 2024 
+ By instrument                               |     | Fair values   
+ Receivable(1) |       |     | Payable(2) |       |     | Notionals  
+ Protection 
+ purchased  |         |     | Protection 
+ sold       |         |
+|:--------------------------------------------|:----|:--------------|------:|:----|:-----------|------:|:----|:-----------|--------:|:----|:-----------|--------:|
+| Credit default swaps and options            |     | $             | 6,765 |     | $          | 6,545 |     | $          | 486,901 |     | $          | 431,005 |
+| Total return swaps and other                |     |               | 1,950 |     |            |   708 |     |            |  44,528 |     |            |   8,141 |
+| Total by instrument                         |     | $             | 8,715 |     | $          | 7,253 |     | $          | 531,429 |     | $          | 439,146 |
+| By rating of reference entity               |     |               |       |     |            |       |     |            |         |     |            |         |
+| Investment grade                            |     | $             | 4,578 |     | $          | 3,450 |     | $          | 405,271 |     | $          | 350,124 |
+| Non-investment grade                        |     |               | 4,137 |     |            | 3,803 |     |            | 126,158 |     |            |  89,022 |
+| Total by rating of reference entity         |     | $             | 8,715 |     | $          | 7,253 |     | $          | 531,429 |     | $          | 439,146 |
+| By maturity                                 |     |               |       |     |            |       |     |            |         |     |            |         |
+| Within 1 year                               |     | $             | 1,606 |     | $          | 1,166 |     | $          | 140,541 |     | $          | 118,885 |

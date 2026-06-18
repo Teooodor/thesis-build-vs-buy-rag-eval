@@ -1,0 +1,21 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| Dollars in millions                                                     
+ INTEREST INCOME                                                         |     | 2025 vs. 2024 
+ Average       
+ Volume        |      |     | Yield/ Rate |      |     | Net Change(a) |      |
+|:------------------------------------------------------------------------|:----|:--------------|-----:|:----|:------------|-----:|:----|:--------------|-----:|
+| Loans                                                                   |     | $             |  -73 |     | $           | -214 |     | $             | -287 |
+| Loans held for sale                                                     |     |               |    3 |     |             |   -2 |     |               |    1 |
+| Securities available for sale                                           |     |               |   95 |     |             |  362 |     |               |  457 |
+| Held-to-maturity securities                                             |     |               |  -21 |     |             |    1 |     |               |  -20 |
+| Trading account assets                                                  |     |               |   -3 |     |             |   -2 |     |               |   -5 |
+| Short-term investments                                                  |     |               |  -25 |     |             | -143 |     |               | -168 |
+| Other investments                                                       |     |               |  -10 |     |             |  -19 |     |               |  -29 |
+| Total interest income (TE)                                              |     |               |  -34 |     |             |  -17 |     |               |  -51 |
+| INTEREST EXPENSE                                                        |     |               |      |     |             |      |     |               |      |
+| Money market deposits                                                   |     |               |   75 |     |             | -159 |     |               |  -84 |
+| Demand deposits                                                         |     |               |   74 |     |             | -192 |     |               | -118 |
+| Savings deposits                                                        |     |               |   -1 |     |             |   -2 |     |               |   -3 |
+| Time deposits                                                           |     |               |  -51 |     |             | -132 |     |               | -183 |
+| Total interest-bearing deposits                                         |     |               |   97 |     |             | -485 |     |               | -388 |

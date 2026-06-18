@@ -1,0 +1,23 @@
+[Company: Hewlett Packard Enterprise Co | Ticker: HPE | Filing: 10-K]
+
+The following table presents the details of IPR&D by category as of the date of the Merger:
+
+|                 |     | IPR&D               
+ Dollars in millions |     |     | % of Completion |    |   |     | Estimated Costs to Complete |    |     | Expected Release Date (Fiscal Year) |     |      |
+|:----------------|:----|:--------------------|----:|:----|:----------------|---:|:--|:----|:----------------------------|---:|:----|:------------------------------------|:----|-----:|
+| Campus & Branch |     | $                   |  28 |     |                 | 50 | % |     | $                           | 13 |     |                                     |     | 2026 |
+| Data Center     |     |                     | 107 |     |                 | 29 | % |     |                             | 35 |     |                                     |     | 2026 |
+| SASE & Security |     |                     |   4 |     |                 | 75 | % |     |                             |  1 |     |                                     |     | 2026 |
+| WAN             |     | $                   | 689 |     |                 | 72 | % |     | $                           | 51 |     |                                     |     | 2027 |
+
+Long-term Debt
+
+The following table presents long-term debt assumed at closing:
+
+|                         |     | Maturity Date |     |               |     | Par Value   
+ In millions |     |     | Fair Value |     |
+|:------------------------|:----|:--------------|:----|:--------------|:----|:------------|----:|:----|:-----------|----:|
+| 1.200% fixed-rate notes |     |               |     | December 2025 |     | $           | 400 |     | $          | 394 |
+| 3.750% fixed-rate notes |     |               |     | August 2029   |     |             | 500 |     |            | 486 |
+| 2.000% fixed-rate notes |     |               |     | December 2030 |     |             | 400 |     |            | 348 |
+| 5.950% fixed-rate notes |     |               |     | March 2041    |     | $           | 400 |     | $          | 398 |

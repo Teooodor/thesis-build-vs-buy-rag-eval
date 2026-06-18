@@ -1,0 +1,13 @@
+[Company: Viatris Inc | Ticker: VTRS | Filing: 10-K]
+
+In China, the laws and regulations relating to cybersecurity, data privacy and personal information continue to evolve. In 2021 and 2022, China amended and, in some cases, adopted new laws and regulations governing the collection, transmission, processing and use of individual personal data, including the Data Security Law, the Cybersecurity Review Measures, the Personal Information Protection Law and the Data Export Security Review Measures. These laws and regulations restrict our ability to collect, transfer and use certain personal data, absent an application to and, in some cases, approval from relevant governmental authorities in China. Additional regulations, guidelines, and measures relating to data privacy and data protection are expected to be adopted, including more guidance from industry sector regulators on the catalogues of important data and publication of implementation rules for certifications for cross-border transfers of personal information out of China, which may contain additional requirements for transferring personal information out of mainland China.
+
+In India, the DPDP Act forms the personal information protection and regulatory requirements for organizations who process any personal information within the country. The DPDP Act is currently in the initial phase of implementation with a 12-18 month phased compliance timeline for organizations although there are current discussions regarding shortening this timeline. The DPDP Act focuses on data minimization, purpose limitation, and user consent and includes a requirement for a Data Protection Officer. While similar to other data protection laws such as the GDPR, several requirements are unique to the DPDP Act such as registered consent managers and a lack of available legal bases for processing personal information without consent. These requirements, along with other requirements unique to the DPDP Act, will require us to enhance our data privacy processes and practices accordingly.
+
+Other countries in which we operate have, or are developing, laws and regulations governing the collection, use, securing and transmission of personal information as well that may affect our business or require us to adapt our technologies or practices. If we, or the third-party vendors on which we rely, fail to comply with applicable laws and regulations we could be subject to fines, penalties or sanctions, including criminal penalties.
+
+<div align='center'>45</div>
+
+{44}------------------------------------------------
+
+Similar initiatives could increase the cost of developing, implementing or maintaining our IT systems, require us to allocate more resources to compliance initiatives or increase our costs.

@@ -1,0 +1,24 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+| Principal     |     | Maturity Date      |     | Interest Rate |     | Net Proceeds   |     | Redeemable Date(1) |     | "Make Whole" Premium(2) |
+| $1,000million |     | September 15, 2030 |     | 4.500%        |     | $994 million   |     | August 15, 2030    |     |                      15 |
+| $1,250million |     | September 15, 2032 |     | 4.875%        |     | $1,245 million |     | July 15, 2032      |     |                      15 |
+| $1,500million |     | January 15, 2036   |     | 5.250%        |     | $1,490 million |     | October 15, 2035   |     |                      15 |
+| $750million   |     | January 15, 2056   |     | 6.000%        |     | $736 million   |     | July 15, 2055      |     |                      20 |
+
+(1) Redeemable at any time prior to this date at a "make whole" premium, defined below. Redeemable at par on or after this date.
+
+(2) "Make whole" premium calculated using the most directly comparable U.S. Treasury rate plus the amount of basis points set forth in this column.
+
+Debt Maturities.
+
+| (In millions)         |     |   |        |
+|:----------------------|:----|:--|-------:|
+| 2026                  |     | $ |    550 |
+| 2027                  |     | $ |  2,055 |
+| 2028                  |     | $ |  3,800 |
+| 2029                  |     | $ |  1,000 |
+| 2030                  |     | $ |  2,400 |
+| Maturities after 2030 |     | $ | 21,255 |
+
+Debt Covenants. The Company was in compliance with its debt covenants as of December 31, 2025.

@@ -1,0 +1,9 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+<div align='center'>1</div>
+
+{5}------------------------------------------------
+
+on bare wafers. The deposition of these film layers is interspersed with numerous other process steps that create circuit patterns, remove portions of the film layers, and perform other functions such as heat treatment, measurement and inspection. Most advanced chip designs require hundreds of individual steps, many performed multiple times. Most chips consist of two main structures: the lower structure, typically consisting of transistors or capacitors, which performs the “smart” functions; and the upper “interconnect” structure, typically consisting of circuitry, which connects the components in the lower structure. When the layers on the wafer have been fabricated, each chip on the wafer is tested for functionality. The wafer is then cut into individual chips, and the chips that pass functional testing are packaged. Final testing is performed on all packaged chips. Packaged chips are then mounted onto PCBs for connection to the rest of the electronic system.
+
+Our business depends upon the capital expenditures of semiconductor, semiconductor-related and electronic device manufacturers. This is driven by the current and anticipated market demand for ICs, products utilizing ICs and other electronic components. We do not consider our business to be seasonal. Still, our business has historically been cyclical with respect to the capital equipment procurement practices of semiconductor, semiconductor-related and electronic device manufacturers, and it is impacted by the investment patterns of such manufacturers in different global markets. Downturns in the semiconductor or other industries in which we operate, slowdowns in the worldwide economy, customer consolidation as well as recent political and regulatory changes could have a material adverse effect on our future business and financial results.

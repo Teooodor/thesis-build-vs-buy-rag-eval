@@ -1,0 +1,14 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+#### Derivatives
+We use derivative financial instruments primarily to reduce market risk from changes in interest rates, equity prices and foreign currency exchange rates, including their use to alter interest rate or foreign currency exposures arising from mismatches between assets and liabilities. Our derivatives primarily include swaps, futures, options and forward contracts that are exchange-traded or contracted in the OTC market.
+
+Our derivatives also include interest rate guarantees we provide on our synthetic GIC products. Synthetic GICs simulate the performance of traditional insurance-related GICs but are accounted for as derivatives under U.S. GAAP due to the fact that
+
+<div align='center'>124</div>
+
+{126}------------------------------------------------
+
+the policyholders own the underlying assets, and we only provide a book value “wrap” on the customers’ funds, which are held in a client-owned trust. Since these wraps provide payment of guaranteed principal and interest to the customer, changes in interest rates create risk such that declines in the market value of customers’ funds would increase our net exposure to these guarantees; however, our obligation is limited to payments that are in excess of the existing customers’ fund value. Additionally, we have the ability to periodically reset crediting rates, subject to a 0% minimum floor, as well as the ability to increase prices. Further, our contract provisions provide that, although participants may withdraw funds at book value, contractholder withdrawals may only occur at market value immediately, or at book value over time. These factors, among others, result in these contracts experiencing minimal changes in fair value, despite a more significant notional value.
+
+Additionally, our derivatives include embedded derivative instruments associated with the index-linked features of certain universal life and annuity products, and reinsurance with funds withheld arrangements. For additional information regarding our derivative activities, see Note 5 to the Consolidated Financial Statements.

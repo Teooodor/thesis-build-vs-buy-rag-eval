@@ -1,0 +1,15 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+The following map shows the service territory for EU&I as of December 31, 2025.
+
+The following table represents the distribution of GWh billed sales by customer class for the year ended December 31, 2025.
+
+|                           |     |     | Duke      |     |     | Duke     |     |     | Duke    |     |     | Duke   |     |     | Duke    |
+|                           |     |     | Energy    |     |     | Energy   |     |     | Energy  |     |     | Energy |     |     | Energy  |
+|                           |     |     | Carolinas |     |     | Progress |     |     | Florida |     |     | Ohio   |     |     | Indiana |
+| Residential               |     |  33 | %         |     |  27 | %        |     |  51 | %       |     |  38 | %      |     |  30 | %       |
+| Commercial                |     |  33 | %         |     |  22 | %        |     |  37 | %       |     |  40 | %      |     |  27 | %       |
+| Industrial                |     |  21 | %         |     |  13 | %        |     |   8 | %       |     |  19 | %      |     |  28 | %       |
+| Total retail sales        |     |  87 | %         |     |  62 | %        |     |  96 | %       |     |  97 | %      |     |  85 | %       |
+| Wholesale and other sales |     |  13 | %         |     |  38 | %        |     |   4 | %       |     |   3 | %      |     |  15 | %       |
+| Total sales               |     | 100 | %         |     | 100 | %        |     | 100 | %       |     | 100 | %      |     | 100 | %       |

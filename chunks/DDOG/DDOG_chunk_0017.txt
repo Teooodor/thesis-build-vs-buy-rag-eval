@@ -1,0 +1,21 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+Our platform is supported by more than 1,000 integrations to seamlessly aggregate metrics and events across all of the systems and services that power digital businesses. Our easy-to-use platform is deployed through a self-service installation process. Users can derive value from our platform within minutes without any specialized training or heavy implementation or customization. Customers can easily expand their usage of our platform on a self-serve basis, adding hosts or volumes of data monitored. Our platform is massively scalable currently monitoring trillions of events per hour and millions of servers and containers.
+
+The key elements that can be leveraged across our platform:
+
+• Single Pane of Glass . Our ability to provide a unified source of data enables users to access information from a single platform and easily explore multiple data sources. Through a single dashboard and with a common data framework, users are able to access and explore all of the relevant performance data. Users are able to more quickly assess and resolve their issues without having to toggle between multiple products.
+
+• Robust, Deep Data Set . Our client-side collection technology relies on installation of a single agent for metrics, traces, logs, and other data, allowing for a simple, seamless deployment experience for the customers. We ingest massive amounts of complex data and normalize it. The volume of data associated with combining infrastructure, APM, log management, and other products provides for a dramatically more robust data set than any of the individual data sources would provide on their own.
+
+• SaaS Platform . Our cloud based multi-tenant SaaS platform allows for real-time ingestion, and analysis of massive amounts of data, without our customers needing to worry about the provisioning, sizing and capacity of their monitoring platform.
+
+• One Data Model. Every piece of data that is ingested by our platform is consistently tagged with metadata regardless of its type. This allows for different kinds of performance data, such as a log event and an application trace, to be queried together, correlated, alerted on, and visualized in a common user interface.
+
+• Cross-Correlation . All of our solutions are integrated and work cohesively to provide a deep level of context and insight into what is occurring in a customer’s IT environment and power faster troubleshooting.
+
+• Out-Of-The-Box, Actionable Insights . From the moment of installation, our platform provides actionable insights through customizable dashboards, predictive analytics, automated correlations, visualizations and alerting.
+
+<div align='center'>8</div>
+
+{9}------------------------------------------------

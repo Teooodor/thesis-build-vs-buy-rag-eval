@@ -1,0 +1,31 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+|                                                |     | Basis        
+ Point Change |     |            |     | Increase/(Decrease) in 
+ 2026 Pension Expense   |     |                |     |           |
+| Factor                                         |     |              |     | U.S. Plans |     |                        |     | Non-U.S. Plans |     |           |
+| Interest rate - service cost and interest cost |     | +/- 25 bps   |     |            |     | $30/$(30)              |     |                |     | $10/$(10) |
+| Expected long-term rate of return on assets    |     | +/- 25       |     |            |     | (70)/70                |     |                |     | (60)/60   |
+
+The effect of changing multiple factors simultaneously cannot be calculated by combining the individual sensitivities. The sensitivity of pension expense to a change in discount rate assumptions may not be linear.
+
+Other Postretirement Employee Benefits
+
+Effect of Actual Results . The weighted average discount rate used to determine the benefit obligation for worldwide OPEB plans at December 31, 2025 was 5.27%, compared with 5.46% at December 31, 2024, resulting in a minimal impact to our worldwide remeasurement. The $19 million gain has been recognized within net periodic benefit cost and reported as a special item.
+
+<div align='center'>87</div>
+
+{90}------------------------------------------------
+
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+
+Sensitivity Analysis. Discount rates and interest rates have the largest effect on our OPEB obligation and expense. The table below estimates the effect on 2026 OPEB expense of higher/lower assumptions for these factors (in millions):
+
+|                                                |     |              |     | Worldwide OPEB      |     |                     |
+|                                                |     | Basis        
+ Point Change |     | (Increase)/Decrease 
+ 2025 YE Obligation  |     | Increase/(Decrease) 
+ 2026 Expense        |
+| Factor                                         |     |              |     |                     |     |                     |
+| Discount rate - obligation                     |     | +/- 100 bps  |     | $385/$(460)         |     | N/A                 |
+| Interest rate - service cost and interest cost |     | +/- 25       |     | N/A                 |     | $5/$(5)             |

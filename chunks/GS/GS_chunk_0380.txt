@@ -1,0 +1,35 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+Our model risk management framework is managed through a governance structure and risk management controls, which encompass standards designed to ensure we maintain a comprehensive model inventory, including risk assessment and classification, sound model development practices, independent review and model-specific usage controls. The Firmwide Model Risk Control Committee oversees our model risk management framework.
+
+#### Model Review and Validation Process
+Model Risk consists of quantitative professionals who perform an independent review, validation and approval of our models. This review includes an analysis of the model documentation, independent testing, an assessment of the appropriateness of the methodology used, and verification of compliance with model development and implementation standards.
+
+We regularly refine and enhance our models to reflect changes in market or economic conditions and our business mix. All models are reviewed on an annual basis, and new models or significant changes to existing models and their assumptions are approved prior to implementation.
+
+The model validation process incorporates a review of models and trade and risk parameters across a broad range of scenarios (including extreme conditions) in order to critically evaluate and verify:
+
+• The model’s conceptual soundness, including the reasonableness of model assumptions, and suitability for intended use;
+
+• The testing strategy utilized by the model developers to ensure that the models function as intended;
+
+• The suitability of the calculation techniques incorporated in the model;
+
+• The model’s accuracy in reflecting the characteristics of the related product and its significant risks;
+
+• The model’s consistency with models for similar products; and
+
+• The model’s sensitivity to input parameters and assumptions.
+
+See “Critical Accounting Policy — Fair Value — Review of Valuation Models,” “Liquidity Risk Management,” “Market Risk Management,” “Credit Risk Management” and “Operational Risk Management” for further information about our use of models within these areas.
+
+| 132 |     | Goldman Sachs 2025 Form 10-K |
+
+{135}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+
+### Other Risk Management
+In addition to the areas of risks discussed above, we also manage other risks, including capital, climate, compliance, conflicts and reputational. These areas of risks are discussed below.

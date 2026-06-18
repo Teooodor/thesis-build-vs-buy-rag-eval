@@ -1,0 +1,15 @@
+[Company: CUMMINS INC | Ticker: CMI | Filing: 10-K]
+
+<div align='center'>56</div>
+
+{56}------------------------------------------------
+
+## ITEM 7A. Quantitative and Qualitative Disclosures About Market Risk
+We are exposed to financial risk resulting from volatility in foreign exchange rates, interest rates and commodity prices. This risk is closely monitored and managed through the use of physical forward contracts (which are not considered derivatives) and financial derivative instruments including foreign currency forward contracts, commodity swap contracts and interest rate swaps and locks. Financial derivatives are used expressly for hedging purposes and under no circumstances are they used for speculative purposes. When material, we adjust the estimated fair value of our derivative contracts for counterparty or our credit risk. None of our derivative instruments are subject to collateral requirements. Substantially all of our derivative contracts are subject to master netting arrangements, which provide us with the option to settle certain contracts on a net basis when they settle on the same day with the same currency. In addition, these arrangements provide for a net settlement of all contracts with a given counterparty in the event that the arrangement is terminated due to the occurrence of default or a termination event.
+
+We also enter into physical forward contracts with certain suppliers to purchase minimum volumes of commodities at contractually stated prices for various periods. These arrangements, as further described below, enable us to fix the prices of portions of our normal purchases of these commodities, which otherwise are subject to market volatility.
+
+The following describes our risk exposures and provides the results of a sensitivity analysis performed at December 31, 2025. The sensitivity analysis assumes instantaneous, parallel shifts in foreign currency exchange rates and commodity prices. See NOTE 20, “DERIVATIVES,” to our Consolidated Financial Statements for additional information.
+
+#### Foreign Currency Exchange Rate Risk
+As a result of our international business presence, we are exposed to foreign currency exchange rate risks. We transact business in foreign currencies and, as a result, our income experiences some volatility related to movements in foreign currency exchange rates. To help manage our exposure to exchange rate volatility, we use foreign currency forward contracts on a regular basis to hedge forecasted intercompany and third-party sales and purchases denominated in non-functional currencies. These foreign currency forward contracts are designated and qualify as foreign currency cash flow hedges and generally mature withing two years. For the years ended December 31, 2025, and 2024, there were no circumstances that resulted in the discontinuance of a foreign currency cash flow hedge.

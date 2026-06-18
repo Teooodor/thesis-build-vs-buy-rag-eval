@@ -1,0 +1,13 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+<div align='center'>30</div>
+
+{30}------------------------------------------------
+
+• OPRA, UTP Securities Information Processor and the CTA consolidate options and equities market information, respectively, such as last sale reports and quotations. If any of them were unable to provide this information for a sustained period of time, we may be unable to offer trading on our options and equities markets.
+
+• We are heavily dependent on technology for our markets, including third-party operation of production and disaster recovery data centers, as well as certain communications and networking products and services. If this technology is unavailable, as a result of a number of potential causes, including technical failure, failure to successfully complete technological migrations, natural disasters, extreme weather events, fraud or security attacks that we cannot predict or prevent, and cannot be replaced in a sufficiently short time period, we may be unable to operate our markets.
+
+• We utilize third-party cloud service providers to maintain secondary offsite backups of our and our customers' data and to distribute real-time data, and we may utilize third-party cloud service providers in the future for additional services. We do not control the operations of third-party cloud service providers or their facilities and may be vulnerable to disruptions in our access to the platform as a result of a number of potential causes, including technical failure, natural disasters, extreme weather events, fraud, or security attacks that we cannot predict or prevent. Additionally, any vulnerability of third-party cloud service providers could expose our or our customers' confidential data, which could result in harm to our business reputation.
+
+• FINRA and OCC provide certain regulatory services and functions for our options, equities and futures exchanges, while we retain regulatory responsibilities for such services. If FINRA or OCC stopped providing services, or provided inadequate services, we may be subject to action by the SEC or CFTC, or may have limitations placed upon our markets.

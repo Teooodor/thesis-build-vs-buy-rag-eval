@@ -1,0 +1,17 @@
+[Company: BRISTOL MYERS SQUIBB CO | Ticker: BMY | Filing: 10-K]
+
+|                                                     |     | Estimated Minimum Market Exclusivity Date |     |       |     |       |
+|                                                     |     |                                      U.S. |     | EU(q) |     | Japan |
+| Abecma(idecabtagene vicleucel)                      |     |                                      2036 |     |  2035 |     |  2037 |
+| Abraxane(paclitaxel)(a)                             |     |                                        ^^ |     |    ^^ |     |    ^^ |
+| Breyanzi(lisocabtagene maraleucel)(b)               |     |                                      2033 |     |  2033 |     |  2033 |
+| Camzyos(mavacamten)(c)                              |     |                                      2036 |     |  2034 |     |  2034 |
+| Cobenfy(xanomeline and trospium chloride)(d)        |     |                                        ^^ |     |    ++ |     |    ++ |
+| Eliquis(apixaban)(e)                                |     |                                      2028 |     |    ^^ |     |  2026 |
+| Krazati(adagrasib)(f)                               |     |                                      2037 |     |  2038 |     |    ++ |
+| Opdivo(nivolumab)                                   |     |                                      2028 |     |  2030 |     |  2031 |
+| Opdivo Qvantig(nivolumab and hyaluronidase-nvhy)(g) |     |                                        ^^ |     |    ^^ |     |    ++ |
+| Opdualag(nivolumab and relatlimab-rmbw)(h)          |     |                                      2034 |     |  2033 |     |    ++ |
+| Orencia(abatacept)(i)                               |     |                                        ^^ |     |    ^^ |     |    ^^ |
+| Pomalyst/Imnovid(pomalidomide)(j)                   |     |                                        ^^ |     |    ^^ |     |    ^^ |
+| Reblozyl(luspatercept-aamt)(k)                      |     |                                      2031 |     |  2030 |     |  2034 |

@@ -1,0 +1,11 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+|                                                | Dollars in millions |   | December 31, 2022 |     |   | Provision |     |    |     |   | Charge-offs |     |   | Recoveries |     |   | December 31, 2023 |
+|:-----------------------------------------------|:--------------------|:--|------------------:|:----|:--|----------:|:----|:---|:----|:--|------------:|:----|:--|-----------:|:----|:--|------------------:|
+| Commercial and industrial                      |                     | $ |               601 |     | $ |        99 |     |    |     | $ |        -188 |     | $ |         44 |     | $ |               556 |
+| Commercial real estate:                        |                     |   |                   |     |   |           |     |    |     |   |             |     |   |            |     |   |                   |
+| Real estate — commercial mortgage              |                     |   |               203 |     |   |       253 |     |    |     |   |         -39 |     |   |          2 |     |   |               419 |
+| Real estate — construction                     |                     |   |                28 |     |   |        23 |     |    |     |   |           — |     |   |          1 |     |   |                52 |
+| Total commercial real estate loans             |                     |   |               231 |     |   |       276 |     |    |     |   |         -39 |     |   |          3 |     |   |               471 |
+| Commercial lease financing                     |                     |   |                32 |     |   |        -4 |     |    |     |   |           — |     |   |          5 |     |   |                33 |
+| Total commercial loans                         |                     |   |               864 |     |   |       371 |     |    |     |   |        -227 |     |   |         52 |     |   |             1,060 |

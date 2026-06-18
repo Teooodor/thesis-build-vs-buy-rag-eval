@@ -1,0 +1,14 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+<div align='center'>15</div>
+
+{18}------------------------------------------------
+
+#### Table of Contents
+decrease and our business, operating results and financial condition could be adversely affected. For example, while we have seen continued strength in the artificial intelligence and high-performance computing sectors, certain industries such as industrial, automotive and consumer electronics have recovered more slowly from recent macroeconomic uncertainty, which have affected our business and operating results.
+
+Furthermore, the semiconductor and electronics industries have become increasingly complex and interconnected ecosystems. Many of our customers outsource the manufacturing of their semiconductor designs to foundries. Our customers also frequently incorporate third-party IP, whether provided by us or other vendors, into their designs to improve the efficiency of their design process. We work closely with major foundries to ensure that our EDA, IP and manufacturing solutions are compatible with their manufacturing processes. Similarly, we work closely with other major providers of semiconductor IP, particularly microprocessor IP, to optimize our EDA tools for use with their IP designs and to ensure that their IP and our own IP products work effectively together, as we may each provide for the design of separate components on the same chip. If we fail to optimize our EDA and IP solutions for use with major foundries’ manufacturing processes or major IP providers’ products, or if our access to such foundry processes or third-party IP products is hampered, then our solutions may become less desirable to our customers, resulting in an adverse effect on our business and financial condition.
+
+We operate in highly competitive industries, and if we do not continue to meet our customers’ demand for innovative technology at lower costs, our products may not be competitive or may become obsolete.
+
+In our Design Automation segment, we compete against a variety of different EDA vendors, including publicly traded companies that offer a variety of products and services as well as other EDA vendors, including new entrants to the market, that offer products focused on one or more discrete phases of the IC design process. Moreover, some of our customers internally develop design tools and capabilities that compete with our products. For our Ansys S&A software solutions, our competitors include publicly traded companies, small, geographically-focused firms, startups, and solutions produced in-house by the end users. In our Design IP segment, we compete against silicon IP providers as well as our customers’ internally developed IP.

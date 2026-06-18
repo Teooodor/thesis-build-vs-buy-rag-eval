@@ -1,0 +1,19 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+| (In thousands)                                                          
+ 2025                                                                    
+ Deferred tax assets:                                                    |     | As of June 30, |           |     | 2024 |     |   |           |
+|:------------------------------------------------------------------------|:----|:---------------|----------:|:----|:-----|:----|:--|----------:|
+| Capitalized R&D expenses                                                |     | $              |   447,043 |     |      |     | $ |   328,061 |
+| Tax credits and net operating losses                                    |     |                |   327,618 |     |      |     |   |   311,026 |
+| Depreciation and amortization                                           |     |                |   190,256 |     |      |     |   |   151,371 |
+| Inventory reserves                                                      |     |                |   135,121 |     |      |     |   |   121,238 |
+| Employee benefits accrual                                               |     |                |   106,746 |     |      |     |   |    95,461 |
+| Non-deductible reserves                                                 |     |                |    69,790 |     |      |     |   |    53,668 |
+| Unearned revenue                                                        |     |                |    48,372 |     |      |     |   |    25,532 |
+| SBC                                                                     |     |                |    18,835 |     |      |     |   |    15,375 |
+| Other                                                                   |     |                |    43,843 |     |      |     |   |    12,785 |
+| Gross deferred tax assets                                               |     |                | 1,387,624 |     |      |     |   | 1,114,517 |
+| Valuation allowance                                                     |     |                |  -310,599 |     |      |     |   |  -289,534 |
+| Net deferred tax assets                                                 |     | $              | 1,077,025 |     |      |     | $ |   824,983 |
+| Deferred tax liabilities:                                               |     |                |           |     |      |     |   |           |

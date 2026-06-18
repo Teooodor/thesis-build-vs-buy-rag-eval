@@ -1,0 +1,23 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+<div align='center'>75</div>
+
+{77}------------------------------------------------
+
+The following table presents net operating revenues disaggregated between the United States and International and further by line of business (in millions):
+
+| Year Ended December 31, 2025 |     |   |        | United States |   |        | International |   |        | Total |
+|:-----------------------------|:----|:--|-------:|:--------------|:--|-------:|:--------------|:--|-------:|:------|
+| Concentrate operations       |     | $ |  8,956 |               | $ | 19,506 |               | $ | 28,462 |       |
+| Finished product operations  |     |   | 10,171 |               |   |  9,308 |               |   | 19,479 |       |
+| Total                        |     | $ | 19,127 |               | $ | 28,814 |               | $ | 47,941 |       |
+| Year Ended December 31, 2024 |     |   |        |               |   |        |               |   |        |       |
+| Concentrate operations       |     | $ |  8,813 |               | $ | 18,912 |               | $ | 27,725 |       |
+| Finished product operations  |     |   |  9,549 |               |   |  9,787 |               |   | 19,336 |       |
+| Total                        |     | $ | 18,362 |               | $ | 28,699 |               | $ | 47,061 |       |
+| Year Ended December 31, 2023 |     |   |        |               |   |        |               |   |        |       |
+| Concentrate operations       |     | $ |  8,780 |               | $ | 17,759 |               | $ | 26,539 |       |
+| Finished product operations  |     |   |  7,770 |               |   | 11,445 |               |   | 19,215 |       |
+| Total                        |     | $ | 16,550 |               | $ | 29,204 |               | $ | 45,754 |       |
+
+Refer to Note 20 for additional revenue disclosures by operating segment and Corporate.

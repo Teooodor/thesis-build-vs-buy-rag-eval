@@ -1,0 +1,15 @@
+[Company: AbbVie Inc. | Ticker: ABBV | Filing: 10-K]
+
+| (in millions) (brackets denote a reduction) 
+ Defined benefit plans                       |     | 50 basis point 
+ Increase       |      |     | Decrease |     |
+|:--------------------------------------------|:----|:---------------|-----:|:----|:---------|----:|
+| Net periodic benefit cost                   |     | $              |  -22 |     | $        |  48 |
+| Projected benefit obligation                |     |                | -607 |     |          | 672 |
+| Other post-employment plans                 |     |                |      |     |          |     |
+| Net periodic benefit cost                   |     | $              |   -5 |     | $        |   6 |
+| Projected benefit obligation                |     |                |  -47 |     |          |  52 |
+
+The expected long-term rate of return is based on the asset allocation, historical performance and the current view of expected future returns. AbbVie considers these inputs with a long-term focus to avoid short-term market influences. The current long-term rate of return on plan assets for each plan is supported by the historical performance of the trust's actual and target asset allocation. AbbVie's assumed expected long-term rate of return has a significant effect on the amounts reported for defined benefit pension plans as of December 31, 2025 and will be used in the calculation of net periodic benefit cost in 2026. A one percentage point change in assumed expected long-term rate of return on plan assets would increase or decrease the net period benefit cost of these plans in 2026 by $118 million.
+
+The health care cost trend rate is selected by reviewing historical trends and current views on projected future health care cost increases. The current health care cost trend rate is supported by the historical trend experience of each plan. Assumed health care cost trend rates have a significant effect on the amounts reported for health care plans as of December 31, 2025 and will be used in the calculation of net periodic benefit cost in 2026.

@@ -1,0 +1,20 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+#### Notes to Consolidated Financial Statements
+|                                                | $ in millions, except inputs | Balance / Range (Average1) | At December 31, 2025 |     |                         | At December 31, 2024 |     |
+|:-----------------------------------------------|:-----------------------------|:---------------------------|---------------------:|:----|:------------------------|---------------------:|:----|
+| Corporate equities                             |                              | $                          |                  276 |     | $                       |                  154 |     |
+| Comparable pricing:                            |                              |                            |                      |     |                         |                      |     |
+| Equity price                                   |                              | 100%                       |                      |     | 100%                    |                      |     |
+| Investments                                    |                              | $                          |                1,507 |     | $                       |                  754 |     |
+| Discounted cash flow:                          |                              |                            |                      |     |                         |                      |     |
+| WACC                                           |                              | 10% to21% (16%)            |                      |     | 12% to21% (16%)         |                      |     |
+| Exit multiple                                  |                              | 9to9times (9times)         |                      |     | 9to10times (10times)    |                      |     |
+| Market approach:                               |                              |                            |                      |     |                         |                      |     |
+| EBITDA multiple                                |                              | 18times                    |                      |     | 20times                 |                      |     |
+| Comparable pricing:                            |                              |                            |                      |     |                         |                      |     |
+| Equity price                                   |                              | 24% to100% (95%)           |                      |     | 24% to100% (84%)        |                      |     |
+| Net derivative and other contracts:            |                              |                            |                      |     |                         |                      |     |
+| Interest rate                                  |                              | $                          |                 -154 |     | $                       |                  -53 |     |
+| Option model:                                  |                              |                            |                      |     |                         |                      |     |
+| IR volatility skew                             |                              | 52% to86% (67% /66%)       |                      |     | 72% to97% (81% /79%)    |                      |     |

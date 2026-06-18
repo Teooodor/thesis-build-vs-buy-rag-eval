@@ -1,0 +1,13 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+Our risk position is slightly asset sensitive to a gradual change in rates as of December 31, 2025, consistent with our position as of December 31, 2024. Our interest rate sensitivity incorporates the impact of changes in our balance sheet mix, including securities, loans, deposits, borrowed funds, and hedge activity. Receive-fixed swaps that offset our naturally asset-sensitive balance sheet represent the primary hedging tool utilized to manage overall asset sensitivity. Pay-fixed swaps against our securities portfolio are also utilized to protect capital by reducing AOCI volatility.
+
+We use a valuation measure of exposure to structural interest rate risk, EVE, as a supplement to net interest income simulations. EVE complements net interest income simulation analysis as it estimates risk exposure over a long-term horizon. EVE measures the extent to which the economic value of assets, liabilities, and off-balance sheet instruments may change in response to fluctuations in interest rates. This analysis is highly dependent upon assumptions applied to assets and liabilities with non-contractual maturities. We employ sophisticated models for prepayments and deposit pricing and attrition, which provide a granular view of cash flows based on the unique characteristics of the underlying products and customer segments. The change in value is expressed as a percentage of regulatory capital.
+
+We use interest rate derivative contracts as part of our ALM strategy to manage exposure to the variability in the interest cash flows on our floating-rate assets and wholesale funding, the variability in the fair value of AFS securities, and to hedge market risk on fixed-rate capital markets debt issuances.
+
+| Citizens Financial Group, Inc. | 63 |
+
+{64}------------------------------------------------
+
+The following table presents interest rate derivative contracts that we have entered into as of December 31, 2025 and 2024:

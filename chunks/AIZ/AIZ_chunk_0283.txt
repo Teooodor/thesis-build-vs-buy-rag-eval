@@ -1,0 +1,23 @@
+[Company: ASSURANT, INC. | Ticker: AIZ | Filing: 10-K]
+
+Commercial mortgage-backed, residential mortgage-backed and asset-backed: Commercial mortgage-backed, residential mortgage-backed and asset-backed securities are priced by the Company’s pricing service and asset managers using monthly payment information and collateral performance information in addition to the standard inputs. Additionally, commercial mortgage-backed securities and asset-backed securities utilize new issue data while residential mortgage-backed securities utilize vendor trading platform data.
+
+U.S. and foreign corporate: Corporate securities are priced by the Company’s pricing service using standard inputs. Non-investment grade securities within this category are priced by the Company’s pricing service and asset managers using observations of equity and credit default swap curves related to the issuer in addition to the standard inputs. Certain privately placed corporate bonds are priced by a non-pricing service source using a model with observable inputs including the credit rating, credit spreads, sector add-ons, and issuer specific add-ons.
+
+Non-redeemable preferred stocks: Non-redeemable preferred stocks are priced by the Company’s pricing service using observations of equity and credit default swap curves related to the issuer in addition to the standard inputs.
+
+Short-term investments, cash equivalents, assets held in separate accounts and liabilities related to separate accounts: To price the fixed maturity securities and related obligations in these categories, the pricing service utilizes the standard inputs.
+
+Valuation models used by the pricing service can change from period to period, depending on the appropriate observable inputs that are available at the balance sheet date to price a security.
+
+<div align='center'>F-34</div>
+
+{106}------------------------------------------------
+
+Level 3 Securities
+
+The Company’s investments classified as Level 3 as of December 31, 2025 and 2024 consisted of $ 224.8million and $ 184.3million of fixed maturity and equity securities. All of the Level 3 fixed maturity and equities securities are priced using non-binding third-party quotes, for which the underlying quantitative inputs are not developed by the Company and are not readily available or observable.
+
+Other investments: The Company prices swaptions using a Black-Scholes pricing model incorporating third-party market data, including swap volatility data.
+
+Other assets : The Company prices options using non-binding quotes provided by market makers or broker dealers who are recognized as market participants. Inputs factored into the non-binding quotes include trades in the actual option which is being priced, deal structure, spot rates, volatility, and projected cashflows.

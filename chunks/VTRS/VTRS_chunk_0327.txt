@@ -1,0 +1,20 @@
+[Company: Viatris Inc | Ticker: VTRS | Filing: 10-K]
+
+|                                    | (In millions) |   | December 31, 2025 |     |   | December 31, 2024 |
+|:-----------------------------------|:--------------|:--|------------------:|:----|:--|------------------:|
+| Deferred tax assets:               |               |   |                   |     |   |                   |
+| Employee benefits                  |               | $ |             122.3 |     | $ |             138.5 |
+| Litigation reserves                |               |   |              99.8 |     |   |              79.6 |
+| Accounts receivable allowances     |               |   |             340.7 |     |   |             392.2 |
+| Inventory                          |               |   |             130.9 |     |   |             129.3 |
+| Tax credit and loss carry-forwards |               |   |           1,609.7 |     |   |           1,482.9 |
+| Operating lease assets             |               |   |              57.3 |     |   |              50.8 |
+| Interest expense                   |               |   |             131.9 |     |   |              96.8 |
+| Intangible assets                  |               |   |             361.5 |     |   |             241.7 |
+| Other                              |               |   |             295.2 |     |   |             273.5 |
+|                                    |               |   |           3,149.3 |     |   |           2,885.3 |
+| Less: Valuation allowance          |               |   |          -1,436.6 |     |   |          -1,233.4 |
+| Total deferred tax assets          |               |   |           1,712.7 |     |   |           1,651.9 |
+| Deferred tax liabilities:          |               |   |                   |     |   |                   |
+| Plant and equipment                |               |   |              57.7 |     |   |              56.3 |
+| Operating lease liabilities        |               |   |              57.3 |     |   |              50.8 |

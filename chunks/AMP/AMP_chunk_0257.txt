@@ -1,0 +1,10 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+|                                                           |     |                   |       |     |                      |     | Constant prepayment rate           |     | 20.0%  |     |      |   |     |       |     | 20.0%    |
+|                                                           |     |                   |       |     |                      |     | Loss recovery                      |     | 60.0%  |     |      |   |     |       |     | 60.0%    |
+| Fixed deferred indexed annuity ceded embedded derivatives |     | $                 |    59 |     | Discounted cash flow |     | Surrender rate(3)                  |     |        |     | 0.5% | – |     | 89.8% |     | 5.1%     |
+| Fixed deferred indexed annuity embedded derivatives       |     | $                 |    58 |     | Discounted cash flow |     | Surrender rate(3)                  |     |        |     | 0.5% | – |     | 89.8% |     | 5.1%     |
+|                                                           |     |                   |       |     |                      |     | Nonperformance risk(4)             |     | 65 bps |     |      |   |     |       |     | 65 bps   |
+| IUL embedded derivatives                                  |     | $                 | 1,042 |     | Discounted cash flow |     | Nonperformance risk(4)             |     | 65 bps |     |      |   |     |       |     | 65 bps   |
+| Structured variable annuity embedded derivatives          |     | $                 | 3,879 |     | Discounted cash flow |     | Surrender rate(3)                  |     |        |     | 0.5% | – |     | 75.0% |     | 2.0%     |
+|                                                           |     |                   |       |     |                      |     | Nonperformance risk(4)             |     | 65 bps |     |      |   |     |       |     | 65 bps   |

@@ -1,0 +1,16 @@
+[Company: T-Mobile US, Inc. | Ticker: TMUS | Filing: 10-K]
+
+The following table sets forth the churn:
+
+|                      |     | 2025 |     | Year Ended December 31, 
+ 2024                    |     | 2023 |      |   |     |      |   |     | Bps Change 2025 Versus 2024 |      |   |     | Bps Change 2024 Versus 2023 |     |        |     |        |
+|:---------------------|:----|:-----|:----|:------------------------|:----|:-----|-----:|:--|:----|-----:|:--|:----|:----------------------------|-----:|:--|:----|:----------------------------|:----|:-------|:----|:-------|
+| Postpaid phone churn |     |      |     |                         |     |      | 0.93 | % |     | 0.86 | % |     |                             | 0.87 | % |     |                             |     | 7 bps  |     | -1 bps |
+| Prepaid churn        |     |      |     |                         |     |      | 2.72 | % |     | 2.73 | % |     |                             | 2.76 | % |     |                             |     | -1 bps |     | -3 bps |
+
+Postpaid phone churn increased 7 basis points, primarily due to higher industry switching and from the temporary impact of current year rate plan optimizations. Prepaid churn decreased slightly.
+
+#### Postpaid Average Revenue Per Account
+Postpaid Average Revenue per Account (“ARPA”) represents the average monthly postpaid service revenue earned per account. Postpaid ARPA is calculated as Postpaid revenues for the specified period divided by the average number of postpaid accounts during the period, further divided by the number of months in the period. We believe postpaid ARPA provides management, investors and analysts with useful information to assess and evaluate our postpaid service revenue realization and assists in forecasting our future postpaid service revenues on a per account basis. We consider postpaid ARPA to be indicative of our revenue growth potential given the increase in the average number of postpaid phone customers per account and increases in postpaid other customers, including 5G broadband, fiber, mobile internet devices (including tablets and hotspots), wearables, DIGITS and other connected devices (including SyncUP and IoT).
+
+The following table sets forth our operating measure ARPA:

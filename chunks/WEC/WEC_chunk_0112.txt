@@ -1,0 +1,14 @@
+[Company: WEC ENERGY GROUP, INC. | Ticker: WEC | Filing: 10-K]
+
+| Name                                 |     | Location                       |     | Fuel            |     | Number of Generating Units |     |     | Capacity In MW(1) |       |     |        |
+| Natural gas-fired plants             |     |                                |     |                 |     |                            |     |     |                   |       |     |        |
+| PWGS                                 |     | Port Washington, WI            |     | Natural Gas     |     |                            |   2 |     |                   | 1,210 |     |     -3 |
+| Fox Energy Center                    |     | Wrightstown, WI                |     | Natural Gas     |     |                            |   3 |     |                   |   579 |     |        |
+| Concord Generating Station           |     | Watertown, WI                  |     | Natural Gas/Oil |     |                            |   4 |     |                   |   367 |     |        |
+| Paris                                |     | Union Grove, WI                |     | Natural Gas/Oil |     |                            |   4 |     |                   |   360 |     |        |
+| VAPP                                 |     | Milwaukee, WI                  |     | Natural Gas     |     |                            |   2 |     |                   |   278 |     |        |
+| Germantown Power Plant               |     | Germantown, WI                 |     | Natural Gas/Oil |     |                            |   5 |     |                   |   261 |     |        |
+| Whitewater                           |     | Whitewater, WI                 |     | Natural Gas/Oil |     |                            |   1 |     |                   |   234 |     |        |
+| West Riverside                       |     | Beloit, WI                     |     | Natural Gas     |     |                            |   1 |     |                   |   190 |     |     -2 |
+| De Pere Energy Center                |     | De Pere, WI                    |     | Natural Gas/Oil |     |                            |   1 |     |                   |   170 |     |        |
+| West Marinette Power Plant           |     | Marinette, WI                  |     | Natural Gas     |     |                            |   3 |     |                   |   149 |     |        |

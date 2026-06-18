@@ -1,0 +1,12 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| Total currencies                              |     |                           |       55 |            |   |      268 |             |     |      |      369 |            |   |        8 |             |
+| Subtotal                                      |     |                           |      236 |            |   |      324 |             |     |      |      570 |            |   |       16 |             |
+| Total gross fair value                        |     | $                         |  360,080 |            | $ |  391,214 |             |     | $    |  376,352 |            | $ |  392,695 |             |
+| Offset in the consolidated balance sheets     |     |                           |          |            |   |          |             |     |      |          |            |   |          |             |
+| Exchange-traded                               |     | $                         |  -58,701 |            | $ |  -58,701 |             |     | $    |  -57,776 |            | $ |  -57,776 |             |
+| OTC-cleared                                   |     |                           |   -8,925 |            |   |   -8,925 |             |     |      |   -4,867 |            |   |   -4,867 |             |
+| Bilateral OTC                                 |     |                           | -193,549 |            |   | -193,549 |             |     |      | -218,269 |            |   | -218,269 |             |
+| Counterparty netting                          |     |                           | -261,175 |            |   | -261,175 |             |     |      | -280,912 |            |   | -280,912 |             |
+| OTC-cleared                                   |     |                           |     -109 |            |   |     -424 |             |     |      |     -412 |            |   |     -105 |             |
+| Bilateral OTC                                 |     |                           |  -45,843 |            |   |  -45,210 |             |     |      |  -47,689 |            |   |  -36,698 |             |

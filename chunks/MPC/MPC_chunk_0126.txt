@@ -1,0 +1,15 @@
+[Company: Marathon Petroleum Corp | Ticker: MPC | Filing: 10-K]
+
+| Benchmark spot prices(dollars per gallon) |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:------------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Chicago CBOB unleaded regular gasoline    |     | $    |  1.92 |     | $    |  2.14 |     | $    |  2.33 |
+| Chicago ultra-low sulfur diesel           |     |      |  2.17 |     |      |  2.32 |     |      |  2.61 |
+| USGC CBOB unleaded regular gasoline       |     |      |  1.91 |     |      |  2.13 |     |      |  2.34 |
+| USGC ultra-low sulfur diesel              |     |      |  2.22 |     |      |  2.36 |     |      |  2.72 |
+| LA CARBOB                                 |     |      |  2.31 |     |      |  2.46 |     |      |  2.81 |
+| LA CARB diesel                            |     |      |  2.36 |     |      |  2.44 |     |      |  2.91 |
+| Market Indicators(dollars per barrel)     |     |      |       |     |      |       |     |      |       |
+| WTI                                       |     | $    | 64.73 |     | $    | 75.76 |     | $    | 77.60 |
+| MEH                                       |     |      | 65.87 |     |      | 77.35 |     |      | 79.08 |
+| ANS                                       |     |      | 69.72 |     |      | 80.31 |     |      | 82.41 |
+| Crack Spreads                             |     |      |       |     |      |       |     |      |       |

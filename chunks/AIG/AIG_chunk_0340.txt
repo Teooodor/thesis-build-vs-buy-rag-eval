@@ -1,0 +1,20 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+#### AIG | 2025 Form 10-K97
+{98}------------------------------------------------
+
+TABLE OF CONTENTS
+
+ITEM 8 | Notes to Consolidated Financial Statements | 5. Fair Value Measurements
+
+Fair values for fixed maturity securities based on observable market prices for identical or similar instruments implicitly incorporate counterparty credit risk. Fair values for fixed maturity securities based on internal models incorporate counterparty credit risk by using discount rates that take into consideration cash issuance spreads for similar instruments or other observable information.
+
+For fair values measured based on internal models, the cost of credit protection is determined under a discounted present value approach considering the market levels for single name CDS spreads for each specific counterparty, the mid-market value of the net exposure (reflecting the amount of protection required) and the weighted average life of the net exposure. CDS spreads are provided to us by an independent third party. We utilize an interest rate based on the appropriate benchmark curve to derive our discount rates.
+
+While this approach does not explicitly consider all potential future behavior of the derivative transactions or potential future changes in valuation inputs, we believe this approach provides a reasonable estimate of the fair value of the assets and liabilities, including consideration of the impact of non-performance risk.
+
+Fixed Maturity Securities
+
+Whenever available, we obtain quoted prices in active markets for identical assets at the balance sheet date to measure fixed maturity securities at fair value. Market price data is generally obtained from dealer markets.
+
+We employ independent third-party valuation service providers to gather, analyze, and interpret market information to derive fair value estimates for individual investments, based upon market-accepted methodologies and assumptions. The methodologies used by these independent third-party valuation service providers are reviewed and understood by management, through periodic discussion with and information provided by the independent third-party valuation service providers. In addition, as discussed further below, control processes designed to ensure the accuracy of these values are applied to the fair values received from independent third-party valuation service providers.

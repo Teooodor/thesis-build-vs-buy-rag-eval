@@ -1,0 +1,6 @@
+[Company: FACTSET RESEARCH SYSTEMS INC | Ticker: FDS | Filing: 10-K]
+
+| 101.DEF |     | XBRL Taxonomy Extension Definition Linkbase Document                                                                                           |     |      |     |           |     |    |     |            |     | X |
+| 101.LAB |     | XBRL Taxonomy Extension Label Linkbase                                                                                                         |     |      |     |           |     |    |     |            |     | X |
+| 101.PRE |     | XBRL Taxonomy Extension Presentation Linkbase                                                                                                  |     |      |     |           |     |    |     |            |     | X |
+| 104     |     | Cover page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101                                                        |     |      |     |           |     |    |     |            |     | X |

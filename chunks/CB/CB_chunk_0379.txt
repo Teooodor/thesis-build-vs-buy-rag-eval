@@ -1,0 +1,8 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+| Liabilities:                                   |     |   |        |         |     |   |         |         |     |   |       |         |     |   |         |       |
+| Investment derivatives                         |     | $ |    242 |         |     | $ |       — |         |     | $ |     — |         |     | $ |     242 |       |
+| Derivatives designated as hedging instruments  |     |   |      — |         |     |   |     232 |         |     |   |     — |         |     |   |     232 |       |
+| Other derivative instruments                   |     |   |      — |         |     |   |       4 |         |     |   |     — |         |     |   |       4 |       |
+| Market risk benefits(4)                        |     |   |      — |         |     |   |       — |         |     |   |   659 |         |     |   |     659 |       |
+| Total liabilities measured at fair value       |     | $ |    242 |         |     | $ |     236 |         |     | $ |   659 |         |     | $ |   1,137 |       |

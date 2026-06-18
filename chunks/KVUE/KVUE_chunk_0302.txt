@@ -1,0 +1,14 @@
+[Company: Kenvue Inc. | Ticker: KVUE | Filing: 10-K]
+
+|                            |     | Fiscal Twelve Months Ended | December 28, 2025 |         |     |     | December 29, 2024 |         |     |     | December 31, 2023 |         |
+|:---------------------------|:----|:---------------------------|------------------:|:--------|:----|:----|------------------:|:--------|:----|:----|------------------:|:--------|
+| Expected volatility(1)     |     |                            |              22.7 | %       |     |     |              21.3 | %       |     |     |              20.8 | %       |
+| Expected dividend yield(2) |     |                            |               3.7 | %       |     |     |               3.9 | %       |     |     |               3.5 | %       |
+| Risk-free rate(3)          |     |                            |               4.1 | %       |     |     |               4.1 | %       |     |     |               4.5 | %       |
+| Expected term(4)           |     |                            |                   | 6 years |     |     |                   | 6 years |     |     |                   | 6 years |
+
+(1) For awards granted under the Kenvue 2023 Plan, expected volatility is based on the six-year historical volatility of a selected group of the Company’s peers and other factors. For stock options granted under the J&J Plans, expected volatility was based on a blended rate of 10-year weekly historical overall volatility rate and a five-week average implied volatility rate based on at-the-money traded J&J stock options with a contractual term of two years.
+
+(2) For stock options granted under the Kenvue 2023 Plan, expected dividend yield is calculated using the assumed dividend payout per common share as a percentage of the average Kenvue common share price for the prior three-month period, which is then annualized. For stock options granted under the J&J Plans, expected dividend yield was calculated using the assumed dividend payout per common share as a percentage of the spot J&J common share price as of the grant date.
+
+(3) Risk-free rate is based on the U.S. Treasury yield curve in effect as of the grant date for stock options granted under both the Kenvue 2023 Plan and the J&J Plans.

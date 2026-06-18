@@ -1,0 +1,11 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+There are two distinct processes for expressing these foreign transactions and balances in the Company’s financial statements: foreign currency measurement and foreign currency translation. Foreign currency measurement is the process by which transactions in foreign currencies are expressed in the functional currency. Gains and losses resulting from foreign currency measurement are reported in current earnings in “Other income (loss).” Foreign currency translation is the process of expressing a foreign entity’s functional currency financial statements in the reporting currency. Assets and liabilities of foreign operations and subsidiaries reported in currencies other than U.S. dollars are translated at the exchange rate in effect at the end of the period. Revenues, benefits and other expenses are translated at the average rate prevailing during the period. The effects of translating the statements of operations and financial position of non-U.S. entities with functional currencies other than the U.S. dollar are included, net of related qualifying hedge gains and losses and income taxes, in “Foreign currency translation adjustment,” a component of AOCI.
+
+<div align='center'>151</div>
+
+{153}------------------------------------------------
+
+Derivative Financial Instruments
+
+Derivatives are financial instruments whose values are derived from interest rates, foreign exchange rates, financial indices, values of securities or commodities, credit spreads, market volatility, expected returns, and liquidity. Values can also be affected by changes in estimates and assumptions, including those related to counterparty behavior and NPR used in valuation models. Derivative financial instruments generally used by the Company include swaps, futures, forwards and options and may be exchange-traded or contracted in the over-the-counter (“OTC”) market. Certain of the Company’s OTC derivatives are cleared and settled through central clearing counterparties (OTC-cleared), while others are bilateral contracts between two counterparties (OTC-bilateral). Derivative positions are carried at fair value, generally by obtaining quoted market prices or through the use of valuation models.

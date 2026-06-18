@@ -1,0 +1,24 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+The components of provision for (benefit from) income taxes consisted of:
+
+|                                        | (in thousands) | Years Ended | December 31, 
+         2025 |     |   | December 31, 
+         2024 |     |   | December 31, 
+         2023 |
+|:---------------------------------------|:---------------|:------------|-------------:|:----|:--|-------------:|:----|:--|-------------:|
+| Current                                |                |             |              |     |   |              |     |   |              |
+| U.S. federal                           |                | $           |       95,326 |     | $ |      115,012 |     | $ |       93,475 |
+| U.S. state and local                   |                |             |       14,758 |     |   |       17,534 |     |   |       40,567 |
+| Non U.S.                               |                |             |      135,193 |     |   |       98,581 |     |   |      101,685 |
+| Total current tax provision/(benefit)  |                |             |      245,277 |     |   |      231,127 |     |   |      235,727 |
+| Deferred                               |                |             |              |     |   |              |     |   |              |
+| U.S. federal                           |                |             |       42,268 |     |   |       14,002 |     |   |       -1,985 |
+| U.S. state and local                   |                |             |        8,942 |     |   |        3,504 |     |   |         -558 |
+| Non U.S.                               |                |             |       -4,536 |     |   |       -1,593 |     |   |      -12,715 |
+| Total deferred tax provision/(benefit) |                |             |       46,674 |     |   |       15,913 |     |   |      -15,258 |
+| Provision for income taxes             |                | $           |      291,951 |     | $ |      247,040 |     | $ |      220,469 |
+
+<div align='center'>88</div>
+
+{90}------------------------------------------------

@@ -1,0 +1,15 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+<div align='center'>96</div>
+
+{98}------------------------------------------------
+
+Mutualized Clearing Houses
+
+Each clearing house sets rules on the type of collateral clearing members can deposit to satisfy margin requirements. Clearing member cash deposits are received and secured via holding the cash at central banks, highly-rated financial institutions or at times secured through reverse repurchase agreements or direct investments. Coinciding with our cash and cash equivalent policy described above, cash deposits that qualify as cash and cash equivalents are recorded as current assets in "Cash and cash equivalent margin deposits and guaranty funds" with an equal offset in current liabilities in "Margin deposits and guaranty funds" within our consolidated balance sheets. Clearing member cash deposits which we secure via direct investments that do not qualify as cash equivalents are recorded as current assets in "Invested deposits, delivery contracts receivable and unsettled variation margin" with an equal offset in current liabilities in "Invested deposits, delivery contracts payable and unsettled variation margin" within our consolidated balance sheets.
+
+Clearing member non-cash collateral can be in the form of government obligations or European emission allowance certificates. These non-cash collateral deposits are not reflected in our consolidated balance sheets as the risks and rewards of these assets remain with the clearing members unless the clearing houses have sold or re-pledged the assets or in the event of a clearing member default, where the clearing member is no longer entitled to redeem the assets.
+
+ICE NGX
+
+As a non-mutualized clearing house, ICE NGX is the primary obligor that would bear the ultimate risk of counterparty default. For the majority of the contracts cleared at ICE NGX, variation margin is not settled daily; instead, it is accrued to each contracting party's account. Therefore, the fair value of open contracts, or unsettled variation margin, and the contract value of delivered but unpaid contracts, or delivery contracts receivable, are recorded as current assets in "Invested deposits, delivery contracts receivable and unsettled variation margin" with an equal offset in current liabilities in "Invested deposits, delivery contracts payable and unsettled variation margin" within our consolidated balance sheets.

@@ -1,0 +1,14 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+Our research and development strategy focuses on advancing our core products and expanding into new markets while maintaining high product quality. We currently focus our research and development efforts in (1) adapting EOS for new and existing silicon architectures, especially to support the unique requirements of AI workloads; (2) adding or enhancing EOS control plane and management plane functionality; (3) expanding our CloudVision management stack with enhanced automation, provisioning, monitoring, and security capabilities; (4) building related services, such as microsegmentation, network detection and response ("NDR") and Network Access Control ("NAC"); (5) improving the security and scalability of our software development infrastructure and software supply chain; and (6) continuing to enhance our practice of delivering high hardware quality, reliability and power efficiency that serve to minimize operational costs for customers.
+
+We have dedicated significant time and resources to automate testing and ensure high test pass rates. Our engineers work closely with our support team to resolve technical issues that customers experience with our products and use that information to continuously improve our practices. Collaboration with customers and other industry leaders is integral to our approach. Looking ahead, we plan to continue investing in our research and development efforts, thereby evolving and
+
+<div align='center'>7</div>
+
+{11}------------------------------------------------
+
+extending the capabilities of our portfolio. This will ensure that our products continue to address dynamic market needs and solidify our industry leadership.
+
+#### Manufacturing
+We subcontract the manufacturing of the majority of our products to various contract manufacturers. Our primary manufacturing partners are Jabil Inc., Sanmina Corporation and Foxconn Hon Hai. These partners manufacture our products internationally in Malaysia, Vietnam, Mexico and other countries. We require all our manufacturing locations to be ISO-9001 certified. After manufacturing and testing, the products are shipped to direct fulfillment facilities in the United States, the Netherlands and Singapore for further transformation as needed and distribution. We have four direct fulfillment facilities worldwide to hold finished goods inventory and perform final product configuration and shipping to customers and partners. After distribution, our products are typically installed by customers or by third-party service providers such as system integrators or value-added resellers on their behalf.

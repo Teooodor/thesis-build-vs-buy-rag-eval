@@ -1,0 +1,17 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+Transaction Processing
+
+Our transaction processing is automated over the full life cycle of a trade. Our fully automated IB SmartRoutingSMsystem searches for the best possible combination of prices available at the time a customer order is placed and immediately seeks to execute the order electronically or send it where the order has the highest probability of execution at the best price. At the exchanges and market centers where our market making business continues to operate, our software generates and disseminates continuous bid and offer quotes on tradable, exchange-listed products.
+
+When an order is executed, our systems capture and deliver this information back to the source, either to the customer via the brokerage system or to the market making system, generally within a fraction of a second. Simultaneously, the trade record is written into our clearing system, where it flows through a chain of control accounts allowing us to reconcile trades, positions and money until the final settlement occurs. Our integrated software tracks other important activities, such as dividend distributions, corporate actions, options exercises, securities lending, margining, risk management, and funds receipt and disbursement.
+
+<div align='center'>11</div>
+
+{13}------------------------------------------------
+
+IB SmartRoutingSM
+
+At the time an order is placed, IB SmartRoutingSMsearches for the best destination price in view of the displayed prices, sizes and accumulated statistical information about the behavior of market centers, then immediately seeks to execute that order electronically. Unlike other smart routers, IB SmartRoutingSMnever relinquishes control of the order, and constantly consumes data in search of the best price. It continuously evaluates fast-changing market conditions and dynamically reroutes all or parts of the order seeking to achieve optimal execution. For example, for U.S. options, IB SmartRoutingSMcan represent each leg of a spread order independently, if needed, and, in that event, enters each leg as an individual order at the best possible venue. IB SmartRouting AutorecoverySMreroutes a customer’s U.S. options order in the case of an exchange malfunction, while we absorb any risk of double executions. In addition, IB SmartRoutingSMchecks each new order to see if it could be executed against any existing orders resting in our automated Alternative Trading System (“ATS”). As more exchanges and market centers come online, as trading hours for products continue to expand, and as our systems continue to attract more users, IB SmartRoutingSMand IBKR ATS facilities become ever more important for our customers.
+
+Clearing and Margining

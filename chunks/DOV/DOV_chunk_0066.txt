@@ -1,0 +1,15 @@
+[Company: DOVER Corp | Ticker: DOV | Filing: 10-K]
+
+|                                | (dollars in thousands) | Years Ended December 31, |      2025 |   |     |   |      2024 |   |     | % Change | 2025 vs. 2024 |   |
+|:-------------------------------|:-----------------------|:-------------------------|----------:|:--|:----|:--|----------:|:--|:----|:---------|--------------:|:--|
+| Revenue                        |                        | $                        | 1,085,844 |   |     | $ | 1,202,457 |   |     |          |          -9.7 | % |
+| Segment earnings               |                        | $                        |   217,266 |   |     | $ |   231,237 |   |     |          |          -6.0 | % |
+| Segment margin                 |                        |                          |      20.0 | % |     |   |      19.2 | % |     |          |               |   |
+| Operational metric:            |                        |                          |           |   |     |   |           |   |     |          |               |   |
+| Bookings                       |                        | $                        | 1,095,624 |   |     | $ | 1,171,777 |   |     |          |          -6.5 | % |
+| Components of revenue decline: |                        |                          |           |   |     |   |           |   |     |          |               |   |
+| Organic decline                |                        |                          |           |   |     |   |           |   |     |          |          -6.6 | % |
+| Acquisitions                   |                        |                          |           |   |     |   |           |   |     |          |           0.4 | % |
+| Dispositions                   |                        |                          |           |   |     |   |           |   |     |          |          -4.3 | % |
+| Foreign currency translation   |                        |                          |           |   |     |   |           |   |     |          |           0.8 | % |
+| Total revenue decline          |                        |                          |           |   |     |   |           |   |     |          |          -9.7 | % |

@@ -1,0 +1,19 @@
+[Company: Coterra Energy Inc. | Ticker: CTRA | Filing: 10-K]
+
+The Company is required to make judgments, including estimating reserves for potential adverse outcomes regarding tax positions that the Company has taken. The Company accounts for uncertainty in income taxes using a recognition and measurement threshold for tax positions taken or expected to be taken in a tax return. The tax benefit from an uncertain tax position is recognized when it is more likely than not that the position will be sustained upon examination by taxing authorities based on technical merits of the position. The amount of the tax benefit recognized is the largest amount of the benefit that has a greater than 50 percent likelihood of being realized upon ultimate settlement. The effective tax rate and the tax basis of assets and liabilities reflect management’s estimates of the ultimate outcome of various tax uncertainties.
+
+<div align='center'>68</div>
+
+{68}------------------------------------------------
+
+The Company recognizes accrued interest related to uncertain tax positions in interest expense and accrued penalties related to such positions in G&A expense in the Consolidated Statement of Operations.
+
+Stock-Based Compensation
+
+The Company accounts for stock-based compensation under the fair value method of accounting. Under this method, compensation cost is measured at the grant date for equity-classified awards and re-measured each reporting period for liability-classified awards based on the fair value of an award and is recognized over the service period, which is generally the vesting period. To calculate fair value, the Company uses a Black Scholes or Monte Carlo valuation model based on the specific provisions of the award. Stock-based compensation cost for all types of awards is included in G&A expense in the Consolidated Statement of Operations.
+
+The Company records excess tax benefits and tax deficiencies on stock-based compensation in the income statement upon vesting of the respective awards. Excess tax benefits and tax deficiencies are included in cash flows from operating activities in the Consolidated Statement of Cash Flow.
+
+Cash paid by the Company when directly withholding shares from employee stock-based compensation awards for tax-withholding purposes are classified as financing activities in the Consolidated Statement of Cash Flow.
+
+Earnings per Share

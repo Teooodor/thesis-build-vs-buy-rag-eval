@@ -1,0 +1,18 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+| (In millions)                                                                           
+ Cash flows from operating activities                                                    |     | For the Years Ended December 31, 
+ 2025                             |        |     | 2024 |        |     | 2023 |        |
+|:----------------------------------------------------------------------------------------|:----|:---------------------------------|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Net income                                                                              |     | $                                |  2,768 |     | $    |  2,460 |     | $    |  2,328 |
+| Adjustments to reconcile net income to net cash flows provided by operating activities: |     |                                  |        |     |      |        |     |      |        |
+| Depreciation, amortization, and accretion                                               |     |                                  |  3,643 |     |      |  3,596 |     |      |  3,506 |
+| Gain on sales of assets                                                                 |     |                                  |     -3 |     |      |    -12 |     |      |    -10 |
+| Deferred income taxes and amortization of investment tax credits                        |     |                                  |    391 |     |      |    128 |     |      |    319 |
+| Net fair value changes related to derivatives                                           |     |                                  |      — |     |      |      — |     |      |     22 |
+| Other non-cash operating activities                                                     |     |                                  |  1,331 |     |      |    592 |     |      |   -335 |
+| Changes in assets and liabilities:                                                      |     |                                  |        |     |      |        |     |      |        |
+| Accounts receivable                                                                     |     |                                  | -1,691 |     |      |   -644 |     |      |    -37 |
+| Inventories                                                                             |     |                                  |    -22 |     |      |    -56 |     |      |    -45 |
+| Accounts payable and accrued expenses                                                   |     |                                  |    260 |     |      |    -37 |     |      |   -191 |
+| Collateral (paid) received, net                                                         |     |                                  |    -10 |     |      |     33 |     |      |   -146 |

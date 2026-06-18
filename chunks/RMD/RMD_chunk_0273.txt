@@ -1,0 +1,25 @@
+[Company: RESMED INC | Ticker: RMD | Filing: 10-K]
+
+Fair Values of Derivative Instruments
+
+The following table presents our assets and liabilities related to derivative instruments on a gross basis within the consolidated balance sheets (in thousands):
+
+|                                                     |     |   | June 30, 
+     2025 |     |   | June 30, 
+     2024 |     |                                            |
+|:----------------------------------------------------|:----|:--|---------:|:----|:--|---------:|:----|:-------------------------------------------|
+| Derivative Assets                                   |     |   |          |     |   |          |     |                                            |
+| Not Designated as Hedging Instruments               |     |   |          |     |   |          |     |                                            |
+| Foreign currency hedging instruments                |     | $ |    6,810 |     | $ |    2,343 |     | Prepaid taxes and other non-current assets |
+| Foreign currency hedging instruments                |     |   |        — |     |   |       89 |     | Prepaid taxes and other non-current assets |
+| Total derivative assets                             |     | $ |    6,810 |     | $ |    2,432 |     |                                            |
+| Derivative Liabilities                              |     |   |          |     |   |          |     |                                            |
+| Designated as Hedging Instruments                   |     |   |          |     |   |          |     |                                            |
+| Foreign cross-currency swaps – Fair Value Hedge     |     | $ |   38,533 |     | $ |   10,472 |     | Other long-term liabilities                |
+| Foreign cross-currency swaps – Net Investment Hedge |     |   |   91,596 |     |   |   21,270 |     | Other long-term liabilities                |
+| Not Designated as Hedging Instruments               |     |   |          |     |   |          |     |                                            |
+| Foreign currency hedging instruments                |     |   |    2,695 |     |   |    4,654 |     | Accrued expenses                           |
+| Foreign currency hedging instruments                |     |   |        — |     |   |      142 |     | Other long-term liabilities                |
+| Total derivative liabilities                        |     | $ |  132,824 |     | $ |   36,538 |     |                                            |
+
+Fair Value Hedge Gains (Losses)

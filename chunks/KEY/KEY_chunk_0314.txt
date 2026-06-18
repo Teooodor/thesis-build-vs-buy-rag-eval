@@ -1,0 +1,11 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+A net investment hedge is used to hedge the exposure of changes in the carrying value of investments as a result of changes in the related foreign exchange rates. The gain or loss on a net investment hedge is recorded as a component of AOCI on the balance sheet when the terms of the derivative match the notional and currency risk being hedged. The amount in AOCI is reclassified into income when the hedged transaction affects earnings (e.g., when we dispose or liquidate a foreign subsidiary).
+
+Hedge “effectiveness” is determined by the extent to which changes in the fair value of a derivative instrument offset changes in the fair value, cash flows, or carrying value attributable to the risk being hedged. If the relationship between the change in the fair value of the derivative instrument and the change in the hedged item falls within a range considered to be the industry norm, the hedge is considered “highly effective” and qualifies for hedge accounting. A hedge is “ineffective” if the relationship between the changes falls outside the acceptable range. In that case, hedge accounting is discontinued on a prospective basis. Hedge effectiveness is tested at least quarterly.
+
+We take into account the impact of bilateral collateral and master netting agreements that allow us to settle all derivative contracts held with a single counterparty on a net basis, and to offset the net derivative position with the related cash collateral when recognizing derivative assets and liabilities. As a result, we could have derivative contracts with negative fair values included in derivative assets on the balance sheet and contracts with positive fair values included in derivative liabilities. Derivative assets and derivative liabilities are recorded within “accrued income and other assets” and “accrued expense and other liabilities,” respectively.
+
+Additional information regarding the accounting for derivatives is provided in Note 7 (“Derivatives and Hedging Activities”).
+
+Loan Sales and Securitizations

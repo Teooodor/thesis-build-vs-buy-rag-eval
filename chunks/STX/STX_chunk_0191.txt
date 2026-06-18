@@ -1,0 +1,16 @@
+[Company: Seagate Technology Holdings plc | Ticker: STX | Filing: 10-K]
+
+The fair value related to PSUs for fiscal years 2025, 2024 and 2023 were estimated using the following assumptions:
+
+|                                         |     | Fiscal Years |     |       |     |      |     |       |     |      |     |       |
+|                                         |     |         2025 |     |       |     | 2024 |     |       |     | 2023 |     |       |
+| PSUs subject to TSR/ROIC conditions     |     |              |     |       |     |      |     |       |     |      |     |       |
+| Expected term (in years)                |     |              |     |   3.0 |     |      |     |   3.0 |     |      |     |   3.0 |
+| Volatility                              |     |              |  37 |     % |     |      |  39 |     % |     |      |  40 |     % |
+| Weighted-average volatility             |     |              |  37 |     % |     |      |  39 |     % |     |      |  40 |     % |
+| Expected dividend rate                  |     |              | 2.8 |     % |     |      | 4.4 |     % |     |      | 4.1 |     % |
+| Weighted-average expected dividend rate |     |              | 2.8 |     % |     |      | 4.4 |     % |     |      | 4.1 |     % |
+| Risk-free interest rate                 |     |              | 3.5 |     % |     |      | 4.6 |     % |     |      | 3.6 |     % |
+| Weighted-average fair value             |     |            $ |     | 75.55 |     |    $ |     | 70.97 |     |    $ |     | 64.38 |
+
+Share Options

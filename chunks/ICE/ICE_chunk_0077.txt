@@ -1,0 +1,15 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+• failure to complete the clearing house margin settlement process resulting in significant financial risk;
+
+• distribution of inaccurate or untimely market data; and
+
+• financial loss to us or those who depend on our systems and data.
+
+We have experienced system failures in the past due to telecommunication failures and hardware and software malfunctions and defects, and could experience future system failures due to power or telecommunications failures, human error on our part or on the part of our vendors or participants, natural disasters, fire, sabotage, hardware or software malfunctions or defects, computer viruses, cyberattacks, intentional acts of vandalism or terrorism and similar events. For example, on June 3, 2024, a defect in a new software release by NYSE subsidiary Securities Industry Automation Corporation, or SIAC, caused incorrect calculation of industry-wide trade price bands in certain securities symbols, leading to trades occurring at incorrect prices that were required to be reversed, the triggering of trading pauses based on the incorrect trade price bands, and member claims paid by the NYSE exchanges under their rules (in combination with SIAC) related to the same. NYSE and/or SIAC may also potentially be subject to additional claims from the SEC or other third parties as a result of this event. This event, and other system issues in the future, could result in damage to our business reputation and user dissatisfaction with our electronic platforms or technology services, which could prompt participants to trade elsewhere, use other technology vendors, and/or expose us to litigation or regulatory sanctions. As a consequence, our business, financial condition and operating results could suffer materially.
+
+Our regulated business operations generally require that our trade execution and communications systems be able to handle anticipated present and future peak trading volume. Heavy use of computer systems during peak trading times or at times of unusual market volatility could exceed our available capacity based on estimated future trading volumes and cause those systems to operate slowly or even to fail for periods of time. If we cannot increase the capacity and capabilities of our systems to accommodate an increasing volume of transactions and to execute our business strategy, our ability to maintain or expand our businesses could be adversely affected.
+
+An interruption or cessation of an important service, data or content supplied by any third party, or the loss of an exclusive license, could have a material adverse effect on our business.
+
+We depend on a number of suppliers, such as online service providers, hosting service and software providers, data processors, data centers, software and hardware vendors, banks, local and regional utility providers, and

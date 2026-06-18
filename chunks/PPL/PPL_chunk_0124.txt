@@ -1,0 +1,15 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                                                             |     |                                 | Income Statement Line Item |   | 2025 |     |   | 2024 |
+|:------------------------------------------------------------|:----|:--------------------------------|:---------------------------|:--|-----:|:----|:--|-----:|
+| Acquisition integration, net of tax of $1 (a)               |     | Operating Revenues              |                            | $ |   -4 |     | $ |    — |
+| Post TSA adjustments, net of tax of $3 (b)                  |     | Operating Revenues              |                            |   |  -12 |     |   |    — |
+| Acquisition integration, net of tax of $0, $13 (a)          |     | Other operation and maintenance |                            |   |   -1 |     |   |  -45 |
+| IT transformation, net of tax of $2 (c)                     |     | Other operation and maintenance |                            |   |   -8 |     |   |    — |
+| Post TSA adjustments, net of tax of $1 (b)                  |     | Other operation and maintenance |                            |   |   -4 |     |   |    — |
+| Customer system integration impacts, net of tax of $4 (d)   |     | Other operation and maintenance |                            |   |  -15 |     |   |    — |
+| Acquisition integration, net of tax of ($2), $0 (a)         |     | Other Income (Expense) - net    |                            |   |    7 |     |   |   -1 |
+| Energy efficiency programs settlement, net of tax of $2 (e) |     | Other Income (Expense) - net    |                            |   |   -6 |     |   |    — |
+| Post TSA adjustments, net of tax of $2 (b)                  |     | Other Income (Expense) - net    |                            |   |   -9 |     |   |    — |
+| Post TSA adjustments, net of tax of $1 (b)                  |     | Interest Expense                |                            |   |   -5 |     |   |    — |
+| Total                                                       |     |                                 |                            | $ |  -57 |     | $ |  -46 |

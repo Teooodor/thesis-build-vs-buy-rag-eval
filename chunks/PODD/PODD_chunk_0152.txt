@@ -1,0 +1,22 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+The following summarizes the activity under the Company’s stock option plans:
+
+|                                               |     | Number |          |     | Weighted Average 
+ Exercise Price   |        |     | Weighted Average Remaining Contractual Term 
+                                  (in years) |     | Aggregate     
+ Intrinsic     
+ Value         
+ (in millions) |      |
+|:----------------------------------------------|:----|:-------|---------:|:----|:-----------------|-------:|:----|--------------------------------------------:|:----|:--------------|-----:|
+| Outstanding at December 31, 2024              |     |        |  399,395 |     | $                | 155.65 |     |                                             |     |               |      |
+| Granted                                       |     |        |  131,959 |     | $                | 276.67 |     |                                             |     |               |      |
+| Exercised                                     |     |        | -153,533 |     | $                | 124.46 |     |                                             |     | $             | 28.4 |
+| Forfeited and canceled                        |     |        |  -85,400 |     | $                | 220.49 |     |                                             |     |               |      |
+| Outstanding at December 31, 2025              |     |        |  292,421 |     | $                | 207.66 |     |                                         6.9 |     | $             | 23.2 |
+| Vested, December 31, 2025                     |     |        |  108,507 |     | $                | 153.21 |     |                                         3.9 |     | $             | 14.2 |
+| Vested or expected to vest, December 31, 2025 |     |        |  260,575 |     | $                | 202.52 |     |                                         6.6 |     | $             | 21.9 |
+
+The aggregate intrinsic value of options exercised for the years ended December 31, 2024 and 2023 was $ 16.5million and $ 52.7million, respectively.
+
+The Company uses the Black-Scholes pricing model to determine the fair value of options granted. The assumptions used in the Black-Scholes pricing model are as follows:

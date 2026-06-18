@@ -1,0 +1,19 @@
+[Company: Moderna, Inc. | Ticker: MRNA | Filing: 10-K]
+
+The process of protein production is called translation because the ribosome is reading in one language (a sequence of codons) and outputting in another language (a sequence of amino acids). The coding region is analogous to a sentence in English. Much like a start codon, a capitalized word can indicate the start of a sentence. Codons within the coding region resemble groups of letters representing words. The end of the sentence is signaled by a period in English, or a stop codon for mRNA.
+
+In every cell, hundreds of thousands of mRNAs make hundreds of millions of proteins every day. A typical protein contains 200-600 amino acids; therefore, a typical mRNA coding region ranges from 600-1,800 nucleotides. In addition to the coding region, mRNAs contain four other key features: (1) the 5’ untranslated region (5’-UTR); (2) the 3’ untranslated region (3’-UTR); (3) the 5’ cap; and (4) a 3’ polyadenosine (poly-A) tail. The sequence of nucleotides in the 5’-UTR influences how efficiently the ribosome initiates protein synthesis, whereas the sequence of nucleotides in the 3’-UTR contains information about which cell types should translate that mRNA and how long the mRNA should last. The 5’ cap and 3’ poly-A tail enhance ribosome engagement and protect the mRNA from attack by intracellular enzymes that digest mRNA from its ends.
+
+<div align='center'>7</div>
+
+{7}------------------------------------------------
+
+Table of Contents
+
+The intrinsic advantages of using mRNA as a medicine
+
+mRNA possesses inherent characteristics that we believe position it to have a profound impact on human health:
+
+• mRNA is used by every cell to produce all proteins: mRNA is used to make every type of protein, including secreted, membrane and intracellular proteins, in varying quantities over time, in different locations and in various combinations. Given the universal role of mRNA in protein production, we believe that mRNA medicines could have broad applicability across human disease.
+
+• Making proteins inside one’s own cells mimics human biology: Tailored mRNA can be sent into cells to instruct them to produce specific protein therapeutics or vaccine antigens and provides certain advantages over traditional approaches to medicine, where a protein or chemical is introduced to the body.

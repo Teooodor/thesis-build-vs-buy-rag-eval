@@ -1,0 +1,20 @@
+[Company: DoorDash, Inc. | Ticker: DASH | Filing: 10-K]
+
+The following table provides a reconciliation of sales and marketing expense to adjusted sales and marketing expense:
+
+|                                                                  | (in millions) | Year Ended December 31, |  2023 |     |   |  2024 |     |   |  2025 |
+|:-----------------------------------------------------------------|:--------------|:------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Sales and marketing                                              |               | $                       | 1,876 |     | $ | 2,037 |     | $ | 2,476 |
+| Adjusted to exclude the following                                |               |                         |       |     |   |       |     |   |       |
+| Stock-based compensation expense and certain payroll tax expense |               |                         |  -119 |     |   |  -118 |     |   |  -108 |
+| Allocated overhead                                               |               |                         |   -21 |     |   |   -25 |     |   |   -28 |
+| Adjusted sales and marketing                                     |               | $                       | 1,736 |     | $ | 1,894 |     | $ | 2,340 |
+
+<div align='center'>61</div>
+
+{61}------------------------------------------------
+
+#### Adjusted Research and Development Expense
+We define adjusted research and development expense as research and development expenses excluding stock-based compensation expense and certain payroll tax expense and allocated overhead. We exclude stock-based compensation as it is non-cash in nature and we exclude allocated overhead as it is generally a fixed cost and is not directly impacted by Total Orders. We believe excluding such expenses provides a better period-to-period comparison of the core operating performance of our business.
+
+The following table provides a reconciliation of research and development expense to adjusted research and development expense:

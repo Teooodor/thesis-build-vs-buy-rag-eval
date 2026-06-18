@@ -1,0 +1,22 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+• Reduce exposure to the volatility of cash market prices; and
+
+• Hedge fuel requirements for the Company's generating facilities.
+
+<div align='center'>73</div>
+
+{73}------------------------------------------------
+
+#### Commodity Price Risk
+Commodity price risks result from exposures to changes in spot prices, forward prices, volatilities, and correlations between various commodities, such as natural gas, electricity, coal, oil, and emissions credits. NRG manages the commodity price risk of the Company's load servicing obligations and merchant generation operations by entering into various derivative or non-derivative instruments to hedge the variability in future cash flows from forecasted sales and purchases of power and fuel. NRG measures the risk of the Company's portfolio using several analytical methods, including sensitivity tests, scenario tests, stress tests, position reports and VaR. NRG uses a Monte Carlo simulation based VaR model to estimate the potential loss in the fair value of its energy assets and liabilities, which includes generation assets, gas transportation and storage assets, load obligations and bilateral physical and financial transactions, based on historical and forward values for factors such as customer demand, weather, commodity availability and commodity prices. The Company's VaR model is based on a one-day holding period at a 95% confidence interval for the forward 36 months, not including the spot month. The VaR model is not a complete picture of all risks that may affect the Company's results. Certain events such as counterparty defaults, regulatory changes, and extreme weather and prices that deviate significantly from historically observed values are not reflected in the model.
+
+The following table summarizes average, maximum and minimum VaR for NRG's commodity portfolio, calculated using the VaR model for the years ended December 31, 2025 and 2024:
+
+| (In millions)                   
+ VaR as of December 31,          
+ For the year ended December 31, |     | 2025 | 61 |     | 2024 | 71 |
+|:--------------------------------|:----|:-----|---:|:----|:-----|---:|
+| Average                         |     | $    | 61 |     | $    | 61 |
+| Maximum                         |     |      | 76 |     |      | 75 |
+| Minimum                         |     |      | 47 |     |      | 50 |

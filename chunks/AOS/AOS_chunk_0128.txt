@@ -1,0 +1,16 @@
+[Company: SMITH A O CORP | Ticker: AOS | Filing: 10-K]
+
+| December 31 (dollars in millions) |     | 2025   
+ Assets |       |     | Liabilities |       |     | 2024   
+ Assets |      |     | Liabilities |       |
+|:----------------------------------|:----|:-------|------:|:----|:------------|------:|:----|:-------|-----:|:----|:------------|------:|
+| Employee benefits                 |     | $      |  18.7 |     | $           |     — |     | $      | 16.7 |     | $           |     — |
+| Product liability and warranties  |     |        |  55.9 |     |             |     — |     |        | 51.6 |     |             |     — |
+| Inventories                       |     |        |   3.1 |     |             |     — |     |        |  2.0 |     |             |     — |
+| Accounts receivable               |     |        |  12.4 |     |             |     — |     |        | 12.0 |     |             |     — |
+| Property, plant and equipment     |     |        |     — |     |             |  51.9 |     |        |    — |     |             |  49.8 |
+| Intangibles                       |     |        |     — |     |             |  80.9 |     |        |    — |     |             |  58.6 |
+| Environmental liabilities         |     |        |   1.3 |     |             |     — |     |        |  1.4 |     |             |     — |
+| Undistributed foreign earnings    |     |        |     — |     |             |   4.8 |     |        |    — |     |             |   3.5 |
+| Tax loss and credit carryovers    |     |        |  22.7 |     |             |     — |     |        |  9.7 |     |             |     — |
+| All other                         |     |        |  11.2 |     |             |     — |     |        | 11.0 |     |             |     — |

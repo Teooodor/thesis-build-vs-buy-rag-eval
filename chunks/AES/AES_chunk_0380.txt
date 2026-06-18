@@ -1,0 +1,22 @@
+[Company: AES CORP | Ticker: AES | Filing: 10-K]
+
+|            |     |        | December 31, 2025 |     |             |     |     |        | December 31, 2024 |     |             |     |
+|:-----------|:----|:-------|------------------:|:----|:------------|----:|:----|:-------|------------------:|:----|:------------|----:|
+| Fair Value |     | Assets |                   |     | Liabilities |     |     | Assets |                   |     | Liabilities |     |
+| Current    |     | $      |               261 |     | $           | 154 |     | $      |               369 |     | $           | 170 |
+| Noncurrent |     |        |               228 |     |             | 130 |     |        |               319 |     |             | 118 |
+| Total(1)   |     | $      |               489 |     | $           | 284 |     | $      |               688 |     | $           | 288 |
+
+{148}------------------------------------------------
+
+_____________________________
+
+(1) Includes $ 3million of derivative assets reported in Current held-for-sale assets and $ 3million of derivative liabilities reported in Current held-for-sale liabilities on the Consolidated Balance Sheets related to Dominican Republic Renewables as of December 31, 2024.
+
+|                                                                                                                       | Credit Risk-Related Contingent Features |   | December 31, 2025 |     |   | December 31, 2024 |
+|:----------------------------------------------------------------------------------------------------------------------|:----------------------------------------|:--|------------------:|:----|:--|------------------:|
+| Asset position of commodities derivatives subject to master netting arrangements and subject to collateralization     |                                         | $ |               109 |     | $ |               193 |
+| Liability position of commodities derivatives subject to master netting arrangements and subject to collateralization |                                         |   |              -110 |     |   |              -185 |
+| Cash collateral held by third parties or in escrow                                                                    |                                         |   |                 2 |     |   |                54 |
+
+Earnings and Other Comprehensive Income (Loss) — The following table presents the pre-tax gains (losses) recognized in AOCL and earnings related to all derivative instruments for the periods indicated (in millions):

@@ -1,0 +1,19 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+Our Role—As the Silicon to Systems Engineering Solutions Partner
+
+Synopsys' silicon to systems engineering solutions are designed to help our customers — chip and system engineers and software developers — speed up time to market, achieve the highest quality of results, mitigate risk, and maximize profitability.
+
+Chip and systems designers must determine how best to design, locate and connect the building blocks of intelligent systems, and to verify that the resulting design behaves as intended and can be manufactured efficiently and cost-effectively. This is a complex, multi-step process that is expensive and time-consuming. Our wide range of products help at different steps in the overall design process, from the design of individual ICs to the design and simulation of larger systems. Our EDA products increase designer productivity and efficiency by automating tasks, keeping track of large amounts of data, adding intelligence to the design process, facilitating reuse of past designs and reducing errors. Our S&A products give engineers the ability to explore and predict how products will work in the real world, helping them speed time-to-market, lower manufacturing costs, improve quality, and decrease risk. Our silicon IP products offer proven, high-quality pre-configured circuits that are ready to use in a chip design, saving customers time and enabling them to direct resources to features that differentiate their products. Our global service and support engineers provide expert technical support and design assistance to our customers.
+
+#### Products and Services
+
+#### Design Automation Segment
+Our Design Automation segment includes the EDA, Ansys and Other revenue groups.
+
+#### EDA
+Designing ICs involves many complex steps, including, among others architecture definition, register transfer level (RTL) design, functional/RTL verification, logic design or synthesis, gate-level verification, floorplanning, place and route, and physical verification. Designers use our EDA products to accelerate and automate the chip design process, reduce errors and enable more powerful and robust designs, with improved productivity for faster time to market.
+
+As the availability and amount of cloud-based data storage grows, customer interest in accessing EDA on the cloud is also increasing as customers seek to benefit from the scalability and flexibility that cloud computing can offer to their flows and engineering teams. Our Synopsys Cloud offering provides customers additional options for accessing our EDA products in their own cloud environments and in the industry’s first EDA Software-as-a-Service solution developed in partnership with Microsoft Azure.
+
+Our solutions comprehensively address the design process, featuring a large number of EDA products that generally fall into the following categories:

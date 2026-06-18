@@ -1,0 +1,29 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+The Company does not intend to sell nor anticipate that it will be required to sell these securities before recovery of the amortized cost basis. Unrealized losses on available-for-sale debt securities were determined not to be related to credit related losses, therefore, an allowance for credit losses is not required.
+
+<div align='center'>113</div>
+
+{113}------------------------------------------------
+
+The contractual maturities of the Company's short-term and long-term investments as of December 31, 2025 were as follows (in thousands):
+
+|                                  |     | Amortized Cost |         |     | Fair Value |         |
+|:---------------------------------|:----|:---------------|--------:|:----|:-----------|--------:|
+| Due in one year or less          |     | $              | 516,890 |     | $          | 517,777 |
+| Due after one year to five years |     |                | 181,313 |     |            | 181,936 |
+| Due after five years             |     |                |   7,167 |     |            |   6,951 |
+| Total                            |     | $              | 705,370 |     | $          | 706,664 |
+
+#### NOTE 4 - CUSTOMER FUNDS
+The following table presents the assets underlying customer funds (in thousands):
+
+|                                 |     |   | December 31, 
+         2025 |     |   | December 31, 
+         2024 |
+|:--------------------------------|:----|:--|-------------:|:----|:--|-------------:|
+| Cash                            |     | $ |    3,663,727 |     | $ |    3,195,253 |
+| Cash equivalents:               |     |   |              |     |   |              |
+| Money market funds              |     |   |            — |     |   |        4,645 |
+| Reverse repurchase agreement(i) |     |   |    1,108,097 |     |   |      982,974 |
+| Total customer funds            |     | $ |    4,771,824 |     | $ |    4,182,872 |

@@ -1,0 +1,16 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+| (Dollars in Millions)    
+ December 2025            
+ Road                     |     |                                 |     |                  |     | Cost |        |     | Accumulated  
+ Depreciation |         |     | Net Book 
+ Value    |        |     | Annual Depreciation 
+ Rate                |     | Estimated Useful Life 
+          (Avg. Years) |     | Depreciation                 
+ Method                       |
+|:-------------------------|:----|:--------------------------------|:----|:-----------------|:----|:-----|-------:|:----|:-------------|--------:|:----|:---------|-------:|:----|:--------------------|:----|----------------------:|:----|:-----------------------------|
+|                          |     | Rail and Other Track Material   |     |                  |     | $    | 10,318 |     | $            |  -2,311 |     | $        |  8,007 |     | 2.5%                |     |                    41 |     | Group Life                   |
+|                          |     | Ties                            |     |                  |     |      |  7,488 |     |              |  -2,374 |     |          |  5,114 |     | 3.5%                |     |                    28 |     | Group Life                   |
+|                          |     | Grading                         |     |                  |     |      |  3,240 |     |              |    -726 |     |          |  2,514 |     | 1.3%                |     |                    75 |     | Group Life                   |
+|                          |     | Ballast                         |     |                  |     |      |  3,581 |     |              |  -1,183 |     |          |  2,398 |     | 2.6%                |     |                    38 |     | Group Life                   |
+|                          |     | Bridges, Trestles, and Culverts |     |                  |     |      |  3,391 |     |              |    -591 |     |          |  2,800 |     | 1.7%                |     |                    60 |     | Group Life                   |

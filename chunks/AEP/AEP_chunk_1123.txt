@@ -1,0 +1,9 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| 101.DEF                 |     | XBRL Taxonomy Extension Definition Linkbase.                                                                                                                    |     |                                          |
+| 101.LAB                 |     | XBRL Taxonomy Extension Label Linkbase.                                                                                                                         |     |                                          |
+| 101.PRE                 |     | XBRL Taxonomy Extension Presentation Linkbase.                                                                                                                  |     |                                          |
+| 104                     |     | Cover Page Interactive Data File.  Formatted as inline XBRL and contained in Exhibit 101.                                                                       |     |                                          |
+| APCo‡   File No. 1-3457 |     |                                                                                                                                                                 |     |                                          |
+| 3(a)                    |     | Composite of the Restated Articles of Incorporation of APCo, amended as of March 7, 1997.                                                                       |     | 1996 Form 10-K, Ex 3(d)                  |
+| 3(b)                    |     | Composite By-Laws of APCo, amended as of February 26, 2008.                                                                                                     |     | 2007 Form 10-K, Ex 3(b)                  |

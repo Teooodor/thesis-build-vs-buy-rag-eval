@@ -1,0 +1,15 @@
+[Company: Motorola Solutions, Inc. | Ticker: MSI | Filing: 10-K]
+
+|                                     |     |                2025 |      |     |     |                2024 |      |     |     |                2023 |      |     |
+|                                     |     | Performance Options |      |     |     | Performance Options |      |     |     | Performance Options |      |     |
+| Expected volatility of common stock |     |                     | 24.9 |   % |     |                     | 21.7 |   % |     |                     | 25.1 |   % |
+| Expected volatility of the S&P 500  |     |                     | 29.8 |   % |     |                     | 30.5 |   % |     |                     | 33.3 |   % |
+| Risk-free interest rate             |     |                     |  4.1 |   % |     |                     |  4.3 |   % |     |                     |  4.1 |   % |
+| Dividend yield                      |     |                     |  1.3 |   % |     |                     |  1.4 |   % |     |                     |  1.7 |   % |
+| Expected life (years)               |     |                     |      | 6.5 |     |                     |      | 6.5 |     |                     |      | 6.5 |
+
+|                                     |     |              2025 |      |   |     |              2024 |      |   |     |               2023 |      |   |
+|                                     |     | Market Stock Unit |      |   |     | Market Stock Unit |      |   |     | Market Stock Units |      |   |
+| Expected volatility of common stock |     |                   | 24.9 | % |     |                   | 21.7 | % |     |                    | 25.1 | % |
+| Risk-free interest rate             |     |                   |  3.9 | % |     |                   |  4.4 | % |     |                    |  4.5 | % |
+| Dividend yield                      |     |                   |  1.1 | % |     |                   |  1.3 | % |     |                    |  1.5 | % |

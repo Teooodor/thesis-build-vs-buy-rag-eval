@@ -1,0 +1,30 @@
+[Company: MICROSOFT CORP | Ticker: MSFT | Filing: 10-K]
+
+| (In millions)                                         
+ Year Ended June 30,                                   |     |   |   2025 |   |     |   |   2024 |   |
+|:------------------------------------------------------|:----|:--|-------:|:--|:----|:--|-------:|:--|
+| Interest and dividends income                         |     | $ |  2,647 |   |     | $ |  3,157 |   |
+| Interest expense                                      |     |   | (2,385 | ) |     |   | (2,935 | ) |
+| Net recognized losses on investments                  |     |   |   (349 | ) |     |   |   (118 | ) |
+| Net losses on derivatives                             |     |   |   (260 | ) |     |   |   (187 | ) |
+| Net gains (losses) on foreign currency remeasurements |     |   |    171 |   |     |   |   (244 | ) |
+| Other, net                                            |     |   | (4,725 | ) |     |   | (1,319 | ) |
+| Total                                                 |     | $ | (4,901 | ) |     | $ | (1,646 | ) |
+
+We use derivative instruments to manage risks related to foreign currencies, interest rates, equity prices, and credit; to enhance investment returns; and to facilitate portfolio diversification. Gains and losses from changes in fair values of derivatives that are not designated as hedging instruments are primarily recognized in other income (expense), net.
+
+<div align='center'>41</div>
+
+{41}------------------------------------------------
+
+<div align='center'>PART II
+
+Item 7</div>
+
+Fiscal Year 2025 Compared with Fiscal Year 2024
+
+Interest and dividends income decreased primarily due to lower portfolio balances. Interest expense decreased primarily due to maturities of commercial paper and higher capitalization of debt interest expense, offset in part by higher finance lease interest expense. Net recognized losses on investments increased primarily due to higher impairments, offset in part by higher gains on equity investments in the current period. Net losses on derivatives increased primarily due to higher losses on equity derivatives in the current period. Other, net primarily reflects net recognized losses on equity method investments, including OpenAI.
+
+<div align='center'>INCOME TAXES</div>
+
+Effective Tax Rate

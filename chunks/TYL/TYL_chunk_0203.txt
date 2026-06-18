@@ -1,0 +1,27 @@
+[Company: TYLER TECHNOLOGIES INC | Ticker: TYL | Filing: 10-K]
+
+Determining Fair Value of Stock Compensation
+
+Valuation and Amortization Method. We estimate the fair value of stock option awards granted using the Black-Scholes option valuation model. For restricted stock unit and performance stock unit awards, we estimate fair value as market value on the date of grant. We amortize the fair value of all awards on a straight-line basis over the requisite service periods, which are generally the vesting periods.
+
+Expected Life. The expected life of awards granted represents the period of time that they are expected to be outstanding. The expected life represents the weighted-average period the stock options are expected to be outstanding based primarily on the options’ vesting terms, remaining contractual life and the employees’ expected exercise based on historical patterns.
+
+Expected Volatility. Using the Black-Scholes option valuation model, we estimate the volatility of our common stock at the date of grant based on the historical volatility of our common stock.
+
+Risk-Free Interest Rate. We base the risk-free interest rate used in the Black-Scholes option valuation model on the implied yield currently available on U.S. Treasury zero-coupon issues with an equivalent remaining term equal to the expected life of the award.
+
+<div align='center'>F-33</div>
+
+{81}------------------------------------------------
+
+Expected Dividend Yield. We have not paid any cash dividends on our common stock in more than ten years and we do not anticipate paying any cash dividends in the foreseeable future. Consequently, we use an expected dividend yield of zeroin the Black-Scholes option valuation model.
+
+Forfeitures. We recognize the effect of awards for which the requisite service period is not rendered when the award is forfeited (that is, we recognize the effect of forfeitures in compensation cost when they occur). Previously recognized compensation cost for an award is reversed in the period that the award is forfeited.
+
+During fiscal years 2025, 2024 and 2023, no stock option awards were issued; therefore no Black-Scholes model assumptions are reportable.
+
+Share-Based Award Activity
+
+Stock Options
+
+Options granted, exercised, forfeited and expired are summarized as follows:

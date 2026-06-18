@@ -1,0 +1,55 @@
+[Company: Match Group, Inc. | Ticker: MTCH | Filing: 10-K]
+
+We rely on third parties, primarily data center and cloud-based, hosted web service providers, such as
+
+Amazon Web Services, as well as third party computer systems, service providers, software providers, and
+
+broadband and other communications systems, in connection with the provision of our services generally, as
+
+{23}------------------------------------------------
+
+24
+
+well as to facilitate and process certain transactions with our users, including to operate facial or liveness
+
+verification features at many of our brands. We have limited control over these third parties and their
+
+operations, and such third party systems are increasingly complex. Further, we have experienced outages by our
+
+service providers in the past, and expect to experience more outages in the future. As AI adoption increases, we
+
+are also seeing many existing service providers incorporate AI into their existing services via the rollout of new
+
+features, which may not have adequate AI governance processes or controls. Further, many AI service providers
+
+have limited operating histories and therefore often have unsophisticated systems and governance processes
+
+and are at increased risk of failure. Any (i) changes in service levels at our data centers or hosted web service
+
+providers, (ii) interruptions, outages, or delays in our systems or those of our third party providers, (iii)
+
+deterioration in the performance of these systems, (iv) cyber or similar attacks on these systems, (v)
+
+discontinuation of services, for example from a software provider, for which there is no readily available
+
+alternative or (v) need to migrate our business to different third-party data centers or hosted web service
+
+providers as a result of any such problems, could impair our ability to provide our services or process
+
+transactions with our users, which would adversely impact our business, financial condition, and results of
+
+operations. For additional information, see “Item 1—Business—Dependencies on services provided by others—
+
+Cloud and Other Services.”
+
+We may not be able to protect our systems and infrastructure from cyberattacks and may be adversely
+
+affected by cyberattacks experienced by third parties.
+
+We are regularly under attack by perpetrators of random or targeted malicious technology-related events,
+
+such as cyberattacks, computer viruses, worms, bot attacks or other destructive or disruptive software,
+
+distributed denial of service attacks. Such attacks are becoming increasingly sophisticated, and some actors are
+
+using AI technology to launch more automated, targeted and coordinated attacks. Increasing use of agentic AI

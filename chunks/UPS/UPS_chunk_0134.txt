@@ -1,0 +1,15 @@
+[Company: UNITED PARCEL SERVICE INC | Ticker: UPS | Filing: 10-K]
+
+|                                       |     |   |   2025 |        |     |   |   2024 |        |     |   |   2023 |
+|:--------------------------------------|:----|:--|-------:|-------:|:----|:--|-------:|-------:|:----|:--|-------:|
+| Revenue                               |     | $ | 88,661 |        |     | $ | 91,070 |        |     | $ | 90,958 |
+| Operating Expenses:                   |     |   |        |        |     |   |        |        |     |   |        |
+| Compensation and benefits             |     |   |        | 48,605 |     |   |        | 48,093 |     |   | 47,092 |
+| Repairs and maintenance               |     |   |        |  3,107 |     |   |        |  2,940 |     |   |  2,828 |
+| Depreciation and amortization         |     |   |        |  3,746 |     |   |        |  3,609 |     |   |  3,366 |
+| Purchased transportation              |     |   |        | 10,588 |     |   |        | 13,589 |     |   | 13,640 |
+| Fuel                                  |     |   |        |  4,316 |     |   |        |  4,366 |     |   |  4,775 |
+| Other occupancy                       |     |   |        |  2,269 |     |   |        |  2,117 |     |   |  2,019 |
+| Other expenses                        |     |   |        |  8,163 |     |   |  7,888 |        |     |   |  8,097 |
+| Total Operating Expenses              |     |   | 80,794 |        |     |   | 82,602 |        |     |   | 81,817 |
+| Operating Profit                      |     |   |  7,867 |        |     |   |  8,468 |        |     |   |  9,141 |

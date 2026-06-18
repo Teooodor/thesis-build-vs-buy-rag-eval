@@ -1,0 +1,15 @@
+[Company: Mondelez International, Inc. | Ticker: MDLZ | Filing: 10-K]
+
+We regularly evaluate our variable and fixed-rate debt as well as current and expected interest rates in the markets in which we raise capital. Our primary exposures include movements in U.S. Treasury rates, corporate credit spreads, commercial paper rates as well as limited debt tied to Secured Overnight Financing Rates (“SOFR”). We periodically use interest rate swaps and forward interest rate contracts to achieve a desired proportion of variable versus fixed-rate debt based on current and projected market conditions. For more information on our debt activity, refer to Note 8, Debt and Borrowing Arrangements .
+
+Refer to Note 9, Financial Instruments , for more information on our derivative activity.
+
+Value at Risk
+
+We use a value at risk (“VAR”) computation to estimate: 1) the potential one-day loss in the fair value of our interest rate-sensitive financial instruments; and 2) the potential one-day loss in pre-tax earnings of our currency and commodity price-sensitive derivative financial instruments. The VAR analysis is computed as of each quarter end for our currency exchange, fixed income and commodity risk portfolios using historical market movements. The instruments included in the VAR computations are currency exchange forwards, swaps and options for currency exchange risk, debt and swaps for interest rate risk, and commodity futures and options for commodity risk. Excluded from the computations are anticipated transactions, foreign currency denominated trade payables and receivables, and net investments in non-U.S. subsidiaries, which the above-mentioned instruments are intended to hedge.
+
+| 56 |
+
+{58}------------------------------------------------
+
+The VAR model assumes normal market conditions, a 95% confidence interval and a one-day holding period. A parametric delta-gamma approximation technique was used to determine the expected return distribution in interest rates, currencies and commodity prices for the purpose of calculating the fixed income, currency exchange and commodity VAR, respectively. The parameters used for estimating the expected return distributions were determined by observing interest rate, currency exchange and commodity price movements over the prior quarter for the calculation of VAR amounts at December 31, 2025 and 2024, and over each of the four prior quarters for the calculation of average VAR amounts during each year. The values of currency and commodity options do not change on a one-to-one basis with the underlying currency or commodity and were valued accordingly in the VAR computation.

@@ -1,0 +1,17 @@
+[Company: PRINCIPAL FINANCIAL GROUP INC | Ticker: PFG | Filing: 10-K]
+
+| (1) | The fair value of derivative assets is reported with other investments on the consolidated statements of financial position. |
+
+| (2) | The fair value of derivative liabilities is reported with other liabilities on the consolidated statements of financial position, with the exception of certain embedded derivative liabilities. Embedded derivatives with a net liability fair value of $1,410.2 million and $578.4 million as of December 31, 2025 and December 31, 2024, respectively, are reported with contractholder funds on the consolidated statements of financial position. Embedded derivatives with a net (asset) liability fair value of $(2,633.4) million and $(3,014.5) million as of December 31, 2025 and December 31, 2024, respectively, are reported with funds withheld payable on the consolidated statements of financial position. |
+
+Credit Derivatives Sold
+
+When we sell credit protection, we are exposed to the underlying credit risk similar to purchasing a fixed maturity security instrument. Our credit derivative contracts sold reference a single name or reference security (referred to as “single name credit default swaps” or “single name total return swaps”). These instruments are either referenced in an OTC credit derivative transaction or embedded within an investment structure that has been fully consolidated into our financial statements.
+
+These credit derivative transactions are subject to events of default defined within the terms of the contract, which normally consist of bankruptcy, failure to pay, or modified restructuring of the reference entity and/or issue. If a default event occurs for a reference name or security, we are obligated to pay the counterparty an amount equal to the notional amount of the credit derivative transaction. As a result, our maximum future payment is equal to the notional amount of the credit derivative. In certain cases, we also may have purchased credit protection with identical underlyings to certain of our sold protection transactions. As of December 31, 2025 and December 31, 2024, we did not purchase credit protection relating to our sold protection transactions. In certain circumstances, our potential loss could also be reduced by any amount recovered in the default proceedings of the underlying credit name.
+
+126
+
+{126}------------------------------------------------
+
+Principal Financial Group, Inc. Notes to Consolidated Financial Statements – (continued) December 31, 2025 5. Derivative Financial Instruments – (continued)

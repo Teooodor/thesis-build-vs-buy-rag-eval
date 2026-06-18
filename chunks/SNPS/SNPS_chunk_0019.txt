@@ -1,0 +1,27 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+#### Design IP Segment
+Our Design IP segment includes our Design IP solutions, which service companies primarily in the semiconductor and electronics industries.
+
+Design IP Solutions
+
+As functionality expands within a single chip or across a multi-die design, the number of third-party IP design blocks incorporated into these designs are rapidly increasing. We provide the broadest, most comprehensive portfolio of high-quality, silicon-proven IP solutions for SoCs. Our broad Synopsys IP portfolio includes:
+
+• Pre-verified and silicon-proven IP solutions for widely used and emerging interfaces such as UCIe, UALink, HBM, CXL, USB, PCI Express, DDR/LPDDR, Ethernet, Ultra Ethernet, MIPI and HDMI;
+
+• Logic libraries and embedded memories, including memory compilers, non-volatile memory, and standard cells with integrated test and repair;
+
+• Processor solutions, including configurable ARC ® processors, Neural Network processors, Digital Signal Processor cores, and software and application-specific instruction-set processor tools for embedded applications;
+
+• Security IP solutions, including cryptographic cores and software, security subsystems, platform security and secured interface IP;
+
+• Industry-leading IP offerings for the automotive market, optimized for strict functional safety, reliability and cybersecurity standards such as ISO 26262 and ISO 21434; and
+
+• SoC infrastructure IP, datapath and building block IP, mathematical and floating-point components, Arm ® AMBA ® interconnect fabric and peripherals, and verification IP.
+
+Our IP Accelerated initiative augments our established, broad portfolio of silicon-proven Synopsys IP with SoC architecture design support, customized IP subsystems, signal/power integrity analysis and IP hardening to accelerate our customer’s product development cycle.
+
+This broad portfolio of IP has been optimized to address specific application requirements for the AI/data center, automotive, edge AI, digital home, Internet of things and mobile markets, enabling designers to quickly develop SoCs or multi-die designs in these areas .
+
+#### Customer Service and Technical Support
+A high level of customer service, support and training is critical to the adoption and successful use of our products. We provide technical support for our products through application engineering teams.

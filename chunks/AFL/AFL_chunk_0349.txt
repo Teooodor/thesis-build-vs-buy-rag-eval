@@ -1,0 +1,25 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+<div align='center'>125</div>
+
+{127}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data
+
+Cash Flow Hedge
+
+The Company designates and accounts for certain foreign currency swaps as cash flow hedges when they meet the requirements for hedge accounting. For certain variable-rate U.S. dollar-denominated available-for-sale securities held by Aflac Japan via consolidated VIEs, foreign currency swaps are used to swap the U.S. dollar variable rate interest and principal payments to fixed rate Japanese yen interest and principal payments. The remaining maximum length of time over which these cash flows are hedged is approximately one year.
+
+Fair Value Hedge
+
+The Company designates and accounts for certain foreign currency forwards, options, and interest rate swaptions as fair value hedges when they meet the requirements for hedge accounting.
+
+Foreign currency forwards and options hedge the foreign currency exchange risk associated with certain U.S. dollar-denominated available-for-sale securities held by Aflac Japan. For these derivatives and the related hedged items, gains and losses included in the assessment of hedge effectiveness are included in current earnings.
+
+The change in the fair value of the foreign currency forwards related to changes in the difference between the spot rate and the forward price, and the change in fair value of the foreign currency option related to the time value of the option, are excluded from the assessment of hedge effectiveness and are included in current earnings.
+
+Interest rate swaptions hedge the interest rate risk associated with certain U.S. dollar-denominated available-for-sale securities held by Aflac Japan. Gains and losses associated with these derivatives and included in the assessment of hedge effectiveness, premium amortization and time value amortization while the hedge items are still outstanding, are included in current earnings. If the interest rate swaption is terminated but the hedged item is still outstanding, the amortization of the disposal amount of the interest rate swaption is included in current earnings over the remaining life of the hedged items. When the related hedged items are redeemed, the time value gains and losses for the interest rate swaptions are included in current earnings, which is consistent with the accounting for the impact of the hedged item.
+
+The change in the fair value of interest rate swaptions related to the time value of the swaption is excluded from the assessment of hedge effectiveness and is included in the consolidated statements of comprehensive income (loss) and amortized into earnings over its legal term.
+
+<div align='center'>Fair Value Hedging Relationships</div>

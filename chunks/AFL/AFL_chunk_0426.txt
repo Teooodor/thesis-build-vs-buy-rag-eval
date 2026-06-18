@@ -1,0 +1,13 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+| 2024                                                  
+ (In millions)                                         
+ Assets:                                               
+ Securities available-for-sale, carried at fair value: 
+ Fixed maturity securities:                            |     | Fair Value |     |   |       |     | Valuation Technique(s) |     | Unobservable Input |     |   Range |     |   |     |         |     |    |     | Weighted Average |
+|:------------------------------------------------------|:----|:-----------|:----|:--|------:|:----|:-----------------------|:----|:-------------------|:----|--------:|:----|:--|:----|--------:|:----|:---|:----|-----------------:|
+| Mortgage- and asset-backed securities                 |     |            |     | $ | 1,156 |     | Consensus pricing      |     | Offered quotes     |     |   84.08 |     | - |     |  104.60 |     | -a |     |            99.07 |
+| Public utilities                                      |     |            |     |   |   647 |     | Discounted cash flow   |     | Credit spreads     |     | 100 bps |     | - |     | 375 bps |     | -c |     |          162 bps |
+| Sovereign and supranational                           |     |            |     |   |    23 |     | Consensus pricing      |     | Offered quotes     |     |     N/A |     |   |     |         |     | -b |     |              N/A |
+| Banks/financial institutions                          |     |            |     |   |    10 |     | Adjusted cost          |     | Private financials |     |     N/A |     |   |     |         |     | -d |     |              N/A |
+| Other corporate                                       |     |            |     |   |   231 |     | Discounted cash flow   |     | Credit spreads     |     |  91 bps |     | - |     | 294 bps |     | -c |     |          173 bps |

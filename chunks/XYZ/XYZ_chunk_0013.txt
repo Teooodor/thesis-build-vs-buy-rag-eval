@@ -1,0 +1,17 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+• Square Payments capabilities enable sellers to accept card-present and card-not-present payments across in-person, online, mobile, and invoice-based channels. Square acts as both the merchant of record and payment service provider, settling funds with sellers and managing associated payment-related risk. Square generates payment processing fees on each completed transaction, which represent a significant component of Commerce Enablement revenue. As merchant of record, Square maintains contractual relationships with acquiring processors, card networks, and other providers of transaction-processing services. These arrangements often include commercial terms that are not typically available to sellers contracting independently with such providers.
+
+• Square Software products enable sellers to manage point-of-sale operations, conduct commerce across in-person and online channels, and engage with their customers. These products are designed to simplify business management by integrating payment acceptance, order and inventory management, and customer engagement into a single platform.
+
+In 2025, Square introduced a streamlined pricing and packaging framework consisting of three bundled tiers that combine software functionality with corresponding payment-processing rates. This structure is intended to simplify pricing, improve onboarding, and increase software adoption across the seller base. In addition to these tiers, we also offer custom pricing for larger sellers to meet their specific business needs.
+
+<div align='center'>9</div>
+
+{9}------------------------------------------------
+
+Square Point of Sale is Square’s primary commerce application for sellers and provides a customizable point-of-sale solution that supports a broad range of business types and operational needs. Additional software capabilities, including online and remote payment solutions, enable sellers to synchronize inventory, orders, and customer data across sales channels, supporting omnichannel commerce.
+
+Square also provides customer engagement and marketing tools that help sellers attract and retain buyers through loyalty and rewards programs, digital marketing campaigns, and gift card offerings. Operational tools, such as Square Team Management and Square Payroll, allow sellers to manage scheduling, performance, and payroll administration. These products integrate directly with Square’s commerce and financial services, providing sellers with a cohesive experience.
+
+For developers and larger sellers, Square offers application programming interfaces and software development kits that extend Square’s commerce and payments functionality to custom applications and third-party systems, enabling deeper integration and expanding payment volume across channels.

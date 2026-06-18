@@ -1,0 +1,22 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+(1) Represents accumulated currency translation adjustment gains reclassified to net income as a result of the sale of the Company’s investment in TTTech Auto during the year ended December 31, 2025.
+
+(2) These accumulated other comprehensive loss components are included in the computation of net periodic pension cost (see Note 12. Pension Benefits for additional details).
+
+#### 17. DERIVATIVES AND HEDGING ACTIVITIES
+Cash Flow Hedges
+
+Aptiv is exposed to market risk, such as fluctuations in foreign currency exchange rates, commodity prices and changes in interest rates, which may result in cash flow risks. To manage the volatility relating to these exposures, Aptiv aggregates the exposures on a consolidated basis to take advantage of natural offsets. For exposures that are not offset within its operations, Aptiv enters into various derivative transactions pursuant to its risk management policies, which prohibit holding or issuing derivative financial instruments for speculative purposes, and designation of derivative instruments is performed on a transaction basis to support hedge accounting. The changes in fair value of these hedging instruments are offset in part or in whole by corresponding changes in the fair value or cash flows of the underlying exposures being hedged. Aptiv assesses the initial and ongoing effectiveness of its hedging relationships in accordance with its documented policy.
+
+<div align='center'>121</div>
+
+{121}------------------------------------------------
+
+As of December 31, 2025, the Company had the following outstanding notional amounts related to commodity and foreign currency forward and option contracts designated as cash flow hedges that were entered into to hedge forecasted exposures:
+
+| Commodity |     | Quantity Hedged 
+ (in thousands)  |        |     | Unit of Measure |     | Notional Amount (Approximate USD Equivalent) 
+ (in millions)                                |     |
+|:----------|:----|:----------------|-------:|:----|:----------------|:----|:---------------------------------------------|----:|
+| Copper    |     |                 | 77,871 |     | pounds          |     | $                                            | 415 |

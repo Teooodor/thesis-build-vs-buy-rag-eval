@@ -1,0 +1,25 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+{34}------------------------------------------------
+
+#### CSX CORPORATION
+
+#### PART II
+The following table reconciles operating income (the most directly comparable GAAP measure) to Economic Profit (non-GAAP measure).
+
+|                                                              | (Dollars in Millions) | Years Ended |    2025 |     |   |    2024 |
+|:-------------------------------------------------------------|:----------------------|:------------|--------:|:----|:--|--------:|
+| Operating Income                                             |                       | $           |   4,521 |     | $ |   5,245 |
+| Add: Depreciation, Amortization, and Operating Lease Expense |                       |             |   1,792 |     |   |   1,775 |
+| Remove: Unusual Items(a)                                     |                       |             |     164 |     |   |     108 |
+| Taxes(b)                                                     |                       |             |    -972 |     |   |  -1,069 |
+| Gross Cash Earnings or "GCE"                                 |                       |             |   5,505 |     |   |   6,059 |
+| Operating Assets                                             |                       |             |         |     |   |         |
+| Current Assets (Less Cash and Short-term Investments)        |                       |             |   1,888 |     |   |   1,909 |
+| Gross Properties                                             |                       |             |  53,421 |     |   |  51,344 |
+| Other Assets                                                 |                       |             |   4,313 |     |   |   4,263 |
+| Operating Liabilities                                        |                       |             |         |     |   |         |
+| Non-Interest Bearing Liabilities(c)                          |                       |             | -11,071 |     |   | -11,035 |
+| Gross Operating Assets or "GOA"(d)                           |                       |             |  48,551 |     |   |  46,481 |
+| Capital Charge(e)                                            |                       |             |  -3,884 |     |   |  -3,718 |
+| calculated as GCE less Capital Charge                        |                       | $           |   1,621 |     | $ |   2,341 |

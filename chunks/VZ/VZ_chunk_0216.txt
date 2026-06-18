@@ -1,0 +1,13 @@
+[Company: VERIZON COMMUNICATIONS INC | Ticker: VZ | Filing: 10-K]
+
+<div align='center'>80</div>
+
+{80}------------------------------------------------
+
+Based on the custom credit risk score, we assign each customer a credit class, each of which has specified offers of credit. This includes an account level spending limit and a maximum amount of credit allowed per device for Consumer customers or a required down payment percentage for Business customers.
+
+Credit Quality Information
+
+Subsequent to origination, we assess indicators for the quality of our wireless device payment plan agreement portfolio using two models, one for new customers and one for existing customers. The model for new customers pools all Consumer and Business wireless customers based on less than 210days as "new customers." The model for existing customers pools all Consumer and Business wireless customers based on 210days or more as "existing customers."
+
+The following table presents device payment plan agreement receivables, at amortized cost, and gross write-offs recorded, as of and for the twelve months ended December 31, 2025, by credit quality indicator and year of origination:

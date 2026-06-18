@@ -1,0 +1,19 @@
+[Company: NXP Semiconductors N.V. | Ticker: NXPI | Filing: 10-K]
+
+## Item 1B. Unresolved Staff Comments
+Not applicable.
+
+## Item 1C. Cybersecurity
+Risk Management and Strategy
+
+NXP, similar to other semiconductor companies, operates in a complex and rapidly changing environment that involves many risks, including information and cybersecurity risks. As a leading technology company, we are committed to help strengthen internet security and to implementing measures designed to protect our company against illicit activities, including cyberattacks and malware.
+
+NXP’s cybersecurity initiatives focus on strengthening our Core IT infrastructure and services against external threats, securing our manufacturing operations from compromise, limiting damage through processes and controls, and protecting our intellectual property. On a day-to-day basis, NXP identifies vulnerabilities, breach attempts, and possible criminal activity by external threat actors. Additionally, NXP has a supplier security framework that helps with monitoring and accessing the security of suppliers and third-party service providers. As part of the framework,
+
+<div align='center'>31</div>
+
+{34}------------------------------------------------
+
+we conduct due diligence which covers topics such as data protection, confidentiality, security, business continuity and incident management. From time to time, the company engages external cybersecurity assessor and advisors to support risk evaluation, control testing and program maturity benchmarking. These activities are covered by our process for cybersecurity risk management under our Enterprise Risk Management (“ERM”).
+
+NXP uses a multi-layer approach to identify and mitigate information security risks. On a tactical level, NXP maintains a 24x7 Security Operating Center (SOC) that actively monitors for and identifies cyber security threats and initiates appropriate mitigation processes. The SOC reports to the Chief Information Security Officer (CISO), who can in case of an incident establish a Computer Security Incident Response Team (CSIRT). When needed, a task force containing Security, IT, Communications, Legal and Business representatives is established. This task force leads mitigation activities where the potential threat or risk is elevated. In addition to SOC, the NXP IT Service Desk and NXP employees are trained to identify Cyber Security issues and to escalate them to correct owners. Furthermore, NXP has an Identify and Access Management System integrated with HR systems which helps manage employee life cycle processes, including both onboarding and offboarding NXP workers. These systems are audited by internal and external audit teams.On a strategic level, NXP’s information technology risk management program is a component of the ERM process described below.

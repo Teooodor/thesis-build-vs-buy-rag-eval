@@ -1,0 +1,18 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+Time-based RSUs generally have a graded vesting feature whereby one-third of each grant vests after the first anniversary of the grant date, one-third after the second anniversary, and one-third after the third anniversary. The graded vesting method recognizes expense over the service period for each separately-vesting tranche, which results in accelerated recognition of expense. The fair value of time-based RSUs, RSSs, and stock options is expensed over the shorter of each separate vesting period, using the graded vesting method, or the time period an employee becomes eligible to retain the award at retirement. The fair value of performance-based RSUs and RSSs is expensed when it is probable and estimable as measured against the performance metrics over the shorter of the performance or required service periods. We measure the fair value of our stock options on the date of grant using either the Black-Scholes option-pricing model (for options without a market condition) or a Monte Carlo simulation (for options with a market condition). We have elected to recognize forfeitures as an adjustment to compensation expense for all RSUs, RSSs, and stock options in the same period as the forfeitures occur. Expense is recorded in Selling, administrative, and other expenses and Cost of sales, as incurred.
+
+Restricted Stock Units and Restricted Stock Shares
+
+The fair value of vested RSUs and RSSs as well as the compensation cost for the years ended December 31 were as follows (in millions):
+
+|                             |     |   | 2023 |     |   | 2024 |     |   | 2025 |
+|:----------------------------|:----|:--|-----:|:----|:--|-----:|:----|:--|-----:|
+| Fair value of vested shares |     | $ |  303 |     | $ |  522 |     | $ |  545 |
+| Compensation cost (a)       |     |   |  356 |     |   |  411 |     |   |  418 |
+
+__________
+
+(a) Net of tax benefit of $ 104million, $ 100million, and $ 92million in 2023, 2024, and 2025, respectively.
+
+As of December 31, 2025, there was approximately $ 394million in unrecognized compensation cost related to non-vested RSUs. This expense will be recognized over a weighted average period of 1.8years.

@@ -1,0 +1,14 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+| Decoupling                                          |     |              |    45 |      |   |    24 |      |     | Yes |     |            |   -b |     |                 |
+| Other                                               |     |              |   174 |      |   |   148 |      |     |     |     |            |   -b |     |                 |
+| Total regulatory assets                             |     |              | 5,232 |      |   | 4,884 |      |     |     |     |            |      |     |                 |
+| Less: Current portion                               |     |              |   730 |      |   |   685 |      |     |     |     |            |      |     |                 |
+| Total noncurrent regulatory assets                  |     | $            | 4,502 |      | $ | 4,199 |      |     |     |     |            |      |     |                 |
+| Regulatory Liabilities(a)                           |     |              |       |      |   |       |      |     |     |     |            |      |     |                 |
+| AROs – nuclear and other                            |     | $            | 2,982 |      |   | 2,289 |      |     |     |     |            |   -b |     |                 |
+| Net regulatory liability related to income taxes(d) |     |              | 1,608 |      | $ | 1,951 |      |     | Yes |     |            |   -b |     |                 |
+| COR regulatory liability(c)                         |     |              | 1,383 |      |   | 1,479 |      |     |     |     |            |   -f |     |                 |
+| Deferred nuclear PTC                                |     |              | 1,180 |      |   |   581 |      |     | Yes |     |            |   -b |     |                 |
+| Hedge cost deferrals                                |     |              |   228 |      |   |   199 |      |     |     |     |            |   -b |     |                 |
+| Deferred fuel and purchased power                   |     |              |     — |      |   |   108 |      |     | -e  |     |            |      |     |                 |

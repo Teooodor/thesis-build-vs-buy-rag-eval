@@ -1,0 +1,15 @@
+[Company: WATERS CORP /DE/ | Ticker: WAT | Filing: 10-K]
+
+|                                                 |     | FinancialStatement 
+ Classification     
+ 2025               |                    |     | Year Ended December 31, 
+ 2024                    |         |   |     | 2023 |        |   |     |   |         |   |
+|:------------------------------------------------|:----|:-------------------|:-------------------|:----|:------------------------|--------:|:--|:----|:-----|-------:|:--|:----|:--|--------:|:--|
+| Foreign currency exchange contracts:            |     |                    |                    |     |                         |         |   |     |      |        |   |     |   |         |   |
+| Realized (losses) gains on closed contracts     |     |                    | Cost of sales      |     | $                       |  (1,780 | ) |     | $    |    850 |   |     | $ |     224 |   |
+| Unrealized (losses) gains on open contracts     |     |                    | Cost of sales      |     |                         |    (140 | ) |     |      |    245 |   |     |   |    (156 | ) |
+| Cumulative netpre-tax(losses) gains             |     |                    | Cost of sales      |     | $                       |  (1,920 | ) |     | $    |  1,095 |   |     | $ |      68 |   |
+| Interest rate cross-currency swap agreements:   |     |                    |                    |     |                         |         |   |     |      |        |   |     |   |         |   |
+| Interest earned                                 |     |                    | Interest income    |     | $                       |  10,920 |   |     | $    | 10,110 |   |     | $ |  10,974 |   |
+| Unrealized (losses) gains on open contracts (1) |     |                    | Accumulated other  
+ comprehensive loss |     | $                       | (86,709 | ) |     | $    | 40,954 |   |     | $ | (18,001 | ) |

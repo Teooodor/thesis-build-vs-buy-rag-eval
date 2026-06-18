@@ -1,0 +1,13 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Risk Rating     |     | Description                                                                                                                |
+| Pass            |     | Loans not considered to be problem credits                                                                                 |
+| Special Mention |     | Loans that have a potential weakness deserving management’s close attention                                                |
+| Substandard     |     | Loans for which a well-defined weakness has been identified that may put full collection of contractual cash flows at risk |
+| Nonperforming   |     | Loans for which full collection of principal and interest is not considered probable                                       |
+
+Loans are generally pooled one level below the portfolio segment for the collectively calculated ALLL based on factors such as business sector, project and property type, line of business, collateral, loan type, obligor exposure, and risk grade or score. Commercial loss forecasting systems of models use macroeconomic forecast data across scenarios and current portfolio attributes as inputs. The models forecast probability of default, exposure at default and loss given default by correlating certain macroeconomic forecast data to historical experience. Common macroeconomic drivers for the commercial portfolios include unemployment trends, U.S. real GDP, corporate credit spreads, and property values.
+
+Truist’s policy is to review and individually evaluate the reserve for all lending relationships where non-performing exposure exceeds $ 5million. Truist only includes non-performing loans greater than $ 5million or more, as such lending relationships do not typically share similar risk characteristics with others. Individually evaluated reserves are based on current forecasts, the present value of expected cash flows discounted at the loan’s effective interest rate, or the value of collateral, which is generally based on appraisals, recent sales of foreclosed properties and/or relevant property-specific market information. Truist has elected to measure expected credit losses on collateral-dependent loans based on the fair value of the collateral. Loans are considered collateral dependent when it is probable that Truist will be unable to collect principal and interest according to the contractual terms of the agreement and repayment is expected to be provided substantially by the sale or continued operation of the underlying collateral. Commercial loans are typically secured by real estate, business equipment, inventories, and other types of collateral.
+
+Consumer and Credit Card

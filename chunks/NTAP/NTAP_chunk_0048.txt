@@ -1,0 +1,9 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+We rely on a limited number of suppliers for critical product components.
+
+We depend on a limited number of suppliers for drives and other components used in assembling our products, including some single-source suppliers. This reliance has subjected us, and could in the future subject us, to price rigidity, periodic supply constraints, and challenges in producing our products with the required quality and quantities. Consolidation among suppliers, particularly within the semiconductor and storage media industries, has led to price volatility and supply constraints. When industry supply is constrained or the supply chain is disrupted, our suppliers may allocate volumes away from us and to our competitors, who depend on many of the same suppliers as we do. As a result, our business, operating results, financial condition and cash flows may be adversely affected.
+
+If a material cybersecurity or other security breach impacts our services, systems, supply chain, or end-user customer systems, or if stored data is improperly accessed, our business could suffer significant harm.
+
+We store and transmit, and sell products and services that store and transmit, personal, sensitive and proprietary data related to our products, our employees, customers, clients, partners (including third-party vendors such as data centers and providers of SaaS, cloud computing, and internet infrastructure and bandwidth), and their respective customers. This data includes intellectual property, records, and personal information. It is critical to our business strategy that our infrastructure, products, and services remain secure and are perceived as secure by customers, clients, and partners.

@@ -1,0 +1,14 @@
+[Company: CAMPBELL'S Co | Ticker: CPB | Filing: 10-K]
+
+| (Millions)                                 
+ Liability Derivatives                      
+ Derivatives designated as hedges:          |     | Balance Sheet Classification |     | 2025 |    |     | 2024 |    |
+|:-------------------------------------------|:----|:-----------------------------|:----|:-----|---:|:----|:-----|---:|
+| Foreign exchange contracts                 |     | Accrued liabilities          |     | $    |  3 |     | $    |  — |
+| Total derivatives designated as hedges     |     |                              |     | $    |  3 |     | $    |  — |
+| Derivatives not designated as hedges:      |     |                              |     |      |    |     |      |    |
+| Commodity contracts                        |     | Accrued liabilities          |     | $    | 11 |     | $    | 16 |
+| Total derivatives not designated as hedges |     |                              |     | $    | 11 |     | $    | 16 |
+| Total liability derivatives                |     |                              |     | $    | 14 |     | $    | 16 |
+
+We do not offset the fair values of derivative assets and liabilities executed with the same counterparty that are generally subject to enforceable netting agreements. However, if we were to offset and record the asset and liability balances of derivatives on a net basis, the amounts presented in the Consolidated Balance Sheets as of August 3, 2025, and July 28, 2024, would be adjusted as detailed in the following table:

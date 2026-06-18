@@ -1,0 +1,15 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+| $ in millions                                                                     
+ Assets at fair value on a recurring basis:                                        
+ Trading assets:                                                                   |     | Level 1 |       |     | Level 2 |       |     | Level 3 |    |     | Netting        
+ adjustments(1) |      |     | Balance as of September 30, 2024 |        |
+|:----------------------------------------------------------------------------------|:----|:--------|------:|:----|:--------|------:|:----|:--------|---:|:----|:---------------|-----:|:----|:---------------------------------|-------:|
+| Municipal and provincial obligations                                              |     | $       |     2 |     | $       |   304 |     | $       |  — |     | $              |    — |     | $                                |    306 |
+| Corporate obligations                                                             |     |         |    12 |     |         |   630 |     |         |  — |     |                |    — |     |                                  |    642 |
+| Government and agency obligations                                                 |     |         |    49 |     |         |   144 |     |         |  — |     |                |    — |     |                                  |    193 |
+| Agency MBS, CMOs, and ABS                                                         |     |         |     — |     |         |   205 |     |         |  — |     |                |    — |     |                                  |    205 |
+| Non-agency CMOs and ABS                                                           |     |         |     — |     |         |    95 |     |         |  — |     |                |    — |     |                                  |     95 |
+| Total debt securities                                                             |     |         |    63 |     |         | 1,378 |     |         |  — |     |                |    — |     |                                  |  1,441 |
+| Equity securities                                                                 |     |         |    14 |     |         |     2 |     |         |  — |     |                |    — |     |                                  |     16 |
+| Brokered certificates of deposit                                                  |     |         |     — |     |         |    20 |     |         |  — |     |                |    — |     |                                  |     20 |

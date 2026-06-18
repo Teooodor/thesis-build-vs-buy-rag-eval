@@ -1,0 +1,11 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+<div align='center'>133</div>
+
+{135}------------------------------------------------
+
+As of December 31, 2025, ICE NGX maintains a guaranty fund of $ 215million funded by a $ 200million letter of credit issued by a major Canadian chartered bank and backed by default insurance underwritten by Export Development Canada, or EDC, a Crown corporation operated at arm’s length from the Canadian government, plus $ 15million held as restricted cash to fund the first loss amount that ICE NGX is responsible for under the default insurance policy. In the event of a participant default where the Member’s collateral is depleted, the shortfall would be covered by a draw down on the letter of credit following which ICE NGX would file a claim under the default insurance to recover additional losses up to $ 200million beyond the $ 15million first-loss amount that ICE NGX is responsible for under the default insurance policy. ICE NGX has also set aside $ 30million of its own capital that could be used for liquidity purposes in the event of a Contracting Party default.
+
+Clearing House Exposure
+
+Each ICE Clearing House bears financial counterparty credit risk and provides a central counterparty guarantee, or performance guarantee, to its Members. In its guarantor role, each ICE Clearing House has equal and offsetting claims to and from Members on opposite sides of each contract, standing as an intermediary on every contract cleared. To reduce their exposure, the ICE Clearing Houses have a risk management program with both initial and ongoing membership standards. The ICE Clearing Houses mark all outstanding contracts to market and, with the exception of ICE NGX, pay and collect variation margin at least once daily.

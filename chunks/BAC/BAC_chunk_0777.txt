@@ -1,0 +1,29 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+#### 161Bank of America
+{163}------------------------------------------------
+
+The table below presents information about significant unobservable inputs utilized in the Corporation's nonrecurring Level 3 fair value measurements at December 31, 2025 and 2024.
+
+| Quantitative Information about Nonrecurring Level 3 Fair Value Measurements 
+ Financial Instrument                                                        
+ (Dollars in millions)                                                       |     | Fair Value                   
+ Year Ended December 31, 2025 |       |     | Valuation          
+ Technique          |     | Inputs                   
+ Significant Unobservable 
+ Inputs                   |     | Ranges of 
+ Inputs    |     | Weighted   
+ Average(1) |    |     |
+|:----------------------------------------------------------------------------|:----|:-----------------------------|------:|:----|:-------------------|:----|:-------------------------|:----|:----------|:----|:-----------|---:|:----|
+| Loans and leases(2)                                                         |     | $                            |   112 |     | Market comparables |     | OREO discount            |     | 14% to65% |     |            | 27 | %   |
+|                                                                             |     |                              |       |     |                    |     | Costs to sell            |     | 8% to10%  |     |            |  9 | %   |
+|                                                                             |     | Year Ended December 31, 2024 |       |     |                    |     |                          |     |           |     |            |    |     |
+| Loans held-for-sale                                                         |     | $                            | 2,652 |     | Pricing model      |     | Implied yield            |     | 9% to28%  |     |            |    | n/a |
+| Loans and leases(2)                                                         |     |                              |   119 |     | Market comparables |     | OREO discount            |     | 10% to66% |     |            | 26 | %   |
+|                                                                             |     |                              |       |     |                    |     | Costs to sell            |     | 8% to24%  |     |            |  9 | %   |
+
+(1) The weighted average is calculated based upon the fair value of the loans.
+
+(2) Represents residential mortgages where the loan has been written down to the fair value of the underlying collateral.
+
+NOTE 21 Fair Value Option

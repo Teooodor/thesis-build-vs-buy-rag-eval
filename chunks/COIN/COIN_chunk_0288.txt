@@ -1,0 +1,19 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Borrowings and related collateral
+
+The following table summarizes the units, cost basis, and fair value of Crypto assets borrowed (in thousands, except units):
+
+|                        |     |       | December 31, 2025 |    |     |            |         |     |            |         |     |       | December 31, 2024 |    |     |            |         |     |            |         |
+|:-----------------------|:----|:------|------------------:|:---|:----|:-----------|--------:|:----|:-----------|--------:|:----|:------|------------------:|:---|:----|:-----------|--------:|:----|:-----------|--------:|
+|                        |     | Units |                   |    |     | Cost Basis |         |     | Fair Value |         |     | Units |                   |    |     | Cost Basis |         |     | Fair Value |         |
+| Bitcoin                |     |       |             1,920 |    |     | $          | 173,848 |     | $          | 167,989 |     |       |             1,923 |    |     | $          | 191,986 |     | $          | 179,480 |
+| Ethereum               |     |       |            43,536 |    |     |            | 149,374 |     |            | 129,162 |     |       |            17,413 |    |     |            |  65,213 |     |            |  57,989 |
+| Other crypto assets(1) |     |       |                   | nm |     |            |  27,145 |     |            |  21,698 |     |       |                   | nm |     |            |  18,701 |     |            |  23,583 |
+| Total borrowed         |     |       |                   |    |     | $          | 350,367 |     | $          | 318,849 |     |       |                   |    |     | $          | 275,900 |     | $          | 261,052 |
+
+__________________
+
+nm - not meaningful
+
+(1) Includes various other crypto asset balances, none of which individually represented more than 5% of the fair value of total Crypto assets borrowed.

@@ -1,0 +1,31 @@
+[Company: ABBOTT LABORATORIES | Ticker: ABT | Filing: 10-K]
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## ITEM 1C. CYBERSECURITY
+
+### Risk Management and Strategy
+Abbott’s cybersecurity risk management process is designed to identify and assess internal and external cybersecurity threats and vulnerabilities to and within Abbott’s business and operations, and analyze and prioritize risks from cybersecurity threats to inform strategies and action plans aimed at mitigating and managing these risks.
+
+Abbott’s cybersecurity program utilizes a variety of technical and process controls that are designed to identify, protect against, detect, respond to, and recover from cybersecurity threats, including:
+
+• dedicated cybersecurity professionals who are responsible for analyzing cybersecurity threats, defining cybersecurity policy and requirements, implementing protections, and monitoring and responding to cybersecurity incidents;
+
+• periodic cybersecurity awareness training for relevant employees and contractors on Abbott policies and emerging cybersecurity threats, including phishing awareness training;
+
+• internal and third-party cybersecurity testing, including penetration testing of Abbott’s information systems and hardware;
+
+• cybersecurity risk assessments for Abbott’s systems and applications;
+
+• cybersecurity monitoring and response processes intended to identify, assess, escalate, investigate, contain, and remediate incidents; and
+
+• disaster recovery plans.
+
+In addition, risks from cybersecurity threats are integrated into Abbott’s enterprise risk management (ERM) program.The ERM program establishes a risk management framework that seeks to identify and assess risks that could materially impact Abbott’s business and operations.
+
+As part of Abbott’s cybersecurity program, Abbott regularly engages with assessors and third-party advisersto perform various services, including assessments of process design and operating effectiveness; security testing and attestation; periodic assessment of enterprise cybersecurity maturity; industry benchmarking; and thought leadership related to continuous improvement of processes, training, technology, and data.
+
+Abbott’s cybersecurity program also aims to identify and assess cybersecurity risks associated with its use of third-party service providers with access to Abbott’s systems and data, as well as such third-party service providers’ adherence to certain cybersecurity standards and processes. As appropriate, Abbott requires such third-party service providers to agree to be subject to cybersecurity evaluations by Abbott.
+
+A discussion of how Abbott’s business, results of operations, and financial condition could be materially adversely affected by risks from cybersecurity threats is contained in Item 1A. Risk Factors under “Abbott depends on sophisticated information systems and maintains protected personal data, and a significant cybersecurity incident or other disruption affecting these information systems or protected personal data could have a material adverse effect on Abbott’s business, financial condition and results of operations."

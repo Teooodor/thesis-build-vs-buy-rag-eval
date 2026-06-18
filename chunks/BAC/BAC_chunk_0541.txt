@@ -1,0 +1,9 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Fully-insured loans                                           |                       |   |        9,913 |     |                                |    288 |     |   |    190 |     |   |    302 |     |   |  3,153 |     |   |  2,568 |     |   |  3,412 |
+| Total Residential Mortgage                                    |                       | $ |      228,199 |     | $                              | 19,555 |     | $ | 13,758 |     | $ | 37,665 |     | $ | 75,243 |     | $ | 35,118 |     | $ | 46,860 |
+| Residential Mortgage                                          |                       |   |              |     |                                |        |     |   |        |     |   |        |     |   |        |     |   |        |     |   |        |
+| Refreshed FICO score                                          |                       |   |              |     |                                |        |     |   |        |     |   |        |     |   |        |     |   |        |     |   |        |
+| Less than 620                                                 |                       | $ |        2,619 |     | $                              |    172 |     | $ |    171 |     | $ |    484 |     | $ |    649 |     | $ |    427 |     | $ |    716 |
+| Greater than or equal to 620 and less than 660                |                       |   |        2,187 |     |                                |    170 |     |   |    145 |     |   |    396 |     |   |    515 |     |   |    366 |     |   |    595 |
+| Greater than or equal to 660 and less than 740                |                       |   |       25,166 |     |                                |  2,167 |     |   |  1,745 |     |   |  4,542 |     |   |  7,008 |     |   |  3,801 |     |   |  5,903 |

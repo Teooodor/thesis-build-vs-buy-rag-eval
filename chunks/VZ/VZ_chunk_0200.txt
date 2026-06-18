@@ -1,0 +1,19 @@
+[Company: VERIZON COMMUNICATIONS INC | Ticker: VZ | Filing: 10-K]
+
+| (dollars in millions)   
+ January 2025            
+ Series 2025-1           |     |          Interest Rates % |     | Expected Weighted-average Life to Maturity (in years) |     |   |       | Principal Amount Issued |
+|:------------------------|:----|--------------------------:|:----|------------------------------------------------------:|:----|:--|------:|:------------------------|
+| A Senior class notes    |     |                     4.710 |     |                                                  2.99 |     | $ |   535 |                         |
+| B Junior class notes    |     |                     4.940 |     |                                                  2.99 |     |   |    41 |                         |
+| C Junior class notes    |     |                     5.090 |     |                                                  2.99 |     |   |    25 |                         |
+| Series 2025-2           |     |                           |     |                                                       |     |   |       |                         |
+| A Senior class notes    |     |                     4.940 |     |                                                  5.00 |     |   |   446 |                         |
+| B Junior class notes    |     |                     5.160 |     |                                                  5.00 |     |   |    34 |                         |
+| C Junior class notes    |     |                     5.340 |     |                                                  5.00 |     |   |    20 |                         |
+| January 2025 total      |     |                           |     |                                                       |     |   | 1,101 |                         |
+| March 2025              |     |                           |     |                                                       |     |   |       |                         |
+| Series 2025-3           |     |                           |     |                                                       |     |   |       |                         |
+| A-1a Senior class notes |     |                     4.510 |     |                                                  1.97 |     |   |   706 |                         |
+| A-1b Senior class notes |     | Compounded SOFR +0.550(1) |     |                                                  1.97 |     |   |   185 |                         |
+| B Junior class notes    |     |                     4.770 |     |                                                  1.97 |     |   |    68 |                         |

@@ -1,0 +1,32 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+• the analysis excludes real estate holdings, private equity and hedge fund holdings;
+
+• the market risk information is limited by the assumptions and parameters established in creating the related sensitivity analysis, including the impact of prepayment rates on mortgage loans;
+
+• sensitivities do not include the impact on asset or liability valuation of changes in market liquidity or changes in market credit spreads;
+
+• foreign currency exchange rate risk is not isolated for certain MRBs for variable annuities with guaranteed minimum benefits, as the risk on these instruments is reflected as equity;
+
+• the impact on reported earnings may be materially different from the change in market values, most notably for fixed maturity securities AFS, mortgage loans, FPBs, and derivatives that qualify for hedge accounting; and
+
+• the model assumes that the composition of assets and liabilities remains unchanged throughout the period.
+
+Accordingly, we use such models as tools and not as substitutes for the experience and judgment of our management. Based on our analysis of the impact of a 100-basis point change (increase or decrease) in interest rates, as well as a 10% change (increase or decrease) in foreign currency exchange rates and equity market prices, we have determined that such a change could have a material adverse effect on the estimated fair value of certain assets and liabilities from interest rate, foreign currency exchange rate and equity market exposures.
+
+The table below illustrates the potential loss in estimated fair value for each market risk exposure based on market sensitive assets and liabilities at:
+
+|                                     |     | December 31, 2025 |       |
+|:------------------------------------|:----|:------------------|------:|
+|                                     |     | -In millions      |       |
+| Interest rate risk                  |     | $                 | 7,554 |
+| Foreign currency exchange rate risk |     | $                 | 1,953 |
+| Equity market risk                  |     | $                 |    76 |
+
+The risk sensitivities derived used a 100-basis point increase to interest rates, a 10% strengthening of the U.S. dollar against foreign currencies, and a 10% decrease in equity prices. The potential losses in estimated fair value presented are for non-trading securities.
+
+<div align='center'>128</div>
+
+{129}------------------------------------------------
+
+The table below provides additional detail regarding the potential gain (loss) from changes in estimated fair value at:

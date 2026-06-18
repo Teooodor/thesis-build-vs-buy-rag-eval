@@ -1,0 +1,10 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+The following tables present the unobservable inputs related to DTE Energy's Level 3 assets and liabilities:
+
+|                     |     | December 31, 2025 |     |     |                        |     |     |                      |     |                                 |     |       |        |     |   |     |   |       |        |     |                  |       |        |
+|:--------------------|:----|:------------------|----:|:----|:-----------------------|----:|:----|:---------------------|:----|:--------------------------------|:----|:------|-------:|:----|:--|:----|:--|------:|:-------|:----|:-----------------|------:|:-------|
+| Commodity Contracts |     | Derivative Assets |     |     | Derivative Liabilities |     |     | Valuation Techniques |     | Unobservable Input              |     | Range |        |     |   |     |   |       |        |     | Weighted Average |       |        |
+|                     |     | -In millions      |     |     |                        |     |     |                      |     |                                 |     |       |        |     |   |     |   |       |        |     |                  |       |        |
+| Natural Gas         |     | $                 | 109 |     | $                      | -82 |     | Discounted Cash Flow |     | Forward basis price (per MMBtu) |     | $     |  -1.35 |     | — |     | $ |  9.33 | /MMBtu |     | $                | -0.13 | /MMBtu |
+| Electricity         |     | $                 |  33 |     | $                      | -52 |     | Discounted Cash Flow |     | Forward basis price (per MWh)   |     | $     | -21.82 |     | — |     | $ | 17.79 | /MWh   |     | $                | -5.58 | /MWh   |

@@ -1,0 +1,26 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+#### Revenue Recognition
+We generate revenue from the sale of subscriptions to customers using our cloud-based platform. The terms of our subscription agreements are primarily monthly or annual, with the majority of our revenue coming from annual subscriptions. Our customers can enter into a subscription for a committed contractual amount of usage that is apportioned ratably on a monthly basis over the term of the subscription period, a subscription for a committed contractual amount of usage that is delivered as used, or a monthly subscription based on usage. To the extent that our customers’ usage exceeds the committed contracted amounts under their subscriptions, either on a monthly basis in the case of a ratable subscription or once the entire commitment is used in the case of a delivered-as-used subscription, they are charged for their incremental usage .
+
+We account for revenue contracts with customers through the following steps:
+
+(1) identify the contract with a customer;
+
+(2) identify the performance obligations in the contract;
+
+(3) determine the transaction price;
+
+(4) allocate the transaction price to the performance obligations in the contract; and
+
+(5) recognize revenue when or as we satisfy a performance obligation.
+
+Our subscriptions are generally non-cancellable. Once we have determined the transaction price, the total transaction price is allocated to each performance obligation in the contract on a relative stand-alone selling price basis, or SSP. The determination of a relative stand-alone SSP for each distinct performance obligation requires judgment. We determine SSP for performance obligations based on overall pricing objectives, which take into consideration market conditions and customer-specific factors. This includes a review of internal discounting tables, the service(s) being sold, and customer demographics.
+
+Revenue is recognized when control of these services is transferred to customers, in an amount that reflects the consideration we expect to be entitled to receive in exchange for those services. We determine an output method to be the most appropriate measure of progress because it most faithfully represents when the value of the services is simultaneously received and consumed by the customer, and control is transferred.
+
+For committed contractual amounts of usage, revenue is recognized ratably over the term of the subscription agreement generally beginning on the date that the platform is made available to a customer. For committed contractual amount of usage that is delivered as used, a monthly subscription based on usage, or usage in excess of a ratable subscription, we recognize revenue as the services are rendered.
+
+<div align='center'>56</div>
+
+{57}------------------------------------------------

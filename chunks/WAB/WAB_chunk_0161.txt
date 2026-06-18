@@ -1,0 +1,29 @@
+[Company: WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP | Ticker: WAB | Filing: 10-K]
+
+{69}------------------------------------------------
+
+Components of deferred tax assets and liabilities were as follows:
+
+| In millions                             
+ Deferred income tax assets:             |     | December 31, 
+ 2025         |       |     | 2024 |     |
+|:----------------------------------------|:----|:-------------|------:|:----|:-----|----:|
+| Accrued expenses and reserves           |     | $            |    64 |     | $    |  38 |
+| Warranty reserve                        |     |              |    47 |     |      |  53 |
+| Deferred compensation/employee benefits |     |              |   103 |     |      |  92 |
+| Right-of-use assets                     |     |              |    94 |     |      |  74 |
+| Pension and postretirement obligations  |     |              |    14 |     |      |  13 |
+| Inventory                               |     |              |    34 |     |      |  39 |
+| Deferred revenue                        |     |              |   127 |     |      |  93 |
+| Tax credit carry forwards               |     |              |    36 |     |      |   — |
+| Net operating loss carry forwards       |     |              |   132 |     |      | 106 |
+| Other                                   |     |              |    52 |     |      |  50 |
+| Gross deferred income tax assets        |     |              |   703 |     |      | 558 |
+| Less: Valuation allowance               |     |              |   -57 |     |      | -52 |
+| Total deferred income tax assets        |     |              |   646 |     |      | 506 |
+| Deferred income tax liabilities:        |     |              |       |     |      |     |
+| Property, plant & equipment             |     |              |    55 |     |      |  64 |
+| Right-of-use liabilities                |     |              |    89 |     |      |  71 |
+| Intangible assets                       |     |              | 1,036 |     |      | 663 |
+| Total deferred income tax liabilities   |     |              | 1,180 |     |      | 798 |
+| Net deferred income tax liability       |     | $            |   534 |     | $    | 292 |

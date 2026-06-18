@@ -1,0 +1,16 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+| TABLE 38:  Home Equity Portfolio Loans Outstanding by LTV at Origination 
+ As of December 31 ($ in millions)                                        
+ Senior Liens:                                                            |     | 2025        
+ Outstanding |       |     | Weighted-Average LTV |      |   |     | 2024        
+ Outstanding |       |     | Weighted-Average LTV |      |   |
+|:-------------------------------------------------------------------------|:----|:------------|------:|:----|:---------------------|-----:|:--|:----|:------------|------:|:----|:---------------------|-----:|:--|
+| LTV ≤ 80%                                                                |     | $           | 1,228 |     |                      | 48.2 | % |     | $           | 1,147 |     |                      | 49.8 | % |
+| LTV > 80%                                                                |     |             |   125 |     |                      | 88.0 |   |     |             |   137 |     |                      | 89.1 |   |
+| Total senior liens                                                       |     | $           | 1,353 |     |                      | 52.0 | % |     | $           | 1,284 |     |                      | 54.2 | % |
+| Junior Liens:                                                            |     |             |       |     |                      |      |   |     |             |       |     |                      |      |   |
+| LTV ≤ 80%                                                                |     |             | 2,621 |     |                      | 63.3 |   |     |             | 2,085 |     |                      | 64.3 |   |
+| LTV > 80%                                                                |     |             |   872 |     |                      | 87.6 |   |     |             |   819 |     |                      | 88.2 |   |
+| Total junior liens                                                       |     | $           | 3,493 |     |                      | 69.5 | % |     | $           | 2,904 |     |                      | 71.3 | % |
+| Total                                                                    |     | $           | 4,846 |     |                      | 64.7 | % |     | $           | 4,188 |     |                      | 66.0 | % |

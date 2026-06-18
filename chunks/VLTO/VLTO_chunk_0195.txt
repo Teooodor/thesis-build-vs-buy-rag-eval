@@ -1,0 +1,14 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+Options outstanding as of December 31, 2025 are summarized below:
+
+| (in millions, except price per share and number of years) 
+ Exercise Price                                            |     | Outstanding 
+ Shares      |     |     | Average Exercise Price |       |     | Average Remaining Life (in years) |     | Exercisable 
+ Shares      |     |     | Average Exercise Price |        |
+|:----------------------------------------------------------|:----|:------------|----:|:----|:-----------------------|------:|:----|----------------------------------:|:----|:------------|----:|:----|:-----------------------|-------:|
+| $22.04to $43.78                                           |     |             | 1.1 |     | $                      | 32.87 |     |                                 2 |     |             | 1.1 |     | $                      |  32.87 |
+| $43.79to $75.81                                           |     |             | 1.1 |     |                        | 62.22 |     |                                 4 |     |             | 1.0 |     |                        |  60.46 |
+| $75.82to $86.70                                           |     |             | 1.0 |     |                        | 82.26 |     |                                 6 |     |             | 0.4 |     |                        |  82.27 |
+| $86.71to $98.00                                           |     |             | 1.1 |     |                        | 88.54 |     |                                 6 |     |             | 0.5 |     |                        |  89.83 |
+| $98.01to $102.68                                          |     |             | 1.1 |     |                        | 99.98 |     |                                 8 |     |             | 0.2 |     |                        | 100.27 |

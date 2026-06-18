@@ -1,0 +1,13 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Gross unrealized losses and fair value by type and length of time held in a continuous unrealized loss position(1) 
+ ($ in millions)                                                                                                    
+ December 31, 2025                                                                                                  
+ Fixed income securities                                                                                            |     | Less than 12 months 
+ Number of issues    |       |     | Fair value |        |     | Unrealized losses |      |     | 12 months or more 
+ Number of issues  |       |     | Fair value |        |     | Unrealized losses |      |     | Total unrealized losses |        |
+|:-------------------------------------------------------------------------------------------------------------------|:----|:--------------------|------:|:----|:-----------|-------:|:----|:------------------|-----:|:----|:------------------|------:|:----|:-----------|-------:|:----|:------------------|-----:|:----|:------------------------|-------:|
+| U.S. government and agencies                                                                                       |     |                     |    74 |     | $          | 11,840 |     | $                 |  -72 |     |                   |    54 |     | $          |    209 |     | $                 |   -3 |     | $                       |    -75 |
+| Municipal                                                                                                          |     |                     |   106 |     |            |    640 |     |                   |   -6 |     |                   |   527 |     |            |  1,423 |     |                   |  -55 |     |                         |    -61 |
+| Corporate                                                                                                          |     |                     |   530 |     |            |  3,933 |     |                   |  -49 |     |                   |   640 |     |            |  3,677 |     |                   | -185 |     |                         |   -234 |
+| Foreign government                                                                                                 |     |                     |    77 |     |            |    553 |     |                   |   -9 |     |                   |    53 |     |            |     40 |     |                   |   -8 |     |                         |    -17 |

@@ -1,0 +1,20 @@
+[Company: HERSHEY CO | Ticker: HSY | Filing: 10-K]
+
+| December 31,                              |     | 2025 |          |     | 2024 |          |
+|:------------------------------------------|:----|:-----|---------:|:----|:-----|---------:|
+| Deferred tax assets:                      |     |      |          |     |      |          |
+| Post-retirement benefit obligations       |     | $    |   26,692 |     | $    |   23,503 |
+| Accrued expenses and other reserves       |     |      |   99,106 |     |      |   83,263 |
+| Stock-based compensation                  |     |      |   15,986 |     |      |   16,656 |
+| Lease liabilities                         |     |      |   95,415 |     |      |   98,915 |
+| Accrued trade promotion reserves          |     |      |   20,890 |     |      |   18,706 |
+| Net operating loss carryforwards          |     |      |  134,203 |     |      |   98,159 |
+| Capital loss carryforwards                |     |      |    8,453 |     |      |    8,002 |
+| Other                                     |     |      |   54,258 |     |      |   87,525 |
+| Gross deferred tax assets                 |     |      |  455,003 |     |      |  434,729 |
+| Valuation allowance                       |     |      | -145,052 |     |      | -117,239 |
+| Total deferred tax assets                 |     |      |  309,951 |     |      |  317,490 |
+| Deferred tax liabilities:                 |     |      |          |     |      |          |
+| Property, plant and equipment, net        |     |      |  334,995 |     |      |  295,911 |
+| Acquired intangibles                      |     |      |  418,073 |     |      |  254,884 |
+| Lease ROU assets                          |     |      |   74,448 |     |      |   78,852 |

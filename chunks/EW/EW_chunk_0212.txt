@@ -1,0 +1,19 @@
+[Company: Edwards Lifesciences Corp | Ticker: EW | Filing: 10-K]
+
+The fair value of each option award and employee stock purchase subscription is estimated on the date of grant using the Black-Scholes option valuation model that uses the assumptions noted in the following tables. The risk-free interest rate is estimated using the United States Treasury yield curve and is based on the expected term of the award. Expected volatility is estimated based on a blend of the weighted-average of the historical volatility of Edwards Lifesciences' stock and the implied volatility from traded options on Edwards Lifesciences' stock. The expected term of awards granted is estimated from the vesting period of the award, as well as historical exercise behavior, and represents the period of time that awards granted are expected to be outstanding. The Company uses historical data to estimate forfeitures and has estimated an annual forfeiture rate of 5.7%.
+
+The Black-Scholes option pricing model was used with the following weighted-average assumptions for options granted during the following periods:
+
+Option Awards
+
+|                         |     | Years Ended December 31, |       |      |     |      |       |      |     |      |       |      |
+|                         |     |                     2025 |       |      |     | 2024 |       |      |     | 2023 |       |      |
+| Risk-free interest rate |     |                          |   4.0 |    % |     |      |   4.5 |    % |     |      |   3.4 |    % |
+| Expected dividend yield |     |                          |       | None |     |      |       | None |     |      |       | None |
+| Expected volatility     |     |                          |  34.1 |    % |     |      |  30.9 |    % |     |      |  32.8 |    % |
+| Expected term (years)   |     |                          |       |  5.3 |     |      |       |  5.3 |     |      |       |  5.1 |
+| Fair value, per share   |     |                        $ | 28.38 |      |     |    $ | 31.14 |      |     |    $ | 30.97 |      |
+
+The Black-Scholes option pricing model was used with the following weighted-average assumptions for ESPP subscriptions granted during the following periods:
+
+ESPP

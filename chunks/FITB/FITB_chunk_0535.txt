@@ -1,0 +1,24 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+| ($ in millions)                          
+ Deferred tax assets:                     |     | 2025 |       |     | 2024 |       |
+|:-----------------------------------------|:----|:-----|------:|:----|:-----|------:|
+| Other comprehensive income               |     | $    |   973 |     |      | 1,459 |
+| Allowance for loan and lease losses      |     |      |   473 |     |      |   494 |
+| Loan origination fees and costs          |     |      |   188 |     |      |   199 |
+| Deferred compensation                    |     |      |   117 |     |      |   115 |
+| Reserves                                 |     |      |    33 |     |      |    38 |
+| Reserves for unfunded commitments        |     |      |    33 |     |      |    28 |
+| State deferred taxes                     |     |      |    25 |     |      |    35 |
+| State net operating loss carryforwards   |     |      |    10 |     |      |     6 |
+| Federal net operating loss carryforwards |     |      |     1 |     |      |     7 |
+| Other                                    |     |      |   103 |     |      |   138 |
+| Total deferred tax assets                |     | $    | 1,956 |     |      | 2,519 |
+| Deferred tax liabilities:                |     |      |       |     |      |       |
+| Lease financing                          |     | $    |   660 |     |      |   583 |
+| MSRs and related economic hedges         |     |      |   161 |     |      |   153 |
+| Bank premises and equipment              |     |      |   111 |     |      |    76 |
+| Goodwill and intangible assets           |     |      |    61 |     |      |    64 |
+| Other                                    |     |      |   101 |     |      |   216 |
+| Total deferred tax liabilities           |     | $    | 1,094 |     |      | 1,092 |
+| Total net deferred tax asset             |     | $    |   862 |     |      | 1,427 |

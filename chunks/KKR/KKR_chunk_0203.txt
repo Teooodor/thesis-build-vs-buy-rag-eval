@@ -1,0 +1,18 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+| ($ in thousands)                                |     |       Years Ended 
+ December 31, 2025 |     | December 31, 2024 |     |   Change |
+|:------------------------------------------------|:----|------------------:|:----|------------------:|:----|---------:|
+| Equity Index Options                            |     |          $926,268 |     |          $567,543 |     | $358,725 |
+| Interest Rate Contracts                         |     |            86,222 |     |          -569,315 |     |  655,537 |
+| Funds Withheld Payable Embedded Derivatives     |     |          -521,690 |     |           350,241 |     | -871,931 |
+| Foreign Exchange and Other Derivative Contracts |     |          -190,055 |     |           121,716 |     | -311,771 |
+| Equity Futures Contracts                        |     |           -51,443 |     |           -87,484 |     |   36,041 |
+| Funds Withheld Receivable Embedded Derivatives  |     |           -47,029 |     |            37,226 |     |  -84,255 |
+| Net Gains (Losses) on Derivative Instruments    |     |           202,273 |     |           419,927 |     | -217,654 |
+| Net Other Investment Gains (Losses)             |     |        -1,243,343 |     |        -1,843,013 |     |  599,670 |
+| Net Investment-Related Gains (Losses)           |     |      $(1,041,070) |     |      $(1,423,086) |     | $382,016 |
+
+{95}------------------------------------------------
+
+96

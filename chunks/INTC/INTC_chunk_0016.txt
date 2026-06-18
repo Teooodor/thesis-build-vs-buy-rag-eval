@@ -1,0 +1,17 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+| Expanding Our Market Opportunities |
+
+We aim to leverage our engineering and design expertise to develop purpose-built ASICs and GPUs for customers to address the expanding variety of AI-driven compute workloads. In 2025, we unified our horizontal engineering functions into a central engineering group to drive efficiencies across foundational IP development, test chip design, EDA tools and design platforms to help us deliver the combination of infrastructure and software needed for agentic AI workloads, which require integration across multiple models and compute types. With this new internal consolidation of capabilities, we also aim to develop an ASICs and design services business to deliver purpose-built silicon for a broad range of external customers. The goal is to both extend the reach of our core x86 IP and leverage our design strengths to deliver an array of solutions from general purpose to workload-optimized computing.
+
+Inference AI, agentic AI and physical AI workloads are rapidly emerging areas that we expect may ultimately represent larger market opportunities than the generative AI workloads that have been the core area of AI technology growth over the last few years. We aim to partner with an array of incumbent and developing companies defining these emerging areas and position our x86 platform to be their platform of choice. We also aim to participate in these emerging areas through our continued development of our Xeon, AI PCs, Arc GPUs and our open software stack, as well as by developing successive generations of inference-optimized GPUs on a targeted annual cadence that feature enhanced memory and bandwidth to meet enterprise needs.
+
+Finally, our strategy includes combining our IP and SoC development capabilities with our leading-edge manufacturing know-how to provide differentiated and full-service semiconductor solutions.
+
+| Our Strategy |     | 5 |
+
+{7}------------------------------------------------
+
+| Our Business |
+
+We are a global leader in the design and manufacturing of CPUs and other semiconductor products. Our products are designed and marketed by our Intel Products business, which includes our CCG and DCAI operating segments, and are manufactured by our Intel Foundry operating segment and third-party suppliers. Our Intel Foundry operating segment also offers semiconductor design and manufacturing services to external customers. We leverage our talent, IP, manufacturing assets and other resources to run our business and execute our strategic priorities.

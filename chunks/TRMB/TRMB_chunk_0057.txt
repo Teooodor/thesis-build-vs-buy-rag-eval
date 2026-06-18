@@ -1,0 +1,18 @@
+[Company: TRIMBLE INC. | Ticker: TRMB | Filing: 10-K]
+
+## Item 1C. Cybersecurity
+The Company takes a multifaceted approach to assessing, identifying, and managing material risks from cybersecurity threats. The cybersecurity risk management processes described below are integrated into the Company’s overall risk management system.
+
+Each Trimble business has identified a dedicated expert to assess vulnerabilities, calculate risks, and determine where risk mitigation efforts are needed. These experts work with the Company’s Chief Information Security Officer (“CISO”) and alongside product engineering personnel, to review technical risk data that comes from our central risk tracking system, prioritize risk mitigation activities, and manage other risk management processes. We employ a variety of security protections in our digital systems, including access controls and logging, denial of service protection, and automated intrusion-prevention tools. We have a cybersecurity awareness program which covers topics such as phishing, social networking safety, password security, and mobile device usage. We have an information security training program, including an annual program of general security awareness for all employees and developer training throughout the year. We also conduct regular phishing simulations, with follow-up training as needed, for employees and contractors. We maintain an information security risk insurance policy.
+
+As part of our product development activities, we have implemented the Trimble Secure Development Life Cycle (“TSDLC”), which uses overlapping security activities and controls to build robust security into the cloud-based products and services we provide, some of which are also deployed across our own IT infrastructure. TSLDC includes vulnerability scanning, intrusion prevention, tracking of security metrics, and code analysis vulnerability tools. Over 100 of our products are certified to ISO/IEC
+
+<div align='center'>23</div>
+
+{27}------------------------------------------------
+
+27001:2013, which addresses secure information, resilience to cyber-attacks, existence of a centrally managed framework, organization-wide protection, responses to evolving security threats, and protection of data.
+
+Core information technology systems supporting our business operations are backed up and stored outside of our network infrastructure. Our cloud-based systems, including products we sell, utilize configurations for backup designed to prevent data from being destroyed as a result of a cyber event.
+
+We implement controls and procedures designed to measure and mitigate risk with third-party vendors and business partners who have access to sensitive information, including conducting a security risk assessment. Identified security risks are remediated or documented, and in some cases, the business relationship may be ended or not pursued. We also perform a vendor security assessment process for purchases over a certain minimum threshold.

@@ -1,0 +1,9 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+| 95*      |     | Mine Safety Disclosures.                                                                                                                                                                                                          |
+| 97       |     | Recoupment of Compensation Policy.                                                                                                                                                                                                |
+| 101.INS* |     | XBRL Instance Document - the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document.                                                                   |
+| 101.SCH* |     | XBRL Schema Document.                                                                                                                                                                                                             |
+| 101.CAL* |     | XBRL Calculation Linkbase Document.                                                                                                                                                                                               |
+| 101.LAB* |     | XBRL Label Linkbase Document.                                                                                                                                                                                                     |
+| 101.PRE* |     | XBRL Presentation Linkbase Document.                                                                                                                                                                                              |

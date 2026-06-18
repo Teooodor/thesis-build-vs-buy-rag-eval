@@ -1,0 +1,15 @@
+[Company: AbbVie Inc. | Ticker: ABBV | Filing: 10-K]
+
+Weighted-Average Assumptions Used in Determining Net Periodic Benefit Cost
+
+| years ended December 31                          |     | 2025 |     |   |     | 2024 |     |   |     | 2023 |     |   |
+|:-------------------------------------------------|:----|:-----|----:|:--|:----|:-----|----:|:--|:----|:-----|----:|:--|
+| Defined benefit plans                            |     |      |     |   |     |      |     |   |     |      |     |   |
+| Discount rate for determining service cost       |     |      | 5.4 | % |     |      | 4.8 | % |     |      | 5.0 | % |
+| Discount rate for determining interest cost      |     |      | 5.2 | % |     |      | 4.8 | % |     |      | 4.9 | % |
+| Expected long-term rate of return on plan assets |     |      | 7.6 | % |     |      | 7.5 | % |     |      | 7.3 | % |
+| Expected rate of change in compensation          |     |      | 4.1 | % |     |      | 4.4 | % |     |      | 4.8 | % |
+| Cash balance interest crediting rate             |     |      | 4.0 | % |     |      | 4.4 | % |     |      | 2.7 | % |
+| Other post-employment plans                      |     |      |     |   |     |      |     |   |     |      |     |   |
+| Discount rate for determining service cost       |     |      | 5.9 | % |     |      | 5.2 | % |     |      | 5.3 | % |
+| Discount rate for determining interest cost      |     |      | 5.5 | % |     |      | 4.9 | % |     |      | 5.1 | % |

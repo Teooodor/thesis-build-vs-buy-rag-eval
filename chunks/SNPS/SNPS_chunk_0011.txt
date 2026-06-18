@@ -1,0 +1,17 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+### Background
+In today’s era of pervasive intelligence, we have seen an acceleration in innovation cycles and a growing opportunity for Synopsys. The proliferation of silicon to power our digital world, where technology is omnipresent and interconnected, means computing is being reinvented with the rise of AI and software-defined systems. In turn, this is driving an increase in the activity of new and existing chip and system design companies around the world.
+
+These developments are accompanied by increasing complexity. It is now common for a single chip to combine many components (processor, communications, memory, custom logic, input/output) and embedded software into a single system-on-chip (SoC), requiring highly complex chip designs. The most complex chips today contain more
+
+<div align='center'>3</div>
+
+{6}------------------------------------------------
+
+#### Table of Contents
+than a billion transistors. Transistors are the basic building blocks for ICs, each of which may have features that are less than 1/1,000th the diameter of a human hair.
+
+These devices are manufactured using masks to direct beams of light onto a wafer of silicon. At such small dimensions, the wavelength of light itself can become an obstacle to production, proving too big to create such dense features and requiring creative and complicated new approaches. Designers have turned to new manufacturing techniques to solve these problems, such as multiple-patterning lithography, FinFET 3D transistors and Gate-All-Around Field-Effect transistor structures, which in turn have introduced new challenges to design and production.
+
+The rise of silicon-powered intelligent devices and AI has increased demand for chips and systems with greater functionality and performance, reduced size and lower power consumption. Our customers, who design silicon and software-defined systems, are facing intense pressure to deliver innovative offerings in shorter timeframes and at lower prices. In other words, innovation in chip and systems design often hinges on providing products “better,” “sooner,” and “cheaper” than competitors. The design of these chips and systems is extremely complex and demands engineering solutions with a deeper integration of electronics and physics, enhanced by AI. Over the past several years, market verticals including AI, 5G, automotive and cloud computing infrastructure have contributed to the ongoing demand for our products and services. With ANSYS, Inc, (Ansys) now part of Synopsys, we can maximize the capabilities of product R&D teams broadly enabling them to rapidly innovate AI-powered products.

@@ -1,0 +1,14 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+### Notes to consolidated financial statements
+| December 31, 2024 (in millions)                                                   |     | Fair value hierarchy 
+ Level 1              |         |     | Level 2 |           |     | Level 3 |        |     | Derivative netting adjustments(f) |          |     | Total fair value |           |
+|:----------------------------------------------------------------------------------|:----|:---------------------|--------:|:----|:--------|----------:|:----|:--------|-------:|:----|:----------------------------------|---------:|:----|:-----------------|----------:|
+| Federal funds sold and securities purchased under resale agreements               |     | $                    |       — |     | $       |   286,771 |     | $       |      — |     | $                                 |        — |     | $                |   286,771 |
+| Securities borrowed                                                               |     |                      |       — |     |         |    83,962 |     |         |      — |     |                                   |        — |     |                  |    83,962 |
+| Trading assets:                                                                   |     |                      |         |     |         |           |     |         |        |     |                                   |          |     |                  |           |
+| Debt instruments:                                                                 |     |                      |         |     |         |           |     |         |        |     |                                   |          |     |                  |           |
+| Mortgage-backed securities:                                                       |     |                      |         |     |         |           |     |         |        |     |                                   |          |     |                  |           |
+| U.S. GSEs and government agencies(a)                                              |     |                      |       — |     |         |   104,312 |     |         |    488 |     |                                   |        — |     |                  |   104,800 |
+| Residential – nonagency                                                           |     |                      |       — |     |         |     2,282 |     |         |      5 |     |                                   |        — |     |                  |     2,287 |
+| Commercial – nonagency                                                            |     |                      |       — |     |         |     1,283 |     |         |     10 |     |                                   |        — |     |                  |     1,293 |

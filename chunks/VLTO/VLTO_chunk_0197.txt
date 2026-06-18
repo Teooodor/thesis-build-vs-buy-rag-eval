@@ -1,0 +1,25 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+<div align='center'>83</div>
+
+{86}------------------------------------------------
+
+The following summarizes information on unvested RSU activity:
+
+| (in millions, except weighted average grant-date fair value) 
+ Unvested as of January 1, 2023                               |     | Number of RSUs |    — |     | Weighted Average      
+ Grant-Date Fair Value |      — |
+|:-------------------------------------------------------------|:----|:---------------|-----:|:----|:----------------------|-------:|
+| Awards from Former Parent plan                               |     |                |  1.0 |     |                       |  76.38 |
+| Granted                                                      |     |                |  0.1 |     |                       |  76.19 |
+| Vested                                                       |     |                | -0.1 |     |                       |  80.20 |
+| Forfeited                                                    |     |                |    — |     |                       |  77.93 |
+| Unvested as of December 31, 2023                             |     |                |  1.0 |     | $                     |  76.23 |
+| Granted                                                      |     |                |  0.5 |     |                       |  95.60 |
+| Vested                                                       |     |                | -0.4 |     |                       |  71.07 |
+| Forfeited                                                    |     |                | -0.1 |     |                       |  81.19 |
+| Unvested as of December 31, 2024                             |     |                |  1.0 |     | $                     |  86.45 |
+| Granted                                                      |     |                |  0.6 |     |                       | 107.71 |
+| Vested                                                       |     |                | -0.3 |     |                       |  79.46 |
+| Forfeited                                                    |     |                | -0.1 |     |                       |  88.73 |
+| Unvested as of December 31, 2025                             |     |                |  1.2 |     | $                     |  97.38 |

@@ -1,0 +1,13 @@
+[Company: Zoetis Inc. | Ticker: ZTS | Filing: 10-K]
+
+E. Performance-Vesting Restricted Stock Units (PSUs)
+
+Performance-vesting restricted stock units, which are granted to eligible senior management, represent the right to receive a share of our common stock that is subject to a risk of forfeiture until the restrictions lapse, which include continued employment through the end of the vesting period and the attainment of performance goals. PSUs represent the right to receive shares of our common stock in the future (or cash determined by reference to the value of our common stock).
+
+PSUs are accounted for using a Monte Carlo simulation model. Beginning in 2025, the units underlying the PSUs will be earned and vested over a three-year performance period as measured by two metrics, each of which is subject to an independent achievement condition: (1) a market condition comprising the total shareholder return of the company in comparison to the total shareholder return of the companies comprising the S&P 500 Health Care index at the start of the performance period, excluding companies that during the performance period are acquired or no longer publicly traded (Relative TSR); and (2) a performance condition comprising the company's three-year average annual operational revenue growth ("revenue growth"). PSUs that are earned and vested based upon a market condition are accounted for at fair-value using a Monte Carlo simulation model and PSUs that are earned and vested based upon a performance condition are accounted for at fair-value using the closing price of Zoetis common stock on the date of grant. The Monte Carlo weighted-average fair value was estimated based on volatility assumptions of Zoetis common stock and an average of the S&P 500 Health Care index companies, which were 27.6% and 29.8%, respectively, in 2025, and the Monte Carlo weighted-average fair value was estimated based on volatility assumptions of Zoetis common stock and an average of peer companies which were 26.2% and 30.6%, respectively, in 2024. Depending on the company’s Relative TSR performance and the company's revenue growth performance at the end of the performance period, the recipient may earn between 0% and 200% of the target number of units. Vested units, including dividend equivalent units, are paid in shares of the company’s common stock. PSU values are amortized on a straight-line basis over the vesting term.
+
+<div align='center'>87 |</div>
+
+{89}------------------------------------------------
+
+The following table provides an analysis of PSU activity for the year ended December 31, 2025:

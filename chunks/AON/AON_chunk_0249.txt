@@ -1,0 +1,17 @@
+[Company: Aon plc | Ticker: AON | Filing: 10-K]
+
+|                                | Asset Category |   | Balance at December 31, 2024 |     | Fair Value Measurements Using | Quoted Prices in Active Markets for Identical Assets 
+                                            (Level 1) |     |   | Significant Other Observable Inputs 
+                           (Level 2) |     |   | Significant Unobservable Inputs 
+ (Level 3)                       |
+|:-------------------------------|:---------------|:--|-----------------------------:|:----|:------------------------------|-----------------------------------------------------:|:----|:--|------------------------------------:|:----|:--|:--------------------------------|
+| Cash and cash equivalents(1)   |                | $ |                           14 |     | $                             |                                                   14 |     | $ |                                   — |     | $ | —                               |
+| Equity investments:            |                |   |                              |     |                               |                                                      |     |   |                                     |     |   |                                 |
+| Equity securities              |                |   |                            — |     |                               |                                                    — |     |   |                                   — |     |   | —                               |
+| Equity derivatives             |                |   |                            — |     |                               |                                                    — |     |   |                                   — |     |   | —                               |
+| Pooled funds(2)                |                |   |                          427 |     |                               |                                                    — |     |   |                                   — |     |   | —                               |
+| Fixed income investments:      |                |   |                              |     |                               |                                                      |     |   |                                     |     |   |                                 |
+| Corporate bonds                |                |   |                           92 |     |                               |                                                    — |     |   |                                  92 |     |   | —                               |
+| Government and agency bonds    |                |   |                          252 |     |                               |                                                  218 |     |   |                                  34 |     |   | —                               |
+| Fixed Income Derivatives       |                |   |                            3 |     |                               |                                                    — |     |   |                                   3 |     |   | —                               |
+| Pooled funds(2)                |                |   |                          339 |     |                               |                                                    — |     |   |                                   — |     |   | —                               |

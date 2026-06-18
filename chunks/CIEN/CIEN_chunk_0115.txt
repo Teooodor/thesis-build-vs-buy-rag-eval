@@ -1,0 +1,17 @@
+[Company: CIENA CORP | Ticker: CIEN | Filing: 10-K]
+
+Ciena estimates the fair value of stock units subject to performance-based vesting conditions, other than total stockholder return, by assuming the satisfaction of any performance-based objectives at the “target” level and multiplying the corresponding number of shares earned based upon such achievement by the closing price per share of Ciena common stock on the grant date. Share-based compensation expense, for such stock units is recognized over the performance period, using graded vesting, which considers each performance period or tranche separately, based on Ciena’s determination of whether it is probable that the performance targets will be achieved in the Consolidated Statements of Operations. At the end of each reporting period, Ciena reassesses the probability of achieving the performance targets and the performance period required to meet those targets. In the event of a forfeiture of an award, the expense related to the unvested portion of that award is reversed.
+
+<div align='center'>52</div>
+
+{52}------------------------------------------------
+
+Ciena estimates the fair value of performance based stock units subject to total stockholder return as compared to an index of peer companies using a Monte Carlo simulation valuation model on the date of grant and recognizes the related share-based compensation expense over the performance period. Ciena reverses share-based compensation expense on performance based awards subject to total stockholder return only when the requisite service period is not reached.
+
+Ciena measures and recognizes compensation expense for share-based awards and employee stock purchases related to its employee stock purchase plan based on estimated fair values on the date of grant. Ciena estimates the fair value of such purchases using the Black-Scholes option-pricing model.See Note 23 below.
+
+Income Taxes
+
+Ciena accounts for income taxes using an asset and liability approach. This approach recognizes deferred tax assets and liabilities for the expected future tax consequences attributable to differences between the carrying amounts of assets and liabilities for financial reporting purposes and their respective tax bases, and for operating loss and tax credit carryforwards. In estimating future tax consequences, Ciena considers all expected future events other than the enactment of changes in tax laws or rates. Valuation allowances are provided if, based on the weight of the available evidence, it is more likely than not that some or all of the deferred tax assets will not be realized. Ciena classifies interest and penalties related to uncertain tax positions as a component of income tax expense.
+
+Ciena is required to record excess tax benefits or tax deficiencies related to stock-based compensation as income tax benefit or expense when share-based awards vest or are settled.

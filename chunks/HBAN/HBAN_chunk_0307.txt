@@ -1,0 +1,24 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+• a qualifying hedge of Huntington’s investment in non-U.S. dollar functional currency entities (net investment hedge).
+
+#### 2025 Form 10-K111
+{111}------------------------------------------------
+
+Changes in the fair value of a derivative that has been designated and qualifies as a fair value hedge, along with the changes in the fair value of the hedged asset or liability that is attributable to the hedged risk, are recorded in current period earnings. Changes in the fair value of a derivative that has been designated and qualifies as a cash flow hedge are recorded in other comprehensive income, net of income taxes, and reclassified into earnings in the period during which the hedged item affects earnings. Changes in the fair value of derivatives that have been designated as net investment hedges are recorded in other comprehensive income, net of income taxes, and reclassified into earnings during the period the foreign entity is substantially liquidated or other elements of the currency translation adjustment are reclassified into earnings. Changes in the fair value of derivatives which do not qualify for hedge accounting are reported in current period earnings.
+
+For those derivatives to which hedge accounting is applied, Huntington formally documents the hedging relationship and the risk management objective and strategy for undertaking the hedge. This documentation identifies the hedging instrument, the hedged item or transaction, the nature of the risk being hedged, and, unless the hedge meets all of the criteria to assume there is no ineffectiveness, the method that will be used to assess the effectiveness of the hedging instrument. Huntington typically assesses effectiveness using statistical regression at inception and on an ongoing basis.
+
+Hedge accounting is discontinued prospectively when:
+
+• the derivative is no longer effective or expected to be effective in offsetting changes in the fair value, cash flows or changes in net investment of a hedged item (including firm commitments or forecasted transactions);
+
+• the derivative expires, is sold, terminated, or exercised;
+
+• the forecasted transaction is no longer probable of occurring by the end of the originally specified time period;
+
+• the hedged firm commitment no longer meets the definition of a firm commitment; or
+
+• the designation of the derivative as a hedging instrument is removed.
+
+When hedge accounting is discontinued and the derivative no longer qualifies as an effective fair value, cash flow or net investment hedge, the derivative continues to be carried on the balance sheet at fair value and changes in fair value will be recorded in current period earnings unless re-designated.

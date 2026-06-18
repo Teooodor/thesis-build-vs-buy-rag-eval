@@ -1,0 +1,15 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+As of December 31, 2024, there were no open CDS positions. The Company sells credit protection through contracts on standardized credit indices (“CDX”), generally investment grade, which are centrally cleared through a registered Derivatives Clearing Organization, and in return receives periodic premiums through the expiration or termination of the contract. A CDX is utilized to take a position on multiple (generally 125) reference entities. Credit events are typically defined as bankruptcy, failure to pay, or restructuring, depending on the nature of the reference entities. When a credit event occurs for a reference entity within the index, the affected name is removed from the index, and the contract continues until expiration. Settlement is conducted through an auction process, whereby the Company pays the difference between the contract’s notional amount and the final recovery value of the reference obligation as determined by the auction. The maximum payout on a CDX is the contract notional amount. Off-balance sheet financial instruments Commitments to invest, commitments to purchase private placement securities, commitments to fund loans, financial guarantees and credit guarantees have off-balance sheet risk because their contractual amounts are not recorded in the Company’s Consolidated Statements of Financial Position.
+
+The Allstate Corporation 129
+
+{131}------------------------------------------------
+
+2025 Form 10-K Notes to Consolidated Financial Statements
+
+| Contractual amounts of off-balance sheet financial instruments | ($ in millions) | As of December 31, |  2025 |     |   |  2024 |
+|:---------------------------------------------------------------|:----------------|:-------------------|------:|:----|:--|------:|
+| Commitments to invest in limited partnership interests         |                 | $                  | 3,244 |     | $ | 3,345 |
+| Private placement commitments                                  |                 |                    |    74 |     |   |    29 |
+| Other loan commitments                                         |                 |                    |    14 |     |   |    16 |

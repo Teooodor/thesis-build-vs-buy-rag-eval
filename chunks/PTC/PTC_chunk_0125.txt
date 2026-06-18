@@ -1,0 +1,17 @@
+[Company: PTC INC. | Ticker: PTC | Filing: 10-K]
+
+{57}------------------------------------------------
+
+We enter into contracts that include combinations of licenses, support, cloud-based offerings, and professional services, each of which are accounted for as separate performance obligations with differing revenue recognition patterns referenced below.
+
+| Performance Obligation                             |     | When Performance Obligation is Typically Satisfied                                                                                                |
+| Term-based subscriptions                           |     |                                                                                                                                                   |
+| On-premises software licenses                      |     | Point in Time: Upon the later of when the software is made available or the subscription term commences                                           |
+| Support and cloud-based offerings (including SaaS) |     | Over Time: Ratably over the contractual term; commencing upon the later of when the software is made available or the subscription term commences |
+| Perpetual software licenses                        |     | Point in Time: When the software is made available                                                                                                |
+| Support for perpetual software licenses            |     | Over Time: Ratably over the contractual term                                                                                                      |
+| Professional services                              |     | Over Time: As services are provided                                                                                                               |
+
+Judgments and Estimates
+
+Our contracts with customers for subscriptions typically include commitments to transfer term-based, on-premises software licenses bundled with support and/or cloud services. Significant judgment is used in determining the performance obligations related to these bundled products and services. On-premises software is determined to be a distinct performance obligation from support which is sold for the same term of the subscription. For subscription arrangements which include cloud services and on-premises licenses, we assess whether the cloud component is highly interrelated with the on-premises term-based software licenses. Other than a limited population of subscriptions, the cloud component is not currently deemed to be interrelated with the on-premises term software and, as a result, cloud services are accounted for as a distinct performance obligation from the software and support components of the subscription.

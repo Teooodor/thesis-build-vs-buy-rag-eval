@@ -1,0 +1,23 @@
+[Company: FACTSET RESEARCH SYSTEMS INC | Ticker: FDS | Filing: 10-K]
+
+• Common stock purchased by eligible employees under the FactSet Research Systems Inc. Employee Stock Purchase Plan as Amended and Restated (the "ESPP").
+
+We measure and recognize stock-based compensation expense for all stock-based awards and purchases of common stock under the ESPP based on their estimated grant date fair value.
+
+We utilize a lattice-binomial option-pricing model ("binomial model") to estimate the grant date fair value for our employee stock options and the Black-Scholes model to estimate the grant date fair value for non-employee director stock options and common stock purchased by eligible employees under our ESPP.
+
+Both the binomial model and Black-Scholes model involve certain estimates and assumptions such as:
+
+• Risk-free interest rate - based on the United States ("U.S.") Treasury yield curve in effect at the time of grant with maturities equal to the expected terms of the stock-based awards granted.
+
+• Expected life - the weighted average period the stock-based awards are expected to remain outstanding.
+
+• Expected volatility - based on a blend of historical volatility of the stock-based award's useful life and the weighted average implied volatility for call option contracts traded in the 90 days preceding the stock-based award's valuation date.
+
+• Dividend yield - the expectation of dividend payouts based on our history.
+
+The binomial model also incorporates market conditions, vesting restrictions and exercise patterns.
+
+For RSUs and PSUs (collectively, "Restricted Stock Awards"), the grant date fair value is measured by reducing the grant date price of our common stock by the present value of expected future dividend payments on the underlying stock during the requisite service period, discounted at the appropriate risk-free interest rate. The number of PSUs granted assumes target-level achievement of the specified performance levels within the payout range. The ultimate number of common shares that may be earned pursuant to our PSU awards depends on the level of our achievement of stated financial performance objectives.
+
+Stock-based compensation expense for stock option and RSU awards is recognized over the requisite service period using the straight-line method. For these awards, the amount of stock-based compensation expense recognized on any date is at least equal to the vested portion of the award on that date.

@@ -1,0 +1,22 @@
+[Company: AES CORP | Ticker: AES | Filing: 10-K]
+
+15. LEASES
+
+LESSEE — The following table summarizes the amounts recognized on the Consolidated Balance Sheets related to lease asset and liability balances as of the dates indicated (in millions):
+
+|                                          |     |                                            | Consolidated Balance Sheet Classification |   | December 31, 2025 |     |   | December 31, 2024 |
+|:-----------------------------------------|:----|:-------------------------------------------|:------------------------------------------|:--|------------------:|:----|:--|------------------:|
+| Assets                                   |     |                                            |                                           |   |                   |     |   |                   |
+| Right-of-use assets — finance leases     |     | Property, plant, and equipment, net        |                                           | $ |               676 |     | $ |               547 |
+| Right-of-use assets — operating leases   |     | Other noncurrent assets                    |                                           |   |               369 |     |   |               372 |
+| Total right-of-use assets                |     |                                            |                                           | $ |             1,045 |     | $ |               919 |
+| Liabilities                              |     |                                            |                                           |   |                   |     |   |                   |
+| Finance lease liabilities (current)      |     | Non-recourse debt (current liabilities)    |                                           | $ |                21 |     | $ |                18 |
+| Finance lease liabilities (noncurrent)   |     | Non-recourse debt (noncurrent liabilities) |                                           |   |               714 |     |   |               553 |
+| Total finance lease liabilities          |     |                                            |                                           |   |               735 |     |   |               571 |
+| Operating lease liabilities (current)    |     | Accrued and other liabilities              |                                           |   |                36 |     |   |                26 |
+| Operating lease liabilities (noncurrent) |     | Other noncurrent liabilities               |                                           |   |               394 |     |   |               392 |
+| Total operating lease liabilities        |     |                                            |                                           |   |               430 |     |   |               418 |
+| Total lease liabilities                  |     |                                            |                                           | $ |             1,165 |     | $ |               989 |
+
+The following table summarizes supplemental balance sheet information related to leases as of the dates indicated:

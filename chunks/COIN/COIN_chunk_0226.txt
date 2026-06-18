@@ -1,0 +1,40 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+We identified crypto assets in cold storage as a critical audit matter due to the nature and extent of audit effort required to obtain sufficient appropriate audit evidence to address the risks of material misstatement related to the existence and rights & obligations of crypto assets in cold storage. The nature and extent of audit effort required to address the matter includes significant involvement of more experienced engagement team members and discussions and consultations with subject matter experts related to the matter.
+
+How the Critical Audit Matter Was Addressed in the Audit
+
+Our audit procedures related to crypto assets in cold storage included the following, among others:
+
+• We consulted with subject matter experts regarding our planned audit response to address risks of material misstatement of crypto assets in cold storage.
+
+• We tested the effectiveness of controls within the Company’s private key management process including controls related to physical access, key generation, and segregation of duties across the processes.
+
+• We tested the effectiveness of management’s reconciliation control of internal books and records to external blockchains.
+
+• We tested the effectiveness of management’s control to record corporate crypto asset balances separately from customer crypto asset balances.
+
+• We tested the effectiveness of controls within the processes of customer crypto asset deposits and customer crypto asset withdrawals.
+
+• We obtained evidence corporate crypto asset balances are appropriately recorded separately from customer crypto assets.
+
+• We utilized our proprietary audit tool to independently obtain evidence from public blockchains to test the existence of crypto asset balances.
+
+• We obtained evidence that management has control of the private keys required to access crypto assets in cold storage through a combination of decoding cryptographic messages signed using selected private keys or through observing the movement of selected crypto assets.
+
+/s/ Deloitte & Touche, LLP
+
+San Francisco, California
+
+February 12, 2026
+
+We have served as the Company’s auditor since 2020.
+
+<div align='center'>113</div>
+
+{114}------------------------------------------------
+
+### REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+To the shareholders and the Board of Directors of Coinbase Global, Inc.
+
+Opinion on Internal Control over Financial Reporting

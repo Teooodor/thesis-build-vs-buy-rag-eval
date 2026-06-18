@@ -1,0 +1,25 @@
+[Company: Hilton Worldwide Holdings Inc. | Ticker: HLT | Filing: 10-K]
+
+The following table summarizes the activity of our RSUs during the year ended December 31, 2025:
+
+|                                     |     | Number of Shares 
+ (in thousands)   |      |     | Weighted Average Grant Date Fair Value per Share |        |
+|:------------------------------------|:----|:-----------------|-----:|:----|:-------------------------------------------------|-------:|
+| Outstanding as of December 31, 2024 |     |                  |  922 |     | $                                                | 175.37 |
+| Granted                             |     |                  |  398 |     |                                                  | 259.01 |
+| Vested                              |     |                  | -483 |     |                                                  | 166.96 |
+| Forfeited                           |     |                  |  -39 |     |                                                  | 207.65 |
+| Outstanding as of December 31, 2025 |     |                  |  798 |     |                                                  | 220.64 |
+
+Options
+
+The following table provides information about our option grants:
+
+|                                                              |     | Year Ended December 31, |   2025 |     |   |   2024 |     |   |   2023 |
+|:-------------------------------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+| Number of options granted (in thousands)                     |     |                         |    220 |     |   |    264 |     |   |    341 |
+| Weighted average exercise price per share                    |     | $                       | 257.51 |     | $ | 203.95 |     | $ | 146.18 |
+| Weighted average grant date fair value per share             |     | $                       |  92.58 |     | $ |  71.25 |     | $ |  52.27 |
+| Aggregate intrinsic value of options exercised (in millions) |     | $                       |     45 |     | $ |     90 |     | $ |     18 |
+
+The weighted average grant date fair value per share of the option grants for each year was determined using the Black-Scholes-Merton option-pricing model with the following weighted-average assumptions:

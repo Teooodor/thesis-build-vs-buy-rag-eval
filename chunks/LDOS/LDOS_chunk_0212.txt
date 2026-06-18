@@ -1,0 +1,12 @@
+[Company: Leidos Holdings, Inc. | Ticker: LDOS | Filing: 10-K]
+
+| (in millions)                     |     |   |     | Foreign currency translation adjustments |     |   |     | Unrecognized gain (loss) on derivative instruments |     |   |     | Pension adjustments |     |   |      | Total AOCI |
+|:----------------------------------|:----|:--|----:|:-----------------------------------------|:----|:--|----:|:---------------------------------------------------|:----|:--|----:|:--------------------|:----|:--|-----:|:-----------|
+| Balance at December 30, 2022      |     | $ | -73 |                                          |     | $ |  13 |                                                    |     | $ | -13 |                     |     | $ |  -73 |            |
+| Other comprehensive income (loss) |     |   |  36 |                                          |     |   |   6 |                                                    |     |   |  -1 |                     |     |   |   41 |            |
+| Taxes                             |     |   |  -2 |                                          |     |   |   1 |                                                    |     |   |   — |                     |     |   |   -1 |            |
+| Reclassification from AOCI        |     |   |   — |                                          |     |   | -15 |                                                    |     |   |   — |                     |     |   |  -15 |            |
+| Balance at December 29, 2023      |     |   | -39 |                                          |     |   |   5 |                                                    |     |   | -14 |                     |     |   |  -48 |            |
+| Other comprehensive income (loss) |     |   | -64 |                                          |     |   |   5 |                                                    |     |   |   2 |                     |     |   |  -57 |            |
+| Taxes                             |     |   |   5 |                                          |     |   |   2 |                                                    |     |   |  -1 |                     |     |   |    6 |            |
+| Reclassification from AOCI        |     |   |   — |                                          |     |   | -11 |                                                    |     |   |   — |                     |     |   |  -11 |            |

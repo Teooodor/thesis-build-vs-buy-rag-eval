@@ -1,0 +1,24 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+| Property, plant, and equipment                  
+ DTE Electric                                    |     | 2025          
+ (In millions) |         |     | 2024 |        |
+|:------------------------------------------------|:----|:--------------|--------:|:----|:-----|-------:|
+| Distribution                                    |     | $             |  16,316 |     | $    | 14,995 |
+| Dispatchable generation                         |     |               |   8,647 |     |      |  8,428 |
+| Renewable generation                            |     |               |   5,102 |     |      |  3,933 |
+| Other                                           |     |               |   3,742 |     |      |  3,445 |
+| Total DTE Electric                              |     |               |  33,807 |     |      | 30,801 |
+| DTE Gas                                         |     |               |         |     |      |        |
+| Distribution                                    |     |               |   6,826 |     |      |  6,334 |
+| Transmission                                    |     |               |   1,267 |     |      |  1,212 |
+| Storage                                         |     |               |     589 |     |      |    586 |
+| Other                                           |     |               |     530 |     |      |    500 |
+| Total DTE Gas                                   |     |               |   9,212 |     |      |  8,632 |
+| DTE Vantage                                     |     |               |   1,191 |     |      |  1,135 |
+| Other                                           |     |               |     413 |     |      |    272 |
+| Total DTE Energy                                |     | $             |  44,623 |     | $    | 40,840 |
+| Accumulated depreciation and amortization       |     |               |         |     |      |        |
+| DTE Electric                                    |     |               |         |     |      |        |
+| Distribution                                    |     | $             |  -3,729 |     | $    | -3,513 |
+| Dispatchable generation                         |     |               |  -2,584 |     |      | -2,146 |

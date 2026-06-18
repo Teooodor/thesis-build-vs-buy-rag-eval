@@ -1,0 +1,15 @@
+[Company: NORTHROP GRUMMAN CORP /DE/ | Ticker: NOC | Filing: 10-K]
+
+#### Net Earnings
+The table below reconciles net earnings to MTM-adjusted net earnings:
+
+|                                                     | $ in millions | Year Ended December 31 |  2025 |     |   |  2024 |     |   |  2023 |     | % Change in | 2025 |   |     |     | 2024 |    |
+|:----------------------------------------------------|:--------------|:-----------------------|------:|:----|:--|------:|:----|:--|------:|:----|:------------|-----:|:--|:----|:----|-----:|:---|
+| Net earnings                                        |               | $                      | 4,182 |     | $ | 4,174 |     | $ | 2,056 |     |             |    — | % |     |     |  103 | %  |
+| MTM (benefit) expense                               |               |                        |  -527 |     |   |  -443 |     |   |   422 |     |             |   19 | % |     |     |      | NM |
+| MTM-related deferred state tax expense (benefit)(1) |               |                        |    28 |     |   |    23 |     |   |   -22 |     |             |   22 | % |     |     |      | NM |
+| Federal tax expense (benefit) of items above(2)     |               |                        |   105 |     |   |    88 |     |   |   -84 |     |             |   19 | % |     |     |      | NM |
+| MTM adjustment, net of tax                          |               |                        |  -394 |     |   |  -332 |     |   |   316 |     |             |   19 | % |     |     |      | NM |
+| MTM-adjusted net earnings                           |               | $                      | 3,788 |     | $ | 3,842 |     | $ | 2,372 |     |             |   -1 | % |     |     |   62 | %  |
+
+(1) The deferred state tax impact in each period was calculated using the company’s blended state tax rate of 5.25 percent and is included in Unallocated corporate expense within operating income.

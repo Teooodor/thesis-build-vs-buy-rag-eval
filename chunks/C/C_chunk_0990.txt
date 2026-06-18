@@ -1,0 +1,6 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+|                                                                              |     |               |        |     |                |     | IR-FX correlation         |     |           | -34.00 | %          |            |  60.00 | %          |            |  46.37 | %          |
+|                                                                              |     |               |        |     |                |     | Equity-IR correlation     |     |           |      — | %          |            |  56.64 | %          |            |  36.32 | %          |
+|                                                                              |     |               |        |     |                |     | IR-IR correlation         |     |           |  40.00 | %          |            |  40.00 | %          |            |  40.00 | %          |
+|                                                                              |     |               |        |     |                |     | Equity-FX correlation     |     |           | -60.00 | %          |            |  70.00 | %          |            | -16.57 | %          |

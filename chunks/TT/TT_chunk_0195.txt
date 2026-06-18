@@ -1,0 +1,26 @@
+[Company: Trane Technologies plc | Ticker: TT | Filing: 10-K]
+
+{80}------------------------------------------------
+
+The following table presents the Company's fair value hierarchy for those assets and liabilities measured at fair value on a recurring basis as of December 31, 2025:
+
+| In millions            
+ Assets:                |     | Fair Value 
+ Level 1    |      |     | Fair value measurements 
+ Level 2                 |   |     | Level 3 |      |     |   |   |
+|:-----------------------|:----|:-----------|-----:|:----|:------------------------|:--|:----|:--------|-----:|:----|:--|:--|
+| Derivative instruments |     | $          | 28.5 |     | $                       | — |     | $       | 28.5 |     | $ | — |
+| Liabilities:           |     |            |      |     |                         |   |     |         |      |     |   |   |
+| Derivative instruments |     |            |  6.4 |     |                         | — |     |         |  6.4 |     |   | — |
+
+The following table presents the Company's fair value hierarchy for those assets and liabilities measured at fair value on a recurring basis as of December 31, 2024:
+
+| In Millions              
+ Assets:                  |     | Fair Value 
+ Level 1    |      |     | Fair value measurements 
+ Level 2                 |   |     | Level 3 |     |     |   |      |
+|:-------------------------|:----|:-----------|-----:|:----|:------------------------|:--|:----|:--------|----:|:----|:--|-----:|
+| Derivative instruments   |     | $          |  2.5 |     | $                       | — |     | $       | 2.5 |     | $ |    — |
+| Liabilities:             |     |            |      |     |                         |   |     |         |     |     |   |      |
+| Derivative instruments   |     |            |  8.9 |     |                         | — |     |         | 8.9 |     |   |    — |
+| Contingent consideration |     |            | 61.2 |     |                         | — |     |         |   — |     |   | 61.2 |

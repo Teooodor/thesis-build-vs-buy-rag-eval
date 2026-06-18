@@ -1,0 +1,15 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Foreign currency translation                                           |     | 2023 |        |     | 2024 |        |     | 2025 |        |
+|:-----------------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Beginning balance                                                      |     | $    | -6,416 |     | $    | -5,443 |     | $    | -6,899 |
+| Gains/(Losses) on foreign currency translation                         |     |      |    967 |     |      | -1,336 |     |      |  1,960 |
+| Less:  Tax/(Tax benefit) (a)                                           |     |      |    -10 |     |      |     77 |     |      |    -66 |
+| Net gains/(losses) on foreign currency translation                     |     |      |    977 |     |      | -1,413 |     |      |  2,026 |
+| (Gains)/Losses reclassified from AOCI to net income (b)                |     |      |     -4 |     |      |    -43 |     |      |     -5 |
+| Other comprehensive income/(loss), net of tax (c)                      |     |      |    973 |     |      | -1,456 |     |      |  2,021 |
+| Ending balance                                                         |     | $    | -5,443 |     | $    | -6,899 |     | $    | -4,878 |
+| Marketable securities                                                  |     |      |        |     |      |        |     |      |        |
+| Beginning balance                                                      |     | $    |   -442 |     | $    |   -170 |     | $    |    -50 |
+| Gains/(Losses) on available for sale securities                        |     |      |    326 |     |      |    146 |     |      |    190 |
+| Less:  Tax/(Tax benefit)                                               |     |      |     80 |     |      |     34 |     |      |     45 |

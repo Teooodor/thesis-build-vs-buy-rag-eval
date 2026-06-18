@@ -1,0 +1,13 @@
+[Company: NORTHROP GRUMMAN CORP /DE/ | Ticker: NOC | Filing: 10-K]
+
+#### Diluted Earnings Per Share
+The table below reconciles diluted earnings per share to MTM-adjusted EPS:
+
+|                                                               |     | Year Ended December 31 |  2025 |     |   |  2024 |     |   |  2023 |     | % Change in | 2025 |   |     |     | 2024 |    |
+|:--------------------------------------------------------------|:----|:-----------------------|------:|:----|:--|------:|:----|:--|------:|:----|:------------|-----:|:--|:----|:----|-----:|:---|
+| Diluted earnings per share                                    |     | $                      | 29.08 |     | $ | 28.34 |     | $ | 13.53 |     |             |    3 | % |     |     |  109 | %  |
+| MTM (benefit) expense per share                               |     |                        | -3.66 |     |   | -3.02 |     |   |  2.78 |     |             |   21 | % |     |     |      | NM |
+| MTM-related deferred state tax expense (benefit) per share(1) |     |                        |  0.19 |     |   |  0.16 |     |   | -0.14 |     |             |   19 | % |     |     |      | NM |
+| Federal tax expense (benefit) of items above per share(2)     |     |                        |  0.73 |     |   |  0.60 |     |   | -0.56 |     |             |   22 | % |     |     |      | NM |
+| MTM adjustment per share, net of tax                          |     |                        | -2.74 |     |   | -2.26 |     |   |  2.08 |     |             |   21 | % |     |     |      | NM |
+| MTM-adjusted EPS                                              |     | $                      | 26.34 |     | $ | 26.08 |     | $ | 15.61 |     |             |    1 | % |     |     |   67 | %  |

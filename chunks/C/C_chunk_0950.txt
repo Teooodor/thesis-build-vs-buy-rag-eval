@@ -1,0 +1,11 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Total trading non-derivative assets                          |     | $       | 221,002 |     | $       | 159,769 |     | $       | 1,377 |     | $         | 382,148 |     | $          |        — |     | $       | 382,148 |
+| Trading derivatives                                          |     |         |         |     |         |         |     |         |       |     |           |         |     |            |          |     |         |         |
+| Interest rate contracts                                      |     | $       |      17 |     | $       | 128,562 |     | $       | 1,699 |     | $         | 130,278 |     |            |          |     |         |         |
+| Foreign exchange contracts                                   |     |         |       — |     |         | 215,330 |     |         |   715 |     |           | 216,045 |     |            |          |     |         |         |
+| Equity contracts                                             |     |         |      44 |     |         |  53,734 |     |         | 1,366 |     |           |  55,144 |     |            |          |     |         |         |
+| Commodity contracts                                          |     |         |       — |     |         |  11,546 |     |         | 1,074 |     |           |  12,620 |     |            |          |     |         |         |
+| Credit derivatives                                           |     |         |       — |     |         |   7,993 |     |         |   722 |     |           |   8,715 |     |            |          |     |         |         |
+| Total trading derivatives—before netting and collateral      |     | $       |      61 |     | $       | 417,165 |     | $       | 5,576 |     | $         | 422,802 |     |            |          |     |         |         |
+| Netting agreements                                           |     |         |         |     |         |         |     |         |       |     |           |         |     | $          | -334,900 |     |         |         |

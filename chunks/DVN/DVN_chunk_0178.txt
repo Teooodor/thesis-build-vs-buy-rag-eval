@@ -1,0 +1,23 @@
+[Company: DEVON ENERGY CORP/DE | Ticker: DVN | Filing: 10-K]
+
+Deferred Tax Assets and Liabilities
+
+The following table presents the tax effects of temporary differences that gave rise to Devon’s deferred tax assets and liabilities.
+
+| Deferred tax assets:                                 |     | December 31, 
+ 2025         |        |   |     | 2024 |        |   |
+|:-----------------------------------------------------|:----|:-------------|-------:|:--|:----|:-----|-------:|:--|
+| Capital loss carryforwards                           |     | $            |    522 |   |     | $    |    497 |   |
+| Net operating loss carryforwards                     |     |              |    375 |   |     |      |    428 |   |
+| Accrued liabilities                                  |     |              |    219 |   |     |      |    191 |   |
+| Asset retirement obligations                         |     |              |    206 |   |     |      |    181 |   |
+| CAMT credit                                          |     |              |    179 |   |     |      |      — |   |
+| Other                                                |     |              |     18 |   |     |      |     28 |   |
+| Total deferred tax assets before valuation allowance |     |              |  1,519 |   |     |      |  1,325 |   |
+| Less: valuation allowance                            |     |              |   (829 | ) |     |      |   (794 | ) |
+| Net deferred tax assets                              |     |              |    690 |   |     |      |    531 |   |
+| Deferred tax liabilities:                            |     |              |        |   |     |      |        |   |
+| Property and equipment                               |     |              | (3,251 | ) |     |      | (2,669 | ) |
+| Other                                                |     |              |    (66 | ) |     |      |    (10 | ) |
+| Total deferred tax liabilities                       |     |              | (3,317 | ) |     |      | (2,679 | ) |
+| Net deferred tax liability                           |     | $            | (2,627 | ) |     | $    | (2,148 | ) |

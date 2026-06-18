@@ -1,0 +1,23 @@
+[Company: Alphabet Inc. | Ticker: GOOGL | Filing: 10-K]
+
+The effects on net income of amounts reclassified from AOCI were as follows (in millions):
+
+<div align='center'>73.</div>
+
+{74}------------------------------------------------
+
+#### Alphabet Inc.
+|                                                             | AOCI Components |                                      | Location | Year Ended December 31, |   2023 |     |   |   2024 |     |   | 2025 |
+|:------------------------------------------------------------|:----------------|:-------------------------------------|:---------|:------------------------|-------:|:----|:--|-------:|:----|:--|-----:|
+| Unrealized gains (losses) on available-for-sale investments |                 |                                      |          |                         |        |     |   |        |     |   |      |
+|                                                             |                 | Other income (expense), net          |          | $                       | -1,497 |     | $ | -1,008 |     | $ |  213 |
+|                                                             |                 | Benefit (provision) for income taxes |          |                         |    329 |     |   |    226 |     |   |  -44 |
+|                                                             |                 | Net of income tax                    |          |                         | -1,168 |     |   |   -782 |     |   |  169 |
+| Unrealized gains (losses) on cash flow hedges               |                 |                                      |          |                         |        |     |   |        |     |   |      |
+| Foreign exchange contracts                                  |                 | Revenue                              |          |                         |    213 |     |   |    174 |     |   | -233 |
+| Interest rate contracts                                     |                 | Other income (expense), net          |          |                         |      6 |     |   |      1 |     |   |    1 |
+|                                                             |                 | Benefit (provision) for income taxes |          |                         |     -5 |     |   |     -9 |     |   |   68 |
+|                                                             |                 | Net of income tax                    |          |                         |    214 |     |   |    166 |     |   | -164 |
+| Total amount reclassified, net of income tax                |                 |                                      |          | $                       |   -954 |     | $ |   -616 |     | $ |    5 |
+
+Other Income (Expense), Net

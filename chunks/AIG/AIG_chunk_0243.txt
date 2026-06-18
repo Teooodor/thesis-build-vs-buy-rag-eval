@@ -1,0 +1,15 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+| (dollars in millions)                                    |     | Balance Sheet Exposure |        | December 31, 
+ 2025         |   |        | December 31, 
+ 2024         |     | Economic Effect |     |   |        | December 31, 
+ 2025         |   |        | December 31,                                             
+ 2024                                                     |
+|:---------------------------------------------------------|:----|:-----------------------|-------:|:-------------|:--|-------:|:-------------|:----|:----------------|:----|:--|-------:|:-------------|:--|-------:|:---------------------------------------------------------|
+| Sensitivity factor                                       |     |                        |        |              |   |        |              |     |                 |     |   |        |              |   |        | 100 bps parallel increase in all yield curves            |
+| Interest rate sensitive assets:                          |     |                        |        |              |   |        |              |     |                 |     |   |        |              |   |        |                                                          |
+| Fixed maturity securities                                |     | $                      | 68,005 |              | $ | 61,408 |              |     |                 |     | $ | -2,459 |              | $ | -2,248 |                                                          |
+| Mortgage and other loans receivable(a)                   |     |                        |  3,748 |              |   |  3,057 |              |     |                 |     |   |    -45 |              |   |    -61 |                                                          |
+| Total interest rate sensitive assets(b)                  |     | $                      | 71,753 |              | $ | 64,465 |              |     |                 |     | $ | -2,504 |              | $ | -2,309 |                                                          |
+| Interest rate sensitive liabilities:                     |     |                        |        |              |   |        |              |     |                 |     |   |        |              |   |        |                                                          |
+| Long-term debt(a)(c)                                     |     |                        | -9,035 |              |   | -8,525 |              |     |                 |     |   |    634 |              |   |    628 |                                                          |

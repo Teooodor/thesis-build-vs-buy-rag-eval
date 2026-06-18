@@ -1,0 +1,17 @@
+[Company: EXPEDITORS INTERNATIONAL OF WASHINGTON INC | Ticker: EXPD | Filing: 10-K]
+
+{70}------------------------------------------------
+
+E. | Share-Based Compensation Expense
+
+The fair value of employee stock purchase rights granted under the 2002 Plan is estimated on the date of grant using the Black-Scholes Model with the following assumptions:
+
+|                             |     | For the years ended December 31, |       |   |     |      |       |   |     |      |       |   |
+|                             |     |                             2025 |       |   |     | 2024 |       |   |     | 2023 |       |   |
+| Dividend yield              |     |                                  |  1.40 | % |     |      |  1.20 | % |     |      |  1.20 | % |
+| Volatility                  |     |                                  |    26 | % |     |      |    20 | % |     |      |    28 | % |
+| Risk-free interest rates    |     |                                  |  4.08 | % |     |      |  4.90 | % |     |      |  5.37 | % |
+| Expected life (years)       |     |                                  |     1 |   |     |      |     1 |   |     |      |     1 |   |
+| Weighted average fair value |     |                                $ | 27.94 |   |     |    $ | 27.97 |   |     |    $ | 31.56 |   |
+
+The Company’s expected volatility assumptions are based on the historical volatility of the Company’s stock over a period of time commensurate to the expected life. The expected life assumption is based on the one-year offering period. The risk-free interest rate for the expected term of the option is based on the corresponding yield curve in effect at the time of grant for U.S. Treasury bonds having the same term as the expected life of the option. The expected dividend yield is based on the Company’s historical experience. The forfeiture assumption used to calculate compensation expense is primarily based on historical pre-vesting employee forfeiture patterns.

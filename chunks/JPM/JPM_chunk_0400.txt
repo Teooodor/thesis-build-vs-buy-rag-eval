@@ -1,0 +1,23 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+| LOBs and Corporate |     | Predominant business activities                                                                                             |     | Related market risks                                                                                                                                            |     | Positions included in Risk Management VaR                                                                                                   |     | Positions included in earnings-at-risk                             |     | Positions included in other sensitivity-based measures                                                                                                                           |
+| CCB                |     | •Originates and services mortgage loans                                                                                     
+ •Originates loans and takes deposits                                                                                        |     | •Risk from changes in the probability of newly originated mortgage commitments closing                                                                          
+ •Interest rate risk and prepayment risk                                                                                                                         |     | •Mortgage commitments, classified as derivatives                                                                                            
+ •Warehouse loans that are fair value option elected, classified as loans – debt instruments                                                 
+ •MSRs                                                                                                                                       
+ •Hedges of mortgage commitments, warehouse loans and MSRs, classified as derivatives                                                        
+ •Interest-only and mortgage-backed securities, classified as trading assets-debt instruments, and related hedges, classified as derivatives 
+ •Fair value option elected liabilities(a)                                                                                                   |     | •Retained and held-for-sale loan portfolios                        
+ •Deposits                                                          |     | •Fair value option elected liabilities DVA(a)                                                                                                                                    |
+| CIB                |     | •Makes markets and services clients across fixed income, foreign exchange, equities and commodities                         
+ •Originates loans and takes deposits                                                                                        |     | •Risk of loss from adverse movements in market prices and implied volatilities across interest rate, foreign exchange, credit, commodity and equity instruments 
+ •Basis and correlation risk from changes in the way asset values move relative to one another                                                                   
+ •Interest rate risk and prepayment risk                                                                                                                         |     | •Trading assets/liabilities-debt and marketable equity instruments, and derivatives, including hedges of the retained loan portfolio        
+ •Certain securities purchased, loaned or sold under resale agreements and securities borrowed                                               
+ •Fair value option elected liabilities(a)                                                                                                   
+ •Certain fair value option elected loans                                                                                                    
+ •Derivative CVA and associated hedges                                                                                                       
+ •Marketable equity investments                                                                                                              |     | •Retained and held-for-sale loan portfolios                        
+ •Deposits                                                          |     | •Privately held equity and other investments measured at fair value; and certain real estate-related fair value option elected loans                                             
+ •Derivatives FVA and fair value option elected liabilities DVA(a)                                                                                                                |

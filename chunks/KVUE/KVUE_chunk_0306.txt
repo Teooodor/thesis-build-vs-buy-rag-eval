@@ -1,0 +1,16 @@
+[Company: Kenvue Inc. | Ticker: KVUE | Filing: 10-K]
+
+Performance Stock Units
+
+Beginning in the fiscal twelve months ended December 29, 2024, under the Kenvue Plan, the Company grants PSUs with both performance vesting conditions and market-based vesting conditions. The Performance PSUs are paid in shares of Kenvue’s common stock after the end of a three-yearperformance period. The Performance PSUs have forfeitable dividend participation rights during the vesting period. The vesting of Performance PSUs is tied to the completion of a three-yearservice period and the achievement, over a three-yearperiod, of specified performance metrics as well as the relative total shareholder return for Kenvue common stock. The number of shares earned at the end of the three-yearperformance period will vary, based on actual performance, from 0% to 200% of the target number of Performance PSUs granted.
+
+The grant date fair value of each Performance PSU granted, inclusive of the fair value associated with the achievement of the specified performance metrics and the relative total shareholder return goal, is estimated on the grant date using the Monte Carlo valuation model. The weighted-average assumptions used in calculating the fair value of Performance PSUs granted during the fiscal twelve months ended December 28, 2025 and December 29, 2024 were as follows:
+
+|                        |     | Fiscal Twelve Months Ended | December 28, 2025 |   |     |     | December 29, 2024 |   |
+|:-----------------------|:----|:---------------------------|------------------:|:--|:----|:----|------------------:|:--|
+| Expected volatility(1) |     |                            |              22.5 | % |     |     |              21.3 | % |
+| Risk-free rate(2)      |     |                            |               3.8 | % |     |     |               4.3 | % |
+
+(1) Expected volatility is based on the historical volatility of a selected group of the Company’s peers and other factors over the prior three fiscal years.
+
+(2) Risk-free rate is based on the U.S. Treasury yield curve in effect as of the grant date for Performance PSUs granted.

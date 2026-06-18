@@ -1,0 +1,14 @@
+[Company: Public Storage | Ticker: PSA | Filing: 10-K]
+
+<div align='center'>F-14</div>
+
+{81}------------------------------------------------
+
+### PUBLIC STORAGE
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+
+#### December 31, 2025
+We estimate the fair value of share-based payment awards on the date of grant. We determine the fair value of RSUs, DSUs, and LTIP units with no market conditions based on the closing market price of the Company’s common shares on the date of grant. We value stock options and AO LTIP units with no market conditions at the grant date using the Black-Scholes option-pricing model. We value awards with market conditions at the grant date using a Monte-Carlo valuation simulation. Our determination of the fair value of share-based payment awards on the date of grant using an option-pricing model or Monte-Carlo valuation simulation is affected by our stock price as well as assumptions regarding a number of subjective and complex variables. These variables include, but are not limited to, our expected stock price volatility over the expected term of the awards. For stock options and AO LTIP units, variables also include actual and projected stock option exercise and AO LTIP unit conversion behaviors. For awards with performance conditions, we adjust compensation cost each quarter as needed for any changes in the assessment of the probability that the specified performance criteria will be achieved.
+
+We amortize the grant-date fair value of awards as compensation expense over the service period, which begins on the grant date and ends on the expected vesting date. For awards that are earned solely upon the passage of time and continued service, the entire cost of the award is amortized on a straight-line basis over the service period. For awards with market and/or performance conditions, the individual cost of each vesting is amortized separately over each individual service period (the “accelerated attribution” method). For awards with performance conditions, the estimated number of stock awards that will ultimately vest requires judgment, and to the extent actual results or updated estimates differ from our current estimates, such amounts will be recorded as a cumulative adjustment in the period estimates are revised. In amortizing share-based compensation expense, we do not estimate future forfeitures. Instead, we reverse previously amortized share-based compensation expense with respect to grants that are forfeited in the period the employee terminates employment.

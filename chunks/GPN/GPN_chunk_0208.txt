@@ -1,0 +1,11 @@
+[Company: GLOBAL PAYMENTS INC | Ticker: GPN | Filing: 10-K]
+
+| Total accumulated depreciation            |     |                                          |     |                   | -54,059 |     |                   | -39,108 |
+| Total finance lease right-of-use assets   |     |                                          |     |                   |  36,374 |     |                   |  13,501 |
+| Total right-of-use assets(1)              |     |                                          |     | $                 | 286,729 |     | $                 | 261,003 |
+| Liabilities:                              |     |                                          |     |                   |         |     |                   |         |
+| Operating lease liabilities (current)     |     | Accounts payable and accrued liabilities |     | $                 |  58,065 |     | $                 |  59,820 |
+| Operating lease liabilities (noncurrent)  |     | Other noncurrent liabilities             |     |                   | 305,797 |     |                   | 330,206 |
+| Finance lease liabilities (current)       |     | Current portion of long-term debt        |     |                   |   8,598 |     |                   |   5,953 |
+| Finance lease liabilities (noncurrent)    |     | Long-term debt                           |     |                   |  12,669 |     |                   |   4,968 |
+| Total lease liabilities                   |     |                                          |     | $                 | 385,129 |     | $                 | 400,947 |

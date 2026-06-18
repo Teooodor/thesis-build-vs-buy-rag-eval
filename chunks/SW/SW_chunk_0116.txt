@@ -1,0 +1,32 @@
+[Company: Smurfit Westrock plc | Ticker: SW | Filing: 10-K]
+
+| SUMMARIZED STATEMENT OF OPERATIONS                          | Year endedDecember 31, 
+                   2025 |
+|:------------------------------------------------------------|-----------------------:|
+| Net sales to unrelated parties                              |                 $1,445 |
+| Net sales to Non-Obligor Subsidiaries                       |                  1,162 |
+| Gross profit                                                |                    878 |
+| Interest expense, net with unrelated parties                |                   -634 |
+| Interest expense, net with Non-Obligor Subsidiaries         |                   -345 |
+| Net income and net income attributable to the Obligor Group |                    963 |
+
+{61}------------------------------------------------
+
+62
+
+| SUMMARIZED BALANCE SHEETS                             | December 31, |     | December 31, |
+|                                                       |         2025 |     |         2024 |
+| ASSETS                                                |              |     |              |
+| Current amounts due from Non-Obligor Subsidiaries     |       $4,571 |     |       $4,925 |
+| Other current assets                                  |        1,207 |     |        1,049 |
+| Total current assets                                  |       $5,778 |     |       $5,974 |
+| Non-current amounts due from Non-Obligor Subsidiaries |       $3,355 |     |       $2,848 |
+| Other non-current assets                              |          918 |     |          370 |
+| Total non-current assets                              |       $4,273 |     |       $3,218 |
+| LIABILITIES                                           |              |     |              |
+| Current amounts due to Non-Obligor Subsidiaries       |       $9,130 |     |       $9,681 |
+| Other current liabilities                             |          482 |     |        1,122 |
+| Total current liabilities                             |       $9,612 |     |      $10,803 |
+| Non-current amounts due to Non-Obligor Subsidiaries   |       $7,447 |     |       $6,604 |
+| Other non-current liabilities                         |       11,823 |     |        9,644 |
+| Total non-current liabilities                         |      $19,270 |     |      $16,248 |

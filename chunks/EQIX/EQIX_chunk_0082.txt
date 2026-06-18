@@ -1,0 +1,21 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+<div align='center'>38</div>
+
+{38}------------------------------------------------
+
+## ITEM 1B. Unresolved Staff Comments
+There is no disclosure to report pursuant to Item 1B.
+
+## ITEM 1C. Cybersecurity
+
+#### Equinix Risk Management and Strategy
+Equinix has processes for assessing, identifying, and managing material risks from cybersecurity threats within our Information Security function (“InfoSec”) led by our Chief Information Security Officer (“CISO”).
+
+The foundation of risk oversight at Equinix is our Enterprise Risk Management program ("ERM”), overseen by the Nominating and Governance Committee of our Board. The process is governed by the ERM Policy and includes the ERM team, the Emerging Risk team and the Governance, Risk and Compliance Committee. The ERM program focuses on identification, assessment, management, monitoring and reporting of key business risks. Risk identification involves periodic risk surveys and/or risk interviews with key business process owners and executives to identify key strategic, operational, financial, regulatory, compliance and external risks at the enterprise level. The Emerging Risk team, comprised of business leaders representing a majority of business functions at Equinix, meets monthly to identify fast-moving, potentially impactful risks.
+
+The ERM program works with risk owners to gather, evaluate, and prioritize risk information through the completion of a risk assessment and creation of a risk profile document. Top risks, including those related to cybersecurity, are evaluated through a detailed risk assessment, and the risks are reexamined periodically as needed. InfoSec performs an annual refresh of an information security risk profile document as required by this process, and the results of such assessment are reported out for escalation, prioritization and reporting on an annual basis.
+
+Cybersecurity Risk Management and Strategy
+
+Equinix cybersecurity risk management activities and outcomes are guided by the National Institute of Standards and Technology (“NIST”) Cybersecurity Framework (“CSF”). In addition, our cybersecurity program is certified globally against the International Organization for Standardization (“ISO”) 27001 standards. Currently, our cybersecurity program includes the following key categories of security controls with many security capabilities serving under each category: Governance, Access Control, Awareness and Training, Audit and Accountability, Configuration Management, Contingency Planning, Incident Response, Data Security, Continuous Monitoring, Maintenance Controls, Media Protection, Physical Protections, Risk Assessment, Third-Party Risk Management, System and Communications Protection, and System and Information Integrity.

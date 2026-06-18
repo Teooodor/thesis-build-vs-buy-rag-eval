@@ -1,0 +1,16 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Loans by Type
+
+|                                    |     | At December 31, 2025 |         |     |           |       |     |             |         |
+|:-----------------------------------|:----|:---------------------|--------:|:----|:----------|------:|:----|:------------|--------:|
+| $ in millions                      |     | HFI Loans            |         |     | HFS Loans |       |     | Total Loans |         |
+| Corporate                          |     | $                    |   7,277 |     | $         | 7,202 |     | $           |  14,479 |
+| Secured lending facilities         |     |                      |  69,149 |     |           | 1,817 |     |             |  70,966 |
+| Commercial real estate             |     |                      |   8,039 |     |           |   320 |     |             |   8,359 |
+| Residential real estate            |     |                      |  72,403 |     |           |     5 |     |             |  72,408 |
+| Securities-based lending and Other |     |                      | 112,984 |     |           |    30 |     |             | 113,014 |
+| Total loans                        |     |                      | 269,852 |     |           | 9,374 |     |             | 279,226 |
+| ACL                                |     |                      |  -1,132 |     |           |       |     |             |  -1,132 |
+| Total loans, net                   |     | $                    | 268,720 |     | $         | 9,374 |     | $           | 278,094 |
+| Loans to non-U.S. borrowers, net   |     | $                    |  34,532 |     | $         | 3,622 |     | $           |  38,154 |

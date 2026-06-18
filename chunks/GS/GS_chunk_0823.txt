@@ -1,0 +1,17 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                                        |     | Year Ended December |         | 2025 |   |         | 2024 |   |          | 2023 |
+|:-----------------------------------------------------|:----|:--------------------|--------:|:-----|:--|--------:|:-----|:--|---------:|:-----|
+| Cash flows from operating activities                 |     |                     |         |      |   |         |      |   |          |      |
+| Net earnings                                         |     | $                   |  17,176 |      | $ |  14,276 |      | $ |    8,516 |      |
+| Adjustments to reconcile net earnings to net         |     |                     |         |      |   |         |      |   |          |      |
+| cash provided by operating activities:               |     |                     |         |      |   |         |      |   |          |      |
+| Undistributed earnings of subsidiaries               |     |                     |         |      |   |         |      |   |          |      |
+| and other affiliates                                 |     |                     |  -1,399 |      |   |  -9,153 |      |   |   -1,000 |      |
+| Depreciation and amortization                        |     |                     |      16 |      |   |      25 |      |   |       13 |      |
+| Deferred income taxes                                |     |                     |      22 |      |   |    -844 |      |   |     -380 |      |
+| Share-based compensation                             |     |                     |     544 |      |   |     361 |      |   |      -11 |      |
+| Changes in operating assets and liabilities:         |     |                     |         |      |   |         |      |   |          |      |
+| Collateralized transactions (excluding               |     |                     |         |      |   |         |      |   |          |      |
+| secured borrowings, net)                             |     |                     |  -6,849 |      |   |    -631 |      |   |   11,937 |      |
+| Trading assets                                       |     |                     |   6,797 |      |   |   3,685 |      |   |    7,620 |      |

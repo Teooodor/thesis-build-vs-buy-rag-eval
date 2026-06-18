@@ -1,0 +1,20 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+<div align='center'>145</div>
+
+{145}------------------------------------------------
+
+The Utility’s environmental remediation liability as of December 31, 2025, reflects its best estimate of probable future costs for remediation based on the current assessment data and regulatory obligations, but the Utility’s actual costs could materially exceed its estimates. Future costs will depend on many factors, including the extent of work necessary to implement final remediation plans, the Utility’s time frame for remediation, and unanticipated claims filed against the Utility. As of December 31, 2025, the Utility expected to recover $ 1.0billion of its environmental remediation liability for certain sites through various ratemaking mechanisms authorized by the CPUC.
+
+The table below presents the high end of the range for the Utility's potential losses and whether HSMA recovery is available.
+
+|                                                                                                                         |     | Balance at December 31, 2025 |     |     |                       |       |     |                  |
+|:------------------------------------------------------------------------------------------------------------------------|:----|:-----------------------------|----:|:----|:----------------------|------:|:----|:-----------------|
+| (in millions)                                                                                                           |     | Low end of the range         |     |     | High end of the range |       |     | HSMA Recovery(1) |
+| Topock natural gas compressor station(2)                                                                                |     | $                            | 315 |     | $                     |   518 |     | Available        |
+| Hinkley natural gas compressor station(2)                                                                               |     |                              |  99 |     |                       |   221 |     | Unavailable      |
+| Former MGP sites owned by the Utility or third parties(3)                                                               |     |                              | 715 |     |                       | 1,292 |     | Available        |
+| Utility-owned generation facilities (other than fossil fuel-fired), other facilities, and third-party disposal sites(4) |     |                              |  71 |     |                       |   146 |     | Available        |
+| Fossil fuel-fired generation facilities and sites(5)                                                                    |     |                              |  17 |     |                       |    32 |     | Unavailable      |
+
+(1) For sites where HSMA recovery is available, the Utility expects to recover 90% of the costs associated with environmental remediation through rates.

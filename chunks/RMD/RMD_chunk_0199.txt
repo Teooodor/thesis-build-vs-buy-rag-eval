@@ -1,0 +1,14 @@
+[Company: RESMED INC | Ticker: RMD | Filing: 10-K]
+
+| Changes in operating assets and liabilities:                                              |     |   |               |     |   |               |     |   |               |
+| Accounts receivable                                                                       |     |   |       -76,684 |     |   |      -134,278 |     |   |      -106,511 |
+| Inventories                                                                               |     |   |       -80,165 |     |   |       172,203 |     |   |      -248,833 |
+| Prepaid expenses, net deferred income taxes and other current assets                      |     |   |        82,629 |     |   |      -115,213 |     |   |      -138,125 |
+| Accounts payable, accrued expenses and other                                              |     |   |        90,958 |     |   |       122,072 |     |   |        31,342 |
+| Net cash provided by operating activities                                                 |     |   |     1,751,588 |     |   |     1,401,260 |     |   |       693,299 |
+| Cash flows from investing activities:                                                     |     |   |               |     |   |               |     |   |               |
+| Purchases of property, plant and equipment                                                |     |   |       -89,865 |     |   |       -99,460 |     |   |      -119,672 |
+| Patent registration costs                                                                 |     |   |       -10,777 |     |   |       -15,396 |     |   |       -14,328 |
+| Business acquisitions, net of cash acquired                                               |     |   |      -139,248 |     |   |      -133,464 |     |   |    -1,012,749 |
+| Purchases of investments (note 6)                                                         |     |   |        -6,416 |     |   |       -12,765 |     |   |       -32,229 |
+| Proceeds from exits of investments (note 6)                                               |     |   |         4,628 |     |   |         1,000 |     |   |         3,937 |

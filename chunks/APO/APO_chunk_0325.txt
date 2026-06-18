@@ -1,0 +1,14 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+Additionally, evaluating an entity to determine whether it meets the characteristics of an investment company under U.S. GAAP is qualitative in nature and may involve significant judgment. The Company has retained this specialized accounting for investment companies in consolidation.
+
+#### Equity-Based Compensation
+Equity-based compensation is generally measured based on the grant date fair value of the award. Certain RSUs granted by the Company vest subject to continued employment and the Company’s receipt of performance fees, within prescribed periods, sufficient to cover the associated equity-based compensation expense. Equity-based compensation expense for such awards, if and when granted, will be recognized on an accelerated recognition method over the requisite service period to the extent the performance fee metrics are met or deemed probable. The addition of these performance measures helps to promote the interests of our shareholders and fund investors by making RSU vesting contingent on the realization and distribution of profits on our funds. For more information regarding Apollo’s equity-based compensation awards, see note 15 to our consolidated financial statements. The Company’s assumptions made to determine the fair value on grant date are embodied in the calculations of compensation expense.
+
+A significant part of our compensation expense is derived from amortization of RSUs. The fair value of all RSU grants is based on the grant date fair value, which considers the public share price of AGM. The Company grants service-based RSUs, which vest subject to continued employment, and performance-based RSUs, which generally vest subject to continued employment and other performance metrics, described above. RSUs may or may not provide the right to receive dividend equivalents until the RSUs vest and the underlying shares are generally issued by March 15th after the year in which they vest. The grant date fair value is based on the public share price of the Company, and is discounted for transfer restrictions and lack of dividends until vested, if applicable
+
+<div align='center'>120</div>
+
+{120}------------------------------------------------
+
+We utilize the present value of a growing annuity formula to calculate a discount for the lack of pre-vesting dividends on certain RSUs, when applicable. The weighted average for the inputs utilized for the shares granted are presented in the table belo w for service-based grants and performance-based grants:

@@ -1,0 +1,21 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+<div align='center'>34</div>
+
+{34}------------------------------------------------
+
+These and other provisions of our certificate of incorporation, bylaws, and Delaware law may discourage, delay, or prevent certain types of transactions involving an actual or a threatened acquisition or change in control of GE HealthCare, including unsolicited takeover attempts, even though the transaction may offer our stockholders the opportunity to sell their shares of our common stock at a price above the prevailing market price. These provisions will apply even if the offer may be considered beneficial by some stockholders and could delay or prevent an acquisition that the Board determines is not in our and our stockholders’ best interests.
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## ITEM 1C. CYBERSECURITY
+CYBERSECURITY RISK MANAGEMENT.
+
+GE HealthCare employs practices, processes, and procedures to proactively and comprehensively manage risks, including risks related to cybersecurity, through its enterprise risk management (“ERM”) program. We aim to identify material cybersecurity risks via multiple strategies, including user and external reporting, audit and assessment activities, and technology programs. We utilize risk identification and risk mitigation strategies.
+
+• Risk identification begins with understanding the devices and equipment in use across the company, including laptops, servers, and other data devices, industrial equipment and machinery, and associated risks related to the use of those devices and equipment.
+
+• Risk mitigation entails protecting our data and operational systems via a system of controls. We monitor and collect data about the devices and users that touch our network resources, reviewing this data for anomalies. When we identify anomalies, we investigate to determine if the anomaly represents a threat. We have a process to contain and remediate identified threats. As discussed further below, we have incident response processes in place to utilize in case of threats or incidents. We conduct regular crisis simulations.
+
+Our processes also address cybersecurity threat risks associated with our use of third-party service providers, including those in our supply chain or who have access to our customer and employee data or our systems. Third-party risks are included within our ERM assessment program as well as our cybersecurity-specific risk identification program, as discussed above. In addition, cybersecurity considerations affect the selection and oversight of our third-party service providers. We perform diligence on third parties that have access to our systems, data, or facilities that house such systems or data, and monitor cybersecurity threat risks identified through such diligence.

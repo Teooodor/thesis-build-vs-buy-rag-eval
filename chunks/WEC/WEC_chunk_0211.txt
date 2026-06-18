@@ -1,0 +1,11 @@
+[Company: WEC ENERGY GROUP, INC. | Ticker: WEC | Filing: 10-K]
+
+Key assumptions used in the income approach include ROEs, the long-term growth rates used to determine terminal values at the end of the discrete forecast period, and the discount rates. The discount rate is applied to estimated future cash flows and is one of the most significant assumptions used to determine fair value under the income approach. As interest rates rise, the calculated fair values will decrease. The discount rate is based on the weighted-average cost of capital for each reporting unit, taking into account both the after-tax cost of debt and cost of equity. The terminal year ROE for each utility is driven by its current allowed ROE. The terminal growth rate is based primarily on a combination of historical and forecasted statistics for real gross domestic product and personal income for each utility service area.
+
+For the market approach, we used a higher weighting for the guideline public company method than the guideline merged and acquired company method due to a low number of mergers and acquisitions in recent years. The guideline public company method uses financial metrics from similar publicly traded companies to determine fair value. The guideline merged and acquired company method calculates fair value by analyzing the actual prices paid for recent mergers and acquisitions in the industry. We applied multiples derived from these two methods to the appropriate operating metrics for our reporting units to determine fair value.
+
+The underlying assumptions and estimates used in the impairment tests were made as of a point in time. Subsequent changes in these assumptions and estimates could change the results of the tests.
+
+For all of our reporting units that carried a goodwill balance at July 1, 2025, the fair value exceeded its carrying value by over 50%. Based on these results, our reporting units are not at risk of failing step one of the goodwill impairment test.
+
+See Note 10, Goodwill and Intangibles, for more information.

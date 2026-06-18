@@ -1,0 +1,27 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+#### Bank of America152
+{154}------------------------------------------------
+
+| Deferred Tax Assets and Liabilities           
+ (Dollars in millions)                         
+ Deferred tax assets                           |     | December 31 
+ 2025        |        |     | 2024 |        |
+|:----------------------------------------------|:----|:------------|-------:|:----|:-----|-------:|
+| Tax attribute carryforwards                   |     | $           | 12,875 |     |      | 11,898 |
+| Allowance for credit losses                   |     |             |  3,415 |     |      |  3,463 |
+| Lease liability                               |     |             |  2,025 |     |      |  2,169 |
+| Employee compensation and retirement benefits |     |             |  1,807 |     |      |  1,760 |
+| Accrued expenses                              |     |             |  1,030 |     |      |  1,379 |
+| Security, loan and debt valuations            |     |             |    559 |     |      |  2,680 |
+| Other                                         |     |             |  2,469 |     |      |  2,339 |
+| Gross deferred tax assets                     |     |             | 24,180 |     |      | 25,688 |
+| Valuation allowance                           |     |             | -2,310 |     |      | -2,361 |
+| Total deferred tax assets, net of valuation   
+ allowance                                     |     |             | 21,870 |     |      | 23,327 |
+| Deferred tax liabilities                      |     |             |        |     |      |        |
+| Equipment lease financing                     |     |             |  3,246 |     |      |  3,021 |
+| Right-of-use asset                            |     |             |  1,873 |     |      |  2,025 |
+| Other                                         |     |             |  1,747 |     |      |  1,920 |
+| Gross deferred tax liabilities                |     |             |  6,866 |     |      |  6,966 |
+| Net deferred tax assets                       |     | $           | 15,004 |     |      | 16,361 |

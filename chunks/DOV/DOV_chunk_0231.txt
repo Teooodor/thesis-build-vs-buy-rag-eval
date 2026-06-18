@@ -1,0 +1,17 @@
+[Company: DOVER Corp | Ticker: DOV | Filing: 10-K]
+
+| Foreign currency translation:                                       |     | Years Ended December 31, 
+ 2025                     |        |     | 2024 |        |     | 2023 |        |
+|:--------------------------------------------------------------------|:----|:-------------------------|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Reclassification of foreign currency translation losses to earnings |     | $                        |  1,858 |     | $    | 13,931 |     | $    |      — |
+| Tax benefit                                                         |     |                          |      — |     |      |      — |     |      |      — |
+| Net of tax                                                          |     | $                        |  1,858 |     | $    | 13,931 |     | $    |      — |
+| Pension and other postretirement benefit plans:                     |     |                          |        |     |      |        |     |      |        |
+| Amortization of actuarial gains                                     |     | $                        | -1,541 |     | $    | -1,890 |     | $    | -2,551 |
+| Amortization of prior service (credits) costs                       |     |                          |   -841 |     |      |   -760 |     |      |  1,157 |
+| Settlement and curtailment                                          |     |                          |   -729 |     |      |    113 |     |      |  3,633 |
+| Total before tax                                                    |     |                          | -3,111 |     |      | -2,537 |     |      |  2,239 |
+| Tax expense (benefit)                                               |     |                          |    682 |     |      |    522 |     |      |   -538 |
+| Net of tax                                                          |     | $                        | -2,429 |     | $    | -2,015 |     | $    |  1,701 |
+| Cash flow hedges:                                                   |     |                          |        |     |      |        |     |      |        |
+| Net losses (gains) reclassified into earnings                       |     | $                        |  3,716 |     | $    | -1,480 |     | $    |  2,437 |

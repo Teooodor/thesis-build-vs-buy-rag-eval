@@ -1,0 +1,11 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+Price Risk Management Assets/Liabilities
+
+Interest Rate Derivatives ( PPL, LG&E and KU)
+
+To manage interest rate risk, PPL, LG&E and KU use interest rate derivatives such as treasury locks, forward-starting swaps, floating-to-fixed swaps and fixed-to-floating swaps. An income approach is used to measure the fair value of these derivatives, utilizing readily observable inputs, such as forward interest rates (e.g., SOFR and government security rates), as well as inputs that may not be observable, such as credit valuation adjustments. In certain cases, market information cannot practicably be obtained to value credit risk and therefore internal models are relied upon. These models use projected probabilities of default and estimated recovery rates based on historical observances. When the credit valuation adjustment is significant to the overall valuation, the contracts are classified as Level 3.
+
+Gas Contracts (PPL)
+
+To manage gas commodity price risk associated with natural gas purchases, RIE utilizes over-the-counter (OTC) gas swaps contracts with pricing inputs obtained from the New York Mercantile Exchange (NYMEX) and the Intercontinental Exchange (ICE), except in cases where the ICE publishes seasonal averages or where there were no transactions within the last seven days. RIE may utilize discounting based on quoted interest rate curves, including consideration of non-performance risk, and may include a liquidity reserve calculated based on bid/ask spread. Substantially all of these price curves are observable in the marketplace throughout at least 95% of the remaining contractual quantity, or they could be constructed from market observable curves with correlation coefficients of 95% or higher. These contracts are classified as Level 2.

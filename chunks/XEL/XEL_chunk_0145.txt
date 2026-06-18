@@ -1,0 +1,18 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+(a) Prices actively quoted or based on actively quoted prices. (b) Prices based on models and other valuation methods.
+
+<div align='center'>39</div>
+
+{39}------------------------------------------------
+
+Changes in the fair value of commodity trading contracts before the impacts of margin-sharing for the years ended Dec. 31:
+
+|                                                                      | (Millions of Dollars) |   | 2025 |     |   | 2024 |
+|:---------------------------------------------------------------------|:----------------------|:--|-----:|:----|:--|-----:|
+| Fair value of commodity trading net contracts outstanding at Jan. 1  |                       | $ |   -2 |     | $ |    1 |
+| Contracts realized or settled during the period                      |                       |   |   -1 |     |   |    — |
+| Commodity trading contract additions and changes during the period   |                       |   |  -12 |     |   |   -3 |
+| Fair value of commodity trading net contracts outstanding at Dec. 31 |                       | $ |  -15 |     | $ |   -2 |
+
+A 10% increase and 10% decrease in forward market prices for Xcel Energy’s commodity trading contracts would have likewise increased and decreased pretax income from continuing operations, by approximately $2 million at Dec. 31, 2025 and Dec. 31, 2024. The utility subsidiaries’ commodity trading operations measure the outstanding risk exposure to price changes on contracts and obligations using an industry standard methodology known as VaR. VaR expresses the potential change in fair value of the outstanding contracts and obligations over a particular period of time under normal market conditions. The VaRs for the NSP-Minnesota and PSCo commodity trading operations, excluding both non-derivative transactions and derivative transactions designated as normal purchases and normal sales, calculated on a consolidated basis using a Monte Carlo simulation with a 95% confidence level and a one-day holding period, were as follows:

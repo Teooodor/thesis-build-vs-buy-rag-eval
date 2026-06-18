@@ -1,0 +1,5 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Short-term borrowings and long-term debt                         |     | $ | 20,883 |     | Model-based |     | IR normal volatility  |     |   |   0.04 | %          |   |     20.00 | %          |   |   1.54 | %          |
+|                                                                  |     |   |        |     |             |     | Equity volatility     |     |   |      — | %          |   |    145.41 | %          |   |  19.81 | %          |
+|                                                                  |     |   |        |     |             |     | Equity-IR correlation |     |   | -34.00 | %          |   |     60.00 | %          |   |  27.29 | %          |

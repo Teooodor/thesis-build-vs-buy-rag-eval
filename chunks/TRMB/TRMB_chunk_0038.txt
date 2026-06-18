@@ -1,0 +1,14 @@
+[Company: TRIMBLE INC. | Ticker: TRMB | Filing: 10-K]
+
+#### Risks related to our technology and products
+Our products are highly technical and may contain undetected errors, product defects, or security vulnerabilities
+
+Our products are highly technical and complex and, when deployed, may contain errors, defects, or security vulnerabilities. We must develop our products quickly to keep pace with the rapidly changing market, and we have a history of frequently introducing new products. Products and services as sophisticated as ours could contain undetected errors or defects, especially when first introduced or when new models or versions are released. Such occurrences could result in damage to our reputation, lost revenue, diverted development resources, increased customer service and support costs, warranty claims, and litigation.
+
+We warrant that our products will be free of defects for various periods of time, depending on the product. In addition, certain of our contracts include epidemic failure clauses. If invoked, these clauses may entitle the customer to return or obtain credits for products and inventory, or to cancel outstanding purchase orders even if the products themselves are not defective.
+
+Errors, viruses, or bugs may be present in software or hardware that we acquire or license from third parties and incorporate into our products or in third-party software or hardware that our customers use in conjunction with our products. Our customers’ proprietary software and network firewall protections may corrupt data from our products or create difficulties in implementing our solutions. Changes to third-party software or hardware that our customers use in conjunction with our software could also render our applications inoperable. Any errors, defects, or security vulnerabilities in our products or any defects in, or compatibility issues with, any third-party hardware or software or customers’ network environments discovered after commercial release could result in loss of revenue or delay in revenue recognition, loss of customers, theft of trade secrets, data or intellectual property, and increased service and warranty cost, any of which could adversely affect our business, financial condition, and results of operations.
+
+Undiscovered vulnerabilities in our products alone or in combination with third-party hardware or software could expose them to hackers or other unscrupulous third parties who develop and deploy viruses and other malicious software programs that could attack our products. Actual or perceived security vulnerabilities in our products could harm our reputation and lead some customers to return products, reduce or delay future purchases, or use competitive products.
+
+Our internal and customer-facing systems, and systems of third parties we rely upon, may be subject to cybersecurity breaches, disruptions, or delays

@@ -1,0 +1,12 @@
+[Company: CUMMINS INC | Ticker: CMI | Filing: 10-K]
+
+The weighted-average discount rates used to develop our net periodic pension cost are set forth in the table below.
+
+|            |     | Discount Rates |      |   |     |      |      |   |     |      |      |   |     |      |      |   |
+|            |     |           2026 |      |   |     | 2025 |      |   |     | 2024 |      |   |     | 2023 |      |   |
+| U.S. plans |     |                | 5.60 | % |     |      | 5.69 | % |     |      | 5.15 | % |     |      | 5.55 | % |
+| U.K. plans |     |                | 5.58 | % |     |      | 5.62 | % |     |      | 4.72 | % |     |      | 4.99 | % |
+
+The discount rate enables us to state expected future cash payments for benefits as a present value on the measurement date. The guidelines for setting this rate suggest the use of a high-quality corporate bond rate. We used bond information provided by Moody's Investor Services, Inc. and Standard & Poor's Rating Services. The bond data is collected from Bloomberg. All bonds used to develop our hypothetical portfolio in the U.S. and U.K. were deemed high-quality, non-callable bonds (Aa or better) at December 31, 2025, by at least one of the bond rating agencies.
+
+In the U.S. a hypothetical bond portfolio is constructed using a model that matches the present value of the plan's projected benefit payments to the market value of the theoretical settlement bond portfolio. The model calls for projected payments until near extinction. A single equivalent discount rate is determined to align the present value of the required cash flow with the value of the bond portfolio. The resulting discount rate is reflective of both the current interest rate environment and the plan’s distinct liability characteristics.

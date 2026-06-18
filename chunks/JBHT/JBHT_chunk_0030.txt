@@ -1,0 +1,25 @@
+[Company: HUNT J B TRANSPORT SERVICES INC | Ticker: JBHT | Filing: 10-K]
+
+Assessments and Audits
+
+The Company uses various methods to assess our cybersecurity maturity and IT risk management program, including periodic self-assessments and engagements of independent third-party assessors and consultants. We engaged third-party experts for the initial development of the IT risk management program, including preparation of the program charter, IT risk register, and responsibility assignment matrix. We use these external engagements to provide multiple assessments of our cybersecurity functions, including a compromise assessment, a security posture assessment, and a cyber-defense assessment.
+
+Risks Associated with Third-Party Service Providers
+
+The Company’s GRC oversees assessments of third-party service providers in collaboration with our IT contracts, data privacy, technical architecture, and legal teams. An initial review for any cybersecurity threat is completed when the provider is onboarded, with subsequent periodic reviews conducted thereafter. These subsequent reviews occur at different intervals, based on the nature of the business relationship, the type of data being exchanged (if any), and the overall potential impact to the Company, and include consideration of factors such as the third party’s cybersecurity capabilities, data protections and privacy measures, and AI and technical capabilities as related to required integrations with the Company’s systems.
+
+Material Findings from Cybersecurity Risks
+
+The Company faces many of the same risks and has experienced similar cybersecurity incidents as other transportation providers. None of these risks or incidents to date have materially affected our business strategy, operations, or financial condition.
+
+<div align='center'>13</div>
+
+{15}------------------------------------------------
+
+Governance
+
+The Board of Directors maintains oversight of risks from cybersecurity-related threats, primarily through the Audit Committee. The Company’s Chief Information Officer (CIO) meets directly with the full Board of Directors at least annually. Three additional times a year the CIO or the Senior Vice President of Engineering and Technology meets with the Audit Committee who subsequently provides an update to the Board, such that the Board and the Committee receive updates on at least a quarterly basis. Other updates are provided throughout the year to the Audit Committee and the Board, as needed. In the event a cybersecurity incident is determined to be significant, a formal meeting of the full Board of Directors may be convened.
+
+Management
+
+ITEM 2. PROPERTIES

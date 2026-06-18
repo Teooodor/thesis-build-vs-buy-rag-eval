@@ -1,0 +1,14 @@
+[Company: AT&T INC. | Ticker: T | Filing: 10-K]
+
+| Pension Assets and Liabilities at Fair Value                                                                                |     | Level 1 |       |     | Level 2 |        |     | Level 3 |       |     | Total |        |
+|:----------------------------------------------------------------------------------------------------------------------------|:----|:--------|------:|:----|:--------|-------:|:----|:--------|------:|:----|:------|-------:|
+| Non-interest bearing cash                                                                                                   |     | $       |   146 |     | $       |      — |     | $       |     — |     | $     |    146 |
+| Interest bearing cash                                                                                                       |     |         |    23 |     |         |      — |     |         |     — |     |       |     23 |
+| Foreign currency contracts                                                                                                  |     |         |     — |     |         |      2 |     |         |     — |     |       |      2 |
+| Equity securities:                                                                                                          |     |         |       |     |         |        |     |         |       |     |       |        |
+| Domestic equities                                                                                                           |     |         | 2,608 |     |         |      — |     |         |     2 |     |       |  2,610 |
+| International equities                                                                                                      |     |         | 1,145 |     |         |      — |     |         |     — |     |       |  1,145 |
+| Fixed income securities:                                                                                                    |     |         |       |     |         |        |     |         |       |     |       |        |
+| Corporate bonds and other investments                                                                                       |     |         |     — |     |         |  6,925 |     |         |     1 |     |       |  6,926 |
+| Government and municipal bonds                                                                                              |     |         |     — |     |         |  4,274 |     |         |     — |     |       |  4,274 |
+| Mortgage-backed securities                                                                                                  |     |         |     — |     |         |    267 |     |         |     — |     |       |    267 |

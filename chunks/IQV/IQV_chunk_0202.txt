@@ -1,0 +1,18 @@
+[Company: IQVIA HOLDINGS INC. | Ticker: IQV | Filing: 10-K]
+
+The following table summarizes the fair value of the Company’s financial assets and liabilities that are measured and reported at fair value on a recurring basis as of December 31, 2024:
+
+| (in millions)            
+ Assets:                  |     | Level 1 |     |     | Level 2 |    |     | Level 3 |     |     | Total |     |
+|:-------------------------|:----|:--------|----:|:----|:--------|---:|:----|:--------|----:|:----|:------|----:|
+| Marketable securities    |     | $       | 170 |     | $       |  — |     | $       |   — |     | $     | 170 |
+| Derivatives              |     |         |   — |     |         | 39 |     |         |   — |     |       |  39 |
+| Total                    |     | $       | 170 |     | $       | 39 |     | $       |   — |     | $     | 209 |
+| Liabilities:             |     |         |     |     |         |    |     |         |     |     |       |     |
+| Derivatives              |     | $       |   — |     | $       |  7 |     | $       |   — |     | $     |   7 |
+| Contingent consideration |     |         |   — |     |         |  — |     |         | 102 |     |       | 102 |
+| Total                    |     | $       |   — |     | $       |  7 |     | $       | 102 |     | $     | 109 |
+
+Below is a summary of the valuation techniques used in determining fair value:
+
+Marketable securities —The Company values trading and available-for-sale securities using the quoted market value of the securities held.

@@ -1,0 +1,12 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+| Amortization                                                           |     |                              |  -570 |     |                          | -2,128 |     |       | -2,698 |
+| Foreign currency adjustment                                            |     |                              |    19 |     |                          |     90 |     |       |    109 |
+| Other adjustments                                                      |     |                              |     0 |     |                          |     40 |     |       |     40 |
+| Balance, EOP, pre-flooring                                             |     |                              | 5,407 |     |                          | 10,223 |     |       | 15,630 |
+| Flooring impact, EOP                                                   |     |                              |     0 |     |                          |      2 |     |       |      2 |
+| Balance, EOP                                                           |     |                              | 5,407 |     |                          | 10,225 |     |       | 15,632 |
+| Less: Reinsurance recoverable                                          |     |                              |   391 |     |                          |     44 |     |       |    435 |
+| Balance after reinsurance recoverable                                  |     | $                            | 5,016 |     | $                        | 10,181 |     |       | 15,197 |
+| Other businesses                                                       |     |                              |       |     |                          |        |     |       |    166 |
+| Total balance after reinsurance recoverable                            |     |                              |       |     |                          |        |     | $     | 15,363 |

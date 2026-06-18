@@ -1,0 +1,20 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+In our Design Automation segment, our EDA products support many standards, including the many commonly used hardware description languages: SystemVerilog, Verilog, VHDL and SystemC. Our products utilize numerous industry-standard data formats, APIs and databases for the seamless exchange of design data among our tools, other EDA vendors’ products and applications that customers develop internally across design flows. For our Ansys products, we support a wide range of industry standards within our S&A portfolio to ensure usability and interconnectivity between Synopsys and third-party tools or systems. In addition to industry standards, Synopsys develops PyAnsys™, a collection of Python-based, open-source projects tailored specifically for engineers seeking to extend the capabilities of Synopsys S&A products. Developed as a collection of Python client libraries, the PyAnsys collection offers engineers a comprehensive set of tools and utilities that seamlessly integrate with Ansys software, empowering them to enhance their simulations and analyses.
+
+In our Design IP segment, we support a wide range of industry standards within our IP product family to ensure usability and interconnectivity.
+
+#### Sales and Distribution
+Our EDA and Design IP customers are primarily semiconductor and electronics systems companies. Our S&A customers represent a broad spectrum of industries including high-tech, aerospace and defense (A&D), automotive, energy, industrial equipment, materials and chemicals, consumer products, healthcare and construction.
+
+We market our products and services through direct sales in the United States and our principal foreign markets. In addition, we distribute certain of our products, including our S&A software solutions, through a global network of independent channel partners. We typically distribute our software products and documentation to customers electronically.
+
+We maintain sales and support centers throughout the United States. Outside the United States, we maintain sales, support or service offices in Canada, multiple countries in Europe, Israel and throughout Asia, including Japan, China, Korea, India and Taiwan. Our offices are further described under Part I, Item 2, Properties of this Annual Report.
+
+Information relating to domestic and foreign operations, including revenue and long-lived assets by geographic area, is contained in Part II, Item 8, Financial Statements and Supplementary Data of this Annual Report. Risks related to our foreign operations are described in Part I, Item 1A, Risk Factors of this Annual Report.
+
+<div align='center'>9</div>
+
+{12}------------------------------------------------
+
+#### Table of Contents

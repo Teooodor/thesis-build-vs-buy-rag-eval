@@ -1,0 +1,12 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+| Liability for Future Policy Benefits 
+ (in millions of U.S. dollars)        
+ Discount rate                        |     |                                   |     |   |     | Term Life |     |   |        | Whole Life |     |   |      | A&H |     |   |      | Other |     |   |        | Life Insurance 
+ Total          |
+|:-------------------------------------|:----|:----------------------------------|:----|:--|----:|:----------|:----|:--|-------:|:-----------|:----|:--|-----:|:----|:----|:--|-----:|:------|:----|:--|-------:|:---------------|
+| +100 basis points                    |     | (increase)/decrease in OCI        |     | $ | -39 |           |     | $ | -2,336 |            |     | $ | -322 |     |     | $ | -152 |       |     | $ | -2,849 |                |
+| - 100 basis points                   |     | (increase)/decrease in OCI        |     |   |  39 |           |     |   |  2,336 |            |     |   |  322 |     |     |   |  152 |       |     |   |  2,849 |                |
+| Mortality                            |     |                                   |     |   |     |           |     |   |        |            |     |   |      |     |     |   |      |       |     |   |        |                |
+| +10%                                 |     | (increase)/decrease in net income |     |   |  29 |           |     |   |     60 |            |     |   |   -1 |     |     |   |    — |       |     |   |     88 |                |
+| - 10%                                |     | (increase)/decrease in net income |     |   | -26 |           |     |   |    -64 |            |     |   |    1 |     |     |   |    — |       |     |   |    -89 |                |

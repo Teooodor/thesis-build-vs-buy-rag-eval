@@ -1,0 +1,16 @@
+[Company: Ingersoll Rand Inc. | Ticker: IR | Filing: 10-K]
+
+#### Working Capital
+| (In millions)                      
+ Net Working Capital                |     | 2025 |         |     | 2024 |         |
+|:-----------------------------------|:----|:-----|--------:|:----|:-----|--------:|
+| Current assets                     |     | $    | 4,248.0 |     | $    | 4,163.5 |
+| Less: Current liabilities          |     |      | 2,066.3 |     |      | 1,818.9 |
+| Net working capital                |     | $    | 2,181.7 |     | $    | 2,344.6 |
+| Operating Working Capital          |     |      |         |     |      |         |
+| Accounts receivable                |     | $    | 1,518.0 |     | $    | 1,335.4 |
+| Plus: Inventories (excluding LIFO) |     |      | 1,269.9 |     |      | 1,134.2 |
+| Plus: Contract assets              |     |      |   163.9 |     |      |   111.2 |
+| Less: Accounts payable             |     |      |   996.1 |     |      |   843.6 |
+| Less: Contract liabilities         |     |      |   347.2 |     |      |   318.6 |
+| Operating working capital          |     | $    | 1,608.5 |     | $    | 1,418.6 |

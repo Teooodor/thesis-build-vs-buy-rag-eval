@@ -1,0 +1,13 @@
+[Company: CVS HEALTH Corp | Ticker: CVS | Filing: 10-K]
+
+<div align='center'>100</div>
+
+{102}------------------------------------------------
+
+If a debt security is in an unrealized loss position and the Company has the intent to sell the security, or it is more likely than not that the Company will have to sell the security before recovery of its amortized cost basis, the amortized cost basis of the security is written down to its fair value and the difference is recognized in net income. If a debt security is in an unrealized loss position and the Company does not have the intent to sell and it is more likely than not that the Company will not have to sell such security before recovery of its amortized cost basis, the Company bifurcates the impairment into credit-related and non-credit related (yield-related) components. In evaluating whether a credit related loss exists, the Company considers a variety of factors including: the extent to which the fair value is less than the amortized cost basis; adverse conditions specifically related to the issuer of a security, an industry or geographic area; the payment structure of the security; the failure of the issuer of the security to make scheduled interest or principal payments; and any changes to the rating of the security by a rating agency. The amount of the credit-related component is recorded as an allowance for credit losses and recognized in net income, and the amount of the non-credit related component is included in other comprehensive income. Interest is not accrued on debt securities when management believes the collection of interest is unlikely.
+
+The credit-related component is determined by comparing the present value of cash flows expected to be collected from the security, considering all reasonably available information relevant to the collectability of the security, with the amortized cost basis of the security. If the present value of cash flows expected to be collected is less than the amortized cost basis of the security, the Company records an allowance for credit losses, which is limited by the amount that the fair value is less than amortized cost basis.
+
+For mortgage-backed and other asset-backed securities, the Company recognizes income using an effective yield based on anticipated prepayments and the estimated economic life of the securities. When estimates of prepayments change, the effective yield is recalculated to reflect actual payments to date and anticipated future payments. The Company’s investment in the security is adjusted to the amount that would have existed had the new effective yield been applied since the acquisition of the security, with adjustments recognized in net income.
+
+Equity Securities

@@ -1,0 +1,16 @@
+[Company: GARTNER INC | Ticker: IT | Filing: 10-K]
+
+The table below sets forth the calculation of basic and diluted income per share for the years ended December 31 (in thousands, except per share data).
+
+| Numerator:                                                                           |     | 2025 |         |     | 2024 |           |     | 2023 |         |
+|:-------------------------------------------------------------------------------------|:----|:-----|--------:|:----|:-----|----------:|:----|:-----|--------:|
+| Net income used for calculating basic and diluted income per share                   |     | $    | 729,231 |     | $    | 1,253,715 |     | $    | 882,466 |
+| Denominator:                                                                         |     |      |         |     |      |           |     |      |         |
+| Weighted average common shares used in the calculation of basic income per share     |     |      |  75,355 |     |      |    77,785 |     |      |  79,004 |
+| Dilutive effect of outstanding awards associated with stock-based compensation plans |     |      |     250 |     |      |       553 |     |      |     676 |
+| Shares used in the calculation of diluted income per share                           |     |      |  75,605 |     |      |    78,338 |     |      |  79,680 |
+| Income per share(1):                                                                 |     |      |         |     |      |           |     |      |         |
+| Basic                                                                                |     | $    |    9.68 |     | $    |     16.12 |     | $    |   11.17 |
+| Diluted                                                                              |     | $    |    9.65 |     | $    |     16.00 |     | $    |   11.08 |
+
+(1) Both basic and diluted income per share for 2024 included a tax benefit of approximately $ 2.08per share related to intercompany sales of certain intellectual property (see Note 12 — Income Taxes).

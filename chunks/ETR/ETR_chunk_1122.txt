@@ -1,0 +1,21 @@
+[Company: ENTERGY CORP /DE/ | Ticker: ETR | Filing: 10-K]
+
+| Materials and supplies                           |     |               |     30,539 |     |      |     25,516 |
+| Current assets held for sale                     |     |               |          — |     |      |     13,100 |
+| Prepayments and other                            |     |               |     12,992 |     |      |     12,128 |
+| TOTAL                                            |     |               |    249,168 |     |      |    192,055 |
+| OTHER PROPERTY AND INVESTMENTS                   |     |               |            |     |      |            |
+| Storm reserve escrow account                     |     |               |     73,822 |     |      |     83,742 |
+| Other                                            |     |               |      9,485 |     |      |        832 |
+| TOTAL                                            |     |               |     83,307 |     |      |     84,574 |
+| UTILITY PLANT                                    |     |               |            |     |      |            |
+| Electric                                         |     |               |  2,267,691 |     |      |  2,160,165 |
+| Natural gas                                      |     |               |          — |     |      |     43,279 |
+| Construction work in progress                    |     |               |     43,055 |     |      |     18,269 |
+| TOTAL UTILITY PLANT                              |     |               |  2,310,746 |     |      |  2,221,713 |
+| Less - accumulated depreciation and amortization |     |               |    778,401 |     |      |    768,305 |
+| UTILITY PLANT - NET                              |     |               |  1,532,345 |     |      |  1,453,408 |
+| DEFERRED DEBITS AND OTHER ASSETS                 |     |               |            |     |      |            |
+| Regulatory assets:                               |     |               |            |     |      |            |
+| Other regulatory assets                          |     |               |    109,690 |     |      |    133,261 |
+| Deferred fuel costs                              |     |               |      4,080 |     |      |      4,080 |

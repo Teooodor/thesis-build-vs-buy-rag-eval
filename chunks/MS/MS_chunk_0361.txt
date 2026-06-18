@@ -1,0 +1,19 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| $ in millions                          
+ U.S. Treasury and agency securities    |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:---------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Beginning balance                      |     | $    |     — |     | $    |     — |     | $    |    17 |
+| Sales                                  |     |      |     — |     |      |     — |     |      |   -10 |
+| Net transfers                          |     |      |     — |     |      |     — |     |      |    -7 |
+| Ending balance                         |     | $    |     — |     | $    |     — |     | $    |     — |
+| Unrealized gains (losses)              |     | $    |     — |     | $    |     — |     | $    |     — |
+| Other sovereign government obligations |     |      |       |     |      |       |     |      |       |
+| Beginning balance                      |     | $    |    17 |     | $    |    94 |     | $    |   169 |
+| Realized and unrealized gains (losses) |     |      |    -1 |     |      |   -12 |     |      |     5 |
+| Purchases                              |     |      |    13 |     |      |     4 |     |      |    38 |
+| Sales                                  |     |      |   -14 |     |      |     — |     |      |   -86 |
+| Net transfers                          |     |      |    44 |     |      |   -69 |     |      |   -32 |
+| Ending balance                         |     | $    |    59 |     | $    |    17 |     | $    |    94 |
+| Unrealized gains (losses)              |     | $    |    -1 |     | $    |    -9 |     | $    |     2 |
+| State and municipal securities         |     |      |       |     |      |       |     |      |       |

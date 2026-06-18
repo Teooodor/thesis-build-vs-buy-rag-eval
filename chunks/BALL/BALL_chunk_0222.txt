@@ -1,0 +1,11 @@
+[Company: BALL Corp | Ticker: BALL | Filing: 10-K]
+
+The company uses closing spot and forward market prices as published by the London Metal Exchange, the Chicago Mercantile Exchange, Reuters and Bloomberg to determine the fair value of any outstanding aluminum, currency, energy, cross currency swaps and interest rate spot and forward contracts. Option contracts are valued using a Black-Scholes model with observable market inputs for aluminum, currency and interest rates. The company values each of its financial instruments either internally using a single valuation technique, from a reliable observable market source or from third-party software. The present value discounting factor is based on the comparable time period Secured Overnight Financing Rate (SOFR). Ball performs validations of the company’s internally derived fair values reported for the company’s financial instruments on a quarterly basis utilizing counterparty valuation statements. The company additionally evaluates counterparty creditworthiness and, as of December 31, 2025, has not identified any circumstances requiring the reported values of the company’s financial instruments be adjusted.
+
+85
+
+{85}------------------------------------------------
+
+Ball Corporation Notes to the Consolidated Financial Statements
+
+The following tables provide the effects of derivative instruments in the consolidated statements of earnings:

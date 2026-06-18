@@ -1,0 +1,17 @@
+[Company: HP INC | Ticker: HPQ | Filing: 10-K]
+
+{101}------------------------------------------------
+
+## ITEM 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure.
+None.
+
+## ITEM 9A. Controls and Procedures.
+Evaluation of Disclosure Controls and Procedures
+
+Under the supervision and with the participation of our management, including our principal executive officer and principal financial officer, we conducted an evaluation of the effectiveness of the design and operation of our disclosure controls and procedures, as defined in Rules 13a-15(e) and 15d-15(e) under the Exchange Act as of the end of the period covered by this report (the “Evaluation Date”). Based on this evaluation, our principal executive officer and principal financial officer concluded that our disclosure controls and procedures were effective as of the Evaluation Date such that the information required to be disclosed by us in our SEC reports (i) is recorded, processed, summarized and reported within the time periods specified in SEC rules and forms, and (ii) is accumulated and communicated to HP’s management, including our principal executive officer and principal financial officer, as appropriate to allow timely decisions regarding required disclosure.
+
+See Management’s Report on Internal Control over Financial Reporting and the Report of Independent Registered Public Accounting Firm on our internal control over financial reporting in Item 8, which are incorporated herein by reference.
+
+Remediation of Previously Reported Material Weakness
+
+As previously reported in the Company’s Annual Report on Form 10-K for fiscal year ended October 31, 2024, we identified a material weakness in internal control over financial reporting. The material weakness resulted from undue reliance on information generated from certain software solutions affecting various financial statement line items as well as net revenue without effectively designed information technology (“IT”) general controls specifically around user access and change management and job schedule monitoring IT operations. This material weakness did not result in any material misstatement of our financial statements. While this material weakness did not result in a material misstatement of our financial statements, there was a reasonable possibility that it could have resulted in a material misstatement in the Company's annual or interim consolidated financial statements that would not be detected. Accordingly, we determined that it constituted a material weakness.

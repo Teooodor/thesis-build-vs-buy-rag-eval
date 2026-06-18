@@ -1,0 +1,13 @@
+[Company: NXP Semiconductors N.V. | Ticker: NXPI | Filing: 10-K]
+
+#### iii.
+
+#### Communication Processors
+Communication processors combine a computing core, caches and other memories, with high-speed networking and input/output interfaces, such as Ethernet and PCI Express. Our portfolio includes 64-bit Arm-based Layerscape processors with up to 16 CPUs and Ethernet ports running at up to 100Gbps. Software support includes Linux and commercial real-time operating systems. Within enterprise and data-center communications infrastructure, our processors are used in switches, routers, SD-WAN access devices, Wi-Fi access points, and network security systems. Within service-provider communications infrastructure, our processors are used in cellular base stations, fixed wireless access Customer Premises Equipment (CPE), residential gateways, broadband aggregation systems, and core networking equipment. Although designed for use in communications infrastructure, these processors are also used in industrial and cloud server offload-applications. We also offer Layerscape Access processors, which implement baseband functions, principally for wireless systems such as 5G fixed wireless access and small cells.
+
+#### iv.
+
+#### Wireless Connectivity
+We offer a broad portfolio of connectivity solutions, including NFC, UWB, Bluetooth low-energy (BLE), Zigbee, Thread as well as Wi-Fi and Wi-Fi/Bluetooth integrated SoCs. These products are integrated into a wide variety of end devices, such as mobile phones, wearables, enterprise access points, home gateways, voice assistants, multimedia devices, gaming consoles, printers, automotive infotainment and smart industrial devices.
+
+#### v.

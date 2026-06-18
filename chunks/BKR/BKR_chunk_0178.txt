@@ -1,0 +1,27 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+The provision for income taxes consists of the following:
+
+| Current:                   |     | 2025 |      |
+|:---------------------------|:----|:-----|-----:|
+| U.S. federal               |     | $    |    6 |
+| U.S. state                 |     |      |   19 |
+| Foreign                    |     |      |  930 |
+| Total current              |     |      |  955 |
+| Deferred:                  |     |      |      |
+| U.S. federal               |     |      |  -87 |
+| U.S. state                 |     |      |  -24 |
+| Foreign                    |     |      | -591 |
+| Total deferred             |     |      | -702 |
+| Provision for income taxes |     | $    |  253 |
+
+| Current:                   |     | 2024 |      |     | 2023 |     |
+|:---------------------------|:----|:-----|-----:|:----|:-----|----:|
+| U.S.                       |     | $    |   39 |     | $    |  33 |
+| Foreign                    |     |      |  889 |     |      | 711 |
+| Total current              |     |      |  928 |     |      | 744 |
+| Deferred:                  |     |      |      |     |      |     |
+| U.S.                       |     |      | -556 |     |      | -27 |
+| Foreign                    |     |      | -115 |     |      | -32 |
+| Total deferred             |     |      | -671 |     |      | -59 |
+| Provision for income taxes |     | $    |  257 |     | $    | 685 |

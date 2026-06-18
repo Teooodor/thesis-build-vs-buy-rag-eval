@@ -1,0 +1,23 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+<div align='center'>73</div>
+
+{73}------------------------------------------------
+
+| RAYMOND JAMES FINANCIAL, INC. AND SUBSIDIARIES 
+ Management’s Discussion and Analysis           |     | Index |
+
+The following table is an analysis of our banking operations’ estimated net interest income over a 12-month period based on instantaneous shifts in interest rates (expressed in basis points) using our previously described asset/liability model, which assumes a dynamic balance sheet. While not presented, additional rate scenarios are performed, including interest rate ramps and yield curve shifts that may more realistically mimic the speed of potential interest rate movements. We also perform simulations on time horizons of up to five years to assess longer-term impacts to various interest rate scenarios. On a quarterly basis, we test expected model results to actual performance. Additionally, any changes made to key assumptions in the model are documented and approved by the Asset and Liability Committee.
+
+| Instantaneous changes in rate(1) |     | Net interest income 
+     ($ in millions) |     | Projected change in 
+ net interest income |
+| +200                             |     |              $1,898 |     | 3%                  |
+| +100                             |     |              $1,891 |     | 2%                  |
+| 0                                |     |              $1,846 |     | —%                  |
+| -100                             |     |              $1,765 |     | (4)%                |
+| -200                             |     |              $1,661 |     | (10)%               |
+
+(1) Our 0-basis point scenario was based on interest rates as of September 30, 2025 and did not include the impact of the Fed’s October 2025 decrease in short-term interest rates.
+
+The preceding table does not include the impacts of an instantaneous change in interest rates on net interest income on assets and liabilities outside of our banking operations or on our RJBDP fees from third-party banks, which are also sensitive to changes in interest rates and are included in “Account and service fees” on our Consolidated Statements of Income and Comprehensive Income. Refer to “Management’s Discussion and Analysis of Financial Condition and Results of Operations - Net interest analysis” of this Form 10-K for additional information on our net interest income.

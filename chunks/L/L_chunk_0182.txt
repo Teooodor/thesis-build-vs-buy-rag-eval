@@ -1,0 +1,21 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+Other than trading portfolio:
+
+| December 31, 2025               |     | Fair Value Asset(Liability) |        |     | Increase (Decrease) 
+ Interest Rate Risk  |        |     | Foreign CurrencyRisk |      |     | Equity Price Risk |      |
+|:--------------------------------|:----|:----------------------------|-------:|:----|:--------------------|-------:|:----|:---------------------|-----:|:----|:------------------|-----:|
+| (In millions)                   |     |                             |        |     |                     |        |     |                      |      |     |                   |      |
+| Fixed maturities                |     | $                           | 43,402 |     | $                   | -2,869 |     | $                    | -798 |     |                   |      |
+| Equity securities               |     |                             |    769 |     |                     |    -22 |     |                      |      |     | $                 |  -59 |
+| Limited partnership investments |     |                             |  2,861 |     |                     |        |     |                      |   -5 |     |                   | -299 |
+| Other invested assets           |     |                             |    105 |     |                     |        |     |                      |  -20 |     |                   |      |
+| Mortgage loans                  |     |                             |  1,072 |     |                     |    -34 |     |                      |      |     |                   |      |
+| Short-term investments          |     |                             |  3,385 |     |                     |     -2 |     |                      |  -49 |     |                   |      |
+| Other derivatives               |     |                             |      3 |     |                     |        |     |                      |      |     |                   |   62 |
+
+| 78 |
+
+{78}------------------------------------------------
+
+Trading portfolio:

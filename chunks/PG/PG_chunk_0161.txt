@@ -1,0 +1,7 @@
+[Company: PROCTER & GAMBLE Co | Ticker: PG | Filing: 10-K]
+
+Lattice-based option valuation models incorporate ranges of assumptions for inputs and those ranges are disclosed in the preceding table. Expected volatilities are based on a combination of historical volatility of our stock and implied volatilities of call options on our stock. We use historical data to estimate option exercise and employee termination patterns within the valuation model. The expected life of options granted is derived from the output of the option valuation model and represents the average period of time that options granted are expected to be outstanding. The interest rate for periods within the contractual life of the options is based on the U.S. Treasury yield curve in effect at the time of grant.
+
+We utilize a Monte-Carlo simulation model to estimate the fair value of performance stock units granted. Assumptions utilized in the model are not substantially different from those used for stock options.
+
+A summary of options outstanding under the plans as of June 30, 2025, and activity during the year then ended is presented below:

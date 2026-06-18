@@ -1,0 +1,23 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+<div align='center'>67</div>
+
+{79}------------------------------------------------
+
+#### TRANSMISSION AND DISTRIBUTION UTILITIES
+| Summary of KWh Energy Sales for Transmission and Distribution Utilities |     |                          |         |     |      |        |     |      |        |
+|                                                                         |     | Years Ended December 31, |         |     |      |        |     |      |        |
+|                                                                         |     |                     2025 |         |     | 2024 |        |     | 2023 |        |
+|                                                                         |     |     -in millions of KWhs |         |     |      |        |     |      |        |
+| Retail:                                                                 |     |                          |         |     |      |        |     |      |        |
+| Residential                                                             |     |                          |  27,437 |     |      | 26,782 |     |      | 26,099 |
+| Commercial                                                              |     |                          |  46,187 |     |      | 36,147 |     |      | 30,419 |
+| Industrial                                                              |     |                          |  28,020 |     |      | 27,368 |     |      | 26,571 |
+| Miscellaneous                                                           |     |                          |     728 |     |      |    742 |     |      |    745 |
+| Total Retail (a)                                                        |     |                          | 102,372 |     |      | 91,039 |     |      | 83,834 |
+| Wholesale (b)                                                           |     |                          |   2,250 |     |      |  2,014 |     |      |  1,922 |
+| Total KWhs                                                              |     |                          | 104,622 |     |      | 93,053 |     |      | 85,756 |
+
+(a) Represents energy delivered to distribution customers.
+
+(b) Primarily Ohio’s contractually obligated purchases of OVEC power sold to PJM.

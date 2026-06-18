@@ -1,0 +1,14 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+| Diluted net income per share:                                                         |     |                              |        |     |         |       |     |         |        |     |              |         |
+| Numerator                                                                             |     |                              |        |     |         |       |     |         |        |     |              |         |
+| Allocation of total earnings for basic computation                                    |     | $                            | 47,594 |     | $       | 7,039 |     | $       | 45,485 |     | $            | 100,118 |
+| Reallocation of total earnings as a result of conversion of Class B to Class A shares |     |                              |  7,039 |     |         |     0 |     |         |      0 |     | _(1)         |         |
+| Reallocation of undistributed earnings                                                |     |                              |   -520 |     |         |   -67 |     |         |    520 |     | _(1)         |         |
+| Net income                                                                            |     | $                            | 54,113 |     | $       | 6,972 |     | $       | 46,005 |     | $            | 100,118 |
+| Denominator                                                                           |     |                              |        |     |         |       |     |         |        |     |              |         |
+| Number of shares used in basic computation                                            |     |                              |  5,855 |     |         |   866 |     |         |  5,598 |     |              |  12,319 |
+| Weighted-average effect of dilutive securities                                        |     |                              |        |     |         |       |     |         |        |     |              |         |
+| Add:                                                                                  |     |                              |        |     |         |       |     |         |        |     |              |         |
+| Conversion of Class B to Class A shares outstanding                                   |     |                              |    866 |     |         |     0 |     |         |      0 |     | _(1)         |         |
+| Restricted stock units and other contingently issuable shares                         |     |                              |      0 |     |         |     0 |     |         |    128 |     |              |     128 |

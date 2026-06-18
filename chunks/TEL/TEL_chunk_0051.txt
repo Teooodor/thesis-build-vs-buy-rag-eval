@@ -1,0 +1,27 @@
+[Company: TE Connectivity plc | Ticker: TEL | Filing: 10-K]
+
+Cybersecurity Risk Management and Strategy
+
+Our cybersecurity risk management strategy and processes are designed to identify, assess, and manage risks to the confidentiality, integrity, and availability of our information technology environment, systems, and information. The cybersecurity risk management process is managed centrally and is led by our Chief Information Security Officer (“CISO”) who reports to our Chief Information Officer. Our cybersecurity program takes a risk-based approach and is with our global enterprise risk management program. Our cybersecurity risk strategy is aligned with cyber/information security frameworks and industry standards, including the National Institute of Standards and Technology Cybersecurity Framework.
+
+Our cybersecurity program includes the following risk management practices:
+
+| ● | a formal cybersecurity risk assessment is performed annually in collaboration with our enterprise risk management function, resulting in updates to plans and actions that are incorporated into improvement projects; |
+
+| ● | our cybersecurity program maturity is benchmarked annually against global industry standards and norms. The result serves as a guide to identifying evolving risks, prioritizing improvements, and enhancing the program; |
+
+| ● | cybersecurity threats are evaluated throughout the year by our around-the-clock security operations center, utilizing a variety of third-party subscription and threat intelligence data sources, and data collected via internal monitoring and scanning processes; |
+
+| ● | annual security awareness trainings are required to be completed by employees, and monthly phishing campaigns and additional function-specific cybersecurity trainings are also conducted; |
+
+| ● | security and risk metrics are reviewed monthly and reported to leadership regularly; |
+
+| ● | external penetration tests are conducted annually by independent third parties and appropriate actions are taken to strengthen controls; |
+
+21
+
+{24}------------------------------------------------
+
+| ● | a cybersecurity incident response plan and governance charter are maintained by the cybersecurity incident response team. The cybersecurity incident response plan and supporting playbooks are utilized during table-top exercises and trainings. Participants may include information technology, business, corporate function, and external resources depending on the table-top scenario; and |
+
+| ● | third-party supplier security reviews are conducted based on risk. Reviews may include the assessment of security architecture, connections between our systems and the third party, data security controls, and user access controls. |

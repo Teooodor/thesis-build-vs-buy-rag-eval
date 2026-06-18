@@ -1,0 +1,23 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| CURRENT ASSETS                                                         |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:-----------------------------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Cash and Cash Equivalents                                              |     | $            |      5 |     | $    |      4 |
+| Restricted Cash for Securitized Funding                                |     |              |     18 |     |      |     16 |
+| Advances to Affiliates                                                 |     |              |     17 |     |      |     18 |
+| Accounts Receivable:                                                   |     |              |        |     |      |        |
+| Customers                                                              |     |              |    171 |     |      |    186 |
+| Affiliated Companies                                                   |     |              |    142 |     |      |    110 |
+| Accrued Unbilled Revenues                                              |     |              |    112 |     |      |     93 |
+| Allowance for Credit Losses                                            |     |              |     -2 |     |      |     -2 |
+| Total Accounts Receivable                                              |     |              |    423 |     |      |    387 |
+| Fuel                                                                   |     |              |    229 |     |      |    308 |
+| Materials and Supplies                                                 |     |              |    139 |     |      |    132 |
+| Risk Management Assets                                                 |     |              |     81 |     |      |     36 |
+| Regulatory Asset for Under-Recovered Fuel Costs                        |     |              |     83 |     |      |    148 |
+| Prepayments and Other Current Assets                                   |     |              |     38 |     |      |     46 |
+| TOTAL CURRENT ASSETS                                                   |     |              |  1,033 |     |      |  1,095 |
+| PROPERTY, PLANT AND EQUIPMENT                                          |     |              |        |     |      |        |
+| Electric:                                                              |     |              |        |     |      |        |
+| Generation                                                             |     |              |  7,886 |     |      |  7,273 |

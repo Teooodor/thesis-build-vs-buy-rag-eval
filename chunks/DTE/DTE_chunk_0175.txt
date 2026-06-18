@@ -1,0 +1,15 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+For information on equity earnings of equity method investees by segment, see Note 22 to the Consolidated Financial Statements, "Segment and Related Information."
+
+Accounting for ISO Transactions
+
+DTE Electric participates in the energy market through MISO. MISO requires that DTE Electric submit hourly day-ahead, real-time, and FTR bids and offers for energy at locations across the MISO region. DTE Electric accounts for MISO transactions on a net hourly basis in each of the day-ahead, real-time, and FTR markets. In any single hour, transactions in each of the MISO energy markets are netted based on MWh to determine if DTE Electric is in a net sale or purchase position. Net purchases are recorded in Fuel, purchased power, and gas — utility and net sales are recorded in Operating Revenues — Utility operations on the Registrants' Consolidated Statements of Operations.
+
+The Energy Trading segment participates in the energy markets through various ISOs and RTOs. These markets require that Energy Trading submits hourly day-ahead, real-time bids and offers for energy at locations across each region. Energy Trading submits bids in the annual and monthly auction revenue rights and FTR auctions to the RTOs. Energy Trading accounts for these transactions on a net hourly basis for the day-ahead, real-time, and FTR markets. These transactions are related to trading contracts which, if derivatives, are presented on a net basis in Operating Revenues — Non-utility operations, and if non-derivatives, the realized gains and losses for sales are recorded in Operating Revenues — Non-utility operations and purchases are recorded in Fuel, purchased power, gas, and other — non-utility in the DTE Energy Consolidated Statements of Operations.
+
+DTE Electric and Energy Trading record accruals for future net purchase adjustments based on historical experience and reconcile accruals to actual costs when invoices are received from MISO and other ISOs and RTOs.
+
+Derivatives
+
+Energy Trading classifies derivative transactions as revenue or expense based on the intent of the transaction (buy or sell). Revenues are recorded on a gross or net basis within the income statement depending upon whether it represents a non-trading activity or trading activity, respectively. Cash flows associated with derivative instruments, including related gains and losses, are presented as Operating Activities within the Registrants' Consolidated Statements of Cash Flows.For additional information, refer to Note 13 to the Consolidated Financial Statements, "Financial and Other Derivative Instruments."

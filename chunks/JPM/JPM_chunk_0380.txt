@@ -1,0 +1,20 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+DRE exposure is a measure that expresses the risk of derivative exposure, including the benefit of collateral, on a basis intended to be equivalent to the risk of loan exposures. DRE is a less extreme measure of potential credit loss than Peak.
+
+Finally, AVG is a measure of the expected fair value of the Firm’s derivative exposures, including the benefit of collateral, at future time periods. AVG over the total life of the derivative contract is used as the primary metric for pricing purposes and is used to calculate credit risk capital and CVA, as further described below.
+
+The fair value of the Firm’s derivative receivables incorporates CVA to reflect the credit quality of counterparties. CVA is based on the Firm’s AVG to a counterparty and the counterparty’s credit spread in the credit derivatives market. The Firm believes that active risk management is essential to controlling the dynamic credit risk in the derivatives portfolio. In addition, the Firm’s risk management process for derivatives exposures takes into consideration the
+
+potential impact of wrong-way risk, which is broadly defined as the risk that exposure to a counterparty is positively correlated with the impact of a default by the same counterparty, which could cause exposure to increase at the same time as the counterparty’s capacity to meet its obligations is decreasing. Many factors may influence the nature and magnitude of these correlations over time. To the extent that these correlations are identified, the Firm may adjust the CVA associated with a particular counterparty’s AVG. The Firm risk manages exposure to changes in CVA by entering into credit derivative contracts, as well as interest rate, foreign exchange, equity and commodity derivative contracts.
+
+The below graph shows exposure profiles to the Firm’s current derivatives portfolio over the next 10 years as calculated by the Peak, DRE and AVG metrics. The three measures generally show that exposure will decline after the first year, if no new trades are added to the portfolio.
+
+#### Exposure profile of derivatives measures
+
+#### December 31, 2025
+(in billions)
+
+| JPMorgan Chase & Co./2025 Form 10-K |     | 127 |
+
+{129}------------------------------------------------

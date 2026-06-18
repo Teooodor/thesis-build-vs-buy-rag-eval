@@ -1,0 +1,19 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+| Cash equivalents:               |     | Amortized Cost 
+ (in thousands) |        |     | Gross      
+ Unrealized 
+ Gains      |     |     | Gross                                 
+ Unrealized                            
+ Losses Less Than 12 Continuous Months |     |     | Gross                                 
+ Unrealized                            
+ Losses 12 Continuous Months or Longer |   |     | EstimatedFair Value(1) |        |
+|:--------------------------------|:----|:---------------|-------:|:----|:-----------|----:|:----|:--------------------------------------|----:|:----|:--------------------------------------|:--|:----|:-----------------------|-------:|
+| Money market funds              |     | $              | 52,978 |     | $          |   — |     | $                                     |   — |     | $                                     | — |     | $                      | 52,978 |
+| Total:                          |     | $              | 52,978 |     | $          |   — |     | $                                     |   — |     | $                                     | — |     | $                      | 52,978 |
+| Short-term investments:         |     |                |        |     |            |     |     |                                       |     |     |                                       |   |     |                        |        |
+| U.S. Treasury, agency & T-bills |     | $              |  6,661 |     | $          |  19 |     | $                                     |   — |     | $                                     | — |     | $                      |  6,680 |
+| Municipal bonds                 |     |                | 22,004 |     |            |  61 |     |                                       |   — |     |                                       | — |     |                        | 22,065 |
+| Corporate debt securities       |     |                | 43,878 |     |            | 139 |     |                                       | -18 |     |                                       | — |     |                        | 43,999 |
+| Other                           |     |                |    185 |     |            |   — |     |                                       |   — |     |                                       | — |     |                        |    185 |
+| Total:                          |     | $              | 72,728 |     | $          | 219 |     | $                                     | -18 |     | $                                     | — |     | $                      | 72,929 |

@@ -1,0 +1,22 @@
+[Company: COGNIZANT TECHNOLOGY SOLUTIONS CORP | Ticker: CTSH | Filing: 10-K]
+
+| (in millions)                                                 
+ Foreign currency translation adjustments:                     |     | 2025       
+ Before Tax 
+ Amount     |      |     | Tax    
+ Effect |    |     | Net of Tax 
+ Amount     |      |
+|:--------------------------------------------------------------|:----|:-----------|-----:|:----|:-------|---:|:----|:-----------|-----:|
+| Beginning balance                                             |     | $          | -261 |     | $      |  7 |     | $          | -254 |
+| Change in foreign currency translation adjustments            |     |            |  272 |     |        | -6 |     |            |  266 |
+| Ending balance                                                |     | $          |   11 |     | $      |  1 |     | $          |   12 |
+| Unrealized (losses) on cash flow hedges:                      |     |            |      |     |        |    |     |            |      |
+| Beginning balance                                             |     | $          |  -34 |     | $      |  9 |     | $          |  -25 |
+| Unrealized (losses) arising during the period                 |     |            |  -85 |     |        | 21 |     |            |  -64 |
+| Reclassifications of net losses to:                           |     |            |      |     |        |    |     |            |      |
+| Cost of revenues                                              |     |            |   32 |     |        | -8 |     |            |   24 |
+| SG&A expenses                                                 |     |            |    3 |     |        | -1 |     |            |    2 |
+| Net change                                                    |     |            |  -50 |     |        | 12 |     |            |  -38 |
+| Ending balance                                                |     | $          |  -84 |     | $      | 21 |     | $          |  -63 |
+| Changes in net defined benefit obligations:                   |     |            |      |     |        |    |     |            |      |
+| Beginning balance                                             |     | $          |  -20 |     | $      |  3 |     | $          |  -17 |

@@ -1,0 +1,12 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Table 31: VaR-based Measures |     | Year Ended December 31, |     | 2025 |     | 2024                  |    |     |                      |    |     |                       |    |     |                      |     |
+|:-----------------------------|:----|:------------------------|:----|:-----|:----|:----------------------|---:|:----|:---------------------|---:|:----|:----------------------|---:|:----|:---------------------|----:|
+| (Dollars in millions)        |     |                         |     |      |     | 10-Day Holding Period |    |     | 1-Day Holding Period |    |     | 10-Day Holding Period |    |     | 1-Day Holding Period |     |
+| VaR-based Measures:          |     |                         |     |      |     |                       |    |     |                      |    |     |                       |    |     |                      |     |
+| Maximum                      |     |                         |     |      |     | $                     | 63 |     | $                    | 15 |     | $                     | 28 |     | $                    |  12 |
+| Average                      |     |                         |     |      |     |                       | 22 |     |                      |  8 |     |                       | 21 |     |                      |   7 |
+| Minimum                      |     |                         |     |      |     |                       |  9 |     |                      |  4 |     |                       | 12 |     |                      |   4 |
+| Period-end                   |     |                         |     |      |     |                       | 10 |     |                      |  4 |     |                       | 16 |     |                      |   6 |
+| VaR by Risk Class:           |     |                         |     |      |     |                       |    |     |                      |    |     |                       |    |     |                      |     |
+| Interest Rate Risk           |     |                         |     |      |     |                       |    |     |                      |  4 |     |                       |    |     |                      |   6 |

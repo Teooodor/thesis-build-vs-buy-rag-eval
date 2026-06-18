@@ -1,0 +1,16 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| IR volatility skew                             |                              | 52% to86% (67% /66%)       |                      |     | 72% to97% (81% /79%)    |                      |     |
+| IR curve correlation                           |                              | 56% to99% (87% /88%)       |                      |     | 28% to99% (83% /86%)    |                      |     |
+| Bond volatility                                |                              | 63% to97% (80% /80%)       |                      |     | 78% to148% (92% /92%)   |                      |     |
+| Inflation volatility                           |                              | 32% to67% (44% /40%)       |                      |     | 30% to68% (44% /38%)    |                      |     |
+| Credit                                         |                              | $                          |                   87 |     | $                       |                   97 |     |
+| Credit default swap model:                     |                              |                            |                      |     |                         |                      |     |
+| Cash-synthetic basis                           |                              | 11points                   |                      |     | 7points                 |                      |     |
+| Bond price                                     |                              | 0to97points (53points)     |                      |     | 0to90points (48points)  |                      |     |
+| Credit spread                                  |                              | 22to680bps (108bps)        |                      |     | 10to360bps (90bps)      |                      |     |
+| Funding spread                                 |                              | 6to590bps (77bps)          |                      |     | 10to590bps (76bps)      |                      |     |
+| Foreign exchange2                              |                              | $                          |                   36 |     | $                       |                  589 |     |
+| Option model:                                  |                              |                            |                      |     |                         |                      |     |
+| IR curve                                       |                              | -1% to10% (2% /1%)         |                      |     | 5% to10% (8% /8%)       |                      |     |
+| Foreign exchange volatility skew               |                              | 6% to10% (8% /8%)          |                      |     |                         |                      | N/M |

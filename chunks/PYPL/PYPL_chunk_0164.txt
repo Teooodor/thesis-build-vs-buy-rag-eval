@@ -1,0 +1,21 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+#### FY 2025 FORM 10-K70
+{70}------------------------------------------------
+
+#### PayPal Holdings, Inc.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS—(Continued)
+Allowance for negative customer balances
+
+Negative customer balances occur primarily when there are insufficient funds in a customer’s PayPal account to cover charges applied for bank returns and reversals, debit card transactions, and merchant-related chargebacks due to non-delivery or unsatisfactory delivery of eligible purchased items, which are generally within the scope of our protection programs. Negative customer balances can be cured by the customer by adding funds to their account, receiving payments, or through back-up funding sources. We also utilize third-party collection agencies. For negative customer balances that are not expected to be cured or otherwise collected, we provide an allowance for expected losses. The allowance represents expected losses based on historical trends involving collection and write-off patterns, internal factors including our experience with similar cases, other known facts and circumstances, and current conditions at the balance sheet date, which are assumed to remain unchanged over the life of these short-term assets. Loss rates are derived using historical loss data for each delinquency bucket using a roll rate model that captures the losses and the likelihood that a negative customer balance will be written off as the delinquency age of such balance increases. The loss rates are then applied to the outstanding negative customer balances. Once the quantitative calculation is performed, we review the adequacy of the allowance and determine if qualitative adjustments need to be considered. We write-off negative customer balances in the month in which the balance becomes outstanding for 120days. Write-offs that are recovered are recorded as a reduction to our allowance for negative customer balances. Negative customer balances are included in other current assets, net of the allowance on our consolidated balance sheets. Adjustments to the allowance for negative customer balances are recorded as a component of transaction and credit losses on our consolidated statements of income (loss).
+
+Derivative instruments
+
+See “Note 10—Derivative Instruments” for information related to the derivative instruments.
+
+Repurchase and reverse repurchase agreements
+
+We enter into repurchase agreements as a form of secured borrowing and reverse repurchase agreements as a form of secured lending, primarily to provide additional liquidity and to deploy excess cash. These agreements are accounted for as collateralized financing transactions. Repurchase agreements and reverse repurchase agreements are reported in other current liabilities and other current assets, respectively, on our consolidated balance sheet and recorded at amortized cost.
+
+Fair value measurements

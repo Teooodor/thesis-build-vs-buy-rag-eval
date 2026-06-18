@@ -1,0 +1,27 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+{218}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Notes to Consolidated Financial Statements
+Note 21.
+
+Earnings Per Common Share
+
+Basic EPS is calculated by dividing net earnings to common by the weighted average number of common shares outstanding and restricted stock units (RSUs) for which the delivery of the underlying common stock is not subject to satisfaction of future service, performance or market conditions (collectively, basic shares). Diluted EPS includes the determinants of basic EPS and, in addition, reflects the dilutive effect of the common stock deliverable for RSUs for which the delivery of the underlying common stock is subject to satisfaction of future service, performance or market conditions.
+
+The table below presents information about basic and diluted EPS.
+
+| in millions, except per share amounts |     | Year Ended December |        |  2025 |   |        |  2024 |     |   |       |  2023 |
+|:--------------------------------------|:----|:--------------------|-------:|------:|:--|-------:|------:|:----|:--|------:|------:|
+| Net earnings to common                |     | $                   | 16,300 |       | $ | 13,525 |       |     | $ | 7,907 |       |
+| Weighted average basic shares         |     |                     |        | 312.7 |   |        | 328.1 |     |   |       | 340.8 |
+| Effect of dilutive RSUs               |     |                     |        |   4.9 |   |        |   5.5 |     |   |       |   5.0 |
+| Weighted average diluted shares       |     |                     |        | 317.6 |   |        | 333.6 |     |   |       | 345.8 |
+| Basic EPS                             |     | $                   |  51.95 |       | $ |  41.07 |       |     | $ | 23.05 |       |
+| Diluted EPS                           |     | $                   |  51.32 |       | $ |  40.54 |       |     | $ | 22.87 |       |
+
+In the table above:
+
+• Net earnings to common represents net earnings applicable to common shareholders, which is calculated as net earnings less preferred stock dividends.

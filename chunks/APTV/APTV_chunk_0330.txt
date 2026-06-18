@@ -1,0 +1,16 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+| Foreign Currency      |     | Quantity Hedged 
+ (in millions)   |        |     | Unit of Measure |     | Notional Amount (Approximate USD Equivalent) |       |
+|:----------------------|:----|:----------------|-------:|:----|:----------------|:----|:---------------------------------------------|------:|
+| Mexican Peso          |     |                 | 30,257 |     | MXN             |     | $                                            | 1,680 |
+| Chinese Yuan Renminbi |     |                 |  2,510 |     | RMB             |     | $                                            |   360 |
+| Polish Zloty          |     |                 |    924 |     | PLN             |     | $                                            |   255 |
+| Hungarian Forint      |     |                 | 26,032 |     | HUF             |     | $                                            |    80 |
+| British Pound         |     |                 |     70 |     | GBP             |     | $                                            |    95 |
+
+As of December 31, 2025, Aptiv has entered into derivative instruments to hedge cash flows extending out to December 2027.
+
+Gains and losses on derivatives qualifying as cash flow hedges are recorded in accumulated OCI, to the extent that hedges are effective, until the underlying transactions are recognized in earnings. Unrealized amounts in accumulated OCI will fluctuate based on changes in the fair value of hedge derivative contracts at each reporting period. Net gains on cash flow hedges included in accumulated OCI as of December 31, 2025 were $ 164million (approximately $ 139million, net of tax). Of this total, approximately $ 125million of gains are expected to be included in cost of sales within the next 12 months and approximately $ 39million of gains are expected to be included in cost of sales in subsequent periods. Cash flow hedges are discontinued when Aptiv determines it is no longer probable that the originally forecasted transactions will occur. Cash flows from derivatives used to manage commodity and foreign exchange risks designated as cash flow hedges are classified as operating activities within the consolidated statements of cash flows.
+
+Net Investment Hedges

@@ -1,0 +1,21 @@
+[Company: INTUITIVE SURGICAL INC | Ticker: ISRG | Filing: 10-K]
+
+<div align='center'>119</div>
+
+{119}------------------------------------------------
+
+The provision for income taxes for the years ended December 31, 2025, 2024, and 2023, consisted of the following (in millions):
+
+|                                             |     | Year Ended December 31, |  2025 |     |   |   2024 |     |   |   2023 |
+|:--------------------------------------------|:----|:------------------------|------:|:----|:--|-------:|:----|:--|-------:|
+| Current                                     |     |                         |       |     |   |        |     |   |        |
+| Federal                                     |     | $                       | 235.6 |     | $ |  321.9 |     | $ |  315.2 |
+| State                                       |     |                         |  58.9 |     |   |   47.9 |     |   |   32.8 |
+| Foreign                                     |     |                         | 121.2 |     |   |  101.8 |     |   |   74.4 |
+| Total current income tax expense            |     |                         | 415.7 |     |   |  471.6 |     |   |  422.4 |
+| Deferred                                    |     |                         |       |     |   |        |     |   |        |
+| Federal                                     |     |                         | -34.4 |     |   | -157.7 |     |   | -122.4 |
+| State                                       |     |                         | -14.8 |     |   |  -23.9 |     |   |  -25.1 |
+| Foreign                                     |     |                         |  68.3 |     |   |   46.3 |     |   | -133.3 |
+| Total deferred income tax expense (benefit) |     |                         |  19.1 |     |   | -135.3 |     |   | -280.8 |
+| Total income tax expense                    |     | $                       | 434.8 |     | $ |  336.3 |     | $ |  141.6 |

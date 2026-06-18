@@ -1,0 +1,19 @@
+[Company: ESTEE LAUDER COMPANIES INC | Ticker: EL | Filing: 10-K]
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+The following table presents the Company’s hierarchy for its financial assets and liabilities measured at fair value on a recurring basis as of June 30, 2025:
+
+| (In millions)                      
+ Assets:                            |     | Level 1 |     |     | Level 2 |     |     | Level 3 |   |     | Total |     |
+|:-----------------------------------|:----|:--------|----:|:----|:--------|----:|:----|:--------|:--|:----|:------|----:|
+| Money market funds                 |     | $       | 727 |     | $       |   — |     | $       | — |     | $     | 727 |
+| Foreign currency forward contracts |     |         |   — |     |         |  32 |     |         | — |     |       |  32 |
+| Cross-currency swap contracts      |     |         |   — |     |         |  50 |     |         | — |     |       |  50 |
+| Total                              |     | $       | 727 |     | $       |  82 |     | $       | — |     | $     | 809 |
+| Liabilities:                       |     |         |     |     |         |     |     |         |   |     |       |     |
+| Foreign currency forward contracts |     | $       |   — |     | $       |  97 |     | $       | — |     | $     |  97 |
+| Interest rate contracts            |     |         |   — |     |         | 104 |     |         | — |     |       | 104 |
+| Cross-currency swap contracts      |     |         |   — |     |         |  15 |     |         | — |     |       |  15 |
+| Total                              |     | $       |   — |     | $       | 216 |     | $       | — |     | $     | 216 |
+
+The following table presents the Company’s hierarchy for its financial assets and liabilities measured at fair value on a recurring basis as of June 30, 2024:

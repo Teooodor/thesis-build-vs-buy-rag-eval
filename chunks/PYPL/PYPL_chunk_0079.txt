@@ -1,0 +1,16 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+Given that we also have foreign exchange risk on our assets and liabilities denominated in currencies other than the functional currency of our subsidiaries, we have an additional balance sheet foreign currency exposure management program in which we use foreign exchange contracts to help offset the impact of foreign exchange rate movements on our assets and liabilities. The foreign exchange gains and losses on our assets and liabilities are recorded in other income (expense), net, and are offset by the gains and losses on the foreign exchange contracts. These foreign exchange contracts reduce, but do not entirely eliminate, the impact of foreign exchange rate movements on our assets and liabilities.
+
+Additionally, in connection with transactions occurring in multiple currencies on our payments platform, we generally set our foreign exchange rates daily and may face financial exposure if we incorrectly set our foreign exchange rates or as a result of fluctuations between setting of foreign exchange rates and timing of transactions. While we have processes in place to mitigate these risks, it is impossible to eliminate the total effects of possible exposure associated with setting foreign exchange rates on our payments platform.
+
+#### KEY METRICS AND FINANCIAL RESULTS
+
+#### KEY METRICS
+TPV, number of payment transactions, active accounts, and number of payment transactions per active account are key non-financial performance metrics (“key metrics”) that management uses to measure the scale of our platform and the relevance of our products and services to our customers, and are defined as follows:
+
+• TPV is the value of payments, net of payment reversals, successfully completed on our payments platform or enabled by PayPal via a partner payment solution, not including gateway-exclusive transactions.
+
+• Number of payment transactions is the total number of payments, net of payment reversals, successfully completed on our payments platform or enabled by PayPal via a partner payment solution, not including gateway-exclusive transactions.
+
+• An active account is an account registered directly with PayPal or a platform access partner that has completed a transaction on our platform, not including gateway-exclusive transactions, within the past 12 months. A platform access partner is a third party whose customers are provided access to PayPal’s platform or services through such third-party’s login credentials, including individuals and entities that utilize Hyperwallet’s payout capabilities. A user may register on our platform to access different products and may register more than one account to access a product. Accordingly, a user may have more than one active account. The number of active accounts provides management with additional perspective on the overall scale of our platform, but may not have a direct relationship to our operating results.

@@ -1,0 +1,23 @@
+[Company: AbbVie Inc. | Ticker: ABBV | Filing: 10-K]
+
+Deferred Tax Assets and Liabilities
+
+| as of December 31 (in millions)                          
+ Deferred tax assets                                      |     | 2025 |         |     | 2024 |         |
+|:---------------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|
+| Compensation and employee benefits                       |     | $    |      74 |     | $    |     215 |
+| Accruals and reserves                                    |     |      |   1,133 |     |      |   1,253 |
+| Chargebacks and rebates                                  |     |      |   1,482 |     |      |   1,354 |
+| Net operating losses and other carryforwards             |     |      |  16,022 |     |      |  15,815 |
+| Other                                                    |     |      |   2,504 |     |      |   2,222 |
+| Total deferred tax assets                                |     |      |  21,215 |     |      |  20,859 |
+| Valuation allowances                                     |     |      | -15,018 |     |      | -14,823 |
+| Total net deferred tax assets                            |     |      |   6,197 |     |      |   6,036 |
+| Deferred tax liabilities                                 |     |      |         |     |      |         |
+| Excess of book basis over tax basis of intangible assets |     |      |  -1,530 |     |      |  -1,969 |
+| Excess of book basis over tax basis in investments       |     |      |    -322 |     |      |    -302 |
+| Other                                                    |     |      |    -630 |     |      |    -718 |
+| Total deferred tax liabilities                           |     |      |  -2,482 |     |      |  -2,989 |
+| Net deferred tax assets                                  |     | $    |   3,715 |     | $    |   3,047 |
+
+The increase in deferred tax assets is primarily due to losses in other comprehensive income related to net investment hedges. The decrease in deferred tax liabilities is due to the amortization and impairment of intangible assets.

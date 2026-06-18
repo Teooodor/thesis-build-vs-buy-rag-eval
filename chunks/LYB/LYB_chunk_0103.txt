@@ -1,0 +1,15 @@
+[Company: LyondellBasell Industries N.V. | Ticker: LYB | Filing: 10-K]
+
+| Millions of euro/dollars   
+ Net investment hedges:     |     | Notional Amount 
+ 2025            |       |     | 2024 |       |     | 10% Variance on       
+ Foreign Currency Rate |     | 2025 |     | Impact on Other    
+ Comprehensive Loss |     |     | 2024 |     |   |     |
+|:---------------------------|:----|:----------------|------:|:----|:-----|------:|:----|:----------------------|:----|:-----|:----|:-------------------|----:|:----|:-----|:----|:--|----:|
+| Cross currency basis swaps |     | €               |   617 |     | €    |   617 |     | euro/U.S. dollar rate |     |      |     | $                  |  73 |     |      |     | $ |  65 |
+| Cross currency swaps       |     | €               | 1,625 |     | €    |   750 |     | euro/U.S. dollar rate |     |      |     | $                  | 180 |     |      |     | $ |  77 |
+| Forward exchange contracts |     | €               |     — |     | €    | 1,550 |     | euro/U.S. dollar rate |     |      |     | $                  |   — |     |      |     | $ | 158 |
+| Cash flow hedges:          |     |                 |       |     |      |       |     |                       |     |      |     |                    |     |     |      |     |   |     |
+| Cross currency swaps       |     | €               |   268 |     | €    |   268 |     | euro/U.S. dollar rate |     |      |     | $                  |  32 |     |      |     | $ |  29 |
+
+Some of our consolidated entities enter transactions that are not denominated in their functional currency. This results in exposure to foreign currency risk for financial instruments, including, but not limited to, third-party and intercompany receivables and payables and intercompany loans.

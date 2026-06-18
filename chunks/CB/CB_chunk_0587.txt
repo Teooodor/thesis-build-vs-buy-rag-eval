@@ -1,0 +1,20 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+| (in millions of U.S. dollars)                                                                 |     |   |       | 2025 |     |   |       | For the Years Ended December 31 
+                            2024 |
+|:----------------------------------------------------------------------------------------------|:----|:--|------:|-----:|:----|:--|------:|--------------------------------:|
+| Balance – beginning of period                                                                 |     | $ |   607 |      |     | $ |   771 |                                 |
+| Balance, beginning of period, before effect of changes in the instrument-specific credit risk |     |   |   592 |      |     |   |   749 |                                 |
+| Interest rate changes                                                                         |     |   |    25 |      |     |   |  -130 |                                 |
+| Effect of market movements(1)                                                                 |     |   |  -131 |      |     |   |  -125 |                                 |
+| Effect of changes in volatilities                                                             |     |   |    30 |      |     |   |     1 |                                 |
+| Actual policyholder behavior different from expected behavior                                 |     |   |    46 |      |     |   |    55 |                                 |
+| Effect of changes in future expected policyholder behavior                                    |     |   |   101 |      |     |   |    87 |                                 |
+| Effect of timing and all other                                                                |     |   |   -27 |      |     |   |   -45 |                                 |
+| Balance, end of period, before effect of changes in the instrument-specific credit risk       |     | $ |   636 |      |     | $ |   592 |                                 |
+| Effect of changes in the instrument-specific credit risk                                      |     |   |    23 |      |     |   |    15 |                                 |
+| Balance – end of period                                                                       |     | $ |   659 |      |     | $ |   607 |                                 |
+| Weighted-average age of policyholders (years)                                                 |     |   |       |   74 |     |   |       |                              74 |
+| Net amount at risk(2)                                                                         |     | $ | 1,369 |      |     | $ | 1,520 |                                 |
+
+(1) Market movements are predominantly driven by changes in equities.

@@ -1,0 +1,24 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+| Deferred tax assets:                                  |     | As of December 31, 
+ 2025               |        |     | 2024 |        |
+|:------------------------------------------------------|:----|:-------------------|-------:|:----|:-----|-------:|
+| Deferred and stock-based compensation                 |     | $                  |     93 |     | $    |     93 |
+| Liability reserve                                     |     |                    |     59 |     |      |     74 |
+| Tax credits                                           |     |                    |     12 |     |      |     10 |
+| Loss carryforward                                     |     |                    |    141 |     |      |    207 |
+| Deferred revenue                                      |     |                    |     23 |     |      |     23 |
+| Lease liability                                       |     |                    |    134 |     |      |     66 |
+| Property and equipment                                |     |                    |      — |     |      |    178 |
+| Other                                                 |     |                    |      — |     |      |      6 |
+| Total                                                 |     |                    |    462 |     |      |    657 |
+| Valuation allowance                                   |     |                    |   -140 |     |      |   -200 |
+| Total deferred tax assets, net of valuation allowance |     | $                  |    322 |     | $    |    457 |
+| Deferred tax liabilities:                             |     |                    |        |     |      |        |
+| Property and equipment                                |     | $                  |    -26 |     | $    |      — |
+| Intangible assets                                     |     |                    | -4,064 |     |      | -4,239 |
+| Right of use assets                                   |     |                    |   -112 |     |      |    -46 |
+| Equity investments                                    |     |                    |    -85 |     |      |    -76 |
+| Other                                                 |     |                    |    -33 |     |      |      — |
+| Total deferred tax liabilities                        |     | $                  | -4,320 |     | $    | -4,361 |
+| Net deferred tax liabilities                          |     | $                  | -3,998 |     | $    | -3,904 |

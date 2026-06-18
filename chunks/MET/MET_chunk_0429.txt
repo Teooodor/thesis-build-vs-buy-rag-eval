@@ -1,0 +1,15 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Present Value of Expected Net Premiums                                 |     | Years Ended December 31, 
+ 2025                     
+ (Dollars in millions)    |        |          |     | 2024 |        |          |     | 2023 |        |          |
+|:-----------------------------------------------------------------------|:----|:-------------------------|-------:|:---------|:----|:-----|-------:|:---------|:----|:-----|-------:|:---------|
+| Balance at January 1, at current discount rate at balance sheet date   |     | $                        |  5,475 |          |     | $    |  5,687 |          |     | $    |  5,775 |          |
+| Balance at January 1, at original discount rate                        |     | $                        |  5,568 |          |     | $    |  5,566 |          |     | $    |  5,807 |          |
+| Effect of changes in cash flow assumptions                             |     |                          |     68 |          |     |      |    212 |          |     |      |   -152 |          |
+| Effect of actual variances from expected experience                    |     |                          |    159 |          |     |      |     74 |          |     |      |    199 |          |
+| Adjusted balance                                                       |     |                          |  5,795 |          |     |      |  5,852 |          |     |      |  5,854 |          |
+| Interest accrual                                                       |     |                          |    284 |          |     |      |    285 |          |     |      |    294 |          |
+| Net premiums collected                                                 |     |                          |   -564 |          |     |      |   -569 |          |     |      |   -582 |          |
+| Balance at December 31, at original discount rate                      |     |                          |  5,515 |          |     |      |  5,568 |          |     |      |  5,566 |          |
+| Effect of changes in discount rate assumptions                         |     |                          |     33 |          |     |      |    -93 |          |     |      |    121 |          |

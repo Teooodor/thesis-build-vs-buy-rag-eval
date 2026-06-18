@@ -1,0 +1,37 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+<div align='center'>105</div>
+
+{105}------------------------------------------------
+
+The following table presents the amounts due from reinsurers as of December 31, 2025:
+
+| (In thousands)                       |     |   |           |
+|:-------------------------------------|:----|:--|----------:|
+| Lifson Re                            |     | $ |   537,366 |
+| Lloyd’s of London                    |     |   |   358,718 |
+| Partner Re                           |     |   |   295,800 |
+| Munich Re                            |     |   |   250,080 |
+| Berkshire Hathaway                   |     |   |   246,729 |
+| Hannover Re                          |     |   |   222,358 |
+| Renaissance Re                       |     |   |   217,251 |
+| Swiss Re                             |     |   |   132,731 |
+| Liberty Mutual                       |     |   |   124,916 |
+| Everest Re                           |     |   |    86,017 |
+| Arch Capital                         |     |   |    76,095 |
+| Axis Capital                         |     |   |    70,166 |
+| Sompo Holdings                       |     |   |    64,383 |
+| Fairfax Financial                    |     |   |    60,919 |
+| Nationwide Corp                      |     |   |    60,342 |
+| TOA Reinsurance                      |     |   |    51,290 |
+| Korean Re                            |     |   |    45,858 |
+| Axa Insurance                        |     |   |    42,361 |
+| MS & AD Insurance                    |     |   |    38,179 |
+| Markel Corp                          |     |   |    34,949 |
+| Chubb                                |     |   |    27,873 |
+| Helvetia Holdings                    |     |   |    25,542 |
+| Other reinsurers less than $20,000   |     |   |   378,336 |
+| Subtotal                             |     |   | 3,448,259 |
+| Residual market pools (1)            |     |   |   101,132 |
+| Allowance for expected credit losses |     |   |    -6,378 |
+| Total                                |     | $ | 3,543,013 |

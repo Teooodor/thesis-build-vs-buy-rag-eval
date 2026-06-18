@@ -1,0 +1,17 @@
+[Company: GLOBAL PAYMENTS INC | Ticker: GPN | Filing: 10-K]
+
+Core Payments Solutions. We offer our core payments solutions through our direct sales forces worldwide, as well as referral partnerships. We offer our payments technology services, software and other commerce enablement solutions directly to customers across numerous verticals in the markets we serve. Although our primary focus is on building durable, direct relationships with merchants, we also provide our services to merchants referred by independent sales organizations ("ISOs") and financial institutions.
+
+Credit and Debit Card Transaction Processing
+
+Credit and debit card transaction processing includes processing the world's major international card brands, including, among others, American Express, Discover Card ("Discover"), JCB, Mastercard, UnionPay International, and Visa, as well as certain domestic debit networks, such as Interac in Canada. Credit and debit networks establish uniform regulations that govern much of the payment card industry. During a typical payment transaction, the merchant and the card issuer do not interface directly with each other, but instead rely on payments technology companies, such as Global Payments, to facilitate transaction processing services, including authorization, electronic draft capture, file transfers to facilitate funds settlement and certain exception-based, back-office support services such as chargeback resolution.
+
+We process funds settlement under two models: a sponsorship model and a direct membership model. Under the sponsorship model, member clearing financial institutions ("Members") sponsor us and require our adherence to the standards of the networks. In these markets, we have sponsorship or depository and clearing agreements with financial institution sponsors. These agreements allow us to route transactions under the Members' control and identification numbers to clear card transactions through Mastercard and Visa. In this model, the standards of the card networks restrict us from performing funds settlement or accessing merchant settlement funds and instead, require that these funds be in the possession of the Member until the merchant has been funded.
+
+<div align='center'>7</div>
+
+{7}------------------------------------------------
+
+Under the direct membership model, we are direct members in various payment networks, allowing us to process and fund transactions without third-party sponsorship. Under this model, we route and clear transactions directly through the card brand’s network and are not restricted from performing funds settlement. Otherwise, we process these transactions similarly to how we process transactions in the sponsorship model. We are required to adhere to the standards of the various networks in which we are direct members. We maintain relationships with financial institutions, which may also serve as our Member sponsors for other card brands or in other markets, to assist with funds settlement.
+
+How a Card Transaction Works

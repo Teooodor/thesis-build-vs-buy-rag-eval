@@ -1,0 +1,24 @@
+[Company: MCKESSON CORP | Ticker: MCK | Filing: 10-K]
+
+| (In millions)                               
+ Assets                                      |     | March 31, 
+ 2025      |        |     | 2024 |        |
+|:--------------------------------------------|:----|:----------|-------:|:----|:-----|-------:|
+| Receivable allowances                       |     | $         |    136 |     | $    |    244 |
+| Opioid-related litigation and claims        |     |           |    680 |     |      |    680 |
+| Compensation and benefit-related accruals   |     |           |    287 |     |      |    277 |
+| Net operating loss and credit carryforwards |     |           |    847 |     |      |    751 |
+| Lease obligations                           |     |           |    423 |     |      |    438 |
+| Capitalized research and development cost   |     |           |     68 |     |      |     60 |
+| Intangibles                                 |     |           |     66 |     |      |      5 |
+| Other                                       |     |           |    170 |     |      |    147 |
+| Subtotal                                    |     |           |  2,677 |     |      |  2,602 |
+| Less: valuation allowance                   |     |           |   -644 |     |      |   -653 |
+| Total assets                                |     |           |  2,033 |     |      |  1,949 |
+| Liabilities                                 |     |           |        |     |      |        |
+| Inventory valuation and other assets        |     |           | -2,139 |     |      | -2,092 |
+| Fixed assets                                |     |           |    -72 |     |      |    -16 |
+| Lease right-of-use assets                   |     |           |   -434 |     |      |   -431 |
+| Other                                       |     |           |    -50 |     |      |    -10 |
+| Total liabilities                           |     |           | -2,695 |     |      | -2,549 |
+| Net deferred tax liability                  |     | $         |   -662 |     | $    |   -600 |

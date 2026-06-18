@@ -1,0 +1,23 @@
+[Company: Arthur J. Gallagher & Co. | Ticker: AJG | Filing: 10-K]
+
+| Deferred tax assets:                                    |     | December 31, 
+ 2025         |       |     | 2024 |       |
+|:--------------------------------------------------------|:----|:-------------|------:|:----|:-----|------:|
+| Tax credit carryforwards                                |     | $            |   713 |     | $    |   772 |
+| Accrued and unfunded compensation and employee benefits |     |              |   494 |     |      |   356 |
+| Amortizable intangible assets                           |     |              |   560 |     |      |   177 |
+| Compensation expense related to equity plans            |     |              |   113 |     |      |    97 |
+| Accrued liabilities                                     |     |              |   176 |     |      |   126 |
+| Depreciable fixed assets                                |     |              |     — |     |      |    22 |
+| Net operating loss carryforwards                        |     |              |   270 |     |      |   163 |
+| Capital loss carryforwards                              |     |              |    56 |     |      |     8 |
+| Interest expense limitation                             |     |              |   174 |     |      |     2 |
+| Lease liabilities                                       |     |              |   166 |     |      |   106 |
+| Revenue recognition                                     |     |              |     — |     |      |     5 |
+| Other                                                   |     |              |     7 |     |      |     3 |
+| Total deferred tax assets                               |     |              | 2,729 |     |      | 1,837 |
+| Valuation allowance for deferred tax assets             |     |              |  -264 |     |      |  -177 |
+| Deferred tax assets                                     |     |              | 2,465 |     |      | 1,660 |
+| Deferred tax liabilities:                               |     |              |       |     |      |       |
+| Nondeductible amortizable intangible assets             |     |              | 2,372 |     |      |   647 |
+| Accrued pension liability                               |     |              |     2 |     |      |     9 |

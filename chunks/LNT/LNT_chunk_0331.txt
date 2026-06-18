@@ -1,0 +1,15 @@
+[Company: ALLIANT ENERGY CORP | Ticker: LNT | Filing: 10-K]
+
+|                                           |     | Defined Benefit Pension Plans |      |     |      |      |     | OPEB Plans |     |     |      |     |
+| IPL                                       |     |                          2025 |      |     | 2024 |      |     |       2025 |     |     | 2024 |     |
+| Change in benefit obligation:             |     |                               |      |     |      |      |     |            |     |     |      |     |
+| Net benefit obligation at January 1       |     |                               | $372 |     |      | $387 |     |            | $59 |     |      | $65 |
+| Service cost                              |     |                               |    3 |     |      |    3 |     |            |   1 |     |      |   1 |
+| Interest cost                             |     |                               |   20 |     |      |   20 |     |            |   3 |     |      |   3 |
+| Plan participants’ contributions          |     |                               |    — |     |      |    — |     |            |   2 |     |      |   1 |
+| Actuarial (gain) loss                     |     |                               |    6 |     |      |   -8 |     |            |   3 |     |      |  -3 |
+| Gross benefits paid                       |     |                               |  -38 |     |      |  -30 |     |            |  -9 |     |      |  -8 |
+| Net benefit obligation at December 31     |     |                               |  363 |     |      |  372 |     |            |  59 |     |      |  59 |
+| Change in plan assets:                    |     |                               |      |     |      |      |     |            |     |     |      |     |
+| Fair value of plan assets at January 1    |     |                               |  340 |     |      |  352 |     |            |  59 |     |      |  61 |
+| Actual return on plan assets              |     |                               |   43 |     |      |   18 |     |            |   6 |     |      |   4 |

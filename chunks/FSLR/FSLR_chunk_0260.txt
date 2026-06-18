@@ -1,0 +1,21 @@
+[Company: FIRST SOLAR, INC. | Ticker: FSLR | Filing: 10-K]
+
+| Deferred tax assets:                             |     | 2025 |          |     | 2024 |          |
+|:-------------------------------------------------|:----|:-----|---------:|:----|:-----|---------:|
+| Long-term contracts                              |     | $    |  325,721 |     | $    |  351,260 |
+| Net operating losses                             |     |      |  304,853 |     |      |  163,408 |
+| Capitalized research and development             |     |      |   65,513 |     |      |  110,262 |
+| Tax credits                                      |     |      |   45,573 |     |      |   22,783 |
+| Accrued expenses                                 |     |      |   39,856 |     |      |   38,161 |
+| Inventory                                        |     |      |   31,388 |     |      |   50,283 |
+| Compensation                                     |     |      |   18,745 |     |      |   12,006 |
+| Equity in earnings                               |     |      |    4,071 |     |      |    4,052 |
+| Deferred expenses                                |     |      |    1,726 |     |      |    1,544 |
+| Other                                            |     |      |   40,956 |     |      |   31,650 |
+| Deferred tax assets, gross                       |     |      |  878,402 |     |      |  785,409 |
+| Valuation allowance                              |     |      | -173,460 |     |      | -167,866 |
+| Deferred tax assets, net of valuation allowance  |     |      |  704,942 |     |      |  617,543 |
+| Deferred tax liabilities:                        |     |      |          |     |      |          |
+| Property, plant and equipment                    |     |      | -546,196 |     |      | -439,545 |
+| Investment in foreign subsidiaries               |     |      |  -12,239 |     |      |   -9,799 |
+| Acquisition accounting / basis difference        |     |      |   -4,200 |     |      |   -4,170 |

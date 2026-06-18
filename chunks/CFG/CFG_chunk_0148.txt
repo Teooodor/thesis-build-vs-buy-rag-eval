@@ -1,0 +1,13 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+A primary source of our structural interest rate risk relates to faster repricing of floating-rate loans relative to core deposit funding. This source of asset sensitivity is more biased toward the short end of the yield curve. The secondary source of our interest rate risk is driven by longer term rates comprising the rollover or reinvestment risk on fixed-rate loans, as well as prepayment risk on mortgage-related loans and securities funded by non-rate sensitive deposits and equity.
+
+| Citizens Financial Group, Inc. | 61 |
+
+{62}------------------------------------------------
+
+Another important source of structural interest rate risk relates to the potential exercise of explicit or embedded options. For example, most consumer loans can be prepaid without penalty and most consumer deposits can be withdrawn without penalty. The exercise of such options by customers can exacerbate the timing differences discussed above.
+
+The primary goal of interest rate risk management is to control exposure to interest rate risk within policy limits approved by our Board. These limits and guidelines reflect our tolerance for interest rate risk over both short- and long-term horizons. To ensure that exposure to interest rate risk is managed within our risk appetite, we measure the exposure and hedge it, as necessary. The Treasury Asset and Liability Management team is responsible for measuring, monitoring, and reporting on our structural interest rate risk position. These exposures are reported on a monthly basis to the Asset Liability Committee and at Board meetings.
+
+We measure structural interest rate risk through a variety of metrics intended to quantify both short- and long-term exposures. The primary method we use to quantify interest rate risk is simulation analysis in which we model net interest income from assets, liabilities, and hedge derivative positions under various interest rate scenarios over a three-year horizon. Exposure to interest rate risk is reflected in the variation of forecasted net interest income across these scenarios.

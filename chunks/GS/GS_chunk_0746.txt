@@ -1,0 +1,21 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                                      
+ Deferred tax assets                                |     | As of December |        | 2025 |   |        | 2024 |
+|:---------------------------------------------------|:----|:---------------|-------:|:-----|:--|-------:|:-----|
+| Compensation and benefits                          |     | $              |  2,125 |      | $ |  1,888 |      |
+| ASC 740 asset related to unrecognized tax benefits |     |                |    387 |      |   |    366 |      |
+| Non-U.S. operations                                |     |                |  1,398 |      |   |  1,507 |      |
+| Unrealized losses                                  |     |                |  2,984 |      |   |  2,786 |      |
+| Net operating losses                               |     |                |    766 |      |   |    786 |      |
+| Occupancy-related                                  |     |                |     86 |      |   |     85 |      |
+| Other comprehensive income/(loss)-related          |     |                |  1,182 |      |   |    714 |      |
+| Tax credits carryforward                           |     |                |    392 |      |   |    461 |      |
+| Operating lease liabilities                        |     |                |    612 |      |   |    581 |      |
+| Allowance for credit losses                        |     |                |    814 |      |   |  1,412 |      |
+| Other, net                                         |     |                |    640 |      |   |    421 |      |
+| Subtotal                                           |     |                | 11,386 |      |   | 11,007 |      |
+| Valuation allowance                                |     |                | -1,970 |      |   | -2,064 |      |
+| Total deferred tax assets                          |     | $              |  9,416 |      | $ |  8,943 |      |
+| Deferred tax liabilities                           |     |                |        |      |   |        |      |
+| Depreciation and amortization                      |     | $              |  1,081 |      | $ |    982 |      |

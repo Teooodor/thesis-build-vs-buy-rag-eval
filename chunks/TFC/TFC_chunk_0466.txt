@@ -1,0 +1,25 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+Truist Financial Corporation 137
+
+{140}------------------------------------------------
+
+#### NOTE 14. Income Taxes
+The components of the income tax provision or benefit are as follows:
+
+|                                             | (Dollars in millions) | Year Ended December 31, |  2025 |     |   | 2024 |     |   |  2023 |
+|:--------------------------------------------|:----------------------|:------------------------|------:|:----|:--|-----:|:----|:--|------:|
+| Current provision (benefit):                |                       |                         |       |     |   |      |     |   |       |
+| Federal                                     |                       | $                       | 1,052 |     | $ | -514 |     | $ | 1,012 |
+| State and local                             |                       |                         |   115 |     |   |  -15 |     |   |   135 |
+| Current provision (benefit)                 |                       |                         | 1,167 |     |   | -529 |     |   | 1,147 |
+| Deferred provision (benefit):               |                       |                         |       |     |   |      |     |   |       |
+| Federal                                     |                       |                         |  -168 |     |   |   45 |     |   |  -390 |
+| State and local                             |                       |                         |    43 |     |   |  -72 |     |   |   -19 |
+| Deferred provision (benefit)                |                       |                         |  -125 |     |   |  -27 |     |   |  -409 |
+| Total provision (benefit) for income taxes: |                       |                         |       |     |   |      |     |   |       |
+| Federal                                     |                       |                         |   884 |     |   | -469 |     |   |   622 |
+| State and local                             |                       |                         |   158 |     |   |  -87 |     |   |   116 |
+| Provision (benefit) for income taxes        |                       | $                       | 1,042 |     | $ | -556 |     | $ |   738 |
+
+The components of income taxes paid are as follows:

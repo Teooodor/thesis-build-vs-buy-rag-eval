@@ -1,0 +1,23 @@
+[Company: MOODYS CORP /DE/ | Ticker: MCO | Filing: 10-K]
+
+| Deferred tax assets:                                                                    |     | December 31, 
+ 2025         |      |     | 2024 |      |
+|:----------------------------------------------------------------------------------------|:----|:-------------|-----:|:----|:-----|-----:|
+| Account receivable allowances                                                           |     | $            |   10 |     | $    |   10 |
+| Stock-based compensation                                                                |     |              |   69 |     |      |   60 |
+| Accrued compensation and benefits                                                       |     |              |   52 |     |      |   50 |
+| Capitalized costs                                                                       |     |              |   43 |     |      |   24 |
+| Operating lease liabilities                                                             |     |              |   87 |     |      |   84 |
+| Deferred revenue                                                                        |     |              |  217 |     |      |  211 |
+| Net operating loss                                                                      |     |              |   64 |     |      |   58 |
+| Uncertain tax positions                                                                 |     |              |   30 |     |      |   33 |
+| Loss on net investment hedges - OCI                                                     |     |              |   83 |     |      |    — |
+| Interest expense carryforward                                                           |     |              |   25 |     |      |   20 |
+| Other                                                                                   |     |              |   25 |     |      |   30 |
+| Total deferred tax assets                                                               |     |              |  705 |     |      |  580 |
+| Deferred tax liabilities:                                                               |     |              |      |     |      |      |
+| Accumulated depreciation and amortization of intangible assets and capitalized software |     |              | -563 |     |      | -522 |
+| ROU Assets                                                                              |     |              |  -67 |     |      |  -56 |
+| Capital gains                                                                           |     |              |  -14 |     |      |  -13 |
+| Deferred tax on unremitted foreign earnings                                             |     |              |  -21 |     |      |  -20 |
+| Gain on net investment hedges - OCI                                                     |     |              |   -4 |     |      |  -82 |

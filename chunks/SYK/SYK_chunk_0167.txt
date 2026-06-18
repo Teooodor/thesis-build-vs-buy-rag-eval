@@ -1,0 +1,20 @@
+[Company: STRYKER CORP | Ticker: SYK | Filing: 10-K]
+
+| Components of Net Periodic Pension Cost                                       |       |     |       |     |        |
+| Net periodic benefit cost:                                                    |  2025 |     |  2024 |     |   2023 |
+| Service cost                                                                  | $(42) |     | $(39) |     |  $(32) |
+| Interest cost                                                                 |   -24 |     |   -21 |     |    -23 |
+| Expected return on plan assets                                                |    22 |     |    19 |     |     18 |
+| Amortization of prior service credit                                          |     2 |     |     1 |     |      1 |
+| Recognized actuarial gain (loss)                                              |    -2 |     |    -1 |     |      4 |
+| Net periodic benefit cost                                                     | $(44) |     | $(41) |     |  $(32) |
+| Changes in assets and benefit obligationsrecognized in OCI:                   |       |     |       |     |        |
+| Net actuarial gain (loss)                                                     |   $93 |     |   $43 |     |  $(67) |
+| Recognized net actuarial (gain) loss                                          |     2 |     |     1 |     |     -4 |
+| Prior service credit and transition amount                                    |    -2 |     |    -1 |     |     -1 |
+| Total recognized in other comprehensiveincome (loss)                          |   $93 |     |   $43 |     |  $(72) |
+| Total recognized in net periodic benefit costand OCI                          |   $49 |     |    $2 |     | $(104) |
+| Weighted-average rates used to determine netperiodic benefit cost:            |       |     |       |     |        |
+| Discount rate                                                                 |  2.9% |     |  2.8% |     |   3.3% |
+| Expected return on plan assets                                                |  4.1% |     |  4.3% |     |   4.2% |
+| Rate of compensation increase                                                 |  2.9% |     |  3.0% |     |   3.0% |

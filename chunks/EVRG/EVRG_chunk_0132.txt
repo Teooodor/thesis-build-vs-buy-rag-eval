@@ -1,0 +1,21 @@
+[Company: Evergy, Inc. | Ticker: EVRG | Filing: 10-K]
+
+|                          |     | Moody's              |     |        |     | S&P Global |     |        |
+|                          |     | Investors Service(a) |     |        |     | Ratings(a) |     |        |
+| Evergy                   |     |                      |     |        |     |            |     |        |
+| Outlook                  |     |                      |     | Stable |     |            |     | Stable |
+| Corporate Credit Rating  |     |                      |     | --     |     |            |     | BBB+   |
+| Senior Unsecured Debt    |     |                      |     | Baa2   |     |            |     | BBB    |
+| Junior Subordinated Note |     |                      |     | Baa3   |     |            |     | BBB-   |
+| Commercial Paper         |     |                      |     | P-2    |     |            |     | A-2    |
+| Evergy Kansas Central    |     |                      |     |        |     |            |     |        |
+| Outlook                  |     |                      |     | Stable |     |            |     | Stable |
+| Corporate Credit Rating  |     |                      |     | Baa1   |     |            |     | BBB+   |
+| Senior Secured Debt      |     |                      |     | A2     |     |            |     | A      |
+| Senior Unsecured Debt    |     |                      |     | Baa1   |     |            |     | BBB+   |
+| Commercial Paper         |     |                      |     | P-2    |     |            |     | A-2    |
+| Evergy Kansas South      |     |                      |     |        |     |            |     |        |
+| Outlook                  |     |                      |     | Stable |     |            |     | Stable |
+| Corporate Credit Rating  |     |                      |     | Baa1   |     |            |     | BBB+   |
+| Senior Secured Debt      |     |                      |     | A2     |     |            |     | A      |
+| Short-Term Rating        |     |                      |     | P-2    |     |            |     | A-2    |

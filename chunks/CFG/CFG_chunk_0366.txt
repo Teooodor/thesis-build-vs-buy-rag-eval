@@ -1,0 +1,17 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+(1) Amounts represent the impact of enforceable master netting agreements that allow the Company to net settle positive and negative positions, as well as collateral paid and received.
+
+| Citizens Financial Group, Inc. | 123 |
+
+{124}------------------------------------------------
+
+The Company’s derivative transactions are internally divided into three sub-groups: institutional, customer facilitation, and residential loan. Certain derivative transactions within these sub-groups are designated as fair value or cash flow hedges, as described below:
+
+Derivatives Designated As Hedging Instruments
+
+The Company’s institutional derivatives qualify for hedge accounting treatment. The net interest accruals on interest rate swaps designated in a fair value or cash flow hedge relationship are treated as an adjustment to interest income or interest expense of the item being hedged. All hedging relationships are formally documented at inception, as well as risk management objectives and strategies for undertaking various accounting hedges. In addition, the effectiveness of hedge relationships is monitored during the duration of the hedge period. The methods utilized to assess hedge effectiveness vary based on the hedge relationship, with each relationship monitored to ensure that management’s initial intent continues to be satisfied. Hedge accounting treatment is discontinued when the derivative is terminated or when it is determined that a derivative is not expected to be, or has ceased to be, an effective hedge. Changes in the fair value of a derivative are reflected in earnings after termination of the hedge relationship.
+
+Fair Value Hedges
+
+In a fair value hedge, changes in the fair value of both the derivative instrument and the hedged asset or liability attributable to the risk being hedged are recognized in the same income statement line item in the Consolidated Statements of Operations when the changes in fair value occur. At December 31, 2025 and 2024, the Company has designated $ 3.8billion and $ 4.7billion, respectively, of interest rate swaps as fair value hedges of its fixed-rate prepayable AFS securities using the portfolio layer method. This approach allows the Company to designate as the hedged item a stated amount of the assets that are not expected to be affected by prepayments, defaults, and other factors affecting the timing and amount of cash flows. At December 31, 2025 and 2024, the Company has also designated $ 2.8billion and $ 3.1billion, respectively, of interest rate swaps as fair value hedges to manage interest rate risk within its nonprepayable fixed-rate AFS securities portfolio.

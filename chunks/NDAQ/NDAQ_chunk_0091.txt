@@ -1,0 +1,11 @@
+[Company: NASDAQ, INC. | Ticker: NDAQ | Filing: 10-K]
+
+{36}------------------------------------------------
+
+32
+
+acquired company’s security infrastructure and access management practices and policies with ours. We periodically engage external advisors to perform an independent assessment of the maturity of Nasdaq’s information security programs, and compare our programs to our financial and technology industry peers. Nasdaq’s InfoSec program has demonstrated increasing levels of maturity year-over-year for every assessed program component. R ecommendations to further enhance our procedures and maturity ratings from these assessments are then presented to our executive management team and the Audit & Risk Committee. On a periodic basis, our management team and the Board of Directors conduct tabletop exercises and simulations on cybersecurity matters, with assistance from internal and outside experts. These exercises are intended to strengthen resilience and readiness to address different cybersecurity incident scenarios. We use certain cloud-based third-party vendors for the core trading systems of certain of our exchanges and certain of our governance products and solutions. Prior to engaging such vendors, we analyze each provider’s SOC2 certifications, perform due diligence testing for information security and interoperability with our systems, and annually review the SOC2 certifications. Our security assurance and threat assessment team, within our Information Security organization, collaborates with our external threat intelligence providers to proactively review Nasdaq, and our vendors with respect to emerging threats and associated risks. For our third-party service providers, our risk assessment process evaluates the probability and potential impact of incidents related to operational errors, technology disruptions, information security breaches, workforce issues, internal and external fraud, financial actions, and legal and regulatory matters. This assessment process is part of our Supplier Risk Management program, which establishes processes for identifying, assessing, and periodically
+
+reviewing our exposure to risk through third party vendors.
+
+Governance

@@ -1,0 +1,21 @@
+[Company: Booking Holdings Inc. | Ticker: BKNG | Filing: 10-K]
+
+The following table summarizes the activity of the allowance for expected credit losses on receivables:
+
+|                                  | (In millions) | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:---------------------------------|:--------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Balance, beginning of year       |               | $                       |  146 |     | $ |  137 |     | $ |  117 |
+| Provision charged to earnings    |               |                         |  195 |     |   |  222 |     |   |  169 |
+| Write-offs and other adjustments |               |                         | -204 |     |   | -213 |     |   | -149 |
+| Balance, end of year             |               | $                       |  137 |     | $ |  146 |     | $ |  137 |
+
+#### 8. NET INCOME PER SHARE
+The Company computes basic net income per share by dividing net income applicable to common stockholders by the weighted-average number of common shares outstanding during the period. Diluted net income per share is based upon the weighted-average number of common and common equivalent shares outstanding during the period. Only dilutive common equivalent shares that decrease the net income per share are included in the computation of diluted net income per share.
+
+Common equivalent shares related to stock options, restricted stock units, and performance share units are calculated using the treasury stock method. Performance share units are included in the weighted-average common equivalent shares based on the number of shares that would be issued if the end of the reporting period were the end of the performance period, if the result would be dilutive. See Note 12 for information on the convertible senior notes that matured in May 2025. For periods prior to the date of the Company's irrevocable election to settle the conversion premium in cash, the Company used the if-converted method to calculate the dilutive effect of the convertible senior notes.
+
+<div align='center'>66</div>
+
+{68}------------------------------------------------
+
+A reconciliation of the weighted-average number of shares outstanding used in calculating diluted net income per share is as follows:

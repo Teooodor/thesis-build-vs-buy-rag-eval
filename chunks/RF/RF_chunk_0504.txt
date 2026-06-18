@@ -1,0 +1,25 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+_________
+
+(1) All following disclosures related to Level 3 recurring assets do not include those deemed to be immaterial.
+
+(2) As permitted under U.S. GAAP, variation margin collateral payments made or received for derivatives that are centrally cleared are legally characterized as settled. As such, these derivative assets and derivative liabilities and the related variation margin collateral are presented on a net basis on the balance sheet.
+
+Assets and liabilities in all levels could result in volatile and material price fluctuations. Realized and unrealized gains and losses on Level 3 assets represent only a portion of the risk to market fluctuations in Regions’ consolidated balance sheets. See Note 6 for analyses of activity related to the MSRs for years ended December 31, 2025 and 2024.
+
+RECURRING FAIR VALUE MEASUREMENTS USING SIGNIFICANT UNOBSERVABLE INPUTS
+
+Residential mortgage servicing rights
+
+The significant unobservable inputs used in the fair value measurement of residential MSRs are CPR and OAS. This valuation requires generating cash flow projections over multiple interest rate scenarios and discounting those cash flows at a risk-adjusted rate. Additionally, the impact of prepayments and changes in the OAS are based on a variety of underlying inputs including servicing costs. Increases or decreases to the underlying cash flow inputs will have a corresponding impact on the value of the MSR asset. The net change in unrealized gains (losses) included in earnings related to MSRs held at period end are disclosed as the changes in valuation inputs or assumptions included in the MSR rollforward table in Note 6 .
+
+<div align='center'>146</div>
+
+{146}------------------------------------------------
+
+Table of Contents
+
+Commercial mortgage servicing rights through non-DUS agency programs
+
+The significant unobservable inputs used in the fair value measurement of commercial MSRs are CPR and the discount rate. This valuation requires generating cash flow projections over multiple interest rate scenarios and discounting those cash flows at a risk-adjusted rate. Additionally, the impact of prepayments and changes in the discount rate are based on a variety of underlying inputs including servicing costs. Increases or decreases to the underlying cash flow inputs will have a corresponding impact on the value of the MSR asset. The net change in unrealized gains (losses) included in earnings related to MSRs held at period end is disclosed as the changes in valuation inputs or assumptions included in the MSR rollforward table in Note 6 .

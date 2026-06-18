@@ -1,0 +1,22 @@
+[Company: CME GROUP INC. | Ticker: CME | Filing: 10-K]
+
+<div align='center'>48</div>
+
+{48}------------------------------------------------
+
+(3) In the event of a clearing firm default, if a loss continues to exist after the utilization of the assets of the defaulted clearing firm, our corporate contribution and the non-defaulting clearing firms' guaranty fund contributions, we would assess all non-defaulting clearing firms as provided in the rules governing the guaranty fund. We could assess non-defaulting clearing firms 275% of their existing guaranty fund requirements in the event of a single default, and up to a maximum of 550% of their existing guaranty fund requirements in the event of a default by multiple clearing firms, as provided in the rules. Assessment powers are calculated to reflect the potential obligation that each clearing firm could be called for in the event clearing firm's default exhausts the guaranty fund; however, the total amount available would be reduced by the defaulted clearing firms' assessment obligations since they would no longer be able to satisfy their obligations.
+
+The following shows the available assets for the interest rate swap financial safeguard package at December 31, 2025 in the event of a payment default by a clearing firm that clears interest rate swap contracts, after first utilizing the defaulting clearing firm's available assets:
+
+| (in millions)                                                          |     | Clearing House   
+ Available Assets |         |
+|:-----------------------------------------------------------------------|:----|:-----------------|--------:|
+| Designated corporate contributions for interest rate swap contracts(1) |     | $                |   150.0 |
+| Guaranty fund contributions(2)                                         |     |                  | 2,380.5 |
+| Assessment powers(3)                                                   |     |                  | 1,734.2 |
+
+_______________
+
+(1) Our clearing house designates $150.0 million of corporate contributions to satisfy a clearing firm default in the event that the defaulting clearing firm's guaranty contributions and performance bonds do not satisfy the deficit.
+
+(2) Guaranty fund contributions of clearing firms include guaranty fund contributions required of clearing firms, but do not include any excess deposits held by us at the direction of clearing firms.

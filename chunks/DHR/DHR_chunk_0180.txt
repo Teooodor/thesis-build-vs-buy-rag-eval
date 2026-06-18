@@ -1,0 +1,20 @@
+[Company: DANAHER CORP /DE/ | Ticker: DHR | Filing: 10-K]
+
+Information related to the calculation of net earnings per common share from continuing operations for the years ended December 31 is summarized as follows ($ and shares in millions, except per share amounts):
+
+| Numerator:                                                                                            |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:------------------------------------------------------------------------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Net earnings from continuing operations                                                               |     | $    | 3,600 |     | $    | 3,899 |     | $    | 4,221 |
+| MCPS dividends                                                                                        |     |      |     — |     |      |     — |     |      |   -21 |
+| Net earnings from continuing operations attributable to common stockholders for Basic and Diluted EPS |     | $    | 3,600 |     | $    | 3,899 |     | $    | 4,200 |
+| Denominator:                                                                                          |     |      |       |     |      |       |     |      |       |
+| Weighted average common shares outstanding used in Basic EPS                                          |     |      | 712.7 |     |      | 731.0 |     |      | 736.5 |
+| Incremental common shares from:                                                                       |     |      |       |     |      |       |     |      |       |
+| Assumed exercise of dilutive options and vesting of dilutive RSUs and PSUs                            |     |      |   3.4 |     |      |   6.2 |     |      |   6.6 |
+| Weighted average common shares outstanding used in Diluted EPS                                        |     |      | 716.1 |     |      | 737.2 |     |      | 743.1 |
+| Basic EPS from continuing operations                                                                  |     | $    |  5.05 |     | $    |  5.33 |     | $    |  5.70 |
+| Diluted EPS from continuing operations                                                                |     | $    |  5.03 |     | $    |  5.29 |     | $    |  5.65 |
+
+<div align='center'>72</div>
+
+{75}------------------------------------------------

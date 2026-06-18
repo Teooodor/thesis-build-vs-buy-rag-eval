@@ -1,0 +1,20 @@
+[Company: Parker-Hannifin Corp | Ticker: PH | Filing: 10-K]
+
+The fair value of each SAR award granted in 2025, 2024 and 2023 was estimated at the date of grant using a Black-Scholes option pricing model.
+
+|                                        |     |   |        | 2025      |     |   |        | 2024      |     |   |       | 2023      |
+|:---------------------------------------|:----|:--|-------:|:----------|:----|:--|-------:|:----------|:----|:--|------:|:----------|
+| Weighted-average grant date fair value |     | $ | 205.79 |           |     | $ | 146.72 |           |     | $ | 97.70 |           |
+| Assumptions:                           |     |   |        |           |     |   |        |           |     |   |       |           |
+| Risk-free interest rate                |     |   |    3.7 | %         |     |   |    4.4 | %         |     |   |   3.0 | %         |
+| Expected life of award                 |     |   |        | 5.7 years |     |   |        | 5.5 years |     |   |       | 5.6 years |
+| Expected dividend yield of stock       |     |   |    1.1 | %         |     |   |    1.8 | %         |     |   |   1.8 | %         |
+| Expected volatility of stock           |     |   |   35.7 | %         |     |   |   39.0 | %         |     |   |  37.1 | %         |
+
+The risk-free interest rate was based on U.S. Treasury yields with a term similar to the expected life of the award . The expected life of the award was derived by referring to actual exercise and post-vesting employment termination experience. The expected dividend yield was based on the annual rate of dividends per share over the market value of the stock on the grant date. The expected volatility of stock was derived by referring to changes in our historical common stock prices over a time-frame similar to the expected life of the award.
+
+<div align='center'>59</div>
+
+{60}------------------------------------------------
+
+SAR activity during 2025 is as follows:

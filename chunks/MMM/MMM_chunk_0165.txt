@@ -1,0 +1,16 @@
+[Company: 3M CO | Ticker: MMM | Filing: 10-K]
+
+|                                                                                                      | (Millions) |   | 2025 |     |   | 2024 |     |   | 2023 |
+|:-----------------------------------------------------------------------------------------------------|:-----------|:--|-----:|:----|:--|-----:|:----|:--|-----:|
+| Gross UTB balance at beginning of period                                                             |            | $ |  574 |     | $ |  590 |     | $ |  632 |
+| Additions based on tax positions related to the current year                                         |            |   |   46 |     |   |   13 |     |   |   11 |
+| Additions for tax positions of prior years                                                           |            |   |   64 |     |   |   57 |     |   |   63 |
+| Reductions for tax positions of prior years                                                          |            |   |  -87 |     |   |  -16 |     |   |  -42 |
+| Settlements                                                                                          |            |   |  -45 |     |   |  -17 |     |   |  -33 |
+| Reductions due to lapse of applicable statute of limitations                                         |            |   |  -49 |     |   |  -36 |     |   |  -42 |
+| Foreign currency translation                                                                         |            |   |   13 |     |   |  -17 |     |   |    1 |
+| Gross UTB balance at end of period                                                                   |            | $ |  516 |     | $ |  574 |     | $ |  590 |
+| Gross interest and penalties (benefits) recognized in the consolidated statement of income (loss)(d) |            | $ |    6 |     | $ |   25 |     | $ |   83 |
+| Gross accrued interest and penalties in the consolidated balance sheet at end of period              |            | $ |  195 |     | $ |  207 |     | $ |  183 |
+
+(d) The Company recognizes interest and penalties accrued related to UTB in tax expense. The amount of interest and penalties recognized may be an expense or benefit due to new or remeasured UTB accruals.

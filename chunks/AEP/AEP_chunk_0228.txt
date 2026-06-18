@@ -1,0 +1,18 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+#### VaR Model
+
+#### Non-Trading Portfolio
+| Twelve Months Ended | December 31, 2025 |     |      |    |     |         |   |     |     |   |     | Twelve Months Ended | December 31, 2024 |     |      |    |     |         |    |     |     |   |
+|:--------------------|------------------:|:----|:-----|---:|:----|:--------|--:|:----|:----|--:|:----|:--------------------|------------------:|:----|:-----|---:|:----|:--------|---:|:----|:----|--:|
+| End                 |                   |     | High |    |     | Average |   |     | Low |   |     | End                 |                   |     | High |    |     | Average |    |     | Low |   |
+| (in millions)       |                   |     |      |    |     |         |   |     |     |   |     | -in millions        |                   |     |      |    |     |         |    |     |     |   |
+| $                   |                 4 |     | $    | 29 |     | $       | 8 |     | $   | 2 |     | $                   |                38 |     | $    | 99 |     | $       | 19 |     | $   | 8 |
+
+Management back-tests VaR results against performance due to actual price movements. Based on the assumed 95% confidence interval, the performance due to actual price movements would be expected to exceed the VaR at least once every 20 trading days.
+
+<div align='center'>90</div>
+
+{102}------------------------------------------------
+
+As the VaR calculation captures recent price movements, management also performs regular stress testing of the trading portfolio to understand AEP’s exposure to extreme price movements. A historical-based method is employed whereby the current trading portfolio is subjected to actual, observed price movements from the last several years in order to ascertain which historical price movements translated into the largest potential MTM loss. Management then researches the underlying positions, price movements and market events that created the most significant exposure and reports the findings to the Risk Executive Committee, Regulated Risk Committee or Competitive Risk Committee as appropriate.

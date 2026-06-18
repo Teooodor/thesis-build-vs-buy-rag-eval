@@ -1,0 +1,18 @@
+[Company: MOSAIC CO | Ticker: MOS | Filing: 10-K]
+
+(d) Mineral resource tonnages and grade are stated in-situ. Cut-off grade of P 2 O 5 ap ≥ 5.0% and 0.9 ≤ Ratio of CaO to P 2 O 5 (RCP) ≤ 3.0 was applied to mineral resources. Measured, indicated and inferred blocks were included in mineral resource estimates if they were inside mining concessions and exploration permits with a final report approved by ANM, but exclusive of physical structures such as the crusher and waste piles. A revenue factor of 1.0 with sales price of R$1,940 per tonne of phosphate concentrate (2025 price evaluation) was used to develop the mineral resource pit shell.
+
+#### Mineral Reserves
+A mineral reserve estimate has been prepared for Tapira. Mineral reserves are limited by the Tapira property boundary, and the ultimate pit designed for the LOM plan, which was limited with an economic optimized pit analysis.
+
+The mineral reserve estimate includes mining modifying adjustments for mining ore recovery, mining dilution and ore concentration recovery factors. The mineral reserve estimate is limited to a cut-off grade of 5.0% P 2 O 5 ap, as well as certain geometallurgical beneficiation criteria, including:
+
+a. Diluted ratio of CaO to P 2 O 5 (RCP) between 0.9 and 3.0; and
+
+b. The four mineralized domains characterized by lithology and alteration.
+
+The beneficiation plant generates conventional (coarse) and ultrafine concentrates from the Tapira ore. The mass recovery of coarse concentrate is forecast based on the results of laboratory flotation tests performed on drill core samples. The test database was subdivided into metallurgical recovery domains treating isalterite and semi-weathered horizons separately. For each metallurgical recovery domain, a linear regression was developed, capable of predicting mass recovery based on the P 2 O 5 grade of the ROM ore.
+
+The metallurgical recovery is calculated from the mass recovery, the concentrate % P 2 O 5 , and the ROM % P 2 O 5 according to the following equation:
+
+<div align='center'>Metallurgical recovery = 100 x Mass recovery x Concentrate % P 2 O 5 / ROM % P 2 O 5</div>

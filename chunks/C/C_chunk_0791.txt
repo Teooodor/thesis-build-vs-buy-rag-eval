@@ -1,0 +1,16 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars                 |     | Corporate |         |     | Consumer |         |     | Total |         |
+|:---------------------------------------|:----|:----------|--------:|:----|:---------|--------:|:----|:------|--------:|
+| ACLL at beginning of year              |     | $         |   2,556 |     | $        |  16,018 |     | $     |  18,574 |
+| Charge-offs                            |     |           |    -442 |     |          | -10,657 |     |       | -11,099 |
+| Recoveries                             |     |           |      77 |     |          |   1,925 |     |       |   2,002 |
+| Replenishment of NCLs                  |     |           |     365 |     |          |   8,732 |     |       |   9,097 |
+| Net reserve builds (releases)          |     |           |     422 |     |          |     -54 |     |       |     368 |
+| Net specific reserve builds (releases) |     |           |      20 |     |          |      12 |     |       |      32 |
+| Other                                  |     |           |      55 |     |          |     218 |     |       |     273 |
+| Ending balance                         |     | $         |   3,053 |     | $        |  16,194 |     | $     |  19,247 |
+| ACLL                                   |     |           |         |     |          |         |     |       |         |
+| Collectively evaluated                 |     | $         |   2,730 |     | $        |  16,144 |     | $     |  18,874 |
+| Individually evaluated                 |     |           |     323 |     |          |      51 |     |       |     374 |
+| Purchased credit deteriorated          |     |           |       — |     |          |      -1 |     |       |      -1 |

@@ -1,0 +1,11 @@
+[Company: FACTSET RESEARCH SYSTEMS INC | Ticker: FDS | Filing: 10-K]
+
+| 31.1    |     | Certification of the Chief Executive Officer pursuant to Rule 13a-14(a) and Rule 15d-14(a) of the Securities Exchange Act, as amended.         |     |      |     |           |     |    |     |            |     | X |
+| 31.2    |     | Certification of the Chief Financial Officer pursuant to Rule 13a-14(a) and Rule 15d-14(a) of the Securities Exchange Act, as amended.         |     |      |     |           |     |    |     |            |     | X |
+| 32.1    |     | Certification of the Chief Executive Officer pursuant to 18 U.S.C. 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002. |     |      |     |           |     |    |     |            |     | X |
+| 32.2    |     | Certification of the Chief Financial Officer pursuant to 18 U.S.C. 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002  |     |      |     |           |     |    |     |            |     | X |
+| 97      |     | FactSet Research Systems Inc. Incentive Compensation Recoupment Policy                                                                         |     | 10-K |     | 001-11869 |     | 97 |     | 10/27/2023 |     |   |
+| 101.INS |     | XBRL Instance Document                                                                                                                         |     |      |     |           |     |    |     |            |     | X |
+| 101.SCH |     | XBRL Taxonomy Extension Schema                                                                                                                 |     |      |     |           |     |    |     |            |     | X |
+| 101.CAL |     | XBRL Taxonomy Extension Calculation Linkbase                                                                                                   |     |      |     |           |     |    |     |            |     | X |
+| 101.DEF |     | XBRL Taxonomy Extension Definition Linkbase Document                                                                                           |     |      |     |           |     |    |     |            |     | X |

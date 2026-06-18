@@ -1,0 +1,13 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+In addition, certain aspects of effective cybersecurity are dependent upon our employees, contractors and other trusted partners reliably safeguarding secrets (e.g., application credentials) and adhering to our security policies and access control mechanisms. We have in the past experienced, and expect in the future to experience, security incidents arising from a failure to properly handle such secrets or adhere to such policies and, although no such events have had a material adverse effect on our business, there can be no assurance that an insider threat will not result in a material cyber incident. Our logging, alerting and cyber incident detection mechanisms have technical limitations that, in some instances, have led, and may in the future lead, to gaps in visibility into events occurring on systems targeted by threat actors or other unauthorized activities, and have not and may not always capture or surface information sufficient to timely detect and take responsive action to insider or external threats.
+
+U.S. and non-U.S. regulators, as well as customers and service providers, have also increased their focus on cybersecurity vulnerabilities and risks. Compliance with laws, regulations, and contractual provisions concerning privacy, cybersecurity, secure technology development, data governance, data protection, confidentiality and IP could result in significant expense, and any failure to comply could result in proceedings against us by regulatory authorities or other third parties and may also
+
+<div align='center'>18</div>
+
+{19}------------------------------------------------
+
+increase our overall compliance burden. See also “ Failure of our software portfolio to manage and secure IT infrastructures and environments could have a material adverse effect on our business.”
+
+If we are unable to attract and retain qualified personnel, especially our engineering and technical personnel, we may not be able to execute our business strategy effectively.

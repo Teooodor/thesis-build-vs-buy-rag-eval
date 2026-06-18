@@ -1,0 +1,33 @@
+[Company: FASTENAL CO | Ticker: FAST | Filing: 10-K]
+
+## ITEM 1B.
+
+## UNRESOLVED STAFF COMMENTS
+None.
+
+<div align='center'>24</div>
+
+{26}------------------------------------------------
+
+## ITEM 1C. CYBERSECURITY
+
+### Cybersecurity Risk Management and Strategy
+We have established processes and procedures for ensuring the confidentiality, integrity, and availability of data. These processes are in place to assess, identify, and manage material risks from cybersecurity threats. Annual risk assessments are performed and incorporated as part of our Enterprise Risk Management (ERM) organizational process, which is overseen by our Board of Directors (the Board) and the Audit Committee, along with Executive Leadership. Our information security management system (ISMS) program is aligned to ISO 27001, which is an international standard to manage information security. ISO 27001 is published by the International Organization for Standardization (ISO), the world's largest developer of voluntary standards, and the International Electrotechnical Commission.
+
+Our IT security department, led by our Senior Vice President (SVP) IT Infrastructure & Security, is tasked with monitoring cybersecurity and operational risks related to information security and system disruption. The team employs measures designed to protect against, detect, and respond to cybersecurity threats, and has implemented processes and procedures aligned with our ISMS to support and promote resilient programs. This includes:
+
+• Enterprise security framework and cybersecurity standards;
+
+• Cybersecurity awareness and training plans;
+
+• Security assessments and monitoring;
+
+• Restricted physical access to critical areas, servers, and network equipment;
+
+• Incident response, crisis management, business continuity, and disaster recovery plans; and
+
+• Third-party IT vendor risk management process to identify, assess, and manage risks presented by our IT vendors and business partners.
+
+Our IT security department maintains a playbook to respond to potential cybersecurity threats. We conduct tabletop exercises for tactical response readiness, perform regular security scans of our environment both from an external and internal perspective, as well as work with a qualified third-party vendor to perform penetration tests of our environment. Any identified risks are included in our overall risk management program, and internal auditors validate our IT controls on a regular basis.
+
+We conduct organization-wide cybersecurity training and compliance exercises in connection with our information security program. This training consists of educational material and compliance testing administered to all of our employees, which is shared with Executive Leadership, the Audit Committee, and the Board. Employee phishing tests are conducted on a regular basis. Employees who do not follow protocol are redirected for additional training.

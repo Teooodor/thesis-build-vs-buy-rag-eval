@@ -1,0 +1,17 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+|                                                  |     | Year Ended December 31, |    2023 |     |   |    2024 |     |   |    2025 |
+|:-------------------------------------------------|:----|:------------------------|--------:|:----|:--|--------:|:----|:--|--------:|
+| Revenues:                                        |     |                         |         |     |   |         |     |   |         |
+| Google Services                                  |     | $                       | 272,543 |     | $ | 304,930 |     | $ | 342,721 |
+| Google Cloud                                     |     |                         |  33,088 |     |   |  43,229 |     |   |  58,705 |
+| Other Bets                                       |     |                         |   1,527 |     |   |   1,648 |     |   |   1,537 |
+| Hedging gains (losses)                           |     |                         |     236 |     |   |     211 |     |   |    -127 |
+| Total revenues                                   |     | $                       | 307,394 |     | $ | 350,018 |     | $ | 402,836 |
+| Operating income (loss):                         |     |                         |         |     |   |         |     |   |         |
+| Google Services                                  |     | $                       |  95,858 |     | $ | 121,263 |     | $ | 139,404 |
+| Google Cloud                                     |     |                         |   1,716 |     |   |   6,112 |     |   |  13,910 |
+| Other Bets                                       |     |                         |  -4,095 |     |   |  -4,444 |     |   |  -7,515 |
+| Alphabet-level activities                        |     |                         |  -9,186 |     |   | -10,541 |     |   | -16,760 |
+| Total income from operations                     |     | $                       |  84,293 |     | $ | 112,390 |     | $ | 129,039 |
+| Supplemental information about segment expenses: |     |                         |         |     |   |         |     |   |         |

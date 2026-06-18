@@ -1,0 +1,23 @@
+[Company: Live Nation Entertainment, Inc. | Ticker: LYV | Filing: 10-K]
+
+<div align='center'>76</div>
+
+{79}------------------------------------------------
+
+#### NOTE 9—INCOME TAXES
+Significant components of the provision for income tax expense (benefit) are as follows:
+
+|                              |     | Year Ended December 31, |    2025 |     |   |     2024 |     |   |    2023 |
+|:-----------------------------|:----|:------------------------|--------:|:----|:--|---------:|:----|:--|--------:|
+|                              |     | -in thousands           |         |     |   |          |     |   |         |
+| Current:                     |     |                         |         |     |   |          |     |   |         |
+| Federal                      |     | $                       |  -6,176 |     | $ |   39,122 |     | $ |   1,250 |
+| Foreign                      |     |                         | 345,460 |     |   |  253,442 |     |   | 229,073 |
+| State                        |     |                         |  21,005 |     |   |   24,308 |     |   |  23,171 |
+| Total current                |     |                         | 360,289 |     |   |  316,872 |     |   | 253,494 |
+| Deferred:                    |     |                         |         |     |   |          |     |   |         |
+| Federal                      |     |                         |  55,229 |     |   | -557,399 |     |   |   5,982 |
+| Foreign                      |     |                         | -68,207 |     |   | -126,423 |     |   | -51,209 |
+| State                        |     |                         |  -7,524 |     |   |  -24,748 |     |   |   1,209 |
+| Total deferred               |     |                         | -20,502 |     |   | -708,570 |     |   | -44,018 |
+| Income tax expense (benefit) |     | $                       | 339,787 |     | $ | -391,698 |     | $ | 209,476 |

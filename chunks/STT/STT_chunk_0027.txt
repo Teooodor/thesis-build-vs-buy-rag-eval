@@ -1,0 +1,11 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+• Method 2: Alters the calculation from Method 1 by factoring in a short-term wholesale funding score in place of substitutability and applying a fixed coefficient to each of the five components.
+
+Method 2 is the binding methodology for us as of December 31, 2025. Our current G-SIB surcharge, through December 31, 2026, is 1.0%. The finalization of the data as of December 31, 2025, which will be used to calculate our G-SIB surcharge through December 31, 2027, is currently pending. If our Method 1 or Method 2 score changes year-over-year such that we would become subject to a higher surcharge, the higher surcharge would not become effective for two years from the “as of” date (e.g., a higher surcharge calculated as of December 31, 2025 would not become effective until January 1, 2028). If, however, our Method 1 or Method 2 score changes year-over-year such that we would become subject to a lower surcharge, we would be subject to the lower surcharge beginning one full year from the “as of” date (e.g., a lower surcharge calculated as of
+
+December 31, 2025 would become effective January 1, 2027).
+
+Stress Capital Buffer
+
+In March 2020, the U.S. Agencies issued the SCB final rule that replaced, under the standardized approach, the fixed capital conservation buffer (2.5%) with an SCB calculated as the difference between the institution’s starting and lowest projected CET1 ratio under the severely adverse scenario of the Federal Reserve’s supervisory stress test plus planned common stock dividend payments (as a percentage of RWA) from the fourth through seventh quarter of the supervisory stress testing planning horizon. Based on our results from the 2025 supervisory stress test, our SCB for the period of October 1, 2025 through September 30, 2026 is set at the prescribed minimum floor of 2.5% of RWA. For additional information about the SCB rule, refer to “Capital Planning, Stress Tests and Dividends” in this “Supervision and Regulation” section.

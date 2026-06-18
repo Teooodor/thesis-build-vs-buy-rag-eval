@@ -1,0 +1,16 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+<div align='center'>240</div>
+
+{240}------------------------------------------------
+
+Key assumptions used in measuring the fair value of retained interests at the date of sale or securitization of mortgage receivables were as follows:
+
+|                                                   |     | December 31, 2025               |      |           |                                   |      |           |                       |      |           |
+|:--------------------------------------------------|:----|:--------------------------------|-----:|:----------|:----------------------------------|-----:|:----------|:----------------------|-----:|:----------|
+|                                                   |     |                                 |      |           | Non-agency-sponsored mortgages(1) |      |           |                       |      |           |
+|                                                   |     | U.S. agency-sponsored mortgages |      |           | Seniorinterests                   |      |           | Subordinatedinterests |      |           |
+| Weighted-average discount rate                    |     |                                 | 10.7 | %         |                                   |  3.3 | %         |                       |  6.7 | %         |
+| Weighted-average constant prepayment rate         |     |                                 |  7.8 | %         |                                   | 13.8 | %         |                       | 13.6 | %         |
+| Weighted-average anticipated net credit losses(2) |     |                                 |      | NM        |                                   |  0.4 | %         |                       |  0.4 | %         |
+| Weighted-average life                             |     |                                 |      | 7.0 years |                                   |      | 4.0 years |                       |      | 5.9 years |

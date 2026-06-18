@@ -1,0 +1,9 @@
+[Company: BRISTOL MYERS SQUIBB CO | Ticker: BMY | Filing: 10-K]
+
+|                                     |     | December 31, 2025 |       |     |            |     |     |              |       |     |            |     |     | December 31, 2024 |       |     |            |     |     |              |       |     |            |      |
+|:------------------------------------|:----|:------------------|------:|:----|:-----------|----:|:----|:-------------|------:|:----|:-----------|----:|:----|:------------------|------:|:----|:-----------|----:|:----|:-------------|------:|:----|:-----------|-----:|
+|                                     |     | Asset(a)          |       |     |            |     |     | Liability(b) |       |     |            |     |     | Asset(a)          |       |     |            |     |     | Liability(b) |       |     |            |      |
+| Dollars in millions                 |     | Notional          |       |     | Fair Value |     |     | Notional     |       |     | Fair Value |     |     | Notional          |       |     | Fair Value |     |     | Notional     |       |     | Fair Value |      |
+| Designated as cash flow hedges      |     |                   |       |     |            |     |     |              |       |     |            |     |     |                   |       |     |            |     |     |              |       |     |            |      |
+| Foreign currency exchange contracts |     | $                 | 5,074 |     | $          | 145 |     | $            | 1,542 |     | $          | -64 |     | $                 | 6,428 |     | $          | 424 |     | $            |    43 |     | $          |    — |
+| Cross-currency swap contracts       |     |                   |   584 |     |            |  65 |     |              |     — |     |            |   — |     |                   |   584 |     |            |  26 |     |              |   626 |     |            |  -30 |

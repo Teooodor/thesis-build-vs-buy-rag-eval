@@ -1,0 +1,21 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+Derivatives are recorded without offsetting for netting arrangements or collateral.
+
+| ​           | ​ | ​             |   ​ | ​ | ​            |    ​ | ​ | ​          |    ​ | ​ | ​      |   ​ | ​ |
+| ​           | ​ | Gross Amounts |     | ​ | Netting      |      | ​ | ​          |      | ​ | Net    |     | ​ |
+| ​           | ​ | Recognized    |     | ​ | Arrangements |      | ​ | Collateral |      | ​ | Amount |     |   |
+| 2025        | ​ | ​             |   ​ | ​ | ​            |    ​ | ​ | ​          |    ​ | ​ | ​      |   ​ | ​ |
+| Assets      |   | $             | 393 |   | $            | -202 |   | ​          |    ​ |   | $      | 191 | ​ |
+| Liabilities | ​ |               | 389 | ​ |              | -202 | ​ | $          |  -64 | ​ | ​      | 123 | ​ |
+| 2024        | ​ | ​             |   ​ | ​ | ​            |    ​ | ​ | ​          |    ​ | ​ | ​      |   ​ | ​ |
+| Assets      |   | $             | 357 |   | $            | -142 |   | ​          |    ​ |   | $      | 215 | ​ |
+| Liabilities | ​ |               | 582 | ​ |              | -142 | ​ | $          | -246 | ​ | ​      | 194 | ​ |
+
+80
+
+{81}------------------------------------------------
+
+27.SEGMENTDATA
+
+Our operations are organized and reported in business segments: Production & Precision Agriculture, Small Agriculture & Turf, Construction & Forestry, and Financial Services. This presentation is consistent with how the chief operating decision maker, our Chief Executive Officer (CEO), who also serves as the Chairman of the Board, assesses the performance of the segments and makes decisions regarding resource allocations. Each segment has a group president responsible for managing financial performance and executing strategic initiatives.

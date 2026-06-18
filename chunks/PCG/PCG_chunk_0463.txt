@@ -1,0 +1,16 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+|                                                                                                                       |     | Year ended December 31, |   2025 |     |   |   2024 |     |   |   2023 |
+|:----------------------------------------------------------------------------------------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+| Cash Flows from Operating Activities:                                                                                 |     |                         |        |     |   |        |     |   |        |
+| Net income                                                                                                            |     | $                       |  2,689 |     | $ |  2,498 |     | $ |  2,242 |
+| Adjustments to reconcile net income to net cash provided by operating activities:                                     |     |                         |        |     |   |        |     |   |        |
+| Stock-based compensation amortization                                                                                 |     |                         |     82 |     |   |     53 |     |   |      4 |
+| Equity in earnings of subsidiaries                                                                                    |     |                         | -3,065 |     |   | -2,699 |     |   | -2,530 |
+| Deferred income taxes and tax credits, net                                                                            |     |                         |    -49 |     |   |    -94 |     |   |   -116 |
+| Current income taxes payable                                                                                          |     |                         |    -33 |     |   |      — |     |   |      9 |
+| Other                                                                                                                 |     |                         |     55 |     |   |      9 |     |   |     40 |
+| Net cash used in operating activities                                                                                 |     |                         |   -321 |     |   |   -233 |     |   |   -351 |
+| Cash Flows From Investing Activities:                                                                                 |     |                         |        |     |   |        |     |   |        |
+| Investment in subsidiaries                                                                                            |     |                         | -1,575 |     |   | -5,360 |     |   | -1,290 |
+| Dividends received from subsidiaries(1)                                                                               |     |                         |  2,350 |     |   |  2,025 |     |   |  1,775 |

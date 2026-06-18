@@ -1,0 +1,19 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+<div align='center'>152</div>
+
+{154}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data
+
+For the discount rates applicable to tenors for which the Japan single-A debt market is not liquid but there is sufficient observable market data and/or the observable market data is available for similar instruments (between 10 and 30 years), the Company estimates tenor-specific single-A credit spreads and applies them to risk-free government rates. Lastly, for the tenors where there is limited or no observable single-A or similar market data or risk-free government rates (beyond 30 years), the discount curve is derived by extrapolation of risk-free rates beyond their last liquid point following the Smith-Wilson method and grading of the estimated forward credit spread anchored by the ultimate forward rate. The ultimate forward rate is based on the economic value-based solvency regime, which is consistent with the International Association of Insurance Supervisors (IAIS) Insurance Capital Standards (ICS) (effective for Aflac Japan's 2025 fiscal year-end, which is March 31, 2026), and is adjusted for credit and inflation components.
+
+For the Aflac U.S. segment where all long-duration insurance policies are denominated in U.S. dollars and substantially all have cash flow duration within 30 years, for which the U.S. upper-medium grade fixed-income market is liquid and observable, the Company uses data from a liquid fixed-income market index tracking single-A U.S. corporate debt. For the insignificant portion of the policies with cash flow tenors exceeding 30 years, the discount curve beyond that tenor is extrapolated following the Smith-Wilson method from year 30 to the same ultimate forward rate calculated for the Japan discount curve at year 60 and held constant thereafter. The use of the same ultimate rate for U.S. and Japan segments is based on the assumption of long-term global economic convergence.
+
+There were no changes to the methods used to determine the discount rates during the years ended December 31, 2025 and 2024.
+
+Cash Flow Assumptions
+
+Cash flow assumptions include (1) mortality, (2) morbidity and (3) termination or lapses.
+
+Mortality rate assumptions are based on industry tables and adjusted for the Company's actual or expected experience. These assumptions typically vary by age, gender, and other demographic characteristics such as smoking status.

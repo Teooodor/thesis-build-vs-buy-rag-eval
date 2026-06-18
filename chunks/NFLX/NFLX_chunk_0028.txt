@@ -1,0 +1,15 @@
+[Company: NETFLIX INC | Ticker: NFLX | Filing: 10-K]
+
+<div align='center'>9</div>
+
+{11}------------------------------------------------
+
+require ongoing monitoring and updating as technologies change and efforts to overcome security measures become more sophisticated, and may limit the functionality of or otherwise negatively impact our service offering and systems. Any significant disruption to our service or access to our systems could result in a loss of members, damage our reputation, and adversely affect our business and results of operations. Further, a penetration of our systems or a third-party’s systems or other misappropriation or misuse of personal information could subject us to business, regulatory, litigation and reputation risk, which could have a negative effect on our business, financial condition and results of operations.
+
+We utilize our own communications and computer hardware systems located either in our facilities or in that of a third-party provider. In addition, we utilize third-party “cloud” computing services in connection with our business operations. We also utilize our own and third-party content delivery networks (“CDN”) to help us stream content and offer games in high volume to Netflix members over the internet. Problems faced by us or our third-party “cloud” computing or other network providers, including technological or business-related disruptions, as well as cybersecurity threats and regulatory interference, could adversely impact the experience of our members.
+
+We rely upon Amazon Web Services to operate certain aspects of our service and any disruption of or interference with our use of the Amazon Web Services operation would impact our operations and our business would be adversely impacted.
+
+Amazon Web Services (“AWS”) provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a “cloud” computing service. We have architected our software and computer systems to utilize data processing, storage capabilities and other services provided by AWS. Currently, we run the vast majority of our computing on AWS. Given this, along with the fact that we cannot easily switch our AWS operations to another cloud provider, any commercial disputes related to, disruption of or interference with our use of AWS would impact our operations and our business would be adversely impacted. While the retail side of Amazon competes with us, we do not believe that Amazon will use the AWS operation in a manner to gain competitive advantage against our service, although if it were to do so it could harm our business.
+
+If the technology we use in operating our business fails, is unavailable, or does not operate to expectations, our business and results of operations could be adversely impacted.

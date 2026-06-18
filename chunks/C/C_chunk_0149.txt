@@ -1,0 +1,18 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+(1) External TLAC includes method 1 GSIB surcharge of 2.0%. (2) LTD includes method 2 GSIB surcharge of 3.5%. As of December 31, 2025, Citi exceeded each of the TLAC and LTD regulatory requirements, resulting in a $13 billion surplus above its binding TLAC requirement of LTD as a percentage of Total Leverage Exposure. The eSLR final rule issued on November 25, 2025 made conforming changes to the TLAC and LTD regulatory requirements with an optional early adoption date. Citi early adopted the final rule beginning January 1, 2026. Accordingly, effective January 1, 2026, Citi’s TLAC and LTD leverage-based requirements declined from the 9.5% TLAC leverage-based requirement and 4.5% LTD leverage-based requirement to 8.5% and 3.5%, respectively. For additional information on Citi’s TLAC-related requirements, see “Capital Resources—Regulatory Capital Standards and Developments” and “Liquidity Risk—Total Loss-Absorbing Capacity (TLAC)” below.
+
+<div align='center'>46</div>
+
+{46}------------------------------------------------
+
+#### Regulatory Capital Standards and Developments
+
+#### Leverage Capital Requirements
+On November 25, 2025, the U.S. banking agencies finalized revisions to the eSLR requirements applicable to GSIBs and their depository institution subsidiaries:
+
+• The eSLR buffer has been recalibrated from 2% to 50% of the holding company’s method 1 GSIB surcharge.
+
+• The depository institution-level eSLR requirement has been modified from a “well capitalized” threshold under the PCA framework to a buffer construct, although the 3% minimum SLR to be considered “adequately capitalized” remains. The eSLR buffer at the depository institution level has also been set to 50% of the holding company’s method 1 GSIB surcharge, but with a cap of 1%.
+
+• Additionally, conforming changes have been made to the holding company’s external TLAC and LTD leverage-based requirements. The new leverage-based TLAC buffer will equal the eSLR buffer instead of a fixed 2%, while the new leverage-based external LTD requirement will equal 2.5% plus the eSLR buffer instead of a fixed 4.5%.

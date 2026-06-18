@@ -1,0 +1,16 @@
+[Company: ALBEMARLE CORP | Ticker: ALB | Filing: 10-K]
+
+| (In Thousands)                                                                              
+ Year Ended December 31                                                                      |     | 2025 |           |     | 2024 |            |     | 2023 |            |
+|:--------------------------------------------------------------------------------------------|:----|:-----|----------:|:----|:-----|-----------:|:----|:-----|-----------:|
+| Cash and cash equivalents at beginning of year                                              |     | $    | 1,192,230 |     | $    |    889,900 |     | $    |  1,499,142 |
+| Cash flows from operating activities:                                                       |     |      |           |     |      |            |     |      |            |
+| Net (loss) income                                                                           |     |      |  -465,210 |     |      | -1,135,477 |     |      |  1,670,543 |
+| Adjustments to reconcile net (loss) income to cash flows from operating activities:         |     |      |           |     |      |            |     |      |            |
+| Depreciation and amortization                                                               |     |      |   658,678 |     |      |    588,638 |     |      |    429,944 |
+| Non-cash goodwill impairment charges                                                        |     |      |   181,070 |     |      |          — |     |      |          — |
+| Non-cash long-lived asset impairment charges                                                |     |      |   245,600 |     |      |          — |     |      |          — |
+| Non-cash restructuring and asset write-offs                                                 |     |      |         — |     |      |  1,013,444 |     |      |          — |
+| Gain on change in interest in properties/sale of business, net                              |     |      |         — |     |      |          — |     |      |    -71,190 |
+| Stock-based compensation and other                                                          |     |      |    40,271 |     |      |     32,141 |     |      |     36,545 |
+| Equity in net income of unconsolidated investments (net of tax)                             |     |      |  -243,744 |     |      |   -715,433 |     |      | -1,854,082 |

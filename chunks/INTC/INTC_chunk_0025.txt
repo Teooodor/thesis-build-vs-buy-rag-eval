@@ -1,0 +1,15 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+▪ 4th Gen . The 4th Gen Intel Xeon Scalable processors, introduced in early 2023, incorporate a multi-die design connected using Embedded Multi-die Interconnect Bridge (EMIB) technology. These processors include numerous integrated workload-specific accelerators, including Intel ® Advanced Matrix Extensions (Intel ® AMX), significantly boosting performance for AI versus the prior generation. Compute Express Link (CXL), an open, industry-standard interconnect designed to extend memory and enable cache-coherent communication, was introduced with this generation along with DDR5 memory and PCIe Gen 5 for higher memory and I/O bandwidth.
+
+▪ 5th Gen . The 5th Gen Intel Xeon Scalable processors, introduced in late 2023, utilize the same platform as the 4th Gen processors but provide improved overall performance and performance per watt with faster DDR5 memory, larger last-level cache, and faster chip-to-chip communication. This generation further extended the confidential computing capabilities versus prior generations with Intel ® Trust Domain Extensions (Intel ® TDX) support for hardware-isolated virtual machines.
+
+| Our Business |     | 9 |
+
+{11}------------------------------------------------
+
+▪ Intel Xeon 6. Introduced in 2024 with higher core counts, these latest generation processors are designed to excel in both performance and efficiency to meet the evolving demands of modern data centers. In 2025, we expanded the family with additional processors and platforms optimized for AI, networking and general-purpose data center workloads, broadening performance, efficiency and deployment options across enterprise, telecommunications and cloud use cases. The Intel Xeon 6 family features two distinct microarchitectures:
+
+▪ Performance-cores (P-cores) for compute-intensive, workloads such as AI and HPC; and
+
+▪ Efficient-cores (E-cores) for high-density compute and scale-out workloads such as microservices and cloud-native applications.

@@ -1,0 +1,25 @@
+[Company: Ingersoll Rand Inc. | Ticker: IR | Filing: 10-K]
+
+(1) Based on the quoted price of publicly traded mutual funds and other equity securities which are classified as trading securities and accounted for using the mark-to-market method.
+
+(2) Measured as the present value of all expected future cash flows based on the SOFR-based swap yield curves. The present value calculation uses discount rates that have been adjusted to reflect the credit quality of the Company and its counterparties.
+
+(3) Measured as the present value of all expected future cash flows on each leg of the contracts. The model utilizes inputs of observable market data including interest yield curves and foreign currency exchange rates. The present value calculation uses cross-currency basis-adjusted discount factors that have been adjusted to reflect the credit quality of the Company and its counterparties.
+
+(4) Based on calculations that use readily observable market parameters as their basis, such as spot and forward rates.
+
+(5) Measured as the present value of expected consideration payable for completed acquisitions, generally derived using probability-weighted analysis of achieving projected revenue or EBITDA targets.
+
+Contingent Consideration
+
+Certain of the Company’s acquisitions may result in payments of consideration in future periods that are contingent upon the achievement of certain targets, generally measures of revenue and EBITDA. As part of the initial accounting for the acquisition, a liability is recorded for the estimated fair value of the contingent consideration on the acquisition date. The fair value of the contingent consideration is re-measured at each reporting period, and the change in fair value is recognized within “Other operating expense, net” in the Consolidated Statements of Operations. This fair value measurement of contingent consideration
+
+<div align='center'>85</div>
+
+{85}------------------------------------------------
+
+Table of Content
+
+is categorized within Level 3 of the fair value hierarchy, as the measurement amount is based primarily on significant inputs that are not observable in the market.
+
+The following table provides a reconciliation of the activity for contingent consideration for the years ended December 31, 2025 and 2024.

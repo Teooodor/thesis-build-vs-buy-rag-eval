@@ -1,0 +1,26 @@
+[Company: ALTRIA GROUP, INC. | Ticker: MO | Filing: 10-K]
+
+<div align='center'>50</div>
+
+{53}------------------------------------------------
+
+The following tables include summarized financial information for the Parent and the Guarantor. Transactions between the Parent and the Guarantor (including investment and intercompany balances as well as equity earnings) have been eliminated. The Parent’s and the Guarantor’s intercompany balances with Non-Guarantor Subsidiaries have been presented separately. This summarized financial information is not intended to present the financial position or results of operations of the Parent or the Guarantor in accordance with GAAP.
+
+#### Summarized Balance Sheets
+<div align='center'>(in millions of dollars)</div>
+
+|                                     |     | December 31, 2025 |        |     |           |       |
+|:------------------------------------|:----|:------------------|-------:|:----|:----------|------:|
+|                                     |     | Parent            |        |     | Guarantor |       |
+| Assets                              |     |                   |        |     |           |       |
+| Due from Non-Guarantor Subsidiaries |     | $                 |      — |     | $         |   347 |
+| Other current assets                |     |                   |  4,394 |     |           |   871 |
+| Total current assets                |     | $                 |  4,394 |     | $         | 1,218 |
+| Due from Non-Guarantor Subsidiaries |     | $                 |  6,561 |     | $         |     — |
+| Other assets                        |     |                   |  8,394 |     |           | 1,195 |
+| Total non-current assets            |     | $                 | 14,955 |     | $         | 1,195 |
+| Liabilities                         |     |                   |        |     |           |       |
+| Due to Non-Guarantor Subsidiaries   |     | $                 |  3,950 |     | $         | 1,140 |
+| Other current liabilities           |     |                   |  4,329 |     |           | 3,628 |
+| Total current liabilities           |     | $                 |  8,279 |     | $         | 4,768 |
+| Total non-current liabilities       |     | $                 | 25,785 |     | $         |   607 |

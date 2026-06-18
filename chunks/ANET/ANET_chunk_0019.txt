@@ -1,0 +1,15 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems. Most of our competitors and some strategic alliance partners have made acquisitions and/or have entered into or extended partnerships or other strategic relationships to offer more comprehensive product lines, including cloud networking solutions. For example, Broadcom has acquired VMware, Hewlett Packard Enterprise has acquired Juniper Networks and Nvidia has made significant investments in several AI Neoclouds. We often see that these types of acquisitions and strategic investments are used to influence buying decisions rather than allowing for the selection of a best-of-breed vendor.
+
+With the emergence of AI networking, new competitive technologies may enter the market to address the requirements of AI clusters. Ethernet, faces competition from both InfiniBand ("IB") and NVLink interconnects for back-end AI networking clusters. IB has traditionally been used in supercomputer clusters due to its high reliability, low latency and high bandwidth. Both IB and NVLink are often sold as part of a vertical solution along with the GPUs from Nvidia.
+
+We also face competition from other companies and new market entrants, current technology partners, and customers who may acquire or develop network switches and cloud service solutions for internal use and/or broaden their product portfolios to market and sell to customers. Some of these entities are developing white box networking products based on open-source network operating systems that may be provided for free using off-the-shelf or commoditized hardware technology
+
+<div align='center'>8</div>
+
+{12}------------------------------------------------
+
+(“white box” hardware). Others may adopt a disaggregated approach to the procurement of hardware and leverage their own proprietary software. The arrival of new market entrants and the rapid adoption of alternative technologies may create downward pricing pressure. Such shifts could result in lost sales and materially harm our operating results and financial condition.
+
+In the NDR market, our Arista NDR offerings compete with other network security vendors including Cisco, Darktrace, and ExtraHop. In the network packet broker ("NPB") market, Arista DANZ Monitoring Fabric ("DMF") competes with Cisco, Gigamon, Keysight, Netscout and other network monitoring software providers.

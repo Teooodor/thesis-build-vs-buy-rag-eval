@@ -1,0 +1,10 @@
+[Company: FEDEX CORP | Ticker: FDX | Filing: 10-K]
+
+| Composite weight per shipment           |     |      |     |    920 |     |      |     |    946 |     |                |   -3 |    |     |      |     |                    |       |   |      |     |       |   |
+| Revenue per shipment:                   |     |      |     |        |     |      |     |        |     |                |      |    |     |      |     |                    |       |   |      |     |       |   |
+| Priority                                |     | $    |     | 358.84 |     | $    |     | 361.38 |     |                |   -1 |    |     |      |     |                    |       |   |      |     |       |   |
+| Economy                                 |     |      |     | 405.53 |     |      |     | 411.25 |     |                |   -1 |    |     |      |     |                    |       |   |      |     |       |   |
+| Composite revenue per shipment          |     | $    |     | 373.52 |     | $    |     | 376.81 |     |                |   -1 |    |     |      |     |                    |       |   |      |     |       |   |
+| Revenue per hundredweight:              |     |      |     |        |     |      |     |        |     |                |      |    |     |      |     |                    |       |   |      |     |       |   |
+| Priority                                |     | $    |     |  38.13 |     | $    |     |  36.98 |     |                |    3 |    |     |      |     |                    |       |   |      |     |       |   |
+| Economy                                 |     |      |     |  46.46 |     |      |     |  46.86 |     |                |   -1 |    |     |      |     |                    |       |   |      |     |       |   |

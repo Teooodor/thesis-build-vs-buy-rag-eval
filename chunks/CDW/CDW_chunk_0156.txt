@@ -1,0 +1,23 @@
+[Company: CDW Corp | Ticker: CDW | Filing: 10-K]
+
+The tax effect of temporary differences that give rise to net deferred income tax liabilities is presented below.
+
+| Deferred tax assets:                             |     | December 31, 
+ 2025         |       |     | 2024 |       |
+|:-------------------------------------------------|:----|:-------------|------:|:----|:-----|------:|
+| Contract liabilities                             |     | $            |  45.8 |     | $    |  33.5 |
+| Equity compensation plans                        |     |              |  28.2 |     |      |  29.4 |
+| Net operating loss and credit carryforwards, net |     |              |  32.0 |     |      |  40.2 |
+| Payroll and benefits                             |     |              |   5.8 |     |      |  10.3 |
+| Operating lease liabilities                      |     |              |  43.2 |     |      |  38.7 |
+| Accounts receivable                              |     |              |  27.3 |     |      |  20.7 |
+| Other                                            |     |              |  20.4 |     |      |  22.5 |
+| Total deferred tax assets                        |     |              | 202.7 |     |      | 195.3 |
+| Deferred tax liabilities:                        |     |              |       |     |      |       |
+| Acquisition-related intangibles                  |     |              | 251.6 |     |      | 279.8 |
+| Property and equipment                           |     |              |  42.8 |     |      |  14.7 |
+| Operating lease right-of-use assets              |     |              |  28.4 |     |      |  22.5 |
+| Other                                            |     |              |  28.6 |     |      |  23.0 |
+| Total deferred tax liabilities                   |     |              | 351.4 |     |      | 340.0 |
+| Deferred tax asset valuation allowance           |     |              |  22.5 |     |      |  21.9 |
+| Net deferred tax liabilities                     |     | $            | 171.2 |     | $    | 166.6 |

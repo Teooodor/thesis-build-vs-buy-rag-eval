@@ -1,0 +1,13 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+| Year ended December 31, 2025 
+ (in millions)                |     | Gains/(losses) recorded in income 
+ Derivatives                       |        |     | Hedged items |        |     | Income statement impact |       |     | Income statement impact ofexcluded components(e)  
+ Amortization approach                             |      |     | Changes in fair value |       |     | OCI impact                                      
+ Derivatives - Gains/(losses) recorded in OCI(f) |      |
+|:-----------------------------|:----|:----------------------------------|-------:|:----|:-------------|-------:|:----|:------------------------|------:|:----|:--------------------------------------------------|-----:|:----|:----------------------|------:|:----|:------------------------------------------------|-----:|
+| Contract type                |     |                                   |        |     |              |        |     |                         |       |     |                                                   |      |     |                       |       |     |                                                 |      |
+| Interest rate(a)(b)          |     | $                                 |    -88 |     | $            |  1,360 |     | $                       | 1,272 |     | $                                                 |    — |     | $                     | 1,250 |     | $                                               |    — |
+| Foreign exchange(c)          |     |                                   |  1,077 |     |              |   -743 |     |                         |   334 |     |                                                   | -696 |     |                       |   334 |     |                                                 |   84 |
+| Commodity(d)                 |     |                                   | -3,852 |     |              |  4,127 |     |                         |   275 |     |                                                   |    — |     |                       |   224 |     |                                                 |    — |
+| Total                        |     | $                                 | -2,863 |     | $            |  4,744 |     | $                       | 1,881 |     | $                                                 | -696 |     | $                     | 1,808 |     | $                                               |   84 |

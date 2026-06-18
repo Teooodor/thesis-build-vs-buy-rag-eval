@@ -1,0 +1,13 @@
+[Company: AKAMAI TECHNOLOGIES INC | Ticker: AKAM | Filing: 10-K]
+
+As of December 31, 2025, $ 7.0million had been withheld from employees for future purchases under the 1999 ESPP.
+
+The Company uses the Black-Scholes option pricing model to determine the fair value of the stock awards issued under the Company’s 1999 ESPP. This model requires the input of subjective assumptions, including expected stock price volatility and the estimated term of each award. The estimated fair value of the stock awards issued under the Company's 1999 ESPP, less expected forfeitures, is amortized over the stock awards' six-month contribution period on a straight-line basis. Expected volatilities are based on the Company’s historical stock price volatility. The risk-free interest rate for periods commensurate with the expected term of the stock award is based on the U.S. Treasury yield rate in effect at the time of grant. The expected dividend yield is zero, as the Company currently does not pay a dividend and does not anticipate doing so in the future.
+
+The grant-date fair values of awards granted under the 1999 ESPP during the years ended December 31, 2025, 2024 and 2023 were estimated using the Black-Scholes option pricing model with the following weighted-average assumptions:
+
+|                          |     | 2025 |      |     |     | 2024 |      |     |     | 2023 |      |     |
+| Expected term (in years) |     |      |      | 0.5 |     |      |      | 0.5 |     |      |      | 0.5 |
+| Risk-free interest rate  |     |      |  4.3 |   % |     |      |  5.2 |   % |     |      |  5.2 |   % |
+| Expected volatility      |     |      | 38.3 |   % |     |      | 24.4 |   % |     |      | 29.1 |   % |
+| Dividend yield           |     |      |    — |   % |     |      |    — |   % |     |      |    — |   % |

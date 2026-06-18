@@ -1,0 +1,20 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| Company                           |     | Generation Type |     | Expected Commercial Operation |     | Owned/PPA |     | Generating Capacity |       |
+|                                   |     |                 |     |                               |     |           |     | -in MWs             |       |
+| APCo                              |     | Solar           |     |                     2026-2027 |     | PPA       |     |                     |   113 |
+| APCo (a)                          |     | Wind            |     |                     2026-2029 |     | Owned     |     |                     |   401 |
+| I&M                               |     | Solar           |     |                     2026-2027 |     | PPA       |     |                     |   280 |
+| I&M                               |     | Wind            |     |                     2026-2030 |     | PPA       |     |                     |   674 |
+| I&M                               |     | Solar           |     |                          2028 |     | Owned     |     |                     |   469 |
+| PSO (b)                           |     | Wind            |     |                          2026 |     | Owned     |     |                     |   265 |
+| PSO (b)                           |     | Solar           |     |                          2027 |     | Owned     |     |                     |   150 |
+| Total Approved Renewable Projects |     |                 |     |                               |     |           |     |                     | 2,352 |
+
+(a) APCo has one wind project under construction.
+
+(b) PSO has one wind project and one solar project under construction.
+
+Significant Generation Requests for Proposal (RFP)
+
+The table below includes active RFPs issued for both owned and purchased power generation. Projects selected will be subject to regulatory approval.

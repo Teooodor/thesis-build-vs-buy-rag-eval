@@ -1,0 +1,23 @@
+[Company: DEXCOM INC | Ticker: DXCM | Filing: 10-K]
+
+| Share-Based Compensation |
+
+Share-based compensation expense is measured at the grant date based on the estimated fair value of the award and is recognized straight-line over the requisite service period of the individual grants, which typically equals the vesting period.
+
+We value time-based restricted stock units, or RSUs, at the date of grant using the intrinsic value method. Certain RSUs granted to senior management vest based on the achievement of pre-established performance or market goals. We estimate the fair value of these performance/market-based RSUs, or PSUs, at the date of grant using the intrinsic value method and the probability that the specified performance criteria will be met. We update our assessment of the probability that the specified performance criteria will be achieved each quarter and adjust our estimate of the fair value of the PSUs if necessary. The Monte Carlo methodology that we use to estimate the fair value of PSUs at the date of grant incorporates into the valuation the possibility that the market condition may not be satisfied. Provided that the requisite service is rendered, the total fair value of the PSUs at the date of grant must be recognized as compensation expense even if the market condition is not achieved. However, the number of shares that ultimately vest can vary significantly with the performance of the specified market criteria.
+
+If any of the assumptions used change significantly, share-based compensation expense may differ materially from what we have recorded in the current period.
+
+We account for forfeitures as they occur by reversing any share-based compensation expense related to awards that will not vest.
+
+| Net Income Per Share |
+
+Basic net income per share attributable to common stockholders is calculated by dividing the net income attributable to common stockholders by the weighted-average number of common shares outstanding during the period. Diluted net income per share is computed using the weighted average number of common shares outstanding during the period and, when dilutive, potential common share equivalents.
+
+Potentially dilutive common shares consist of shares issuable from RSUs, PSUs, warrants, our senior convertible notes, and collaborative sales-based milestones. Potentially dilutive common shares issuable upon vesting of RSUs, PSUs, and exercise of warrants are determined using the average share price for each period under the treasury stock method. Potentially dilutive common shares issuable upon conversion of our senior convertible notes are determined using the if-converted method.
+
+<div align='center'>F-18</div>
+
+{115}------------------------------------------------
+
+The following table sets forth the computation of basic and diluted net income per share:

@@ -1,0 +1,16 @@
+[Company: Extra Space Storage Inc. | Ticker: EXR | Filing: 10-K]
+
+| Performance-Based Stock Units |     | Units |         |     | Weighted-Average Grant-Date Fair Value |        |
+|:------------------------------|:----|:------|--------:|:----|:---------------------------------------|-------:|
+| Unvested at December 31, 2022 |     |       | 147,159 |     | $                                      | 130.63 |
+| Granted                       |     |       |  86,795 |     | $                                      | 207.28 |
+| Released                      |     |       | -45,242 |     | $                                      | 162.18 |
+| Unvested at December 31, 2023 |     |       | 188,712 |     | $                                      | 158.32 |
+| Granted                       |     |       | 115,283 |     | $                                      | 161.82 |
+| Released                      |     |       | -40,832 |     | $                                      | 143.36 |
+| Unvested at December 31, 2024 |     |       | 263,163 |     | $                                      | 162.17 |
+| Granted                       |     |       | 112,828 |     | $                                      | 164.94 |
+| Released                      |     |       | -61,085 |     | $                                      | 152.56 |
+| Unvested at December 31, 2025 |     |       | 314,906 |     | $                                      | 165.03 |
+
+The Company recorded $ 14,418, $ 12,183and $ 12,433of expense in general and administrative expense in its statement of operations related to PSUs granted to executives for the years ended December 31, 2025, 2024 and 2023, respectively. The Company estimated the fair value of the PSUs as of the grant date, using the closing trading price of the Company’s common stock on the grant date to value the FFO Target portion. A Monte Carlo simulation model was used to calculate the fair value of the TSR Target portion of the PSUs, using the following assumptions:

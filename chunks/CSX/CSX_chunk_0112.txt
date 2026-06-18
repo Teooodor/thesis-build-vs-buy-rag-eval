@@ -1,0 +1,21 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+# PART II
+
+## Item 8. Financial Statements and Supplementary Data
+
+#### NOTE 2. Earnings Per Share
+The following table sets forth the computation of basic earnings per share and earnings per share, assuming dilution:
+
+| Numerator(Dollars in Millions):                      |     | Years Ended 
+ 2025        |       |     | 2024 |       |     | 2023 |       |
+|:-----------------------------------------------------|:----|:------------|------:|:----|:-----|------:|:----|:-----|------:|
+| Net Earnings                                         |     | $           | 2,889 |     | $    | 3,470 |     | $    | 3,668 |
+| Denominator(Units in Millions):                      |     |             |       |     |      |       |     |      |       |
+| Average Common Shares Outstanding                    |     |             | 1,870 |     |      | 1,939 |     |      | 2,008 |
+| Other Potentially Dilutive Common Shares             |     |             |     3 |     |      |     4 |     |      |     5 |
+| Average Common Shares Outstanding, Assuming Dilution |     |             | 1,873 |     |      | 1,943 |     |      | 2,013 |
+| Net Earnings Per Share, Basic                        |     | $           |  1.54 |     | $    |  1.79 |     | $    |  1.83 |
+| Net Earnings Per Share, Assuming Dilution            |     | $           |  1.54 |     | $    |  1.79 |     | $    |  1.82 |
+
+Basic earnings per share is based on the weighted-average number of shares of common stock outstanding. Earnings per share, assuming dilution, is based on the weighted-average number of shares of common stock outstanding and common stock equivalents adjusted for the effects of common stock that may be issued as a result of potentially dilutive instruments. CSX's potentially dilutive instruments are made up of equity awards including employee stock options, performance and restricted stock units.

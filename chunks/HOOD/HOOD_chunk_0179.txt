@@ -1,0 +1,7 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+<div align='center'>80</div>
+
+{82}------------------------------------------------
+
+with any transfer of cryptocurrency to or from our platforms. A number of errors could occur in the process of depositing or withdrawing cryptocurrencies to or from our platforms, such as typos, mistakes, or the failure to include information required by the blockchain network. For instance, a user might include typos when entering our custodial wallet’s public key or the desired recipient’s public key when depositing to and withdrawing from our platforms, respectively. Alternatively, a user could mistakenly transfer cryptocurrencies to a wallet address that he or she does not own or control, or for which the user has lost the private key. In addition, each wallet address is compatible only with the underlying blockchain network on which it is created. For instance, a Bitcoin wallet address can be used to send and receive Bitcoin only. If any Ethereum, Dogecoin, or other cryptocurrency is sent to a Bitcoin wallet address, for example, or if any of the other foregoing errors occur, such cryptocurrencies could be permanently and irretrievably lost with no means of recovery.

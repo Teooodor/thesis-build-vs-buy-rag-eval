@@ -1,0 +1,24 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+_______________
+
+(1) For the year ended December 31, 2024, significant legal and tax settlements and reserves included a $55 million benefit due to a reversal of an accrual as part of a regulatory settlement.
+
+(2) For the year ended December 31, 2025, unrealized gains in non-marketable equity securities primarily related to investments held by Robinhood Ventures Fund I.
+
+<div align='center'>106</div>
+
+{108}------------------------------------------------
+
+### Key Components of Our Results of Operations
+
+#### Revenues
+Transaction-Based Revenues
+
+Transaction-based revenues consist of amounts earned from routing customer orders for options, cryptocurrencies, and equities to market makers. When customers place orders for options, cryptocurrencies, or equities on our platform, we route these orders to market makers and we receive consideration from those market makers. With respect to options and equities trading, such fees are known as PFOF. With respect to cryptocurrencies trading, we receive “Transaction Rebates” when routing to market makers. In the case of options, our fee is on a per contract basis based on the underlying security. For equities, the fees we receive are typically based on the size of the publicly quoted bid-ask spread for the security being traded; that is, we receive a fixed percentage of the difference between the publicly quoted bid and ask at the time the trade is executed. In the case of cryptocurrencies, our rebate is a fixed percentage of the notional order value.
+
+Within each asset class, whether options, cryptocurrencies, or equities, the transaction-based revenue we earn is calculated in an identical manner among all participating market makers. We route option and equity orders in priority to participating market makers that we believe are most likely to give our customers the best execution, based on historical performance (according to order price, trading symbol, availability of the market maker and, if statistically significant, order size), and, in the case of options, the likelihood of the order being filled is a factor as well. For cryptocurrency orders, we route to market makers based on price and availability of the cryptocurrency from the market maker.
+
+We also earn transaction-based revenues from commissions. Acting as an agent, we facilitate purchases and sales of event contracts and futures on behalf of users. Commissions are recognized on a trade-date basis as this is when the performance obligation is satisfied.
+
+Net Interest Revenues

@@ -1,0 +1,18 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| (In millions)                      
+ Current:                           |     | Years Ended December 31, 
+ 2025                     |      |     | 2024 |     |     | 2023 |      |
+|:-----------------------------------|:----|:-------------------------|-----:|:----|:-----|----:|:----|:-----|-----:|
+| Federal                            |     | $                        |  375 |     | $    | 108 |     | $    |  160 |
+| State                              |     |                          |   96 |     |      |  68 |     |      |   79 |
+| Non-U.S.                           |     |                          |  404 |     |      | 387 |     |      |  317 |
+| Total current expense              |     |                          |  875 |     |      | 563 |     |      |  556 |
+| Deferred:                          |     |                          |      |     |      |     |     |      |      |
+| Federal                            |     |                          | -133 |     |      |  77 |     |      |  -77 |
+| State                              |     |                          |   -1 |     |      |   2 |     |      |  -63 |
+| Non-U.S.                           |     |                          |   45 |     |      |  66 |     |      |  -44 |
+| Total deferred expense (benefit)   |     |                          |  -89 |     |      | 145 |     |      | -184 |
+| Total income tax expense (benefit) |     | $                        |  786 |     | $    | 708 |     | $    |  372 |
+
+The Company adopted ASU 2023-09, Improvements to Income Tax Disclosures, prospectively for annual periods beginning after December 31, 2024. The following table presents a reconciliation of the U.S. federal statutory tax rate to our effective income tax rate for the year ended December 31, 2025 (after adoption of ASU 2023-09):

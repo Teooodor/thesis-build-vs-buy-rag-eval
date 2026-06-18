@@ -1,0 +1,13 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+The Company manages its exposure to credit risk by utilizing highly rated counterparties, establishing risk control limits, executing legally enforceable MNAs and obtaining collateral where appropriate. The Company uses MNAs for OTC derivative transactions that permit either party to net payments due for transactions and collateral is either pledged or obtained when certain predetermined exposure limits are exceeded.
+
+| OTC cash and securities collateral pledged 
+ ($ in millions)                            |     | December 31, 2025 |    |
+|:-------------------------------------------|:----|:------------------|---:|
+| Pledged by the Company                     |     | $                 | 18 |
+| Pledged to the Company(1)                  |     |                   |  — |
+
+(1) $ 14million of collateral was posted under MNAs for contracts containing credit-risk-contingent provisions that are in a liability provision.
+
+The Company has not incurred any losses on derivative financial instruments due to counterparty nonperformance. Other derivatives, including futures and certain option contracts, are traded on organized exchanges which require margin deposits and guarantee the execution of trades, thereby mitigating any potential credit risk. Counterparty credit exposure represents the Company’s potential loss if all of the counterparties concurrently fail to perform under the contractual terms of the contracts and all collateral, if any, becomes worthless. This exposure is measured by the fair value of OTC derivative contracts with a positive fair value at the reporting date reduced by the effect, if any, of legally enforceable MNAs.

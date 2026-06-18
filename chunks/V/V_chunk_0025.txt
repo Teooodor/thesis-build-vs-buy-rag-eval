@@ -1,0 +1,14 @@
+[Company: VISA INC. | Ticker: V | Filing: 10-K]
+
+<div align='center'>13</div>
+
+{13}------------------------------------------------
+
+Table of Contents
+
+to their customers. In fiscal 2025, we launched Visa A2A in the UK, an open system bringing standards, rules and a dispute management service to eligible banks and businesses, enabling them to provide consumers with a more streamlined bill payment experience. Key features include increased protection, more optionality by allowing consumers to pay directly from their bank accounts and enhanced controls over payment permissions.
+
+#### Looking Ahead
+As commerce evolves, so do buyer and seller preferences and to fulfill our purpose, we develop and deploy solutions that enable our expanding network of partners to meet and exceed the needs of their users as we build the future of payments across our three growth pillars. Two examples of this include our agentic commerce and stablecoin efforts.
+
+Our token infrastructure enables expansion into emerging payments use cases, including autonomous and agentic commerce. Visa Intelligent Commerce is an innovative offering in this space that integrates Visa’s tokenization technology with authentication and predictive analytics, empowering partners to deploy secure, personalized commerce experiences. The platform comprises a suite of integrated APIs, including tokenized payment credentials with authentication for agent-driven transactions, AI-powered personalization services using Visa transaction insights to optimize search and commerce recommendations and intelligent payment processing with authenticated payment instructions and contextual signals. These capabilities are supported by a commercial partner program for platforms and developers, providing the tools and infrastructure to deploy AI-driven commerce solutions securely and at scale. Additionally, these APIs are accessible through our MCP server, connecting AI systems to Visa’s payment network infrastructure and Visa’s Trusted Agent Protocol, which enables safer agent-driven checkout by helping sellers verify agents and malicious bots, utilizing existing web infrastructure. In 2025, we deployed a pilot program that processed live agentic token transactions within the ecommerce and enterprise environments.

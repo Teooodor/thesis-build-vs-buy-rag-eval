@@ -1,0 +1,11 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+| Southern Power                               |     |                                                                   |     |               |     |     |      |     |     |      |     |
+| Fuel                                         |     | Energy-related cash flow hedges                                   |     | $             |   1 |     | $    |  -6 |     | $    | -23 |
+| Interest expense, net of amounts capitalized |     | Foreign currency cash flow hedges                                 |     |               | -10 |     |      | -12 |     |      | -11 |
+| Other income (expense), net                  |     | Foreign currency cash flow hedges                                 |     |               |  68 |     |      | -33 |     |      |  19 |
+| Southern Company Gas                         |     |                                                                   |     |               |     |     |      |     |     |      |     |
+| Cost of natural gas                          |     | Energy-related cash flow hedges                                   |     | $             |  -3 |     | $    | -40 |     | $    | -44 |
+| Other operations and maintenance             |     | Energy-related cash flow hedges                                   |     |               |   — |     |      |  -2 |     |      |  -2 |
+| Interest expense, net of amounts capitalized |     | Interest rate cash flow hedges                                    |     |               |  -1 |     |      |  -1 |     |      | -19 |
+|                                              |     | Interest rate fair value hedges                                   |     |               |  25 |     |      |  -5 |     |      |   6 |

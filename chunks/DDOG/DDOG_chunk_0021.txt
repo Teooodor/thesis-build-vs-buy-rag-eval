@@ -1,0 +1,15 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+• Code Security . Code Security delivers runtime-based prioritization of vulnerabilities with a platform approach to remediation, and clear visibility into remediation progress across the software development life cycle. Code Security capabilities include securing code in development, including first-party code as well as third-party, open-source code and securing code at runtime.
+
+• Cloud SIEM. Cloud SIEM (Security Information and Event Management) allows customers to detect and investigate threats across dynamic, cloud-scale environments, and cost-effectively store and analyze operational and security logs in real-time, while using out-of-the-box integrations and detection rules to automatically surface threats and visually investigate them.
+
+• Threat Management. Threat Management includes detecting threats in infrastructure with Workload Protection, and detecting threats in applications with App & API Protection. Workload Protection performs deep, in-kernel analysis of workload activity across hosts and containers to uncover threats. App & API Protection helps teams secure APIs with unified visibility, posture management, and runtime protection.
+
+• Sensitive Data Scanner. Sensitive Data Scanner helps businesses meet compliance goals by discovering, classifying, and redacting sensitive data, in real-time and at scale. Datadog scans for patterns of sensitive data upon ingestion and then hashes or redacts it, following built-in or user-defined rules to support compliance with GDPR, HIPAA, CCPA, and more.
+
+<div align='center'>10</div>
+
+{11}------------------------------------------------
+
+• CI Visibility. CI, or Continuous Integration, Visibility provides deep insight into the health and performance of customers' CI environment. Pipeline Visibility allows platform engineers to detect and find the root cause of slow or failing pipelines, builds, and jobs across all their CI providers in a single place. Test Visibility auto-instruments every test service to help developers detect and resolve slow, failing, and flaky tests.

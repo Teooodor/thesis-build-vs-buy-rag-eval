@@ -1,0 +1,24 @@
+[Company: JACK HENRY & ASSOCIATES INC | Ticker: JKHY | Filing: 10-K]
+
+<div align='center'>49</div>
+
+{49}------------------------------------------------
+
+NOTE 5. PROPERTY AND EQUIPMENT
+
+The classification of property and equipment, together with their estimated useful lives is as follows:
+
+|                               |     | June 30, |    2025 |     |   |    2024 |     |            | Estimated Useful Life |   |
+|:------------------------------|:----|:---------|--------:|:----|:--|--------:|:----|:-----------|:----------------------|--:|
+| Land                          |     | $        |  16,357 |     | $ |  16,357 |     |            |                       |   |
+| Land improvements             |     |          |  24,679 |     |   |  24,322 |     | 5-20years  |                       |   |
+| Buildings                     |     |          | 138,898 |     |   | 133,835 |     | 20-30years |                       |   |
+| Leasehold improvements        |     |          |  50,376 |     |   |  51,432 |     | 5-30years  |                       | 1 |
+| Equipment and furniture       |     |          | 461,826 |     |   | 418,853 |     | 3-10years  |                       |   |
+| Aircraft and equipment        |     |          |  24,959 |     |   |  44,140 |     | 4-10years  |                       |   |
+| Construction in progress      |     |          |   3,797 |     |   |  12,298 |     |            |                       |   |
+|                               |     |          | 720,892 |     |   | 701,237 |     |            |                       |   |
+| Less accumulated depreciation |     |          | 499,928 |     |   | 486,168 |     |            |                       |   |
+| Property and equipment, net   |     | $        | 220,964 |     | $ | 215,069 |     |            |                       |   |
+
+1 Lesser of lease term or estimated useful life

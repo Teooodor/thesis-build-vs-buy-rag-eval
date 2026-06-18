@@ -1,0 +1,15 @@
+[Company: VISA INC. | Ticker: V | Filing: 10-K]
+
+<div align='center'>9</div>
+
+{9}------------------------------------------------
+
+Table of Contents
+
+#### Expanding Our Reach in Consumer Payments
+We aim to capture value and drive yield from CP currently routed through A2A networks via two primary strategies. First, we are focused on capturing A2A payments through card-enabled payment flows. One example of our most recent innovations in this space is Visa Pay, which we launched in 2025, expanding digital payment access by connecting participating digital wallets to Visa’s network with digital credentials for payments globally. In certain regions, digital wallet providers, A2A schemes and banks can adopt Visa Pay by connecting to our APIs directly, enabling access to Visa’s global acceptance as a white-label solution within the user’s app. In addition, we are piloting these same functionalities through our full stack SDK. In the Central and Eastern Europe, Middle East and Africa markets, a stand-alone Visa Pay app enables banks to offer their customers the ability to set up a Visa account or payment credential and conduct payments at Visa acceptance locations.
+
+Second, we leverage A2A networks to deliver Visa-branded A2A products, most notably through Tink, our open banking solution in regions, such as Europe and Latin America. Tink enables open banking and data exchange for A2A transactions. Since acquiring Tink in 2022, we have scaled our open banking payments network, reaching thousands of bank connections as of September 30, 2025. Please see our Advisory and Other Services discussion below. Visa is collaborating with our financial institution and fintech partners to bring Visa A2A to United Kingdom customers. In addition, as we expand the Visa as a Service stack, we are providing value-added services to local payment methods operating on A2A or RTP networks. Please see our Risk and Security Solutions discussion below.
+
+#### Commercial & Money Movement Solutions
+CMS is focused on driving digitization and improving the payments and money movement experience across all payment flows, beyond C2B, through our network of networks. These include P2P, B2C, B2B and G2C payments, which provide some of the largest payment opportunities in the world. Representing a total addressable opportunity of approximately $200 trillion (3) of payment flows annually, excluding Russia and China, this pillar of our business aims to make payments and money movement easier for businesses, consumers and governments, using both Visa’s global network and connectivity to other networks around the world .

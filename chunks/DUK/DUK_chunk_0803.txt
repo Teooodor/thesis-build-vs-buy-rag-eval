@@ -1,0 +1,12 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+|                           |     | December 31, 2024 |   |     |                     |     |                     |     |       |       |     |   |     |   |      |     |          |      |
+|:--------------------------|:----|:------------------|--:|:----|:--------------------|:----|:--------------------|:----|:------|------:|:----|:--|:----|:--|-----:|:----|:---------|-----:|
+|                           |     |                   |   |     |                     |     |                     |     |       |       |     |   |     |   |      |     | Weighted |      |
+|                           |     | Fair Value        |   |     |                     |     |                     |     |       |       |     |   |     |   |      |     | Average  |      |
+| Investment Type           |     | -in millions      |   |     | Valuation Technique |     | Unobservable Input  |     | Range |       |     |   |     |   |      |     | Range    |      |
+| Duke Energy Ohio          |     |                   |   |     |                     |     |                     |     |       |       |     |   |     |   |      |     |          |      |
+| FTRs                      |     | $                 | 1 |     | RTO auction pricing |     | FTR price – per MWh |     | $     |     — |     | – |     | $ | 1.13 |     | $        | 0.48 |
+| Duke Energy Indiana       |     |                   |   |     |                     |     |                     |     |       |       |     |   |     |   |      |     |          |      |
+| FTRs                      |     |                   | 8 |     | RTO auction pricing |     | FTR price – per MWh |     |       | -0.63 |     | – |     |   | 9.24 |     |          | 0.94 |
+| Duke Energy               |     |                   |   |     |                     |     |                     |     |       |       |     |   |     |   |      |     |          |      |

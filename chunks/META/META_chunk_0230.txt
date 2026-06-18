@@ -1,0 +1,17 @@
+[Company: Meta Platforms, Inc. | Ticker: META | Filing: 10-K]
+
+|                                            |     | Year Ended December 31, |   2025 |     |   |   2024 |     |   | 2023(2) |
+|:-------------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|:----|:--|--------:|
+| Basic EPS:                                 |     |                         |        |     |   |        |     |   |         |
+| Numerator                                  |     |                         |        |     |   |        |     |   |         |
+| Distributed earnings                       |     | $                       |  5,324 |     | $ |  5,072 |     | $ |       — |
+| Undistributed earnings                     |     |                         | 55,134 |     |   | 57,288 |     |   |  39,098 |
+| Net income                                 |     | $                       | 60,458 |     | $ | 62,360 |     | $ |  39,098 |
+| Denominator                                |     |                         |        |     |   |        |     |   |         |
+| Shares used in computation of basic EPS(1) |     |                         |  2,521 |     |   |  2,534 |     |   |   2,574 |
+| Basic EPS                                  |     | $                       |  23.98 |     | $ |  24.61 |     | $ |   15.19 |
+| Diluted EPS:                               |     |                         |        |     |   |        |     |   |         |
+| Numerator                                  |     |                         |        |     |   |        |     |   |         |
+| Net income for diluted EPS                 |     | $                       | 60,458 |     | $ | 62,360 |     | $ |  39,098 |
+| Denominator                                |     |                         |        |     |   |        |     |   |         |
+| Shares used in computation of basic EPS(1) |     |                         |  2,521 |     |   |  2,534 |     |   |   2,574 |

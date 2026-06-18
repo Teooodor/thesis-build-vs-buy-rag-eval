@@ -1,0 +1,17 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+|                                                                 |     | Year Ended December 31, 2023 |        |     |        |      |     |       |        |
+|:----------------------------------------------------------------|:----|:-----------------------------|-------:|:----|:-------|-----:|:----|:------|-------:|
+| (dollars in millions)                                           |     | Commercial                   |        |     | Retail |      |     | Total |        |
+| Allowance for loan and lease losses, beginning of period        |     |                              | $1,060 |     |        | $923 |     |       | $1,983 |
+| Charge-offs                                                     |     |                              |   -285 |     |        | -472 |     |       |   -757 |
+| Recoveries                                                      |     |                              |     18 |     |        |  130 |     |       |    148 |
+| Net charge-offs                                                 |     |                              |   -267 |     |        | -342 |     |       |   -609 |
+| Provision expense (benefit) for loans and leases                |     |                              |    457 |     |        |  267 |     |       |    724 |
+| Allowance for loan and lease losses, end of period              |     |                              |  1,250 |     |        |  848 |     |       |  2,098 |
+| Allowance for unfunded lending commitments, beginning of period |     |                              |    207 |     |        |   50 |     |       |    257 |
+| Provision expense (benefit) for unfunded lending commitments    |     |                              |    -32 |     |        |   -5 |     |       |    -37 |
+| Allowance for unfunded lending commitments, end of period       |     |                              |    175 |     |        |   45 |     |       |    220 |
+| Total allowance for credit losses, end of period                |     |                              | $1,425 |     |        | $893 |     |       | $2,318 |
+
+Credit Quality Indicators

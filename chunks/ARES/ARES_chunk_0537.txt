@@ -1,0 +1,14 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+| Financial Instruments of the Company                                
+ Assets, at fair value                                               
+ Investments:                                                        |     | Level I |         |     | Level II |         |     | Level III |          |     | Total |           |
+|:--------------------------------------------------------------------|:----|:--------|--------:|:----|:---------|--------:|:----|:----------|---------:|:----|:------|----------:|
+| Common stock, other equity securities and equity method investments |     | $       | 152,163 |     | $        |  95,612 |     | $         |  675,777 |     | $     |   923,552 |
+| Common stock and other equity securities - carried interest         |     |         |  68,250 |     |          |       — |     |           |   49,813 |     |       |   118,063 |
+| Collateralized loan obligations and fixed income securities         |     |         |       — |     |          |       — |     |           |   24,469 |     |       |    24,469 |
+| Total investments, at fair value                                    |     |         | 220,413 |     |          |  95,612 |     |           |  750,059 |     |       | 1,066,084 |
+| Derivatives-foreign currency forward contracts                      |     |         |       — |     |          |  18,230 |     |           |        — |     |       |    18,230 |
+| Total assets, at fair value                                         |     | $       | 220,413 |     | $        | 113,842 |     | $         |  750,059 |     | $     | 1,084,314 |
+| Liabilities, at fair value                                          |     |         |         |     |          |         |     |           |          |     |       |           |
+| Derivatives-foreign currency forward contracts                      |     | $       |       — |     | $        |  -2,627 |     | $         |        — |     | $     |    -2,627 |

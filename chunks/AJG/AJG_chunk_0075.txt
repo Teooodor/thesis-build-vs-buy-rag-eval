@@ -1,0 +1,15 @@
+[Company: Arthur J. Gallagher & Co. | Ticker: AJG | Filing: 10-K]
+
+<div align='center'>30</div>
+
+{31}------------------------------------------------
+
+Operations capability to strengthen our ability to detect incidents, as well as to accelerate our response in parallel with our external partners.
+
+We maintain a global cybersecurity incident response plan and related playbooks, for execution by the SOC team and CSIRT, in coordination with internal and external stakeholders, as applicable. Significant incidents are escalated to a cross-departmental team to assess materiality based on qualitative and quantitative factors. This team consists of executives representing core business functions, including, among others, information technology, legal, finance, accounting, data protection and business divisions, in consultation with third-party advisors, as applicable. We undertake periodic leadership tabletop exercises and periodic adversarial (“red team”) exercises simulating incident response under common risk scenarios. As an acquisitive organization, we have also established a program to increase our visibility into the cybersecurity environment of acquisition targets prior to closing.
+
+Other technology partners provide additional solutions and services, including endpoint detection and response, data loss prevention, dark web monitoring, vulnerability management, next-generation firewalls, advanced web proxy, and other solutions. We have also partnered with a strategic vendor to enable acceleration of our efforts to build the cyber team and mitigate risk across the company. The relationship has brought both talent and flexibility to the team and has enabled acceleration of build-outs and integrations.
+
+Identity management is a core component of our cyber program and solutions from Ping and Microsoft are in-place. We have also deployed a global Privileged Access Management solution, which resulted in the vaulting of all elevated user accounts that are subject to a more stringent set of controls tied to account use and duration. Additionally, we have implemented a cloud-based password reset tool offering users a highly secure and easy-to-use interface to reset passwords, regardless of device location, or browser.
+
+Email security is a top priority for Gallagher, and we have implemented email threat detection and response services as well as capabilities to protect against phishing attacks and malicious links. Concurrently, we have rolled out phishing simulations targeted at increasing user awareness of common indicators of malicious messages. We have additionally implemented and are expanding coverage of advanced messaging features to prevent email compromise and data exfiltration, including deepfake detection and prevention.

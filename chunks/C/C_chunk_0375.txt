@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+(1) Covariance adjustment (also known as diversification benefit) equals the difference between the total VaR and the sum of the VaRs tied to each risk type. The benefit reflects the fact that the risks within individual and across risk types are not perfectly correlated and, consequently, the total VaR on a given day will be lower than the sum of the VaRs relating to each risk type. The determination of the primary drivers of changes to the covariance adjustment is made by an examination of the impact of both model parameter and position changes.
+
+(2) The total trading VaR includes mark-to-market and certain fair value option trading positions with the exception of hedges of the loan portfolio, fair value option loans and all CVA exposures. Available-for-sale and accrual exposures are not included.
+
+(3) The specific risk-only component represents the level of equity and fixed income issuer-specific risk embedded in VaR.
+
+(4) The credit portfolio is composed of mark-to-market positions associated with non-trading business units, with the CVA relating to derivative counterparties, all associated CVA hedges and market sensitivity FVA hedges. FVA and DVA are not included. The credit portfolio also includes hedges of the loan portfolio, fair value option loans and hedges of the leveraged finance pipeline within capital markets origination.
+
+<div align='center'>109</div>
+
+{109}------------------------------------------------
+
+The table below provides the range of market factor VaRs associated with total Citi trading VaR, inclusive of specific risk:

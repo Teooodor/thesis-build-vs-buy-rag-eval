@@ -1,0 +1,30 @@
+[Company: BOSTON SCIENTIFIC CORP | Ticker: BSX | Filing: 10-K]
+
+111
+
+{112}------------------------------------------------
+
+A reconciliation of the changes in the PBO for our retirement plans is as follows:
+
+|                                         | (in millions) | Year Ended December 31, | 2025 |     |   | 2024 |
+|:----------------------------------------|:--------------|:------------------------|-----:|:----|:--|-----:|
+| Beginning obligations                   |               | $                       |  227 |     | $ |  218 |
+| Service costs                           |               |                         |   11 |     |   |   10 |
+| Interest costs                          |               |                         |    7 |     |   |    7 |
+| Actuarial (gain) loss                   |               |                         |  -10 |     |   |   10 |
+| Plan curtailments/settlements           |               |                         |   -4 |     |   |    — |
+| Employee contributions                  |               |                         |    0 |     |   |    — |
+| Plan amendments and assumption changes  |               |                         |   -7 |     |   |    4 |
+| Benefits paid                           |               |                         |  -10 |     |   |  -10 |
+| Impact of foreign currency fluctuations |               |                         |   18 |     |   |  -11 |
+| Ending obligation                       |               | $                       |  232 |     | $ |  227 |
+
+The critical assumptions associated with our employee retirement plans for 2025 are as follows:
+
+|                                      |     | Weighted Average Discount Rate |     | Weighted Average Expected Return |     |       |     | Weighted Average Rate of Compensation Increase(1) |
+| Domestic Retirement Plans            |     | 4.85%                          |     | n/a                              |     | 2.00% |     |                                                   |
+| Other International Retirement Plans |     | 3.09%                          |     |                                  |     | 2.99% |     | 3.25%                                             |
+
+(1) Rates of compensation increase were not weighted by relative fair value. As such, the amount represents the median of the inputs and is not a weighted average.
+
+The critical assumptions associated with our employee retirement plans for 2024 are as follows:

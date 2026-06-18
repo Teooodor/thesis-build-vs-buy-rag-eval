@@ -1,0 +1,12 @@
+[Company: Builders FirstSource, Inc. | Ticker: BLDR | Filing: 10-K]
+
+The fair value of RSU awards which are subject to or contain market conditions is estimated on the date of grant using the Monte Carlo simulation model with the following weighted average assumptions for the years ended December 31:
+
+|                                                       |     | 2025 |      |   |     | 2024 |      |   |     | 2023 |      |   |
+| Expected volatility (company)                         |     |      | 44.3 | % |     |      | 43.8 | % |     |      | 46.5 | % |
+| Expected volatility (peer group median)               |     |      | 31.5 | % |     |      | 30.5 | % |     |      | 32.1 | % |
+| Correlation between the company and peer group median |     |      |  0.5 |   |     |      |  0.5 |   |     |      |  0.5 |   |
+| Expected dividend yield                               |     |      |  0.0 | % |     |      |  0.0 | % |     |      |  0.0 | % |
+| Risk-free rate                                        |     |      |  4.0 | % |     |      |  4.5 | % |     |      |  3.8 | % |
+
+The expected volatilities and correlation are based on the historical daily returns of our common stock and the common stocks of the constituents of the Company’s peer group over the most recent period equal to the measurement period. The expected dividend yield is based on our history of not paying regular dividends in the past and our current intention to not pay regular dividends in the foreseeable future. The risk-free rate is based on the U.S. Treasury yield curve in effect at the time of grant and has a term equal to the measurement period.

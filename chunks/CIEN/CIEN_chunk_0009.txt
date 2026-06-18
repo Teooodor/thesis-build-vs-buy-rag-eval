@@ -1,0 +1,19 @@
+[Company: CIENA CORP | Ticker: CIEN | Filing: 10-K]
+
+Other services, technologies, and customer needs driving demand for increased bandwidth include:
+
+• Network Densification . In recent years there has been a shift in bandwidth demands, traffic patterns, and computing functions to the edge of networks. Wireline service providers are responding to similar service and end customer demands by extending fiber to the home and deeper into access networks. With a higher percentage of data flows concentrating closer to the network edge, more capacity and higher bandwidth to home and enterprise locations are required.
+
+• Cloud-Based Services. Enterprises and consumers continue to replace locally-housed computing and storage by adopting a broad array of innovative cloud-based models – including Platform as a Service (PaaS), SaaS and Infrastructure as a Service (IaaS) – and an expanding range of cloud-based services that host key applications, store data, enable the viewing and downloading of content, and utilize on-demand computing resources. In addition, content is increasingly moving to the network edge, creating capacity and traffic demands closer to the user.
+
+• Mobile Traffic. Traffic from mobile web applications, including video, internet, and data services, has expanded with the continued proliferation of smartphones and other wireless devices. Because much of wireless traffic ultimately travels across a wireline network to reach its destination, growth in mobile communications continues to place higher demands upon wireline networks, including the backhaul and fronthaul portions of networks emanating from cell sites.
+
+• High Definition Video Streaming and Over-the-Top (“OTT”) Services . OTT content refers to video, multimedia and other applications provided directly from the content source to the viewer or end user across a third-party network. Traffic from streaming and OTT services, including high definition and ultra-high definition video, has expanded with the increased availability of, and end-user demand for, video content accessible through a variety of devices and media.
+
+<div align='center'>5</div>
+
+{5}------------------------------------------------
+
+We believe that these and other emerging technologies, services, and applications, and their associated performance requirements, will further increase network traffic and place additional service challenges on network infrastructures. We also believe that, in turn, network operators will be required to invest in their metro, access, and aggregation networks, as well as their core networks.
+
+Approaches to Design and Procurement of Network Infrastructure

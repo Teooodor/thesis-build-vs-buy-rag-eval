@@ -1,0 +1,16 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+| Operating leases:                      |     | December 31, 
+ 2024         |        |     | 2025 |        |
+|:---------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Operating lease assets                 |     | $            | 13,588 |     | $    | 15,221 |
+| Accrued expenses and other liabilities |     | $            |  2,887 |     | $    |  3,209 |
+| Operating lease liabilities            |     |              | 11,691 |     |      | 12,744 |
+| Total operating lease liabilities      |     | $            | 14,578 |     | $    | 15,954 |
+| Finance leases:                        |     |              |        |     |      |        |
+| Property and equipment, at cost        |     | $            |  4,622 |     | $    |  6,822 |
+| Accumulated depreciation               |     |              | -2,037 |     |      | -2,025 |
+| Property and equipment, net            |     | $            |  2,585 |     | $    |  4,797 |
+| Accrued expenses and other liabilities |     | $            |    235 |     | $    |    441 |
+| Other long-term liabilities            |     |              |  1,442 |     |      |  2,059 |
+| Total finance lease liabilities        |     | $            |  1,677 |     | $    |  2,500 |

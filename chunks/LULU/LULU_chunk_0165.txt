@@ -1,0 +1,15 @@
+[Company: lululemon athletica inc. | Ticker: LULU | Filing: 10-K]
+
+|                                       |     | January 28, 2024 |           |     | Level 1 |           |     | Level 2 |       |     | Level 3 |   |     | Balance Sheet Classification              |
+|:--------------------------------------|:----|:-----------------|----------:|:----|:--------|----------:|:----|:--------|------:|:----|:--------|:--|:----|:------------------------------------------|
+|                                       |     | -In thousands    |           |     |         |           |     |         |       |     |         |   |     |                                           |
+| Money market funds                    |     | $                | 1,102,119 |     | $       | 1,102,119 |     | $       |     — |     | $       | — |     | Cash and cash equivalents                 |
+| Term deposits                         |     |                  |         8 |     |         |         — |     |         |     8 |     |         | — |     | Cash and cash equivalents                 |
+| Forward currency contract assets      |     |                  |       647 |     |         |         — |     |         |   647 |     |         | — |     | Prepaid expenses and other current assets |
+| Forward currency contract liabilities |     |                  |     2,872 |     |         |         — |     |         | 2,872 |     |         | — |     | Other current liabilities                 |
+
+The Company has short-term, highly liquid investments classified as cash equivalents, which are invested in money market funds and short-term deposits with original maturities of three months or less. The Company records cash equivalents at their original purchase prices plus interest that has accrued at the stated rate.
+
+The fair values of the forward currency contract assets and liabilities are determined using observable Level 2 inputs, including foreign currency spot exchange rates, forward pricing curves, and interest rates. The fair values consider the credit risk of the Company and its counterparties. The Company's Master International Swap Dealers Association, Inc., Agreements and other similar arrangements allow net settlements under certain conditions. However, the Company records all derivatives on its consolidated balance sheets at fair value and does not offset derivative assets and liabilities.
+
+Assets and liabilities measured at fair value on a non-recurring basis

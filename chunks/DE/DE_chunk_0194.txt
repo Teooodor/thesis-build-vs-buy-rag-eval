@@ -1,0 +1,35 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+| ● | write-offs |
+
+| ● | allowance for credit losses |
+
+| ● | unamortized deferred fees or costs on originated financing receivables |
+
+The allowance is a reduction to the receivable balances, and the provision is recorded in “Selling, administrative and general expenses.” The allowance for credit losses is an estimate of the credit losses expected over the life of our receivable portfolio. Non-performing receivables are included in the estimate of expected credit losses. The allowance is measured on a collective basis for receivables with similar risk characteristics. Receivables that do not share risk characteristics are evaluated on an individual basis. Risk characteristics include:
+
+| ● | finance product category |
+
+| ● | market |
+
+54
+
+{55}------------------------------------------------
+
+| ● | geography |
+
+| ● | credit risk |
+
+| ● | remaining balance |
+
+We utilize the following loss forecast models to estimate expected credit losses:
+
+| ● | Linear regression models are used for large and complex retail customer receivable pools, which represent more than 90% of retail customer receivables. These statistical models utilize independent variables, or predictive features, to estimate lifetime default rates, which are subsequently adjusted for expected recoveries to arrive at lifetime credit loss estimates. Independent variables included in the models vary by product, but can include credit quality at time of application, remaining account balance, delinquency status, and various economic factors, such as commodity prices, employment levels, and housing data. The economic factors include forward-looking conditions over our reasonable and supportable forecast period. In the fourth quarter of 2024, we transitioned from the use of transition matrix models to linear regression models to estimate expected credit losses. This change in methodology did not have a material impact on our consolidated financial statements. |
+
+| ● | Weighted average remaining maturity (WARM) models are used for smaller and less complex retail customer receivable pools. |
+
+| ● | Historical loss rate models are used on wholesale receivables, with consideration of current economic conditions and dealer financial risk. |
+
+Management reviews each model’s output quarterly, and qualitative adjustments are incorporated as necessary (see Note 11).
+
+Long-LivedAssets,Goodwill,andOtherIntangibleAssetImpairment

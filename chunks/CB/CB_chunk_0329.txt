@@ -1,0 +1,35 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+• The extent to which the fair value is less than amortized cost;
+
+• Adverse conditions related to the security, industry, or geographic area;
+
+• Downgrades in the security's credit rating by a rating agency; and
+
+• Failure of the issuer to make scheduled principal or interest payments.
+
+AFS securities that meet any one of the criteria included above will be subject to a discounted cash flow analysis by comparing the present value of expected future cash flows with the amortized cost basis. Projected cash flows are driven primarily by assumptions regarding probability of default and the timing and amount of recoveries associated with defaults. Chubb developed the projected cash flows using market data, issuer-specific information, and credit ratings. In combination with contractual cash flows and the use of historical default and recovery data by Moody's Investors Service (Moody's) rating category, we generate expected cash flows using the average cumulative issuer-weighted global default rates by letter rating.
+
+F-13
+
+{114}------------------------------------------------
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (continued)
+
+Chubb Limited and Subsidiaries
+
+If the present value of expected future cash flows is less than the amortized cost, a credit loss exists and an allowance for credit losses will be recognized. If the present value of expected future cash flows is equal to or greater than the amortized cost basis, management will conclude an expected credit loss does not exist.
+
+Management reviews credit losses and the valuation allowance for expected credit losses each quarter. When all or a portion of a fixed maturity security is identified to be uncollectible and written off, the valuation allowance for expected credit losses is reduced. In general, a security is considered uncollectible no later than when all efforts to collect contractual cash flows have been exhausted. Below are considerations for when a security may be deemed uncollectible:
+
+• We have sufficient information to determine that the issuer of the security is insolvent;
+
+• We receive notice that the issuer of the security has filed for bankruptcy, and the collectability is expected to be adversely impacted by the bankruptcy;
+
+• The issuer of a security has violated multiple debt covenants;
+
+• Amounts have been past due for a specified period of time with no response from the issuer;
+
+• A significant deterioration in the value of the collateral has occurred; and
+
+• We have received correspondence from the issuer of the security indicating that it does not intend to pay the contractual principal and interest.

@@ -1,0 +1,13 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+| Citizens Financial Group, Inc. | 66 |
+
+{67}------------------------------------------------
+
+VaR Model Review and Validation
+
+Our market risk measurement models are independently reviewed and subject to ongoing performance analysis by the model owners. This independent review and validation focuses on model methodology, market data, and performance and is the responsibility of Citizens’ Model Risk Management and Validation team. This team challenges the assumptions used and quantitative techniques employed, including the theoretical justification supporting them, and performs an assessment of the soundness of the required data over time. The quantitative impact of the major underlying modeling assumptions is estimated (e.g., through developing alternative models), if possible. The market risk models may be periodically enhanced due to changes in market price levels and price action regime behavior. The Market Risk Management and Validation team conducts internal validation before a new or changed model element is implemented and before a change is made to market data mapping.
+
+VaR Backtesting
+
+Backtesting is one form of validation of the VaR model and is run daily. The Market Risk Rule requires a comparison of our internal VaR measure to the actual, aggregated net trading revenue (excluding fees, commissions, reserves, intra-day trading, and net interest income) for each day over the preceding year (the most recent 250 business days). Any observed loss in excess of the combined portfolio’s VaR number is taken as an exception. The number of exceptions determines the multiplication factor used to derive the VaR and SVaR-based capital requirement for regulatory reporting purposes, when applicable. The multiplication factor, which increases from a minimum of three to a maximum of four, depending on the number of exceptions, did not change during 2025 based on the Company’s three observed exceptions during the year. Further, we perform sub-portfolio backtesting as required under the Market Risk Rule, using models approved by our banking regulators for interest rate, credit spread, commodity, and foreign exchange positions.

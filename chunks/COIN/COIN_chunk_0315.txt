@@ -1,0 +1,14 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+| December 31, 2025                              |     | Host |         |     | Embedded Derivative     
+ Gross Derivative Assets |         |     | Gross Derivative Liabilities |         |     | Aggregate Carrying Value |         |
+|:-----------------------------------------------|:----|:-----|--------:|:----|:------------------------|--------:|:----|:-----------------------------|--------:|:----|:-------------------------|--------:|
+| Accounts receivable, net                       |     | $    |   9,943 |     | $                       |  22,025 |     | $                            |   4,399 |     | $                        |  27,569 |
+| Short-term borrowings                          |     |      | 363,705 |     |                         |  32,446 |     |                              |     923 |     |                          | 332,182 |
+| Obligation to return collateral                |     |      | 888,523 |     |                         | 126,962 |     |                              |  61,266 |     |                          | 822,827 |
+| Accrued expenses and other current liabilities |     |      |   6,897 |     |                         |       — |     |                              |       2 |     |                          |   6,899 |
+| Total fair value of derivatives                |     |      |         |     | $                       | 181,433 |     | $                            |  66,590 |     |                          |         |
+| December 31, 2024                              |     |      |         |     |                         |         |     |                              |         |     |                          |         |
+| Accounts receivable, net                       |     | $    |  16,264 |     | $                       |  20,368 |     | $                            |   1,811 |     | $                        |  34,821 |
+| Other current assets                           |     |      |  99,265 |     |                         |  61,304 |     |                              |       — |     |                          | 160,569 |
+| Short-term borrowings                          |     |      | 310,040 |     |                         |  18,030 |     |                              |   8,100 |     |                          | 300,110 |

@@ -1,0 +1,23 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| CURRENT ASSETS                                                         |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:-----------------------------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Cash and Cash Equivalents                                              |     | $            |      5 |     | $    |      5 |
+| Advances to Affiliates                                                 |     |              |      — |     |      |    115 |
+| Accounts Receivable:                                                   |     |              |        |     |      |        |
+| Customers                                                              |     |              |    109 |     |      |    189 |
+| Affiliated Companies                                                   |     |              |    132 |     |      |    118 |
+| Accrued Unbilled Revenues                                              |     |              |     29 |     |      |     31 |
+| Miscellaneous                                                          |     |              |      — |     |      |      9 |
+| Total Accounts Receivable                                              |     |              |    270 |     |      |    347 |
+| Materials and Supplies                                                 |     |              |    191 |     |      |    141 |
+| Prepayments and Other Current Assets                                   |     |              |     25 |     |      |     20 |
+| TOTAL CURRENT ASSETS                                                   |     |              |    491 |     |      |    628 |
+| PROPERTY, PLANT AND EQUIPMENT                                          |     |              |        |     |      |        |
+| Electric:                                                              |     |              |        |     |      |        |
+| Transmission                                                           |     |              |  3,916 |     |      |  3,664 |
+| Distribution                                                           |     |              |  7,661 |     |      |  7,244 |
+| Other Property, Plant and Equipment                                    |     |              |  1,289 |     |      |  1,256 |
+| Construction Work in Progress                                          |     |              |    811 |     |      |    691 |
+| Total Property, Plant and Equipment                                    |     |              | 13,677 |     |      | 12,855 |

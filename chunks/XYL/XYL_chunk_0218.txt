@@ -1,0 +1,30 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+#### Note 9. Inventories
+The components of total inventories are summarized as follows:
+
+|                   | (in millions) | December 31, | 2025 |     |   | 2024 |
+|:------------------|:--------------|:-------------|-----:|:----|:--|-----:|
+| Finished goods    |               | $            |  342 |     | $ |  341 |
+| Work in process   |               |              |  100 |     |   |  100 |
+| Raw materials     |               |              |  541 |     |   |  555 |
+| Total inventories |               | $            |  983 |     | $ |  996 |
+
+<div align='center'>86</div>
+
+{86}------------------------------------------------
+
+#### Note 10. Property, Plant and Equipment
+The components of total property, plant and equipment, net are as follows:
+
+|                                            | (in millions) | December 31, |  2025 |     |   |  2024 |
+|:-------------------------------------------|:--------------|:-------------|------:|:----|:--|------:|
+| Land, buildings and improvements           |               | $            |   512 |     | $ |   477 |
+| Machinery and equipment                    |               |              | 1,529 |     |   | 1,342 |
+| Equipment held for lease or rental         |               |              |   344 |     |   |   328 |
+| Furniture and fixtures                     |               |              |   162 |     |   |   150 |
+| Construction work in progress              |               |              |   175 |     |   |   228 |
+| Other                                      |               |              |    75 |     |   |    61 |
+| Total property, plant and equipment, gross |               |              | 2,797 |     |   | 2,586 |
+| Less accumulated depreciation              |               |              | 1,638 |     |   | 1,434 |
+| Total property, plant and equipment, net   |               | $            | 1,159 |     | $ | 1,152 |

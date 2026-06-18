@@ -1,0 +1,23 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+| Deferred income tax assets:                   |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:----------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| NOL and credit carryforwards                  |     | $            |  1,368 |     | $    |  1,352 |
+| Accrued expenses                              |     |              |    890 |     |      |    693 |
+| Capitalized research and development expenses |     |              |  1,655 |     |      |  1,762 |
+| Investments                                   |     |              |      — |     |      |      1 |
+| Expenses capitalized for tax                  |     |              |    218 |     |      |    200 |
+| Earnings of foreign subsidiaries              |     |              |  2,305 |     |      |  1,496 |
+| Stock-based compensation                      |     |              |    138 |     |      |    130 |
+| Other                                         |     |              |    349 |     |      |    361 |
+| Total deferred income tax assets              |     |              |  6,923 |     |      |  5,995 |
+| Valuation allowance                           |     |              | -1,299 |     |      | -1,019 |
+| Net deferred income tax assets                |     |              |  5,624 |     |      |  4,976 |
+| Deferred income tax liabilities:              |     |              |        |     |      |        |
+| Acquired intangible assets                    |     |              | -2,065 |     |      | -2,573 |
+| Debt                                          |     |              |   -260 |     |      |   -264 |
+| Fixed assets                                  |     |              |   -192 |     |      |   -143 |
+| Fair value of acquired inventory              |     |              |    -28 |     |      |   -114 |
+| Investments                                   |     |              |   -422 |     |      |      — |
+| Other                                         |     |              |   -271 |     |      |   -244 |

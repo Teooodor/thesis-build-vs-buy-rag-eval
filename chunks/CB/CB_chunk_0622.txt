@@ -1,0 +1,35 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+(1) Includes embedded derivatives.
+
+(2) Related to MRB book of business.
+
+(i) Foreign currency exposure management
+
+A foreign currency forward contract (forward) is an agreement between participants to exchange specific currencies at a future date. Chubb uses forwards to minimize the effect of fluctuating foreign currencies as discussed above.
+
+(ii) Duration management and market exposure
+
+Futures
+
+Futures contracts give the holder the right and obligation to participate in market movements, determined by the index or underlying security on which the futures contract is based. Settlement is made daily in cash by an amount equal to the change in value of the futures contract times a multiplier that scales the size of the contract. Exchange-traded futures contracts on money market instruments, notes, and bonds are used in fixed maturity portfolios to more efficiently manage duration, as substitutes for ownership of the money market instruments, bonds, and notes without significantly increasing the risk in the portfolio. Investments in futures contracts may be made only to the extent that there are assets under management not otherwise committed.
+
+Exchange-traded equity futures contracts are used to limit exposure to a severe equity market decline, which would cause an increase in expected claims and, therefore, an increase in market risk benefit reserves.
+
+F-84
+
+{185}------------------------------------------------
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (continued)
+
+Chubb Limited and Subsidiaries
+
+Options
+
+An option contract conveys to the holder the right, but not the obligation, to purchase or sell a specified amount or value of an underlying security at a fixed price. Option contracts are used in our investment portfolio as protection against unexpected shifts in interest rates, which would affect the duration of the fixed maturity portfolio. By using options in the portfolio, the overall interest rate sensitivity of the portfolio can be reduced. Option contracts may also be used as an alternative to futures contracts in the synthetic strategy as described above.
+
+The price of an option is influenced by the underlying security, level of interest rates, expected volatility, time to expiration, and supply and demand.
+
+The credit risk associated with the above derivative financial instruments relates to the potential for non-performance by counterparties. Although non-performance is not anticipated, in order to minimize the risk of loss, management monitors the creditworthiness of its counterparties and obtains collateral. The performance of exchange-traded instruments is guaranteed by the exchange on which they trade. For non-exchange-traded instruments, the counterparties are principally banks which must meet certain criteria according to our investment guidelines.
+
+Other

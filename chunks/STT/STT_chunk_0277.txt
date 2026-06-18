@@ -1,0 +1,5 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+(1) ECB deposit facility rate.
+
+In Table 33: Net Interest Income Sensitivity, we report the expected change in NII over the next twelve months from instantaneous 100 basis point shocks to various tenors on the yield curve relative to our baseline rate forecast, including the impacts from U.S. and non-U.S. rates. Each scenario assumes no management action is taken to mitigate the adverse effects of changes in interest rates on our financial performance. While investment securities balances and composition can fluctuate with the level of rates as prepayment assumptions change, for purposes of this analysis our deposit balances and mix are assumed to remain consistent with the baseline forecast. The results of these scenarios should not be extrapolated for other (e.g., more severe) shocks as the impact of interest rate shocks may not be linear. In lower rate scenarios, the full impact of the shock is realized for all currencies even if the result is negative interest rates.

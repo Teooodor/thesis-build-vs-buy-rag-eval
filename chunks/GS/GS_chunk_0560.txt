@@ -1,0 +1,16 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                                  |     | Year Ended December |        | 2025 |   |      | 2024 |     |   |        | 2023 |
+|:-----------------------------------------------|:----|:--------------------|-------:|:-----|:--|-----:|:-----|:----|:--|-------:|:-----|
+| Interest Rate Hedges - Investments             |     |                     |        |      |   |      |      |     |   |        |      |
+| Interest rate swaps                            |     | $                   |   -535 |      | $ |   63 |      |     | $ |   -109 |      |
+| Hedged investments                             |     |                     |    557 |      |   |  -80 |      |     |   |    111 |      |
+| Gains/(losses)                                 |     | $                   |     22 |      | $ |  -17 |      |     | $ |      2 |      |
+| Interest Rate Hedges - Borrowings and deposits |     |                     |        |      |   |      |      |     |   |        |      |
+| Interest rate swaps                            |     | $                   |  3,003 |      | $ | -581 |      |     | $ |  3,859 |      |
+| Hedged borrowings and deposits                 |     |                     | -3,350 |      |   |  181 |      |     |   | -4,344 |      |
+| Gains/(losses)                                 |     | $                   |   -347 |      | $ | -400 |      |     | $ |   -485 |      |
+| Foreign Currency Hedges - Investments          |     |                     |        |      |   |      |      |     |   |        |      |
+| Foreign currency forward contracts             |     | $                   |   -397 |      | $ |   91 |      |     | $ |   -127 |      |
+| Hedged investments                             |     |                     |    419 |      |   |  -85 |      |     |   |    125 |      |
+| Gains/(losses)                                 |     | $                   |     22 |      | $ |    6 |      |     | $ |     -2 |      |

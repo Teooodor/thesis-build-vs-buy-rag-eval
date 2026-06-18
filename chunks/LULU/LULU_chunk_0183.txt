@@ -1,0 +1,16 @@
+[Company: lululemon athletica inc. | Ticker: LULU | Filing: 10-K]
+
+#### Note 20. Earnings Per Share
+The details of the computation of basic and diluted earnings per share are as follows:
+
+|                                                         |     | 2024                                     
+ (In thousands, except per share amounts) |           |     | 2023 |           |     | 2022 |         |
+|:--------------------------------------------------------|:----|:-----------------------------------------|----------:|:----|:-----|----------:|:----|:-----|--------:|
+| Net income                                              |     | $                                        | 1,814,616 |     | $    | 1,550,190 |     | $    | 854,800 |
+| Basic weighted-average number of shares outstanding     |     |                                          |   123,735 |     |      |   126,726 |     |      | 127,666 |
+| Assumed conversion of dilutive stock options and awards |     |                                          |       200 |     |      |       334 |     |      |     351 |
+| Diluted weighted-average number of shares outstanding   |     |                                          |   123,935 |     |      |   127,060 |     |      | 128,017 |
+| Basic earnings per share                                |     | $                                        |     14.67 |     | $    |     12.23 |     | $    |    6.70 |
+| Diluted earnings per share                              |     | $                                        |     14.64 |     | $    |     12.20 |     | $    |    6.68 |
+
+The Company's calculation of weighted-average shares includes the common stock of the Company as well as the exchangeable shares. Exchangeable shares are the economic equivalent of common shares in all material respects. All classes of stock have in effect the same economic rights and share equally in undistributed net income. For 2024, 2023, and 2022, 64.2thousand, 62.7thousand, and 43.5thousand stock options and awards, respectively, were anti-dilutive to earnings per share and therefore have been excluded from the computation of diluted earnings per share.

@@ -1,0 +1,21 @@
+[Company: ServiceNow, Inc. | Ticker: NOW | Filing: 10-K]
+
+The provision for (benefit from) income taxes consists of the following (in millions):
+
+|                                           |     | Year Ended December 31, 
+ 2025                    |     |     | 2024 |     |   |     |     | 2023 |     |   |      |
+|:------------------------------------------|:----|:------------------------|----:|:----|:-----|:----|:--|----:|:----|:-----|:----|:--|-----:|
+| Current provision:                        |     |                         |     |     |      |     |   |     |     |      |     |   |      |
+| Federal                                   |     | $                       |  36 |     |      |     | $ |  36 |     |      |     | $ |    2 |
+| State                                     |     |                         |  43 |     |      |     |   |  49 |     |      |     |   |   31 |
+| Foreign                                   |     |                         | 183 |     |      |     |   | 130 |     |      |     |   |  101 |
+|                                           |     |                         | 262 |     |      |     |   | 215 |     |      |     |   |  134 |
+| Deferred provision:                       |     |                         |     |     |      |     |   |     |     |      |     |   |      |
+| Federal                                   |     |                         | 169 |     |      |     |   |  51 |     |      |     |   | -750 |
+| State                                     |     |                         |  25 |     |      |     |   |  -5 |     |      |     |   | -135 |
+| Foreign                                   |     |                         |  57 |     |      |     |   |  52 |     |      |     |   |   28 |
+|                                           |     |                         | 251 |     |      |     |   |  98 |     |      |     |   | -857 |
+| Provision for (benefit from) income taxes |     | $                       | 513 |     |      |     | $ | 313 |     |      |     | $ | -723 |
+
+#### 97
+{99}------------------------------------------------

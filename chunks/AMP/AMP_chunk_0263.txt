@@ -1,0 +1,27 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+(1) The weighted average for the yield/spread to U.S. Treasuries for corporate debt securities (private placements) is weighted based on the security’s market value as a percentage of the aggregate market value of the securities.
+
+(2) The weighted average annual default rates of asset backed securities is weighted based on the security’s market value as a percentage of the aggregate market value of the securities.
+
+(3) The weighted average surrender rate represents the average assumption weighted based on the account value of each contract.
+
+(4) The nonperformance risk is the spread added to the U.S. Treasury curve.
+
+(5) The weighted average discount rate represents the average discount rate across all contingent consideration liabilities, weighted based on the size of the contingent consideration liability.
+
+Level 3 measurements not included in the tables above are obtained from non-binding broker quotes where unobservable inputs utilized in the fair value calculation are not reasonably available to the Company.
+
+Uncertainty of Fair Value Measurements
+
+Significant increases (decreases) in the yield/spread to U.S. Treasuries used in the fair value measurement of Level 3 corporate debt securities in isolation would have resulted in a significantly lower (higher) fair value measurement.
+
+Significant increases (decreases) in the annual default rate and discount rate used in the fair value measurement of Level 3 asset backed securities in isolation, generally, would have resulted in a significantly lower (higher) fair value measurement and significant increases (decreases) in loss recovery in isolation would have resulted in a significantly lower (higher) fair value measurement.
+
+Significant increases (decreases) in the constant prepayment rate used in the fair value measurement of Level 3 asset backed securities in isolation would have resulted in a significantly lower (higher) fair value measurement.
+
+Significant increases (decreases) in the surrender assumption used in the fair value measurement of the fixed deferred indexed annuity ceded embedded derivatives in isolation would have resulted in a significantly lower (higher) fair value measurement.
+
+Significant increases (decreases) in nonperformance risk used in the fair value measurement of the IUL embedded derivatives in isolation would have resulted in a significantly lower (higher) fair value measurement.
+
+Significant increases (decreases) in nonperformance risk and surrender assumption used in the fair value measurements of the fixed deferred indexed annuity embedded derivatives and structured variable annuity embedded derivatives in isolation would have resulted in a significantly lower (higher) liability value.

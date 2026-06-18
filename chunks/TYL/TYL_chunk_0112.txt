@@ -1,0 +1,15 @@
+[Company: TYLER TECHNOLOGIES INC | Ticker: TYL | Filing: 10-K]
+
+| Revenues:                                            |     | 2025 |           |     | 2024 |           |     | 2023 |           |
+|:-----------------------------------------------------|:----|:-----|----------:|:----|:-----|----------:|:----|:-----|----------:|
+| Subscriptions                                        |     | $    | 1,586,203 |     | $    | 1,342,931 |     | $    | 1,159,512 |
+| Maintenance                                          |     |      |   445,614 |     |      |   463,132 |     |      |   466,661 |
+| Professional services                                |     |      |   242,700 |     |      |   263,991 |     |      |   249,976 |
+| Software licenses and royalties                      |     |      |    12,816 |     |      |    26,357 |     |      |    38,096 |
+| Hardware and other                                   |     |      |    45,007 |     |      |    41,392 |     |      |    37,506 |
+| Total revenues                                       |     |      | 2,332,340 |     |      | 2,137,803 |     |      | 1,951,751 |
+| Cost of revenues:                                    |     |      |           |     |      |           |     |      |           |
+| Subscriptions, maintenance and professional services |     |      | 1,148,889 |     |      | 1,112,778 |     |      | 1,001,221 |
+| Software licenses and royalties                      |     |      |     8,006 |     |      |     6,277 |     |      |    10,821 |
+| Amortization of software development                 |     |      |    22,663 |     |      |    18,806 |     |      |    12,625 |
+| Amortization of acquired software                    |     |      |    37,435 |     |      |    36,964 |     |      |    36,062 |

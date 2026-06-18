@@ -1,0 +1,18 @@
+[Company: Zoetis Inc. | Ticker: ZTS | Filing: 10-K]
+
+|                                    |     | Year Ended December 31, |  2025 |     |     |     |  2024 |     |     |     |  2023 |     |
+|:-----------------------------------|:----|:------------------------|------:|----:|:----|:----|------:|----:|:----|:----|------:|----:|
+| Expected dividend yield(a)         |     |                         |  1.27 |   % |     |     |  0.87 |   % |     |     |  0.92 |   % |
+| Risk-free interest rate(b)         |     |                         |  4.38 |   % |     |     |  4.06 |   % |     |     |  3.84 |   % |
+| Expected stock price volatility(c) |     |                         | 26.42 |   % |     |     | 26.99 |   % |     |     | 28.63 |   % |
+| Expected term(d)(years)            |     |                         |       | 4.3 |     |     |       | 4.1 |     |     |       | 4.2 |
+
+(a) Determined using a constant dividend yield during the expected term of the Zoetis stock option.
+
+(b) Determined using the interpolated yield on U.S. Treasury zero-coupon issues.
+
+(c) Determined using an equal weighting between historical volatility of the Zoetis stock price and implied volatility. The selection of the blended historical and implied volatility approach was based on our assessment that this calculation of expected volatility is more representative of future stock price trends.
+
+(d) Determined using expected exercise and post-vesting termination patterns.
+
+The following table provides an analysis of stock option activity for the year ended December 31, 2025:

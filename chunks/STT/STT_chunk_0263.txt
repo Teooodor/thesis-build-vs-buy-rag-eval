@@ -1,0 +1,20 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+State Street Corporation | 97
+
+{97}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION
+
+### AND RESULTS OF OPERATIONS
+stress. For each portfolio, the stress period is determined algorithmically by seeking the one-year time horizon that produces the largest ten-business-day VaR from within the available historical data. Our historical dataset encompasses multiple periods of significant market stress, including major global financial disruptions and episodes of heightened volatility across foreign exchange, credit, equity, and debt markets. As the historical data set used to determine the stress period expands over time, future market stress events will be incorporated.
+
+Stress Testing
+
+We have a corporate-wide stress testing program in place that incorporates techniques to measure the potential loss we could suffer in a hypothetical scenario of adverse economic and financial conditions. We also monitor concentrations of risk such as concentration by branch, risk component, and currency pairs. We conduct stress testing on a daily basis based on selected historical stress events that are relevant to our positions in order to estimate the potential impact to our current portfolio should similar market conditions recur, and we also perform stress testing as part of the Federal Reserve’s DFAST process. Stress testing is conducted, analyzed and reported at the corporate, trading desk, division and risk-factor level (for example, exchange risk, interest rate risk and volatility risk).
+
+Stress testing results and limits are actively monitored on a daily basis by ERM and reported to the TMRC. Limit breaches are addressed by ERM risk managers in conjunction with the business units, escalated as appropriate, and reviewed by the TMRC. In addition, we have established several action triggers that prompt review by management and the implementation of a remediation plan.
+
+We perform scenario analysis daily based on selected historical stress events that are relevant to our positions in order to estimate the potential impact to our current portfolio should similar market conditions recur. Relevant scenarios are chosen from an inventory of historical financial stresses and applied to our current portfolio. These historical event scenarios involve spot foreign exchange, credit,
+
+equity, unforeseen geo-political events and natural disasters, and government and central bank intervention scenarios. We continue to update our inventory of historical stress scenarios as new stress conditions emerge in the financial markets.

@@ -1,0 +1,20 @@
+[Company: Evergy, Inc. | Ticker: EVRG | Filing: 10-K]
+
+| Actuarial assumption          |     | Change in  
+ Assumption |     |   |          |     | Impact on  
+ Projected  
+ Benefit    
+ Obligation 
+ (millions) |     |   |       |     |     | Impact on 
+ 2026      
+ Pension   
+ Expense   |     |   |       |
+|:------------------------------|:----|:-----------|----:|:--|:---------|:----|:-----------|:----|:--|------:|:----|:----|:----------|:----|:--|------:|
+| Discount rate                 |     |            | 0.5 | % | increase |     |            |     | $ | -95.6 |     |     |           |     | $ | -10.0 |
+| Rate of return on plan assets |     |            | 0.5 | % | increase |     |            |     |   |       | N/A |     |           |     |   |  -6.7 |
+| Rate of compensation          |     |            | 0.5 | % | increase |     |            |     |   |  22.2 |     |     |           |     |   |   4.7 |
+| Discount rate                 |     |            | 0.5 | % | decrease |     |            |     |   | 105.9 |     |     |           |     |   |  11.0 |
+| Rate of return on plan assets |     |            | 0.5 | % | decrease |     |            |     |   |       | N/A |     |           |     |   |   6.7 |
+| Rate of compensation          |     |            | 0.5 | % | decrease |     |            |     |   | -20.9 |     |     |           |     |   |  -4.5 |
+
+Pension expense for Evergy Kansas Central, Evergy Metro and Evergy Missouri West is recorded in accordance with rate orders from the KCC and MPSC. The orders allow the difference between pension costs under GAAP and pension costs for ratemaking to be recorded as a regulatory asset or liability with future ratemaking recovery or refunds, as appropriate.

@@ -1,0 +1,18 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+equity, unforeseen geo-political events and natural disasters, and government and central bank intervention scenarios. We continue to update our inventory of historical stress scenarios as new stress conditions emerge in the financial markets.
+
+As each of the historical stress events is associated with a different time horizon, in some instances we normalize results by scaling down the longer horizon events to a ten-day horizon and keeping the shorter horizon events (i.e., events that are shorter than ten days) at their original terms. We also conduct sensitivity analysis daily to calculate the impact of a large predefined shock in a specific risk factor or a group of risk factors on our current portfolio. These predefined shocks include parallel and non-parallel yield curve shifts and foreign exchange spot and volatility surface shifts. In a parallel shift scenario, we apply a constant factor shift across all yield curve tenors. In a non-parallel shift scenario, we apply different shock levels to different tenors of a yield curve, rather than shifting the entire curve by a constant amount. Non-parallel shifts include steepening, flattening and butterflies.
+
+#### Validation and Back-Testing
+We perform frequent back-testing to assess the accuracy of our VaR-based model in estimating loss at the stated confidence level. This back-testing involves the comparison of estimated VaR model outputs to daily, actual P&L outcomes observed from daily market movements. We back-test our VaR model using “clean” P&L, which excludes non-trading revenue such as fees, commissions and NII, as well as estimated revenue from intraday trading.
+
+Our VaR definition of trading losses excludes items that are not specific to the price movement of the trading assets and liabilities themselves, such as fees, commissions, changes to reserves and gains or losses from intraday activity.
+
+We experienced no back-testing exceptions in 2025 and one back-testing exception in 2024. At a 99% confidence interval, the statistical expectation for a VaR model is to witness one exception every hundred trading days (or two to three exceptions per year).
+
+State Street Corporation | 98
+
+{98}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION

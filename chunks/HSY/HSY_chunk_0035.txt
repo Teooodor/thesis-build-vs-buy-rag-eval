@@ -1,0 +1,23 @@
+[Company: HERSHEY CO | Ticker: HSY | Filing: 10-K]
+
+| Country       |     | Location                |     | Type                                                  |     | Status      
+ (Own/Lease) |
+| United States |     | Hershey, Pennsylvania   
+ (3 principal plants)    |     | Manufacturing—confectionery products and pantry items |     | Own         |
+|               |     | Lancaster, Pennsylvania |     | Manufacturing—confectionery products                  |     | Own         |
+|               |     | Hazleton, Pennsylvania  |     | Manufacturing—confectionery products                  |     | Own         |
+|               |     | Robinson, Illinois      |     | Manufacturing—confectionery products and pantry items |     | Own         |
+|               |     | Stuarts Draft, Virginia |     | Manufacturing—confectionery products and pantry items |     | Own         |
+|               |     | Edgerton, Kansas        |     | Manufacturing—salty snack products                    |     | Own         |
+|               |     | Bluffton, Indiana       |     | Manufacturing—salty snack products                    |     | Lease       |
+|               |     | Plymouth, Indiana       |     | Manufacturing—salty snack products                    |     | Lease       |
+|               |     | Lawrence, Kansas        |     | Manufacturing—salty snack products                    |     | Lease       |
+|               |     | Whitestown, Indiana     |     | Manufacturing—salty snack products                    |     | Lease       |
+|               |     | Annville, Pennsylvania  |     | Distribution                                          |     | Own         |
+|               |     | Palmyra, Pennsylvania   |     | Distribution                                          |     | Own         |
+|               |     | Edwardsville, Illinois  |     | Distribution                                          |     | Own         |
+|               |     | Ogden, Utah             |     | Distribution                                          |     | Own         |
+|               |     | Kennesaw, Georgia       |     | Distribution                                          |     | Lease       |
+|               |     | Whitestown, Indiana     |     | Distribution                                          |     | Lease       |
+|               |     | Brewster, New York      |     | Distribution                                          |     | Lease       |
+|               |     | Hershey, Pennsylvania   |     | Corporate administrative                              |     | Lease       |

@@ -1,0 +1,26 @@
+[Company: Motorola Solutions, Inc. | Ticker: MSI | Filing: 10-K]
+
+83
+
+{83}------------------------------------------------
+
+Tax attribute carryforwards are as follows:
+
+| December 31, 2025             |     | Gross    
+ Tax Loss |     |     | Tax      
+ Effected |     |     | Expiration 
+ Period     |     |           |
+|:------------------------------|:----|:---------|----:|:----|:---------|----:|:----|:-----------|:----|:----------|
+| United States:                |     |          |     |     |          |     |     |            |     |           |
+| U.S. tax losses               |     | $        | 245 |     | $        |  52 |     |            |     | 2026-2038 |
+| Foreign tax credits           |     |          |   — |     |          |   6 |     |            |     | 2028-2035 |
+| General business credits      |     |          |   — |     |          |   1 |     |            |     | 2030-2036 |
+| Minimum tax credits           |     |          |   — |     |          |  25 |     |            |     | Unlimited |
+| State tax losses              |     |          |   — |     |          |  10 |     |            |     | 2028-2045 |
+| State tax credits             |     |          |   — |     |          |   3 |     |            |     | 2026-2039 |
+| Non-U.S. subsidiaries:        |     |          |     |     |          |     |     |            |     |           |
+| United Kingdom tax losses     |     |          | 152 |     |          |  38 |     |            |     | Unlimited |
+| Canada tax losses             |     |          |  17 |     |          |   5 |     |            |     | 2035-2045 |
+| Canada tax credits            |     |          |   — |     |          |   3 |     |            |     | 2042-2045 |
+| Other subsidiaries tax losses |     |          |  47 |     |          |   9 |     |            |     | Various   |
+|                               |     | $        | 461 |     | $        | 152 |     |            |     |           |

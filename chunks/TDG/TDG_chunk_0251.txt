@@ -1,0 +1,29 @@
+[Company: TransDigm Group INC | Ticker: TDG | Filing: 10-K]
+
+<div align='center'>F-34</div>
+
+{88}------------------------------------------------
+
+Supplemental balance sheet information related to leases is as follows (in millions):
+
+|                                        |     |                                       | Classification |   | September 30, 2025 |     |   | September 30, 2024 |
+|:---------------------------------------|:----|:--------------------------------------|:---------------|:--|-------------------:|:----|:--|-------------------:|
+| Operating Leases                       |     |                                       |                |   |                    |     |   |                    |
+| Operating lease right-of-use assets    |     | Other non-current assets              |                | $ |                 65 |     | $ |                 61 |
+| Current operating lease liabilities    |     | Accrued and other current liabilities |                |   |                 15 |     |   |                 19 |
+| Long-term operating lease liabilities  |     | Other non-current liabilities         |                |   |                 51 |     |   |                 43 |
+| Total operating lease liabilities      |     |                                       |                | $ |                 66 |     | $ |                 62 |
+| Finance Leases                         |     |                                       |                |   |                    |     |   |                    |
+| Finance lease right-of-use assets, net |     | Property, plant and equipment-net     |                | $ |                264 |     | $ |                252 |
+| Current finance lease liabilities      |     | Current portion of long-term debt     |                |   |                  8 |     |   |                  6 |
+| Long-term finance lease liabilities    |     | Long-term debt                        |                |   |                276 |     |   |                256 |
+| Total finance lease liabilities        |     |                                       |                | $ |                284 |     | $ |                262 |
+
+As of September 30, 2025, the Company has the following remaining lease term and weighted average discount rates:
+
+| Weighted-average remaining lease term |     |            |
+| Operating leases                      |     | 6.4 years  |
+| Finance leases                        |     | 19.8 years |
+| Weighted-average discount rate        |     |            |
+| Operating leases                      |     | 5.7%       |
+| Finance leases                        |     | 7.0%       |

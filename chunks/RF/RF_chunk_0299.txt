@@ -1,0 +1,13 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+<div align='center'>104</div>
+
+{104}------------------------------------------------
+
+Table of Contents
+
+The majority of Regions' debt securities available for sale are valued using third-party pricing services. To validate pricing related to liquid investment securities, which represent the vast majority of the available for sale portfolio (e.g., MBS), Regions compares price changes received from the third-party pricing service to overall changes in market factors in order to validate the pricing received. To validate pricing received on less liquid investment securities in the available for sale portfolio, Regions receives pricing from third-party brokers-dealers on a sample of securities that are then compared to the pricing received. The pricing service uses standard observable inputs when available, for example: benchmark yields, reported trades, broker-dealer quotes, issuer spreads, benchmark securities, and bids and offers, among others. For certain security types, additional inputs may be used, or some inputs may not be applicable. It is not customary for Regions to adjust the pricing received for the available for sale portfolio. In the event that prices are adjusted, Regions classifies the measurement as a Level 3 measurement.
+
+Mortgage loans held for sale consist of residential first mortgage loans and commercial mortgages held for sale. Regions has elected to measure certain residential and commercial mortgage loans held for sale at fair value by applying the fair value option (see additional discussion under the “Fair Value Option” section in Note 21). The residential first mortgage loans held for sale are valued based on traded market prices of similar assets where available and/or discounted cash flows at market interest rates, adjusted for securitization activities that include servicing value and market conditions, a Level 2 measurement. The commercial mortgage loans held for sale are valued based on traded market prices for comparable commercial mortgage-backed securitizations, into which the loans will be placed, adjusted for movements of interest rates and credit spreads, a Level 3 measurement due to the unobservable inputs included in the credit spreads for bonds in commercial mortgage-backed securitizations.
+
+Marketable equity securities, which primarily consist of assets held for certain employee benefits and money market funds, are valued based on quoted market prices of identical assets on active exchanges; these valuations are Level 1 measurements.

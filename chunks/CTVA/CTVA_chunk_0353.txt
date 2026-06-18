@@ -1,0 +1,9 @@
+[Company: Corteva, Inc. | Ticker: CTVA | Filing: 10-K]
+
+| Derivatives designated as hedging instruments:     |     |                                       |     |                   |     |     |                                           |     |     |                                                        |    |
+| Foreign currency contracts                         |     | Accrued and other current liabilities |     | $                 |   — |     | $                                         |   — |     | $                                                      |  — |
+| Commodity contracts                                |     | Accrued and other current liabilities |     |                   |   2 |     |                                           |   — |     |                                                        |  2 |
+| Derivatives not designated as hedging instruments: |     |                                       |     |                   |     |     |                                           |     |     |                                                        |    |
+| Foreign currency contracts                         |     | Accrued and other current liabilities |     |                   | 104 |     |                                           | -45 |     |                                                        | 59 |
+| Commodity contracts                                |     | Accrued and other current liabilities |     |                   |   5 |     |                                           |   — |     |                                                        |  5 |
+| Total liability derivatives                        |     |                                       |     | $                 | 111 |     | $                                         | -45 |     | $                                                      | 66 |

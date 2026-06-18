@@ -1,0 +1,13 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+| Our Strategy |     | 4 |
+
+{6}------------------------------------------------
+
+| Growing Our External Foundry Business |
+
+In recent years, the cost of developing leading-edge semiconductor process technologies and of the manufacturing facilities utilizing such process technologies has increased significantly and outpaced the growth in our products business. As a result, to improve the financial viability of our continued development of leading-edge semiconductor process technologies and the utilization of our manufacturing assets, a few years ago we started transitioning our semiconductor manufacturing business from one that has historically been designed to serve our internal product groups into a customer-centric foundry business designed to also serve third-party external semiconductor customers. Our foundry strategy was also designed to enable us to participate in the increasing demand for U.S.-based foundry capacity and a more secure, resilient and balanced semiconductor supply chain. Since that decision, demand for leading-edge foundry capacity has increased significantly to support the demand for compute, particularly from AI workloads, and we expect continued increases in such demand in future years. While we have few external customers to date, developing an external foundry business is a key long-term strategy for our business and one that we aim to have more success with as we move to more advanced nodes.
+
+An external foundry business is built on the principle of trust. We recognize that delivering high-quality, reliable and high-yield manufacturing services is essential to earning and retaining external foundry customers. Our foundry offerings include four components: wafer fabrication, advanced packaging, chiplet integration and design enablement services. In 2025, we ramped Intel 18A into high-volume production and are seeking to establish it as our first significant node for government and enterprise foundry customers. We enhanced operational processes and quality systems to meet the rigorous standards expected in the foundry industry, and continued investing in ecosystem enablement to make our manufacturing network accessible to third-party external customers, including support for industry-standard EDA tools, process design kits and a broad portfolio of foundation IP that customers can utilize as a part of their designs. We are actively seeking customers for our future Intel 14A node, which is our first node designed from inception as an offering to external customers.
+
+| Expanding Our Market Opportunities |

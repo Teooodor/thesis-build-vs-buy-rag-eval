@@ -1,0 +1,21 @@
+[Company: Builders FirstSource, Inc. | Ticker: BLDR | Filing: 10-K]
+
+The table below presents the calculation of basic and diluted EPS for the years ended December 31:
+
+| Numerator:                                                 |     | Years Ended December 31,                 
+ 2025                                     
+ (in thousands, except per share amounts) |         |     | 2024 |           |     | 2023 |           |
+|:-----------------------------------------------------------|:----|:-----------------------------------------|--------:|:----|:-----|----------:|:----|:-----|----------:|
+| Net income                                                 |     | $                                        | 435,199 |     | $    | 1,077,898 |     | $    | 1,540,555 |
+| Denominator:                                               |     |                                          |         |     |      |           |     |      |           |
+| Weighted average shares outstanding, basic                 |     |                                          | 111,421 |     |      |   118,038 |     |      |   127,777 |
+| Dilutive effect of options and RSUs                        |     |                                          |     401 |     |      |       942 |     |      |     1,221 |
+| Weighted average shares outstanding, diluted               |     |                                          | 111,822 |     |      |   118,980 |     |      |   128,998 |
+| Net income per share:                                      |     |                                          |         |     |      |           |     |      |           |
+| Basic                                                      |     | $                                        |    3.91 |     | $    |      9.13 |     | $    |     12.06 |
+| Diluted                                                    |     | $                                        |    3.89 |     | $    |      9.06 |     | $    |     11.94 |
+| Antidilutive and contingent RSUs excluded from diluted EPS |     |                                          |     283 |     |      |       147 |     |      |         3 |
+
+<div align='center'>48</div>
+
+{48}------------------------------------------------

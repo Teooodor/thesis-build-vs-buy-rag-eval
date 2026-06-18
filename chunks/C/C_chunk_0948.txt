@@ -1,0 +1,13 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars at December 31, 2024                  
+ Assets                                                       |     | Level 1 |         |     | Level 2 |         |     | Level 3 |       |     | Gross     
+ inventory |         |     | Netting(1) |          |     | Net     
+ balance |         |
+|:-------------------------------------------------------------|:----|:--------|--------:|:----|:--------|--------:|:----|:--------|------:|:----|:----------|--------:|:----|:-----------|---------:|:----|:--------|--------:|
+| Securities borrowed and purchased under agreements to resell |     | $       |       — |     | $       | 462,542 |     | $       |   128 |     | $         | 462,670 |     | $          | -321,815 |     | $       | 140,855 |
+| Trading non-derivative assets                                |     |         |         |     |         |         |     |         |       |     |           |         |     |            |          |     |         |         |
+| Trading mortgage-backed securities                           |     |         |         |     |         |         |     |         |       |     |           |         |     |            |          |     |         |         |
+| U.S. government-sponsored agency guaranteed                  |     |         |       — |     |         |  63,365 |     |         |   301 |     |           |  63,666 |     |            |        — |     |         |  63,666 |
+| Residential                                                  |     |         |       — |     |         |     528 |     |         |    67 |     |           |     595 |     |            |        — |     |         |     595 |
+| Commercial                                                   |     |         |       — |     |         |     631 |     |         |    36 |     |           |     667 |     |            |        — |     |         |     667 |

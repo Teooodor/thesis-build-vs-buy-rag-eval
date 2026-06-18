@@ -1,0 +1,14 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+We use the Black-Scholes pricing model to calculate the grant-date fair value of a SSAR. The weighted-average grant-date fair values and related valuation assumptions for the SSARS granted during each of the last three years were as follows:
+
+|                         |     |   |  2023 |     |     |   |  2024 |     |     |   |  2025 |     |
+|:------------------------|:----|:--|------:|----:|:----|:--|------:|----:|:----|:--|------:|----:|
+| Grant-date fair value   |     | $ | 20.67 |     |     | $ | 21.69 |     |     | $ | 12.86 |     |
+| Valuation assumptions:  |     |   |       |     |     |   |       |     |     |   |       |     |
+| Expected term (years)   |     |   |       | 7.0 |     |   |       | 7.0 |     |   |       | 7.0 |
+| Risk-free interest rate |     |   |   2.7 |   % |     |   |   4.1 |   % |     |   |   4.1 |   % |
+| Expected volatility     |     |   |  24.8 |   % |     |   |  25.0 |   % |     |   |  26.1 |   % |
+| Expected dividend yield |     |   |   1.0 |   % |     |   |   1.2 |   % |     |   |   1.9 |   % |
+
+The expected term is based on past exercise experience for similar awards. The risk-free interest rate is based on zero-coupon U.S. Treasury rates as of the date of grant. Expected volatility and dividend yield are based on historical data, with consideration of other factors when applicable.

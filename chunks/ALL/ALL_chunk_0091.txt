@@ -1,0 +1,10 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Catastrophe losses by the type of event                  | ($ in millions) | For the years ended December 31, | Number of events |     |   |  2025 |     |    |     |     | Number of events |     |   |  2024 |     |     | Number of events |     |   |  2023 |
+|:---------------------------------------------------------|:----------------|:---------------------------------|-----------------:|:----|:--|------:|:----|---:|:----|:----|-----------------:|:----|:--|------:|:----|:----|-----------------:|:----|:--|------:|
+| Hurricanes/tropical storms                               |                 |                                  |                — |     | $ |     — |     |    |     |     |                5 |     | $ | 1,180 |     |     |                3 |     | $ |    66 |
+| Tornadoes                                                |                 |                                  |                — |     |   |     — |     |    |     |     |                2 |     |   |    85 |     |     |                4 |     |   |   189 |
+| Wind/hail                                                |                 |                                  |              110 |     |   | 3,952 |     |    |     |     |              113 |     |   | 3,832 |     |     |              136 |     |   | 5,065 |
+| Wildfires                                                |                 |                                  |                4 |     |   | 1,049 |     |    |     |     |               10 |     |   |    71 |     |     |                4 |     |   |   335 |
+| Freeze/other events                                      |                 |                                  |                1 |     |   |     2 |     |    |     |     |                2 |     |   |   166 |     |     |                2 |     |   |     5 |
+| Prior year reserve reestimates(1)                        |                 |                                  |                  |     |   |    60 |     |    |     |     |                  |     |   |  -370 |     |     |                  |     |   |   -24 |

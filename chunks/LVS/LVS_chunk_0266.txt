@@ -1,0 +1,19 @@
+[Company: LAS VEGAS SANDS CORP | Ticker: LVS | Filing: 10-K]
+
+|                                |     | December 31, 2025 |        |     |                 |       |     |         |        |
+|:-------------------------------|:----|:------------------|-------:|:----|:----------------|------:|:----|:--------|-------:|
+|                                |     |                   |        |     | Hierarchy Level |       |     |         |        |
+|                                |     | Carrying          
+ Amount(1)         |        |     | Level 1         |       |     | Level 2 |        |
+|                                |     | -in millions      |        |     |                 |       |     |         |        |
+| Assets:                        |     |                   |        |     |                 |       |     |         |        |
+| Cash equivalents               |     |                   |        |     |                 |       |     |         |        |
+| Cash deposits                  |     | $                 |  1,878 |     | $               | 1,878 |     |         |        |
+| Money market funds             |     | $                 |    288 |     | $               |   288 |     |         |        |
+| U.S. Treasury Bills            |     | $                 |    218 |     | $               |   218 |     |         |        |
+| Loan Receivable(2)             |     | $                 |  1,264 |     |                 |       |     | $       |  1,232 |
+| Liabilities:                   |     |                   |        |     |                 |       |     |         |        |
+| Debt(3)(4)                     |     | $                 | 15,770 |     |                 |       |     | $       | 15,784 |
+| Other long-term liabilities:   |     |                   |        |     |                 |       |     |         |        |
+| 2024 SCL Swaps(3)(5)           |     | $                 |     63 |     |                 |       |     | $       |     63 |
+| MBS Net Investment Hedge(3)(6) |     | $                 |      4 |     |                 |       |     | $       |      4 |

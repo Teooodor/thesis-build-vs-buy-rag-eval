@@ -1,0 +1,9 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+The determination of inputs for PSOs and PPOs was consistent, with the exception of the estimate of expected life. The risk-free interest rate was determined based on the U.S. Constant Maturity Treasury yield curve as of the valuation date with a term commensurate with the expected life of the stock option award. The expected stock price volatility was calculated using historical volatility. For PSOs, because the Company does not have sufficient historical exercise data, we utilized the simplified method provided by the SEC to calculate the expected life as the average of the contractual term and vesting period. For PPOs, the expected life was derived from the output of an option valuation model. The expected div idend yield was calculated by annualizing the most recent cash dividend declared by the Company’s Board of Directors at grant date and dividing by the closing stock price on the grant date.
+
+<div align='center'>87</div>
+
+{89}------------------------------------------------
+
+The following table presents activity concerning the Company’s unvested PSOs, unvested PPOs and exercisable options, related to its employees (share data in thousands):

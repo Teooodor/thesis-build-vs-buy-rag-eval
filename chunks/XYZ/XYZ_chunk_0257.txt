@@ -1,0 +1,17 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+The following table presents an aging analysis of the amortized cost of consumer receivables by delinquency status (in thousands):
+
+|                       |     |   | December 31, 2025 |     |   | December 31, 2024 |
+|:----------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Non-delinquent loans  |     | $ |         2,416,017 |     | $ |         2,227,348 |
+| 1 - 60 days past due  |     |   |           363,165 |     |   |           369,173 |
+| 61 - 90 days past due |     |   |            29,984 |     |   |            29,334 |
+| 90+ days past due     |     |   |           101,021 |     |   |            80,817 |
+| Total amortized cost  |     | $ |         2,910,187 |     | $ |         2,706,672 |
+
+The amount listed as 1 - 60 days past due in the above table includes $ 245.4million and $ 266.7million of cash in transit as of December 31, 2025 and December 31, 2024, respectively, which reflects ongoing repayments from consumers that have been sent from consumers’ bank accounts but have not yet been received at the Company’s bank account as of the date of the financial statements.
+
+Consumer receivables are charged off when they are over 180days past due as the Company has no reasonable expectation of recovery. When consumer receivables are charged off, the Company recognizes the charge against the allowance for credit losses. While the Company expects collections at that point to be unlikely, the Company may recover amounts from the respective consumers. Any subsequent recoveries following charge-off are credited to transaction, loan, and consumer receivable losses on the consolidated statements of operations in the period they were recovered. The amount of recoveries for the year ended December 31, 2025 and December 31, 2024 were immaterial.
+
+The following table summarizes activity in the consumer receivable allowance for credit losses (in thousands):

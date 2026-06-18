@@ -1,0 +1,21 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+(1) Actual period-end foreign exchange rate
+
+(2) Net of allowance for credit losses
+
+(3) Does not include the U.S. dollar-denominated corporate bonds for which the Company has entered into foreign currency derivatives as discussed in the Aflac Japan Investment subsection of MD&A
+
+(4) Does not include U.S. dollar-denominated bonds that have corresponding cross-currency swaps in consolidated VIEs
+
+The Company is required to consolidate certain VIEs. Some of the consolidated VIEs held by Aflac Japan use foreign currency swaps to convert foreign denominated cash flows to Japanese yen, the functional currency of Aflac Japan, in order to minimize cash flow fluctuations. Foreign currency swaps exchange an initial principal amount in two currencies, agreeing to re-exchange the currencies at a future date, at an agreed upon foreign exchange rate. There may also be periodic exchanges of payments at specified intervals based on the agreed upon rates and notional amounts. Prior to consolidation, the Company's beneficial interest in these VIEs was a Japanese yen-denominated available-for-sale security. Upon consolidation, the original Japanese yen-denominated investment was derecognized and the underlying fixed maturity securities and cross-currency swaps were recognized. The combination of a U.S. dollar-denominated investment and cross-currency swap economically creates a Japanese yen-denominated investment and has no impact on the Company's net investment hedge position.
+
+Similarly, the combination of the U.S. corporate bonds and the foreign currency forwards and options that the Company has entered into, as discussed in the Aflac Japan Investment subsection of MD&A, economically creates a Japanese yen-denominated investment that qualifies for inclusion as a component of the Company's investment in Aflac Japan for net investment hedge purposes.
+
+<div align='center'>73</div>
+
+{75}------------------------------------------------
+
+Item 7A. Quantitative and Qualitative Disclosures About Market Risk
+
+For additional information regarding the Company's Aflac Japan net investment hedge, see the Hedging Activities subsection of Item 7. MD&A.

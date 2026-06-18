@@ -1,0 +1,26 @@
+[Company: INTERNATIONAL FLAVORS & FRAGRANCES INC | Ticker: IFF | Filing: 10-K]
+
+<div align='center'>100</div>
+
+{100}------------------------------------------------
+
+Maturities of lease liabilities as of December 31, 2025 were as follows:
+
+| (DOLLARS IN MILLIONS)          |     | Operating Leases |      |     | Finance Leases |    |     | Total |      |
+|:-------------------------------|:----|:-----------------|-----:|:----|:---------------|---:|:----|:------|-----:|
+| 2026                           |     | $                |  117 |     | $              | 14 |     | $     |  131 |
+| 2027                           |     |                  |  102 |     |                | 10 |     |       |  112 |
+| 2028                           |     |                  |   88 |     |                |  5 |     |       |   93 |
+| 2029                           |     |                  |   76 |     |                |  2 |     |       |   78 |
+| 2030                           |     |                  |   70 |     |                |  1 |     |       |   71 |
+| Thereafter                     |     |                  |  322 |     |                |  4 |     |       |  326 |
+| Total undiscounted liabilities |     |                  |  775 |     |                | 36 |     |       |  811 |
+| Less: Imputed interest         |     |                  | -150 |     |                | -4 |     |       | -154 |
+| Total lease liabilities        |     | $                |  625 |     | $              | 32 |     | $     |  657 |
+
+#### NOTE 16. FINANCIAL INSTRUMENTS
+Fair Value
+
+Accounting guidance on fair value measurements specifies a hierarchy of valuation techniques based on whether the inputs to those valuation techniques are observable or unobservable. Observable inputs reflect market data obtained from independent sources, while unobservable inputs reflect the Company’s market assumptions. These two types of inputs create the following fair value hierarchy:
+
+• Level 1 — Quoted prices for identical instruments in active markets.

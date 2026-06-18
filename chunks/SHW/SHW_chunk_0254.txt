@@ -1,0 +1,17 @@
+[Company: SHERWIN WILLIAMS CO | Ticker: SHW | Filing: 10-K]
+
+#### NOTE 21 – NET INCOME PER SHARE
+Basic and diluted net income per share are calculated using the treasury stock method.
+
+| Basic                                                   |     | 2025 |         |     | 2024 |         |     | 2023 |         |
+|:--------------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net income                                              |     | $    | 2,568.5 |     | $    | 2,681.4 |     | $    | 2,388.8 |
+| Weighted average shares outstanding                     |     |      |   247.6 |     |      |   251.0 |     |      |   255.4 |
+| Basic net income per share                              |     | $    |   10.37 |     | $    |   10.68 |     | $    |    9.35 |
+| Diluted                                                 |     |      |         |     |      |         |     |      |         |
+| Net income                                              |     | $    | 2,568.5 |     | $    | 2,681.4 |     | $    | 2,388.8 |
+| Weighted average shares outstanding assuming dilution:  |     |      |         |     |      |         |     |      |         |
+| Weighted average shares outstanding                     |     |      |   247.6 |     |      |   251.0 |     |      |   255.4 |
+| Stock options and other contingently issuable shares(1) |     |      |     2.8 |     |      |     3.1 |     |      |     2.9 |
+| Weighted average shares outstanding assuming dilution   |     |      |   250.4 |     |      |   254.1 |     |      |   258.3 |
+| Diluted net income per share                            |     | $    |   10.26 |     | $    |   10.55 |     | $    |    9.25 |

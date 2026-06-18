@@ -1,0 +1,13 @@
+[Company: MOLSON COORS BEVERAGE CO | Ticker: TAP | Filing: 10-K]
+
+|                                                         |     | December 31, 2024 |         |     |                          |     |            |       |     |                                                |     |            |       |
+|:--------------------------------------------------------|:----|:------------------|--------:|:----|:-------------------------|:----|:-----------|------:|:----|:-----------------------------------------------|:----|:-----------|------:|
+|                                                         |     |                   |         |     | Asset derivatives        |     |            |       |     | Liability derivatives                          |     |            |       |
+|                                                         |     | Notional amount   |         |     | Balance sheet location   |     | Fair value |       |     | Balance sheet location                         |     | Fair value |       |
+| Derivatives designated as hedging instruments           |     |                   |         |     |                          |     |            |       |     |                                                |     |            |       |
+| Forward starting interest rate swaps                    |     | $                 | 1,000.0 |     | Other non-current assets |     | $          |  96.3 |     | Other liabilities                              |     | $          |     — |
+| Foreign currency forwards                               |     | $                 |   196.2 |     | Other current assets     |     |            |   7.7 |     | Accounts payable and other current liabilities |     |            |     — |
+|                                                         |     |                   |         |     | Other non-current assets |     |            |   2.9 |     | Other liabilities                              |     |            |     — |
+| Total derivatives designated as hedging instruments     |     |                   |         |     |                          |     | $          | 106.9 |     |                                                |     | $          |     — |
+| Derivatives not designated as hedging instruments       |     |                   |         |     |                          |     |            |       |     |                                                |     |            |       |
+| Commodity swaps(1)                                      |     | $                 |   376.4 |     | Other current assets     |     | $          |  15.1 |     | Accounts payable and other current liabilities |     | $          | -10.5 |

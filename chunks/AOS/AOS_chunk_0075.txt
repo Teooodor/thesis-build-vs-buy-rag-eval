@@ -1,0 +1,17 @@
+[Company: SMITH A O CORP | Ticker: AOS | Filing: 10-K]
+
+### CONSOLIDATED STATEMENTS OF CASH FLOWS
+| Years ended December 31 (dollars in millions)                                         
+ Operating Activities                                                                  |     | 2025 |          |     | 2024 |          |     | 2023 |        |
+|:--------------------------------------------------------------------------------------|:----|:-----|---------:|:----|:-----|---------:|:----|:-----|-------:|
+| Net earnings                                                                          |     | $    |    546.2 |     | $    |    533.6 |     | $    |  556.6 |
+| Adjustments to reconcile earnings to cash provided by (used in) operating activities: |     |      |          |     |      |          |     |      |        |
+| Depreciation and amortization                                                         |     |      |     85.1 |     |      |     78.8 |     |      |   78.3 |
+| Stock based compensation expense                                                      |     |      |     13.8 |     |      |     14.9 |     |      |   11.5 |
+| Deferred income taxes                                                                 |     |      |      8.9 |     |      |     -4.6 |     |      |   -3.8 |
+| Non-cash impairments                                                                  |     |      |        — |     |      |      4.7 |     |      |   15.6 |
+| Pension settlement income                                                             |     |      |        — |     |      |        — |     |      |   -0.9 |
+| Pension settlement non-cash taxes                                                     |     |      |        — |     |      |        — |     |      |    0.2 |
+| Net changes in operating assets and liabilities, net of acquisitions:                 |     |      |          |     |      |          |     |      |        |
+| Current assets and liabilities                                                        |     |      |    -55.7 |     |      |    -22.6 |     |      |   20.0 |
+| Noncurrent assets and liabilities                                                     |     |      |     18.5 |     |      |    -23.0 |     |      |   -7.2 |

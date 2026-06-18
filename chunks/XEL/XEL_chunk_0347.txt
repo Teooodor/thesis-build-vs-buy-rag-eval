@@ -1,0 +1,28 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+<div align='center'>78</div>
+
+{78}------------------------------------------------
+
+Leases with an initial term of 12months or less are classified as short-term leases and are not recognized on the consolidated balance sheet.
+
+Operating lease ROU assets:
+
+|                                  | (Millions of Dollars) |   | Dec. 31, 2025 |     |   | Dec. 31, 2024 |
+|:---------------------------------|:----------------------|:--|--------------:|:----|:--|--------------:|
+| PPAs                             |                       | $ |         1,087 |     | $ |         1,802 |
+| Other                            |                       |   |           462 |     |   |           373 |
+| Gross operating lease ROU assets |                       |   |         1,549 |     |   |         2,175 |
+| Accumulated amortization         |                       |   |          -656 |     |   |        -1,115 |
+| Net operating lease ROU assets   |                       | $ |           893 |     | $ |         1,060 |
+
+Finance lease ROU assets:
+
+|                                | (Millions of Dollars) |   | Dec. 31, 2025 |     |   | Dec. 31, 2024 |
+|:-------------------------------|:----------------------|:--|--------------:|:----|:--|--------------:|
+| Generation facilities          |                       | $ |         1,254 |     | $ |             — |
+| Gas storage facilities         |                       |   |           160 |     |   |           160 |
+| Gas pipeline                   |                       |   |            21 |     |   |            21 |
+| Gross finance lease ROU assets |                       |   |         1,435 |     |   |           181 |
+| Accumulated amortization       |                       |   |           -87 |     |   |           -70 |
+| Net finance lease ROU assets   |                       | $ |         1,348 |     | $ |           111 |

@@ -1,0 +1,14 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+| Total deferred tax assets                                     |     |                    | 2,915 |     |      | 3,287 |
+| Deferred tax liabilities:                                     |     |                    |       |     |      |       |
+| Intangibles amortization (excluding goodwill)                 |     |                    |   338 |     |      |   486 |
+| Derivatives                                                   |     |                    |    85 |     |      |   193 |
+| Capitalized contract costs                                    |     |                    |   345 |     |      |   249 |
+| Equity method investments                                     |     |                    |    84 |     |      |    88 |
+| Goodwill                                                      |     |                    |    71 |     |      |    56 |
+| Emissions allowances                                          |     |                    |    14 |     |      |    16 |
+| Total deferred tax liabilities                                |     |                    |   937 |     |      | 1,088 |
+| Total deferred tax assets less deferred tax liabilities       |     |                    | 1,978 |     |      | 2,199 |
+| Valuation allowance                                           |     |                    |  -150 |     |      |  -144 |
+| Total net deferred tax assets, net of valuation allowance     |     | $                  | 1,828 |     | $    | 2,055 |

@@ -1,0 +1,17 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+|                                                             |     |         | Fair Value Hierarchy |    |     |   | August 31, 2025 |     |   | August 31, 2024 |
+|:------------------------------------------------------------|:----|:--------|:---------------------|---:|:----|:--|----------------:|:----|:--|----------------:|
+| Assets:                                                     |     |         |                      |    |     |   |                 |     |   |                 |
+| Cash and cash equivalents:                                  |     |         |                      |    |     |   |                 |     |   |                 |
+| Cash equivalents                                            |     | Level 1 |                      | -1 |     | $ |             392 |     | $ |             303 |
+| Prepaid expenses and other current assets:                  |     |         |                      |    |     |   |                 |     |   |                 |
+| Short-term investments                                      |     | Level 1 |                      |    |     |   |              27 |     |   |              27 |
+| Forward foreign exchange contracts:                         |     |         |                      |    |     |   |                 |     |   |                 |
+| Derivatives designated as hedging instruments (Note 11)     |     | Level 2 |                      | -2 |     |   |              19 |     |   |              11 |
+| Derivatives not designated as hedging instruments (Note 11) |     | Level 2 |                      | -2 |     |   |              26 |     |   |              25 |
+| Net investment hedges:                                      |     |         |                      |    |     |   |                 |     |   |                 |
+| Derivatives designated as hedging instruments (Note 11)     |     | Level 2 |                      | -2 |     |   |               1 |     |   |               — |
+| Liabilities:                                                |     |         |                      |    |     |   |                 |     |   |                 |
+| Accrued expenses:                                           |     |         |                      |    |     |   |                 |     |   |                 |
+| Forward foreign exchange contracts:                         |     |         |                      |    |     |   |                 |     |   |                 |

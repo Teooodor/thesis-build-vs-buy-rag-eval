@@ -1,0 +1,13 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| $ in millions              
+ Sovereign                  |     | Australia |       |     | Korea |       |     | Spain |       |     | Netherlands |       |     | Canada |       |
+|:---------------------------|:----|:----------|------:|:----|:------|------:|:----|:------|------:|:----|:------------|------:|:----|:-------|------:|
+| Net inventory1             |     | $         |   146 |     | $     | 2,457 |     | $     |   593 |     | $           |   322 |     | $      |   231 |
+| Net counterparty exposure2 |     |           |    16 |     |       |   332 |     |       |     — |     |             |     — |     |        |    13 |
+| Exposure before hedges     |     |           |   162 |     |       | 2,789 |     |       |   593 |     |             |   322 |     |        |   244 |
+| Hedges3                    |     |           |     — |     |       |   -35 |     |       |    -8 |     |             |   -12 |     |        |     — |
+| Net exposure               |     | $         |   162 |     | $     | 2,754 |     | $     |   585 |     | $           |   310 |     | $      |   244 |
+| Non-sovereign              |     |           |       |     |       |       |     |       |       |     |             |       |     |        |       |
+| Net inventory1             |     | $         |   366 |     | $     |   175 |     | $     |   469 |     | $           |   565 |     | $      |   776 |
+| Net counterparty exposure2 |     |           |   745 |     |       |   849 |     |       |   438 |     |             |   711 |     |        |   787 |

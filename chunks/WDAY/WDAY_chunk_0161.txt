@@ -1,0 +1,15 @@
+[Company: Workday, Inc. | Ticker: WDAY | Filing: 10-K]
+
+|                                         |     | Level 1 |       |     | Level 2 |       |     | Level 3 |   |     | Total |       |
+|:----------------------------------------|:----|:--------|------:|:----|:--------|------:|:----|:--------|--:|:----|:------|------:|
+| U.S. treasury securities                |     | $       | 2,072 |     | $       |     0 |     | $       | 0 |     | $     | 2,072 |
+| U.S. agency obligations                 |     |         |     0 |     |         |   636 |     |         | 0 |     |       |   636 |
+| Corporate bonds                         |     |         |     0 |     |         | 3,540 |     |         | 0 |     |       | 3,540 |
+| Commercial paper                        |     |         |     0 |     |         |   294 |     |         | 0 |     |       |   294 |
+| Asset-backed securities                 |     |         |     0 |     |         |   104 |     |         | 0 |     |       |   104 |
+| Supranational securities                |     |         |     0 |     |         |     5 |     |         | 0 |     |       |     5 |
+| Money market funds                      |     |         |   988 |     |         |     0 |     |         | 0 |     |       |   988 |
+| Foreign currency derivative assets      |     |         |     0 |     |         |   112 |     |         | 0 |     |       |   112 |
+| Total assets                            |     | $       | 3,060 |     | $       | 4,691 |     | $       | 0 |     | $     | 7,751 |
+| Foreign currency derivative liabilities |     | $       |     0 |     | $       |    26 |     | $       | 0 |     | $     |    26 |
+| Total liabilities                       |     | $       |     0 |     | $       |    26 |     | $       | 0 |     | $     |    26 |

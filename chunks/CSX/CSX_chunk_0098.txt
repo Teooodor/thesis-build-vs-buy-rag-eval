@@ -1,0 +1,18 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+| OPERATING ACTIVITIES                              |     | Years Ended 
+ 2025        |        |     | 2024 |        |     | 2023 |        |
+|:--------------------------------------------------|:----|:------------|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Net Earnings                                      |     | $           |  2,889 |     | $    |  3,470 |     | $    |  3,668 |
+| Adjustments to Reconcile Net Earnings to Net Cash |     |             |        |     |      |        |     |      |        |
+| Provided by Operating Activities:                 |     |             |        |     |      |        |     |      |        |
+| Depreciation and Amortization                     |     |             |  1,680 |     |      |  1,658 |     |      |  1,607 |
+| Goodwill Impairment (Note 18)                     |     |             |    164 |     |      |    108 |     |      |      — |
+| Deferred Income Taxes                             |     |             |    194 |     |      |     12 |     |      |    126 |
+| Other Operating Activities                        |     |             |    -70 |     |      |    -75 |     |      |    -41 |
+| Changes in Operating Assets and Liabilities:      |     |             |        |     |      |        |     |      |        |
+| Accounts Receivable                               |     |             |     88 |     |      |     82 |     |      |    -51 |
+| Other Current Assets                              |     |             |    -87 |     |      |     45 |     |      |   -112 |
+| Accounts Payable                                  |     |             |     40 |     |      |      3 |     |      |     74 |
+| Income and Other Taxes Payable                    |     |             |   -399 |     |      |    -19 |     |      |    430 |
+| Other Current Liabilities                         |     |             |    114 |     |      |    -37 |     |      |   -187 |

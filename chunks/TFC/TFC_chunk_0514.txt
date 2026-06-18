@@ -1,0 +1,15 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| December 31, 2024                   
+ (Dollars in millions)               
+ Assets:                             
+ Trading assets:                     |     | Total |        |     | Level 1 |       |     | Level 2 |        |     | Level 3 |       |     | Netting Adjustments(1) |        |
+|:------------------------------------|:----|:------|-------:|:----|:--------|------:|:----|:--------|-------:|:----|:--------|------:|:----|:-----------------------|-------:|
+| U.S. Treasury                       |     | $     |    143 |     | $       |     — |     | $       |    143 |     | $       |     — |     | $                      |      — |
+| GSE                                 |     |       |     41 |     |         |     — |     |         |     41 |     |         |     — |     |                        |      — |
+| States and political subdivisions   |     |       |    786 |     |         |     — |     |         |    786 |     |         |     — |     |                        |      — |
+| Corporate and other debt securities |     |       |  1,679 |     |         |     — |     |         |  1,679 |     |         |     — |     |                        |      — |
+| Loans                               |     |       |  1,671 |     |         |     — |     |         |  1,671 |     |         |     — |     |                        |      — |
+| Equity securities                   |     |       |    413 |     |         |   413 |     |         |      — |     |         |     — |     |                        |      — |
+| Other                               |     |       |    367 |     |         |   267 |     |         |    100 |     |         |     — |     |                        |      — |
+| Total trading assets                |     |       |  5,100 |     |         |   680 |     |         |  4,420 |     |         |     — |     |                        |      — |

@@ -1,0 +1,19 @@
+[Company: Medtronic plc | Ticker: MDT | Filing: 10-K]
+
+| Gross deferred tax assets                                                             |               |   |         17,946 |       |     |   |         18,277 |       |
+| Valuation allowance                                                                   |               |   |        -12,668 |       |     |   |        -13,271 |       |
+| Total deferred tax assets                                                             |               |   |                | 5,277 |     |   |                | 5,006 |
+| Deferred tax liabilities:                                                             |               |   |                |       |     |   |                |       |
+| Intangible assets                                                                     |               |   |         -1,238 |       |     |   |         -1,406 |       |
+| Realized loss on derivative financial instruments                                     |               |   |            -67 |       |     |   |            -70 |       |
+| Right of use leases                                                                   |               |   |           -159 |       |     |   |           -149 |       |
+| Accumulated depreciation                                                              |               |   |           -114 |       |     |   |           -110 |       |
+| Outside basis difference of subsidiaries                                              |               |   |            -71 |       |     |   |            -90 |       |
+| Pension and post-retirement benefits                                                  |               |   |            -35 |       |     |   |            -45 |       |
+| Other                                                                                 |               |   |            -90 |       |     |   |            -90 |       |
+| Total deferred tax liabilities                                                        |               |   |         -1,773 |       |     |   |         -1,960 |       |
+| Prepaid income taxes                                                                  |               |   |            719 |       |     |   |            520 |       |
+| Income tax receivables                                                                |               |   |            464 |       |     |   |            406 |       |
+| Tax assets, net                                                                       |               | $ |          4,687 |       |     | $ |          3,972 |       |
+| Reported as (after valuation allowance and jurisdictional netting):                   |               |   |                |       |     |   |                |       |
+| Other current assets                                                                  |               | $ |          1,050 |       |     | $ |            830 |       |

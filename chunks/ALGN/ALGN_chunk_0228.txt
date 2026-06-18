@@ -1,0 +1,15 @@
+[Company: ALIGN TECHNOLOGY INC | Ticker: ALGN | Filing: 10-K]
+
+The following table sets forth the computation of basic and diluted net income per share attributable to common stock (in thousands, except per share amounts):
+
+|                                                   |     | Year Ended December 31, |    2025 |     |   |    2024 |     |   |    2023 |
+|:--------------------------------------------------|:----|:------------------------|--------:|:----|:--|--------:|:----|:--|--------:|
+| Numerator:                                        |     |                         |         |     |   |         |     |   |         |
+| Net income                                        |     | $                       | 410,351 |     | $ | 421,362 |     | $ | 445,053 |
+| Denominator:                                      |     |                         |         |     |   |         |     |   |         |
+| Weighted average common shares outstanding, basic |     |                         |  72,542 |     |   |  74,877 |     |   |  76,426 |
+| Dilutive effect of potential common stock         |     |                         |      46 |     |   |     116 |     |   |     142 |
+| Total shares, diluted                             |     |                         |  72,588 |     |   |  74,993 |     |   |  76,568 |
+| Net income per share, basic                       |     | $                       |    5.66 |     | $ |    5.63 |     | $ |    5.82 |
+| Net income per share, diluted                     |     | $                       |    5.65 |     | $ |    5.62 |     | $ |    5.81 |
+| Anti-dilutive potential common shares1            |     |                         |   1,239 |     |   |     685 |     |   |     293 |

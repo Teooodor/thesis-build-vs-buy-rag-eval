@@ -1,0 +1,15 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Less:  Tax/(Tax benefit)                                               |     |      |     80 |     |      |     34 |     |      |     45 |
+| Net gains/(losses) on available for sale securities                    |     |      |    246 |     |      |    112 |     |      |    145 |
+| (Gains)/Losses reclassified from AOCI to net income                    |     |      |     35 |     |      |     11 |     |      |    -19 |
+| Less:  Tax/(Tax benefit)                                               |     |      |      9 |     |      |      3 |     |      |     -5 |
+| Net (gains)/losses reclassified from AOCI to net income (b)            |     |      |     26 |     |      |      8 |     |      |    -14 |
+| Other comprehensive income/(loss), net of tax                          |     |      |    272 |     |      |    120 |     |      |    131 |
+| Ending balance                                                         |     | $    |   -170 |     | $    |    -50 |     | $    |     81 |
+| Derivative instruments                                                 |     |      |        |     |      |        |     |      |        |
+| Beginning balance                                                      |     | $    |    129 |     | $    |   -331 |     | $    |    277 |
+| Gains/(Losses) on derivative instruments                               |     |      |   -519 |     |      |    803 |     |      |   -299 |
+| Less:  Tax/(Tax benefit)                                               |     |      |   -126 |     |      |    188 |     |      |    -69 |
+| Net gains/(losses) on derivative instruments                           |     |      |   -393 |     |      |    615 |     |      |   -230 |
+| (Gains)/Losses reclassified from AOCI to net income                    |     |      |    -83 |     |      |     -8 |     |      |   -110 |

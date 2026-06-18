@@ -1,0 +1,15 @@
+[Company: CRH PUBLIC LTD CO | Ticker: CRH | Filing: 10-K]
+
+There are three types of derivatives the Company enters into: (1) those relating to fair value exposures; (2) those relating to cash flow exposures; and (3) those relating to foreign currency net investment exposures. Fair value exposures relate to recognized assets or liabilities, and firm commitments; cash flow exposures relate to the variability of future cash flows associated with recognized assets or liabilities, or forecasted transactions; and net investment exposures relate to the impact of foreign currency exchange rate changes on the carrying value of net assets denominated in foreign currencies.
+
+When a derivative is executed and hedge accounting is appropriate, it is designated as either a fair value hedge, cash flow hedge, or a net investment hedge. Whether designated as hedges for accounting purposes or not, all derivatives are linked to an appropriate underlying exposure. On an ongoing basis, the Company assesses the hedge effectiveness of all derivatives designated as hedges for accounting purposes to determine if they continue to be highly effective in offsetting changes in fair values or cash flows of the underlying hedged items. If it is determined that the hedge is not highly effective, then hedge accounting will be discontinued prospectively.
+
+Changes in the fair value of derivatives designated as fair value hedges are recognized in earnings as an offset to the change in the fair values of the underlying exposures being hedged. The changes in fair value of derivatives that are designated as cash flow hedges are deferred in Accumulated other comprehensive loss and are reclassified to earnings as the underlying hedged transaction affects earnings. Provided the hedge remains highly effective, any ineffectiveness is deferred in Accumulated other comprehensive loss and is reclassified to earnings as the underlying hedged transaction affects earnings. Hedges of net investments in foreign subsidiaries are recognized in the currency translation adjustment component of Accumulated other comprehensive loss in the Consolidated Balance Sheets to offset translation gains and losses associated with the hedged net investment.
+
+| 60 |
+
+{60}------------------------------------------------
+
+CRH FORM 10-K
+
+Derivatives that are entered into for risk management purposes and are not designated as hedges are recorded at their fair market values and recognized in Net income.

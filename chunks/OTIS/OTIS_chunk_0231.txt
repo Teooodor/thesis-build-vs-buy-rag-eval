@@ -1,0 +1,13 @@
+[Company: Otis Worldwide Corp | Ticker: OTIS | Filing: 10-K]
+
+|                                    |     | December 31, 2024 |     |     |         |    |     |         |     |     |         |   |
+|:-----------------------------------|:----|:------------------|----:|:----|:--------|---:|:----|:--------|----:|:----|:--------|:--|
+| (dollars in millions)              |     | Total             |     |     | Level 1 |    |     | Level 2 |     |     | Level 3 |   |
+| Recurring fair value measurements: |     |                   |     |     |         |    |     |         |     |     |         |   |
+| Marketable securities              |     | $                 |  44 |     | $       | 44 |     | $       |   — |     | $       | — |
+| Derivative assets                  |     |                   |  68 |     |         |  — |     |         |  68 |     |         | — |
+| Derivative liabilities             |     |                   | -50 |     |         |  — |     |         | -50 |     |         | — |
+
+Valuation Techniques. Our marketable securities include investments that are traded in active markets, either domestically or internationally, and are measured at fair value using closing stock prices from active markets. The fair value gains or losses related to our marketable securities are recorded through net income. Our derivative assets and liabilities include foreign exchange and commodity contracts that are measured at fair value using internal and third party models based on observable market inputs such as forward rates, interest rates, our own credit risk and our counterparties' credit risks.
+
+As of December 31, 2025, there has not been any significant impact to the fair value of our derivative liabilities due to our own credit risk. Similarly, there has not been any significant adverse impact to our derivative assets based on our evaluation of our counterparties' credit risks.

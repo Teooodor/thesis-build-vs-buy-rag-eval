@@ -1,0 +1,34 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+|                        | In millions of dollars |     Expected return on assets 
+ One-percentage-point increase | 2025 |     |      | 2024 |     |      | 2023 |
+|:-----------------------|:-----------------------|------------------------------:|-----:|:----|-----:|-----:|:----|-----:|-----:|
+| U.S. plans             |                        |                             $ | -100 |     |    $ | -106 |     |    $ | -112 |
+| Non-U.S. plans         |                        |                               |  -59 |     |      |  -53 |     |      |  -54 |
+|                        |                        | One-percentage-point decrease |      |     |      |      |     |      |      |
+| In millions of dollars |                        |                          2025 |      |     | 2024 |      |     | 2023 |      |
+| U.S. plans             |                        |                             $ |  100 |     |    $ |  106 |     |    $ |  112 |
+| Non-U.S. plans         |                        |                               |   59 |     |      |   53 |     |      |   54 |
+
+Health Care Cost Trend Rate
+
+Assumed health care cost trend rates were as follows:
+
+|                                                            |     |  2025 |     |  2024 |
+| Health care cost increase rate for                         
+ U.S. plans                                                 |     |       |     |       |
+| Following year                                             |     | 7.50% |     | 6.50% |
+| Ultimate rate to which cost increase is assumed to decline |     |  5.00 |     |  5.00 |
+| Year in which the ultimate rate is                         
+ reached                                                    |     |  2036 |     |  2031 |
+| Health care cost increase rate for                         
+ non-U.S. plans (weighted average)                          |     |       |     |       |
+| Following year                                             |     | 8.14% |     | 9.20% |
+| Ultimate rate to which cost increase is                    
+ assumed to decline                                         |     |  7.82 |     |  6.93 |
+| Year in which the ultimate rate                            
+ is reached                                                 |     |  2030 |     |  2030 |
+
+<div align='center'>178</div>
+
+{178}------------------------------------------------

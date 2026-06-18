@@ -1,0 +1,17 @@
+[Company: Targa Resources Corp. | Ticker: TRGP | Filing: 10-K]
+
+(1) The fair value of derivative contracts in this table is presented on a different basis than the Consolidated Balance Sheets presentation as disclosed in “Note 13 – Derivative Instruments and Hedging Activities”. The above fair values reflect the total value of each derivative contract taken as a whole, whereas the Consolidated Balance Sheets presentation is based on the individual maturity dates of estimated future settlements. As such, an individual contract could have both an asset and liability position when segregated into its current and long-term portions for Consolidated Balance Sheets classification purposes .
+
+(2) We have a contingent consideration liability related to the Dovetail Acquisition, which is carried at fair value. See “Note 4 - Acquisitions and Joint Ventures”.
+
+<div align='center'>F-37</div>
+
+{124}------------------------------------------------
+
+Additional Information Regarding Level 3 Fair Value Measurements Included on Our Consolidated Balance Sheets
+
+We report certain of our swaps at fair value using Level 3 inputs due to such derivative instruments not having observable market prices or implied volatilities for substantially the full term of the derivative asset or liability. For valuations that include both observable and unobservable inputs, if the unobservable input is determined to be significant to the overall inputs, the entire valuation is categorized in Level 3. This includes derivative instruments valued using indicative price quotations whose contract length extends into unobservable periods. The fair value of these swaps was determined using a discounted cash flow valuation technique based on a commodity forward curve, which is based on observable or public data sources and extrapolated when observable prices are not available. The significant unobservable inputs used in the fair value measurements of our Level 3 derivatives were the forward natural gas pricing inputs, for which a significant portion of the derivative instruments’ term is beyond available forward pricing.
+
+The fair value of the Dovetail Acquisition contingent consideration was determined using a Monte Carlo simulation model. Significant inputs used in the fair value measurement include forecasted volumes, term of the earn-out period, risk-adjusted discount rate, and volatility associated with the underlying assets. The inputs are not observable; therefore, the entire valuation of the contingent consideration is categorized in Level 3. Subsequent changes in the fair value of this liability are included in Other income (expense) in our Consolidated Statements of Operations.
+
+The following table summarizes the changes in fair value of our financial instruments classified as Level 3 in the fair value hierarchy for the period presented:

@@ -1,0 +1,20 @@
+[Company: ERIE INDEMNITY CO | Ticker: ERIE | Filing: 10-K]
+
+<div align='center'>60</div>
+
+{60}------------------------------------------------
+
+The following table describes the weighted-average assumptions used to measure net periodic benefit costs for the years ended December 31:
+
+|                                            |     | 2025 |      |   |     | 2024 |      |   |     | 2023 |      |   |
+| Employee pension plan:                     |     |      |      |   |     |      |      |   |     |      |      |   |
+| Discount rate                              |     |      | 5.87 | % |     |      | 5.34 | % |     |      | 5.67 | % |
+| Expected return on assets                  |     |      | 7.00 |   |     |      | 7.00 |   |     |      | 6.50 |   |
+| Rate of compensation increase – age-graded |     |      | 5.05 |   |     |      | 4.31 |   |     |      | 3.30 |   |
+| SERP:                                      |     |      |      |   |     |      |      |   |     |      |      |   |
+| Discount rate(1)                           |     |      | 5.29 | % |     |      | 5.12 | % |     |      | 5.46 | % |
+| Rate of compensation increase              |     |      | 7.00 |   |     |      | 5.00 |   |     |      | 5.00 |   |
+
+(1) Settlement accounting was required due to lump sum payments made under the SERP in 2025 and 2024. The 2025 discount rates in effect at the January 1, September 1, and November 1 measurement dates were 5.65%, 5.51%, and 5.29%, respectively. The 2024 discount rates in effect at the January 1, June 1, and September 1 measurement dates were 5.11%, 5.53%, and 5.12%, respectively.
+
+The economic assumptions that have the most impact on the postretirement benefits expense are the discount rate and the long-term rate of return on plan assets. The discount rate assumption used to determine the benefit obligation for all periods presented was based upon a yield curve developed from corporate bond yield information.

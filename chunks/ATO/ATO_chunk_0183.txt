@@ -1,0 +1,23 @@
+[Company: ATMOS ENERGY CORP | Ticker: ATO | Filing: 10-K]
+
+|                                                |     | 2025           
+ (In thousands) |         |     | 2024 |         |
+|:-----------------------------------------------|:----|:---------------|--------:|:----|:-----|--------:|
+| Accumulated benefit obligation                 |     | $              | 428,845 |     | $    | 448,353 |
+| Change in projected benefit obligation:        |     |                |         |     |      |         |
+| Benefit obligation at beginning of year        |     | $              | 470,902 |     | $    | 431,560 |
+| Service cost                                   |     |                |  10,047 |     |      |   9,546 |
+| Interest cost                                  |     |                |  23,164 |     |      |  25,731 |
+| Actuarial (gain) loss                          |     |                | -18,133 |     |      |  44,205 |
+| Benefits paid                                  |     |                | -35,556 |     |      | -40,140 |
+| Benefit obligation at end of year              |     |                | 450,424 |     |      | 470,902 |
+| Change in plan assets:                         |     |                |         |     |      |         |
+| Fair value of plan assets at beginning of year |     |                | 595,212 |     |      | 502,412 |
+| Actual return on plan assets                   |     |                |  64,847 |     |      | 127,940 |
+| Employer contributions                         |     |                |       — |     |      |   5,000 |
+| Benefits paid                                  |     |                | -35,556 |     |      | -40,140 |
+| Fair value of plan assets at end of year       |     |                | 624,503 |     |      | 595,212 |
+| Reconciliation:                                |     |                |         |     |      |         |
+| Funded status                                  |     |                | 174,079 |     |      | 124,310 |
+| Unrecognized prior service cost                |     |                |       — |     |      |       — |
+| Unrecognized net loss                          |     |                |       — |     |      |       — |

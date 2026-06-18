@@ -1,0 +1,8 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+| Amortization of net       
+ actuarial gain (loss)     |     |                  |     |   |   0 |     |      |     |   |   0 |     |      |     |   |  0 |     |      |     |   |   1 |     |      |     |   |   1 |     |      |     |   |   2 |     |                         |     |   | -1 |     |      |     |   | 0 |     |      |     |   | -2 |
+| Amortization of prior     
+ service cost              |     |                  |     |   |   0 |     |      |     |   |   0 |     |      |     |   |  0 |     |      |     |   |   0 |     |      |     |   |   1 |     |      |     |   |   0 |     |                         |     |   |  0 |     |      |     |   | 0 |     |      |     |   |  0 |
+| Curtailment (gain) loss   |     |                  |     |   |   0 |     |      |     |   |   0 |     |      |     |   |  0 |     |      |     |   |   0 |     |      |     |   |   0 |     |      |     |   | -57 |     |                         |     |   |  0 |     |      |     |   | 0 |     |      |     |   |  0 |
+| Settlement (gain) loss    |     |                  |     |   |   0 |     |      |     |   |   0 |     |      |     |   |  0 |     |      |     |   | -55 |     |      |     |   | -18 |     |      |     |   |   0 |     |                         |     |   |  0 |     |      |     |   | 0 |     |      |     |   |  0 |

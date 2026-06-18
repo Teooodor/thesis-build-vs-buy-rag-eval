@@ -1,0 +1,12 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+|                                                           |     | December 31, 2025 |       |     |                      |     |                                    |     |        |     |      |   |     |       |     |          |
+|:----------------------------------------------------------|:----|:------------------|------:|:----|:---------------------|:----|:-----------------------------------|:----|:-------|----:|:-----|:--|:----|:------|:----|:---------|
+|                                                           |     | Fair Value        |       |     | Valuation Technique  |     | Unobservable Input                 |     | Range  |     |      |   |     |       |     | Weighted 
+ Average  |
+|                                                           |     | -in millions      |       |     |                      |     |                                    |     |        |     |      |   |     |       |     |          |
+| Corporate debt securities (private placements)            |     | $                 |   708 |     | Discounted cash flow |     | Yield/spread to U.S. Treasuries(1) |     |        |     | 0.9% | – |     | 1.6%  |     | 1.2%     |
+| Asset backed securities                                   |     | $                 |     1 |     | Discounted cash flow |     | Annual short-term default rate(2)  |     | 3.0%   |     |      |   |     |       |     | 3.0%     |
+|                                                           |     |                   |       |     |                      |     | Annual long-term default rate(2)   |     | 3.5%   |     |      |   |     |       |     | 3.5%     |
+|                                                           |     |                   |       |     |                      |     | Discount rate                      |     | 15.0%  |     |      |   |     |       |     | 15.0%    |
+|                                                           |     |                   |       |     |                      |     | Constant prepayment rate           |     | 20.0%  |     |      |   |     |       |     | 20.0%    |

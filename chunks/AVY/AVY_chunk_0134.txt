@@ -1,0 +1,25 @@
+[Company: Avery Dennison Corp | Ticker: AVY | Filing: 10-K]
+
+We estimate the fair value of stock options as of the grant date using the Black-Scholes option-pricing model. This model requires input assumptions for our expected dividend yield, expected stock price volatility, risk-free interest rate and expected option term.
+
+We determine the fair value of RSUs and the component of PUs that is subject to the achievement of a performance objective using a financial performance condition based on the fair market value of our common stock as of the grant date, adjusted for foregone dividends. Over the performance period of the PUs, the estimated number of shares of our common stock issuable upon vesting is adjusted upward or downward from the target shares based on the probability of the performance objectives established for the award being achieved.
+
+We determine the fair value of stock-based awards that are subject to the achievement of performance objectives based on a market condition, which includes MSUs and the other component of PUs, using the Monte-Carlo simulation method, which utilizes multiple input variables, including expected stock price volatility and other assumptions appropriate for determining fair value, to estimate the probability of satisfying the performance objectives established for the award.
+
+<div align='center'>51</div>
+
+{53}------------------------------------------------
+
+Certain of these assumptions are based on management’s estimates, in consultation with outside specialists. Significant changes in assumptions for future awards and actual forfeiture rates could materially impact stock-based compensation expense and our results of operations.
+
+Valuation of Cash-Based Awards
+
+Cash-based awards consist of long-term incentive units (“LTI Units”). We classify LTI Units as liability awards and remeasure them at each quarter-end over the applicable vesting or performance period. In addition to LTI Units with terms and conditions that mirror those of RSUs, we also grant certain employees LTI Units with terms and conditions that mirror those of PUs and MSUs.
+
+Forfeitures
+
+We estimate expected forfeitures in determining the compensation cost to be recognized each period, rather than accounting for forfeitures as they occur. We record changes in estimated forfeiture rates as cumulative adjustments in the period estimates are revised.
+
+See Note 12, “Long-term Incentive Compensation,” for more information.
+
+Taxes Based on Income

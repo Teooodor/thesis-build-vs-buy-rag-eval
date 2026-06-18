@@ -1,0 +1,21 @@
+[Company: KINDER MORGAN, INC. | Ticker: KMI | Filing: 10-K]
+
+## Item 1B.
+
+## Unresolved Staff Comments.
+None.
+
+## Item 1C.
+
+## Cybersecurity.
+Cybersecurity Risk Management and Strategy
+
+We employ a comprehensive strategy for identifying and addressing cybersecurity risks that is consistent with the security directives issued by TSA where required and aligned with the U.S. Department of Commerce’s National Institute of Standards and Technology Framework for Improving Critical Infrastructure Cybersecurity. This framework outlines standards and practices to promote the protection of critical infrastructure. We utilize a risk-based approach that focuses on critical systems where failure or exploitation could potentially impact the safety or reliability of our key assets or operations. Cybersecurity risks are integrated into our overall risk management processes, including, for example, quarterly security briefings with senior management, tabletop exercises with operations, finance and other company personnel, and by employing a continuous improvement model for our cyber protection strategy that is aligned with the DHS’s National Infrastructure Protection Plan risk management framework.
+
+Our management team has engaged third-party experts to provide guidance related to management of supply chain cybersecurity risks.Our strategy includes both short- and long-term initiatives to increase the security surrounding our assets and is supplemented using third-party threat monitoring, rigorous security protocols, and government partnerships. We perform cybersecurity assessments with respect to third parties who provide critical services or who have access to or store critical confidential data.
+
+We have not identified any cybersecurity threats that have materially impaired or are reasonably likely to materially impair our operations or financial standing.Please read Item 1A. “ Risk Factors—Risks Related to Our Business—A breach of information security or the failure of one or more key IT or operational (OT) systems, or those of third parties, may adversely affect our business, results of operations, or business reputation. ” and “ Attacks, including acts of terrorism or cyber sabotage, or the threat of such attacks, may adversely affect our business or reputation. ” for discussions of risks from cybersecurity threats we face.
+
+Measures We Take to Monitor and our Procedures for Responding to Data Breaches or Cyberattacks
+
+We have made investments to address data and cybersecurity risks. These investments include our use of continuous third-party security monitoring of our network perimeters, advanced persistent threat group monitoring to keep us informed of emerging serious threats, standardization of our network security architecture which separates business and supervisory control and data acquisition (SCADA) networks, and security information and event management software systems.

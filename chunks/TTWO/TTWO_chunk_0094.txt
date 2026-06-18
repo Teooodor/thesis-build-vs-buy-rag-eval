@@ -1,0 +1,33 @@
+[Company: TAKE TWO INTERACTIVE SOFTWARE INC | Ticker: TTWO | Filing: 10-K]
+
+## Item 1B. Unresolved Staff Comments
+None.
+
+## Item 1C. Cybersecurity
+Risk Management and Strategy
+
+Our business operations depend on the availability, integrity and secure processing, storage, and transmission of confidential and sensitive information, including personal information, digitally and through interconnected systems, including those of our vendors, service providers and other third parties on which we rely. Consequently, we maintain a formal information security program, including physical, technical and administrative safeguards, to prevent and mitigate the risks posed by cybersecurity threats and incidents and to identify, analyze, address, mitigate and remediate those incidents that do occur.As part of our program:
+
+a. we regularly review and update at least annually our standard policies and procedures related to information technology and analyze those policies against the standards and controls that we believe are most relevant to our Company set by organizations such as the National Institute of Standards and Technology cybersecurity framework and the International Organization for Standardization ("ISO");
+
+b. we maintain a dedicated cybersecurity team under the direction of our Chief Technology Officer ("CTO") and supported by our Chief Information Security Officer ("CISO"), each of whom has expertise related to data and network security, data governance and risk management;
+
+c. we regularly test our internal IT controls;
+
+d. we regularly conduct internal vulnerability assessments as well as third-party penetration tests;
+
+e. we maintain, and we require our third-party service providersto maintain, security controls designed to ensure the confidentiality, integrity, and availability of our information systems and the confidential and sensitive information we maintain and process, or which is processed on our behalf;
+
+f. we conduct pre-engagement and targeted recurring reviews of the security controls and security-compliance posture of applicable third-party service providers;
+
+g. all employees are required to complete periodic trainings that cover security and privacy best practices and company policies;
+
+h. we regularly review our business continuity and other back-up plans, including as they relate to cybersecurity incidents; and
+
+i. we perform periodic simulations of attack scenarios by an internal “Red Team” to test the efficacy of both security controls and our tactical incident response procedures.
+
+We also work with third-partycybersecurity and data privacy professionals as part of the design and implementation of our information security program, including our auditors, independent assessors (for example, for penetration testing) of our cybersecurity program, internal and external legal counsel, and other consultants.
+
+<div align='center'>34</div>
+
+{36}------------------------------------------------

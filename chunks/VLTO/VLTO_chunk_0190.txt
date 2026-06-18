@@ -1,0 +1,15 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+The Company accounts for stock-based compensation by measuring the cost of employee services received in exchange for all equity awards granted based on the fair value of the award as of the grant date. The Company recognizes the compensation expense over the requisite service period (which is generally the vesting period but may be shorter than the vesting period if the employee becomes retirement eligible before the end of the vesting period). For awards issued after the Separation the fair value for RSU awards was calculated using the closing price of the Company’s common stock on the date of grant, adjusted for the fact that RSUs do not accrue dividends. The fair value of the options granted was calculated using a Black-Scholes Merton option pricing model (“Black-Scholes”).
+
+<div align='center'>81</div>
+
+{84}------------------------------------------------
+
+The following summarizes the assumptions used in the Black-Scholes model to value options granted during the years ended December 31:
+
+|                               |     |       2025 |     |         2024 |     |         2023 |
+| Risk-free interest rate       |     |   3.8–4.3% |     |     4.0–4.5% |     |     4.6–4.7% |
+| Weighted average volatility   |     |      30.6% |     | 33.0% –36.1% |     | 32.7% –35.7% |
+| Dividend yield                |     | 0.4% –0.5% |     |   0.4% –0.5% |     |           —% |
+| Expected years until exercise |     |          6 |     |          5–7 |     |          5–7 |

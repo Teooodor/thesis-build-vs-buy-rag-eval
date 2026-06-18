@@ -1,0 +1,22 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+| Fair value measurement as of December 31, 2025, using: |     | Quoted prices in   
+ active markets for 
+ identical assets   
+ (Level 1)          |        |     | Significant other 
+ observable        
+ inputs            
+ (Level 2)         |       |     | Significant  
+ unobservable 
+ inputs       
+ (Level 3)    |     |     | Total |        |
+|:-------------------------------------------------------|:----|:-------------------|-------:|:----|:------------------|------:|:----|:-------------|----:|:----|:------|-------:|
+| Assets:                                                |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| Available-for-sale securities:                         |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| U.S. Treasury bills                                    |     | $                  |      — |     | $                 |   998 |     | $            |   — |     | $     |    998 |
+| Money market mutual funds                              |     |                    |  7,395 |     |                   |     — |     |              |   — |     |       |  7,395 |
+| Other short-term interest-bearing securities           |     |                    |      — |     |                   |   132 |     |              |   — |     |       |    132 |
+| Equity securities                                      |     |                    |  6,144 |     |                   |     — |     |              |   — |     |       |  6,144 |
+| Derivatives:                                           |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| Foreign currency forward contracts                     |     |                    |      — |     |                   |   196 |     |              |   — |     |       |    196 |
+| Cross-currency swap contracts                          |     |                    |      — |     |                   |    48 |     |              |   — |     |       |     48 |

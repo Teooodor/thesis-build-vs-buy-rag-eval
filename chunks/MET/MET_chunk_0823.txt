@@ -1,0 +1,30 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+__________________
+
+(1) The aggregate intrinsic value of all outstanding Stock Options is computed using the closing Share price on December 31, 2025 of $ 78.94and December 31, 2024 of $ 81.88, as applicable.
+
+(2) The Company ceased granting Stock Options for periods after 2024.
+
+(3) The intrinsic value of each Stock Option is the closing price on a particular date less the exercise price of the Stock Option, provided the difference is greater than zero.
+
+(4) Expired Stock Options were exercisable, but unexercised, as of their expiration date.
+
+(5) Forfeited awards were either (a) unvested at the end of the awardholder’s employment, where the awardholder did not meet the criteria for post-employment award continuation; or (b) held by awardholders the Company terminated from employment for cause as defined in the terms of the awards.
+
+<div align='center'>278</div>
+
+{279}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)
+
+#### 19. Equity (continued)
+MetLife estimates the fair value of Stock Options on the date of grant using a binomial lattice model. The significant assumptions the Company uses in its binomial lattice model include: expected volatility of the price of Shares; risk-free rate of return; dividend yield on Shares; exercise multiple; and the post-vesting termination rate.
+
+MetLife bases expected volatility on an analysis of historical prices of Shares and call options on Shares traded on the open market. The Company uses a weighted-average of the implied volatility for publicly traded call options with the longest remaining maturity nearest to the money as of each valuation date and the historical volatility, calculated using monthly closing prices of Shares. The Company chose a monthly measurement interval for historical volatility as this interval reflects the Company’s view that employee option exercise decisions are based on longer-term trends in the price of the underlying Shares rather than on daily price movements.
+
+The Company’s binomial lattice model incorporates different risk-free rates based on the imputed forward rates for U.S. Treasury STRIPS for each year over the contractual term of the option. The table below presents the full range of rates that were used for options granted during the respective periods.
+
+The Company determines dividend yield based on historical dividend distributions compared to the price of the underlying Shares as of the valuation date and held constant over the life of the Stock Option.

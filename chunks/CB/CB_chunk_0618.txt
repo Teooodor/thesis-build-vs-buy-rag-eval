@@ -1,0 +1,19 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+| (pre-tax, in millions of U.S. dollars)         |     |   |      | 2025 |     |   |      | Year Ended December 31 
+ 2024                   |
+|:-----------------------------------------------|:----|:--|-----:|:-----|:----|:--|-----:|:-----------------------|
+| Gain (loss) recognized in OCI                  |     | $ |   76 |      |     | $ |  -38 |                        |
+| Net realized gain (loss) reclassified from OCI |     |   |  231 |      |     |   | -103 |                        |
+| Interest expense reclassified from OCI         |     |   |  -19 |      |     |   |  -15 |                        |
+| OCI gain (loss) after reclassifications        |     | $ | -136 |      |     | $ |   80 |                        |
+
+(ii) Net investment hedges
+
+Cross-currency swaps
+
+Chubb holds certain cross-currency swaps designated as net investment hedges. The objective of these cross-currency swaps is to hedge the foreign currency exposure in the net investments of certain foreign subsidiaries by converting cash flows from U.S. dollar to the British pound sterling, Japanese yen, Swiss fr anc, and Chinese yuan renminbi. The hedge d risk is designated as the foreign currency exposure arising between the functional currency of the foreign subsidiary and the functional currency of its parent entity.
+
+These net investment hedges are carried at fair value, with changes in fair value recorded in Cumulative translation adjustments (CTA) within OCI, and a portion reclassified to Interest expense. The mark-to-market adjustments for foreign currency changes will remain in CTA until the underlying hedge subsidiary is deconsolidated or hedge accounting is discontinued.
+
+Foreign denominated debt

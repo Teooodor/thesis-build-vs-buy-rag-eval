@@ -1,0 +1,16 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+The following tables show the changes in presentation in the Consolidated Balance Sheets and Statements of Cash Flows upon the Company’s change in accounting principle (in thousands):
+
+Consolidated Balance Sheets Extract
+
+|                                      |     | December 31, 2024   |           |     |            |            |     |             |           |
+|:-------------------------------------|:----|:--------------------|----------:|:----|:-----------|-----------:|:----|:------------|----------:|
+|                                      |     | Previously Reported |           |     | Adjustment |            |     | As Adjusted |           |
+| Cash and cash equivalents            |     | $                   | 8,543,903 |     | $          |    764,363 |     | $           | 9,308,266 |
+| Restricted cash and cash equivalents |     |                     |    38,519 |     |            |    308,650 |     |             |   347,169 |
+| USDC                                 |     |                     | 1,241,808 |     |            | -1,241,808 |     |             |         — |
+| Loan receivables                     |     |                     |   475,370 |     |            |    168,795 |     |             |   644,165 |
+| Net adjustment                       |     |                     |           |     | $          |          — |     |             |           |
+
+Consolidated Statements of Cash Flows Extracts

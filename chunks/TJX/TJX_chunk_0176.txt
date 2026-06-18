@@ -1,0 +1,22 @@
+[Company: TJX COMPANIES INC /DE/ | Ticker: TJX | Filing: 10-K]
+
+<div align='center'>F-23</div>
+
+{69}------------------------------------------------
+
+The fair value of options is estimated as of the date of grant using the Black-Scholes option pricing model with the following weighted average assumptions:
+
+|                                               |     | Fiscal Year Ended | February 1, 
+        2025 |           |   | February 3, 
+        2024 |           |   | January 28, 
+        2023 |           |
+|:----------------------------------------------|:----|:------------------|------------:|:----------|:--|------------:|:----------|:--|------------:|:----------|
+| Risk-free interest rate                       |     |                   |        3.47 | %         |   |        4.51 | %         |   |        3.69 | %         |
+| Dividend yield                                |     |                   |         1.3 | %         |   |         1.5 | %         |   |         1.8 | %         |
+| Expected volatility factor                    |     |                   |        24.4 | %         |   |        24.1 | %         |   |        26.0 | %         |
+| Expected option life                          |     |                   |             | 5.5 years |   |             | 5.5 years |   |             | 5.5 years |
+| Weighted average fair value of options issued |     | $                 |       29.86 |           | $ |       24.62 |           | $ |       16.68 |           |
+
+The risk-free interest rate is for periods within the contractual life of the option based on the U.S. Treasury yield curve in effect at the time of grant. The Company uses historical data to estimate option exercises, employee termination behavior and dividend yield within the valuation model. Expected volatility is based on a combination of implied volatility from traded options on the Company’s stock, and historical volatility during a term approximating the expected life of the option granted. The expected option life represents an estimate of the period of time options are expected to remain outstanding based upon historical exercise trends. Employee groups and option characteristics are considered separately for valuation purposes, when applicable.
+
+A summary of the status of TJX’s stock options and related weighted average exercise prices (“WAEP”) is presented below:

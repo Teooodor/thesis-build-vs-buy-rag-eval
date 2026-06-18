@@ -1,0 +1,18 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+• Use of stressed-VaR models, stress-testing analysis and scenario analysis to support the trading market risk measurement and management process by assessing how portfolios and global business lines perform under extreme market conditions;
+
+• Use of back-testing as a diagnostic tool to assess the accuracy of VaR models and other risk management techniques; and
+
+• An approval process for new products that requires market risk teams to assess trading-related market risks and apply risk tolerance limits to proposed new products and business activities.
+
+We use our CAP to assess our overall capital and liquidity in relation to our risk profile and provide a comprehensive strategy for maintaining appropriate capital and liquidity levels. With respect to market risk associated with trading activities, our risk management and our calculations of regulatory capital are based primarily on our internal VaR models and stress testing analysis. As discussed in detail under “Value-at-Risk and Stressed VaR” below, VaR is measured daily by ERM.
+
+The TMRC oversees our market risk exposure in relation to limits established within our risk appetite framework. These limits define threshold levels for VaR- and stressed VaR-based measures and are applicable to all trading positions subject to regulatory capital requirements. These limits are designed to mitigate undue concentration of market risk exposure, in light of the primarily non-proprietary nature of our trading activities. The risk appetite framework and associated limits are reviewed and approved by the RC of the Board.
+
+#### Covered Positions
+Our trading positions are subject to regulatory market risk capital requirements if they meet the regulatory definition of a “covered position.” A covered position is generally defined by the U.S. Agencies as an on- or off-balance sheet position associated with the organization’s trading activities that is free of any restrictions on its tradability, but does not include intangible assets, certain credit derivatives recognized as guarantees and certain equity positions not publicly traded. All FX and commodity positions are considered covered positions, regardless of the accounting treatment they receive.
+
+Our covered positions consist primarily of the trading portfolios held by our State Street Markets
+
+business. They also arise from certain positions held by our Global Treasury group. These trading positions include products such as foreign exchange spot, foreign exchange forwards, non-deliverable forwards, foreign exchange options, foreign exchange funding swaps, currency futures, financial futures and interest rate futures. New activities are analyzed to determine if the positions arising from such new activities meet the definition of a covered position and conform to our trading and market risk guidelines.

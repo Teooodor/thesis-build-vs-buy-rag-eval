@@ -1,0 +1,27 @@
+[Company: Zoetis Inc. | Ticker: ZTS | Filing: 10-K]
+
+<div align='center'>79 |</div>
+
+{81}------------------------------------------------
+
+Fair Value of Derivative Instruments
+
+The classification and fair values of derivative instruments are as follows:
+
+| (MILLIONS OF DOLLARS)                                   
+ Derivatives Not Designated as Hedging Instruments:      |     | Balance Sheet Location        |     | Fair Value of Derivatives 
+ As of December 31,        
+ 2025                      |     |     | 2024 |     |
+|:--------------------------------------------------------|:----|:------------------------------|:----|:--------------------------|----:|:----|:-----|----:|
+| Foreign currency forward-exchange contracts             |     | Other current assets          |     | $                         |  11 |     | $    |  18 |
+| Foreign currency forward-exchange contracts             |     | Other current liabilities     |     |                           |  -6 |     |      |  -6 |
+| Total derivatives not designated as hedging instruments |     |                               |     |                           |   5 |     |      |  12 |
+| Derivatives Designated as Hedging Instruments:          |     |                               |     |                           |     |     |      |     |
+| Forward-starting interest rate swap contracts           |     | Other non-current assets      |     | $                         |   — |     | $    |  26 |
+| Foreign exchange derivative instruments                 |     | Other current assets          |     |                           |   6 |     |      |  55 |
+| Foreign exchange derivative instruments                 |     | Other non-current assets      |     |                           |   — |     |      |   4 |
+| Foreign exchange derivative instruments                 |     | Other current liabilities     |     |                           | -25 |     |      |   — |
+| Foreign exchange derivative instruments                 |     | Other non-current liabilities |     |                           | -39 |     |      |   — |
+| Fixed-to-floating interest rate swap contracts          |     | Other non-current liabilities |     |                           | -16 |     |      | -26 |
+| Total derivatives designated as hedging instruments     |     |                               |     |                           | -74 |     |      |  59 |
+| Total derivatives                                       |     |                               |     | $                         | -69 |     | $    |  71 |

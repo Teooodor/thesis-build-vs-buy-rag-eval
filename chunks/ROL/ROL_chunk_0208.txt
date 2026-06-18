@@ -1,0 +1,10 @@
+[Company: ROLLINS INC | Ticker: ROL | Filing: 10-K]
+
+| 31.2    |     | Certification of Chief Financial Officer Pursuant to Item 601(b)(31) of Regulation S-K, as adopted pursuant to Section 302 of the Sarbanes-Oxley Act of 2002                  |     |      |     |                   |     |       |     | X |
+| 32.1**  |     | Certification of Chief Executive Officer and Chief Financial Officer Pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 |     |      |     |                   |     |       |     | X |
+| 97.1    |     | Rollins, Inc. Incentive-Based Compensation Recovery Policy, effective as of October 2, 2023                                                                                   |     | 10-K |     | February 15, 2024 |     | 97.10 |     |   |
+| 101.INS |     | Inline XBRL Instance Document                                                                                                                                                 |     |      |     |                   |     |       |     | X |
+| 101.SCH |     | Inline XBRL Schema Document                                                                                                                                                   |     |      |     |                   |     |       |     | X |
+| 101.CAL |     | Inline XBRL Calculation Linkbase Document                                                                                                                                     |     |      |     |                   |     |       |     | X |
+| 101.LAB |     | Inline XBRL Labels Linkbase Document                                                                                                                                          |     |      |     |                   |     |       |     | X |
+| 101.PRE |     | Inline XBRL Presentation Linkbase Document                                                                                                                                    |     |      |     |                   |     |       |     | X |

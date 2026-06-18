@@ -1,0 +1,18 @@
+[Company: Kraft Heinz Co | Ticker: KHC | Filing: 10-K]
+
+The fair value of pension plan assets at December 27, 2025 was determined using the following fair value measurements (in millions):
+
+| Asset Category                                               |     | Total Fair Value |       |     | Quoted Prices in Active Markets for Identical Assets 
+ (Level 1)                                            |       |     | Significant Other Observable Inputs 
+ (Level 2)                           |     |     | Significant Unobservable Inputs 
+ (Level 3)                       |    |
+|:-------------------------------------------------------------|:----|:-----------------|------:|:----|:-----------------------------------------------------|------:|:----|:------------------------------------|----:|:----|:--------------------------------|---:|
+| Government bonds                                             |     | $                |   917 |     | $                                                    |   495 |     | $                                   | 422 |     | $                               |  — |
+| Corporate bonds and other fixed-income securities            |     |                  |   493 |     |                                                      |     — |     |                                     | 493 |     |                                 |  — |
+| Total fixed-income securities                                |     |                  | 1,410 |     |                                                      |   495 |     |                                     | 915 |     |                                 |  — |
+| Cash and cash equivalents                                    |     |                  |   621 |     |                                                      |   621 |     |                                     |   — |     |                                 |  — |
+| Other                                                        |     |                  |    -2 |     |                                                      |     — |     |                                     |  -2 |     |                                 |  — |
+| Certain insurance contracts                                  |     |                  |    19 |     |                                                      |     — |     |                                     |   — |     |                                 | 19 |
+| Fair value excluding investments measured at net asset value |     |                  | 2,048 |     | $                                                    | 1,116 |     | $                                   | 913 |     | $                               | 19 |
+| Investments measured at net asset value(a)                   |     |                  | 2,178 |     |                                                      |       |     |                                     |     |     |                                 |    |
+| Total plan assets at fair value                              |     | $                | 4,226 |     |                                                      |       |     |                                     |     |     |                                 |    |

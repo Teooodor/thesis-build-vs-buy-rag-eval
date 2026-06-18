@@ -1,0 +1,24 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Crypto assets held as collateral are initially recorded at cost and are subsequently remeasured at fair value with changes in fair value recognized in Transaction expense in the Consolidated Statements of Operations. Fair value is measured using quoted crypto asset prices within the Company’s principal market at the time of measurement. Crypto assets held as collateral includes collateral within the Company’s control and may exceed the required contractual amounts. Crypto assets held as collateral are derecognized from the Consolidated Balance Sheets when the collateral is returned to the borrower or when the collateral is sold or rehypothecated. Gains and losses at the time of derecognition are determined on a weighted average cost basis.
+
+<div align='center'>126</div>
+
+{127}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+Obligation to return collateral in the form of crypto assets is accounted for as a hybrid instrument, with a liability host contract that contains an embedded derivative based on the changes in fair value of the underlying crypto asset. The gain or loss on remeasurement of the Obligation to return collateral is recorded in Transaction expense.
+
+See Note 23. Supplemental Disclosures of Cash Flow Information for details on flows of non-cash collateral, including crypto assets.
+
+Borrowings and related collateral
+
+To facilitate institutional financing loans, the Company may borrow fiat, payment stablecoins and crypto assets from third parties.
+
+Payment stablecoins borrowed by the Company that have not been subsequently sold or rehypothecated are recognized within Cash and cash equivalents with a corresponding liability in Short-term borrowings in the Consolidated Balance Sheets.
+
+Crypto assets borrowed by the Company are recorded in Crypto assets borrowed, and the associated liabilities are recorded in Short-term borrowings in the Consolidated Balance Sheets.
+
+Crypto assets borrowed are initially recorded at cost and are subsequently remeasured at fair value at the end of each reporting period, with changes in fair value recognized in Transaction expense in the Consolidated Statements of Operations. Fair value is measured using quoted crypto asset prices within the Company’s principal market at the time of measurement. Crypto assets borrowed are derecognized from the Consolidated Balance Sheets when they are used to originate loans with customers, in which case they are recorded as Loan receivables in the Consolidated Balance Sheets, or when they are repaid to third parties. Gains and losses at the time of derecognition are determined using the specific identification method.

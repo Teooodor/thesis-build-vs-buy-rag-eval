@@ -1,0 +1,17 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+Note: Each scenario assumes that the rate change will occur instantaneously. Changes in interest rates for maturities between the overnight rate and the 10-year rate are interpolated. The interest rate exposure in the table above assumes no change in deposit size or mix from the baseline forecast included in the different interest rate scenarios presented. As a result, in higher interest rate scenarios, customer activity resulting in a shift from non-interest-bearing and low interest rate deposit products to higher-yielding deposits would reduce the expected benefit to net interest income. Conversely, in lower interest rate scenarios, customer activity resulting in a shift from higher-yielding deposits to non-interest-bearing and low interest rate deposit products would reduce the expected decrease to net interest income.
+
+(1) The “parallel shift” impact of $1,402 million consists of the following top five non-U.S. dollar currencies as of December 31, 2025 by absolute size: approximately $(0.4) billion from the euro, approximately $0.2 billion each from the British pound sterling and Swiss franc and $0.1 billion each from the Singapore dollar and Hong Kong dollar. The remaining balance is spread across more than 30 additional currencies.
+
+(2) Includes the effect of changes in interest rates on AOCI related to investment securities, cash flow hedges and pension plans.
+
+As presented in the table above, the estimated impact to Citi’s net interest income is larger in the short end compared to the long end as Citi’s Banking Book has relatively higher interest rate exposure to the short end of the yield curve. For the U.S. dollar, exposure to downward rate shocks is larger in magnitude than to upward rate shocks. This is because of the lower benefit to net interest income from Citi’s deposit base at higher rate levels, as well as the prepayment effects on mortgage loans and mortgage-backed securities.
+
+The magnitude of the impact to AOCI is greater in the short end compared to the long end. This is because Citi’s investment portfolio is more sensitive to shorter-term rates and pension liabilities are more sensitive at intermediate-term maturities.
+
+<div align='center'>100</div>
+
+{100}------------------------------------------------
+
+Changes in Foreign Exchange Rates—Impacts on AOCI

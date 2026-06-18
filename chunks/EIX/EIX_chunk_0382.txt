@@ -1,0 +1,12 @@
+[Company: EDISON INTERNATIONAL | Ticker: EIX | Filing: 10-K]
+
+#### CAISO Wholesale Energy Market
+The CAISO operates a wholesale energy market primarily in California through which competing electricity generators offer their electricity output to market participants, including electricity retailers. The CAISO schedules power in hourly increments with hourly prices through a day-ahead market in California and schedules power in fifteen-minute and five-minute increments with fifteen-minute and five-minute prices through two real-time markets that cover California and portions of ten neighboring states through the Western Energy Imbalance Market. Both markets optimize energy procurement, ancillary service procurement, unit commitment and congestion management. SCE participates in the day-ahead and real-time markets for the sale of its own generation and generation under contract and for purchases for its load requirements. In December 2023, the FERC approved an Extended Day-Ahead Market ("EDAM"), giving utilities outside the CAISO the option of joining a centralized day-ahead market run by the CAISO. The EDAM, which is currently scheduled to go-live in May 2026, gives utilities an opportunity to lock in energy prices a day in advance, and thereby substantially avoid volatility in the real-time energy market.
+
+<div align='center'>128</div>
+
+{136}------------------------------------------------
+
+Table of C ontents
+
+The CPUC's Resource Adequacy program imposes resource adequacy requirements on load-serving entities like SCE that are designed to provide sufficient resources to the CAISO to ensure the safe and reliable operation of the grid in real time. All load-serving entities are responsible for meeting the system resource adequacy requirements for the load they serve, plus an additional amount that is referred to as a planning reserve margin. The CPUC has also adopted a central procurement structure in SCE's distribution service area for local resource adequacy that transfers the responsibility for procuring local resource adequacy from other local load-serving entities to SCE as a central procurement entity ("CPE") for its distribution service area. Under this structure, while SCE procures local resource adequacy to meet the local resource adequacy requirement for its distribution service area, other load-serving entities can also procure their own local resources. Load-serving entities ("LSE") that procure their own local resources can sell the capacity to the CPE, and utilize the resources.

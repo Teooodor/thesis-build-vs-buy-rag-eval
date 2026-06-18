@@ -1,0 +1,17 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+| Year Ended April 30, 2023                        |     | Pre-Tax |     |     | Tax |    |     | Net |     |
+|:-------------------------------------------------|:----|:--------|----:|:----|:----|---:|:----|:----|----:|
+| Currency translation adjustments:                |     |         |     |     |     |    |     |     |     |
+| Net gain (loss) on currency translation          |     | $       | 135 |     | $   |  — |     | $   | 135 |
+| Reclassification to earnings                     |     |         |   — |     |     |  — |     |     |   — |
+| Other comprehensive income (loss), net           |     |         | 135 |     |     |  — |     |     | 135 |
+| Cash flow hedge adjustments:                     |     |         |     |     |     |    |     |     |     |
+| Net gain (loss) on hedging instruments           |     |         |   3 |     |     | -1 |     |     |   2 |
+| Reclassification to earnings1                    |     |         | -37 |     |     |  8 |     |     | -29 |
+| Other comprehensive income (loss), net           |     |         | -34 |     |     |  7 |     |     | -27 |
+| Postretirement benefits adjustments:             |     |         |     |     |     |    |     |     |     |
+| Net actuarial gain (loss) and prior service cost |     |         | -26 |     |     |  6 |     |     | -20 |
+| Reclassification to earnings2                    |     |         |  38 |     |     | -9 |     |     |  29 |
+| Other comprehensive income (loss), net           |     |         |  12 |     |     | -3 |     |     |   9 |
+| Total other comprehensive income (loss), net     |     | $       | 113 |     | $   |  4 |     | $   | 117 |

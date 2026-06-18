@@ -1,0 +1,21 @@
+[Company: KIMCO REALTY CORP | Ticker: KIM | Filing: 10-K]
+
+<div align='center'>KIMCO REALTY CORPORATION AND SUBSIDIARIES AND KIMCO REALTY OP, LLC AND SUBSIDIARIES
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS, continued</div>
+
+The significant assumptions underlying the determination of fair values using Monte Carlo simulations for the Performance-Based LTIP Units granted during theyears ended December 31, 2025 and 2024 were as follows:
+
+|                           |     |   |  2025 |   |     |   |  2024 |   |
+|:--------------------------|:----|:--|------:|:--|:----|:--|------:|:--|
+| Stock price               |     | $ | 19.98 |   |     | $ | 19.53 |   |
+| Dividend yield (1)        |     |   |     - |   |     |   |     - |   |
+| Risk-free interest rate   |     |   |  3.52 | % |     |   |  4.39 | % |
+| Volatility (2)            |     |   | 26.07 | % |     |   | 28.85 | % |
+| Term of the award (years) |     |   |  2.67 |   |     |   |  2.87 |   |
+
+(1) Total Shareholder Return, as used in the Performance-Based LTIP Unit computation, is measured based on cumulative dividend stock prices, and as such a zero percent dividend yield is utilized.
+
+(2) Volatility is based on the annualized standard deviation of the daily logarithmic returns on dividend-adjusted closing prices over the look-back period based on the term of the award.
+
+25. Income Taxes :

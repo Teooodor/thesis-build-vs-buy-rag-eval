@@ -1,0 +1,16 @@
+[Company: GARMIN LTD | Ticker: GRMN | Filing: 10-K]
+
+|                                                                                        |     | Fiscal Year Ended | December 27, 2025 |     |   | December 28, 2024 |     |   | December 30, 2023 |
+|:---------------------------------------------------------------------------------------|:----|:------------------|------------------:|:----|:--|------------------:|:----|:--|------------------:|
+| Numerator:                                                                             |     |                   |                   |     |   |                   |     |   |                   |
+| Numerator for basic and diluted net income per share - net income                      |     | $                 |         1,663,887 |     | $ |         1,411,436 |     | $ |         1,289,636 |
+| Denominator (in thousands):                                                            |     |                   |                   |     |   |                   |     |   |                   |
+| Denominator for basic net income per share – weighted-average common shares            |     |                   |           192,467 |     |   |           192,060 |     |   |           191,397 |
+| Effect of dilutive equity awards                                                       |     |                   |             1,149 |     |   |             1,221 |     |   |               661 |
+| Denominator for diluted net income per share – adjusted weighted-average common shares |     |                   |           193,616 |     |   |           193,281 |     |   |           192,058 |
+| Basic net income per share                                                             |     | $                 |              8.65 |     | $ |              7.35 |     | $ |              6.74 |
+| Diluted net income per share                                                           |     | $                 |              8.59 |     | $ |              7.30 |     | $ |              6.71 |
+
+4. Marketable Securities
+
+ASC Topic 820,Fair Value Measurements and Disclosures,defines fair value as the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date (exit price). The accounting guidance classifies the inputs used to measure fair value into the following hierarchy:

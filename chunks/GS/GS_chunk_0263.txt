@@ -1,0 +1,22 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                                
+ Year Ended December 2025                     |     |   |         | Standardized |   |         | Advanced |
+|:---------------------------------------------|:----|:--|--------:|:-------------|:--|--------:|:---------|
+| CET1 capital                                 |     |   |         |              |   |         |          |
+| Beginning balance                            |     | $ | 103,065 |              | $ | 103,065 |          |
+| Change in:                                   |     |   |         |              |   |         |          |
+| Common shareholders’ equity                  |     |   |   1,076 |              |   |   1,076 |          |
+| Impact of CECL transition                    |     |   |    -276 |              |   |    -276 |          |
+| Deduction for goodwill                       |     |   |     -85 |              |   |     -85 |          |
+| Deduction for identifiable intangible assets |     |   |      -4 |              |   |      -4 |          |
+| Other adjustments                            |     |   |     521 |              |   |     521 |          |
+| Ending balance                               |     | $ | 104,297 |              | $ | 104,297 |          |
+| Tier 1 capital                               |     |   |         |              |   |         |          |
+| Beginning balance                            |     | $ | 115,647 |              | $ | 115,647 |          |
+| Change in:                                   |     |   |         |              |   |         |          |
+| CET1 capital                                 |     |   |   1,232 |              |   |   1,232 |          |
+| Preferred stock                              |     |   |   1,900 |              |   |   1,900 |          |
+| Deduction for investments in covered funds   |     |   |     165 |              |   |     165 |          |
+| Other adjustments                            |     |   |      -1 |              |   |      -1 |          |
+| Ending balance                               |     |   | 118,943 |              |   | 118,943 |          |

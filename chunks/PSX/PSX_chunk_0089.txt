@@ -1,0 +1,24 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+#### Risk Management and Strategy
+As part of our ERM program, we conduct an annual evaluation of cybersecurity risks and share the results with management and the A&FC. The CISO and internal subject-matter experts review scenarios, such as data theft, cash theft, widespread outages, and business disruptions, and the potential consequences. We maintain a continuous monitoring program to detect and respond to potential threats in near real time. Log data from technical controls are collected, aggregated, and correlated in a Security Information and Event Management (SIEM) system that identifies and categorizes events and analyzes them. If the SIEM identifies a potential security event, it can direct controls to stop the activity and generate alerts for detection and response. Alerts are monitored by a managed security service provider that augments our dedicated internal Security Operations Center team.
+
+Third‑Party Risk Management
+
+We operate a third‑party risk management (TPRM) program to identify, assess, monitor, and mitigate risks associated with third‑party relationships, including cybersecurity risks. The TPRM program is designed to help confirm that appropriate controls and measures are in place to manage potential risks and vulnerabilities associated with third parties.
+
+<div align='center'>36</div>
+
+{38}------------------------------------------------
+
+Our policies and procedures govern the lifecycle from initial due diligence, selection, and contracting through oversight and termination, and include provisions to address security incident notification and cooperation when appropriate.
+
+Audit and Third-party Assessments
+
+Our Internal Audit organization conducts audits across our information technology and operational technology environments to evaluate compliance with information security policies and standards. Process control network assurance audits are conducted on a risk‑based rotating schedule, providing coverage across each major operational business area at intervals no greater than five years. We also engage external cybersecurity experts to conduct assessments, penetration testing, and cybersecurity maturity assessments.
+
+Incident Response
+
+Our ECIRP provides a documented framework for responding to cybersecurity incidents, including investigating, containing, documenting, and mitigating incidents, with defined reporting to senior management and other key stakeholders and escalation to the Board, when appropriate.
+
+Materiality and Disclosure Practices

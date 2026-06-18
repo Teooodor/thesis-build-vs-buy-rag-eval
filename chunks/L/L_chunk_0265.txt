@@ -1,0 +1,13 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+| December 31                           |     | 2025                        |     |     |       |     |                      |   |     |            |     | 2024                        |       |     |                      |   |
+|:--------------------------------------|:----|:----------------------------|----:|:----|:------|:----|:---------------------|--:|:----|:-----------|:----|:----------------------------|------:|:----|:---------------------|--:|
+|                                       |     | Contractual/Notional Amount |     |     |       |     | Estimated Fair Value |   |     |            |     | Contractual/Notional Amount |       |     | Estimated Fair Value |   |
+|                                       |     |                             |     |     | Asset |     |                      |   |     | -Liability |     | Asset                       |       |     | -Liability           |   |
+| (In millions)                         |     |                             |     |     |       |     |                      |   |     |            |     |                             |       |     |                      |   |
+| Without hedge designation:            |     |                             |     |     |       |     |                      |   |     |            |     |                             |       |     |                      |   |
+| Equity markets:                       |     |                             |     |     |       |     |                      |   |     |            |     |                             |       |     |                      |   |
+| Options - purchased                   |     | $                           |  98 |     |       |     | $                    | 1 |     |            |     | $                           |   268 |     | $                    | 2 |
+| Futures - short                       |     |                             | 249 |     |       |     |                      | 2 |     |            |     |                             |   167 |     |                      | 1 |
+| Warrants                              |     |                             |   1 |     |       |     |                      | 2 |     |            |     |                             |     1 |     |                      | 1 |
+| Interest rate swaps                   |     |                             | 473 |     |       |     |                      |   |     |            |     |                             |   300 |     |                      | 4 |

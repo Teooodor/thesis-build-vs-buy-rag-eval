@@ -1,0 +1,17 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+| Accounts payable                                                                 |               |                         |     11 |     |   |     91 |     |   |     61 |
+| Progress collections and deferred income                                         |               |                         |    -58 |     |   |    273 |     |   |  1,639 |
+| Contract and other deferred assets                                               |               |                         |    323 |     |   |    -96 |     |   |   -211 |
+| Other operating items, net                                                       |               |                         |   -319 |     |   |     17 |     |   |    420 |
+| Net cash flows provided by operating activities                                  |               |                         |  3,810 |     |   |  3,332 |     |   |  3,062 |
+| Cash flows from investing activities:                                            |               |                         |        |     |   |        |     |   |        |
+| Expenditures for capital assets                                                  |               |                         | -1,273 |     |   | -1,278 |     |   | -1,224 |
+| Proceeds from disposal of assets                                                 |               |                         |    195 |     |   |    203 |     |   |    208 |
+| Proceeds from sale of equity securities                                          |               |                         |      1 |     |   |     92 |     |   |    372 |
+| Proceeds from business dispositions                                              |               |                         |      — |     |   |      — |     |   |    293 |
+| Net cash paid for acquisitions                                                   |               |                         |   -830 |     |   |      — |     |   |   -301 |
+| Other investing items, net                                                       |               |                         |   -137 |     |   |    -33 |     |   |   -165 |
+| Net cash flows used in investing activities                                      |               |                         | -2,044 |     |   | -1,016 |     |   |   -817 |
+| Cash flows from financing activities:                                            |               |                         |        |     |   |        |     |   |        |
+| Repayment of long-term debt                                                      |               |                         |      — |     |   |   -143 |     |   |   -651 |

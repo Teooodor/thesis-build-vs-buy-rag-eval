@@ -1,0 +1,23 @@
+[Company: FISERV INC | Ticker: FISV | Filing: 10-K]
+
+Significant components of deferred tax assets and liabilities consisted of the following:
+
+|                                              | (In millions) | December 31, |   2025 |     |   |   2024 |
+|:---------------------------------------------|:--------------|:-------------|-------:|:----|:--|-------:|
+| Accrued expenses                             |               | $            |    132 |     | $ |    167 |
+| Share-based compensation                     |               |              |     80 |     |   |     93 |
+| Net operating loss and credit carry-forwards |               |              |    986 |     |   |    586 |
+| Leasing liabilities                          |               |              |    177 |     |   |    258 |
+| Other                                        |               |              |    362 |     |   |    215 |
+| Subtotal                                     |               |              |  1,737 |     |   |  1,319 |
+| Valuation allowance                          |               |              |   -420 |     |   |   -404 |
+| Total deferred tax assets                    |               |              |  1,317 |     |   |    915 |
+| Capitalized software development costs       |               |              |   -158 |     |   |   -219 |
+| Intangible assets                            |               |              | -1,517 |     |   | -1,728 |
+| Property and equipment                       |               |              |   -166 |     |   |   -278 |
+| Capitalized commissions                      |               |              |   -101 |     |   |   -108 |
+| Investments in joint ventures                |               |              |   -250 |     |   |   -392 |
+| Leasing right-of-use assets                  |               |              |   -139 |     |   |   -220 |
+| Other                                        |               |              |   -355 |     |   |   -371 |
+| Total deferred tax liabilities               |               |              | -2,686 |     |   | -3,316 |
+| Total                                        |               | $            | -1,369 |     | $ | -2,401 |

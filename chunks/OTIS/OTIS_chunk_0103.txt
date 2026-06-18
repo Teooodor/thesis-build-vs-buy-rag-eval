@@ -1,0 +1,16 @@
+[Company: Otis Worldwide Corp | Ticker: OTIS | Filing: 10-K]
+
+| (dollars in millions)                                                                  
+ Highland Balance Sheet - Standalone and Unconsolidated                                 |     | As of December 31, 
+ 2025               |     |        |     | 2024 |     |        |
+|:---------------------------------------------------------------------------------------|:----|:-------------------|:----|-------:|:----|:-----|:----|-------:|
+| Current assets (intercompany receivables from non-guarantor subsidiaries)              |     | $                  |     |      — |     | $    |     |      — |
+| Current assets (excluding intercompany receivables from non-guarantor subsidiaries)    |     |                    |     |      — |     |      |     |      — |
+| Noncurrent assets (investments in consolidated subsidiaries)                           |     |                    |     | 15,711 |     |      |     | 15,711 |
+| Noncurrent assets (intercompany receivables from non-guarantor subsidiaries)           |     |                    |     |    470 |     |      |     |    460 |
+| Noncurrent assets (excluding investments in consolidated subsidiaries)                 |     |                    |     |      — |     |      |     |      — |
+| Current liabilities (intercompany payables to non-guarantor subsidiaries)              |     |                    |     |      — |     |      |     |      — |
+| Current liabilities (excluding intercompany payables to non-guarantor subsidiaries)    |     |                    |     |    708 |     |      |     |      4 |
+| Current liabilities (intercompany payables from non-guarantor subsidiaries)            |     |                    |     |     20 |     |      |     |      9 |
+| Noncurrent liabilities (intercompany payables to non-guarantor subsidiaries)           |     |                    |     |  4,174 |     |      |     |  3,513 |
+| Noncurrent liabilities (excluding intercompany payables to non-guarantor subsidiaries) |     |                    |     |  1,577 |     |      |     |  2,017 |

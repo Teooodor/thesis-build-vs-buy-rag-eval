@@ -1,0 +1,11 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| TABLE 33: NET INTEREST INCOME SENSITIVITY |     | December 31, 2025  |     |     |                      |      |     |       |      |     | December 31, 2024  |     |     |                      |      |     |       |      |
+|:------------------------------------------|:----|:-------------------|----:|:----|:---------------------|-----:|:----|:------|-----:|:----|:-------------------|----:|:----|:---------------------|-----:|:----|:------|-----:|
+| (In millions)                             |     | U.S. Dollar        |     |     | All Other Currencies |      |     | Total |      |     | U.S. Dollar        |     |     | All Other Currencies |      |     | Total |      |
+| Rate change:                              |     | Benefit (Exposure) |     |     |                      |      |     |       |      |     | Benefit (Exposure) |     |     |                      |      |     |       |      |
+| Parallel shifts:                          |     |                    |     |     |                      |      |     |       |      |     |                    |     |     |                      |      |     |       |      |
+| +100 bps shock                            |     | $                  |  82 |     | $                    |  236 |     | $     |  318 |     | $                  |  19 |     | $                    |  292 |     | $     |  311 |
+| –100 bps shock                            |     |                    | -84 |     |                      | -218 |     |       | -302 |     |                    | -16 |     |                      | -254 |     |       | -270 |
+| Steeper yield curve:                      |     |                    |     |     |                      |      |     |       |      |     |                    |     |     |                      |      |     |       |      |
+| +100 bps shift in long-end rates(1)       |     |                    |  12 |     |                      |   16 |     |       |   28 |     |                    |  28 |     |                      |   22 |     |       |   50 |

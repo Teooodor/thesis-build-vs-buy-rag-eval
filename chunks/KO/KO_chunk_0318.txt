@@ -1,0 +1,24 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+| Description of AOCI Component                         
+ Foreign currency translation adjustments:             |     | Financial Statement Line Item Impacted |     |   |     | Amount Reclassified from AOCI |
+|:------------------------------------------------------|:----|:---------------------------------------|:----|:--|----:|:------------------------------|
+| Divestitures1,2                                       |     | Other income (loss) — net              |     | $ | 506 |                               |
+|                                                       |     | Income before income taxes             |     |   | 506 |                               |
+|                                                       |     | Income taxes                           |     |   |  -2 |                               |
+|                                                       |     | Consolidated net income                |     | $ | 504 |                               |
+| Derivatives:                                          |     |                                        |     |   |     |                               |
+| Foreign currency contracts                            |     | Net operating revenues                 |     | $ | 247 |                               |
+| Foreign currency and commodity contracts              |     | Cost of goods sold                     |     |   |  -1 |                               |
+| Foreign currency and interest rate contracts          |     | Interest expense                       |     |   |   7 |                               |
+| Foreign currency contracts                            |     | Other income (loss) — net              |     |   | -70 |                               |
+|                                                       |     | Income before income taxes             |     |   | 183 |                               |
+|                                                       |     | Income taxes                           |     |   | -44 |                               |
+|                                                       |     | Consolidated net income                |     | $ | 139 |                               |
+| Available-for-sale debt securities:                   |     |                                        |     |   |     |                               |
+| Sale of debt securities                               |     | Other income (loss) — net              |     | $ |   2 |                               |
+|                                                       |     | Income before income taxes             |     |   |   2 |                               |
+|                                                       |     | Income taxes                           |     |   |   — |                               |
+|                                                       |     | Consolidated net income                |     | $ |   2 |                               |
+| Pension and other postretirement benefit liabilities: |     |                                        |     |   |     |                               |
+| Divestitures1                                         |     | Other income (loss) — net              |     | $ |  -2 |                               |

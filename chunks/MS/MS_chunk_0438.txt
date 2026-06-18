@@ -1,0 +1,25 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Protection Purchased with CDS
+
+|                           | $ in billions | Notional |           At 
+ December 31, 
+         2025 |     |   |           At 
+ December 31, 
+         2024 |
+|:--------------------------|:--------------|:---------|-------------:|:----|:--|-------------:|
+| Single name               |               | $        |          172 |     | $ |          156 |
+| Index and basket          |               |          |          232 |     |   |          193 |
+| Tranched index and basket |               |          |           32 |     |   |           28 |
+| Total                     |               | $        |          436 |     | $ |          377 |
+
+|                           | $ in millions | Fair Value Asset (Liability) |           At 
+ December 31, 
+         2025 |     |   |           At 
+ December 31, 
+         2024 |
+|:--------------------------|:--------------|:-----------------------------|-------------:|:----|:--|-------------:|
+| Single name               |               | $                            |       -3,363 |     | $ |       -2,693 |
+| Index and basket          |               |                              |       -1,209 |     |   |         -654 |
+| Tranched index and basket |               |                              |       -1,000 |     |   |         -962 |
+| Total                     |               | $                            |       -5,572 |     | $ |       -4,309 |

@@ -1,0 +1,17 @@
+[Company: UDR, Inc. | Ticker: UDR | Filing: 10-K]
+
+Given the prevalence of cybersecurity threats, cybersecurity represents a critical component of the Company’s overall approach to risk management. The Company’s cybersecurity policies, standards and practices are into the Company’s enterprise risk management (“ERM”) approach, and cybersecurity risks are among the core enterprise risks that are subject to oversight by the Company’s Board of Directors (the “Board”). The Company’s cybersecurity policies, standards and practices are derived from recognized frameworks established by the National Institute of Standards and Technology (“NIST”) and other applicable industry standards. In 2025, the Company was audited against a set of critical in scope systems using the NIST Cybersecurity Framework with no findings identified. The Company plans to continue to obtain a NIST compliance audit on an annual basis. Many members of the Company’s cybersecurity team are certified by and have received training from the International Information Security Consortium (“IISC”). The Company generally approaches cybersecurity threats through a cross-functional, multilayered approach, with specific the goals of: (i) identifying, attempting to prevent and mitigating cybersecurity threats to the Company; (ii) preserving the confidentiality, security and availability of the information that we collect and store to use in our business; (iii) protecting the Company’s intellectual property; (iv) protecting personally identifiable data and maintaining the confidence of our customers, clients and business partners; and (v) providing appropriate public disclosure of cybersecurity risks and incidents when required.
+
+Risk Management and Strategy
+
+Consistent with overall ERM policies and practices, the Company’s cybersecurity program focuses on the following areas:
+
+| ● | Vigilance: The Company operates cybersecurity threat functions 24/7 with the specific goal of identifying, attempting to prevent and mitigating cybersecurity threats and responding to cybersecurity incidents in accordance with our established incident response and recovery plans. |
+
+31
+
+{33}------------------------------------------------
+
+| ● | Systems Safeguards: The Company deploys systems safeguards that are designed to protect the Company’s information systems from cybersecurity threats, including firewalls, intrusion prevention and detection systems, anti-malware functionality and access controls, which are evaluated and improved through ongoing vulnerability assessments and cybersecurity threat intelligence. |
+
+| ● | Collaboration: The Company utilizes collaboration mechanisms established with public and private entities, including intelligence and enforcement agencies, industry groups and third-party service providers, to identify, assess and respond to cybersecurity risks. |

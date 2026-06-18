@@ -1,0 +1,16 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| Dollars in millions                                           
+ Unrealized gains (losses) on available for sale securities    |     | Twelve Months Ended December 31, 
+ 2025                             |      |     | 2024 |        |     | 2023 |      |     | Affected Line Item in the Consolidated Statement of Income   |
+|:--------------------------------------------------------------|:----|:---------------------------------|-----:|:----|:-----|-------:|:----|:-----|-----:|:----|:-------------------------------------------------------------|
+| Realized losses                                               |     | $                                |    — |     | $    | -1,863 |     | $    |   -4 |     | Net securities gains (losses)                                |
+|                                                               |     |                                  |    — |     |      | -1,863 |     |      |   -4 |     | Income (loss) from continuing operations before income taxes |
+|                                                               |     |                                  |    — |     |      |   -445 |     |      |   -1 |     | Income taxes                                                 |
+|                                                               |     | $                                |    — |     | $    | -1,418 |     | $    |   -3 |     | Income (loss) from continuing operations                     |
+| Unrealized gains (losses) on derivative financial instruments |     |                                  |      |     |      |        |     |      |      |     |                                                              |
+| Interest rate                                                 |     | $                                | -358 |     | $    |   -733 |     | $    | -956 |     | Interest income — Loans                                      |
+| Interest rate                                                 |     |                                  |   -2 |     |      |     -2 |     |      |   -2 |     | Interest expense — Long-term debt                            |
+| Interest rate                                                 |     |                                  |    — |     |      |      — |     |      |    5 |     | Investment banking and debt placement fees                   |
+|                                                               |     |                                  | -360 |     |      |   -735 |     |      | -953 |     | Income (loss) from continuing operations before income taxes |
+|                                                               |     |                                  |  -87 |     |      |   -176 |     |      | -228 |     | Income taxes                                                 |

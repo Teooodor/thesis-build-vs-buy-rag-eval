@@ -1,0 +1,20 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+| LIABILITIES AND SHAREHOLDERS' EQUITY                   |     |          |         |     |          |         |
+| Current Liabilities:                                   |     |          |         |     |          |         |
+| Accounts Payable                                       |     | $        |   1,149 |     | $        |   1,118 |
+| Labor and Fringe Benefits Payable                      |     |          |     532 |     |          |     480 |
+| Casualty, Environmental and Other Reserves (Note 5)    |     |          |     184 |     |          |     149 |
+| Current Maturities of Long-term Debt (Note 10)         |     |          |     708 |     |          |     606 |
+| Income and Other Taxes Payable                         |     |          |     118 |     |          |     508 |
+| Interest Payable                                       |     |          |     170 |     |          |     172 |
+| Other Current Liabilities                              |     |          |     272 |     |          |     243 |
+| Total Current Liabilities                              |     |          |   3,133 |     |          |   3,276 |
+| Casualty, Environmental and Other Reserves (Note 5)    |     |          |     295 |     |          |     313 |
+| Long-term Debt (Note 10)                               |     |          |  18,165 |     |          |  17,897 |
+| Deferred Income Taxes - Net (Note 12)                  |     |          |   7,914 |     |          |   7,725 |
+| Long-term Lease Liability (Note 7)                     |     |          |     479 |     |          |     486 |
+| Other Long-term Liabilities                            |     |          |     536 |     |          |     560 |
+| Total Liabilities                                      |     |          |  30,522 |     |          |  30,257 |
+| Shareholders' Equity:                                  |     |          |         |     |          |         |
+| Common Stock, $1Par Value (Note 3)                     |     |          |   1,860 |     |          |   1,900 |

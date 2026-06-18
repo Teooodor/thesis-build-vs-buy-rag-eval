@@ -1,0 +1,15 @@
+[Company: REALTY INCOME CORP | Ticker: O | Filing: 10-K]
+
+| CASH FLOWS FROM OPERATING ACTIVITIES                                    |     | Years ended December 31, 
+ 2025                     |             |     | 2024 |             |     | 2023 |             |
+|:------------------------------------------------------------------------|:----|:-------------------------|------------:|:----|:-----|------------:|:----|:-----|------------:|
+| Net income                                                              |     | $                        |   1,069,783 |     | $    |     867,341 |     | $    |     876,914 |
+| Adjustments to net income:                                              |     |                          |             |     |      |             |     |      |             |
+| Depreciation and amortization                                           |     |                          |   2,524,200 |     |      |   2,395,644 |     |      |   1,895,177 |
+| Amortization of share-based compensation                                |     |                          |      30,770 |     |      |      57,493 |     |      |      26,227 |
+| Non-cash revenue adjustments                                            |     |                          |    -121,989 |     |      |    -116,017 |     |      |     -62,029 |
+| Amortization of net discounts (premiums) on mortgages payable           |     |                          |         287 |     |      |          30 |     |      |     -12,803 |
+| Amortization of net discounts (premiums) on notes payable               |     |                          |       6,782 |     |      |      -3,309 |     |      |     -60,657 |
+| Amortization of deferred financing costs                                |     |                          |      29,652 |     |      |      23,939 |     |      |      26,670 |
+| Foreign currency and unrealized derivative loss (gain), net             |     |                          |      54,947 |     |      |     -19,394 |     |      |      37,776 |
+| Non-cash interest expense (income)                                      |     |                          |       1,646 |     |      |      11,505 |     |      |      -7,189 |

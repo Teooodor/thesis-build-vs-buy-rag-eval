@@ -1,0 +1,21 @@
+[Company: NETFLIX INC | Ticker: NFLX | Filing: 10-K]
+
+| Deferred tax assets:                             |     | As of December 31, 
+ 2025               
+ (in thousands)     |           |     | 2024 |            |
+|:-------------------------------------------------|:----|:-------------------|----------:|:----|:-----|-----------:|
+| Stock-based compensation                         |     | $                  |   438,684 |     | $    |    440,889 |
+| Tax credits and net operating loss carryforwards |     |                    |   835,529 |     |      |    834,402 |
+| Capitalized research expenses                    |     |                    |   969,243 |     |      |  1,075,474 |
+| Accruals and reserves                            |     |                    |   370,568 |     |      |    152,142 |
+| Operating lease liabilities                      |     |                    |   520,170 |     |      |    522,489 |
+| OCI hedging losses                               |     |                    |   116,492 |     |      |          — |
+| Unrealized losses                                |     |                    |    41,988 |     |      |     12,157 |
+| Other                                            |     |                    |    29,426 |     |      |     18,197 |
+| Total deferred tax assets                        |     |                    | 3,322,100 |     |      |  3,055,750 |
+| Valuation allowance                              |     |                    |  -617,575 |     |      |   -540,272 |
+| Net deferred tax assets                          |     |                    | 2,704,525 |     |      |  2,515,478 |
+| Deferred tax liabilities:                        |     |                    |           |     |      |            |
+| Depreciation & amortization                      |     |                    |   -32,780 |     |      |   -370,709 |
+| Operating right-of-use lease assets              |     |                    |  -448,313 |     |      |   -449,661 |
+| OCI hedging gains                                |     |                    |         — |     |      |   -220,009 |

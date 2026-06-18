@@ -1,0 +1,12 @@
+[Company: Kenvue Inc. | Ticker: KVUE | Filing: 10-K]
+
+See Note 1, “Description of the Company and Summary of Significant Accounting Policies,” and Note 4, “Intangible Assets and Goodwill,” to the Consolidated Financial Statements included herein for further information regarding intangible assets and goodwill.
+
+#### Stock-Based Compensation
+We recognize compensation costs related to equity-based awards granted ratably over the requisite service period, which is the vesting period of the award, based on the estimated grant date fair value of the awards.
+
+The grant date fair value of each stock option granted is estimated on the grant date using the Black-Scholes option valuation model. The inputs used in determining the grant date fair value are the expected volatility, expected dividend yield, risk-free rate, and expected term.
+
+The grant date fair value of each RSU granted is equivalent to the closing price of our common stock on the New York Stock Exchange on the grant date.
+
+We grant PSUs, including those with both performance vesting conditions and market-based vesting conditions (the “Performance PSUs”). The grant date fair value of each Performance PSU granted, inclusive of the fair value associated with the achievement of the specified performance metrics and the relative total shareholder return goal, is estimated on the grant date using the Monte Carlo valuation model. The inputs used in determining the grant date fair value are the length of the performance period, the risk-free rate, and the stock prices, correlations, and expected volatility of the Company and the firms in the selected peer group. The payout of the Performance PSUs is assessed by determining the achievement of the specified performance metrics as well as by comparing the Company’s total shareholder return (“TSR”) during a three-year period to the respective TSR of companies in a selected performance peer group. Given the requirement to meet certain defined performance and market criteria, the recipient of a Performance PSU may earn a total payout ranging from 0% to 200% of the target award.

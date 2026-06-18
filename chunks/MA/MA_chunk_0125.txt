@@ -1,0 +1,28 @@
+[Company: Mastercard Inc | Ticker: MA | Filing: 10-K]
+
+The following provides additional information on our key metrics related to the payment network:
+
+• Domestic assessments are charges based on activity related to cards that carry the Company’s brands where the merchant country and the country of issuance are the same. These assessments are primarily driven by the domestic dollar volume of activity (e.g., domestic purchase volume, domestic cash volume) or the number of cards issued.
+
+• Cross-border assessments are charges based on activity related to cards that carry the Company’s brands where the merchant country and the country of issuance are different. These assessments are primarily driven by the cross-border dollar volume of activity (e.g., cross-border purchase volume, cross-border cash volume).
+
+• Transaction processing assessments are charges primarily driven by the number of switched transactions on our payment network. Switching activities include:
+
+◦ Authorization, the process by which a transaction is routed to the issuer for approval
+
+◦ Clearing, the determination and exchange of financial transaction information between issuers and acquirers after a transaction has been successfully conducted at the point of interaction
+
+◦ Settlement, which facilitates the determination and exchange of funds between parties
+
+These assessments can also include connectivity services and network access, which are based on the volume of data transmitted and the number of authorization and settlement messages.
+
+• Other network assessments are charges for licensing, implementation and other franchise fees.
+
+#### MASTERCARD 2025 FORM 10-K54
+{54}------------------------------------------------
+
+PART II
+
+ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+The following table provides a summary of our key metrics related to the payment network.

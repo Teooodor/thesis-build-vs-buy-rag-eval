@@ -1,0 +1,24 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+<div align='center'>111</div>
+
+{111}------------------------------------------------
+
+The provision (benefit) for income taxes is comprised of:
+
+|                                             |     | Year Ended December 31, | 2025 |     |   | 2024 |     |   |   2023 |
+|:--------------------------------------------|:----|:------------------------|-----:|:----|:--|-----:|:----|:--|-------:|
+|                                             |     | -in millions            |      |     |   |      |     |   |        |
+| Current income tax expense (benefit):       |     |                         |      |     |   |      |     |   |        |
+| U.S. federal                                |     | $                       |   10 |     | $ |  -25 |     | $ |     25 |
+| Non-U.S.                                    |     |                         |  290 |     |   |  277 |     |   |    208 |
+| U.S. state and local                        |     |                         |    6 |     |   |    5 |     |   |      3 |
+| Total current                               |     |                         |  306 |     |   |  257 |     |   |    236 |
+| Deferred income tax expense (benefit), net: |     |                         |      |     |   |      |     |   |        |
+| U.S. federal                                |     |                         |  -37 |     |   |  -67 |     |   |    -62 |
+| Non-U.S.                                    |     |                         |  435 |     |   |   35 |     |   | -2,091 |
+| U.S. state and local                        |     |                         |   -4 |     |   |   -2 |     |   |    -11 |
+| Total deferred                              |     |                         |  394 |     |   |  -34 |     |   | -2,164 |
+| Total income tax provision (benefit)        |     | $                       |  700 |     | $ |  223 |     | $ | -1,928 |
+
+Cash paid or withheld for income taxes by jurisdiction pursuant to the disclosure requirements of ASU 2023-09 for the year ended December 31, 2025 was:

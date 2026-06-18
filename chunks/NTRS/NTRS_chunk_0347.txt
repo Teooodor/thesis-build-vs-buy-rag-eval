@@ -1,0 +1,21 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+Collateral dependent nonaccrual loans that have been adjusted to fair value totaled $ 1.3million and $ 19.1million at December 31, 2025 and 2024, respectively.
+
+The following table presents the fair values of Northern Trust’s Level 3 assets that were adjusted to fair value on a nonrecurring basis during the year ended December 31, 2025 and 2024, as well as the valuation technique, significant unobservable inputs and quantitative information used to develop the significant unobservable inputs for such assets as of such dates.
+
+TABLE 49: LEVEL 3 NONRECURRING BASIS SIGNIFICANT UNOBSERVABLE INPUTS
+
+|                      |     | DECEMBER 31, 2025 |     |                 |     |                                                                                              |     |              |     |                               |
+|:---------------------|:----|:------------------|:----|:----------------|:----|:---------------------------------------------------------------------------------------------|:----|:-------------|:----|:------------------------------|
+| FINANCIAL INSTRUMENT |     | FAIR VALUE(1)     |     | VALUATION       
+ TECHNIQUE       |     | UNOBSERVABLE INPUTS                                                                          |     | INPUT VALUES |     | WEIGHTED-AVERAGE INPUT VALUES |
+| Loans                |     | $1.3 million      |     | Market Approach |     | Discount factor applied to real estate collateral-dependentloans to reflect realizable value |     | 40.0%        |     | 40.0%                         |
+
+(1) Includes a real estate collateral-dependent loan.
+
+|                      |     | DECEMBER 31, 2024 |     |                 |     |                                                                                               |     |              |     |                               |
+|:---------------------|:----|:------------------|:----|:----------------|:----|:----------------------------------------------------------------------------------------------|:----|:-------------|:----|:------------------------------|
+| FINANCIAL INSTRUMENT |     | FAIR VALUE(1)     |     | VALUATION       
+ TECHNIQUE       |     | UNOBSERVABLE INPUTS                                                                           |     | INPUT VALUES |     | WEIGHTED-AVERAGE INPUT VALUES |
+| Loans                |     | $19.1 million     |     | Market Approach |     | Discount factor applied to real estate collateral-dependent loans to reflect realizable value |     | 20.0%        |     | 20.0%                         |

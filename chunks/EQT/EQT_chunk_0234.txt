@@ -1,0 +1,21 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+Property, Plant and Equipment. The following table summarizes the Company's property, plant and equipment.
+
+|                                                                            |     | December 31, 
+ 2025         
+ (Thousands)  |            |     | 2024 |            |
+|:---------------------------------------------------------------------------|:----|:-------------|-----------:|:----|:-----|-----------:|
+| Oil and gas producing properties                                           |     | $            | 36,785,910 |     | $    | 33,549,913 |
+| Less: Accumulated depletion                                                |     |              | 14,344,974 |     |      | 12,489,317 |
+| Net oil and gas producing properties                                       |     |              | 22,440,936 |     |      | 21,060,596 |
+| Other upstream assets, at cost less accumulated depreciation               |     |              |     27,073 |     |      |     20,434 |
+| Net upstream assets                                                        |     |              | 22,468,009 |     |      | 21,081,030 |
+| Gathering assets                                                           |     |              |  8,677,011 |     |      |  8,067,556 |
+| Less: Accumulated depreciation                                             |     |              |    337,889 |     |      |    131,546 |
+| Net gathering assets                                                       |     |              |  8,339,122 |     |      |  7,936,010 |
+| Transmission and storage assets                                            |     |              |  2,751,815 |     |      |  2,667,352 |
+| Less: Accumulated depreciation                                             |     |              |    110,539 |     |      |     30,027 |
+| Net transmission and storage assets                                        |     |              |  2,641,276 |     |      |  2,637,325 |
+| Other property, plant and equipment, at cost less accumulated depreciation |     |              |    109,401 |     |      |     93,453 |
+| Net property, plant and equipment                                          |     | $            | 33,557,808 |     | $    | 31,747,818 |

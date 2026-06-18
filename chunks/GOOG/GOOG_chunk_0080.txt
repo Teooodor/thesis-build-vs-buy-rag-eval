@@ -1,0 +1,26 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+The following table presents segment operating income (loss) (in millions).
+
+|                              |     | Year Ended December 31, |    2024 |     |   |    2025 |
+|:-----------------------------|:----|:------------------------|--------:|:----|:--|--------:|
+| Operating income (loss):     |     |                         |         |     |   |         |
+| Google Services              |     | $                       | 121,263 |     | $ | 139,404 |
+| Google Cloud                 |     |                         |   6,112 |     |   |  13,910 |
+| Other Bets                   |     |                         |  -4,444 |     |   |  -7,515 |
+| Alphabet-level activities(1) |     |                         | -10,541 |     |   | -16,760 |
+| Total income from operations |     | $                       | 112,390 |     | $ | 129,039 |
+
+(1) Alphabet-level activities primarily reflect expenses related to our shared AI research and development.
+
+#### Google Services
+Google Services operating income increased $18.1 billion from 2024 to 2025. The increase in operating income was primarily driven by an increase in revenues, partially offset by an increase in expenses related to legal and other matters, TAC, and content acquisition costs.
+
+#### Google Cloud
+Google Cloud operating income increased $7.8 billion from 2024 to 2025. The increase in operating income was primarily driven by an increase in revenues, partially offset by increases in usage costs for technical infrastructure and employee compensation expenses.
+
+#### Other Bets
+Other Bets operating loss increased $3.1 billion from 2024 to 2025. The increase in operating loss was primarily driven by an increase in employee compensation expenses largely due to an increase in a valuation-based compensation charge related to Waymo.
+
+#### Other Income (Expense), Net
+The following table presents OI&E, (in millions):

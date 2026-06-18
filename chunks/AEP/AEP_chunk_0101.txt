@@ -1,0 +1,19 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| APCo                   |     |         |     |       |     |                     |     |                |       |     |                            |
+| Plant Name             |     |   Units |     | State |     | Fuel Type           |     | Net Maximum    
+ Capacity (MWs) |       |     |                 Year Plant 
+ or First Unit Commissioned |
+| Ceredo                 |     |       6 |     | WV    |     | Natural Gas         |     |                |   516 |     |                       2001 |
+| Dresden                |     |       3 |     | OH    |     | Natural Gas         |     |                |   665 |     |                       2012 |
+| Smith Mountain         |     |       5 |     | VA    |     | Pumped Storage      |     |                |   585 |     |                       1965 |
+| Amos                   |     |       3 |     | WV    |     | Steam - Coal        |     |                | 2,950 |     |                       1971 |
+| Mountaineer            |     |       1 |     | WV    |     | Steam - Coal        |     |                | 1,320 |     |                       1980 |
+| Clinch River           |     |       2 |     | VA    |     | Steam - Natural Gas |     |                |   465 |     |                       1958 |
+| Hydro (Various Plants) |     | Various |     | VA    |     | Hydro               |     |                |   158 |     |                  1906-1964 |
+| Hydro (Various Plants) |     | Various |     | WV    |     | Hydro               |     |                |    53 |     |                  1935-1938 |
+| Amherst                |     |      NA |     | VA    |     | Solar               |     |                |     5 |     |                       2023 |
+| Top Hat                |     |      NA |     | IL    |     | Wind                |     |                |   204 |     |                       2025 |
+| Total MWs              |     |         |     |       |     |                     |     |                | 6,921 |     |                            |
+
+NA Not applicable.

@@ -1,0 +1,22 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+At December 31, 2025, the following foreign currency derivatives were outstanding:
+
+|                                    |     | Pay          
+ Notional     |       |     | Pay Rate |     | Receive      
+ Notional     |       |     | Receive 
+ Rate    |     | Hedge          
+ Maturity Date  |     | Fair Value        
+ Gain (Loss) at    
+ December 31, 2025 |     |
+|:-----------------------------------|:----|:-------------|------:|:----|:---------|:----|:-------------|------:|:----|:--------|:----|:---------------|:----|:------------------|----:|
+|                                    |     | -in millions |       |     |          |     | -in millions |       |     |         |     |                |     | -in millions      |     |
+| Cash Flow Hedges of Existing Debt  |     |              |       |     |          |     |              |       |     |         |     |                |     |                   |     |
+| Southern Power                     |     | $            |   564 |     | 3.78%    |     | €            |   500 |     | 1.85%   |     | June 2026      |     | $                 |  17 |
+| Fair Value Hedges of Existing Debt |     |              |       |     |          |     |              |       |     |         |     |                |     |                   |     |
+| Southern Company parent            |     |              | 1,476 |     | 3.39%    |     |              | 1,250 |     | 1.88%   |     | September 2027 |     |                   | -18 |
+| Southern Company                   |     | $            | 2,040 |     |          |     | €            | 1,750 |     |         |     |                |     | $                 |  -1 |
+
+For cash flow hedges of foreign currency derivatives, the estimated pre-tax gains expected to be reclassified from AOCI to earnings for the year ending December 31, 2026 are $ 17million for Southern Power.
+
+Derivative Financial Statement Presentation and Amounts

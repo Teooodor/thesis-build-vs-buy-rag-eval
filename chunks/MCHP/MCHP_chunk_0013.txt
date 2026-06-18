@@ -1,0 +1,37 @@
+[Company: MICROCHIP TECHNOLOGY INC | Ticker: MCHP | Filing: 10-K]
+
+<div align='center'>5</div>
+
+{5}------------------------------------------------
+
+• large and small home appliances
+
+• medical devices
+
+• motor controls
+
+• portable computers and accessories
+
+• power supplies
+
+• residential and commercial security systems
+
+• robotics
+
+• routers and video surveillance systems
+
+• satellites
+
+• smart home, IoT and AI/ML edge devices
+
+• smart meters and energy monitoring
+
+• storage and server systems
+
+• touch control
+
+• wireless communication
+
+Embedded control systems typically incorporate a mixed-signal microcontroller, microprocessor or FPGA as the principal active, and sometimes sole, component. A mixed-signal microcontroller is a self-contained computer-on-a-chip consisting of a central processing unit, often with on-board non-volatile program memory for program storage, random access memory for data storage and various analog and digital input/output peripheral capabilities. In addition to the mixed-signal microcontroller, a complete embedded control system often incorporates application-specific software, various analog, mixed-signal, timing, connectivity, security and non-volatile memory components such as EEPROMs and Flash memory.
+
+Mixed-signal microcontrollers are primarily available in 8-bit through 32-bit architectures. In July 2024, we entered the 64-bit mixed-signal microprocessor market furthering our expansion beyond 32-bit architecture. 8-bit mixed-signal microcontrollers remain very cost-effective and easy to use for a wide range of high-volume embedded control applications and, as a result, continue to represent a significant portion of the overall mixed-signal microcontroller market. 16-bit and 32-bit mixed-signal microcontrollers provide higher performance and functionality, and are generally found in more complex embedded control applications. FPGAs are programmable integrated circuits that are used to implement complex logic functions and can be re-programmed at any time, allowing for multiple implementations and revisions during or after the customer system is manufactured. Some versions of FPGAs also include a mixed-signal microcontroller or microprocessor core to provide additional system on chip functionality to compute intensive tasks. Microprocessors integrate 32-bit (or above) central processing units (CPUs) with various high performance peripherals, such as communications and graphics, and execute code from external memory, typically dynamic random access memory. 64-bit microprocessors offer even greater computational power and are often utilized in applications requiring advanced processing capabilities, such as data-intensive tasks and sophisticated system operations such as Linux.

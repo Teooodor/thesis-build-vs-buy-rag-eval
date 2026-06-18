@@ -1,0 +1,18 @@
+[Company: COGNIZANT TECHNOLOGY SOLUTIONS CORP | Ticker: CTSH | Filing: 10-K]
+
+The following table summarizes the financial assets and (liabilities) measured at fair value on a recurring basis as of December 31, 2025:
+
+| (in millions)                                   
+ Cash equivalents:                               |     | Level 1 |    |     | Level 2 |     |     | Level 3 |   |     | Total |     |
+|:------------------------------------------------|:----|:--------|---:|:----|:--------|----:|:----|:--------|:--|:----|:------|----:|
+| Money market funds                              |     | $       | 24 |     | $       |   — |     | $       | — |     | $     |  24 |
+| Time deposits                                   |     |         |  — |     |         | 183 |     |         | — |     |       | 183 |
+| Short-term investments:                         |     |         |    |     |         |     |     |         |   |     |       |     |
+| Time deposits                                   |     |         |  — |     |         |   1 |     |         | — |     |       |   1 |
+| Equity investment security                      |     |         | 12 |     |         |   — |     |         | — |     |       |  12 |
+| Other current assets:                           |     |         |    |     |         |     |     |         |   |     |       |     |
+| Foreign exchange forward contracts              |     |         |  — |     |         |   3 |     |         | — |     |       |   3 |
+| Accrued expenses and other current liabilities: |     |         |    |     |         |     |     |         |   |     |       |     |
+| Foreign exchange forward contracts              |     |         |  — |     |         | -64 |     |         | — |     |       | -64 |
+| Other noncurrent liabilities:                   |     |         |    |     |         |     |     |         |   |     |       |     |
+| Foreign exchange forward contracts              |     |         |  — |     |         | -22 |     |         | — |     |       | -22 |

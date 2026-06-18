@@ -1,0 +1,26 @@
+[Company: TransDigm Group INC | Ticker: TDG | Filing: 10-K]
+
+<div align='center'>F-24</div>
+
+{78}------------------------------------------------
+
+The components of the deferred taxes consist of the following (in millions):
+
+|                                             |     |   | September 30, 2025 |     |   | September 30, 2024 |
+|:--------------------------------------------|:----|:--|-------------------:|:----|:--|-------------------:|
+| Deferred tax assets (liabilities):          |     |   |                    |     |   |                    |
+| Intangible assets                           |     | $ |             -1,012 |     | $ |             -1,008 |
+| Property, plant and equipment               |     |   |                -99 |     |   |               -101 |
+| Interest expense limitation                 |     |   |                419 |     |   |                279 |
+| Employee benefits                           |     |   |                131 |     |   |                115 |
+| Inventories                                 |     |   |                 99 |     |   |                 90 |
+| Capitalized research and development costs  |     |   |                 86 |     |   |                 73 |
+| Net operating losses                        |     |   |                 59 |     |   |                 52 |
+| Other                                       |     |   |                 14 |     |   |                 52 |
+| Total                                       |     |   |               -303 |     |   |               -448 |
+| Add: Valuation allowance                    |     |   |               -456 |     |   |               -318 |
+| Total net deferred tax assets (liabilities) |     | $ |               -759 |     | $ |               -766 |
+
+At September 30, 2025, the Company has state net operating loss carryforwards of approximately $ 780million, German net operating loss carryforwards of $ 66million and United Kingdom net operating loss carryforwards of approximately $ 93million that expire in various fiscal years from 2026to 2045. The Company has U.S. and non-U.S. tax credit carryforwards of $ 9million that expire beginning in fiscal year 2026.
+
+The deferred tax assets for the interest expense limitation, net operating losses, and tax credit carryforwards are reduced by a valuation allowance for the amount of such assets that the Company believes will not be realized.

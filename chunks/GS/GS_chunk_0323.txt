@@ -1,0 +1,15 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+|                  |     | Year Ended December 
+ 2025                |     |      |   |    |     |     | 2024 |     |   |     |      |   |    |     |
+|:-----------------|:----|:--------------------|----:|:-----|:--|---:|:----|:----|:-----|:----|:--|----:|:-----|:--|---:|:----|
+| $ in millions    |     |                     |     | High |   |    | Low |     |      |     |   |     | High |   |    | Low |
+| Categories       |     |                     |     |      |   |    |     |     |      |     |   |     |      |   |    |     |
+| Interest rates   |     | $                   |  92 |      | $ | 54 |     |     |      |     | $ | 121 |      | $ | 57 |     |
+| Equity prices    |     | $                   |  63 |      | $ | 36 |     |     |      |     | $ |  65 |      | $ | 25 |     |
+| Currency rates   |     | $                   |  55 |      | $ | 11 |     |     |      |     | $ |  47 |      | $ | 10 |     |
+| Commodity prices |     | $                   |  23 |      | $ | 11 |     |     |      |     | $ |  31 |      | $ | 12 |     |
+| Firmwide         |     |                     |     |      |   |    |     |     |      |     |   |     |      |   |    |     |
+| VaR              |     | $                   | 116 |      | $ | 69 |     |     |      |     | $ | 116 |      | $ | 75 |     |
+
+The chart below presents our daily VaR for 2025. The table below presents, by number of business days, the frequency distribution of our daily net revenues for positions included in VaR.

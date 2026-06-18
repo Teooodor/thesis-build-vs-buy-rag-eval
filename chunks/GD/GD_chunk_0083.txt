@@ -1,0 +1,24 @@
+[Company: GENERAL DYNAMICS CORP | Ticker: GD | Filing: 10-K]
+
+#### CONSOLIDATED BALANCE SHEET
+| (Dollars in millions)                                 
+ ASSETS                                                
+ Current assets:                                       |     | December 31 
+ 2025        |         |     | 2024 |         |
+|:------------------------------------------------------|:----|:------------|--------:|:----|:-----|--------:|
+| Cash and equivalents                                  |     | $           |   2,333 |     | $    |   1,697 |
+| Accounts receivable                                   |     |             |   2,406 |     |      |   2,977 |
+| Unbilled receivables                                  |     |             |   8,380 |     |      |   8,248 |
+| Inventories                                           |     |             |   9,232 |     |      |   9,724 |
+| Other current assets                                  |     |             |   1,897 |     |      |   1,740 |
+| Total current assets                                  |     |             |  24,248 |     |      |  24,386 |
+| Noncurrent assets:                                    |     |             |         |     |      |         |
+| Property, plant and equipment, net                    |     |             |   7,525 |     |      |   6,467 |
+| Intangible assets, net                                |     |             |   1,375 |     |      |   1,520 |
+| Goodwill                                              |     |             |  21,009 |     |      |  20,556 |
+| Other assets                                          |     |             |   3,092 |     |      |   2,951 |
+| Total noncurrent assets                               |     |             |  33,001 |     |      |  31,494 |
+| Total assets                                          |     | $           |  57,249 |     | $    |  55,880 |
+| LIABILITIES AND SHAREHOLDERS’ EQUITY                  |     |             |         |     |      |         |
+| Current liabilities:                                  |     |             |         |     |      |         |
+| Short-term debt and current portion of long-term debt |     | $           |   1,006 |     | $    |   1,502 |

@@ -1,0 +1,21 @@
+[Company: PNC FINANCIAL SERVICES GROUP, INC. | Ticker: PNC | Filing: 10-K]
+
+that drive assumptions setting.
+
+The following table includes EVE sensitivity results as of December 31, 2025 and 2024:
+
+Table 34: Economic Value of Equity Sensitivity Analysis
+
+|                                                 |     |      | December 31, 2025 |     |      | December 31, 2024 |
+|:------------------------------------------------|:----|-----:|:------------------|:----|-----:|:------------------|
+| Economic Value of Equity Sensitivity Simulation |     |      |                   |     |      |                   |
+| 200 basis point instantaneous increase          |     | -1.7 | %                 |     | -6.5 | %                 |
+| 200 basis point instantaneous decrease          |     |      | (3.7)%            |     |      | 0.1%              |
+
+EVE measures the present value of all projected future cash flows associated with a point-in-time balance sheet and does not include projected new volume. EVE sensitivity to interest rate changes is a complementary metric to NII sensitivity analysis and represents an estimation of long-term interest rate risk. PNC calculates its EVE sensitivity by measuring the changes in the economic value of assets, liabilities and off-balance sheet instruments in response to an instantaneous +/-200 bps parallel shift in interest rates. Similar to the NII sensitivity analysis, we incorporate dynamic deposit repricing and loan prepayment assumptions. Directionally, higher deposit beta assumptions result in increasing liability sensitivity whereas lower deposit betas increase asset sensitivity. Conceptually similar, higher loan prepayment assumptions cause an increase in asset sensitivity and lower prepayments result in an increase in liability sensitivity. These behavioral modeling assumptions are largely consistent between the EVE and NII sensitivity analyses, and also share the same starting balance sheet position as of December 31, 2025. Deposit attrition is also a significant contributor to EVE
+
+sensitivity. Deposit attrition is projected based on a dynamic model developed using long-term historical deposit behavior in addition to management assumptions. PNC performs various sensitivity analyses to understand the impact of faster and slower deposit attrition, loan prepayments and deposit betas on our risk metrics, with the results reported to ALCO.
+
+In the first quarter of 2025, PNC introduced a new deposit runoff model for EVE. Relative to the legacy model, the new deposit model
+
+uses an improved functional form for capturing rate sensitivity and also takes into account more recent deposit behavioral data.

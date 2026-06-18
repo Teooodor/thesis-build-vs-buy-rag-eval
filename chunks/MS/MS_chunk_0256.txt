@@ -1,0 +1,9 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| Net counterparty exposure2 |     |           |   745 |     |       |   849 |     |       |   438 |     |             |   711 |     |        |   787 |
+| Loans                      |     |           | 1,685 |     |       |     — |     |       | 1,477 |     |             | 1,105 |     |        |   136 |
+| Lending commitments        |     |           | 1,453 |     |       |   150 |     |       |   917 |     |             | 1,078 |     |        | 1,749 |
+| Exposure before hedges     |     |           | 4,249 |     |       | 1,174 |     |       | 3,301 |     |             | 3,459 |     |        | 3,448 |
+| Hedges3                    |     |           |  -416 |     |       |   -30 |     |       |  -233 |     |             |  -143 |     |        |  -123 |
+| Net exposure               |     | $         | 3,833 |     | $     | 1,144 |     | $     | 3,068 |     | $           | 3,316 |     | $      | 3,325 |
+| Total net exposure         |     | $         | 3,995 |     | $     | 3,898 |     | $     | 3,653 |     | $           | 3,626 |     | $      | 3,569 |

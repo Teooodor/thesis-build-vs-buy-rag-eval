@@ -1,0 +1,24 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+<div align='center'>71</div>
+
+{74}------------------------------------------------
+
+| TABLE II— Additional Stock-based Award Information            
+ (Dollars in millions except per share data)                   
+ Stock options activity:                                       |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:--------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Weighted-average fair value per share of stock awards granted |     | $    | 106.04 |     | $    | 104.27 |     | $    |  75.79 |
+| Intrinsic value of stock awards exercised                     |     | $    |    298 |     | $    |    354 |     | $    |    356 |
+| Fair value of stock awards vested1                            |     | $    |     46 |     | $    |     56 |     | $    |     53 |
+| Cash received from stock awards exercised                     |     | $    |     82 |     | $    |    113 |     | $    |     98 |
+| RSUs activity:                                                |     |      |        |     |      |        |     |      |        |
+| Weighted-average fair value per share of stock awards granted |     | $    | 357.02 |     | $    | 338.65 |     | $    | 252.24 |
+| Fair value of stock awards vested2                            |     | $    |    136 |     | $    |    144 |     | $    |    126 |
+| PRSUs activity:                                               |     |      |        |     |      |        |     |      |        |
+| Weighted-average fair value per share of stock awards granted |     | $    | 345.60 |     | $    | 408.64 |     | $    | 251.97 |
+| Fair value of stock awards vested2                            |     | $    |    127 |     | $    |     94 |     | $    |     80 |
+
+1 Based on the grant date fair value.
+
+2 Based on the underlying stock’s closing market price on the vesting date.

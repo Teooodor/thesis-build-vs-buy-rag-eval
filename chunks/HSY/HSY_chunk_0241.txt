@@ -1,0 +1,19 @@
+[Company: HERSHEY CO | Ticker: HSY | Filing: 10-K]
+
+| December 31,                             |     | 2025 |            |         |     | 2024 |            |
+|:-----------------------------------------|:----|:-----|-----------:|--------:|:----|:-----|-----------:|
+| Inventories:                             |     |      |            |         |     |      |            |
+| Raw materials                            |     | $    |    762,391 |         |     | $    |    477,592 |
+| Goods in process                         |     |      |    294,374 |         |     |      |    204,674 |
+| Finished goods                           |     |      |  1,074,690 |         |     |      |    990,785 |
+| Inventories at FIFO                      |     |      |  2,131,455 |         |     |      |  1,673,051 |
+| Adjustment to LIFO                       |     |      |   -702,201 |         |     |      |   -418,957 |
+| Total inventories                        |     | $    |  1,429,254 |         |     | $    |  1,254,094 |
+| Prepaid expenses and other:              |     |      |            |         |     |      |            |
+| Prepaid expenses                         |     | $    |    201,527 |         |     | $    |    269,792 |
+| Other current assets                     |     |      |    302,712 |         |     |      |    704,423 |
+| Total prepaid expenses and other         |     | $    |    504,239 |         |     | $    |    974,215 |
+| Property, plant and equipment:           |     |      |            |         |     |      |            |
+| Land                                     |     | $    |    199,559 |         |     | $    |    194,502 |
+| Buildings                                |     |      |  2,102,794 |         |     |      |  1,991,937 |
+| Machinery and equipment                  |     |      |  4,515,447 |         |     |      |  4,147,530 |

@@ -1,0 +1,10 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+|                                |     | Significant Unobservable Inputs 
+ December 31, 2025               |     |     |             |     |     |                      |     |                                          |     |             |      |   |     |      |        |   |     |                  |       |   |
+|:-------------------------------|:----|:--------------------------------|----:|:----|:------------|----:|:----|:---------------------|:----|:-----------------------------------------|:----|:------------|-----:|:--|:----|:-----|-------:|:--|:----|:-----------------|------:|:--|
+|                                |     | Fair Value                      |     |     |             |     |     |                      |     |                                          |     | Input/Range |      |   |     |      |        |   |     |                  |       |   |
+| (in millions, except as noted) |     | Assets                          |     |     | Liabilities |     |     | Valuation Technique  |     | Significant Unobservable Input           |     | Low         |      |   |     | High |        |   |     | Weighted Average |       |   |
+| Natural Gas Contracts          |     | $                               |  47 |     | $           |  40 |     | Discounted Cash Flow |     | Forward Market Price ($ per MMBtu)       |     | $           |    0 |   |     | $    |     17 |   |     | $                |     5 |   |
+| Power Contracts                |     |                                 | 168 |     |             |  64 |     | Discounted Cash Flow |     | Forward Market Price ($ per MWh)         |     |             |    0 |   |     |      |    125 |   |     |                  |    29 |   |
+| Capacity Contracts             |     |                                 |  20 |     |             |  18 |     | Discounted Cash Flow |     | Forward Market Price ($ per MW/Day)      |     |             |   49 |   |     |      |    577 |   |     |                  |   270 |   |

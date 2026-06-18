@@ -1,0 +1,26 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| 91 |     | December 2025 Form 10-K |
+
+{91}------------------------------------------------
+
+#### Notes to Consolidated Financial Statements
+Presentation of ACL and Provision for Credit Losses
+
+|                                                                                                       |     | ACL                                    |     | Provision for                      
+ Credit Losses                      |
+| Held for investment loans                                                                             |     | Contra asset                           |     | Provision for credit losses        |
+| Other instruments measured at amortized cost (e.g.,HTM securities and customer and other receivables) |     | Contra asset                           |     | Other revenues                     |
+| Employee loans                                                                                        |     | Contra asset                           |     | Compensation and benefits expenses |
+| Held for investment lending commitments                                                               |     | Other liabilities and accrued expenses |     | Provision for credit losses        |
+| Other off-balance sheet instruments (e.g.,certain guarantees)                                         |     | Other liabilities and accrued expenses |     | Other expenses                     |
+
+Nonaccrual
+
+The Firm places financial instruments on nonaccrual status if principal or interest is not expected when contractually due or is past due for a period of 90 days or more unless the obligation is well-secured and is in the process of collection.
+
+For any instrument placed on nonaccrual status, the Firm reverses any unpaid interest accrued with an offsetting reduction to Interest income. Principal and interest payments received on nonaccrual instruments are applied to principal if there is doubt regarding the ultimate collectability of principal. If collection of the principal is not in doubt, interest income is realized on a cash basis. If the instrument is brought current and neither principal nor interest collection is in doubt, instruments can generally return to accrual status, and interest income can be recognized.
+
+ACL Charge-offs
+
+The principal balance of a financial instrument is charged off in the period it is deemed uncollectible, resulting in a reduction in the ACL and in the balance of the financial instrument in the balance sheet. Accrued interest receivable balances that are separately recorded from the related financial instruments are charged off against Interest income when the related financial instrument is placed on nonaccrual status. Accordingly, the Firm elected not to measure an ACL for accrued interest receivables.

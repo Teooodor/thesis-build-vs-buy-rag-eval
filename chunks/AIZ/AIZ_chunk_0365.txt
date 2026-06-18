@@ -1,0 +1,19 @@
+[Company: ASSURANT, INC. | Ticker: AIZ | Filing: 10-K]
+
+(3) Represents the change in PSUs issued based upon the attainment of performance goals established by the Company.
+
+PSU grants above represent initial target awards and do not reflect potential increases or decreases resulting from the Company’s level of performance against the selected metrics to be determined at the end of the prospective performance period.
+
+The fair value of the performance condition was estimated using the fair market value of a share of the Company’s common stock at the date of grant. The fair value of the market condition was estimated on the date of grant using a Monte Carlo simulation model, which utilizes multiple variables that determine the probability of satisfying the market condition stipulated in the award. Expected volatilities were based on the historical prices of the Company’s common stock and peer group, the expected term was assumed to equal the average of the vesting period of the PSUs and the risk-free rate was based on the U.S. Treasury yield curve in effect at the time of grant.
+
+<div align='center'>F-59</div>
+
+{131}------------------------------------------------
+
+|                         |     | For awards granted during the years ended December 31, |       |      |     |      |       |      |     |      |       |      |
+|                         |     |                                                   2025 |       |      |     | 2024 |       |      |     | 2023 |       |      |
+| Expected volatility     |     |                                                        | 25.86 |    % |     |      | 25.76 |    % |     |      | 26.84 |    % |
+| Expected term (years)   |     |                                                        |       | 2.79 |     |      |       | 2.79 |     |      |       | 2.80 |
+| Risk free interest rate |     |                                                        |  3.92 |    % |     |      |  4.44 |    % |     |      |  3.93 |    % |
+
+The following table shows a summary of PSU compensation expense during the years ended December 31, 2025, 2024 and 2023:

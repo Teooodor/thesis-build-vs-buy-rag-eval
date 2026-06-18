@@ -1,0 +1,30 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+Accruals on derivatives are generally recorded in accrued investment income or within other liabilities. However, accruals that are not scheduled to settle within one year are included with the derivative’s carrying value in other invested assets or other liabilities.
+
+If a derivative is not designated as an accounting hedge or its use in managing risk does not qualify for hedge accounting, changes in the estimated fair value of the derivative are reported in net derivative gains (losses) except as follows:
+
+| Statement of Operations Presentation: |     | Derivative:                                                            |
+| Net investment income                 |     | • Derivatives held within Unit-linked investments                      |
+|                                       |     | • Economic hedges of FVO securities which are linked to equity indices |
+
+<div align='center'>151</div>
+
+{152}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)
+1. Business, Basis of Presentation and Summary of Significant Accounting Policies (continued)
+
+Hedge Accounting
+
+To qualify for hedge accounting, at the inception of the hedging relationship, the Company formally documents its risk management objective and strategy for undertaking the hedging transaction, as well as its designation of the hedge. Hedge designation and financial statement presentation of changes in estimated fair value of the hedging derivatives are as follows:
+
+• Fair value hedge - a hedge of the estimated fair value of a recognized asset or liability - in the same line item as the earnings effect of the hedged item. The carrying value of the hedged recognized asset or liability is adjusted for changes in its estimated fair value due to the hedged risk.
+
+• Cash flow hedge - a hedge of a forecasted transaction or of the variability of cash flows to be received or paid related to a recognized asset or liability in OCI and reclassified into the statement of operations when the Company’s earnings are affected by the variability in cash flows of the hedged item.
+
+• Net investment in a foreign operation (“NIFO”) hedge - in OCI, consistent with the translation adjustment for the hedged net investment in the foreign operation.
+
+The changes in estimated fair values of the hedging derivatives are exclusive of any accruals that are separately reported on the statement of operations within interest income or interest expense to match the location of the hedged item. Accruals on derivatives in net investment hedges are recognized in OCI.

@@ -1,0 +1,16 @@
+[Company: CDW Corp | Ticker: CDW | Filing: 10-K]
+
+### 9.
+
+### Fair Value Measurements and Financial Instruments
+Derivative Instruments
+
+The Company may use derivative financial instruments to manage its exposure to interest rate risk. The Company does not hold or issue derivative financial instruments for trading or speculative purposes. The following sections detail the Company’s derivative financial instruments.
+
+Interest Rate Collars
+
+The Company’s variable interest rate debt creates interest rate risk. The Company has interest rate collar agreements that provide for contractually specified interest rate cap and an interest rate floor based on SOFR. The Company receives payment from the counterparty if SOFR is greater than the cap or pays the counterparty if SOFR is below the floor. If SOFR is between the floor and cap, no payment is due to either party. There were no new interest rate collar agreements executed for the year ended December 31, 2025.
+
+As of December 31, 2025, and December 31, 2024, the interest rate collar agreements were classified within Long-term liabilities - Accounts payable and other liabilities on the Consolidated Balance Sheets for which the fair value was not material. The total notional amount of the interest rate collar agreements was $ 400million as of December 31, 2025, and December 31, 2024, which mature on September 30, 2026.
+
+The fair value of the Company’s interest rate collar agreements is classified as Level 2 in the fair value hierarchy. The valuation of the interest rate collar agreements is derived using a discounted cash flow analysis on the expected cash receipts or cash disbursements that would occur if variable interest rates rise above or fall below the strike rates of the interest rate cap and interest rate floor, respectively. This analysis reflects the contractual terms of the interest rate collar agreements, including the period to maturity, and uses observable market-based inputs, including SOFR curves and implied volatilities. The Company also incorporates insignificant credit valuation adjustments to appropriately reflect the respective counterparty’s nonperformance risk in the fair value measurements. The counterparty credit spreads are based on publicly available credit information obtained from a third-party credit data provider.

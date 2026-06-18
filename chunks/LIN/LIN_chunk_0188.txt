@@ -1,0 +1,15 @@
+[Company: LINDE PLC | Ticker: LIN | Filing: 10-K]
+
+In order to satisfy option exercises and other equity grants, the company may issue authorized but previously unissued shares or it may issue treasury shares.
+
+<div align='center'>73</div>
+
+{73}------------------------------------------------
+
+Stock Option Fair Value
+
+The company utilizes the Black-Scholes Options-Pricing Model to determine the fair value of stock options consistent with that used in prior years. Management is required to make certain assumptions with respect to selected model inputs, including anticipated changes in the underlying stock price (i.e., expected volatility) and option exercise activity (i.e., expected life). Expected volatility is based on the historical volatility of the company’s stock over the most recent period commensurate with the estimated expected life of the company’s stock options and other factors. The expected life of options granted, which represents the period of time that the options are expected to be outstanding, is based primarily on historical exercise experience. The expected dividend yield is based on the company’s most recent history and expectation of dividend payouts. The risk-free rate is based on the U.S. Treasury yield curve in effect at the time of grant for a period commensurate with the estimated expected life. If factors change and result in different assumptions in future periods, the stock option expense that the company records for future grants may differ significantly from what the company has recorded in the current period.
+
+The weighted-average fair value of options granted during 2025 was $ 110.50($ 112.63in 2024 and $ 83.69in 2023) based on the Black-Scholes Options-Pricing model. The decrease in the grant date fair value year-over-year is primarily attributable to a lower expected volatility.
+
+The following weighted-average assumptions were used to value the grants in 2025, 2024 and 2023:

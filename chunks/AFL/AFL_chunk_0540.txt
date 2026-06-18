@@ -1,0 +1,21 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+| (In thousands of shares)         |     | Stock  
+ Option 
+ Shares |     |       |     | Weighted-Average 
+ Exercise Price   
+ Per Share        |     |   |       |
+|:---------------------------------|:----|:-------|:----|------:|:----|:-----------------|:----|:--|------:|
+| Outstanding at December 31, 2022 |     |        |     | 1,577 |     |                  |     | $ | 32.05 |
+| Granted in 2023                  |     |        |     |     0 |     |                  |     |   |  0.00 |
+| Canceled in 2023                 |     |        |     |     0 |     |                  |     |   | 24.75 |
+| Exercised in 2023                |     |        |     |  -526 |     |                  |     |   | 30.35 |
+| Outstanding at December 31, 2023 |     |        |     | 1,051 |     |                  |     |   | 32.90 |
+| Granted in 2024                  |     |        |     |     0 |     |                  |     |   |  0.00 |
+| Canceled in 2024                 |     |        |     |    -3 |     |                  |     |   | 31.21 |
+| Exercised in 2024                |     |        |     |  -425 |     |                  |     |   | 31.40 |
+| Outstanding at December 31, 2024 |     |        |     |   623 |     |                  |     |   | 33.92 |
+| Granted in 2025                  |     |        |     |     0 |     |                  |     |   |  0.00 |
+| Canceled in 2025                 |     |        |     |    -2 |     |                  |     |   | 30.53 |
+| Exercised in 2025                |     |        |     |  -301 |     |                  |     |   | 31.04 |
+| Outstanding at December 31, 2025 |     |        |     |   320 |     |                  |     | $ | 36.65 |

@@ -1,0 +1,23 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+__________
+
+(1) Prior period amounts have been updated to conform to current presentation.
+
+(2) Includes the impact of the reinsurance transaction with AuguStar in Individual Retirement Strategies. See Note 15 for additional information.
+
+Deferred Reinsurance Losses
+
+The following tables show a rollforward for the lines of business that contain DRL balances, along with a reconciliation to the Company's total DRL balance:
+
+|                   |     | Year Ended December 31, 2025 |     |     |               |     |     |                 |     |     |       |       |
+|:------------------|:----|:-----------------------------|----:|:----|:--------------|----:|:----|:----------------|----:|:----|:------|------:|
+|                   |     | Retirement Strategies        |     |     |               |     |     | Individual Life |     |     | Total |       |
+|                   |     | Individual Variable          |     |     | Institutional |     |     | Variable/       
+ Universal Life  |     |     |       |       |
+|                   |     | -in millions                 |     |     |               |     |     |                 |     |     |       |       |
+| Balance, BOP      |     | $                            | 150 |     | $             | 130 |     | $               | 969 |     | $     | 1,249 |
+| Amortization      |     |                              | -29 |     |               |  -3 |     |                 | -37 |     |       |   -69 |
+| Balance, EOP      |     | $                            | 121 |     | $             | 127 |     | $               | 932 |     |       | 1,180 |
+| Other businesses  |     |                              |     |     |               |     |     |                 |     |     |       |    64 |
+| Total DRL balance |     |                              |     |     |               |     |     |                 |     |     | $     | 1,244 |

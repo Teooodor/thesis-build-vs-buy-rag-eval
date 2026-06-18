@@ -1,0 +1,21 @@
+[Company: AMAZON COM INC | Ticker: AMZN | Filing: 10-K]
+
+| Deferred tax assets (1):                                           |     | December 31, 
+ 2024         |         |     | 2025 |         |
+|:-------------------------------------------------------------------|:----|:-------------|--------:|:----|:-----|--------:|
+| Loss carryforwards U.S. - Federal/States                           |     | $            |     692 |     | $    |     632 |
+| Loss carryforwards - Foreign                                       |     |              |   2,687 |     |      |   2,936 |
+| Accrued liabilities, reserves, and other expenses                  |     |              |   4,254 |     |      |   5,545 |
+| Stock-based compensation                                           |     |              |   4,089 |     |      |   4,295 |
+| Depreciation and amortization                                      |     |              |   1,133 |     |      |   1,503 |
+| Operating lease liabilities                                        |     |              |  20,921 |     |      |  23,596 |
+| Capitalized research and development                               |     |              |  22,701 |     |      |  18,725 |
+| Other items                                                        |     |              |   1,688 |     |      |   2,166 |
+| Tax credits                                                        |     |              |   1,773 |     |      |   2,812 |
+| Total gross deferred tax assets                                    |     |              |  59,938 |     |      |  62,210 |
+| Less valuation allowances (2)                                      |     |              |  -4,893 |     |      |  -5,560 |
+| Deferred tax assets, net of valuation allowances                   |     |              |  55,045 |     |      |  56,650 |
+| Deferred tax liabilities:                                          |     |              |         |     |      |         |
+| Depreciation and amortization                                      |     |              | -16,240 |     |      | -23,159 |
+| Operating lease assets                                             |     |              | -19,517 |     |      | -22,177 |
+| Assets held for investment                                         |     |              |  -2,133 |     |      | -13,149 |

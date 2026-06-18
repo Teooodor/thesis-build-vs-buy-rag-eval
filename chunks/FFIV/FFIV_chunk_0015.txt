@@ -1,0 +1,18 @@
+[Company: F5, INC. | Ticker: FFIV | Filing: 10-K]
+
+• F5 BIG-IP Application Delivery. F5 BIG-IP Application Delivery products include F5 BIG-IP Local Traffic Manager which manages network traffic ensuring applications are always fast, available, and secure; F5 BIG-IP DNS which provides hyperscale and security during high query volumes and DNS DDoS attacks; F5 BIG-IP Policy Enforcement Manager which improves network performance through effective policy management; and F5
+
+<div align='center'>6</div>
+
+{6}------------------------------------------------
+
+BIG-IP Next for Kubernetes which supports ingress and egress traffic management for integration to multiple networks.
+
+• F5 BIG-IP Automation Tool Chain. F5 BIG-IP Automation Tool Chain is a set of automation tools that make it faster and easier to deploy and configure F5 application services. Via the F5 Automation Tool Chain, F5 BIG-IP capabilities easily integrate into orchestration frameworks such as Ansible, HashiCorp Terraform, OpenShift, and Cloud Foundry as part of a CI/CD pipeline.
+
+• F5 BIG-IQ Centralized Management. F5 BIG-IQ simplifies, enhances management of, and reduces customer operational costs associated with F5 BIG-IP deployments through central management, analytics, and automation for F5 BIG-IP instances.
+
+• F5 BIG-IP Systems. F5 BIG-IP systems are designed to enhance the performance of our software by leveraging a combination of custom field-programmable gate array ("FPGA") logic and off-the-shelf silicon, providing customers a balance of cost and flexibility. All of our systems run all available F5 BIG-IP software modules. Our next-generation hardware, rSeries systems and VELOS chassis and blades are designed to enable enhanced automation and multi-tenancy, a capability that enables running multiple versions of F5 BIG-IP software on the same system thereby making it easy to migrate from one version to another with minimal or no downtime.
+
+#### Competition
+As F5 expands its reach and role into a broader set of hybrid multicloud application delivery and security solutions, our competitive set evolves and includes vendors with capabilities associated with application delivery, application security, and multicloud networking.

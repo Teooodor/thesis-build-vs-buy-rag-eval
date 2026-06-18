@@ -1,0 +1,22 @@
+[Company: INTUITIVE SURGICAL INC | Ticker: ISRG | Filing: 10-K]
+
+| Deferred tax assets:                              |     | December 31, 
+ 2025         |         |     | 2024 |         |
+|:--------------------------------------------------|:----|:-------------|--------:|:----|:-----|--------:|
+| Intangible assets                                 |     | $            |   330.2 |     | $    |   377.5 |
+| Capitalized research and development expenditures |     |              |   562.5 |     |      |   468.6 |
+| Research and development credits                  |     |              |   288.8 |     |      |   240.3 |
+| Share-based compensation expense                  |     |              |   178.4 |     |      |   155.3 |
+| Swiss tax credits                                 |     |              |    84.1 |     |      |   107.4 |
+| Expenses deducted in later years for tax purposes |     |              |    76.1 |     |      |    67.4 |
+| Lease liabilities                                 |     |              |    23.1 |     |      |    23.0 |
+| Other                                             |     |              |     9.4 |     |      |    15.8 |
+| Gross deferred tax assets                         |     |              | 1,552.6 |     |      | 1,455.3 |
+| Valuation allowance                               |     |              |  -361.5 |     |      |  -314.8 |
+| Deferred tax assets                               |     |              | 1,191.1 |     |      | 1,140.5 |
+| Deferred tax liabilities:                         |     |              |         |     |      |         |
+| Property, plant, and equipment                    |     |              |  -140.4 |     |      |   -65.7 |
+| Right-of-use assets                               |     |              |   -16.9 |     |      |   -18.9 |
+| Intangible assets and other                       |     |              |   -15.2 |     |      |   -10.8 |
+| Deferred tax liabilities                          |     |              |  -172.5 |     |      |   -95.4 |
+| Net deferred tax assets                           |     | $            | 1,018.6 |     | $    | 1,045.1 |

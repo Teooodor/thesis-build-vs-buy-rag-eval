@@ -1,0 +1,27 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+Methodology for Amortization of Premium and Accretion of Discount on Structured Products
+
+Amortization of premium and accretion of discount on Structured Products consider the estimated timing and amount of prepayments of the underlying loans. Actual prepayment experience is periodically reviewed and effective yields are recalculated when differences arise between the originally anticipated and the actual prepayments received and currently anticipated. Prepayment assumptions for Structured Products are estimated using inputs obtained from third-party specialists and based on management’s knowledge of the current market. For credit-sensitive and certain prepayment-sensitive Structured Products, the effective yield is recalculated on a prospective basis. For all other Structured Products, the effective yield is recalculated on a retrospective basis.
+
+Maturities of Fixed Maturity Securities AFS
+
+The amortized cost, net of ACL, and estimated fair value of fixed maturity securities AFS, by contractual maturity date, were as follows at December 31, 2025:
+
+|                            |     | Due in One    
+ Year or Less  
+ (In millions) |        |     | Due After  
+ One Year   
+ Through    
+ Five Years |        |     | Due After  
+ Five Years 
+ Through    
+ Ten Years  |        |     | Due After 
+ Ten Years |         |     | Structured 
+ Products   |        |     | Total Fixed 
+ Maturity    
+ Securities  
+ AFS         |         |
+|:---------------------------|:----|:--------------|-------:|:----|:-----------|-------:|:----|:-----------|-------:|:----|:----------|--------:|:----|:-----------|-------:|:----|:------------|--------:|
+| Amortized cost, net of ACL |     | $             | 14,492 |     | $          | 49,369 |     | $          | 57,472 |     | $         | 136,035 |     | $          | 79,584 |     | $           | 336,952 |
+| Estimated fair value       |     | $             | 14,635 |     | $          | 49,826 |     | $          | 57,315 |     | $         | 116,106 |     | $          | 78,049 |     | $           | 315,931 |

@@ -1,0 +1,14 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+|                                                                    | Component Line Item | Year Ended December 31, |   2025 |     |   |    2024 |     |   |    2023 |     | Affected line items in the Statement of Operations |
+|:-------------------------------------------------------------------|:--------------------|:------------------------|-------:|:----|:--|--------:|:----|:--|--------:|:----|:---------------------------------------------------|
+| Unrealized investment (gains) losses on available for sale assets: |                     |                         |        |     |   |         |     |   |         |     |                                                    |
+| Realized (gains) losses                                            |                     | $                       | 23,348 |     | $ |  14,843 |     | $ |  84,416 |     | Realized (gains) losses                            |
+| Amortization of (discount) premium                                 |                     |                         | -8,634 |     |   | -11,079 |     |   |  -4,178 |     | Net investment income                              |
+| Total before tax                                                   |                     |                         | 14,714 |     |   |   3,764 |     |   |  80,238 |     |                                                    |
+| Tax                                                                |                     |                         | -3,090 |     |   |    -790 |     |   | -16,850 |     | Income taxes                                       |
+| Total after-tax                                                    |                     |                         | 11,624 |     |   |   2,974 |     |   |  63,388 |     |                                                    |
+| Pension adjustments:                                               |                     |                         |        |     |   |         |     |   |         |     |                                                    |
+| Amortization of prior service cost                                 |                     |                         |  1,168 |     |   |   1,071 |     |   |   1,075 |     | Other operating expense                            |
+| Amortization of actuarial (gain) loss                              |                     |                         |   -915 |     |   |    -597 |     |   |  -1,465 |     | Other operating expense                            |
+| Total before tax                                                   |                     |                         |    253 |     |   |     474 |     |   |    -390 |     |                                                    |

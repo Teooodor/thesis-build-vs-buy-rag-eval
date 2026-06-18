@@ -1,0 +1,23 @@
+[Company: BAXTER INTERNATIONAL INC | Ticker: BAX | Filing: 10-K]
+
+<div align='center'>107</div>
+
+{109}------------------------------------------------
+
+The following table summarizes the classification and fair values of derivative instrumentsreported in the consolidated balance sheet as of December 31, 2024.
+
+| (in millions)                               
+ Derivative instruments designated as hedges |     | Derivatives in asset positions 
+ Balance sheet location         |     |                                           | Fair value |   |     | Derivatives in liability positions                                 
+ Balance sheet location                                             |     |                                                | Fair value |       |
+|:--------------------------------------------|:----|:-------------------------------|:----|:------------------------------------------|:-----------|--:|:----|:-------------------------------------------------------------------|:----|:-----------------------------------------------|:-----------|------:|
+| Foreign exchange contracts                  |     |                                |     | Prepaid expenses and other current assets | $          | 6 |     |                                                                    |     | Accrued expenses and other current liabilities | $          |     — |
+| Net investment hedges                       |     |                                |     |                                           |            |   |     | Current maturities of long-term debt and finance lease obligations |     |                                                |            |   618 |
+| Net investment hedges                       |     |                                |     |                                           |            |   |     | Long-term debt and finance lease obligations, less current portion |     |                                                |            |   727 |
+| Undesignated derivative instruments         |     |                                |     |                                           |            |   |     |                                                                    |     |                                                |            |       |
+| Foreign exchange contracts                  |     |                                |     | Prepaid expenses and other current assets |            | 1 |     |                                                                    |     | Accrued expenses and other current liabilities |            |     2 |
+| Total derivative instruments                |     |                                |     |                                           | $          | 7 |     |                                                                    |     |                                                | $          | 1,347 |
+
+While some of our derivatives are subject to master netting arrangements, we present our assets and liabilities related to derivative instruments on a gross basis within the consolidated balance sheets. Additionally, we are not required to post collateral for any of our outstanding derivatives.
+
+The following table provides information on our derivative positions as if they were presented on a net basis, allowing for the right of offset by counterparty.

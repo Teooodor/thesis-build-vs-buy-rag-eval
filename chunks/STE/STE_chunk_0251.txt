@@ -1,0 +1,20 @@
+[Company: STERIS plc | Ticker: STE | Filing: 10-K]
+
+The fair value of share-based stock option compensation awards was estimated at their grant date using the Black-Scholes-Merton option pricing model. This model was developed for use in estimating the fair value of traded options that have no vesting restrictions and are fully transferable, characteristics that are not present in our option grants. If the model permitted consideration of the unique characteristics of employee stock options, the resulting estimate of the fair value of the stock options could be different. The value of the portion of the award that is ultimately expected to vest is recognized as expense over the requisite service periods in our Consolidated Statements of Income. The expense is classified as Cost of revenues or Selling, general, and administrative expenses in a manner consistent with the employee’s compensation and benefits.
+
+The following weighted-average assumptions were used for options granted during fiscal 2025, fiscal 2024 and fiscal 2023:
+
+|                                  |     | Fiscal 2025 |       |           |     | Fiscal 2024 |       |           |     | Fiscal 2023 |       |           |
+| Risk-free interest rate          |     |             |  4.21 | %         |     |             |  3.59 | %         |     |             |  2.44 | %         |
+| Expected life of options         |     |             |       | 6.1 years |     |             |       | 6.0 years |     |             |       | 5.9 years |
+| Expected dividend yield of stock |     |             |  0.94 | %         |     |             |  1.08 | %         |     |             |  0.80 | %         |
+| Expected volatility of stock     |     |             | 28.42 | %         |     |             | 27.92 | %         |     |             | 24.49 | %         |
+
+<div align='center'>92</div>
+
+{92}------------------------------------------------
+
+### STERIS PLC AND SUBSIDIARIES
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+<div align='center'>(dollars in thousands, except per share amounts and as noted)</div>

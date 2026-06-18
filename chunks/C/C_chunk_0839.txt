@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars                                     |     | Pretax |         |     | Tax effect(1) |        |     | After-tax |         |
+|:-----------------------------------------------------------|:----|:-------|--------:|:----|:--------------|-------:|:----|:----------|--------:|
+| Balance, December 31, 2022                                 |     | $      | -55,253 |     | $             |  8,191 |     | $         | -47,062 |
+| Adjustment to opening balance(2)                           |     |        |      39 |     |               |    -12 |     |           |      27 |
+| Adjusted balance, beginning of year                        |     | $      | -55,214 |     | $             |  8,179 |     | $         | -47,035 |
+| Change in net unrealized gains (losses) on debt securities |     |        |   3,136 |     |               |   -882 |     |           |   2,254 |
+| Debt valuation adjustment (DVA)                            |     |        |  -2,078 |     |               |    527 |     |           |  -1,551 |
+| Cash flow hedges                                           |     |        |   1,480 |     |               |   -364 |     |           |   1,116 |
+| Benefit plans                                              |     |        |    -353 |     |               |     58 |     |           |    -295 |
+| Foreign currency translation adjustment (CTA)              |     |        |     665 |     |               |     87 |     |           |     752 |
+| Excluded component of fair value hedges                    |     |        |     -70 |     |               |     22 |     |           |     -48 |
+| Long-duration insurance contracts                          |     |        |      12 |     |               |     -5 |     |           |       7 |
+| Change                                                     |     | $      |   2,792 |     | $             |   -557 |     | $         |   2,235 |

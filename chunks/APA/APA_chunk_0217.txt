@@ -1,0 +1,20 @@
+[Company: APA Corp | Ticker: APA | Filing: 10-K]
+
+#### 7. ASSET RETIREMENT OBLIGATION
+The following table describes changes to the Company’s asset retirement obligation (ARO) liability for the years ended December 31, 2025 and 2024:
+
+|                                                      |     | For the Year Ended December 31, |  2025 |     |   |  2024 |
+|:-----------------------------------------------------|:----|:--------------------------------|------:|:----|:--|------:|
+|                                                      |     | -In millions                    |       |     |   |       |
+| Asset retirement obligation at beginning of the year |     | $                               | 2,694 |     | $ | 2,438 |
+| Liabilities incurred                                 |     |                                 |    23 |     |   |    15 |
+| Liabilities acquired                                 |     |                                 |     — |     |   |   136 |
+| Liabilities divested                                 |     |                                 |    -8 |     |   |  -272 |
+| Liabilities settled                                  |     |                                 |  -100 |     |   |   -70 |
+| Accretion expense                                    |     |                                 |   158 |     |   |   148 |
+| Revisions in estimated liabilities                   |     |                                 |   113 |     |   |   299 |
+| Asset retirement obligation at end of the year       |     |                                 | 2,880 |     |   | 2,694 |
+| Less current portion                                 |     |                                 |  -181 |     |   |  -103 |
+| Asset retirement obligation, long-term               |     | $                               | 2,699 |     | $ | 2,591 |
+
+The ARO liability reflects the estimated present value of the amount of dismantlement, removal, site reclamation, and similar activities associated with the Company’s oil and gas properties and other long-lived assets. The Company utilizes current retirement costs to estimate the expected cash outflows for retirement obligations. The Company estimates the ultimate productive life of the properties, a risk-adjusted discount rate, and an inflation factor in order to determine the current present value of this obligation. To the extent future revisions to these assumptions impact the present value of the existing ARO liability, a corresponding adjustment is made to the oil and gas property or other long-lived asset balance.

@@ -1,0 +1,13 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>10</div>
+
+{10}------------------------------------------------
+
+• Square Lending provides a platform of lending products to qualified Square sellers. Square Loans facilitates loans to qualified Square sellers through Square Financial Services. We are able to underwrite these loans by using our unique data set of the seller’s Square transactions to help facilitate loan underwriting and collections. Generally, loan repayment occurs automatically through a fixed percentage of every card transaction a seller takes. Loans are sized to be less than 20% of a seller's expected annual Square GPV and, by simply running their business, sellers historically have repaid their loans within ten months on average. We currently fund a majority of these loans from arrangements with institutional third-party investors who purchase these loans on a forward-flow basis, which mitigates our balance sheet and liquidity risk. Since its public launch in May 2014, Square Loans has facilitated more than 4.0 million loans and advances, representing more than $32.8 billion in principal amount loaned or advanced. We launched Square Credit Card in 2023 to provide another lending option to qualified Square sellers. We generate revenue from lending primarily through loan origination and servicing fees and from the sale of loans to third-party investors.
+
+• Instant Transfer enables sellers to receive funds from their payments instantly or later that same day. Instant Transfer is an important tool for sellers that need faster access to their funds in order to better manage their cash flow or working capital. We generate revenue from per-transfer fees.
+
+• Square Checking provides sellers with an account provided through our bank partner that is eligible for FDIC deposit insurance if certain conditions are met. Square Checking gives sellers instant access to their sales and the ability to immediately use those funds via a debit card (Square Card), withdraw funds from an ATM, or transfer funds via ACH. We earn revenue on eligible transactions primarily through debit card interchange.
+
+• Square Savings is an FDIC-insured, interest earning business savings account at Square Financial Services, with no monthly fees or minimums to open or maintain, designed to make cash flow management easier for sellers. With Square Savings, sellers can put aside a portion of their sales in their savings account while also organizing their money within folders, streamlining the process of saving funds for specific goals and priorities, such as quarterly tax obligations. We earn interest income from funds held in these accounts.

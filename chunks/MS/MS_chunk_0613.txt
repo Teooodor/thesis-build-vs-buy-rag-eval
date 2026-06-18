@@ -1,0 +1,17 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| $ in millions                                    
+ Interest income                                  |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:-------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Cash and cash equivalents1                       |     | $    |  2,566 |     | $    |  3,068 |     | $    |  3,408 |
+| Investment securities                            |     |      |  5,328 |     |      |  5,161 |     |      |  3,992 |
+| Loans                                            |     |      | 13,995 |     |      | 13,771 |     |      | 12,424 |
+| Securities purchased under agreements to resell2 |     |      | 14,548 |     |      | 12,416 |     |      |  7,762 |
+| Securities borrowed3                             |     |      |  6,623 |     |      |  5,391 |     |      |  5,191 |
+| Trading assets, net of Trading liabilities       |     |      |  6,242 |     |      |  5,924 |     |      |  4,488 |
+| Customer receivables and Other1                  |     |      |  9,761 |     |      |  8,404 |     |      |  8,584 |
+| Total interest income                            |     | $    | 59,063 |     | $    | 54,135 |     | $    | 45,849 |
+| Interest expense                                 |     |      |        |     |      |        |     |      |        |
+| Deposits                                         |     | $    | 10,626 |     | $    | 10,368 |     | $    |  8,216 |
+| Borrowings                                       |     |      | 12,556 |     |      | 13,242 |     |      | 11,437 |
+| Securities sold under agreements to repurchase4  |     |      | 12,874 |     |      | 10,787 |     |      |  6,737 |

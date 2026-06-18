@@ -1,0 +1,9 @@
+[Company: HEALTHPEAK PROPERTIES, INC. | Ticker: DOC | Filing: 10-K]
+
+| May 2023(3)(4)                       |     | May 2028      |     | Cash flow         |     |                 | 400,000 |     | 3.59 %   |     | USD-SOFR w/ -5 Day Lookback        |     |               |      — |     |   |  4,887 |
+| January 2024(5)                      |     | February 2029 |     | Cash flow         |     |                 | 750,000 |     | 3.59 %   |     | USD-SOFR w/ -5 Day Lookback        |     |               |      — |     |   | 10,967 |
+| Total interest rate swap assets      |     |               |     |                   |     |                 |         |     |          |     |                                    |     | $             |  5,626 |     | $ | 35,120 |
+| Interest rate swap liabilities:      |     |               |     |                   |     |                 |         |     |          |     |                                    |     |               |        |     |   |        |
+| May 2023(3)(4)                       |     | May 2028      |     | Cash flow         |     | $               | 400,000 |     | 3.59 %   |     | USD-SOFR w/ -5 Day Lookback        |     | $             | -3,021 |     | $ |      — |
+| January 2024(5)                      |     | February 2029 |     | Cash flow         |     |                 | 750,000 |     | 3.59 %   |     | USD-SOFR w/ -5 Day Lookback        |     |               | -6,614 |     |   |      — |
+| Total interest rate swap liabilities |     |               |     |                   |     |                 |         |     |          |     |                                    |     | $             | -9,635 |     | $ |      — |

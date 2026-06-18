@@ -1,0 +1,11 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+|                                                                  |     |   |     82 |     | Price-based |     | Price                 |     | $ |  73.88 |            | $ |     99.25 |            | $ |  85.09 |            |
+| Mortgage servicing rights                                        |     | $ |    671 |     | Cash flow   |     | WAL                   |     |   |        | 3.59 years |   |           | 8.82 years |   |        | 7.57 years |
+|                                                                  |     |   |     84 |     | Model-based |     | Yield                 |     |   |   0.30 | %          |   |     12.00 | %          |   |   6.82 | %          |
+| Liabilities                                                      |     |   |        |     |             |     |                       |     |   |        |            |   |           |            |   |        |            |
+| Interest-bearing deposits                                        |     | $ |     39 |     | Model-based |     | Forward price         |     |   | 100.00 | %          |   |    100.00 | %          |   | 100.00 | %          |
+| Securities loaned and sold under agreements to repurchase        |     | $ |    390 |     | Model-based |     | Interest rate         |     |   |   4.25 | %          |   |      4.85 | %          |   |   4.28 | %          |
+|                                                                  |     |   |        |     |             |     | IR normal volatility  |     |   |   0.67 | %          |   |      1.13 | %          |   |   0.93 | %          |
+| Trading account liabilities                                      |     |   |        |     |             |     |                       |     |   |        |            |   |           |            |   |        |            |
+| Securities sold, not yet purchased and other trading liabilities |     | $ |     27 |     | Price-based |     | Price                 |     | $ |      — |            | $ | 14,382.07 |            | $ |  91.47 |            |

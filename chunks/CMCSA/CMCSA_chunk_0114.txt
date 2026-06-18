@@ -1,0 +1,17 @@
+[Company: COMCAST CORP | Ticker: CMCSA | Filing: 10-K]
+
+| (in millions)                  
+ Revenue                        |     | 2024 |     | As Reported |        |     | Effects of Foreign Currency |     |     | Constant Currency Amounts |        |
+|:-------------------------------|:----|:-----|:----|:------------|-------:|:----|:----------------------------|----:|:----|:--------------------------|-------:|
+| Domestic broadband             |     |      |     | $           | 25,660 |     | $                           |   — |     | $                         | 25,660 |
+| Domestic wireless              |     |      |     |             |  4,273 |     |                             |   — |     |                           |  4,273 |
+| International connectivity     |     |      |     |             |  4,503 |     |                             | 145 |     |                           |  4,648 |
+| Total residential connectivity |     |      |     |             | 34,435 |     |                             | 145 |     |                           | 34,581 |
+| Video                          |     |      |     |             | 27,791 |     |                             | 296 |     |                           | 28,087 |
+| Advertising                    |     |      |     |             |  4,089 |     |                             |  48 |     |                           |  4,137 |
+| Other                          |     |      |     |             |  5,259 |     |                             |  44 |     |                           |  5,303 |
+| Total revenue                  |     |      |     |             | 71,574 |     |                             | 533 |     |                           | 72,107 |
+| Costs and Expenses             |     |      |     |             |        |     |                             |     |     |                           |        |
+| Programming                    |     |      |     |             | 16,881 |     |                             | 172 |     |                           | 17,054 |
+| Other                          |     |      |     |             | 27,355 |     |                             | 289 |     |                           | 27,644 |
+| Total costs and expenses       |     |      |     |             | 44,237 |     |                             | 461 |     |                           | 44,698 |

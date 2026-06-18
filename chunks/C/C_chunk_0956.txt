@@ -1,0 +1,10 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Foreign exchange contracts                                |     |         |       — |   |         |   205,487 |   |         |    530 |     |           |   206,017 |     |            |          |     |         |         |
+| Equity contracts                                          |     |         |      40 |   |         |    58,642 |   |         |  3,054 |     |           |    61,736 |     |            |          |     |         |         |
+| Commodity contracts                                       |     |         |       — |   |         |    13,960 |   |         |    670 |     |           |    14,630 |     |            |          |     |         |         |
+| Credit derivatives                                        |     |         |       — |   |         |     6,635 |   |         |    618 |     |           |     7,253 |     |            |          |     |         |         |
+| Total trading derivatives—before netting and collateral   |     | $       |      46 |   | $       |   404,821 |   | $       |  6,901 |     | $         |   411,768 |     |            |          |     |         |         |
+| Netting agreements                                        |     |         |         |   |         |           |   |         |        |     |           |           |     | $          | -334,900 |     |         |         |
+| Netting of cash collateral paid                           |     |         |         |   |         |           |   |         |        |     |           |           |     |            |  -28,570 |     |         |         |
+| Total trading derivatives—after netting and collateral    |     | $       |      46 |   | $       |   404,821 |   | $       |  6,901 |     | $         |   411,768 |     | $          | -363,470 |     | $       |  48,298 |

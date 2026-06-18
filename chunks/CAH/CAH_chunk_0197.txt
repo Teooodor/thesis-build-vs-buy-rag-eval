@@ -1,0 +1,25 @@
+[Company: CARDINAL HEALTH INC | Ticker: CAH | Filing: 10-K]
+
+The following table presents the components of the deferred income tax assets and liabilities at June 30:
+
+| (in millions)                                          
+ Deferred income tax assets:                            |     | 2025 |        |     | 2024 |        |
+|:-------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Receivable basis difference                            |     | $    |     26 |     | $    |     81 |
+| Accrued liabilities                                    |     |      |    651 |     |      |    749 |
+| Share-based compensation                               |     |      |     23 |     |      |     28 |
+| Loss and tax credit carryforwards                      |     |      |    386 |     |      |    512 |
+| Deferred tax assets related to uncertain tax positions |     |      |     47 |     |      |     45 |
+| Other                                                  |     |      |     97 |     |      |     76 |
+| Total deferred income tax assets                       |     |      |  1,230 |     |      |  1,491 |
+| Valuation allowance for deferred income tax assets     |     |      |   -254 |     |      |   -300 |
+| Net deferred income tax assets                         |     | $    |    976 |     | $    |  1,191 |
+| Deferred income tax liabilities:                       |     |      |        |     |      |        |
+| Inventory basis differences                            |     | $    | -1,103 |     | $    | -1,122 |
+| Property-related                                       |     |      |   -358 |     |      |   -350 |
+| Goodwill and other intangibles                         |     |      |   -834 |     |      |   -710 |
+| Self-Insurance                                         |     |      |   -981 |     |      |   -981 |
+| Total deferred income tax liabilities                  |     | $    | -3,276 |     | $    | -3,163 |
+| Net deferred income tax liability                      |     | $    | -2,300 |     | $    | -1,972 |
+
+Deferred income tax assets and liabilities in the preceding table, after netting by taxing jurisdiction and for uncertain tax positions, are in the following captions in the consolidated balance sheets at June 30:

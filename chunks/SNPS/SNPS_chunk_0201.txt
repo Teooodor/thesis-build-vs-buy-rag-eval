@@ -1,0 +1,22 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+#### Note 7. Balance Sheet Components
+| Accounts receivable, net:                 |     | As of October 31, 
+ 2025              
+ (in thousands)    |           |     | 2024 |           |
+|:------------------------------------------|:----|:------------------|----------:|:----|:-----|----------:|
+| Accounts receivable                       |     | $                 | 1,548,858 |     | $    |   941,312 |
+| Unbilled accounts receivable              |     |                   |    45,528 |     |      |    44,166 |
+| Total accounts receivable                 |     |                   | 1,594,386 |     |      |   985,478 |
+| Less: allowance for credit losses         |     |                   |   -88,959 |     |      |   -51,008 |
+| Total                                     |     | $                 | 1,505,427 |     | $    |   934,470 |
+| Property and equipment, net:              |     |                   |           |     |      |           |
+| Computer and other equipment              |     | $                 | 1,150,804 |     | $    | 1,011,712 |
+| Buildings                                 |     |                   |   100,016 |     |      |   103,779 |
+| Furniture and fixtures                    |     |                   |   101,183 |     |      |    87,524 |
+| Land                                      |     |                   |    13,888 |     |      |    18,219 |
+| Leasehold improvements                    |     |                   |   295,917 |     |      |   271,753 |
+| Total property and equipment              |     |                   | 1,661,808 |     |      | 1,492,987 |
+| Less: accumulated depreciation(1)         |     |                   |  -965,115 |     |      |  -929,981 |
+| Total                                     |     | $                 |   696,693 |     | $    |   563,006 |
+| Accounts payable and accrued liabilities: |     |                   |           |     |      |           |

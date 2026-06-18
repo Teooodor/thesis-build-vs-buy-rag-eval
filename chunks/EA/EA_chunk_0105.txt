@@ -1,0 +1,21 @@
+[Company: ELECTRONIC ARTS INC. | Ticker: EA | Filing: 10-K]
+
+|                                           |     |          |     As of 
+ March 31, 
+      2024 |     | Fair Value Measurements at Reporting Date Using |             Quoted Prices in 
+ Active Markets for Identical 
+        Financial Instruments |     |          | Significant 
+       Other 
+  Observable 
+      Inputs |     |                              | Significant  
+ Unobservable 
+ Inputs       |     |                                                                                |
+|:------------------------------------------|:----|:---------|----------:|:----|:------------------------------------------------|-----------------------------:|:----|:---------|------------:|:----|:-----------------------------|:-------------|:----|:-------------------------------------------------------------------------------|
+|                                           |     | -Level 1 |           |     | -Level 2                                        |                              |     | -Level 3 |             |     | Balance Sheet Classification |              |     |                                                                                |
+| Assets                                    |     |          |           |     |                                                 |                              |     |          |             |     |                              |              |     |                                                                                |
+| Bank and time deposits                    |     | $        |        58 |     | $                                               |                           58 |     | $        |           — |     | $                            | —            |     | Cash equivalents                                                               |
+| Money market funds                        |     |          |     1,038 |     |                                                 |                        1,038 |     |          |           — |     |                              | —            |     | Cash equivalents                                                               |
+| Available-for-sale securities:            |     |          |           |     |                                                 |                              |     |          |             |     |                              |              |     |                                                                                |
+| Corporate bonds                           |     |          |       130 |     |                                                 |                            — |     |          |         130 |     |                              | —            |     | Short-term investments                                                         |
+| U.S. Treasury securities                  |     |          |        95 |     |                                                 |                           95 |     |          |           — |     |                              | —            |     | Short-term investments                                                         |
+| U.S. agency securities                    |     |          |         9 |     |                                                 |                            — |     |          |           9 |     |                              | —            |     | Short-term investments                                                         |

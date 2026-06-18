@@ -1,0 +1,18 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Cash flow hedges                                             
+ Reclassified from AOCI to Cost of sales                      |     | 2023 |      |     | 2024 |      |     | 2025 |      |
+|:-------------------------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|:----|:-----|-----:|
+| Foreign currency exchange contracts (a)                      |     | $    |  145 |     | $    |   46 |     | $    |   88 |
+| Commodity contracts (b)                                      |     |      |  -62 |     |      |  -38 |     |      |   22 |
+| Fair value hedges                                            |     |      |      |     |      |      |     |      |      |
+| Interest rate contracts                                      |     |      |      |     |      |      |     |      |      |
+| Net interest settlements and accruals on hedging instruments |     |      | -507 |     |      | -361 |     |      | -162 |
+| Fair value changes on hedging instruments                    |     |      |  196 |     |      | -220 |     |      |  548 |
+| Fair value changes on hedged debt                            |     |      | -260 |     |      |  182 |     |      | -530 |
+| Cross-currency interest rate swap contracts                  |     |      |      |     |      |      |     |      |      |
+| Net interest settlements and accruals on hedging instruments |     |      |  -79 |     |      | -133 |     |      |  -79 |
+| Fair value changes on hedging instruments                    |     |      |   96 |     |      | -134 |     |      |  474 |
+| Fair value changes on hedged debt                            |     |      |  -96 |     |      |  108 |     |      | -463 |
+| Derivatives not designated as hedging instruments            |     |      |      |     |      |      |     |      |      |
+| Foreign currency exchange contracts (c)                      |     |      |  -38 |     |      |  384 |     |      |  -64 |

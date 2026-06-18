@@ -1,0 +1,12 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+| Deferred tax liabilities:             |     |   |                         |     |   |                         |
+| Property and equipment                |     | $ |                   8,300 |     | $ |                  11,941 |
+| Intangible assets                     |     |   |                 137,141 |     |   |                 126,443 |
+| Operating lease right-of-use assets   |     |   |                  37,696 |     |   |                  39,132 |
+| R&D credit carryforward               |     |   |                   8,361 |     |   |                   4,061 |
+| Foreign currency exchange             |     |   |                  19,720 |     |   |                     850 |
+| U.S. taxation of foreign subsidiaries |     |   |                   9,335 |     |   |                  17,158 |
+| Other                                 |     |   |                  10,546 |     |   |                   4,507 |
+| Total deferred tax liabilities        |     | $ |                 231,099 |     | $ |                 204,092 |
+| Net deferred tax assets               |     | $ |                 218,146 |     | $ |                 177,437 |

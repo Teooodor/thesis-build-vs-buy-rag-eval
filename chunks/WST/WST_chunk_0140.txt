@@ -1,0 +1,22 @@
+[Company: WEST PHARMACEUTICAL SERVICES INC | Ticker: WST | Filing: 10-K]
+
+The following tables summarize the effects of derivative instruments designated as fair value, cash flow, and net investment hedges on OCI and earnings, net of tax, for the years ended December 31:
+
+| ($ in millions)                                                              
+ Fair Value Hedges:                                                           |     | Amount of Gain (Loss) Recognized in OCI 
+ 2025                                    |      |     | 2024 |      |     | 2023 |      |
+|:-----------------------------------------------------------------------------|:----|:----------------------------------------|-----:|:----|:-----|-----:|:----|:-----|-----:|
+| Foreign currency hedge contracts                                             |     | $                                       |  0.4 |     | $    |  0.2 |     | $    | -2.0 |
+| Total                                                                        |     | $                                       |  0.4 |     | $    |  0.2 |     | $    | -2.0 |
+| Cash Flow Hedges:                                                            |     |                                         |      |     |      |      |     |      |      |
+| Foreign currency hedge contracts (hedges of net sales)                       |     | $                                       | -1.8 |     | $    |  1.1 |     | $    | -0.8 |
+| Foreign currency hedge contracts (hedges of cost of goods and services sold) |     |                                         |  1.8 |     |      | -6.9 |     |      | -4.0 |
+| Forward treasury locks                                                       |     |                                         |    — |     |      |    — |     |      |    — |
+| Total                                                                        |     | $                                       |    — |     | $    | -5.8 |     | $    | -4.8 |
+| Net Investment Hedges:                                                       |     |                                         |      |     |      |      |     |      |      |
+| Cross-currency swap                                                          |     | $                                       |  1.1 |     | $    |  6.8 |     | $    |  8.6 |
+| Total                                                                        |     | $                                       |  1.1 |     | $    |  6.8 |     | $    |  8.6 |
+
+<div align='center'>61</div>
+
+{61}------------------------------------------------

@@ -1,0 +1,27 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+(a) Represents prices for securities where the Company receives unadjusted broker quotes and for which there is no transparency into the providers' valuation techniques
+
+(b) Category represents a single security; range not applicable
+
+(c) Actual or equivalent credit spreads in basis points
+
+(d) Prices do not utilize credit spreads; therefore, range is not applicable
+
+<div align='center'>145</div>
+
+{147}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data
+
+The following is a discussion of the significant unobservable inputs or valuation techniques used in determining the fair value of securities classified as Level 3.
+
+Credit Spreads
+
+The Company holds certain assets that are of a unique, specialized, and/or securitized nature that do not trade on a regular basis in an active market, which makes their fair values difficult to estimate. Most of these assets are managed by external asset managers and the Company utilizes these managers for their expertise when evaluating various inputs used to determine the fair values for these assets, including identifying the appropriate credit or risk spread over risk-free interest rates that incorporates the unique nature or structure of the asset in the valuations. For those assets of a similar nature but not managed by external asset managers, the Company internally estimates the spreads and risk adjustments over risk-free interest rates that reflect the unique nature or structure of the asset as well as the current pricing environment and market conditions for comparable or related investments. Credit or risk spreads are an important input needed to complete the discounted cash flow analyses used to estimate an investment’s fair value. Credit or risk spreads underlying these fair values are a significant, unobservable input whose derivation is based on the Company’s evaluation of a combination of the external manager’s expertise and knowledge, the current pricing environment, and market conditions for the specific asset.
+
+Offered Quotes
+
+In circumstances where the Company's valuation model price is overridden because it implies a value that is not consistent with current market conditions, the Company will solicit bids from a limited number of brokers. The Company also receives unadjusted prices from brokers for certain of its mortgage and asset-backed securities. These quotes are non-binding but are reflective of valuation best estimates at that particular point in time. Offered quotes are an unobservable input in the determination of fair value of mortgage- and asset-backed securities, certain banks/financial institutions, certain other corporate, and equity securities investments.
+
+Private Financials

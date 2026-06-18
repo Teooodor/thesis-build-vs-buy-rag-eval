@@ -1,0 +1,26 @@
+[Company: GENERAL ELECTRIC CO | Ticker: GE | Filing: 10-K]
+
+| Assumption                                             |     | Hypothetical change in 2025 assumption                                               |     | Estimated adverse impact to projected present value of future cash flows 
+                                                   (In millions, pre-tax) |
+| Morbidity:                                             |     |                                                                                      |     |                                                                          |
+| Long-term care insurance incidence rates               |     | 5% increase in incidence rates                                                       |     |                                                                     $600 |
+| Long-term care insurance claim continuance             |     | 5% reduction in disabled life deaths                                                 |     |                                                                   $1,200 |
+| Long-term care insurance utilization                   |     | 5% increase in utilization                                                           |     |                                                                   $1,200 |
+| Long-term care insurance morbidity improvement         |     | 25 basis point reduction by age with 0% floor                                        
+ No morbidity improvement                                                             |     |                                                                     $300 
+                                                                   $1,200 |
+| Active life terminations:                              |     |                                                                                      |     |                                                                          |
+| Long-term care insurance mortality                     |     | 5% reduction in mortality                                                            |     |                                                                     $300 |
+| Long-term care insurance future premium rate increases |     | 25% adverse change in success rate on premium rate increase actions not yet approved |     |                                                                     $200 |
+| Long-term care inflation                               |     | 0.25% increase to long-term care inflation rate                                      |     |                                                                     $100 |
+| Life insurance mortality                               |     | 5% increase in mortality                                                             |     |                                                                     $100 |
+| Structured settlement annuity mortality                |     | Impaired life mortality grades to standard ten years earlier                         |     |                                                                     $300 |
+
+#### 182025 FORM 10-K
+{18}------------------------------------------------
+
+While higher assumed inflation, holding all other assumptions constant, would result in unfavorable impacts to the projected present value of future cash flows in the table above, it would be expected to be mitigated by more long-term care insurance policies reaching contractual daily or monthly benefit caps and by increased investment income from higher portfolio yields.
+
+Our run-off insurance subsidiaries are required to prepare statutory financial statements in accordance with statutory accounting practices. Statutory accounting practices are set forth by the National Association of Insurance Commissioners as well as state laws, regulation and general administrative rules and can differ in certain respects from GAAP and would result in several of the sensitivities described in the table above being less impactful on our statutory reserves.
+
+See Capital Resources and Liquidity and Notes for further information related to our run-off insurance operations.

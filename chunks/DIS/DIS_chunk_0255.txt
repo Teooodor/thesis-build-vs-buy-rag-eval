@@ -1,0 +1,23 @@
+[Company: Walt Disney Co | Ticker: DIS | Filing: 10-K]
+
+Provision for Income Taxes: Current and Deferred
+
+| Income Tax Expense (Benefit)                 | Current |   |   2025 |     |   |  2024 |     |   |   2023 |
+|:---------------------------------------------|:--------|:--|-------:|:----|:--|------:|:----|:--|-------:|
+| Federal                                      |         | $ |   -130 |     | $ | 1,393 |     | $ |  1,475 |
+| State                                        |         |   |    413 |     |   |   237 |     |   |    402 |
+| Foreign, including foreign withholding taxes |         |   |    906 |     |   |   973 |     |   |    867 |
+|                                              |         |   |  1,189 |     |   | 2,603 |     |   |  2,744 |
+| Deferred                                     |         |   |        |     |   |       |     |   |        |
+| Federal                                      |         |   | -2,171 |     |   |  -764 |     |   | -1,180 |
+| State                                        |         |   |   -527 |     |   |    54 |     |   |      4 |
+| Foreign                                      |         |   |     81 |     |   |   -97 |     |   |   -189 |
+|                                              |         |   | -2,617 |     |   |  -807 |     |   | -1,365 |
+| Income tax expense (benefit)                 |         | $ | -1,428 |     | $ | 1,796 |     | $ |  1,379 |
+
+<div align='center'>98</div>
+
+{100}------------------------------------------------
+
+#### TABLE OF CONTENTS
+Deferred Tax Assets and Liabilities

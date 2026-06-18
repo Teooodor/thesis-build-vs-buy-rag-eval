@@ -1,0 +1,18 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+|                                                    | (In millions) | Derivative Assets(1) | December 31, 2025 |     |   | December 31, 2024 |     | Derivative Liabilities(2) | December 31, 2025 |     |   | December 31, 2024 |
+|:---------------------------------------------------|:--------------|:---------------------|------------------:|:----|:--|------------------:|:----|:--------------------------|------------------:|:----|:--|------------------:|
+| Derivatives not designated as hedging instruments: |               |                      |                   |     |   |                   |     |                           |                   |     |   |                   |
+| Foreign exchange contracts                         |               | $                    |            14,200 |     | $ |            29,116 |     | $                         |            13,993 |     | $ |            28,904 |
+| Other derivative contracts                         |               |                      |                 1 |     |   |                 1 |     |                           |               159 |     |   |               219 |
+| Total                                              |               | $                    |            14,201 |     | $ |            29,117 |     | $                         |            14,152 |     | $ |            29,123 |
+| Derivatives designated as hedging instruments:     |               |                      |                   |     |   |                   |     |                           |                   |     |   |                   |
+| Foreign exchange contracts                         |               | $                    |                24 |     | $ |               323 |     | $                         |               104 |     | $ |                 — |
+| Interest rate contracts                            |               |                      |                34 |     |   |                28 |     |                           |                 5 |     |   |                 1 |
+| Total                                              |               | $                    |                58 |     | $ |               351 |     | $                         |               109 |     | $ |                 1 |
+
+(1) Derivative assets are included within other assets in our consolidated statement of condition.
+
+(2) Derivative liabilities are included within accrued expenses and other liabilitiesin our consolidated statement of condition.
+
+The following table presents the impact of our use of derivative financial instruments on our consolidated statement of income for the periods indicated:

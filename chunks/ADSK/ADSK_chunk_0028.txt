@@ -1,0 +1,21 @@
+[Company: Autodesk, Inc. | Ticker: ADSK | Filing: 10-K]
+
+<div align='center'>14</div>
+
+{14}------------------------------------------------
+
+Net Revenue Retention Rate (NR3): Measures the year-over-year change in Recurring Revenue for the population of customers that existed one year ago (“base customers”). Net revenue retention rate is calculated by dividing the current quarter Recurring Revenue related to base customers by the total corresponding quarter Recurring Revenue from one year ago. Recurring Revenue is based on USD reported revenue, and fluctuations caused by changes in foreign currency exchange rates and hedge gains or losses have not been eliminated. Recurring Revenue related to acquired companies, one year after acquisition, has been captured as existing customers until such data conforms to the calculation methodology. This may cause variability in the comparison.
+
+Other Revenue: Consists of revenue from consulting, training and other products and services, and is recognized as the products are delivered and services are performed.
+
+Product Family: A grouping of related products or solutions that address specific industry or market needs, customer types, or use cases, or share core underlying technology or deployment models. Where a customer has a right to use different products over time, Autodesk may classify amounts to a single product family based on the customer’s primary industry or use case, or to product family other, or allocate the amounts across product families using estimates.
+
+Product Subscription: Provides customers a flexible, cost-effective way to access and manage 3D design, engineering, and entertainment software tools. Our product subscriptions currently represent a hybrid of desktop and cloud functionality, which provides a device-independent, collaborative design workflow for designers and their stakeholders.
+
+Recurring Revenue: Consists of the revenue for the period from our traditional maintenance plans, our subscription plan offerings, and certain Other revenue. It excludes subscription revenue related to third-party products. Recurring revenue acquired with the acquisition of a business is captured when total subscriptions are captured in our systems and may cause variability in the comparison of this calculation.
+
+Remaining Performance Obligations (RPO): The sum of total short-term, long-term, and unbilled deferred revenue. Current remaining performance obligations is the amount of revenue we expect to recognize in the next twelve months.
+
+Solution Provider : Solution Provider is the name of our channel partners who primarily serve our new transaction model customers worldwide. Solution Providers may also be resellers in relation to Autodesk solutions .
+
+Spend : The sum of cost of revenue and operating expenses.

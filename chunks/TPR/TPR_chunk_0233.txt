@@ -1,0 +1,14 @@
+[Company: TAPESTRY, INC. | Ticker: TPR | Filing: 10-K]
+
+|                          |     | Amount of Gain (Loss) Recognized in OCI on Derivatives 
+ Fiscal Year Ended                                      | June 28, 2025 |     |   | June 29, 2024 |     |   | July 1, 2023 |
+|:-------------------------|:----|:-------------------------------------------------------|--------------:|:----|:--|--------------:|:----|:--|-------------:|
+|                          |     | -millions                                              |               |     |   |               |     |   |              |
+| Cash flow hedges:        |     |                                                        |               |     |   |               |     |   |              |
+| Inventory purchases(1)   |     | $                                                      |         -19.1 |     | $ |          59.6 |     | $ |         34.7 |
+| Interest rates(2)        |     |                                                        |             — |     |   |         -10.4 |     |   |            — |
+| Total cash flow hedges   |     | $                                                      |         -19.1 |     | $ |          49.2 |     | $ |         34.7 |
+| Other:                   |     |                                                        |               |     |   |               |     |   |              |
+| Net investment hedges(3) |     |                                                        |        -141.3 |     |   |          74.3 |     |   |        -58.7 |
+| Total other              |     |                                                        |        -141.3 |     |   |          74.3 |     |   |        -58.7 |
+| Total hedges             |     | $                                                      |        -160.4 |     | $ |         123.5 |     | $ |        -24.0 |

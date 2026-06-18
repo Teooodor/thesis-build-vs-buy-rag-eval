@@ -1,0 +1,15 @@
+[Company: Allegion plc | Ticker: ALLE | Filing: 10-K]
+
+Our networking infrastructure and related assets may be subject to unauthorized access by hackers, employee error or malfeasance or other unforeseen activities. Such issues could result in the disruption of business processes, network degradation
+
+<div align='center'>18</div>
+
+{19}------------------------------------------------
+
+and system downtime, along with the potential that a third party will exploit our critical assets such as intellectual property, proprietary business information and data related to our customers, suppliers and business partners. To the extent that such disruptions occur, and our business continuity plans do not effectively address these disruptions in a timely manner, they may cause delays in the manufacture or shipment of our products and the cancellation of customer orders and, as a result, our business operating results and financial condition could be materially and adversely affected, resulting in a possible loss of business or brand reputation.
+
+We are exposed to risks related to compliance with data privacy and governance laws.
+
+Our daily business operations also require us to collect and/or retain sensitive data such as intellectual property, proprietary business information and data related to customers, employees, suppliers and business partners within our networking infrastructure including data from individuals subject to the European Union's General Data Protection Regulation, that is subject to privacy and security laws, regulations and/or customer-imposed controls. Despite our efforts to protect such data, the loss or breach of such data due to various causes including material security breaches, catastrophic events, extreme weather, natural disasters, power outages, system failures, computer viruses, improper data handling, programming errors, unauthorized access and employee error or malfeasance could result in wide reaching negative impacts to our business. As such, the ongoing maintenance and security of this information is pertinent to the success of our business operations and our strategic goals.
+
+In addition, we operate in an environment where there are different and potentially conflicting data privacy laws and regulations in effect or expected to go into effect in the future, including regulations related to devices connected through IoT, in the various jurisdictions in which we operate, and we must understand and comply with such laws and regulations while ensuring our data is secure.

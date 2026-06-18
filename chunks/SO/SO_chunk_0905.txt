@@ -1,0 +1,24 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+• Not Designated – Gains and losses on energy-related derivative contracts that are not designated or fail to qualify as hedges are recognized in the statements of income as incurred.
+
+Some energy-related derivative contracts require physical delivery as opposed to financial settlement, and this type of derivative is both common and prevalent within the electric and natural gas industries. When an energy-related derivative contract is settled physically, any cumulative unrealized gain or loss is reversed and the contract price is recognized in the respective line item representing the actual price of the underlying goods being delivered.
+
+At December 31, 2025, the net volume of energy-related derivative contracts for natural gas positions, together with the longest hedge date over which the respective entity is hedging its exposure to the variability in future cash flows for forecasted transactions and the longest non-hedge date for derivatives not designated as hedges, were as follows:
+
+|                         |     |          Net 
+    Purchased 
+        mmBtu |     | Longest 
+   Hedge 
+    Date |     |   Longest 
+ Non-Hedge 
+      Date |
+|                         |     | -in millions |     |         |     |           |
+| Southern Company(*)     |     |          431 |     |    2030 |     |      2029 |
+| Alabama Power           |     |          126 |     |    2028 |     |         — |
+| Georgia Power           |     |          128 |     |    2028 |     |         — |
+| Mississippi Power       |     |          106 |     |    2030 |     |         — |
+| Southern Power          |     |            8 |     |    2030 |     |      2026 |
+| Southern Company Gas(*) |     |           63 |     |    2028 |     |      2029 |
+
+(*) Southern Company Gas' derivative instruments include both long and short natural gas positions. A long position is a contract to purchase natural gas and a short position is a contract to sell natural gas. Southern Company Gas' volume represents the net of long natural gas positions of 72million mmBtu and short natural gas positions of 9million mmBtu at December 31, 2025, which is also included in Southern Company's total volume.

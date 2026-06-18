@@ -1,0 +1,32 @@
+[Company: Fox Corp | Ticker: FOXA | Filing: 10-K]
+
+<div align='center'>94</div>
+
+{96}------------------------------------------------
+
+### FOX CORPORATION
+
+### NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+The following is a summary of the components of the deferred tax accounts:
+
+| Deferred tax assets                               |     | As of June 30, 
+ 2025           
+ (in millions)  |       |     | 2024 |       |
+|:--------------------------------------------------|:----|:---------------|------:|:----|:-----|------:|
+| Basis difference(a)                               |     | $              | 2,288 |     | $    | 2,645 |
+| Operating lease liabilities                       |     |                |   210 |     |      |   232 |
+| Sports rights contracts                           |     |                |    90 |     |      |     — |
+| Net operating loss carryforwards                  |     |                |    48 |     |      |    38 |
+| Tax credit carryforwards                          |     |                |    45 |     |      |    96 |
+| Equity-based compensation                         |     |                |    44 |     |      |    39 |
+| Other                                             |     |                |   339 |     |      |   238 |
+| Total deferred tax assets                         |     |                | 3,064 |     |      | 3,288 |
+| Deferred tax liabilities                          |     |                |       |     |      |       |
+| Operating lease ROU assets                        |     |                |  -198 |     |      |  -220 |
+| Accrued liabilities                               |     |                |   -10 |     |      |   -24 |
+| Pension benefit obligations                       |     |                |     — |     |      |   -19 |
+| Sports rights contracts                           |     |                |     — |     |      |   -33 |
+| Total deferred tax liabilities                    |     |                |  -208 |     |      |  -296 |
+| Net deferred tax asset before valuation allowance |     |                | 2,856 |     |      | 2,992 |
+| Less: valuation allowance                         |     |                |  -140 |     |      |  -119 |
+| Total net deferred tax assets(b)                  |     | $              | 2,716 |     | $    | 2,873 |

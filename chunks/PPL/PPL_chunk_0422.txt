@@ -1,0 +1,36 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+(a) In accordance with accounting guidance, certain investments that are measured at fair value using the net asset value per share (NAV), or its equivalent, have not been classified in the fair value hierarchy. The fair value amounts presented in the table are intended to permit reconciliation of the fair value hierarchy to the amounts presented in the statement of financial position.
+
+(b) Receivables and payables, net represents amounts for investments sold/purchased but not yet settled along with interest and dividends earned but not yet received.
+
+A reconciliation of the Master Trust assets classified as Level 3 at December 31, 2025 is as follows:
+
+|                                           |     | Corporate 
+ debt      |    |
+|:------------------------------------------|:----|:----------|---:|
+| Balance at beginning of period            |     | $         | 19 |
+| Actual return on plan assets:             |     |           |    |
+| Relating to assets sold during the period |     |           | -1 |
+| Purchases, sales and settlements          |     |           | -7 |
+| Balance at end of period                  |     | $         | 11 |
+
+A reconciliation of the Master Trust assets classified as Level 3 at December 31, 2024 is as follows:
+
+|                                                     |     | Corporate 
+ debt      |    |
+|:----------------------------------------------------|:----|:----------|---:|
+| Balance at beginning of period                      |     | $         | 10 |
+| Actual return on plan assets:                       |     |           |    |
+| Relating to assets still held at the reporting date |     |           | -2 |
+| Relating to assets sold during the period           |     |           |  7 |
+| Purchases, sales and settlements                    |     |           |  4 |
+| Balance at end of period                            |     | $         | 19 |
+
+<div align='center'>151</div>
+
+{165}------------------------------------------------
+
+Cash and cash equivalents include deposits in banks, collateral accounts with brokers, and short-term investment funds, for which the carrying amounts disclosed approximate fair value based on their short-term nature.
+
+The market approach is used to measure fair value of equity securities. The fair value measurements of equity securities (excluding commingled funds), which are generally classified as Level 1, are based on quoted prices in active markets. These securities represent actively and passively managed investments that are managed against various equity indices.

@@ -1,0 +1,18 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+(3) Fair value is determined using a discounted cash flow valuation model and market-based unobservable inputs, including credit spread, and risk free rate ranging from 4.0% - 4.7%.
+
+Judgment is involved in estimating inputs, such as discount rates, used in Level 3 fair value measurements. Changes to these inputs can have a significant effect on fair value measurements and amounts that could be realized.
+
+Below is a reconciliation of changes in fair value of debt and other investments:
+
+| (in millions)                                                                      |     | Debt Securities |      |     | Other Investments |      |     | Total |      |
+|:-----------------------------------------------------------------------------------|:----|:----------------|-----:|:----|:------------------|-----:|:----|:------|-----:|
+| December 31, 2023                                                                  |     | $               |  4.7 |     | $                 |  3.8 |     | $     |  8.5 |
+| Unrealized loss included inother income (expense), net                             |     |                 |    — |     |                   | -3.8 |     |       | -3.8 |
+| December 31, 2024                                                                  |     |                 |  4.7 |     |                   |    — |     |       |  4.7 |
+| Provision for credit loss included in selling, general and administrative expenses |     |                 | -4.7 |     |                   |    — |     |       | -4.7 |
+| December 31, 2025                                                                  |     | $               |    — |     | $                 |    — |     | $     |    — |
+
+#### Note 15. Derivative Instruments
+The Company manages interest rate exposure through the use of interest rate swap transactions with financial institutions acting as principal counterparties. In April 2025, the Company’s previous interest rate swaps expired and were replaced with interest rate swaps in which the Company receives variable rate interest payments and pays fixed interest at a weighted average rate of 3.47% on a total notional value of $ 460.0million of the Term Loan B. The interest rate swaps have been designated as cash flow hedges.

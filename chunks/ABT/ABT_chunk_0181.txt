@@ -1,0 +1,26 @@
+[Company: ABBOTT LABORATORIES | Ticker: ABT | Filing: 10-K]
+
+### Notes to Consolidated Financial Statements (Continued)
+
+#### Note 15 — Taxes on Earnings (Continued)
+The tax effect of the differences that give rise to deferred tax assets and liabilities were as follows:
+
+| (in millions)                                                                 
+ Deferred tax assets:                                                          |     | 2025 |        |     | 2024 |        |
+|:------------------------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Trade receivable reserves                                                     |     | $    |    227 |     | $    |    230 |
+| Research and development costs                                                |     |      |    902 |     |      |    773 |
+| Inventory reserves                                                            |     |      |    146 |     |      |    168 |
+| Lease liabilities                                                             |     |      |    280 |     |      |    265 |
+| Deferred intercompany profit                                                  |     |      |    319 |     |      |    284 |
+| NOLs, reserves not currently deductible, credit carryforwards and other       |     |      |  9,730 |     |      | 10,353 |
+| Total deferred tax assets before valuation allowance                          |     |      | 11,604 |     |      | 12,073 |
+| Valuation allowance                                                           |     |      | -1,771 |     |      | -1,664 |
+| Total deferred tax assets                                                     |     |      |  9,833 |     |      | 10,409 |
+| Deferred tax liabilities:                                                     |     |      |        |     |      |        |
+| Compensation and employee benefits                                            |     |      |   -520 |     |      |   -276 |
+| Depreciation                                                                  |     |      |   -489 |     |      |   -408 |
+| Right of use lease assets                                                     |     |      |   -263 |     |      |   -249 |
+| Other, primarily the excess of book basis over tax basis of intangible assets |     |      | -1,056 |     |      | -1,365 |
+| Total deferred tax liabilities                                                |     |      | -2,328 |     |      | -2,298 |
+| Total net deferred tax assets (liabilities)                                   |     | $    |  7,505 |     | $    |  8,111 |

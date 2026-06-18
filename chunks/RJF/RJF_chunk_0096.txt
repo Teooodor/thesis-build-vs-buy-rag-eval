@@ -1,0 +1,17 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+|                                                        | $ in millions | Year ended September 30, |  2025 |     |   |  2024 |     |   |  2023 |
+|:-------------------------------------------------------|:--------------|:-------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Net income available to common shareholders            |               | $                        | 2,130 |     | $ | 2,063 |     | $ | 1,733 |
+| Non-GAAP adjustments:                                  |               |                          |       |     |   |       |     |   |       |
+| Expenses directly related to acquisitions:             |               |                          |       |     |   |       |     |   |       |
+| Compensation, commissions and benefits:                |               |                          |       |     |   |       |     |   |       |
+| Acquisition-related retention                          |               |                          |    31 |     |   |    42 |     |   |    70 |
+| Other acquisition-related compensation                 |               |                          |     4 |     |   |     — |     |   |    10 |
+| Total “Compensation, commissions and benefits” expense |               |                          |    35 |     |   |    42 |     |   |    80 |
+| Communications and information processing              |               |                          |     2 |     |   |     2 |     |   |     2 |
+| Professional fees                                      |               |                          |    10 |     |   |     4 |     |   |     3 |
+| Other:                                                 |               |                          |       |     |   |       |     |   |       |
+| Amortization of identifiable intangible assets         |               |                          |    41 |     |   |    44 |     |   |    45 |
+| All other acquisition-related expenses                 |               |                          |     9 |     |   |     5 |     |   |     — |
+| Total “Other” expense                                  |               |                          |    50 |     |   |    49 |     |   |    45 |

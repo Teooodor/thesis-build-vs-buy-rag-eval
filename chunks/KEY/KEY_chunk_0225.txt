@@ -1,0 +1,10 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+#### Figure 27. Credit Ratings
+| December 31, 2025   |     | Outlook |     |          | Short-TermBorrowings |     |           | Long-TermDeposits(a) |     |        | SeniorLong-TermDebt |     |         | SubordinatedLong-TermDebt |     |            | CapitalSecurities |     |            | PreferredStock |     |           |
+|:--------------------|:----|:--------|:----|:---------|:---------------------|:----|:----------|:---------------------|:----|:-------|:--------------------|:----|:--------|:--------------------------|:----|:-----------|:------------------|:----|:-----------|:---------------|:----|:----------|
+| KEYCORP             |     |         |     |          |                      |     |           |                      |     |        |                     |     |         |                           |     |            |                   |     |            |                |     |           |
+| Standard & Poor’s   |     |         |     | Stable   |                      |     | A-2       |                      |     | N/A    |                     |     | BBB     |                           |     | BBB-       |                   |     | BB         |                |     | BB        |
+| Moody’s             |     |         |     | Positive |                      |     | P-2       |                      |     | N/A    |                     |     | Baa2    |                           |     | Baa2       |                   |     | Baa3       |                |     | Ba1       |
+| Fitch Ratings, Inc. |     |         |     | Stable   |                      |     | F1        |                      |     | N/A    |                     |     | A-      |                           |     | N/A        |                   |     | BB+        |                |     | BB+       |
+| DBRS, Inc.          |     |         |     | Stable   |                      |     | R-1 (low) |                      |     | N/A    |                     |     | A (low) |                           |     | BBB (high) |                   |     | BBB (high) |                |     | BBB (low) |

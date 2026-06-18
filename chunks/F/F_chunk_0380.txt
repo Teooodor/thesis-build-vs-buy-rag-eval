@@ -1,0 +1,24 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Current                                                  |     | 2024 |        |     | 2025 |        |
+|:---------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Dealer and dealers’ customer allowances and claims       |     | $    | 14,140 |     | $    | 15,293 |
+| Deferred revenue                                         |     |      |  3,331 |     |      |  4,489 |
+| Employee benefit plans                                   |     |      |  2,457 |     |      |  3,507 |
+| Accrued interest                                         |     |      |  1,346 |     |      |  1,453 |
+| Operating lease liabilities                              |     |      |    558 |     |      |    567 |
+| OPEB                                                     |     |      |    335 |     |      |    331 |
+| Pension                                                  |     |      |    215 |     |      |    228 |
+| Other (a)                                                |     |      |  5,400 |     |      |  5,911 |
+| Total current other liabilities and deferred revenue     |     | $    | 27,782 |     | $    | 31,779 |
+| Non-current                                              |     |      |        |     |      |        |
+| Dealer and dealers’ customer allowances and claims       |     | $    |  9,836 |     | $    | 12,136 |
+| Deferred revenue                                         |     |      |  4,910 |     |      |  5,360 |
+| OPEB                                                     |     |      |  4,080 |     |      |  4,031 |
+| Pension                                                  |     |      |  4,470 |     |      |  3,701 |
+| Operating lease liabilities                              |     |      |  1,782 |     |      |  1,835 |
+| Employee benefit plans                                   |     |      |    806 |     |      |    792 |
+| Other (b)                                                |     |      |  2,948 |     |      |  3,047 |
+| Total non-current other liabilities and deferred revenue |     | $    | 28,832 |     | $    | 30,902 |
+
+__________

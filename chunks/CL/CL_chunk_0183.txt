@@ -1,0 +1,16 @@
+[Company: COLGATE PALMOLIVE CO | Ticker: CL | Filing: 10-K]
+
+|                                                       |     | Level of Valuation 
+ Input              |     | United States |     | Pension Plans |       |     | International |     |   |     |
+|:------------------------------------------------------|:----|:-------------------|:----|:--------------|:----|:--------------|------:|:----|:--------------|:----|:--|----:|
+| Cash and cash equivalents                             |     | Level 1            |     |               |     | $             |   230 |     |               |     | $ |  21 |
+| U.S. common stocks                                    |     | Level 1            |     |               |     |               |     1 |     |               |     |   |   2 |
+| International common stocks                           |     | Level 1            |     |               |     |               |     — |     |               |     |   |  16 |
+| Pooled funds(1)                                       |     | Level 1            |     |               |     |               |    33 |     |               |     |   | 120 |
+| Fixed income securities(2)                            |     | Level 2            |     |               |     |               |   600 |     |               |     |   |  82 |
+| Multi-asset funds(7)                                  |     | Level 2            |     |               |     |               |    23 |     |               |     |   |   — |
+| Guaranteed investment contracts(3)                    |     | Level 2            |     |               |     |               |     — |     |               |     |   |  30 |
+|                                                       |     |                    |     |               |     |               |   887 |     |               |     |   | 271 |
+| Investments valued using NAV per share(4)             |     |                    |     |               |     |               |       |     |               |     |   |     |
+| Domestic, developed and emerging markets equity funds |     |                    |     |               |     |               |   253 |     |               |     |   |  25 |
+| Fixed income funds(5)                                 |     |                    |     |               |     |               |    60 |     |               |     |   | 237 |

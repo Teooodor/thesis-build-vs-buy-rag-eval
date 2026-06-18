@@ -1,0 +1,18 @@
+[Company: UNION PACIFIC CORP | Ticker: UNP | Filing: 10-K]
+
+| Millions, except estimated useful life 
+ As of December 31, 2025                |     |   |        | Cost |   |        | Accumulated  
+ depreciation |   |        | Net book 
+ value    |     |   Estimated 
+ useful life |
+|:---------------------------------------|:----|:--|-------:|:-----|:--|-------:|:-------------|:--|-------:|:---------|:----|------------:|
+| Land                                   |     | $ |  5,471 |      |   |        | N/A          | $ |  5,471 |          |     |         N/A |
+| Road:                                  |     |   |        |      |   |        |              |   |        |          |     |             |
+| Rail and other track material          |     |   | 19,747 |      | $ |  7,936 |              |   | 11,811 |          |     |          45 |
+| Ties                                   |     |   | 12,779 |      |   |  4,305 |              |   |  8,474 |          |     |          34 |
+| Ballast                                |     |   |  6,646 |      |   |  2,309 |              |   |  4,337 |          |     |          34 |
+| Other roadway [a]                      |     |   | 24,610 |      |   |  6,080 |              |   | 18,530 |          |     |          47 |
+| Total road                             |     |   | 63,782 |      |   | 20,630 |              |   | 43,152 |          |     |         N/A |
+| Equipment:                             |     |   |        |      |   |        |              |   |        |          |     |             |
+| Locomotives                            |     |   |  9,926 |      |   |  3,813 |              |   |  6,113 |          |     |          18 |
+| Freight cars                           |     |   |  3,080 |      |   |  1,107 |              |   |  1,973 |          |     |          23 |

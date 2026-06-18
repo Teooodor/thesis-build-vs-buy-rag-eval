@@ -1,0 +1,18 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+#### TABLE 44: VALUE-AT-RISK
+| (In Millions)                   
+ FOR THE YEAR ENDED DECEMBER 31, |     | Combined Trading 
+ Book VaR         |     | 2025 |   |     | 2024 | FX VaR            
+ (FX DRIVERS ONLY) |     | 2025 |   |     | 2024 | IR VaR            
+ (IR DRIVERS ONLY) |     | 2025 |   |     | 2024 |
+|:--------------------------------|:----|:-----------------|----:|:-----|:--|----:|:-----|:------------------|----:|:-----|:--|----:|:-----|:------------------|----:|:-----|:--|----:|:-----|
+| High                            |     | $                | 0.6 |      | $ | 1.7 |      | $                 | 0.7 |      | $ | 1.9 |      | $                 | 0.4 |      | $ | 0.4 |      |
+| Low                             |     |                  | 0.2 |      |   | 0.2 |      |                   | 0.1 |      |   | 0.1 |      |                   | 0.1 |      |   | 0.1 |      |
+| Average                         |     |                  | 0.3 |      |   | 0.6 |      |                   | 0.3 |      |   | 0.5 |      |                   | 0.1 |      |   | 0.1 |      |
+| As of December 31,              |     |                  | 0.3 |      |   | 0.2 |      |                   | 0.3 |      |   | 0.2 |      |                   | 0.1 |      |   | 0.1 |      |
+
+During 2025 and 2024, Northern Trust did not incur an actual GFX trading loss in excess of the daily GFX VaR estimate.
+
+#### Strategic Risk
+Strategic risk is the vulnerability of the organization to internal or external developments that render corporate strategy ineffective or unachievable. The consequences of strategic risk can be diminished long-term earnings and capital, as well as reputational damage to the firm. Strategic risk encompasses two main areas:

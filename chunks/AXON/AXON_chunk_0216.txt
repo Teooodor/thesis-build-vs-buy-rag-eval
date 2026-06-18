@@ -1,0 +1,20 @@
+[Company: AXON ENTERPRISE, INC. | Ticker: AXON | Filing: 10-K]
+
+| Deferred income tax assets:                                                |     | 2025 |          |     | 2024 |          |
+|:---------------------------------------------------------------------------|:----|:-----|---------:|:----|:-----|---------:|
+| R&D capitalization, net                                                    |     | $    |  162,715 |     | $    |  193,265 |
+| Deferred revenue                                                           |     |      |   82,760 |     |      |   66,948 |
+| Stock-based compensation                                                   |     |      |   69,703 |     |      |   51,088 |
+| Net operating loss carryforward                                            |     |      |   54,614 |     |      |   17,824 |
+| Reserves and accruals                                                      |     |      |   43,289 |     |      |   33,523 |
+| R&D tax credit carryforward                                                |     |      |   27,105 |     |      |   19,100 |
+| Lease liabilities                                                          |     |      |   25,695 |     |      |   11,966 |
+| Other                                                                      |     |      |   22,635 |     |      |   10,027 |
+| Convertible debt, net                                                      |     |      |    2,601 |     |      |   31,603 |
+| Total deferred income tax assets                                           |     |      |  491,117 |     |      |  435,344 |
+| Valuation allowance                                                        |     |      |  -32,594 |     |      |  -23,054 |
+| Total deferred income tax assets, net of valuation allowance               |     |      |  458,523 |     |      |  412,290 |
+| Deferred income tax liabilities:                                           |     |      |          |     |      |          |
+| Amortization                                                               |     |      |  -40,502 |     |      |  -36,185 |
+| Depreciation                                                               |     |      |  -28,249 |     |      |  -16,739 |
+| Right-of-use assets                                                        |     |      |  -25,250 |     |      |  -10,639 |

@@ -1,0 +1,23 @@
+[Company: MICRON TECHNOLOGY INC | Ticker: MU | Filing: 10-K]
+
+• Cloud Memory Business Unit (“CMBU”): Focused on memory solutions for large hyperscale cloud customers, and HBM for all data center customers.
+
+• Core Data Center Business Unit (“CDBU”): Focused on memory solutions for mid-tier cloud, enterprise, and OEM data center customers and storage solutions for all data center customers.
+
+• Mobile and Client Business Unit (“MCBU”): Focused on memory and storage solutions for the mobile and client segments.
+
+• Automotive and Embedded Business Unit (“AEBU”): Focused on memory and storage solutions for the automotive, industrial, and consumer segments.
+
+#### 7 |2025 10-K
+{7}------------------------------------------------
+
+#### Products, Market, and Sales
+
+#### Product Technologies
+Our product portfolio of memory and storage solutions, advanced solutions, and storage platforms is based on our high-performance semiconductor memory and storage technologies, including DRAM, NAND, and NOR. We sell our products through our business units into various markets in numerous forms, including components, modules, SSDs, managed NAND, multi-chip packages, and wafers. Many of our system-level solutions combine NAND, a controller, firmware, and in some cases DRAM.
+
+DRAM: DRAM products are dynamic random access memory semiconductor devices with low latency that provide high-speed data retrieval with a variety of performance characteristics. DRAM products lose content when power is turned off (“volatile”) and are most commonly used in the data center, client PC, graphics, industrial, mobile, and automotive markets.
+
+In 2025, we began shipping the industry’s first 1γ (1-gamma) production node, which is our first DRAM node incorporating EUV lithography and offers further improvements in power efficiency, performance, and bit density compared to our prior DRAM node products. The majority of our DRAM bit production in 2025 was on our leading-edge 1ß (1-beta) node.
+
+High-Bandwidth Memory (“HBM”) : A 3D stacked DRAM architecture that utilizes through-silicon via (“TSV”) connections for more efficient communication giving it the ability to achieve a higher bandwidth while consuming less power compared to other memory types. This makes it ideal for applications that require high data throughput and energy efficiency, such as AI applications and high-performance computing.

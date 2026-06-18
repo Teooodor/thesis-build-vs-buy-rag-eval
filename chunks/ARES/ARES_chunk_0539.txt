@@ -1,0 +1,14 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+| Financial Instruments of the Consolidated Funds 
+ Assets, at fair value                           
+ Investments:                                    
+ Fixed income investments:                       |     | Level I |   |     | Level II |            |     | Level III |           |     | Investments Measured at NAV |           |     | Total |            |
+|:------------------------------------------------|:----|:--------|:--|:----|:---------|-----------:|:----|:----------|----------:|:----|:----------------------------|----------:|:----|:------|-----------:|
+| Loans and securitization vehicles               |     | $       | — |     | $        |  4,873,684 |     | $         |   633,515 |     | $                           |         — |     | $     |  5,507,199 |
+| Bonds                                           |     |         | — |     |          |    280,911 |     |           |         — |     |                             |         — |     |       |    280,911 |
+| Total fixed income investments                  |     |         | — |     |          |  5,154,595 |     |           |   633,515 |     |                             |         — |     |       |  5,788,110 |
+| Partnership interests                           |     |         | — |     |          |          — |     |           |         — |     |                             | 3,791,056 |     |       |  3,791,056 |
+| Equity securities                               |     |         | — |     |          |    262,271 |     |           | 3,003,449 |     |                             |         — |     |       |  3,265,720 |
+| Total investments, at fair value                |     |         | — |     |          |  5,416,866 |     |           | 3,636,964 |     |                             | 3,791,056 |     |       | 12,844,886 |
+| Derivatives:                                    |     |         |   |     |          |            |     |           |           |     |                             |           |     |       |            |

@@ -1,0 +1,15 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+Changes in privacy and data protection regulations could expose us to risks of noncompliance and costs associated with compliance.
+
+EPAM is subject to the GDPR, the substantially similar U.K. GDPR, the privacy laws of California and other U.S. states, India’s Digital Personal Data Protection Act, and the privacy laws of the other countries where we operate, each of which imposes significant restrictions and requirements relating to the processing of personal data and can include significant financial penalties for non-compliance. These and other state, national and international data protection laws require significant
+
+<div align='center'>21</div>
+
+{23}------------------------------------------------
+
+compliance effort and expense. California’s privacy laws, the U.K. GDPR, GDPR, and India’s Digital Personal Data Protection Act each establish complex legal obligations which organizations must follow with respect to the processing of personal data, including a prohibition on the transfer of personal information to third parties or to other countries, and the imposition of additional notification, security and other control measures. Developments in privacy regulations, including the EU-U.S. Trans-Atlantic Data Privacy Framework, that are designed to secure the transfer of data from the EU to the U.S., have created significant regulatory uncertainty for businesses transferring data globally. This uncertainty results in increased compliance costs and increases the risk of regulatory enforcement actions which can result in significant financial penalties, private lawsuits, reputational damage, blockage of international data transfers, disruption to business, and loss of clients.
+
+Enforcement actions taken by data protection authorities, as well as audits, investigations, or lawsuits by one or more individuals, organizations, or foreign government agencies have resulted in penalties and fines for non-compliance or claims seeking damages as a result of a breach of these regulations. The burden of complying with additional data protection requirements results in significant additional costs and complexity and risk in our services as clients attempt to shift the risks of data privacy laws to us. We are required to establish processes and change certain operations in relation to the processing of personal data as a result of privacy laws, which involves substantial expense and distraction from other aspects of our business.
+
+Undetected software design defects, errors or failures may result in loss of business or in liabilities that could materially adversely affect our business.

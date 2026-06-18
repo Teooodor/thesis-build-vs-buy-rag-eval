@@ -1,0 +1,19 @@
+[Company: AES CORP | Ticker: AES | Filing: 10-K]
+
+The following table summarizes deferred tax assets and liabilities, as of the periods indicated (in millions):
+
+| December 31,                                       |     | 2025 |        |     | 2024 |        |
+|:---------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Differences between book and tax basis of property |     | $    | -1,193 |     | $    | -1,104 |
+| Investment in U.S. tax partnerships                |     |      | -1,020 |     |      |   -785 |
+| Other taxable temporary differences                |     |      |   -383 |     |      |   -438 |
+| Total deferred tax liability                       |     |      | -2,596 |     |      | -2,327 |
+| Operating loss carryforwards                       |     |      |  1,219 |     |      |    933 |
+| Capital loss carryforwards                         |     |      |    609 |     |      |    501 |
+| Bad debt and other book provisions                 |     |      |     81 |     |      |     91 |
+| Tax credit carryforwards                           |     |      |     71 |     |      |     48 |
+| Other deductible temporary differences             |     |      |    486 |     |      |    542 |
+| Total gross deferred tax asset                     |     |      |  2,466 |     |      |  2,115 |
+| Less: Valuation allowance                          |     |      | -1,054 |     |      |   -913 |
+| Total net deferred tax asset                       |     |      |  1,412 |     |      |  1,202 |
+| Net deferred tax liability                         |     | $    | -1,184 |     | $    | -1,125 |

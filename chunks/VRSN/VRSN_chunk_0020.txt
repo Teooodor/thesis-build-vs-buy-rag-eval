@@ -1,0 +1,16 @@
+[Company: VERISIGN INC/CA | Ticker: VRSN | Filing: 10-K]
+
+Our principal intellectual property consists of, and our success is dependent upon, proprietary software used in our business and certain methodologies (many of which are patented or for which patent applications are pending) and technical expertise and proprietary know-how we use in both the design and implementation of our current and future registry services. We own our proprietary Shared Registration System through which registrars submit second-level domain name registrations for each of the registries we operate, as well as the ATLAS distributed lookup system which processes hundreds of billions of queries per day. Some of the software and protocols used in our business are in the public domain or are otherwise available to our competitors, and some are based on open standards set by organizations such as the Internet Engineering Task Force. To the extent any of our patents are considered “standard essential patents,” we may be required to license such patents to our competitors on fair, reasonable and non-discriminatory terms or otherwise be limited in our ability to assert such patents.
+
+<div align='center'>8</div>
+
+{8}------------------------------------------------
+
+#### Information About Our Executive Officers
+The following table sets forth information regarding our executive officers as of February 5, 2026:
+
+| Name                  |     | Age |    |     | Position                                                        |
+| D. James Bidzos       |     |     | 70 |     | Executive Chairman, President, and Chief Executive Officer      |
+| John D. Calys         |     |     | 66 |     | Executive Vice President, Chief Financial Officer               |
+| Danny R. McPherson    |     |     | 51 |     | Executive Vice President, Technology and Chief Security Officer |
+| Thomas C. Indelicarto |     |     | 62 |     | Executive Vice President, General Counsel and Secretary         |

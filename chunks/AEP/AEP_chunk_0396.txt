@@ -1,0 +1,24 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| CURRENT ASSETS                                                         |     | December 31, 
+ 2025         |        |     | 2024 |       |
+|:-----------------------------------------------------------------------|:----|:-------------|-------:|:----|:-----|------:|
+| Cash and Cash Equivalents                                              |     | $            |      2 |     | $    |     2 |
+| Advances to Affiliates                                                 |     |              |      — |     |      |   232 |
+| Accounts Receivable:                                                   |     |              |        |     |      |       |
+| Customers                                                              |     |              |    109 |     |      |    75 |
+| Affiliated Companies                                                   |     |              |     45 |     |      |    33 |
+| Miscellaneous                                                          |     |              |      4 |     |      |     — |
+| Total Accounts Receivable                                              |     |              |    158 |     |      |   108 |
+| Fuel                                                                   |     |              |      3 |     |      |    17 |
+| Materials and Supplies                                                 |     |              |    119 |     |      |   109 |
+| Risk Management Assets                                                 |     |              |     42 |     |      |    21 |
+| Accrued Tax Benefits                                                   |     |              |      8 |     |      |    36 |
+| Regulatory Asset for Under-Recovered Fuel Costs                        |     |              |     37 |     |      |    65 |
+| Prepayments and Other Current Assets                                   |     |              |     14 |     |      |    18 |
+| TOTAL CURRENT ASSETS                                                   |     |              |    383 |     |      |   608 |
+| PROPERTY, PLANT AND EQUIPMENT                                          |     |              |        |     |      |       |
+| Electric:                                                              |     |              |        |     |      |       |
+| Generation                                                             |     |              |  4,365 |     |      | 2,772 |
+| Transmission                                                           |     |              |  1,433 |     |      | 1,345 |
+| Distribution                                                           |     |              |  3,987 |     |      | 3,699 |

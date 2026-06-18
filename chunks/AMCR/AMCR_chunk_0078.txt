@@ -1,0 +1,25 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+• $1,525 million, 1.570% First Priority Senior Secured Notes due 2026 of Berry Global, Inc.
+
+Notes Guaranteed by the Obligor Group 3 companies (as defined below):
+
+• $400 million, 1.650% First Priority Senior Secured Notes due 2027 of Berry Global, Inc.
+
+• $500 million, 5.500% First Priority Senior Secured Notes due 2028 of Berry Global, Inc.
+
+• $800 million, 5.800% First Priority Senior Secured Notes due 2031 of Berry Global, Inc.
+
+• $800 million, 5.650% First Priority Senior Secured Notes due 2034 of Berry Global, Inc.
+
+The below table summarizes the composition of Obligor Groups:
+
+| Entity                             |     | Incorporated in |     | Obligor Group 1 |     | Obligor Group 2 |     | Obligor Group 3 |
+| Amcor Plc (ultimate parent entity) |     | Jersey          |     | x               |     | x               |     | x               |
+| Subsidiary guarantors:             |     |                 |     |                 |     |                 |     |                 |
+| Amcor Flexibles North America      |     | Missouri, USA   |     | x               |     |                 |     | x               |
+| Amcor UK                           |     | United Kingdom  |     | x               |     |                 |     | x               |
+| AFUI                               |     | Delaware, USA   |     | x               |     |                 |     | x               |
+| AGF                                |     | United Kingdom  |     | x               |     |                 |     | x               |
+| Berry Global                       |     | Delaware, USA   |     | x               |     | x               |     | x               |
+| Berry Global Group, Inc.           |     | Delaware, USA   |     | x               |     | x               |     |                 |

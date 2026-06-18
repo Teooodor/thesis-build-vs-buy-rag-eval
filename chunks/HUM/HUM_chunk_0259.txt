@@ -1,0 +1,17 @@
+[Company: HUMANA INC | Ticker: HUM | Filing: 10-K]
+
+| 2023                          
+ External revenues             |     | Insurance     
+ (in millions) |         |     | CenterWell |        |     | Eliminations/ 
+ Corporate     |         |     | Consolidated |         |
+|:------------------------------|:----|:--------------|--------:|:----|:-----------|-------:|:----|:--------------|--------:|:----|:-------------|--------:|
+| Premiums revenue              |     | $             | 101,272 |     | $          |      — |     | $             |       — |     | $            | 101,272 |
+| Services revenue              |     |               |   1,000 |     |            |  3,033 |     |               |       — |     |              |   4,033 |
+| Total external revenues       |     |               | 102,272 |     |            |  3,033 |     |               |       — |     |              | 105,305 |
+| Intersegment revenues         |     |               |      31 |     |            | 15,372 |     |               | -15,403 |     |              |       — |
+| Investment income             |     |               |     551 |     |            |      — |     |               |     518 |     |              |   1,069 |
+| Total revenues                |     |               | 102,854 |     |            | 18,405 |     |               | -14,885 |     |              | 106,374 |
+| Operating expenses:           |     |               |         |     |            |        |     |               |         |     |              |         |
+| Benefits                      |     |               |  89,100 |     |            |      — |     |               |    -706 |     |              |  88,394 |
+| Operating costs               |     |               |  10,408 |     |            | 16,791 |     |               | -14,011 |     |              |  13,188 |
+| Depreciation and amortization |     |               |     692 |     |            |    210 |     |               |    -123 |     |              |     779 |

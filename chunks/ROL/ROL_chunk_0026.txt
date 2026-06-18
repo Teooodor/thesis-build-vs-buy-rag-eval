@@ -1,0 +1,23 @@
+[Company: ROLLINS INC | Ticker: ROL | Filing: 10-K]
+
+<div align='center'>12</div>
+
+{12}------------------------------------------------
+
+Table of Contents
+
+security incidents, or performance issues involving third-party systems or technologies on which we rely could disrupt operations, impair customer service, delay billing or collections, or result in increased costs and reputational harm.
+
+Our increasing reliance on artificial intelligence (“AI”) technologies in our services and operations, and corresponding reliance by our competitors, present several risks that could materially adversely impact our business, financial condition, and results of operations.
+
+We are increasingly incorporating AI capabilities into the development of technologies and our business operations, our services, and other operational and administrative processes. While we believe these technologies enhance efficiency and service quality, their use presents risks that could adversely affect our business, financial condition, and results of operations. AI technology is complex and rapidly evolving, and may subject us to significant competitive, legal, regulatory, operational and other risks.
+
+We are committed to developing and using AI responsibly and to maintain our competitive position, but there can be no guarantee that we will successfully mitigate all associated risks. Any failure in our AI initiatives could materially harm our business, financial condition, and results of operations.
+
+We are subject to evolving payment card network rules, including PCI DSS, and security risks associated with payment processing systems.
+
+We accept credit and debit card payments across multiple channels. As a result, we are subject to payment card network rules and operating regulations, including the Payment Card Industry Data Security Standard (“PCI DSS”), which is a set of comprehensive security requirements designed to protect payment card account data during the storage, processing, and transmission of such data.
+
+We rely on third-party payment processors, cloud service providers, telecommunications carriers, and other vendors in connection with payment card processing and related systems. If we, or any of our third-party service providers, fail to maintain PCI DSS compliance, experience a security breach, or are otherwise found to have compromised payment card data, we could be subject to fines, penalties, higher transaction fees, remediation costs, litigation, reputational harm, and potential indemnification obligations. In extreme circumstances, we could lose our ability to accept credit or debit card payments, whether temporarily or permanently, which would adversely affect our operations and customer relationships.
+
+Distributor or supply chain issues may result in product shortages or disruptions to our business.

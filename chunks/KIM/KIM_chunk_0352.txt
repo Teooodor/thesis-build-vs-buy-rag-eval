@@ -1,0 +1,21 @@
+[Company: KIMCO REALTY CORP | Ticker: KIM | Filing: 10-K]
+
+(1) These interest rate swap agreements utilize a one-month SOFR CME index.
+
+(2) Included with in Other liabilities on the Company’s Consolidated Balance Sheets.
+
+The table below details the location in the financial statements of the (loss)/gain recognized on interest rate swaps designated as cash flow hedges for the year ended December 31, 2025 (amounts in thousands):
+
+|                                                                      |     | Year Ended December 31, |     2025 |   |     |   |     2024 |   |
+|:---------------------------------------------------------------------|:----|:------------------------|---------:|:--|:----|:--|---------:|:--|
+| Amount of (loss)/gain recognized in AOCI on interest rate swaps, net |     | $                       |  (11,338 | ) |     | $ |   16,585 |   |
+| Amount reclassified from AOCI into Interest expense as income        |     | $                       |    4,471 |   |     | $ |    9,346 |   |
+| Total amount of Interest expense presented in the Consolidated       
+ Statements of Income in which the effects of cash flow hedges        
+ are being recorded                                                   |     | $                       | (330,196 | ) |     | $ | (307,806 | ) |
+
+The Company has interests in certain unconsolidated joint ventures, which have cash flow hedges for interest payments. As of December 31, 2025 and 2024, the Company's net share of the fair value of cash flow hedges for interest payments of unconsolidated investees was $0.2million of losses and $3.8million of income, respectively, which is included within AOCI on the Company’s Consolidated Balance Sheets.
+
+Embedded Derivative Liability
+
+The Company evaluates its financial instruments, including equity-linked financial instruments, to determine if such instruments are derivatives or contain features that qualify as embedded derivatives in accordance with FASB ASC Topic 815, “Derivatives and Hedging” (“ASC 815”). For derivative financial instruments that are classified as liabilities, the derivative instrument is initially recognized at fair value with subsequent changes in fair value recognized in each reporting period as a component of Other income, net on the Company's Consolidated Statements of Income. The classification of freestanding derivative instruments, including whether such instruments should be classified as liabilities or as equity, is evaluated at the end of each reporting period.

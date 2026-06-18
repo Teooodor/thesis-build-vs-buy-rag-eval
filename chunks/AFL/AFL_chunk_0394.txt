@@ -1,0 +1,27 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+<div align='center'>137</div>
+
+{139}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data
+
+These models are discounted cash flow valuation models but also use information from related markets, specifically public bond markets and the credit default swap (CDS) market, to estimate expected cash flows. The models take into consideration any unique characteristics of the securities and make various adjustments to arrive at an appropriate issuer-specific loss adjusted credit curve using the most appropriate comparable security(ies) of the issuer and issuer-specific CDS spreads. This credit curve is then used with the relevant recovery rates to estimate expected cash flows and modeling of additional features, including illiquidity adjustments, if necessary, to price the security by discounting those loss adjusted cash flows. In cases where a credit curve cannot be developed from market information for the specific issuer, the valuation methodology takes into consideration other market observable inputs, including:
+
+• the most appropriate comparable security(ies) of a guarantor and/or parent
+
+• CDS spreads of a guarantor and/or parent
+
+• bonds of comparable issuers with similar characteristics such as rating, geography, or sector
+
+• CDS spreads of an appropriate index or of comparable issuers with similar characteristics such as rating, geography, or sector
+
+• bond indices that are comparative in rating, industry, maturity, and region.
+
+<div align='center'>138</div>
+
+{140}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data
+
+The following tables present the pricing sources for the fair values of the Company's fixed maturity and equity securities as of December 31.

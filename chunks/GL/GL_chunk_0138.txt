@@ -1,0 +1,19 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+The actuarial assumptions used in determining our obligations/expenses for pensions include: employee mortality and turnover, retirement age, the expected return on plan assets, projected salary increases, and the discount rate at which future obligations could be settled. Additionally, a corridor approach is used to amortize any unrecognized gains or losses outside the corridor (the standard 10% of the greater of plan PBO and fair value assets) and have an amortization service period of approximately nine years. These assumptions have an important effect on the pension obligation. A decrease in the discount rate will cause an increase in the pension obligation. A decrease in projected salary increases will cause a decrease in this obligation. Small changes in assumptions may cause significant differences in reported results for these plans. For example, a sensitivity analysis is presented below for the impact of change in the discount rate and the long-term rate of return on assets assumed on our defined benefit pension plans expense for the year 2025 and projected benefit obligation as of December 31, 2025.
+
+#### Pension Assumptions
+<div align='center'>(Dollar amounts in thousands)</div>
+
+| Assumption          
+ Discount Rate(2):   |     | Change(1) |     |     | Impact on Expense |        |     | Impact on Projected Benefit Obligation |         |
+|:--------------------|:----|:----------|----:|:----|:------------------|-------:|:----|:---------------------------------------|--------:|
+| Increase            |     |           |  25 |     | $                 |   -962 |     | $                                      | -20,826 |
+| Decrease            |     |           | -25 |     |                   |    858 |     |                                        |  21,944 |
+| Expected Return(3): |     |           |     |     |                   |        |     |                                        |         |
+| Increase            |     |           |  25 |     |                   | -1,673 |     |                                        |       — |
+| Decrease            |     |           | -25 |     |                   |  1,673 |     |                                        |       — |
+
+(1) In basis points.
+
+(2) The discount rate for determining the net periodic benefit cost was 5.81% for 2025. The discount rate used for determining the projected benefit obligation as of December 31, 2025 was 5.81%.

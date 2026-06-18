@@ -1,0 +1,19 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+|                                    |     |            |     |              |     |          |     | Owned MW |       |
+| Facility                           |     | Plant Type |     | Primary Fuel |     | Location |     | Capacity |       |
+| Duke Energy Indiana                |     |            |     |              |     |          |     |          |       |
+| Gibson(c)                          |     | Fossil     |     | Coal         |     | IN       |     |          | 2,845 |
+| Cayuga(d)                          |     | Fossil     |     | Coal/Oil     |     | IN       |     |          | 1,015 |
+| Madison CT                         |     | Fossil     |     | Gas          |     | OH       |     |          |   704 |
+| Edwardsport                        |     | Fossil     |     | Coal/Gas     |     | IN       |     |          |   578 |
+| Wheatland CT                       |     | Fossil     |     | Gas          |     | IN       |     |          |   520 |
+| Vermillion CT(e)                   |     | Fossil     |     | Gas          |     | IN       |     |          |   477 |
+| Noblesville CC                     |     | Fossil     |     | Gas/Oil      |     | IN       |     |          |   310 |
+| Henry County CT                    |     | Fossil     |     | Gas/Oil      |     | IN       |     |          |   141 |
+| Cayuga CT                          |     | Fossil     |     | Gas/Oil      |     | IN       |     |          |   110 |
+| Purdue CHP                         |     | Fossil     |     | Gas          |     | IN       |     |          |    16 |
+| Markland                           |     | Hydro      |     | Water        |     | IN       |     |          |    54 |
+| Distributed generation (six sites) |     | Renewable  |     | Solar        |     | IN       |     |          |    21 |
+| Battery Storage (three sites)      |     | Renewable  |     | Storage      |     | IN       |     |          |    15 |
+| Total Duke Energy Indiana          |     |            |     |              |     |          |     |          | 6,806 |

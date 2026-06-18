@@ -1,0 +1,18 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                         
+ As of December 2025                   |     | Amortized 
+ Cost      |        |     | Fair  
+ Value |        |     |      | Weighted Average Yield |
+|:--------------------------------------|:----|:----------|-------:|:----|:------|-------:|:----|-----:|:-----------------------|
+| Less than 1 year                      |     | $         |  3,723 |     | $     |  3,730 |     | 3.99 | %                      |
+| 1 year to 5 years                     |     |           | 70,516 |     |       | 70,872 |     | 3.89 | %                      |
+| 5 years to 10 years                   |     |           | 15,970 |     |       | 15,980 |     | 3.86 | %                      |
+| Total U.S. government obligations     |     |           | 90,209 |     |       | 90,582 |     | 3.89 | %                      |
+| 5 years to 10 years                   |     |           |    104 |     |       |    104 |     | 4.43 | %                      |
+| Greater than 10 years                 |     |           |  1,361 |     |       |  1,363 |     | 5.06 | %                      |
+| Total U.S. agency obligations         |     |           |  1,465 |     |       |  1,467 |     | 5.02 | %                      |
+| 1 year to 5 years                     |     |           |  6,579 |     |       |  6,356 |     | 2.36 | %                      |
+| 5 years to 10 years                   |     |           |    863 |     |       |    839 |     | 3.63 | %                      |
+| Total non-U.S. government obligations |     |           |  7,442 |     |       |  7,195 |     | 2.51 | %                      |
+| Total available-for-sale securities   |     | $         | 99,116 |     | $     | 99,244 |     | 3.81 | %                      |

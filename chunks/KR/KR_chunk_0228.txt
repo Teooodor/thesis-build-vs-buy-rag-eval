@@ -1,0 +1,12 @@
+[Company: KROGER CO | Ticker: KR | Filing: 10-K]
+
+The weighted-average grant date fair value of stock options granted during 2024, 2023 and 2022 was $, $ and $, respectively. The fair value of each stock option grant was estimated on the date of grant using the Black-Scholes option-pricing model, based on the assumptions shown in the table below. The Black-Scholes model utilizes accounting judgment and financial estimates, including the term option holders are expected to retain their stock options before exercising them, the volatility of the Company’s share price over that expected term, the dividend yield over the term and the number of awards expected to be forfeited before they vest. Using alternative assumptions in the calculation of fair value would produce fair values for stock option grants that could be different than those used to record stock-based compensation expense in the Consolidated Statements of Operations. The increase in the fair value of the stock options granted during 2024, compared to 2023, resulted primarily from increases in the Company’s share price and the expected dividend yield. The decrease in the fair value of the stock options granted during 2023, compared to 2022, resulted primarily from decreases in the Company’s share price, partially offset by an increase in the weighted-average risk-free interest rate.
+
+The following table reflects the weighted-average assumptions used for grants awarded to option holders:
+
+| ​                                           | ​ |     ​ | ​     |     ​ | ​     |     ​ | ​     |
+| ​                                           |   |  2024 |       |  2023 |       |  2022 |       |
+| Weighted average expected volatility        |   | 30.63 | %     | 31.14 | %     | 30.47 | %     |
+| Weighted average risk-free interest rate    |   |  4.20 | %     |  4.09 | %     |  2.09 | %     |
+| Expected dividend yield                     |   |  2.31 | %     |  2.11 | %     |  1.82 | %     |
+| Expected term (based on historical results) |   |   7.1 | years |   7.1 | years |   7.2 | years |

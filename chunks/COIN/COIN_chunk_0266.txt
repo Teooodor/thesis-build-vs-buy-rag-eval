@@ -1,0 +1,24 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Crypto assets held for operations
+
+The Company may receive crypto assets as a form of payment for transaction revenue, blockchain rewards, and other subscriptions and services revenue, which are recorded in Crypto assets held for operations in the Consolidated Balance Sheets when received. Crypto assets received as a form of
+
+<div align='center'>128</div>
+
+{129}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+payment are converted to cash or used to fulfill expenses, primarily blockchain rewards fees, nearly immediately. Therefore, the associated risk of exposure of these assets to crypto asset price fluctuations, even during periods of significant volatility, has been immaterial. Crypto assets held for operations are initially recorded at the transaction price of the crypto assets at initial recognition and are subsequently remeasured at fair value at the end of each reporting period, with changes in fair value recognized in Losses (gains) on crypto assets held for operations, net in the Consolidated Statements of Operations. Realized gains and losses on disposition are recognized on a first-in-first-out basis. Fair value is measured using quoted crypto asset prices within the Company’s principal market at the time of measurement. Gains and losses are influenced by the volume and mix of crypto assets received and used, and the timing of the turnover of these crypto assets. Cash flows from crypto assets held for operations are recorded as Changes in operating assets and liabilities in the Consolidated Statements of Cash Flows.
+
+Accounts receivable and allowance for doubtful accounts
+
+Accounts receivable are contractual rights to receive cash or crypto assets and consist of stablecoin revenue receivable, customer accounts receivable, and other receivables.
+
+Stablecoin revenue receivable represents the Company’s portion of income earned and receivable on payment stablecoin reserves through its arrangements with the issuers of these stablecoins.
+
+Customer accounts receivable primarily comprises receivables from custodial fee revenue and other transaction fee and subscription and services revenue.
+
+Receivables are recorded at the transaction price when the Company’s performance obligations are satisfied, either at a point in time or over time (typically monthly). Accounts receivable denominated in crypto assets represent rights to receive a fixed amount of crypto assets at the time of invoicing and are initially and subsequently measured at the fair value of the underlying crypto assets to be received, with changes in the fair value recorded in Other operating expense, net in the Consolidated Statements of Operations.

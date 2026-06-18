@@ -1,0 +1,33 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Gains (Losses) Due to Changes in Instrument-Specific Credit Risk
+
+| $ in millions                
+ 2025                         |     | Trading  
+ Revenues |      |     | OCI |        |
+|:-----------------------------|:----|:---------|-----:|:----|:----|-------:|
+| Loans and other receivables1 |     | $        |  -44 |     | $   |      — |
+| Lending commitments          |     |          |   -2 |     |     |      — |
+| Deposits                     |     |          |    — |     |     |     50 |
+| Borrowings                   |     |          |  -20 |     |     | -1,187 |
+| 2024                         |     |          |      |     |     |        |
+| Loans and other receivables1 |     | $        |  -53 |     | $   |      — |
+| Lending commitments          |     |          |   -3 |     |     |      — |
+| Deposits                     |     |          |    — |     |     |    -39 |
+| Borrowings                   |     |          |  -27 |     |     |   -663 |
+| 2023                         |     |          |      |     |     |        |
+| Loans and other receivables1 |     | $        | -123 |     | $   |      — |
+| Lending commitments          |     |          |   14 |     |     |      — |
+| Deposits                     |     |          |    — |     |     |     17 |
+| Borrowings                   |     |          |  -19 |     |     | -1,726 |
+
+| December 2025 Form 10-K |     | 106 |
+
+{106}------------------------------------------------
+
+#### Notes to Consolidated Financial Statements
+|                                                       | $ in millions |   |                At 
+ December 31, 2025 |     |   |                At 
+ December 31, 2024 |
+|:------------------------------------------------------|:--------------|:--|------------------:|:----|:--|------------------:|
+| Cumulative pre-tax DVA gain (loss) recognized in AOCI |               | $ |            -4,005 |     | $ |            -2,868 |

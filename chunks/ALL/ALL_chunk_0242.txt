@@ -1,0 +1,18 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+### Consolidated Statements of Cash Flows
+| ($ in millions)                                                                          
+ Cash flows from operating activities                                                     |     | Years Ended December 31, 
+ 2025                     |         |     | 2024 |         |     | 2023 |         |
+|:-----------------------------------------------------------------------------------------|:----|:-------------------------|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net income (loss)                                                                        |     | $                        |  10,266 |     | $    |   4,599 |     | $    |    -213 |
+| Adjustments to reconcile net income (loss) to net cash provided by operating activities: |     |                          |         |     |      |         |     |      |         |
+| Depreciation, amortization and other non-cash items                                      |     |                          |     482 |     |      |     555 |     |      |     704 |
+| Net (gains) losses on investments and derivatives                                        |     |                          |     168 |     |      |     225 |     |      |     300 |
+| Pension and other postretirement remeasurement (gains) losses                            |     |                          |     -35 |     |      |     -37 |     |      |       9 |
+| Gain on disposition of operations                                                        |     |                          |  -1,603 |     |      |       — |     |      |       — |
+| Changes in:                                                                              |     |                          |         |     |      |         |     |      |         |
+| Claims and claims expense and other insurance reserves                                   |     |                          |    -943 |     |      |   2,171 |     |      |   2,202 |
+| Unearned premiums                                                                        |     |                          |   2,120 |     |      |   2,294 |     |      |   2,385 |
+| Deferred policy acquisition costs                                                        |     |                          |    -365 |     |      |    -347 |     |      |    -489 |
+| Premium installment receivables, net                                                     |     |                          |    -831 |     |      |    -705 |     |      |    -861 |

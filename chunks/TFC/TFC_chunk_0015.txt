@@ -1,0 +1,34 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Term             |     | Definition                                                                                                                |
+| IDI              |     | Insured depository institution                                                                                            |
+| IPV              |     | Independent price verification                                                                                            |
+| IRC              |     | Internal Revenue Code                                                                                                     |
+| IRR              |     | Interest rate risk                                                                                                        |
+| IRS              |     | Internal Revenue Service                                                                                                  |
+| ISDA             |     | International Swaps and Derivatives Association, Inc.                                                                     |
+| LCR              |     | Liquidity Coverage Ratio                                                                                                  |
+| LHFS             |     | Loans held for sale                                                                                                       |
+| LOCOM            |     | Lower of cost or market                                                                                                   |
+| Market Risk Rule |     | Market risk capital requirements issued jointly by the OCC, FRB, and FDIC                                                 |
+| MBS              |     | Mortgage-backed securities                                                                                                |
+| MD&A             |     | Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations                             |
+| MRO              |     | Model Risk Oversight                                                                                                      |
+| MSR              |     | Mortgage servicing rights                                                                                                 |
+| MSRB             |     | Municipal Securities Rulemaking Board                                                                                     |
+| NA               |     | Not applicable                                                                                                            |
+| NCCOB            |     | North Carolina Office of the Commissioner of Banks                                                                        |
+| NFA              |     | National Futures Association                                                                                              |
+| NII              |     | Net interest income                                                                                                       |
+| NIM - TE         |     | Net interest margin, computed on a TE basis                                                                               |
+| NM               |     | Not meaningful                                                                                                            |
+| NPA              |     | Nonperforming asset                                                                                                       |
+| NPL              |     | Nonperforming loan                                                                                                        |
+| NSFR             |     | Net stable funding ratio                                                                                                  |
+| NYSE             |     | New York Stock Exchange                                                                                                   |
+| OAS              |     | Option adjusted spread                                                                                                    |
+| OCC              |     | Office of the Comptroller of the Currency                                                                                 |
+| OCI              |     | Other comprehensive income (loss)                                                                                         |
+| OFAC             |     | U.S. Department of the Treasury’s Office of Foreign Assets Control                                                        |
+| OPEB             |     | Other post-employment benefit                                                                                             |
+| OREO             |     | Other real estate owned                                                                                                   |

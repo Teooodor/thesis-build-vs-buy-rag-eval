@@ -1,0 +1,9 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| Trading account liabilities:                          |     |                                              |        |     |                  |        |     |                  |   |     |                      |         |     |                 |        |
+| Derivative instruments:                               |     |                                              |        |     |                  |        |     |                  |   |     |                      |         |     |                 |        |
+| Foreign exchange contracts                            |     | $                                            |      — |     | $                | 28,904 |     | $                | — |     | $                    | -22,527 |     | $               |  6,377 |
+| Interest rate contracts                               |     |                                              |      — |     |                  |      1 |     |                  | — |     |                      |      -1 |     |                 |      — |
+| Other derivative contracts                            |     |                                              |      — |     |                  |    219 |     |                  | — |     |                      |       — |     |                 |    219 |
+| Total derivative instruments                          |     |                                              |      — |     |                  | 29,124 |     |                  | — |     |                      | -22,528 |     |                 |  6,596 |
+| Total liabilities carried at fair value               |     | $                                            |      — |     | $                | 29,124 |     | $                | — |     | $                    | -22,528 |     | $               |  6,596 |

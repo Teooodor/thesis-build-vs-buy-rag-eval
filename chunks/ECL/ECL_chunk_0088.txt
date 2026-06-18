@@ -1,0 +1,16 @@
+[Company: ECOLAB INC. | Ticker: ECL | Filing: 10-K]
+
+The percentage components of the year-over-year sales change are shown below:
+
+| ​                              | ​ |    ​ | ​ |  ​ | ​ | ​ |    ​ | ​ | ​ |
+| (percent)                      | ​ | 2025 |   |    |   | ​ | 2024 |   |   |
+| Volume                         | ​ |    ​ | ​ |  1 | % | ​ |    ​ | * | % |
+| Price changes                  | ​ |      | ​ |  2 | ​ | ​ |      | * | ​ |
+| Organic sales change           | ​ |      | ​ |  3 | ​ | ​ |      | * | ​ |
+| Acquisitions and divestitures  | ​ |      | ​ | -1 | ​ | ​ |      | * | ​ |
+| Fixed currency sales change    | ​ |      | ​ |  2 | ​ | ​ |      | 3 | ​ |
+| Foreign currency translation   | ​ |      | ​ |  - | ​ | ​ |      | - | ​ |
+| Reported GAAP net sales change | ​ |      | ​ |  2 | % | ​ |      | 3 | % |
+| * Not meaningful               | ​ |    ​ | ​ |  ​ | ​ | ​ |    ​ | ​ | ​ |
+
+Amounts do not necessarily sum due to rounding. Cost of Sales (“COS”) and Gross Profit Margin (“Gross Margin”)

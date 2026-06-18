@@ -1,0 +1,13 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+Key assumptions used in the ACL measurement process include the use of a two-year reasonable and supportable economic forecast period followed by a one-year reversion period to historical credit loss information. The evaluation of quantitative and qualitative information is performed by assessing groups of assets that share similar risk characteristics and certain individual loans and leases that do not share similar risk characteristics with the collective group. Loans are generally grouped by product type and are assessed for credit losses using econometric models.
+
+The quantitative ACL utilizes economic forecasts primarily based on econometric models that use known or estimated data as of the balance sheet date and forecasted data over the reasonable and supportable period. Known and estimated data include current PD, LGD, and EAD for commercial loans, timing and amount of expected draws for unfunded lending commitments, and FICO, LTV, and term for retail loans. The mix and level of loan balances, delinquency levels, assigned risk ratings, previous loss experience, current business conditions, amount and timing of expected future cash flows, and factors specific to commercial credits such as competition, business, and management performance are also considered. Forward-looking economic assumptions include real GDP, unemployment rate, interest rate curve, and changes in collateral values. This data is accumulated to estimate expected credit losses over the contractual life of the loans and leases, adjusted for expected prepayments. Historical information, such as financial statements for commercial customers or consumer credit ratings, may not be as relevant in estimating future expected credit losses as forecasted inputs to the models during volatile economic time periods.
+
+The ACL may also be affected by a variety of qualitative factors that the Company considers that are not measured in the statistical procedures including uncertainty related to economic forecasts, loan growth, backtesting results, regional geographic concentrations, credit underwriting policy exceptions, regulatory and audit findings, and peer comparisons.
+
+Given the size of the loan and lease portfolios and unfunded commitments and the subjective nature of estimating the ACL, including the estimated impact of the factors noted above and related economic forecasting uncertainty, auditing the ACL involved a high degree of auditor judgment and an increased extent of effort.
+
+How the Critical Audit Matter Was Addressed in the Audit
+
+Our audit procedures related to the ACL for the loan and lease portfolios and unfunded commitments included the following, among others:

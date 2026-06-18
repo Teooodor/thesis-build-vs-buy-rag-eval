@@ -1,0 +1,15 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+|                                                                                              |     | Year Ended December 31, |        2025 |     |   |       2024 |     |   |       2023 |
+|:---------------------------------------------------------------------------------------------|:----|:------------------------|------------:|:----|:--|-----------:|:----|:--|-----------:|
+| Cash flows from operating activities                                                         |     |                         |             |     |   |            |     |   |            |
+| Net income                                                                                   |     | $                       |   1,260,327 |     | $ |  2,579,066 |     | $ |     94,871 |
+| Adjustments to reconcile net income to net cash provided by operating activities:            |     |                         |             |     |   |            |     |   |            |
+| Depreciation and amortization                                                                |     |                         |     188,428 |     |   |    127,518 |     |   |    139,642 |
+| Stock-based compensation expense                                                             |     |                         |     839,440 |     |   |    912,838 |     |   |    780,668 |
+| Deferred income taxes                                                                        |     |                         |     238,308 |     |   |    151,315 |     |   |   -216,334 |
+| Losses (gains) on crypto assets held for operations, net                                     |     |                         |      20,704 |     |   |    -71,725 |     |   |          — |
+| Losses (gains) on crypto assets held for investment, net                                     |     |                         |     528,857 |     |   |   -687,055 |     |   |          — |
+| (Gains) losses on investments, net                                                           |     |                         |    -680,520 |     |   |     11,553 |     |   |    -24,368 |
+| Gains on extinguishment of long-term debt, net                                               |     |                         |           — |     |   |          — |     |   |   -117,383 |
+| Gains on crypto assets held, net (pre ASU 2023-08)                                           |     |                         |           — |     |   |          — |     |   |   -117,650 |

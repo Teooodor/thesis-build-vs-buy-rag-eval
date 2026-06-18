@@ -1,0 +1,23 @@
+[Company: BAXTER INTERNATIONAL INC | Ticker: BAX | Filing: 10-K]
+
+The following table provides information on our derivative positions as if they were presented on a net basis, allowing for the right of offset by counterparty.
+
+|                                                                                                             |     | December 31, 2025 |   |     |           |   |     | December 31, 2024 |    |     |           |    |
+|:------------------------------------------------------------------------------------------------------------|:----|:------------------|:--|:----|:----------|--:|:----|:------------------|---:|:----|:----------|---:|
+| (in millions)                                                                                               |     | Asset             |   |     | Liability |   |     | Asset             |    |     | Liability |    |
+| Gross amounts recognized in the consolidated balance sheets                                                 |     | $                 | — |     | $         | 1 |     | $                 |  7 |     | $         |  2 |
+| Gross amount subject to offset in master netting arrangements not offset in the consolidated balance sheets |     |                   | — |     |           | — |     |                   | -1 |     |           | -1 |
+| Total                                                                                                       |     | $                 | — |     | $         | 1 |     | $                 |  6 |     | $         |  1 |
+
+The following table presents the amounts recorded on the consolidated balance sheets related to fair value hedges:
+
+|                | (in millions) | Carrying amount of hedged items | Balance as of December 31, 2025 |     |   | Balance as of December 31, 2024 |     | Cumulative amount of fair value hedging adjustment included in the carrying amount of the hedged items (a) | Balance as of December 31, 2025 |     |   | Balance as of December 31, 2024 |
+|:---------------|:--------------|:--------------------------------|--------------------------------:|:----|:--|--------------------------------:|:----|:-----------------------------------------------------------------------------------------------------------|--------------------------------:|:----|:--|--------------------------------:|
+| Long-term debt |               | $                               |                              99 |     | $ |                              99 |     | $                                                                                                          |                               2 |     | $ |                               2 |
+
+(a) These fair value hedges were terminated in 2018 and earlier periods.
+
+NOTE 16
+
+#### FAIR VALUE MEASUREMENTS
+The fair value hierarchy consists of the following three levels:

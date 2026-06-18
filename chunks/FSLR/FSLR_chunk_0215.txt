@@ -1,0 +1,26 @@
+[Company: FIRST SOLAR, INC. | Ticker: FSLR | Filing: 10-K]
+
+|                                                    |     | December 31, 2024    |        |     |                           |        |
+|:---------------------------------------------------|:----|:---------------------|-------:|:----|:--------------------------|-------:|
+|                                                    |     | Other Current Assets |        |     | Other Current Liabilities |        |
+| Derivatives designated as hedging instruments:     |     |                      |        |     |                           |        |
+| Commodity swap contracts                           |     | $                    |      — |     | $                         |     35 |
+| Derivatives not designated as hedging instruments: |     |                      |        |     |                           |        |
+| Foreign exchange forward contracts                 |     |                      | 13,452 |     |                           | 18,584 |
+| Total derivative instruments                       |     | $                    | 13,452 |     | $                         | 18,619 |
+
+The following table presents the pretax amounts related to derivative instruments designated as cash flow hedges affecting accumulated other comprehensive loss and our consolidated statements of operations for the years ended December 31, 2025, 2024, and 2023 (in thousands):
+
+|                                                |     | Commodity Swap Contracts |        |
+|:-----------------------------------------------|:----|:-------------------------|-------:|
+| Balance as of December 31, 2022                |     | $                        | -7,242 |
+| Amounts recognized in other comprehensive loss |     |                          |   -977 |
+| Amount reclassified to cost of sales           |     |                          |  6,726 |
+| Balance as of December 31, 2023                |     |                          | -1,493 |
+| Amounts recognized in other comprehensive loss |     |                          | -1,196 |
+| Amount reclassified to cost of sales           |     |                          |  2,323 |
+| Balance as of December 31, 2024                |     |                          |   -366 |
+| Amount reclassified to cost of sales           |     |                          |    366 |
+| Balance as of December 31, 2025                |     | $                        |      — |
+
+The following table presents the effect of derivative instruments not designated as hedges on our consolidated statements of operations for the years ended December 31, 2025, 2024, and 2023 (in thousands):

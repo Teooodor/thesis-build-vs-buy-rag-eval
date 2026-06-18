@@ -1,0 +1,35 @@
+[Company: HORMEL FOODS CORP /DE/ | Ticker: HRL | Filing: 10-K]
+
+<div align='center'>50</div>
+
+{50}------------------------------------------------
+
+#### Note E
+Inventories
+
+Principal components of inventories are:
+
+|                                   | In thousands |   | October 26, 2025 |     |   | October 27, 2024 |
+|:----------------------------------|:-------------|:--|-----------------:|:----|:--|-----------------:|
+| Finished Products                 |              | $ |        1,055,472 |     | $ |          881,295 |
+| Raw Materials and Work-in-Process |              |   |          414,436 |     |   |          427,834 |
+| Operating Supplies                |              |   |          142,643 |     |   |          147,333 |
+| Maintenance Materials and Parts   |              |   |          134,729 |     |   |          119,837 |
+| Total Inventories                 |              | $ |        1,747,279 |     | $ |        1,576,300 |
+
+#### Note F
+Property, Plant, and Equipment
+
+Property, plant, and equipment consists of the following:
+
+|                                     | In thousands |   | October 26, 2025 |     |   | October 27, 2024 |
+|:------------------------------------|:-------------|:--|-----------------:|:----|:--|-----------------:|
+| Land                                |              | $ |           74,710 |     | $ |           75,159 |
+| Buildings                           |              |   |        1,537,276 |     |   |        1,503,519 |
+| Equipment                           |              |   |        3,014,677 |     |   |        2,905,058 |
+| Construction in Progress            |              |   |          286,466 |     |   |          228,726 |
+| Less: Allowance for Depreciation    |              |   |       -2,674,359 |     |   |       -2,517,734 |
+| Property, Plant, and Equipment, Net |              | $ |        2,238,770 |     | $ |        2,194,728 |
+
+#### Note G
+Derivatives and Hedging

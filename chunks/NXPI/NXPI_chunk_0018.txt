@@ -1,0 +1,16 @@
+[Company: NXP Semiconductors N.V. | Ticker: NXPI | Filing: 10-K]
+
+#### ii.
+
+#### Application Processors
+Application processors, also known as SoCs, consist of a computing core with external memory and special-purpose hardware accelerators and software for secure applications that support standard application operating systems such as Linux, and are targeted at specific applications, such as multimedia to run graphics and video, system networking management, or specialized processing. Our products focus on consumer devices, industrial applications and automotive applications, like driver information systems, ADAS and vehicle networking. We provide highly integrated Arm-based i.MX application processors with integrated audio, video and graphics capability that are optimized for low-power and high-performance applications. Our i.MX family of processors are designed in conjunction with a broad suite of additional products including power management solutions, audio codecs, touch sensors and accelerometers to provide full systems solutions across a wide range of operating systems and applications. Our i.MX 8 and 9 families are the latest generations of our general purpose application processors. Our i.MX 8 family is a feature and performance scalable multi-core platform that includes single, dual and quad-core families based on the Arm Cortex architecture for advanced graphics, imaging, machine vision, audio, voice, video, and safety-critical applications. Together, these products provide a family of applications processors featuring software, power and pin compatibility across single, dual and quad
+
+<div align='center'>6</div>
+
+{9}------------------------------------------------
+
+core implementations. Software support includes Linux and Android implementations. Our i.MX 9 series of application processors integrates hardware neural processing units across the entire series for acceleration of machine learning applications at the edge. In 2025, NXP acquired Kinara to complement NXP’s existing range of processors. Kinara brings high-performance, energy-efficient Discrete Neural Processing Units (NPUs), optimized specifically for generative artificial intelligence (AI) and large language models, to the NXP portfolio. Together with NXP’s existing processors, connectivity, and security solutions, these NPU's help form a scalable platform for AI-powered edge systems.
+
+In Automotive, our S32x Automotive Processing Platform offers scalability across products and multiple application domains based on Arm Cortex-A, Cortex-R, and Cortex-M cores up to Automotive Safety Integrity Level (ASIL-D) capabilities with software compatibility from the MCUs to SoCs.
+
+#### iii.

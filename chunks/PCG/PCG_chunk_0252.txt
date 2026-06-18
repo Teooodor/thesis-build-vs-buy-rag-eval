@@ -1,0 +1,23 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+<div align='center'>103</div>
+
+{103}------------------------------------------------
+
+Current regulatory balancing accounts receivable and payable are comprised of the following:
+
+|                                                  | (in millions) | Receivable              
+ Balance at December 31, |  2025 |     |   |  2024 |
+|:-------------------------------------------------|:--------------|:------------------------|------:|:----|:--|------:|
+| Electric distribution(1)                         |               | $                       | 1,465 |     | $ | 1,591 |
+| Electric transmission(2)                         |               |                         |   122 |     |   |   117 |
+| Gas distribution and transmission(3)             |               |                         |   142 |     |   |   387 |
+| Energy procurement(4)                            |               |                         | 2,711 |     |   | 1,066 |
+| Public purpose programs(5)                       |               |                         |   151 |     |   |   162 |
+| Wildfire-related accounts(6)                     |               |                         |    84 |     |   |   979 |
+| Insurance premium costs(7)                       |               |                         |     — |     |   |    38 |
+| Residential uncollectibles balancing accounts(8) |               |                         |   278 |     |   |   260 |
+| Catastrophic event memorandum account(9)         |               |                         |   181 |     |   |   500 |
+| General rate case memorandum accounts(10)        |               |                         |     — |     |   | 1,113 |
+| Other                                            |               |                         | 1,166 |     |   | 1,014 |
+| Total regulatory balancing accounts receivable   |               | $                       | 6,300 |     | $ | 7,227 |

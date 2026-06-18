@@ -1,0 +1,14 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+#### Financial Solutions Revenue
+Financial solutions revenue is primarily comprised of revenue the Company generates from Cash App Borrow, Cash App Instant Deposit, ATM withdrawal fees, interest earned on customer funds, and Square Loans.
+
+Cash App Borrow allows customers to access short-term loans for a fee. The loans are repaid at the end of the loan term and customers may elect to prepay all or a part of the outstanding balance. If the outstanding balance is not paid when due, late fees in the form of interest may be charged. Historically, all Cash App Borrow loans were facilitated through a partnership with a third-party industrial bank. Beginning in the second quarter of 2025, the Company also began originating Cash App Borrow loans through our wholly-owned subsidiary bank, Square Financial Services. For loans originated by the bank partner, the Company purchases the loans obtaining all rights, title, and interest. Net amounts paid to the bank partner are recorded as the cost of the loans purchased, and amounts collected in excess of the carrying value are recognized as revenue over the life of the loans. For loans originated through our wholly-owned subsidiary bank, Square Financial Services, the Company records the loans at the amount originated and amounts collected in excess of the originated amount are recognized as revenue over the life of the loans.
+
+Instant Deposit is a functionality within Cash App and our managed payment solutions that enables customers, including individuals and sellers, to instantly deposit funds into their bank accounts. We charge the customer a per transaction fee when they instantly deposit funds to their bank account or withdraw funds from an ATM.
+
+Square Loans to sellers that are originated by Square Financial Services are generally repaid through withholding a percentage of the seller's receivables collected and processed by us or a specified monthly amount. We also originate loans to the customers of certain sellers, which are generally repaid via ACH. For some of the loans, it is our intention to sell the rights, title, and interest to third-party investors for an upfront consideration. We are retained by the third-party investors to service the loans and earn a servicing fee for facilitating the repayment of these loans through our payments solutions. Certain loans, for which we have the intention and ability to hold through maturity, are not immediately sold to third-party investors. Interest and fees earned on these loans are recognized as revenue using the effective interest method. The Company records the amounts advanced to the customers or the net amounts paid to purchase the loans as cost of the loans.
+
+<div align='center'>66</div>
+
+{66}------------------------------------------------

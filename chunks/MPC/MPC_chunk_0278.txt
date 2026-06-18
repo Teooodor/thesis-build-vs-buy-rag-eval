@@ -1,0 +1,13 @@
+[Company: Marathon Petroleum Corp | Ticker: MPC | Filing: 10-K]
+
+(a) Represents the impact of netting assets, liabilities and cash collateral when a legal right of offset exists. As of December 31, 2025, cash collateral of $ 10million was netted with mark-to-market derivative liabilities. As of December 31, 2024, cash collateral of $ 12million was netted with mark-to-market derivative liabilities.
+
+(b) We have no derivative contracts which are subject to master netting arrangements reflected gross on the balance sheet.
+
+Level 3 instruments include a liability for contingent consideration related to the BANGL Acquisition earnout provision and an embedded derivative liability for a natural gas purchase commitment embedded in a keep-whole processing agreement.
+
+The fair value calculation for the contingent consideration liability was estimated using discounted cash flows based on a Monte Carlo simulation. Future earnout payments are tied to the achievement of EBITDA growth from 2026 to 2029, which includes significant unobservable input of forecasted throughput volumes. The earnout payment will continue to be remeasured at fair value each quarter with changes in fair value recognized in earnings until either the EBITDA targets are met or the earnout period ends, with the total payout capped at $ 275million.
+
+The fair value calculation for the embedded derivative liability at December 31, 2025 used significant unobservable inputs including: (1) NGL prices interpolated and extrapolated due to inactive markets ranging from $ 0.60to $ 1.19per gallon with a weighted average of $ 0.72per gallon and (2) a 100percent probability of renewable for the five-year term of the natural gas purchase commitment and related keep-whole processing agreement. Increases or decreases in the fractionation spread result in an increase or decrease in the fair value of the embedded derivative liability.
+
+The following is a reconciliation of the beginning and ending balances recorded for net liabilities classified as Level 3 in the fair value hierarchy.

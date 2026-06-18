@@ -1,0 +1,12 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Swaps                               |                        | $                                 |            — |     | $ |            — |     | $                              |       78,205 |     | $ |       80,582 |
+| Futures and forwards                |                        |                                   |       11,102 |     |   |        4,403 |     |                                |      230,619 |     |   |      183,494 |
+| Written options                     |                        |                                   |            — |     |   |            — |     |                                |       70,154 |     |   |       54,673 |
+| Purchased options                   |                        |                                   |            — |     |   |            — |     |                                |       67,213 |     |   |       55,819 |
+| Total commodity and other contracts |                        | $                                 |       11,102 |     | $ |        4,403 |     | $                              |      446,191 |     | $ |      374,568 |
+| Credit derivatives                  |                        |                                   |              |     |   |              |     |                                |              |     |   |              |
+| Protection sold                     |                        | $                                 |            — |     | $ |            — |     | $                              |      475,228 |     | $ |      439,146 |
+| Protection purchased                |                        |                                   |            — |     |   |            — |     |                                |      600,329 |     |   |      531,429 |
+| Total credit derivatives            |                        | $                                 |            — |     | $ |            — |     | $                              |    1,075,557 |     | $ |      970,575 |
+| Total derivative notionals          |                        | $                                 |      525,314 |     | $ |      373,434 |     | $                              |   45,657,450 |     | $ |   39,824,952 |

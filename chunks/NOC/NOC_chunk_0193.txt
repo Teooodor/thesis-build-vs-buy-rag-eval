@@ -1,0 +1,7 @@
+[Company: NORTHROP GRUMMAN CORP /DE/ | Ticker: NOC | Filing: 10-K]
+
+| Year that the cash balance crediting rate reaches the ultimate rate                               |     |                  |      | 2031 |     |      |      | 2030 |     |      |      | 2029 |     |                           |      |      |     |      |      |      |     |      |      |      |
+| Rate of compensation increase                                                                     |     |                  | 3.00 |    % |     |      | 3.00 |    % |     |      | 3.00 |    % |     |                           |      |      |     |      |      |      |     |      |      |      |
+| Initial health care cost trend rate assumed for the next year                                     |     |                  |      |      |     |      |      |      |     |      |      |      |     |                           | 6.50 |    % |     |      | 5.90 |    % |     |      | 6.20 |    % |
+| Rate to which the health care cost trend rate is assumed to decline (the ultimate trend rate)     |     |                  |      |      |     |      |      |      |     |      |      |      |     |                           | 5.00 |    % |     |      | 5.00 |    % |     |      | 5.00 |    % |
+| Year that the health care cost trend rate reaches the ultimate trend rate                         |     |                  |      |      |     |      |      |      |     |      |      |      |     |                           |      | 2031 |     |      |      | 2028 |     |      |      | 2028 |

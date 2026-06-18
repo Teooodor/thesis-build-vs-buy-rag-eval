@@ -1,0 +1,10 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+Credit and Funding Spread Sensitivity on Derivatives and Financial Liabilities. VaR excludes the impact of changes in counterparty credit spreads, our own credit spreads and unsecured funding spreads on derivatives, as well as changes in our own credit spreads (debt valuation adjustment) on financial liabilities for which the fair value option was elected. The estimated sensitivity to a one basis point increase in credit spreads (counterparty and our own) and unsecured funding spreads on derivatives (including hedges) was a loss of $1 million as of December 2025 and $2 million as of December 2024. In addition, the estimated sensitivity to a one basis point increase in our own credit spreads on financial liabilities for which the fair value option was elected was a gain of $53 million as of December 2025 and $43 million as of December 2024. However, the actual net impact of a change in our own credit spreads is also affected by the liquidity, duration and convexity (as the sensitivity is not linear to changes in yields) of those financial liabilities for which the fair value option was elected, as well as the relative performance of any hedges undertaken. Earnings-at-Risk. The table below presents the impact of a parallel shift in rates on our net revenues and preferred stock dividends over the next 12 months relative to the baseline scenario.
+
+| $ in millions                             |     | As of December |      | 2025 |     |   |      | 2024 |
+|:------------------------------------------|:----|:---------------|-----:|:-----|:----|:--|-----:|:-----|
+| +100 basis points parallel shift in rates |     | $              |  154 |      |     | $ |  140 |      |
+| -100 basis points parallel shift in rates |     | $              | -273 |      |     | $ | -270 |      |
+| +200 basis points parallel shift in rates |     | $              |  215 |      |     | $ |  196 |      |
+| -200 basis points parallel shift in rates |     | $              | -485 |      |     | $ | -525 |      |

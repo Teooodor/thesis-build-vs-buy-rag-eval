@@ -1,0 +1,20 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+Diluted Adjusted Net Income Per Share is computed by dividing Adjusted Net Income by the weighted-average number of shares of common stock outstanding adjusted for the dilutive effect of all potential shares of common stock. In periods when we reported an Adjusted Net Loss, diluted Adjusted Net Income Per Share is the same as basic Adjusted Net Income Per Share because the effects of potentially dilutive items were anti-dilutive.
+
+The following table presents a reconciliation of the tax effect of non-GAAP net income adjustments to our provision for (benefit from) income taxes (in thousands, except effective tax rate):
+
+|                                                        |     | Year Ended December 31, 
+ 2025                    |    |         |     | 2024 |    |            |     | 2023 |    |         |
+|:-------------------------------------------------------|:----|:------------------------|---:|--------:|:----|:-----|---:|-----------:|:----|:-----|---:|--------:|
+| Provision for (benefit from) income taxes, as reported |     | $                       |    | 385,701 |     | $    |    | -1,509,343 |     | $    |    |  -8,019 |
+| Income tax benefits from deferred tax assets           |     |                         |    |  58,196 |     |      |    |  1,909,848 |     |      |    |       — |
+| Tax effect of other non-GAAP net income adjustments    |     |                         |    |  43,761 |     |      |    |     -2,854 |     |      |    | 173,748 |
+| Adjusted provision for income taxes, non-GAAP          |     | $                       |    | 487,658 |     | $    |    |    397,651 |     | $    |    | 165,729 |
+| Non-GAAP effective tax rate                            |     |                         | 25 |       % |     |      | 24 |          % |     |      | 39 |       % |
+
+We determined the adjusted provision for income taxes by calculating the estimated annual effective tax rate based on our adjusted provision for income taxes, non-GAAP and applying it to Adjusted Net Income before income taxes.
+
+<div align='center'>78</div>
+
+{78}------------------------------------------------

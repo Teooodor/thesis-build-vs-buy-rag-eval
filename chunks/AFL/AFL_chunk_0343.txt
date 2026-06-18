@@ -1,0 +1,15 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+• foreign currency swaps that are associated with VIE bond purchase commitments, and investments in special-purpose entities, including VIEs where the Company is the primary beneficiary;
+
+• foreign currency forwards used to economically hedge the foreign currency exchange risk associated with certain investments denominated in other foreign currencies held by Aflac Japan;
+
+• interest rate swaps used to economically hedge interest rate fluctuations in certain variable-rate investments;
+
+• interest rate swaptions (swaptions) used to hedge changes in the fair value associated with interest rate fluctuations for certain U.S. dollar-denominated available-for-sale securities; and
+
+• bond purchase commitments at the inception of investments in consolidated VIEs.
+
+Foreign currency forwards and options are executed for Aflac Japan in order to hedge the foreign currency exchange risk on the carrying value of certain U.S. dollar-denominated investments. The average maturity of these forwards and options can change depending on factors such as market conditions and types of investments being held. In situations where the maturity of the forwards and options is shorter than the underlying investment being hedged, the Company may enter into new forwards and options near maturity of the existing derivative in order to continue hedging the underlying investment. In forward transactions, Aflac Japan agrees with another party to buy a fixed amount of Japanese yen and sell a corresponding amount of U.S. dollars at a specified future date. The Company also uses one-sided foreign currency put options to mitigate the settlement risk on U.S. dollar-denominated assets related to extreme foreign exchange rate changes.
+
+From time to time, Aflac Japan also executes foreign currency option transactions in a collar strategy, where Aflac Japan agrees with another party to simultaneously purchase put options and sell call options. In the purchased put transactions, Aflac Japan obtains the option to buy a fixed amount of Japanese yen and sell a corresponding amount of U.S. dollars at a specified future date. In the sold call transactions, Aflac Japan agrees to sell a fixed amount of Japanese yen and buy a corresponding amount of U.S. dollars at a specified future date. The combination of purchasing the put option and selling the call option results in no net premium being paid (i.e. a costless or zero-cost collar).

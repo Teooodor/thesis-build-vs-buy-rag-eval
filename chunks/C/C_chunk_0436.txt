@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+<div align='center'>131</div>
+
+{131}------------------------------------------------
+
+We identified the assessment of the Collective ACLL, specifically the quantitative component for certain consumer U.S. credit cards, which applies delinquency-managed models, and corporate loan portfolios, which applies the classifiably managed model, and the qualitative component for the corporate portfolios as a critical audit matter. A high degree of effort, including specialized skills and knowledge, and subjective and complex auditor judgment was involved in the assessment due to significant measurement uncertainty. Specifically, the assessment encompassed the evaluation of the various components of the Collective ACLL methodology, including the methods and models used to estimate the PD, LGD, and EAD and certain significant assumptions for the Company’s quantitative and qualitative components. The significant assumptions for consumer U.S. credit card loans encompass expected life as well as the reasonable and supportable forecasts for significant macroeconomic variables. The significant macroeconomic variables include U.S. unemployment (UER) and U.S. housing prices (HPI), which are utilized by the models. The significant assumptions for corporate loans encompass risk ratings, credit conversion factor for unfunded lending commitments, and reasonable and supportable forecast for significant macroeconomic variables. The significant macroeconomic variables include U.S. real gross domestic product (GDP) and UER, which are utilized by the model. The significant assumptions for the qualitative component for corporate loan portfolios include potential impacts on vulnerable industries and regions due to emerging macroeconomic risks and uncertainties including those related to a potential global recession, inflation, interest rates, and commodity prices. The assessment also included an evaluation of the conceptual soundness and performance of the PD, LGD, and EAD models. In addition, auditor judgment was required to evaluate the sufficiency of audit evidence obtained.
+
+The following are the primary procedures we performed to address this critical audit matter. We evaluated the design and tested the operating effectiveness of certain internal controls related to the Company’s measurement of the Collective ACLL estimate, including controls over the:
+
+• approval of the Collective ACLL methodologies, including the PD, LGD, and EAD
+
+• determination of the significant assumptions used to estimate the quantitative and certain qualitative components of the Collective ACLL
+
+• performance monitoring of the PD, LGD, and EAD models.

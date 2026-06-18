@@ -1,0 +1,22 @@
+[Company: NETFLIX INC | Ticker: NFLX | Filing: 10-K]
+
+|                                                    |     | As of December 31, 2024 |         |     |                          |         |     |                                        |         |     |                               |    |
+|:---------------------------------------------------|:----|:------------------------|--------:|:----|:-------------------------|--------:|:----|:---------------------------------------|--------:|:----|:------------------------------|---:|
+|                                                    |     | Derivative Assets       |         |     |                          |         |     | Derivative Liabilities                 |         |     |                               |    |
+|                                                    |     | Other current assets    |         |     | Other non-current assets |         |     | Accrued expenses and other liabilities |         |     | Other non-current liabilities |    |
+|                                                    |     | -in thousands           |         |     |                          |         |     |                                        |         |     |                               |    |
+| Derivatives designated as hedging instruments:     |     |                         |         |     |                          |         |     |                                        |         |     |                               |    |
+| Foreign exchange contracts                         |     | $                       | 580,065 |     | $                        | 406,677 |     | $                                      | 303,425 |     | $                             | 83 |
+| Derivatives not designated as hedging instruments: |     |                         |         |     |                          |         |     |                                        |         |     |                               |    |
+| Foreign exchange contracts                         |     |                         |  16,211 |     |                          |       — |     |                                        |  14,492 |     |                               |  — |
+| Total                                              |     | $                       | 596,276 |     | $                        | 406,677 |     | $                                      | 317,917 |     | $                             | 83 |
+
+<div align='center'>56</div>
+
+{58}------------------------------------------------
+
+The Company classifies derivative instruments in the Level 2 category within the fair value hierarchy. These instruments are valued using industry standard valuation models that use observable inputs such as interest rate yield curves, and forward and spot prices for currencies.
+
+As of December 31, 2025, the pre-tax net accumulated loss on our foreign currency cash flow hedges included in AOCI on the Consolidated Balance Sheets expected to be recognized in earnings within the next 12 months is $ 275million.
+
+Master Netting Agreements

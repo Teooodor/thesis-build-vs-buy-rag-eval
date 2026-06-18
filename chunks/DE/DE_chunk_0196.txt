@@ -1,0 +1,21 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+Changes in the fair value of derivatives are recorded as follows:
+
+| ● | Cash flow hedges: Recorded in other comprehensive income (OCI) and reclassified to the income statement when the effects of the item being hedged are recognized in the income statement. These amounts offset the effects of interest rate changes on the related borrowings in interest expense. |
+
+| ● | Fair value hedges: Recorded in interest expense, and the gains or losses are offset by the fair value gains or losses on the hedged items (fixed-rate borrowings), which are also recorded in interest expense. |
+
+| ● | Net investment hedges: Changes attributable to spot rate changes are recorded in OCI within “Cumulative translation adjustment” to offset the effects of foreign currency changes on the related net investments in foreign subsidiaries. This amount is reclassified to the income statement when the net investment in the foreign subsidiary is sold or substantially liquidated. The interest accrual for periodic cash settlements of cross-currency swaps is recorded in interest expense. |
+
+| ● | Derivatives not designated as hedging instruments: Changes in the fair value of undesignated hedges are recognized as they occur in the income statement. |
+
+All designated hedges are formally documented as to the relationship with the hedged item as well as the risk-management strategy. Both at inception and on an ongoing basis, the hedging instrument is assessed for its effectiveness. Net investment hedge effectiveness is assessed using the spot method. If and when a derivative is determined not to be highly effective as a hedge, the underlying hedged transaction is no longer likely to occur, the hedge designation is removed, or the derivative is terminated, hedge accounting is discontinued (see Note 26).
+
+RedeemableNoncontrollingInterest
+
+We record redeemable noncontrolling interest at the greater of the redemption fair value or the carrying value of the noncontrolling interest adjusted for income or loss and changes in other
+
+55
+
+{56}------------------------------------------------

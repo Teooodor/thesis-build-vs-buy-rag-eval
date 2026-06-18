@@ -1,0 +1,9 @@
+[Company: ZIMMER BIOMET HOLDINGS, INC. | Ticker: ZBH | Filing: 10-K]
+
+<div align='center'>62</div>
+
+{63}------------------------------------------------
+
+We use a Black-Scholes option-pricing model to determine the fair value of our stock options. Expected volatility was derived from a combination of historical volatility and implied volatility because the options that were actively traded around the grant date of our stock options did not have maturities of over one year. The expected term of the stock options has been derived from historical employee exercise behavior. The risk-free interest rate was determined using the implied yield currently available for zero-coupon U.S. government issues with a remaining term approximating the expected life of the options. The dividend yield was determined by using an estimated annual dividend and dividing it by the market price of our stock on the grant date.
+
+The following table presents information regarding the weighted average fair value of stock options granted, the assumptions used to determine fair value, the intrinsic value of options exercised and the tax benefit of options exercised in the indicated year.Nostock options were granted in 2025 and 2024 and therefore certain information is not applicable (“N/A”).

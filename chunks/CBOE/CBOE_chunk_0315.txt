@@ -1,0 +1,17 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+Cboe Clear Europe is able to invest the cash collateral received in the form of interoperability fund deposits from clearing members in certain investments, typically securities issued by pre-approved sovereign issuers and reverse repurchase agreements with overnight maturities. When investments are made in accordance with Cboe Clear Europe’s investment policy, Cboe Clear Europe receives the amount of investment earnings and pays clearing members those earnings minus a set basis point cost of collateral. As Cboe Clear Europe is able to direct the investment of the cash interoperability fund deposits received from the clearing members within the program parameters and receives an economic benefit from those investments; these amounts are included in the margin deposits, clearing funds, and interoperability funds captions in the consolidated balance sheets and the related interest income and expense is recorded in other revenue and other cost of revenue, respectively, on the consolidated statements of income.
+
+Cboe Clear Europe Default and Liquidity Waterfalls
+
+The default waterfall is the priority order in which the capital resources are expected to be utilized in the event of a default where the defaulting clearing member’s collateral would not be sufficient to cover the cost to liquidate its portfolio. If a
+
+<div align='center'>114</div>
+
+{114}------------------------------------------------
+
+default occurs and the defaulting clearing member’s collateral, including margin deposits and clearing fund deposits, are depleted, then additional capital is utilized in the following order:
+
+• Cboe Clear Europe's dedicated own resources: The Cboe Clear Europe default waterfall first utilizes its dedicated own resources in twoforms and totaling 35%- 50% of Cboe Clear Europe capital requirements; the ‘first skin in the game’, equal to 25% of Cboe Clear Europe capital requirements before the use of clearing fund contributions described below and the ‘second skin in the game’, an amount between 10- 25% of capital requirements as discussed in Note 18 ("Regulatory Capital").
+
+• Clearing fund: Second, the Cboe Clear Europe default waterfall utilizes traditional CCP risk mutualization, in the event that default losses fully exhaust Cboe Clear Europe’s dedicated own resources amount, whereby contributions applicable to a particular product class are applied first to any loss attributable to that product class.

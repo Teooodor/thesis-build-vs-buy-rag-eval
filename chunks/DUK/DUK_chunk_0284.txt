@@ -1,0 +1,15 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+#### CONSOLIDATED STATEMENTS OF CASH FLOWS
+| (in millions)                                                                                                                              
+ CASH FLOWS FROM OPERATING ACTIVITIES                                                                                                       |     | Years Ended December 31, |        | 2025 |     |   |        | 2024 |     |   |        | 2023 |
+|:-------------------------------------------------------------------------------------------------------------------------------------------|:----|:-------------------------|-------:|:-----|:----|:--|-------:|:-----|:----|:--|-------:|:-----|
+| Net income                                                                                                                                 |     | $                        |  2,415 |      |     | $ |  2,171 |      |     | $ |  1,956 |      |
+| Adjustments to reconcile net income to net cash provided by operating activities:                                                          |     |                          |        |      |     |   |        |      |     |   |        |      |
+| Depreciation, amortization and accretion (including amortization of nuclear fuel)                                                          |     |                          |  3,666 |      |     |   |  2,761 |      |     |   |  2,721 |      |
+| Equity component of AFUDC                                                                                                                  |     |                          |   -117 |      |     |   |    -74 |      |     |   |    -67 |      |
+| Gains on sales of other assets                                                                                                             |     |                          |    -27 |      |     |   |    -27 |      |     |   |    -27 |      |
+| Impairment of assets and other charges                                                                                                     |     |                          |      2 |      |     |   |      6 |      |     |   |     28 |      |
+| Deferred income taxes                                                                                                                      |     |                          |    330 |      |     |   |     33 |      |     |   |   -120 |      |
+| Contributions to qualified pension plans                                                                                                   |     |                          |    -23 |      |     |   |    -23 |      |     |   |    -22 |      |
+| Payments for asset retirement obligations                                                                                                  |     |                          |   -214 |      |     |   |   -279 |      |     |   |   -329 |      |

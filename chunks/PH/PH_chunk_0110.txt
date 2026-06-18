@@ -1,0 +1,17 @@
+[Company: Parker-Hannifin Corp | Ticker: PH | Filing: 10-K]
+
+Income taxes include the following:
+
+| Federal         |     |   |      | 2025 |     |   |     | 2024 |     |   |     | 2023 |
+|:----------------|:----|:--|-----:|:-----|:----|:--|----:|:-----|:----|:--|----:|:-----|
+| Current         |     | $ |  424 |      |     | $ | 328 |      |     | $ | 161 |      |
+| Deferred        |     |   |  -98 |      |     |   |  11 |      |     |   |  81 |      |
+| Foreign         |     |   |      |      |     |   |     |      |     |   |     |      |
+| Current         |     |   |  374 |      |     |   | 355 |      |     |   | 297 |      |
+| Deferred        |     |   | -154 |      |     |   |  16 |      |     |   | -13 |      |
+| State and local |     |   |      |      |     |   |     |      |     |   |     |      |
+| Current         |     |   |   81 |      |     |   |  34 |      |     |   |  46 |      |
+| Deferred        |     |   |  -52 |      |     |   |   6 |      |     |   |  24 |      |
+| Total           |     | $ |  575 |      |     | $ | 750 |      |     | $ | 596 |      |
+
+A reconciliation of the effective income tax rate to the statutory federal rate follows:

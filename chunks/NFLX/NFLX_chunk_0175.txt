@@ -1,0 +1,22 @@
+[Company: NETFLIX INC | Ticker: NFLX | Filing: 10-K]
+
+<div align='center'>64</div>
+
+{66}------------------------------------------------
+
+The components of provision for income taxes for all periods presented were as follows:
+
+|                            |     | Year Ended December 31, |      2025 |     |   |      2024 |     |   |      2023 |
+|:---------------------------|:----|:------------------------|----------:|:----|:--|----------:|:----|:--|----------:|
+|                            |     | -in thousands           |           |     |   |           |     |   |           |
+| Current tax provision:     |     |                         |           |     |   |           |     |   |           |
+| Federal                    |     | $                       | 1,317,011 |     | $ | 1,093,667 |     | $ |   854,170 |
+| State                      |     |                         |   311,863 |     |   |   214,814 |     |   |   181,684 |
+| Foreign                    |     |                         |   561,577 |     |   |   536,915 |     |   |   304,539 |
+| Total current              |     |                         | 2,190,451 |     |   | 1,845,396 |     |   | 1,340,393 |
+| Deferred tax provision:    |     |                         |           |     |   |           |     |   |           |
+| Federal                    |     |                         |  -155,477 |     |   |  -520,510 |     |   |  -412,760 |
+| State                      |     |                         |   -34,115 |     |   |   -41,700 |     |   |   -55,475 |
+| Foreign                    |     |                         |  -259,508 |     |   |   -29,160 |     |   |   -74,743 |
+| Total deferred             |     |                         |  -449,100 |     |   |  -591,370 |     |   |  -542,978 |
+| Provision for income taxes |     | $                       | 1,741,351 |     | $ | 1,254,026 |     | $ |   797,415 |

@@ -1,0 +1,13 @@
+[Company: HCA Healthcare, Inc. | Ticker: HCA | Filing: 10-K]
+
+Every entity that receives at least $5 million annually in Medicaid payments must have written policies for all employees, contractors or agents, providing detailed information about false claims, false statements and whistleblower protections under certain federal laws, including the FCA, and similar state laws. In addition, federal law provides an incentive to states to enact false claims laws comparable to the FCA. A number of states in which we operate have adopted their own false claims provisions as well as their own whistleblower provisions under which a private party may file a civil lawsuit in state court. We have adopted and distributed policies pertaining to the FCA and relevant state laws.
+
+Health Information Privacy, Security and Interoperability
+
+The Administrative Simplification Provisions of the Health Insurance Portability and Accountability Act of 1996 (“HIPAA”) and implementing regulations require covered entities, including health plans and most health care providers, to protect the privacy and security of individually identifiable health information, known as “protected health information,” facilitate individual rights with respect to protected health information, including the right to access such information, and use uniform electronic data transaction standards and code sets for certain health care claims and payment transactions submitted or received electronically. Certain provisions of the security and privacy regulations apply to business associates (entities that handle protected health information on behalf of covered entities), and business associates are subject to direct liability for violation of these provisions. A covered entity may be subject to penalties as a result of a business associate violating HIPAA, if the business associate is found to be an agent of the covered entity.
+
+Covered entities must report breaches of unsecured protected health information to affected individuals without unreasonable delay but not to exceed 60 days after discovery of the breach by a covered entity or its agents. Notification must also be made to HHS and, in certain situations involving large breaches, to the media. HHS is required to publish on its website a list of all covered entities that report a breach involving more than 500 individuals. All non-permitted uses or disclosures of unsecured protected health information are presumed to be breaches unless the covered entity or business associate establishes that there is a low probability the information has been compromised.
+
+<div align='center'>24</div>
+
+{24}------------------------------------------------

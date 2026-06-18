@@ -1,0 +1,15 @@
+[Company: ROCKWELL AUTOMATION, INC | Ticker: ROK | Filing: 10-K]
+
+|                                                              |     | Year Ended September 30, 
+ 2025                     |    |     | 2024 |     |     | 2023 |     |     | Affected Line in the Consolidated Statement of Operations |
+|:-------------------------------------------------------------|:----|:-------------------------|---:|:----|:-----|----:|:----|:-----|----:|:----|:----------------------------------------------------------|
+| Pension and other postretirement benefit plan adjustments(1) |     |                          |    |     |      |     |     |      |     |     |                                                           |
+| Amortization of net actuarial loss (gain)                    |     |                          | 29 |     |      |   — |     |      |  -2 |     | Other (expense) income                                    |
+| Settlement and curtailment charges                           |     |                          |  1 |     |      |   — |     |      | 123 |     | Other (expense) income                                    |
+|                                                              |     |                          | 30 |     |      |   — |     |      | 121 |     | Income before income taxes                                |
+|                                                              |     |                          | -7 |     |      |   — |     |      | -31 |     | Income tax provision                                      |
+|                                                              |     | $                        | 23 |     | $    |   — |     | $    |  90 |     | Net income attributable to Rockwell Automation, Inc.      |
+| Net unrealized losses (gains) on cash flow hedges            |     |                          |    |     |      |     |     |      |     |     |                                                           |
+| Forward exchange contracts                                   |     | $                        |  1 |     | $    |  -2 |     | $    |  -6 |     | Sales                                                     |
+| Forward exchange contracts                                   |     |                          | -7 |     |      | -19 |     |      | -33 |     | Cost of sales                                             |
+| Treasury locks related to 2019 and 2021 debt issuances       |     |                          |  4 |     |      |   4 |     |      |   4 |     | Interest expense                                          |

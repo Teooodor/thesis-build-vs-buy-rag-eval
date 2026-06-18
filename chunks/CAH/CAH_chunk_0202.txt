@@ -1,0 +1,15 @@
+[Company: CARDINAL HEALTH INC | Ticker: CAH | Filing: 10-K]
+
+10. Fair Value Measurements
+
+The following tables present the fair values for assets and (liabilities) measured on a recurring basis at June 30:
+
+| (in millions)          
+ Assets:                |     | 2025    
+ Level 1 |       |     | Level 2 |     |     | Level 3 |      |     | Total |       |
+|:-----------------------|:----|:--------|------:|:----|:--------|----:|:----|:--------|-----:|:----|:------|------:|
+| Cash equivalents       |     | $       | 1,672 |     | $       |   — |     | $       |    — |     | $     | 1,672 |
+| Other investments (1)  |     |         |   108 |     |         |   — |     |         |    — |     |       |   108 |
+| Liabilities:           |     |         |       |     |         |     |     |         |      |     |       |       |
+| Forward contracts (2)  |     |         |     — |     |         | -48 |     |         |    — |     |       |   -48 |
+| Share-based awards (3) |     |         |     — |     |         |   — |     |         | -843 |     |       |  -843 |

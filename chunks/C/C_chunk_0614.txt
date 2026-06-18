@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars                                 |     | U.S. pension and postretirement benefit plans(1) 
+ Fair value measurement at December 31, 2025      |       |     |         |       |     |         |   |     |       |       |
+|:-------------------------------------------------------|:----|:-------------------------------------------------|------:|:----|:--------|------:|:----|:--------|--:|:----|:------|------:|
+| Asset categories                                       |     | Level 1                                          |       |     | Level 2 |       |     | Level 3 |   |     | Total |       |
+| U.S. equities                                          |     | $                                                |   349 |     | $       |     — |     | $       | — |     | $     |   349 |
+| Non-U.S. equities                                      |     |                                                  |   296 |     |         |     — |     |         | — |     |       |   296 |
+| Mutual funds and other registered investment companies |     |                                                  |   193 |     |         |     — |     |         | — |     |       |   193 |
+| Commingled funds                                       |     |                                                  |     — |     |         |   534 |     |         | — |     |       |   534 |
+| Debt securities                                        |     |                                                  |   323 |     |         | 5,107 |     |         | — |     |       | 5,430 |
+| Annuity contracts                                      |     |                                                  |     — |     |         |     — |     |         | 3 |     |       |     3 |
+| Derivatives                                            |     |                                                  |     3 |     |         |    41 |     |         | — |     |       |    44 |
+| Other investments                                      |     |                                                  |     — |     |         |     — |     |         | 1 |     |       |     1 |
+| Total investments at fair value                        |     | $                                                | 1,164 |     | $       | 5,682 |     | $       | 4 |     | $     | 6,850 |

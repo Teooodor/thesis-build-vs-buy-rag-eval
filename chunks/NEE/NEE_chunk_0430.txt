@@ -1,0 +1,15 @@
+[Company: NEXTERA ENERGY INC | Ticker: NEE | Filing: 10-K]
+
+| 31(a)   |     | Rule 13a-14(a)/15d-14(a) Certification of Chief Executive Officer of NextEra Energy, Inc.                                                                                                            |     | x |     |   |
+| 31(b)   |     | Rule 13a-14(a)/15d-14(a) Certification of Chief Financial Officer of NextEra Energy, Inc.                                                                                                            |     | x |     |   |
+| 31(c)   |     | Rule 13a-14(a)/15d-14(a) Certification of Chief Executive Officer of Florida Power & Light Company                                                                                                   |     |   |     | x |
+| 31(d)   |     | Rule 13a-14(a)/15d-14(a) Certification of Chief Financial Officer of Florida Power & Light Company                                                                                                   |     |   |     | x |
+| 32(a)   |     | Section 1350 Certification of NextEra Energy, Inc.                                                                                                                                                   |     | x |     |   |
+| 32(b)   |     | Section 1350 Certification of Florida Power & Light Company                                                                                                                                          |     |   |     | x |
+| *97     |     | Incentive Compensation Recoupment Policy (filed as Exhibit 97 to Form 10-K for the year ended December 31, 2023, File No. 1-8841)                                                                    |     | x |     |   |
+| 101.INS |     | XBRL Instance Document – the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document                                       |     | x |     | x |
+| 101.SCH |     | Inline XBRL Schema Document                                                                                                                                                                          |     | x |     | x |
+| 101.PRE |     | Inline XBRL Presentation Linkbase Document                                                                                                                                                           |     | x |     | x |
+| 101.CAL |     | Inline XBRL Calculation Linkbase Document                                                                                                                                                            |     | x |     | x |
+| 101.LAB |     | Inline XBRL Label Linkbase Document                                                                                                                                                                  |     | x |     | x |
+| 101.DEF |     | Inline XBRL Definition Linkbase Document                                                                                                                                                             |     | x |     | x |

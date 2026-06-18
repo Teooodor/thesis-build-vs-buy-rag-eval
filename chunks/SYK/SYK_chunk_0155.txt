@@ -1,0 +1,32 @@
+[Company: STRYKER CORP | Ticker: SYK | Filing: 10-K]
+
+provide services in exchange for the options, typically the vesting
+
+period. The weighted-average fair value per share of options is
+
+estimated on the date of grant using the Black-Scholes option
+
+pricing model.
+
+| Option Value and Assumptions          |         |     |         |     |        |
+|                                       |    2025 |     |    2024 |     |   2023 |
+| Weighted-average fair value per share | $141.40 |     | $118.22 |     | $83.59 |
+| Assumptions:                          |         |     |         |     |        |
+| Risk-free interest rate               |    4.4% |     |    4.3% |     |   4.0% |
+| Expected dividend yield               |    0.9% |     |    1.1% |     |   1.2% |
+| Expected stock price volatility       |   29.1% |     |   29.9% |     |  29.0% |
+| Expected option life (years)          |     6.4 |     |     6.3 |     |    6.2 |
+
+The risk-free interest rate for periods within the expected life of
+
+options granted is based on the United States Treasury yield
+
+curve in effect at the time of grant. Expected stock price volatility
+
+is based on the historical volatility of our stock. The expected
+
+option life, representing the period of time that options granted
+
+are expected to be outstanding, is based on historical option
+
+exercise and employee termination data.

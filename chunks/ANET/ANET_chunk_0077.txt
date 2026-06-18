@@ -1,0 +1,15 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+Our products contain third-party open source software components, and failure to comply with the terms of the underlying open source software licenses could restrict our ability to sell our products.
+
+Our products contain software modules licensed to us by third-party authors under “open source” licenses. Use and distribution of open source software may entail greater risks than use of third-party commercial software, as open source licensors generally do not provide warranties or other contractual protections regarding intellectual property rights infringement, misappropriation or violation claims or the quality of the code. Some open source licenses contain requirements that we make available source code for modifications or derivative works we create based upon the type of open source software that we use. Furthermore, many terms used in open source licenses have not yet been interpreted by courts in the U.S. so there is a risk that the terms of such licenses could be construed to impose unanticipated obligations on us or unanticipated conditions or restrictions on our ability to market our products and services. If we combine our software with open source software in a certain manner, we could, under certain open source licenses, be required to release portions of the source code of our software to our customers or the public more generally. This would allow our competitors to create similar products with lower development effort and time and ultimately could result in a loss of product sales for us.
+
+Although we monitor our use of open-source software to avoid subjecting our products to conditions we do not intend, the terms of many open source licenses have not been interpreted by U.S. courts, and these licenses could be construed in a way that could impose unanticipated conditions or restrictions on our ability to commercialize our products. Moreover, we cannot assure you that our processes for controlling our use of open-source software in our products will be effective. If we are held to have breached the terms of an open source software license, we could be required to seek licenses from third parties to continue offering our products on terms that are not economically feasible, to re-engineer our products, to discontinue the sale of our
+
+<div align='center'>34</div>
+
+{38}------------------------------------------------
+
+products if re-engineering could not be accomplished on a timely basis or to make generally available, in source code form, our proprietary code, any of which could adversely affect our business, financial condition, results of operations and prospects.
+
+We provide access to our software and other selected source code to certain partners, which creates additional risk that our competitors could develop products that are similar to or better than ours.

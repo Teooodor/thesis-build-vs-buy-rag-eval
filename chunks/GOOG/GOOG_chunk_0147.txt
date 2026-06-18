@@ -1,0 +1,22 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+<div align='center'>63.</div>
+
+{64}------------------------------------------------
+
+#### Alphabet Inc.
+We determine realized gains or losses on the sale or extinguishment of debt securities on a specific identification method. For certain marketable debt securities, we have elected the fair value option for which changes in fair value are recorded in OI&E. The fair value option was elected for these securities to align with the unrealized gains and losses from related derivative contracts.
+
+The following table summarizes gains and losses for debt securities, reflected as a component of OI&E (in millions):
+
+|                                                                                |     | Year Ended December 31, |   2023 |     |   |   2024 |     |   | 2025 |
+|:-------------------------------------------------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|:----|:--|-----:|
+| Unrealized gain (loss) on fair value option debt securities                    |     | $                       |    386 |     | $ |     30 |     | $ |  254 |
+| Gross realized gain on debt securities                                         |     |                         |    182 |     |   |    482 |     |   |  572 |
+| Gross realized loss on debt securities                                         |     |                         | -1,833 |     |   | -1,553 |     |   | -316 |
+| (Increase) decrease in allowance for credit losses                             |     |                         |     50 |     |   |     -2 |     |   |   30 |
+| Total gain (loss) on debt securities recognized in other income (expense), net |     | $                       | -1,215 |     | $ | -1,043 |     | $ |  540 |
+
+Non-marketable Securities
+
+Our non-marketable securities primarily consist of non-marketable equity securities accounted for under the measurement alternative. The carrying value is measured at the total initial cost plus the cumulative net upward and downward adjustments (including impairments). We account for non-marketable equity securities through which we exercise significant influence but do not have control over the investee under the equity method. Certain of our non-marketable securities include our investments in VIEs where we are not the primary beneficiary. See Note 5 for further details on VIEs.

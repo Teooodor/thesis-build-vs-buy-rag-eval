@@ -1,0 +1,19 @@
+[Company: Qnity Electronics, Inc. | Ticker: Q | Filing: 10-K]
+
+The Interconnect Solutions segment plays a vital role in the semiconductor value chain by enabling the seamless interconnection of various electronic components. This segment encompasses several sub-sectors including advanced packaging, thermal and power management solutions and Printed Circuit Board ("PCB") materials, which are foundational to modern electronic devices:
+
+• Advanced Packaging. Advanced packaging technologies, including wafer-level packaging ("WLP"), chip-scale packaging ("CSP") and system-in-package ("SiP"), rely on cutting-edge and specialty materials to enable scalability to the next generation of computing. Critical materials such as fine line circuit metallization chemistry, dielectrics and photoresists are essential in enabling increasingly high-density, high-speed and high-power advanced semiconductors. These innovations are essential for applications such as AI, data center, 5G infrastructure, high-performance computing and automotive electronics. Our offerings include:
+
+◦ Copper Pillar Plating: Copper pillars are used to vertically create electrical connections between chips with interposers and substrates. It plays a critical role in the electrical, mechanical and thermal performance of the packaging. Advanced copper pillar bumps enable higher input/output densities, allowing for miniaturization of devices that are essential for advanced semiconductor applications.
+
+◦ Copper Redistribution Layers ("RDLs"): RDLs are used to route signals from the chip’s bond pads to a larger footprint, allowing for increased routing flexibility. They are essential for integrating chips into smaller packages and achieving high-density interconnects.
+
+◦ Solder Bump Plating: Standard solder bumps are used to connect chips and Integrated Circuit ("IC") substrate in flip-chip technology, enabling reliable electrical connections. We are also specialized in micro-solder bumps (µ-bumps), which are widely used in HBM to enable the electrical connections between each memory dies.
+
+◦ Under Bump Metallization ("UBM"): UBM refers to the metallization layer applied beneath solder bumps to improve adhesion and reliability of solder joints. It is crucial for ensuring robust electrical interconnections and minimizing thermal and mechanical stress.
+
+<div align='center'>9</div>
+
+{9}------------------------------------------------
+
+◦ Photoresists: These light-sensitive materials are used in photolithography to pattern features on semiconductor wafers. As a foundational component of the photolithography process, photoresist material determines the minimum feature size, resolution, and yield of semiconductor devices, with its performance being especially crucial for advanced, high-density chips and ultra fine interconnects.

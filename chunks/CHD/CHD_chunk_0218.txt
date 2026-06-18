@@ -1,0 +1,21 @@
+[Company: CHURCH & DWIGHT CO INC /DE/ | Ticker: CHD | Filing: 10-K]
+
+The following table provides a summary of the assumptions used in the valuation of issued stock options:
+
+|                         | 2025 |      |   |     | 2024 |      |   |     | 2023 |      |   |
+| Risk-free interest rate |      |  4.2 | % |     |      |  4.2 | % |     |      |  4.0 | % |
+| Expected life in years  |      |  7.0 |   |     |      |  7.2 |   |     |      |  7.3 |   |
+| Expected volatility     |      | 22.6 | % |     |      | 22.3 | % |     |      | 22.4 | % |
+| Dividend yield          |      |  1.1 | % |     |      |  1.1 | % |     |      |  1.3 | % |
+
+The fair value of stock options is based upon the Black Scholes option pricing model. The Company determined the stock options’ lives based on historical exercise behavior and their expected volatility and dividend yield based on the historical changes in stock price and dividend payments. The risk-free interest rate is based on the yield of an applicable term Treasury instrument.
+
+<div align='center'>82</div>
+
+{83}------------------------------------------------
+
+<div align='center'>CHURCH & DWIGHT CO., INC. AND SUBSIDIARIES
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+
+(In millions, except share and per share data)</div>

@@ -1,0 +1,21 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+We have automated the full cycle of controls surrounding our businesses. Key automated controls include the following:
+
+Our technical operations team continuously monitors our network and the proper functioning of each of our nodes (exchanges and market centers, internet service providers (“ISPs”), leased customer lines and our own data centers) around the world.
+
+Our real-time credit manager software provides pre- and post-execution controls by:
+
+testing every customer order to ensure that the customer’s account holds enough equity to support the execution of the order, rejecting the order if equity is insufficient or directing the order to an execution destination without delay if equity is sufficient; and
+
+continuously updating a customer account’s equity and margin requirements and, if the account’s equity falls below its minimum margin requirements, automatically issuing liquidating orders in a smart sequence designed to minimize the impact on the account’s equity.
+
+Our clearing system captures trades in real-time and performs automated reconciliation of trades and positions, corporate action processing, customer account transfer, options exercise, securities lending and inventory management, allowing us to effectively manage operational risk.
+
+Our accounting system operates with automated data feeds from clearing and banking systems, allowing us to produce financial statements for all parts of our business every day by mid-day on the day following trade date.
+
+Our market making system continuously evaluates securities and futures products in which we provide bid and offer quotes and changes our bids and offers in such a way as to maintain an overall hedge and a low-risk profile. The speed of communicating with exchanges and market centers is maximized through continuous software and network engineering maintenance, thereby allowing us to achieve real-time controls over market exposure.
+
+Customers
+
+Our customers primarily fall into two groups based on services provided, both of which take advantage of our low commissions as well as our best price execution. Cleared customers, the large majority of our customers, use our trade execution and clearing services, low financing rates, high interest paid (when benchmark rates are sufficiently above zero) and, under our IBKR LiteSMoffering, commission-free trades. Non-cleared customers, including trading firms that provide liquidity in our ATS, use our trade execution services while clearing with another prime broker or a custodian bank.

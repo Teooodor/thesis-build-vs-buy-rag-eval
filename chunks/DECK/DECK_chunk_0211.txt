@@ -1,0 +1,9 @@
+[Company: DECKERS OUTDOOR CORP | Ticker: DECK | Filing: 10-K]
+
+(amounts in thousands, except per share and share data)</div>
+
+comparison of the Company’s TSR relative to the TSR of a pre-determined set of peer group companies for the Measurement Period.
+
+The grant date fair value of LTIP PSUs is determined using a Monte-Carlo model that simulates a range of possible future stock prices for the Company and each member of the peer group over the Measurement Period. For each grant of LTIP PSUs, the Monte-Carlo simulation model factors in key assumptions, such as the market price of the underlying common stock at the beginning and end of the Measurement Period, risk free interest rate, expected dividend yield when simulating a TSR, expected dividend yield when simulating the Company’s stock price, stock price volatility, and correlation coefficients. The Company evaluates the probability of achieving the financial performance conditions against its most current long-range forecast at least quarterly and may adjust stock-based compensation expense for its LTIP PSUs up or down based on its estimated probability outcome over the Measurement Period. The peer market condition is measured as part of the grant date fair value.
+
+The actual number of LTIP PSU awards that vest may increase up to a maximum of 200% of the targeted amount for the award based on achievement of the financial performance conditions and the TSR modifier for the peer market condition. No vesting of any portion of the LTIP PSU awards will occur if the Company fails to achieve the minimum threshold financial performance conditions for each reporting period within the Measurement Period. For the LTIP PSUs granted during the fiscal years 2025, 2024, and 2023, the Company expects to exceed the minimum threshold target performance criteria based on the Company’s long-range forecast as of March 31, 2025.

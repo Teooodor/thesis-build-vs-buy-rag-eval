@@ -1,0 +1,21 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+<div align='center'>143</div>
+
+{147}------------------------------------------------
+
+The key economic assumptions used to determine the fair value of significant portfolios of capitalized servicing rights at December 31, 2025 and the sensitivity of such value to changes in those assumptions are summarized in the table that follows. Those calculated sensitivities are hypothetical and actual changes in the fair value of capitalized servicing rights may differ significantly from the amounts presented herein. The effect of a variation in a particular assumption on the fair value of the servicing rights is calculated without changing any other assumption. In reality, changes in one factor may result in changes in another which may magnify or counteract the sensitivities. The changes in assumptions are presumed to be instantaneous.
+
+| (Dollars in millions)                      
+ Weighted-average prepayment speeds         |     | Residential | 7.78 | % |     | Commercial |       |   |
+|:-------------------------------------------|:----|:------------|-----:|:--|:----|:-----------|------:|:--|
+| Impact on fair value of 10% adverse change |     | $           |  -16 |   |     |            |       |   |
+| Impact on fair value of 20% adverse change |     |             |  -31 |   |     |            |       |   |
+| Weighted-average OAS                       |     |             | 7.50 | % |     |            |       |   |
+| Impact on fair value of 10% adverse change |     | $           |  -16 |   |     |            |       |   |
+| Impact on fair value of 20% adverse change |     |             |  -30 |   |     |            |       |   |
+| Weighted-average discount rate             |     |             |      |   |     |            | 11.97 | % |
+| Impact on fair value of 10% adverse change |     |             |      |   |     | $          |    -4 |   |
+| Impact on fair value of 20% adverse change |     |             |      |   |     |            |    -9 |   |
+
+Effective January 1, 2026, the Company elected to prospectively measure its residential mortgage loan servicing right assets at fair value, which resulted in an increase to capitalized servicing assets of $ 263million and a corresponding increase to Retained earnings, after tax-effect, of $ 197million on that date.

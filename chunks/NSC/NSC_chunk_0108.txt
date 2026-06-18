@@ -1,0 +1,17 @@
+[Company: NORFOLK SOUTHERN CORP | Ticker: NSC | Filing: 10-K]
+
+| Cash flows from investing activities                                       |     |                          |        |     |      |        |     |      |        |
+| Property additions                                                         |     |                          | -2,204 |     |      | -2,381 |     |      | -2,327 |
+| Acquisition of assets of CSR                                               |     |                          |      — |     |      | -1,643 |     |      |    -22 |
+| Property sales and other transactions                                      |     |                          |    164 |     |      |    558 |     |      |     86 |
+| Investment purchases                                                       |     |                          |   -621 |     |      |   -319 |     |      |   -124 |
+| Investment sales and other transactions                                    |     |                          |     99 |     |      |  1,005 |     |      |    205 |
+| Net cash used in investing activities                                      |     |                          | -2,562 |     |      | -2,780 |     |      | -2,182 |
+| Cash flows from financing activities                                       |     |                          |        |     |      |        |     |      |        |
+| Dividends                                                                  |     |                          | -1,215 |     |      | -1,221 |     |      | -1,225 |
+| Common Stock transactions                                                  |     |                          |      2 |     |      |     26 |     |      |      3 |
+| Purchase and retirement of Common Stock                                    |     |                          |   -534 |     |      |      — |     |      |   -622 |
+| Proceeds from borrowings                                                   |     |                          |    396 |     |      |  1,051 |     |      |  3,293 |
+| Debt repayments                                                            |     |                          |   -559 |     |      | -1,055 |     |      | -1,334 |
+| Net cash provided by (used in) financing activities                        |     |                          | -1,910 |     |      | -1,199 |     |      |    115 |
+| Net increase (decrease) in cash and cash equivalents                       |     |                          |   -111 |     |      |     73 |     |      |  1,112 |

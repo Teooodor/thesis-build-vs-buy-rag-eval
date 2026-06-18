@@ -1,0 +1,26 @@
+[Company: Expedia Group, Inc. | Ticker: EXPE | Filing: 10-K]
+
+{84}------------------------------------------------
+
+Income Taxes Paid (Net of Refunds Received)
+
+A reconciliation of the supplemental information related to income taxes paid (net of refunds received) as presented on the consolidated statement of cash flows is as follows:
+
+|                          |     | 2025 |     |     | 2024          
+ (In millions) |     |     | 2023 |     |
+|:-------------------------|:----|:-----|----:|:----|:--------------|----:|:----|:-----|----:|
+| U.S. federal             |     | $    |  23 |     | $             |  32 |     | $    | 126 |
+| State                    |     |      |  25 |     |               |  35 |     |      |  40 |
+| Foreign:                 |     |      |     |     |               |     |     |      |     |
+| Brazil                   |     |      |  73 |     |               |  49 |     |      |  13 |
+| Germany                  |     |      |  -2 |     |               |  -3 |     |      |  35 |
+| India                    |     |      |  17 |     |               |  13 |     |      |   8 |
+| Switzerland              |     |      |  26 |     |               |   6 |     |      |  11 |
+| United Kingdom           |     |      |  27 |     |               |  17 |     |      |  30 |
+| Other foreign            |     |      |  29 |     |               |  35 |     |      |  18 |
+| Total foreign            |     |      | 170 |     |               | 117 |     |      | 115 |
+| Income tax payments, net |     | $    | 218 |     | $             | 184 |     | $    | 281 |
+
+Unrecognized Tax Benefits
+
+A reconciliation of the beginning and ending amount of gross unrecognized tax benefits is as follows:

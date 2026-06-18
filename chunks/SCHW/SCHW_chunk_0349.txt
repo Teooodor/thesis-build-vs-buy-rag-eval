@@ -1,0 +1,24 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+(1) Includes service cost and interest cost, which are recognized in compensation and benefits expense and other expense, respectively, in the consolidated statements of income.
+
+(2) Actuarial loss (gain) is reflected in the consolidated statements of comprehensive income and is included in AOCI on the consolidated balance sheets. The portion, if any, beyond certain thresholds is subsequently amortized over the participants’ expected remaining service period into other expense on the consolidated statements of income.
+
+(3) This amount is recognized as a liability in accrued expenses and other liabilities on the consolidated balance sheets.
+
+#### 22. Taxes on Income
+The components of taxes on income are as follows:
+
+| Year Ended December 31, |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Current:                |     |      |       |     |      |       |     |      |       |
+| Federal                 |     | $    | 1,898 |     | $    | 1,705 |     | $    | 1,658 |
+| State                   |     |      |   348 |     |      |   236 |     |      |   131 |
+| Total current           |     |      | 2,246 |     |      | 1,941 |     |      | 1,789 |
+| Deferred:               |     |      |       |     |      |       |     |      |       |
+| Federal                 |     |      |   318 |     |      |  -180 |     |      |  -395 |
+| State                   |     |      |    43 |     |      |   -11 |     |      |   -83 |
+| Total deferred          |     |      |   361 |     |      |  -191 |     |      |  -478 |
+| Taxes on income         |     | $    | 2,607 |     | $    | 1,750 |     | $    | 1,311 |
+
+The temporary differences that created deferred tax assets and liabilities are detailed below:

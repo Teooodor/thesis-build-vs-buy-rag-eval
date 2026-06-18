@@ -1,0 +1,12 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+<div align='center'>7</div>
+
+{8}------------------------------------------------
+
+• Expand our technology leadership through continued investment and new products . We intend to invest in expanding the functionality of our current platform and adding capabilities that address new market opportunities. We have a history of continued innovation. For example, in 2017 we launched APM; in 2018 we launched Log Management; in 2019 we launched Digital Experience Monitoring and Network Performance Monitoring; in 2020 we launched Cloud SIEM, Continuous Profiler and Incident Management; in 2021 we launched Cloud Security Posture Management, Cloud Workload Security, Database Monitoring, and Sensitive Data Scanner; in 2022 we launched Application Security Management, Cloud Security Management, Audit Trail, Observability Pipelines, Cloud Cost Management, and Universal Service Monitoring; in 2023 we launched Application Vulnerability Management, Data Streams Monitoring, and Workflow Automation; in 2024 we launched Event Management and LLM Observability; and in 2025 we launched OnCall, Product Analytics, and Bits AI SRE.
+
+• Expand our customer base internationally . We believe there is a significant opportunity to continue to expand usage of our platform outside of the United States, as international markets have increased the shift of their IT spend to the cloud.
+
+#### Our Platform
+Our proprietary platform provides real-time insights into software applications and IT infrastructure performance to enable better user experiences, faster problem detection and resolution and smarter, more impactful business decisions. Our platform is modular and includes infrastructure monitoring, application performance monitoring, log management, user experience monitoring, network performance monitoring, cloud and application security, developer-focused observability, service management, and product analytics, as well as a range of shared features such as sophisticated dashboards, advanced analytics, collaboration tools, workflow automation, and alerting capabilities. Many of our products are fully capable stand-alone so clients can choose to use different capabilities incrementally or deploy many at once. When deployed together, our products automatically enable cross-correlation, which in turn allows customers to gain greater levels of visibility across their infrastructure and applications to more rapidly troubleshoot problems.

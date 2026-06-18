@@ -1,0 +1,19 @@
+[Company: Otis Worldwide Corp | Ticker: OTIS | Filing: 10-K]
+
+| (dollars in millions)                    |     | 2023          
+ New Equipment |       |     | Service |       |     | Total |        |
+|:-----------------------------------------|:----|:--------------|------:|:----|:--------|------:|:----|:------|-------:|
+| Net sales                                |     | $             | 5,812 |     | $       | 8,397 |     | $     | 14,209 |
+| Costs and expenses:                      |     |               |       |     |         |       |     |       |        |
+| Cost of sales                            |     |               | 4,837 |     |         | 5,173 |     |       | 10,010 |
+| Selling, general and administrative      |     |               |   498 |     |         | 1,174 |     |       |  1,672 |
+| Other including research and development |     |               |    96 |     |         |    36 |     |       |    132 |
+| Total segment operating profit           |     | $             |   381 |     | $       | 2,014 |     |       |  2,395 |
+| Corporate and Unallocated:               |     |               |       |     |         |       |     |       |        |
+| General corporate expenses and other     |     |               |       |     |         |       |     |       |    126 |
+| UpLift restructuring                     |     |               |       |     |         |       |     |       |     25 |
+| Other restructuring                      |     |               |       |     |         |       |     |       |     42 |
+| UpLift transformation costs              |     |               |       |     |         |       |     |       |     16 |
+| Total company operating profit           |     |               |       |     |         |       |     |       |  2,186 |
+| Non-service pension cost (benefit)       |     |               |       |     |         |       |     |       |      5 |
+| Interest expense (income), net           |     |               |       |     |         |       |     |       |    150 |

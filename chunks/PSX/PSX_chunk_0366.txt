@@ -1,0 +1,25 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+<div align='center'>155</div>
+
+{157}------------------------------------------------
+
+In 2025 and 2024, no options were granted. In 2023, we granted options with a weighted-average grant-date fair value of $ 27.45. During 2025, 2024 and 2023, employees exercised options with an aggregate intrinsic value of $ 55million, $ 68million and $ 52million, respectively. At December 31, 2025, the aggregate intrinsic value of vested and exercisable options was $ 109million and $ 103million, respectively.
+
+The following table provides the significant assumptions used to calculate the grant-date fair values of options granted in 2023, as calculated using the Black-Scholes-Merton option-pricing model:
+
+|                                          |     |       | 2023 |
+| Risk-free interest rate                  |     |  3.84 |      |
+| Dividend yield                           |     |  3.80 |      |
+| Volatility factor                        |     | 35.19 |      |
+| Expected life (years)                    |     |       | 6.78 |
+| No options were granted in 2025 or 2024. |     |       |      |
+
+We calculate the volatility factor using historical Phillips 66 end-of-week closing stock prices. We periodically calculate the average period of time elapsed between grant dates and exercise dates of past grants to estimate the expected life of new option grants.
+
+<div align='center'>156</div>
+
+{158}------------------------------------------------
+
+#### Note 25— Income Taxes
+Components of income tax expense (benefit) were:

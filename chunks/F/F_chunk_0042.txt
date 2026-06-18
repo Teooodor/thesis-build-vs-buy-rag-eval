@@ -1,0 +1,13 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+European Requirements. The EU has established vehicle safety standards and regulations and is likely to adopt additional or more stringent requirements in the future, especially in the areas of access to in-vehicle data, artificial intelligence, and autonomous vehicle technologies.
+
+The European General Safety Regulation (“GSR”) introduced UN-ECE regulations, which are required for the European Type Approval process. The GSR includes the mandatory introduction of multiple active and passive safety features, including cybersecurity requirements for all registrations, which began in 2024. EU regulators are focusing on active safety features, such as lane departure warning systems, electronic stability control, and automatic brake assist. EV safety continues to be an active area of regulation in the EU, with UN-ECE Regulation No. 100 establishing safety requirements for EVs and mandating certain testing of electrical powertrains. Furthermore, mobile network providers in certain EU Member States have begun shutting down their 2G and 3G networks, which form the basis for e-Call system functionality in existing vehicles. The e-Call systems in existing vehicles may need to be updated as these systems are phased out. It is also possible that the EU may mandate Member States to maintain these networks to allow for the continued functionality of existing e-Call systems.
+
+<div align='center'>13</div>
+
+{16}------------------------------------------------
+
+Item 1 . Business (Continued)
+
+Other National Requirements. Globally, governments generally have been adopting UN-ECE based regulations with minor variations to address local concerns. Any difference between North American and UN-ECE based regulations can add complexity and costs to the development of global platform vehicles, and we continue to support efforts to harmonize regulations to reduce vehicle design complexity while providing a common level of safety performance; we are seeking new opportunities in bilateral negotiations that can potentially contribute to this goal.

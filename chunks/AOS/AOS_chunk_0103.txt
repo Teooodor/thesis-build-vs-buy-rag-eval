@@ -1,0 +1,28 @@
+[Company: SMITH A O CORP | Ticker: AOS | Filing: 10-K]
+
+#### 7. Inventories
+The following table presents the components of the Company’s inventory balances:
+
+| December 31 (dollars in millions) |     | 2025 |       |     | 2024 |       |
+|:----------------------------------|:----|:-----|------:|:----|:-----|------:|
+| Finished products                 |     | $    | 180.1 |     | $    | 196.1 |
+| Work in process                   |     |      |  43.7 |     |      |  42.4 |
+| Raw materials                     |     |      | 311.3 |     |      | 343.0 |
+| Inventories, at FIFO cost         |     |      | 535.1 |     |      | 581.5 |
+| LIFO reserve                      |     |      | -55.8 |     |      | -49.4 |
+| Inventories, at LIFO cost         |     | $    | 479.3 |     | $    | 532.1 |
+
+<div align='center'>42</div>
+
+{42}------------------------------------------------
+
+#### 8. Property, Plant and Equipment
+| December 31 (dollars in millions)         |     | 2025 |         |     | 2024 |         |
+|:------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|
+| Land                                      |     | $    |    30.4 |     | $    |    30.0 |
+| Buildings                                 |     |      |   424.9 |     |      |   408.5 |
+| Equipment                                 |     |      |   961.8 |     |      |   911.8 |
+| Software                                  |     |      |   147.3 |     |      |   145.6 |
+|                                           |     |      | 1,564.4 |     |      | 1,495.9 |
+| Accumulated depreciation and amortization |     |      |  -929.3 |     |      |  -867.2 |
+| Net property, plant, and equipment        |     | $    |   635.1 |     | $    |   628.7 |

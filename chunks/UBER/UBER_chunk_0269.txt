@@ -1,0 +1,25 @@
+[Company: Uber Technologies, Inc | Ticker: UBER | Filing: 10-K]
+
+|                                       |     | As of December 31, |     |          |     |      |     |          |
+|                                       |     |               2024 |     |          |     | 2025 |     |          |
+| Weighted-average remaining lease term |     |                    |     |          |     |      |     |          |
+| Operating leases                      |     |                    |     | 15 years |     |      |     | 15 years |
+| Finance leases                        |     |                    |     | 2 years  |     |      |     | 2 years  |
+| Weighted-average discount rate        |     |                    |     |          |     |      |     |          |
+| Operating leases                      |     |                    | 6.7 | %        |     |      | 6.6 | %        |
+| Finance leases                        |     |                    | 6.6 | %        |     |      | 6.0 | %        |
+
+Maturities of lease liabilities were as follows (in millions):
+
+|                                   |     | As of December 31, 2025 |        |     |                |     |
+|:----------------------------------|:----|:------------------------|-------:|:----|:---------------|----:|
+|                                   |     | Operating Leases        |        |     | Finance Leases |     |
+| 2026                              |     | $                       |    265 |     | $              | 167 |
+| 2027                              |     |                         |    262 |     |                |  50 |
+| 2028                              |     |                         |    232 |     |                |  14 |
+| 2029                              |     |                         |    226 |     |                |   1 |
+| 2030                              |     |                         |    194 |     |                |   1 |
+| Thereafter                        |     |                         |  1,592 |     |                |   — |
+| Total undiscounted lease payments |     |                         |  2,771 |     |                | 233 |
+| Less: imputed interest            |     |                         | -1,212 |     |                | -11 |
+| Total lease liabilities           |     | $                       |  1,559 |     | $              | 222 |

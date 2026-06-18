@@ -1,0 +1,31 @@
+[Company: NORFOLK SOUTHERN CORP | Ticker: NSC | Filing: 10-K]
+
+<div align='center'>K67</div>
+
+{67}------------------------------------------------
+
+#### 11. Debt
+Debt maturities are presented below:
+
+| Notes and debentures, with weighted-average interest rates as of December 31, 2025: |     | December 31,    
+ 2025            
+ ($ in millions) |        |     | 2024 |        |
+|:------------------------------------------------------------------------------------|:----|:----------------|-------:|:----|:-----|-------:|
+| 4.19% maturing to 2030                                                              |     | $               |  3,030 |     | $    |  3,580 |
+| 4.28% maturing 2031 to 2035                                                         |     |                 |  2,684 |     |      |  2,284 |
+| 4.28% maturing 2037 to 2064                                                         |     |                 | 10,847 |     |      | 10,847 |
+| 5.22% maturing 2097 to 2121                                                         |     |                 |  1,384 |     |      |  1,384 |
+| Finance leases                                                                      |     |                 |     18 |     |      |     13 |
+| Discounts, premiums, and debt issuance costs                                        |     |                 |   -876 |     |      |   -902 |
+| Total debt                                                                          |     |                 | 17,087 |     |      | 17,206 |
+| Less current maturities                                                             |     |                 |   -607 |     |      |   -555 |
+| Long-term debt excluding current maturities                                         |     | $               | 16,480 |     | $    | 16,651 |
+
+| Long-term debt maturities subsequent to 2026 are as follows: |     |   |        |
+|:-------------------------------------------------------------|:----|:--|-------:|
+| 2027                                                         |     | $ |    625 |
+| 2028                                                         |     |   |    602 |
+| 2029                                                         |     |   |    611 |
+| 2030                                                         |     |   |    600 |
+| 2031 and subsequent years                                    |     |   | 14,042 |
+| Total                                                        |     | $ | 16,480 |

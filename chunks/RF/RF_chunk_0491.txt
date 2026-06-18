@@ -1,0 +1,16 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+The following tables present the effect of fair value hedging derivative instruments on the consolidated statements of income and the total amounts for the respective line items affected:
+
+|                                                                           |     | 2025            
+ Interest Income 
+ Debt securities 
+ (In millions)   |       |     | Interest Expense |     | Long-term borrowings |      |
+|:--------------------------------------------------------------------------|:----|:----------------|------:|:----|:-----------------|:----|:---------------------|-----:|
+| Total income (expense) presented in the consolidated statements of income |     | $               | 1,145 |     |                  |     | $                    | -299 |
+| Gains/(losses) on fair value hedging relationships:                       |     |                 |       |     |                  |     |                      |      |
+| Interest rate contracts:                                                  |     |                 |       |     |                  |     |                      |      |
+| Amounts related to interest settlements on derivatives                    |     | $               |    20 |     |                  |     | $                    |  -32 |
+| Recognized on derivatives                                                 |     |                 |   -57 |     |                  |     |                      |   39 |
+| Recognized on hedged items                                                |     |                 |    57 |     |                  |     |                      |  -39 |
+| Income (expense) recognized on fair value hedges                          |     | $               |    20 |     |                  |     | $                    |  -32 |

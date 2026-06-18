@@ -1,0 +1,16 @@
+[Company: CINCINNATI FINANCIAL CORP | Ticker: CINF | Filing: 10-K]
+
+| (Dollars in millions)                             |     | Years ended December 31, |   2025 |     |   |  2024 |     |   |  2023 |
+|:--------------------------------------------------|:----|:-------------------------|-------:|:----|:--|------:|:----|:--|------:|
+| Gross loss and loss expense reserves, January 1   |     | $                        |  9,937 |     | $ | 8,975 |     | $ | 8,336 |
+| Less reinsurance recoverable                      |     |                          |    269 |     |   |   362 |     |   |   405 |
+| Net loss and loss expense reserves, January 1     |     |                          |  9,668 |     |   | 8,613 |     |   | 7,931 |
+| Net incurred loss and loss expenses related to:   |     |                          |        |     |   |       |     |   |       |
+| Current accident year                             |     |                          |  6,531 |     |   | 5,672 |     |   | 5,173 |
+| Prior accident years                              |     |                          |   -196 |     |   |  -236 |     |   |  -215 |
+| Total incurred                                    |     |                          |  6,335 |     |   | 5,436 |     |   | 4,958 |
+| Net paid loss and loss expenses related to:       |     |                          |        |     |   |       |     |   |       |
+| Current accident year                             |     |                          |  2,389 |     |   | 1,951 |     |   | 1,875 |
+| Prior accident years                              |     |                          |  2,602 |     |   | 2,430 |     |   | 2,401 |
+| Total paid                                        |     |                          |  4,991 |     |   | 4,381 |     |   | 4,276 |
+| Net loss and loss expense reserves, December 31   |     |                          | 11,012 |     |   | 9,668 |     |   | 8,613 |

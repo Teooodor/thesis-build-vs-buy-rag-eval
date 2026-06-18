@@ -1,0 +1,21 @@
+[Company: RESMED INC | Ticker: RMD | Filing: 10-K]
+
+| Deferred tax assets:                    |     | 2025 |          |     | 2024 |          |
+|:----------------------------------------|:----|:-----|---------:|:----|:-----|---------:|
+| Employee liabilities                    |     | $    |   37,189 |     | $    |   35,336 |
+| Tax credit carry overs                  |     |      |    1,577 |     |      |    9,271 |
+| Inventories                             |     |      |   20,523 |     |      |   15,602 |
+| Provision for warranties                |     |      |    5,997 |     |      |    6,112 |
+| Provision for doubtful debts            |     |      |    4,942 |     |      |    5,340 |
+| Net operating loss carryforwards        |     |      |   14,408 |     |      |   23,455 |
+| Capital loss carryover                  |     |      |   27,454 |     |      |    5,587 |
+| Stock-based compensation expense        |     |      |   12,752 |     |      |   11,538 |
+| Deferred revenue                        |     |      |   31,289 |     |      |   28,030 |
+| Research and development capitalization |     |      |  132,043 |     |      |  125,411 |
+| Lease liabilities                       |     |      |   21,138 |     |      |   25,602 |
+| Hedging contracts                       |     |      |   94,626 |     |      |   56,324 |
+| State income taxes                      |     |      |    2,883 |     |      |    3,566 |
+| Other                                   |     |      |   18,527 |     |      |    5,538 |
+|                                         |     |      |  425,348 |     |      |  356,712 |
+| Less valuation allowance                |     |      |  -30,072 |     |      |   -9,384 |
+| Deferred tax assets                     |     |      |  395,276 |     |      |  347,328 |

@@ -1,0 +1,21 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+(1) The short end is 0-3 months. The long end is 5 years and above. Interim term points are interpolated.
+
+State Street Corporation | 100
+
+{100}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION
+
+### AND RESULTS OF OPERATIONS
+Our overall balance sheet, including all currencies, continues to be asset sensitive with an NII benefit in higher rate scenarios and NII exposure in lower rate scenarios, primarily driven by our sensitivities on the short-end of the yield curve. Compared to December 31, 2024, our USD balance sheet’s NII asset sensitivity has increased, primarily due to higher client deposit balances and a lower investment portfolio duration. Our non-USD NII asset sensitivity has reduced compared to December 31, 2024, primarily due to interest rate hedging activity. EVE sensitivity is a discounted cash flow model designed to estimate the fair value of assets and liabilities under a series of interest rate shocks over a long-term horizon. In the following table, we report our EVE sensitivity to 200 bps instantaneous rate shocks, relative to spot interest rates. EVE sensitivity is dependent on the timing of interest and principal cash flows. Also, the measure only evaluates the spot balance sheet and does not include the impact of new business assumptions.
+
+| TABLE 34: ECONOMIC VALUE OF EQUITY SENSITIVITY 
+ (In millions)                                  
+ Rate change:                                   |     | As of December 31, 
+ 2025               
+ Benefit (Exposure) |      |     | 2024 |        |
+|:-----------------------------------------------|:----|:-------------------|-----:|:----|:-----|-------:|
+| +200 bps shock                                 |     | $                  | -756 |     | $    | -1,024 |
+| –200 bps shock                                 |     |                    |  452 |     |      |  1,205 |

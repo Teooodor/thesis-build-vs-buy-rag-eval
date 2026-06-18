@@ -1,0 +1,34 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+| Federal and State Regulatory Agencies |     |                                                        |
+| CPUC                                  |     | Colorado Public Utilities Commission                   |
+| DOC                                   |     | Minnesota Department of Commerce                       |
+| DOE                                   |     | United States Department of Energy                     |
+| DOT                                   |     | United States Department of Transportation             |
+| EIA                                   |     | United States Energy Information Administration        |
+| EPA                                   |     | United States Environmental Protection Agency          |
+| ERCOT                                 |     | Electric Reliability Council of Texas                  |
+| FASB                                  |     | Financial accounting standards board                   |
+| FERC                                  |     | Federal Energy Regulatory Commission                   |
+| IRS                                   |     | Internal Revenue Service                               |
+| MPUC                                  |     | Minnesota Public Utilities Commission                  |
+| MPSC                                  |     | Michigan Public Service Commission                     |
+| NDPSC                                 |     | North Dakota Public Service Commission                 |
+| NERC                                  |     | North American Electric Reliability Corporation        |
+| NIST                                  |     | National Institute of Standards and Technology         |
+| NMPRC                                 |     | New Mexico Public Regulation Commission                |
+| NRC                                   |     | Nuclear Regulatory Commission                          |
+| OAG                                   |     | Minnesota Office of Attorney General                   |
+| PHMSA                                 |     | Pipeline and Hazardous Materials Safety Administration |
+| PSCW                                  |     | Public Service Commission of Wisconsin                 |
+| PUCT                                  |     | Public Utility Commission of Texas                     |
+| SDPUC                                 |     | South Dakota Public Utility Commission                 |
+| SEC                                   |     | Securities and Exchange Commission                     |
+
+| Electric, Purchased Gas and Resource Adjustment Clauses |     |                                      |
+| CIP                                                     |     | Conservation improvement program     |
+| DSM                                                     |     | Demand side management               |
+| FCA                                                     |     | Fuel clause adjustment               |
+| GCA                                                     |     | Gas cost adjustment                  |
+| GMAC                                                    |     | Grid modernization adjustment clause |
+| RES                                                     |     | Renewable energy standard            |

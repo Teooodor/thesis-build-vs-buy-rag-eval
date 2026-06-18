@@ -1,0 +1,26 @@
+[Company: Philip Morris International Inc. | Ticker: PM | Filing: 10-K]
+
+| (in millions)             |     |    Fair Value Impact 
+ At December 31, 2025 |     | Average |     | High |     |  Low |
+|:--------------------------|:----|---------------------:|:----|--------:|:----|-----:|:----|-----:|
+| Instruments sensitive to: |     |                      |     |         |     |      |     |      |
+| Foreign currency rates    |     |                  $97 |     |    $152 |     | $197 |     |  $97 |
+| Interest rates            |     |                 $135 |     |    $191 |     | $239 |     | $135 |
+|                           |     |    Fair Value Impact |     |         |     |      |     |      |
+| (in millions)             |     | At December 31, 2024 |     | Average |     | High |     |  Low |
+| Instruments sensitive to: |     |                      |     |         |     |      |     |      |
+| Foreign currency rates    |     |                 $130 |     |     $92 |     | $130 |     |  $69 |
+| Interest rates            |     |                 $221 |     |    $233 |     | $272 |     | $200 |
+
+The increases during the year of the impact of foreign currency rates and the decreases of the impact of interest rates on the value at risk computation above were primarily due to higher foreign currency volatility and lower interest rate volatility in 2025 compared to 2024.
+
+The value at risk computation is a risk analysis tool designed to statistically estimate the maximum probable daily loss from adverse movements in interest and foreign currency rates under normal market conditions. The computation does not purport to represent actual losses in fair value or earnings to be incurred by us, nor does it consider the effect of favorable changes in market rates. We cannot predict actual future movements in such market rates and do not present these results to be indicative of future movements in market rates or to be representative of any actual impact that future changes in market rates may have on our future results of operations or financial position.
+
+#### Contingencies
+See Item 3 and Item 8, Note 16. Contingencies to our consolidated financial statements for a discussion of contingencies.
+
+<div align='center'>64</div>
+
+{67}------------------------------------------------
+
+#### Cautionary Factors That May Affect Future Results

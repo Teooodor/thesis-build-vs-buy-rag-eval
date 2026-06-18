@@ -1,0 +1,17 @@
+[Company: DOLLAR TREE, INC. | Ticker: DLTR | Filing: 10-K]
+
+PSUs
+
+Historically, we have granted PSUs that have a service and performance condition. The fair value of these awards is determined based on our closing stock price on the grant date. In fiscal 2023, we began to grant PSUs that cliff vest at the end of three yearsand that contain a market condition modifier, in addition to having a service and performance condition. The market condition modifier can adjust the number of shares that vest under the award based on a comparison of our total shareholder return to that of a designated peer group over the performance period.
+
+The fair value of these awards incorporating the market condition was estimated on the grant date using a Monte Carlo simulation model with the following weighted average assumptions:
+
+|                                 |     | Fiscal 2025 |      |     |     | Fiscal 2024 |      |     |     | Fiscal 2023 |      |     |
+| Expected term (in years)        |     |             |      | 2.8 |     |             |      | 2.8 |     |             |      | 2.8 |
+| Expected stock price volatility |     |             | 42.1 |   % |     |             | 34.7 |   % |     |             | 34.5 |   % |
+| Dividend yield                  |     |             |    — |   % |     |             |    — |   % |     |             |    — |   % |
+| Risk-free interest rate         |     |             | 3.82 |   % |     |             | 4.49 |   % |     |             | 3.82 |   % |
+
+The expected stock price volatility is based on the historical and implied volatility of our common stock over a period matching the expected term of the awards granted. The dividend yield reflects that we have never paid cash dividends. The risk-free interest rate represents the yield curve in effect at the time of grant for U.S. Treasury securities with maturities that approximate the expected term of the awards.
+
+The following table summarizes the status of PSUs as of January 31, 2026 and changes during the year then ended:

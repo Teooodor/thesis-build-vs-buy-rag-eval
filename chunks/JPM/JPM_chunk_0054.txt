@@ -1,0 +1,33 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+The cybersecurity risks that JPMorganChase faces could be intensified by factors such as:
+
+• increased volume and complexity of cyber attacks during periods of heightened geopolitical tensions
+
+• technological advances such as artificial intelligence (“AI”) and quantum computing that may enable malicious actors to develop more advanced social engineering attacks, including targeted phishing attacks, and
+
+• technological advances which may counteract or nullify existing information security protections,
+
+including cryptographic protections, potentially exposing data.
+
+In addition, JPMorganChase could be required to make significant investments in technology in order to transition effectively to more robust security protections, including quantum-resistant encryption. Any such transition may not be completed before relevant threats become operational, and JPMorganChase’s interconnectedness with third parties who may be slower to adopt such protections could further increase its vulnerability to data compromise.
+
+Furthermore, a third-party could misappropriate confidential information obtained by intercepting signals or communications from mobile devices used by JPMorganChase’s employees.
+
+JPMorganChase could become increasingly vulnerable to cyber attacks if it does not, in a timely manner, identify and address emerging threats, known vulnerabilities or shortcomings in its cybersecurity controls, or if it fails to prioritize or complete enhancements to address them particularly in jurisdictions that could pose a heightened risk to its operations, including enhancements relating to:
+
+• preventing unauthorized access and protecting against the misuse of access, including the maintenance and enhancement of controls related to secure software development practices and identity and access management, including controls relating to the management of administrative access to systems
+
+• detecting, escalating and effectively addressing in a timely manner any vulnerabilities that may be present either in internally-developed software or externally-provided software or services, including vulnerabilities that could allow the attackers to exploit unknown security flaws in software and hardware (i.e., “zero-day vulnerabilities”)
+
+• appropriate oversight of third-party vendors in support of the secure development and maintenance of internal software and systems
+
+• controls related to technology asset management and inventory systems to prevent undetected vulnerabilities that could undermine JPMorganChase’s ability to operate an effective control process
+
+• upgrading systems and controls to protect JPMorganChase and its clients and customers from the impact of distributed denial-of-service attacks, or to recover from outages that could be caused by a malware or ransomware attack
+
+• the continuing migration of technology systems of customer and client-facing services, including digital banking and other internet-based products, to the cloud, and modernization of those services
+
+| 22 |
+
+{24}------------------------------------------------

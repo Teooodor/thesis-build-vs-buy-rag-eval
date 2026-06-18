@@ -1,0 +1,20 @@
+[Company: MOODYS CORP /DE/ | Ticker: MCO | Filing: 10-K]
+
+Net Investment Hedges
+
+Debt designated as net investment hedges
+
+The Company has designated € 500million of the 2015 Senior Notes Due 2027 and € 750million of the 2019 Senior Notes due 2030 as net investment hedges to mitigate FX exposure related to a portion of the Company’s euro net investment in certain foreign subsidiaries against changes in euro/USD exchange rates. These hedges are designated as accounting hedges under the applicable sections of ASC Topic 815 and will end upon the repayment of the notes in 2027 and 2030, respectively, unless terminated early at the discretion of the Company.
+
+Cross currency swaps designated as net investment hedges
+
+The Company enters into cross-currency swaps to mitigate FX exposure related to a portion of the Company’s net investment in certain foreign subsidiaries against changes in exchange rates. The following tables provide information on the cross-currency swaps designated as net investment hedges under ASC Topic 815:
+
+| December 31, 2025             |     |                 |       |     |                                |     |                 |       |     |                                |
+|:------------------------------|:----|:----------------|------:|:----|:-------------------------------|:----|:----------------|------:|:----|:-------------------------------|
+|                               |     | Pay             |       |     |                                |     | Receive         |       |     |                                |
+| Nature of Swap                |     | Notional Amount |       |     | Weighted Average Interest Rate |     | Notional Amount |       |     | Weighted Average Interest Rate |
+| Pay Fixed/Receive Fixed       |     | €               | 1,997 |     | 2.48%                          |     | $               | 2,114 |     | 3.98%                          |
+| Pay Floating/Receive Floating |     | €               | 1,688 |     | Based on ESTR                  |     | $               | 1,750 |     | Based on SOFR                  |
+| Pay Fixed/Receive Fixed       |     | HK$             | 3,907 |     | —%                             |     | $               |   500 |     | 0.64%                          |
+| Pay Fixed/Receive Fixed       |     | S$              |   389 |     | —%                             |     | HK$             | 2,350 |     | 0.62%                          |

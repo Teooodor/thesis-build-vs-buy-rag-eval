@@ -1,0 +1,24 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+<div align='center'>4</div>
+
+{8}------------------------------------------------
+
+Zero trust architectures aim to mitigate the risks posed by cyber threats by eliminating the assumption that a device is trusted simply because it is on the “internal” network. However, this is easier said than done, given today’s changing definition of the network that spans campus, data center, cloud, and more. Adding multiple network security layers, such as firewalls, network access control, and threat detection, among others, comes with tremendous cost, complexity, and brittleness, whereas the benefits are often hard to quantify.
+
+We offer a comprehensive suite of security solutions that align with the Cybersecurity and Infrastructure Security Agency’s Zero Trust Maturity Model and help organizations accelerate toward optimal zero trust maturity. Moreover, these network security controls can help address gaps in an organization’s zero trust posture across other domains such as identity, devices, workloads, and data.
+
+<div align='center'>5</div>
+
+{9}------------------------------------------------
+
+We have designed our customer support offerings, Arista A-Care Services, to deliver high levels of support to our customers. Our global team of support engineers engages directly with client IT teams and is available by email, phone, or through our website.
+
+We offer multiple service options, allowing our customers to select the product replacement service level that best meets their needs. We stock spare parts in over 200 locations worldwide through our third-party logistics suppliers. All our service options include unlimited access to bug fixes, new-feature releases, online case management, and our community forums.
+
+The Arista Data-Driven Cloud Networking-as-a-Service Platform
+
+The core of our cloud networking-as-a-service platform is our data-driven operating system, EOS®, which runs on top of standard Linux and offers programmability at all layers of the stack. System state and data are stored in EOS and maintained in a highly efficient, centralized system database where data is accessed via an automated publish/subscribe model. This distinct design principle provides module independence, self-healing resiliency, and multi-process software stability.
+
+#### Our Competitive Strengths
+• Broad and Differentiated Portfolio: Using best-of-breed merchant silicon, we deliver high-performance, purpose-built platforms with industry-leading capacity and designed to support a variety of customer needs, including low latency, high port density, deep packet buffers, and modular chassis. Our diagnostics and infrastructure service ("NetdiTM) ensures these platforms deliver the highest quality levels with superior signal integrity and power efficiency.

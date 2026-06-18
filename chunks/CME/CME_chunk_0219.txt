@@ -1,0 +1,21 @@
+[Company: CME GROUP INC. | Ticker: CME | Filing: 10-K]
+
+<div align='center'>83</div>
+
+{83}------------------------------------------------
+
+The following table presents the earnings per share calculation for the years presented:
+
+|                                                                                      |     |   |    2025 |     |   |    2024 |     |   |    2023 |
+|:-------------------------------------------------------------------------------------|:----|:--|--------:|:----|:--|--------:|:----|:--|--------:|
+| Net Income Attributable to CME Group (in millions)                                   |     | $ | 4,072.2 |     | $ | 3,525.8 |     | $ | 3,226.2 |
+| Less: Preferred stock dividends                                                      |     |   |   -22.9 |     |   |   -47.7 |     |   |   -44.2 |
+| Less: (Undistributed earnings) overdistributed earnings allocated to preferred stock |     |   |   -28.3 |     |   |     3.4 |     |   |     3.6 |
+| Net Income Attributable to Common Shareholders of CME Group                          |     | $ | 4,021.0 |     | $ | 3,481.5 |     | $ | 3,185.6 |
+| Weighted Average Common Shares Outstanding (in thousands):                           |     |   |         |     |   |         |     |   |         |
+| Basic                                                                                |     |   | 359,648 |     |   | 359,389 |     |   | 359,023 |
+| Effect of stock options and stock awards                                             |     |   |     662 |     |   |     555 |     |   |     477 |
+| Diluted                                                                              |     |   | 360,310 |     |   | 359,944 |     |   | 359,500 |
+| Earnings per Common Share Attributable to Common Shareholders of CME Group:          |     |   |         |     |   |         |     |   |         |
+| Basic                                                                                |     | $ |   11.18 |     | $ |    9.69 |     | $ |    8.87 |
+| Diluted                                                                              |     |   |   11.16 |     |   |    9.67 |     |   |    8.86 |

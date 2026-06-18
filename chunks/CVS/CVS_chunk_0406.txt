@@ -1,0 +1,20 @@
+[Company: CVS HEALTH Corp | Ticker: CVS | Filing: 10-K]
+
+The fair value of each stock option and SAR is estimated using the Black-Scholes option pricing model based on the following assumptions at the time of grant:
+
+|                                        |     | 2025 |       |     |     | 2024 |       |     |     | 2023 |       |     |
+| Dividend yield(1)                      |     |      |  3.95 |   % |     |      |  4.29 |   % |     |      |  3.27 |   % |
+| Expected volatility(2)                 |     |      | 30.43 |   % |     |      | 28.36 |   % |     |      | 28.15 |   % |
+| Risk-free interest rate(3)             |     |      |  4.15 |   % |     |      |  4.13 |   % |     |      |  3.55 |   % |
+| Expected life (in years)(4)            |     |      |       | 6.3 |     |      |       | 5.3 |     |      |       | 5.9 |
+| Weighted-average grant date fair value |     |    $ | 15.82 |     |     |    $ | 11.31 |     |     |    $ | 21.78 |     |
+
+_____________________________________________
+
+(1) The dividend yield is based on annual dividends paid and the fair market value of CVS Health Corporation stock at the grant date.
+
+(2) The expected volatility is estimated based on the historical volatility of CVS Health Corporation’s daily stock price over a period equal to the expected life of each option grant after adjustments for infrequent events such as stock splits.
+
+(3) The risk-free interest rate is selected based on yields from U.S. Treasury zero-coupon issues with a remaining term equal to the expected term of the options being valued.
+
+(4) The expected life represents the number of years the options are expected to be outstanding from grant date based on historical option or SAR holder exercise experience.

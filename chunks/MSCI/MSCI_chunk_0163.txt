@@ -1,0 +1,22 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+### See Notes to Consolidated Financial Statements.
+<div align='center'>64</div>
+
+{66}------------------------------------------------
+
+#### MSCI INC.
+
+### CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+|                                                    | (In thousands) | Years Ended | December 31, 2025 |     |   | December 31, 2024 |     |   | December 31, 2023 |
+|:---------------------------------------------------|:---------------|:------------|------------------:|:----|:--|------------------:|:----|:--|------------------:|
+| Net income                                         |                | $           |         1,202,305 |     | $ |         1,109,128 |     | $ |         1,148,592 |
+| Other comprehensive income (loss):                 |                |             |                   |     |   |                   |     |   |                   |
+| Foreign currency translation adjustments           |                |             |            17,059 |     |   |            -7,590 |     |   |             7,319 |
+| Income tax effect                                  |                |             |            -1,836 |     |   |               749 |     |   |            -1,451 |
+| Foreign currency translation adjustments, net      |                |             |            15,223 |     |   |            -6,841 |     |   |             5,868 |
+| Pension and other post-retirement adjustments      |                |             |             5,764 |     |   |            -3,671 |     |   |            -8,832 |
+| Income tax effect                                  |                |             |            -1,516 |     |   |               824 |     |   |             1,823 |
+| Pension and other post-retirement adjustments, net |                |             |             4,248 |     |   |            -2,847 |     |   |            -7,009 |
+| Other comprehensive income (loss), net of tax      |                |             |            19,471 |     |   |            -9,688 |     |   |            -1,141 |
+| Comprehensive income                               |                | $           |         1,221,776 |     | $ |         1,099,440 |     | $ |         1,147,451 |

@@ -1,0 +1,15 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+Swaps may be attributed to specific assets or liabilities or to a portfolio of assets or liabilities. Under interest rate swaps, the Company agrees with counterparties to exchange, at specified intervals, the difference between fixed-rate and floating-rate interest amounts calculated by reference to an agreed upon notional principal amount. Under interest rate total return swaps, the Company agrees with counterparties to exchange, at specified intervals, the difference between the return on a fixed income market index and Secured Overnight Financing Rate (“SOFR”) plus an associated funding spread based on a notional amount.
+
+The Company also uses interest rate swaptions, caps, and floors to manage interest rate risk. A swaption is an option to enter into a swap with a forward starting effective date. The Company pays a premium for purchased swaptions and receives a premium for written swaptions. In an interest rate cap, the buyer receives payments at the end of each period in which the interest rate exceeds the agreed strike price. Similarly, in an interest rate floor, the buyer receives payments at the end of each period in which the interest rate is below the agreed strike price. Swaptions, caps and floors are included in interest rate options.
+
+In standardized exchange-traded interest rate futures transactions, the Company purchases or sells a specified number of contracts, the values of which are determined by the daily market values of underlying referenced investments. The Company enters into exchange-traded futures with regulated futures commission’s merchants who are members of a trading exchange.
+
+Equity Contracts
+
+Equity options, equity total return swaps, and futures are used by the Company to manage its exposure to the equity markets which impacts the value of assets and liabilities it owns or anticipates acquiring or selling.
+
+Equity index options are contracts which will settle in cash based on differentials in the underlying indices at the time of exercise and the strike price. The Company uses combinations of purchases and sales of equity index options to hedge the effects of adverse changes in equity indices within a predetermined range.
+
+Equity total return swaps are contracts whereby the Company agrees with counterparties to exchange, at specified intervals, the difference between the return on an equity asset (or equity market index) and SOFR plus an associated funding spread based on a notional amount. The Company generally uses equity total return swaps to hedge the effect of adverse changes in equity indices.

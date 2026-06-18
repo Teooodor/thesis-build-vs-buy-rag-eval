@@ -1,0 +1,9 @@
+[Company: CAMPBELL'S Co | Ticker: CPB | Filing: 10-K]
+
+We estimated the fair value of TSR performance restricted stock units at the grant date using a Monte Carlo simulation. Weighted-average assumptions used in the Monte Carlo simulation were as follows:
+
+|                         |     |    2025 |     |    2024 |     |    2023 |
+| Risk-free interest rate |     |   3.56% |     |   4.84% |     |   4.29% |
+| Expected dividend yield |     |   3.06% |     |   3.54% |     |   3.09% |
+| Expected volatility     |     |  22.43% |     |  22.16% |     |  26.40% |
+| Expected term           |     | 3 years |     | 3 years |     | 3 years |

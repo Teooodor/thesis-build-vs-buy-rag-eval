@@ -1,0 +1,34 @@
+[Company: Autodesk, Inc. | Ticker: ADSK | Filing: 10-K]
+
+<div align='center'>91</div>
+
+{91}------------------------------------------------
+
+#### 7. Balance Sheet Components
+Accounts Receivable, Net
+
+Accounts receivable, net, consisted of the following as of January 31:
+
+|                                        |     |   |  2026 |     |   |  2025 |
+|:---------------------------------------|:----|:--|------:|:----|:--|------:|
+| Trade accounts receivable              |     | $ | 1,535 |     | $ | 1,086 |
+| Less: Allowance for credit losses      |     |   |    -4 |     |   |    -3 |
+| Product returns reserve                |     |   |   -13 |     |   |    -8 |
+| Partner programs and other obligations |     |   |   -79 |     |   |   -67 |
+| Accounts receivable, net               |     | $ | 1,439 |     | $ | 1,008 |
+
+Allowances for credit losses on trade receivables and contract assets were not material as of January 31, 2026 and 2025.
+
+Intangible Assets, Net
+
+Intangible assets and related accumulated amortization at January 31, 2026 were as follows:
+
+|                         |     | Gross Carrying Amount |       |     | Accumulated Amortization |        |     | Net |     |
+|:------------------------|:----|:----------------------|------:|:----|:-------------------------|-------:|:----|:----|----:|
+| Customer relationships  |     | $                     |   749 |     | $                        |   -534 |     | $   | 215 |
+| Developed technologies  |     |                       | 1,189 |     |                          |   -947 |     |     | 242 |
+| Trade names and patents |     |                       |   122 |     |                          |   -118 |     |     |   4 |
+| Other                   |     |                       |     9 |     |                          |     -3 |     |     |   6 |
+| Total intangible assets |     | $                     | 2,069 |     | $                        | -1,602 |     | $   | 467 |
+
+Intangible assets and related accumulated amortization at January 31, 2025 were as follows:

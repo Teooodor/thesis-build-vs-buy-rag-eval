@@ -1,0 +1,19 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+Cost of Revenue (in thousands, except for percentages)
+
+|                                            |     | Year Ended December 31, |       2025 |     |   |       2024 |     |   |   $ Change |     |       | % Change |   |
+|:-------------------------------------------|:----|:------------------------|-----------:|:----|:--|-----------:|:----|:--|-----------:|:----|:------|---------:|:--|
+| Commerce enablement costs                  |     | $                       |  5,353,254 |     | $ |  4,913,124 |     | $ |    440,130 |     |       |        9 | % |
+| Financial solutions costs                  |     |                         |    339,878 |     |   |    311,209 |     |   |     28,669 |     |       |        9 | % |
+| Bitcoin ecosystem costs                    |     |                         |  8,083,772 |     |   |  9,939,320 |     |   | -1,855,548 |     |       |      -19 | % |
+| Amortization of acquired technology assets |     |                         |     56,850 |     |   |     68,364 |     |   |    -11,514 |     | NM(i) |          |   |
+| Total cost of revenue                      |     | $                       | 13,833,754 |     | $ | 15,232,017 |     | $ | -1,398,263 |     |       |       -9 | % |
+
+(i) Not meaningful ("NM")
+
+Total cost of revenue for the year ended December 31, 2025 decreased by $1.4 billion, or 9%, compared to the year ended December 31, 2024. Bitcoin ecosystem costs of revenue, which decreased by $1.9 billion, was the primary driver of the decrease in total cost of revenue. Excluding bitcoin ecosystem costs of revenue, total cost of revenue increased by approximately $457.3 million, or 9%, in the year ended December 31, 2025, compared to the year ended December 31, 2024, largely related to an increase in Square GPV.
+
+<div align='center'>70</div>
+
+{70}------------------------------------------------

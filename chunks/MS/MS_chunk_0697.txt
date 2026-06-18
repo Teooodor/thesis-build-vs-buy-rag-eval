@@ -1,0 +1,33 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+#### Glossary of Common Terms and Acronyms
+| ABS                  |     | Asset-backed securities                                                                                       |
+| ACL                  |     | Allowance for credit losses                                                                                   |
+| AFS                  |     | Available-for-sale                                                                                            |
+| AML                  |     | Anti-money laundering                                                                                         |
+| AOCI                 |     | Accumulated other comprehensive income (loss)                                                                 |
+| AUM                  |     | Assets under management or supervision                                                                        |
+| Balance sheet        |     | Consolidated balance sheet                                                                                    |
+| BHC                  |     | Bank holding company                                                                                          |
+| bps                  |     | Basis points; one basis point equals 1/100th of 1%                                                            |
+| Cash flow statement  |     | Consolidated cash flow statement                                                                              |
+| CCAR                 |     | Comprehensive Capital Analysis and Review                                                                     |
+| CCyB                 |     | Countercyclical capital buffer                                                                                |
+| CDO                  |     | Collateralized debt obligation(s), including Collateralized loan obligation(s)                                |
+| CDS                  |     | Credit default swaps                                                                                          |
+| CECL                 |     | Current Expected Credit Losses, as calculated under the Financial Instruments—Credit Losses accounting update |
+| CEO                  |     | Chief Executive Officer                                                                                       |
+| CET1                 |     | Common Equity Tier 1                                                                                          |
+| CFTC                 |     | U.S. Commodity Futures Trading Commission                                                                     |
+| CLN                  |     | Credit-linked note(s)                                                                                         |
+| CLO                  |     | Collateralized loan obligation(s)                                                                             |
+| CMBS                 |     | Commercial mortgage-backed securities                                                                         |
+| CMO                  |     | Collateralized mortgage obligation(s)                                                                         |
+| CRE                  |     | Commercial real estate                                                                                        |
+| CRM                  |     | Credit Risk Management Department                                                                             |
+| CTA                  |     | Cumulative foreign currency translation adjustments                                                           |
+| CVA                  |     | Credit valuation adjustment                                                                                   |
+| DCP                  |     | Employee deferred cash-based compensation plans linked to investment performance                              |
+| DCP investments      |     | Investments associated with certain DCP                                                                       |
+| DVA                  |     | Debt valuation adjustment                                                                                     |
+| EBITDA               |     | Earnings before interest, taxes, depreciation and amortization                                                |

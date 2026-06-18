@@ -1,0 +1,15 @@
+[Company: DOVER Corp | Ticker: DOV | Filing: 10-K]
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+Not applicable.
+
+## ITEM 1C. CYBERSECURITY
+
+#### Risk Management and Strategy
+We continue to face significant and persistent cybersecurity risks and our business has both an increasing reliance on systems and an increasing digital footprint as a result of changing technologies, connected devices and digital offerings, as well as expanded remote work policies. We regularly assess our threat landscape and monitor our systems and other technical security controls, maintain information security policies and procedures, including a breach response plan, take steps to ensure maintenance of backup and protective systems, and have a team of security personnel managing our efforts and initiatives. We regularly review our policies, practices, and plans with assistance from third party experts and advisors for certification purposes, including with respect to SOC 2 certifications and Payment Card Industry Data Security Standard (PCI-DSS) certifications where relevant, and leverage third party resources to support our cyber risk defense, monitoring and response processes. We conduct security assessments and periodic re-assessments on key third party partners and other service providers with access to information assets of Dover. We review independent audit reports from key third party partners and other service providers with access to information assets at least annually.In addition, our online employees are required to participate in cyber, information security, and privacy training at least annually.
+
+<div align='center'>23</div>
+
+{23}------------------------------------------------
+
+From an operational perspective, we use vulnerability scanning tools to assess potential data security risks. We correlate the results and prioritize any key actions based on threat modeling analysis and monitor any such actions in-progress with the system owners based on assigned timelines for remediation. However, patch and vulnerability management, including for products and information assets, remains a complex and key risk that has in the past led to and may in the future lead to exploits, security breaches and service disruption. We also integrate security measures into our digital products and services, although product security risks will continue to evolve and grow more complex.

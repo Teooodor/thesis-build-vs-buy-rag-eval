@@ -1,0 +1,38 @@
+[Company: HOME DEPOT, INC. | Ticker: HD | Filing: 10-K]
+
+| Fiscal 2024 Form 10-K |     | 67 |
+
+{71}------------------------------------------------
+
+Table of Contents
+
+The following table presents the per share weighted average fair value and the assumptions used in the Monte Carlo simulation for the market-based awards:
+
+|                                       |     | Fiscal 
+ 2024   |        |         |
+|:--------------------------------------|:----|:-------|-------:|:--------|
+| Per share weighted average fair value |     | $      | 125.92 |         |
+| Risk-free interest rate               |     |        |    4.1 | %       |
+| Expected volatility                   |     |        |   25.4 | %       |
+| Dividend yield                        |     |        |    2.5 | %       |
+| Award term                            |     |        |        | 5 years |
+
+The risk-free interest rate is based on the U.S. Treasury (constant maturity) risk-free rate in effect at the date of grant for periods corresponding with the term of the award. Expected volatility is based on a combination of historical and implied volatility of our stock. The award term is based on the vesting period of the award.
+
+The following table presents a summary of performance share activity during fiscal 2024:
+
+| shares in thousands            |     | Number of 
+ Shares    |       |     | Weighted Average      
+ Grant Date Fair Value |        |
+|:-------------------------------|:----|:----------|------:|:----|:----------------------|-------:|
+| Nonvested at beginning of year |     |           |   353 |     | $                     | 297.25 |
+| Granted(1)                     |     |           | 1,146 |     |                       | 295.30 |
+| Vested                         |     |           |  -223 |     |                       | 292.75 |
+| Forfeited                      |     |           |   -68 |     |                       | 293.86 |
+| Nonvested at end of year       |     |           | 1,208 |     |                       | 296.42 |
+
+—————
+
+(1) Includes performance share awards issued in relation to the SRS acquisition.
+
+The following table presents the total fair value of performance shares vested:

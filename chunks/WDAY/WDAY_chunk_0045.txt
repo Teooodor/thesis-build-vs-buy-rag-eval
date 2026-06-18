@@ -1,0 +1,17 @@
+[Company: Workday, Inc. | Ticker: WDAY | Filing: 10-K]
+
+<div align='center'>17</div>
+
+{19}------------------------------------------------
+
+Table of Contents
+
+If we are unable to successfully integrate our applications with a variety of third-party technologies, our business and operating results could be adversely affected.
+
+We depend on relationships with third-party technology and content providers and other key suppliers, and are also dependent on third parties for the license of certain software and development tools that are incorporated into or used with our applications or used to help improve our own internal systems, processes, or controls. For example, we leverage software and services for development tools and to deliver applications from many third-party suppliers including AWS and Google Cloud. If the operations of these third parties are disrupted, our own operations may suffer, which could adversely impact our operating results. Additionally, if we are unsuccessful in establishing or maintaining our relationships with these third parties, or if the quality of their products or performance is inadequate, our ability to compete in the marketplace or to grow our revenues could be impaired and our operating results may suffer.
+
+To the extent that our applications depend upon the successful integration and operation of third-party software in conjunction with our software, any undetected errors or defects in this third-party software, as well as cybersecurity threats or attacks related to such software could prevent the deployment or impair the functionality of our applications, delay new application introductions, result in a failure of our applications, result in increased costs, including warranty and other related claims from customers, and injure our reputation.
+
+Any failure of our applications to operate effectively with future network platforms and other third-party technologies, or changes in such technologies that degrade the functionality of our products or give preferential treatment to competitive services, could reduce the demand for our applications, result in customer and end user dissatisfaction, and adversely affect our business and operating results.
+
+The extent to which the continuing global economic and geopolitical volatility, and any resulting effect on customer spending, will continue to impact our business, financial condition, and operating results will depend on future developments, which are highly uncertain and difficult to predict.

@@ -1,0 +1,14 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+| Financial Instruments of the Consolidated Funds 
+ Assets, at fair value                           
+ Investments:                                    
+ Fixed income investments:                       |     | Level I |         |     | Level II |            |     | Level III |           |     | Investments Measured at NAV |           |     | Total |            |
+|:------------------------------------------------|:----|:--------|--------:|:----|:---------|-----------:|:----|:----------|----------:|:----|:----------------------------|----------:|:----|:------|-----------:|
+| Loans and securitization vehicles               |     | $       |       — |     | $        |  7,313,632 |     | $         |   593,817 |     | $                           |         — |     | $     |  7,907,449 |
+| U.S. treasury securities                        |     |         | 550,800 |     |          |          — |     |           |         — |     |                             |         — |     |       |    550,800 |
+| Bonds                                           |     |         |       — |     |          |    418,069 |     |           |         — |     |                             |         — |     |       |    418,069 |
+| Total fixed income investments                  |     |         | 550,800 |     |          |  7,731,701 |     |           |   593,817 |     |                             |         — |     |       |  8,876,318 |
+| Partnership interests                           |     |         |       — |     |          |          — |     |           |         — |     |                             | 2,000,380 |     |       |  2,000,380 |
+| Equity securities                               |     |         |  28,603 |     |          |      2,615 |     |           | 1,829,928 |     |                             |         — |     |       |  1,861,146 |
+| Total investments, at fair value                |     |         | 579,403 |     |          |  7,734,316 |     |           | 2,423,745 |     |                             | 2,000,380 |     |       | 12,737,844 |

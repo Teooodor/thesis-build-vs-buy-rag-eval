@@ -1,0 +1,16 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+|                                                                    |     | December 31, 2024 |       |     |         |       |     |         |   |     |       |       |
+|:-------------------------------------------------------------------|:----|:------------------|------:|:----|:--------|------:|:----|:--------|:--|:----|:------|------:|
+|                                                                    |     | Level 1           |       |     | Level 2 |       |     | Level 3 |   |     | Total |       |
+| Assets                                                             |     |                   |       |     |         |       |     |         |   |     |       |       |
+| Cash and cash equivalents:                                         |     |                   |       |     |         |       |     |         |   |     |       |       |
+| Money market funds                                                 |     | $                 | 1,635 |     | $       |     — |     | $       | — |     | $     | 1,635 |
+| Commercial paper                                                   |     |                   |     — |     |         |   152 |     |         | — |     |       |   152 |
+| Government bonds                                                   |     |                   |     — |     |         |    33 |     |         | — |     |       |    33 |
+| Corporate debt securities                                          |     |                   |     — |     |         |     2 |     |         | — |     |       |     2 |
+| Total cash and cash equivalents at fair value                      |     |                   | 1,635 |     |         |   187 |     |         | — |     |       | 1,822 |
+| Short-term investments:                                            |     |                   |       |     |         |       |     |         |   |     |       |       |
+| Corporate debt securities                                          |     |                   |     — |     |         | 2,177 |     |         | — |     |       | 2,177 |
+| Mortgage-backed and asset-backed securities                        |     |                   |     — |     |         |   378 |     |         | — |     |       |   378 |
+| Government bonds                                                   |     |                   |     — |     |         |   224 |     |         | — |     |       |   224 |

@@ -1,0 +1,24 @@
+[Company: LyondellBasell Industries N.V. | Ticker: LYB | Filing: 10-K]
+
+We use the long-haul method to assess hedge effectiveness using a regression analysis approach at least quarterly. We perform the regression analysis over an observation period of three years, utilizing data that is relevant to the hedge duration.
+
+Fair Value Measurements
+
+We categorize assets and liabilities, measured at fair value, into one of three different levels depending on the observability of the inputs employed in the measurement. Level 1 inputs are quoted prices for identical instruments in active markets. Level 2 inputs are quoted prices for similar instruments in active markets; quoted prices for identical or similar instruments in markets that are not active; and model-derived valuations in which all significant inputs or significant value-drivers are observable. Level 3 inputs are model-derived valuations in which one or more significant inputs or significant value-drivers are unobservable.
+
+Fair value measurements are classified according to the lowest level input or value-driver that is significant to the valuation. A measurement may therefore be classified within Level 3 even though there may be significant inputs that are readily observable.
+
+<div align='center'>73</div>
+
+{74}------------------------------------------------
+
+#### LYONDELLBASELL INDUSTRIES N.V.
+
+### NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS—(Continued)
+Changes in Fair Value Levels —We review disclosures regarding fair value measurements at least quarterly. If an instrument classified as Level 1 subsequently ceases to be actively traded, it is transferred out of Level 1. In such cases, instruments are reclassified as Level 2, unless the measurement of its fair value requires the use of significant unobservable inputs, in which case it is reclassified as Level 3.
+
+We use the following inputs and valuation techniques to estimate the fair value of our financial instruments disclosed in Note 15 to the Consolidated Financial Statements.
+
+Cross-Currency Swaps —The fair value of our cross-currency swaps is calculated using the present value of future cash flows discounted using observable inputs such as known notional value amounts, yield curves, basis curves, as applicable, and with the foreign currency leg revalued using published spot and forward exchange rates on the valuation date.
+
+Forward-Starting and Fixed-for-Floating Interest Rate Swaps —The fair value of our forward-starting and fixed-for-floating interest rate swaps is calculated using the present value of future cash flows using observable inputs such as benchmark interest rates and market yield curves.

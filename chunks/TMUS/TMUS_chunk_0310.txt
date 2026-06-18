@@ -1,0 +1,13 @@
+[Company: T-Mobile US, Inc. | Ticker: TMUS | Filing: 10-K]
+
+On January 5, 2023, we identified that a bad actor was obtaining data through a single Application Programming Interface (“API”) without authorization. Based on our investigation, the impacted API is only able to provide a limited set of customer account data, including name, billing address, email, phone number, date of birth, T-Mobile account number and information, such as the number of lines on the account and plan features. The result from our investigation indicates that the bad actor(s) obtained data from this API for approximately 37million current postpaid and prepaid customer accounts, though many of these accounts did not include the full data set. We believe that the bad actor first retrieved data through the impacted API starting on or around November 25, 2022. We have notified individuals whose information was impacted consistent with state and federal requirements.
+
+In connection with the January 2023 cyberattack, we became subject to consumer class actions and regulatory inquiries, to which we will continue to respond in due course and may incur significant expenses. However, we cannot predict the timing or outcome of any of these potential matters or whether we may be subject to additional legal proceedings, claims, regulatory inquiries, investigations, or enforcement actions.
+
+On February 25, 2025, a purported Company shareholder filed a putative class action and derivative lawsuit in the Delaware Court of Chancery under the caption Palkon v. Deutsche Telekom AG, et al. , Case No. 2025-0211-PAF, against four DT entities, our current directors, and certain of our former directors, asserting breach of fiduciary duty and unjust enrichment claims relating to our 2022 Stock Repurchase Program and our 2023-2024 Stockholder Return Program. We are also named as a nominal defendant in the lawsuit. We are unable to predict the potential outcome of these claims.
+
+Note 19 – Restructuring Costs
+
+UScellular Acquisition Restructuring Initiatives
+
+Upon completing the UScellular Acquisition on August 1, 2025, we began implementing restructuring initiatives to realize cost efficiencies and eliminate redundancies. The major activities associated with the UScellular Acquisition restructuring initiatives will include contract termination costs associated with the rationalization of retail stores, distribution channels, duplicative network and backhaul services and other agreements, severance costs associated with the integration of redundant processes and functions and the decommissioning of certain cell sites and distributed antenna systems to achieve synergies in network costs.

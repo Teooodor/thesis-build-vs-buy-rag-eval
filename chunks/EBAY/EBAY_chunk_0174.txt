@@ -1,0 +1,18 @@
+[Company: EBAY INC | Ticker: EBAY | Filing: 10-K]
+
+Cash Flow Hedges
+
+For derivative instruments that are designated as cash flow hedges, the derivative’s gain or loss is initially reported as a component of AOCI and subsequently reclassified into earnings in the same period the forecasted hedged transaction affects earnings. Derivative instruments designated as cash flow hedges must be de-designated as hedges when it is probable the forecasted hedged transaction will not occur in the initially identified time period or within a subsequent two-month time period. Unrealized gains and losses in AOCI associated with such derivative instruments are immediately reclassified into earnings . As of December 31, 2025, we have estimated that $ 36million of net derivative losses related to our foreign exchange cash flow hedges and $ 7million net derivative gains related to our interest rate cash flow hedges included in AOCI will be reclassified into earnings within the next 12 months. We classify cash flows related to our cash flow hedges as operating activities on our consolidated statement of cash flows.
+
+Fair Value Hedges
+
+We have designated the interest rate swaps used to manage interest rate risk on our fixed rate notes issued in November 2025 and maturing in 2035 as qualifying hedging instruments and are accounting for them as fair value hedges. These transactions are designated as fair value hedges for financial accounting purposes because they protect us against changes in the fair value of certain of our fixed rate borrowings due to benchmark interest rate movements. Changes in the fair values of these interest rate swap agreements are recognized in other assets or other liabilities with a corresponding increase or decrease in long-term debt. Each quarter, the net amount between the interest we expect to pay based on SOFR plus a spread to the counterparty and the interest we expect to receive from the counterparty per the fixed rate of these senior notes is recognized as “Interest expense.”
+
+<div align='center'>85</div>
+
+{85}------------------------------------------------
+
+#### eBay Inc.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS—(Continued)
+Non-Designated Hedges

@@ -1,0 +1,19 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Liquidity Resources by Non-Bank and Bank Legal Entities
+
+|                               | $ in millions | Average Daily Balance 
+ Three Months Ended    | December 31, 2025 |     |   | September 30, 2025 |
+|:------------------------------|:--------------|:----------------------|------------------:|:----|:--|-------------------:|
+| Non-Bank legal entities       |               |                       |                   |     |   |                    |
+| U.S.:                         |               |                       |                   |     |   |                    |
+| Parent Company                |               | $                     |            91,181 |     | $ |             90,626 |
+| Non-Parent Company            |               |                       |            58,795 |     |   |             55,786 |
+| Total U.S.                    |               |                       |           149,976 |     |   |            146,412 |
+| Non-U.S.                      |               |                       |            77,770 |     |   |             70,173 |
+| Total Non-Bank legal entities |               |                       |           227,746 |     |   |            216,585 |
+| Bank legal entities           |               |                       |                   |     |   |                    |
+| U.S.                          |               |                       |           150,428 |     |   |            145,349 |
+| Non-U.S.                      |               |                       |             7,710 |     |   |              6,156 |
+| Total Bank legal entities     |               |                       |           158,138 |     |   |            151,505 |
+| Total Liquidity Resources     |               | $                     |           385,884 |     | $ |            368,090 |

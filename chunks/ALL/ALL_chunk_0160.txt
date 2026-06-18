@@ -1,0 +1,12 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Gross unrealized gains (losses) on fixed income securities by type and sector |     | As of December 31, 2024 |        |     |       |     |                  |     |     |        |     |   |        |     |            |        |
+|:------------------------------------------------------------------------------|:----|:------------------------|-------:|:----|:------|:----|:-----------------|----:|:----|:-------|:----|:--|-------:|:----|:-----------|-------:|
+|                                                                               |     | Amortized cost, net     |        |     |       |     | Gross unrealized |     |     |        |     |   |        |     | Fair value |        |
+| ($ in millions)                                                               |     |                         |        |     | Gains |     |                  |     |     | Losses |     |   |        |     |            |        |
+| Corporate                                                                     |     |                         |        |     |       |     |                  |     |     |        |     |   |        |     |            |        |
+| Banking                                                                       |     | $                       |  4,194 |     |       |     | $                |  38 |     |        |     | $ |    -63 |     | $          |  4,169 |
+| Basic industry                                                                |     |                         |    833 |     |       |     |                  |   6 |     |        |     |   |    -21 |     |            |    818 |
+| Capital goods                                                                 |     |                         |  2,706 |     |       |     |                  |  25 |     |        |     |   |    -62 |     |            |  2,669 |
+| Communications                                                                |     |                         |  2,364 |     |       |     |                  |  16 |     |        |     |   |    -73 |     |            |  2,307 |
+| Consumer goods (cyclical and non-cyclical)                                    |     |                         |  6,674 |     |       |     |                  |  51 |     |        |     |   |   -165 |     |            |  6,560 |

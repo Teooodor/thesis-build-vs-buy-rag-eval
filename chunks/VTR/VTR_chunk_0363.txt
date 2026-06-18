@@ -1,0 +1,27 @@
+[Company: Ventas, Inc. | Ticker: VTR | Filing: 10-K]
+
+<div align='center'>155</div>
+
+{161}------------------------------------------------
+
+Reconciliation of Mortgage Loans:
+
+|                                          |     | Year Ended December 31, |    2025 |     |   |    2024 |     |   |     2023 |
+|:-----------------------------------------|:----|:------------------------|--------:|:----|:--|--------:|:----|:--|---------:|
+| Beginning Balance                        |     | $                       | 143,472 |     | $ |  26,087 |     | $ |  491,334 |
+| Additions:                               |     |                         |         |     |   |         |     |   |          |
+| New loans(1)                             |     |                         |       — |     |   | 115,359 |     |   |        — |
+| Construction draws                       |     |                         |     934 |     |   |   2,100 |     |   |      835 |
+| Total additions                          |     |                         |     934 |     |   | 117,459 |     |   |      835 |
+| Deductions:                              |     |                         |         |     |   |         |     |   |          |
+| Principal repayments                     |     |                         |  -1,730 |     |   |     -74 |     |   |        — |
+| Conversions to real property             |     |                         |       — |     |   |       — |     |   | -486,082 |
+| Allowance                                |     |                         |       — |     |   |       — |     |   |       20 |
+| Amortization of deferred financing costs |     |                         |     408 |     |   |         |     |   |          |
+| Total deductions                         |     |                         |  -1,322 |     |   |     -74 |     |   | -486,062 |
+| Effect of foreign currency translation   |     |                         |       — |     |   |       — |     |   |        — |
+| Ending Balance                           |     | $                       | 143,084 |     | $ | 143,472 |     | $ |   26,087 |
+
+______________________________
+
+(1) New loans include $ 7.5million received as non-cash consideration for properties sold in 2024.

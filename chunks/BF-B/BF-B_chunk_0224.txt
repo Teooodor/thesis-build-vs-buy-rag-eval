@@ -1,0 +1,27 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+| Col. A                           
+ Description                      
+ 2023                             |     | Col. B     
+ Balance at 
+ Beginning  
+ of Period  |    |     | Col. C(1)  
+ Additions  
+ Charged to 
+ Costs and  
+ Expenses   |   |     | Col. C(2)  
+ Additions  
+ Charged to 
+ Other      
+ Accounts   |    |     | Col. D     
+ Deductions |    |     |    |     | Col. E    
+ Balance   
+ at End    
+ of Period |    |
+|:---------------------------------|:----|:-----------|---:|:----|:-----------|--:|:----|:-----------|---:|:----|:-----------|---:|:----|---:|:----|:----------|---:|
+| Allowance for doubtful accounts  |     | $          | 13 |     | $          | — |     | $          |  — |     | $          |  6 |     | -1 |     | $         |  7 |
+| Deferred tax valuation allowance |     | $          | 27 |     | $          | 4 |     | $          |  — |     | $          | 17 |     |    |     | $         | 14 |
+| 2024                             |     |            |    |     |            |   |     |            |    |     |            |    |     |    |     |           |    |
+| Allowance for doubtful accounts  |     | $          |  7 |     | $          | 1 |     | $          |  — |     | $          |  — |     |    |     | $         |  8 |
+| Deferred tax valuation allowance |     | $          | 14 |     | $          | 2 |     | $          |  2 |     | $          |  2 |     |    |     | $         | 16 |
+| 2025                             |     |            |    |     |            |   |     |            |    |     |            |    |     |    |     |           |    |

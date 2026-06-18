@@ -1,0 +1,8 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+| Total deferred tax liabilities                                                                         |     |   |     -254,161 |     |   |     -223,314 |
+| Net deferred tax assets                                                                                |     | $ |    1,301,603 |     | $ |    1,638,559 |
+| Reported on the consolidated balance sheets as (after valuation allowance and jurisdictional netting): |     |   |              |     |   |              |
+| Deferred tax assets                                                                                    |     | $ |    1,302,776 |     | $ |    1,800,994 |
+| Deferred tax liabilities                                                                               |     |   |       -1,173 |     |   |     -162,435 |
+| Net deferred tax assets                                                                                |     | $ |    1,301,603 |     | $ |    1,638,559 |

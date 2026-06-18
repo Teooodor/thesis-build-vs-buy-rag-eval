@@ -1,0 +1,32 @@
+[Company: NASDAQ, INC. | Ticker: NDAQ | Filing: 10-K]
+
+intangible assets, both finite- and indefinite-lived :
+
+|                                         | December31, 2025 |     | December31, 2024 |
+|:----------------------------------------|-----------------:|:----|-----------------:|
+| Finite-Lived Intangible Assets          |     -in millions |     |                  |
+| Gross Amount:                           |                  |     |                  |
+| Technology                              |           $1,222 |     |           $1,234 |
+| Customer relationships                  |            5,711 |     |            5,720 |
+| Trade names and other                   |              405 |     |              417 |
+| Foreign currency translationadjustment  |             -163 |     |             -237 |
+| Total gross amount                      |           $7,175 |     |           $7,134 |
+| Accumulated Amortization:               |                  |     |                  |
+| Technology                              |           $(531) |     |           $(348) |
+| Customer relationships                  |           -1,432 |     |           -1,164 |
+| Trade names and other                   |              -53 |     |              -43 |
+| Foreign currency translationadjustment  |              113 |     |              153 |
+| Total accumulated amortization          |         $(1,903) |     |         $(1,402) |
+| Net Amount:                             |                  |     |                  |
+| Technology                              |             $691 |     |             $886 |
+| Customer relationships                  |            4,279 |     |            4,556 |
+| Trade names and other                   |              352 |     |              374 |
+| Foreign currency translationadjustment  |              -50 |     |              -84 |
+| Total finite-lived intangible assets    |           $5,272 |     |           $5,732 |
+| Indefinite-Lived Intangible Assets      |                  |     |                  |
+| Exchange and clearing registrations     |           $1,257 |     |           $1,257 |
+| Trade names                             |              121 |     |              121 |
+| Licenses                                |               52 |     |               52 |
+| Foreign currency translationadjustment  |             -191 |     |             -257 |
+| Total indefinite-lived intangibleassets |           $1,239 |     |           $1,173 |
+| Total intangible assets, net            |           $6,511 |     |           $6,905 |

@@ -1,0 +1,16 @@
+[Company: CORNING INC /NY | Ticker: GLW | Filing: 10-K]
+
+<div align='center'>81</div>
+
+{81}------------------------------------------------
+
+#### 11.  Employee Retirement Plans (Continued)
+Corning uses a hypothetical yield curve and associated spot rate curve to discount the plan’s projected benefit payments. Once the present value of projected benefit payments is calculated, the suggested discount rate is equal to the level rate that results in the same present value. The yield curve is based on actual high-quality corporate bonds across the full maturity spectrum, which also includes private placements and eurobonds that are denominated in U.S. currency. The curve is developed from yields on hundreds of bonds from four grading sources, Moody’s, S&P, Fitch and the Dominion Bond Rating Service. A bond will be included if at least half of the grades from these sources are Aa, non-callable bonds. The very highest 10% yields and the lowest 40% yields are excluded from the curve to eliminate outliers in the bond population.
+
+Mortality is one of the key assumptions used in valuing liabilities of retirement plans. It is used to assign a probability of payment for benefits that are contingent upon participants’ survival. To make this assumption, benefit plan sponsors typically use a base mortality table and an improvement scale to mortality rates for future anticipated changes to historical death rates.
+
+Corning uses the base mortality assumption (PRI-2012 white collar table and PRI-2012 blue collar table for non-union and union participants, respectively) to value its U.S. benefit plan obligation. In addition, Corning uses the MP-2020 projection scale and the mortality assumption applied to disabled participants (PRI-2012 disabled mortality base table with future improvements using MP-2020). As the Society of Actuaries publishes additional mortality improvement scales and base mortality tables, Corning considers these revised schedules in setting its mortality assumptions.
+
+Measurement of postretirement benefit expense is based on assumptions used to value the postretirement benefit obligation at the beginning of the year.
+
+The following table presents the weighted-average assumptions used to determine benefit obligations:

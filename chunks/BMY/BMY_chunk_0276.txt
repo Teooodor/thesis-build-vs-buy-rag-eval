@@ -1,0 +1,22 @@
+[Company: BRISTOL MYERS SQUIBB CO | Ticker: BMY | Filing: 10-K]
+
+(a) As of December 31, 2025, floating rate equals SOFR+ 0.49%.
+
+<div align='center'>103</div>
+
+{105}------------------------------------------------
+
+|                                                        | Dollars in millions | December 31, |   2025 |     |   |   2024 |
+|:-------------------------------------------------------|:--------------------|:-------------|-------:|:----|:--|-------:|
+| Principal Value                                        |                     | $            | 44,323 |     | $ | 48,937 |
+| Adjustments to principal value:                        |                     |              |        |     |   |        |
+| Fair value of interest rate swap contracts             |                     |              |     41 |     |   |    -10 |
+| Unamortized basis adjustment from swap terminations    |                     |              |     60 |     |   |     71 |
+| Unamortized bond discounts and issuance costs          |                     |              |   -347 |     |   |   -390 |
+| Unamortized purchase price adjustments of Celgene debt |                     |              |    751 |     |   |    823 |
+| Total                                                  |                     | $            | 44,827 |     | $ | 49,431 |
+| Current portion of Long-term debt                      |                     | $            |  1,977 |     | $ |  1,828 |
+| Long-term debt                                         |                     |              | 42,850 |     |   | 47,603 |
+| Total                                                  |                     | $            | 44,827 |     | $ | 49,431 |
+
+The fair value of Long-term debt, including the current portion, was $ 41.5billion and $ 45.3billion as of December 31, 2025 and 2024, respectively, valued using Level 2 inputs which are based upon the quoted market prices for the same or similar debt instruments. The fair value of Short-term debt obligations approximates the carrying value due to the short maturities of the debt instruments.

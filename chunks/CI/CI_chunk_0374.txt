@@ -1,0 +1,13 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+| (In millions)                          
+ Description                            
+ 2025                                   
+ Investment asset valuation reserves    |     |   |       | Balance at Beginning of Year |     |   |       | Charged (Credited) to Costs and Expenses |     |   |      | Charged (Credited) to Other Accounts |     |   |      | Other Deductions |     |   |       | Balance at End of Year |
+|:---------------------------------------|:----|:--|------:|:-----------------------------|:----|:--|------:|:-----------------------------------------|:----|:--|-----:|:-------------------------------------|:----|:--|-----:|:-----------------|:----|:--|------:|:-----------------------|
+| Available-for-sale debt securities     |     | $ |   111 |                              |     | $ |    58 |                                          |     | $ |    — |                                      |     | $ |  -32 |                  |     | $ |   137 |                        |
+| Commercial mortgage loans              |     | $ |    30 |                              |     | $ |     6 |                                          |     | $ |    — |                                      |     | $ |    — |                  |     | $ |    36 |                        |
+| Accounts receivable, net               |     | $ |   186 |                              |     | $ |   245 |                                          |     | $ |    2 |                                      |     | $ | -175 |                  |     | $ |   258 |                        |
+| Deferred tax asset valuation allowance |     | $ | 2,332 |                              |     | $ |   317 |                                          |     | $ | -275 |                                      |     | $ |    — |                  |     | $ | 2,374 |                        |
+| Reinsurance recoverables               |     | $ |    30 |                              |     | $ |    -7 |                                          |     | $ |    — |                                      |     | $ |    — |                  |     | $ |    23 |                        |
+| 2024                                   |     |   |       |                              |     |   |       |                                          |     |   |      |                                      |     |   |      |                  |     |   |       |                        |

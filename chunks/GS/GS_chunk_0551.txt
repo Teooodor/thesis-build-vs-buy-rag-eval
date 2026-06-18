@@ -1,0 +1,18 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                                                  
+ As of December 2025                                            
+ Maximum Payout/Notional Amount of Written Credit Derivatives   
+ By Product                                                     |     | Credit Rating of Underlier |         | Investment-Grade |   |         | Non-Investment- Grade/Unrated |   |         | Total |
+|:---------------------------------------------------------------|:----|:---------------------------|--------:|:-----------------|:--|--------:|:------------------------------|:--|--------:|:------|
+| Credit default swaps                                           |     | $                          | 536,846 |                  | $ | 124,330 |                               | $ | 661,176 |       |
+| Other credit derivatives                                       |     |                            | 135,770 |                  |   |  33,097 |                               |   | 168,867 |       |
+| Total by product                                               |     | $                          | 672,616 |                  | $ | 157,427 |                               | $ | 830,043 |       |
+| By Maturity                                                    |     |                            |         |                  |   |         |                               |   |         |       |
+| Less than 1 year                                               |     | $                          | 184,830 |                  | $ |  37,484 |                               | $ | 222,314 |       |
+| 1 - 5 years                                                    |     |                            | 447,318 |                  |   | 109,387 |                               |   | 556,705 |       |
+| Greater than 5 years                                           |     |                            |  40,468 |                  |   |  10,556 |                               |   |  51,024 |       |
+| Total by maturity                                              |     | $                          | 672,616 |                  | $ | 157,427 |                               | $ | 830,043 |       |
+| Maximum Payout/Notional Amount of Purchased Credit Derivatives |     |                            |         |                  |   |         |                               |   |         |       |
+| Offsetting                                                     |     | $                          | 549,513 |                  | $ | 127,807 |                               | $ | 677,320 |       |
+| Other                                                          |     |                            | 188,117 |                  |   |  49,917 |                               |   | 238,034 |       |

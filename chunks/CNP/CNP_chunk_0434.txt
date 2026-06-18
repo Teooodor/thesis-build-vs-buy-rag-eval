@@ -1,0 +1,19 @@
+[Company: CENTERPOINT ENERGY INC | Ticker: CNP | Filing: 10-K]
+
+|                                              |     |                                                | December 31, 2025 |   |     |   | December 31, 2024 |   |
+|:---------------------------------------------|:----|:-----------------------------------------------|------------------:|:--|:----|:--|------------------:|:--|
+|                                              |     | -in millions, except for actuarial assumptions |                   |   |     |   |                   |   |
+| Change in Benefit Obligation                 |     |                                                |                   |   |     |   |                   |   |
+| Benefit obligation, beginning of year        |     | $                                              |             1,477 |   |     | $ |             1,548 |   |
+| Service cost                                 |     |                                                |                23 |   |     |   |                25 |   |
+| Interest cost                                |     |                                                |                79 |   |     |   |                73 |   |
+| Benefits paid                                |     |                                                |              -167 |   |     |   |              -127 |   |
+| Actuarial (gain) loss (1)                    |     |                                                |                74 |   |     |   |               -42 |   |
+| Benefit obligation, end of year              |     |                                                |             1,486 |   |     |   |             1,477 |   |
+| Change in Plan Assets                        |     |                                                |                   |   |     |   |                   |   |
+| Fair value of plan assets, beginning of year |     |                                                |             1,132 |   |     |   |             1,204 |   |
+| Employer contributions                       |     |                                                |               117 |   |     |   |                30 |   |
+| Benefits paid                                |     |                                                |              -167 |   |     |   |              -127 |   |
+| Actual investment return                     |     |                                                |               132 |   |     |   |                25 |   |
+| Fair value of plan assets, end of year       |     |                                                |             1,214 |   |     |   |             1,132 |   |
+| Funded status, end of year                   |     | $                                              |              -272 |   |     | $ |              -345 |   |

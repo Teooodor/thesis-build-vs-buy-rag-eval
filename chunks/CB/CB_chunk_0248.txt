@@ -1,0 +1,12 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+#### Market Risk Benefits Net Amount at Risk
+All our MRB reinsurance treaties include annual or aggregate claim limits and many include an aggregate deductible which limit the net amount at risk under these programs. The tables below present the net amount at risk at December 31, 2025, following an immediate change in equity market levels, assuming all global equity markets are impacted equally.
+
+#### a) Reinsurance covering the GMDB risk only
+| (in millions of U.S. dollars)      |     | Equity Shock | +20 | % |     |   |     | Flat |     |   | -20 | % |     |   | -40 | % |     |   | -60 | % |     |   | -80 | % |
+|:-----------------------------------|:----|:-------------|----:|:--|:----|:--|----:|:-----|:----|:--|----:|:--|:----|:--|----:|:--|:----|:--|----:|:--|:----|:--|----:|:--|
+| GMDB net amount at risk            |     | $            | 194 |   |     | $ | 190 |      |     | $ | 298 |   |     | $ | 554 |   |     | $ | 593 |   |     | $ | 483 |   |
+| Claims at 100% immediate mortality |     |              | 125 |   |     |   | 125 |      |     |   | 143 |   |     |   | 134 |   |     |   | 124 |   |     |   | 111 |   |
+
+The treaty limits function as a ceiling as equity markets fall. As the shocks in the table above become incrementally more negative, the impacts begin to drop due to the specific nature of these claim limits, many of which are annual claim limits calculated as a percentage of the reinsured account value. There is also an impact due to a portion of the reinsurance under which claims are positively correlated to equity markets (claims decrease as equity markets fall).

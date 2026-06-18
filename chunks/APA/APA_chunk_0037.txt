@@ -1,0 +1,17 @@
+[Company: APA Corp | Ticker: APA | Filing: 10-K]
+
+|                     |     | Oil     |     |     | NGL     |     |     | Gas  |       |     | Total  |       |
+|                     |     | -MMbbls |     |     | -MMbbls |     |     | -Bcf |       |     | -MMboe |       |
+| Proved Developed:   |     |         |     |     |         |     |     |      |       |     |        |       |
+| United States       |     |         | 182 |     |         | 181 |     |      | 1,095 |     |        |   545 |
+| Egypt(1)            |     |         | 102 |     |         |   — |     |      |   371 |     |        |   164 |
+| North Sea           |     |         |  22 |     |         |   1 |     |      |    13 |     |        |    25 |
+| Total               |     |         | 306 |     |         | 182 |     |      | 1,479 |     |        |   734 |
+| Proved Undeveloped: |     |         |     |     |         |     |     |      |       |     |        |       |
+| United States       |     |         | 121 |     |         |  58 |     |      |   338 |     |        |   235 |
+| Egypt(1)            |     |         |   8 |     |         |   — |     |      |    28 |     |        |    13 |
+| Suriname            |     |         |  74 |     |         |   — |     |      |     — |     |        |    74 |
+| Total               |     |         | 203 |     |         |  58 |     |      |   366 |     |        |   322 |
+| Total Proved        |     |         | 509 |     |         | 240 |     |      | 1,845 |     |        | 1,056 |
+
+(1) Includes total proved developed and total proved undeveloped reserves of 55 MMboe and 4 MMboe, respectively, attributable to a one-third noncontrolling interest in Egypt.

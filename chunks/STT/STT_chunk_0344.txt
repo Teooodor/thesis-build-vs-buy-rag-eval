@@ -1,0 +1,17 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+### CONSOLIDATED STATEMENT OF CASH FLOWS
+| (In millions)                                                                     
+ Operating Activities:                                                             |     | Years Ended December 31, 
+ 2025                     |         |     | 2024 |         |     | 2023 |         |
+|:----------------------------------------------------------------------------------|:----|:-------------------------|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net income                                                                        |     | $                        |   2,945 |     | $    |   2,687 |     | $    |   1,944 |
+| Adjustments to reconcile net income to net cash provided by operating activities: |     |                          |         |     |      |         |     |      |         |
+| Deferred income tax (benefit)                                                     |     |                          |     -89 |     |      |     145 |     |      |    -184 |
+| Amortization of other intangible assets                                           |     |                          |     223 |     |      |     230 |     |      |     239 |
+| Other non-cash adjustments for depreciation, amortization and accretion, net      |     |                          |     331 |     |      |     375 |     |      |     643 |
+| (Gains) losses related to investment securities, net                              |     |                          |      -4 |     |      |      79 |     |      |     294 |
+| Provision for credit losses                                                       |     |                          |      59 |     |      |      75 |     |      |      46 |
+| Change in trading account assets, net                                             |     |                          |     -59 |     |      |       5 |     |      |    -123 |
+| Change in accrued interest and fees receivable, net                               |     |                          |    -350 |     |      |    -224 |     |      |    -359 |
+| Change in collateral deposits, net                                                |     |                          |   6,611 |     |      | -12,109 |     |      |  -2,246 |

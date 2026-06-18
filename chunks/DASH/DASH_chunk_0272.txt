@@ -1,0 +1,23 @@
+[Company: DoorDash, Inc. | Ticker: DASH | Filing: 10-K]
+
+The components of deferred tax assets and liabilities were as follows (in millions):
+
+| Deferred tax assets                                  |     | December 31, 
+ 2024         |        |     | 2025 |        |
+|:-----------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Loss carryovers                                      |     | $            |    808 |     | $    |  1,839 |
+| Tax credits                                          |     |              |    376 |     |      |    539 |
+| Capitalized research and development                 |     |              |    886 |     |      |    589 |
+| Stock-based compensation                             |     |              |     54 |     |      |     65 |
+| Lease liabilities                                    |     |              |    149 |     |      |    157 |
+| Accruals and reserves                                |     |              |    360 |     |      |    455 |
+| Other                                                |     |              |    112 |     |      |    265 |
+| Total gross deferred tax assets                      |     |              |  2,745 |     |      |  3,908 |
+| Less: Valuation allowance                            |     |              | -2,352 |     |      | -3,197 |
+| Total deferred tax assets net of valuation allowance |     |              |    393 |     |      |    711 |
+| Deferred tax liabilities                             |     |              |        |     |      |        |
+| Property and equipment and intangible assets         |     |              |   -224 |     |      |   -661 |
+| Lease assets                                         |     |              |   -111 |     |      |   -120 |
+| Prepaid expenses and other assets                    |     |              |    -62 |     |      |    -71 |
+| Total gross deferred tax liabilities                 |     |              |   -397 |     |      |   -852 |
+| Net deferred tax liabilities                         |     | $            |     -4 |     | $    |   -141 |

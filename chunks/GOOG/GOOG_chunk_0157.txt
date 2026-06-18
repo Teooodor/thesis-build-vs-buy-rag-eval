@@ -1,0 +1,6 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+| Effect of non-designated hedges:                                |     |                         |         |     |                             |       |     |          |         |   |     |                             |       |     |          |         |     |                             |        |
+| Foreign exchange contracts                                      |     |                         |       0 |     |                             |     7 |     |          |         | 0 |     |                             |   335 |     |          |       0 |     |                             |    445 |
+| Other contracts                                                 |     |                         |       0 |     |                             |    53 |     |          |       0 |   |     |                             |   174 |     |          |       0 |     |                             |   -148 |
+| Total gains (losses)                                            |     | $                       |     237 |     | $                           |   262 |     | $        |     211 |   |     | $                           |   658 |     | $        |    -126 |     | $                           |    487 |

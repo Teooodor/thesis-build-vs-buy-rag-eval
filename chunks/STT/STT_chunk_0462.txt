@@ -1,0 +1,26 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+( 1) As of December 31, 2025, the maximum maturity date of the underlying hedged items is approximately 5.0years.
+
+Derivatives Netting and Credit Contingencies
+
+Netting
+
+Derivatives receivable and payable as well as cash collateral from the same counterparty are netted in the consolidated statement of condition for those counterparties with whom we have legally binding master netting agreements in place. In addition to cash collateral received and transferred presented on a net basis, we also receive and transfer collateral in the form of securities, which mitigate credit risk but are not eligible for netting. Additional information on netting is provided in Note 11.
+
+Credit Contingencies
+
+Certain of our derivatives are subject to master netting agreements with our derivative counterparties containing credit risk-related contingent features, which requires us to maintain an investment grade credit rating with the various credit rating agencies. If our rating falls below investment grade, we would be in violation of the provisions, and counterparties to the derivatives could request immediate payment or demand full overnight collateralization on derivative instruments in liability positions. The aggregate fair value of all derivatives with credit contingent features and in a net liability position as of December 31, 2025 totaled approximately $ 3.49billion, against which we provided $ 1.84billion of collateral in the normal course of business. If our credit related contingent features underlying these agreements were triggered as of December 31, 2025, the maximum additional collateral we would be required to post to our counterparties is approximately $ 1.65billion.
+
+State Street Corporation | 148
+
+{148}------------------------------------------------
+
+### STATE STREET CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+
+#### Note 11. Offsetting Arrangements
+Certain of our transactions are subject to master netting agreements that allow us to net receivables and payables by contract and settlement type. For those legally enforceable contracts, we net receivables and payables with the same counterparty on our statement of condition.
+
+In addition to netting receivables and payables with our derivatives counterparty where a legal and enforceable netting arrangement exists, we also net related cash collateral received and transferred up to the fair value exposure amount.

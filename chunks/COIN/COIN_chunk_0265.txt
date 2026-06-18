@@ -1,0 +1,23 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Crypto assets and payment stablecoins pledged by customers to meet margin requirements are not recognized in the Consolidated Balance Sheets unless the customer expressly agrees to transfer control to the Company, in which case they are recognized on the same basis as discussed in the Lending and related collateral section above. Fiat pledged by customers to meet margin requirements is recognized in Customer custodial funds with an offsetting liability in Customer custodial fund liabilities in the Consolidated Balance Sheets.
+
+Cash and cash equivalents
+
+Cash and cash equivalents comprise cash that is not restricted as to withdrawal or use, payment stablecoins, and interest-bearing highly liquid investments, such as money market funds with an initial maturity of three months or less, held in accounts at financial institutions or venues. Financial institutions include asset managers, while venues include payment processors, clearing brokers, and other financial services providers.
+
+Payment stablecoins
+
+Payment stablecoins, which include USDC, EURC, and PYUSD, are redeemable on a one-to-one basis for cash and cash equivalents and are classified as Cash and cash equivalents in the Consolidated Balance Sheets. As of December 31, 2025 and 2024, the reserves backing these payment stablecoins were held by the issuer in cash and cash equivalents in segregated accounts titled for the benefit of payment stablecoins holders.
+
+Funds held at financial institutions
+
+Cash and cash equivalents, excluding payment stablecoins which are held on our platform, are primarily placed with financial institutions which are of high credit quality, primarily in highly liquid, highly rated instruments which are uninsured. The Company may also have corporate deposit balances with financial institutions which exceed the Federal Deposit Insurance Corporation insurance limit of $250,000. The Company has not experienced losses on these accounts and does not believe it is exposed to any significant credit risk with respect to these accounts.
+
+Funds held at venues
+
+The Company holds cash at venues, and performs a regular assessment of these venues as part of its risk management process. As of December 31, 2025 and 2024, the Company held $ 110.8million and $ 88.2million, respectively, in cash at venues.
+
+Restricted cash and cash equivalents
+
+The Company has restricted cash deposits and interest-bearing highly liquid investments held at financial institutions related to operational reserves. Restricted cash and cash equivalents also includes payment stablecoins pledged as collateral where the Company retains control of the payment stablecoins. These payment stablecoins are contractually restricted and not available for general corporate use until the related borrowings are repaid.

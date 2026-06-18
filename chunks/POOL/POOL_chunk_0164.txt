@@ -1,0 +1,17 @@
+[Company: POOL CORP | Ticker: POOL | Filing: 10-K]
+
+<div align='center'>72</div>
+
+{75}------------------------------------------------
+
+We estimated the fair value of employee stock option awards at the grant date based on the assumptions summarized in the following table:
+
+|                         | (Weighted average) | Year Ended December 31, |   2025 |   |     |           |   2024 |   |     |           |   2023 |   |
+|:------------------------|:-------------------|:------------------------|-------:|:--|:----|:----------|-------:|:--|:----|:----------|-------:|:--|
+| Expected volatility     |                    |                         |   33.5 | % |     |           |   32.0 | % |     |           |   31.0 | % |
+| Expected term           |                    | 6.9 years               |        |   |     | 8.1 years |        |   |     | 7.4 years |        |   |
+| Risk-free interest rate |                    |                         |   4.14 | % |     |           |   4.29 | % |     |           |   4.01 | % |
+| Expected dividend yield |                    |                         |   1.20 | % |     |           |   1.15 | % |     |           |   1.15 | % |
+| Grant date fair value   |                    | $                       | 129.04 |   |     | $         | 149.37 |   |     | $         | 130.74 |   |
+
+We calculated expected volatility over the expected term of the awards based on the historical volatility of our common stock. We use weekly price observations for our historical volatility calculation because we believe this provides the most appropriate measurement of volatility given the trading patterns of our common stock. We estimated the expected term based on the vesting period of the awards and our historical exercise activity for awards with similar characteristics. The risk-free interest rate is based on the U.S. Treasury zero-coupon issues with a remaining term approximating the expected term of the option. We determined the expected dividend yield based on the dividends we anticipate paying over the expected term.

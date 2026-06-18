@@ -1,0 +1,17 @@
+[Company: BOSTON SCIENTIFIC CORP | Ticker: BSX | Filing: 10-K]
+
+26
+
+{27}------------------------------------------------
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## ITEM 1C. CYBERSECURITY
+Risk Management and Strategy
+
+We have established an enterprise cybersecurity program, which is administered by a cross-functional team of cybersecurity professionals that includes employees and third party contractors and vendors, that utilizes various tools, methodologies and processes to assess, identify and manage cybersecurity risks related to our information technology (IT) and operational technology (OT) systems. Our cybersecurity program is designed to monitor and continually enhance our enterprise security posture, including assessments to evaluate readiness and resilience with the goal of preventing incidents and mitigating the impact in the event an incident occurs. We have implemented cybersecurity policies mapped to industry and government standards and frameworks, such as U.S. National Institute of Standards and Technology (NIST) and International Standard of Organization, and our strategy is aligned to the NIST CyberSecurity Framework that provides us a structured approach to managing our cybersecurity risk through its five core functions. We regularly review our cybersecurity policies and require annual cybersecurity training for our employees. We also periodically conduct simulation exercises involving employees at various levels of the organization and provide annual cybersecurity briefings to our Board of Directors. Cybersecurity education has also been provided to our Board of Directors to support incident preparedness.
+
+We have an established product cybersecurity program that ensures cybersecurity risk management is incorporated into the entire lifecycle for all of our products. Our product cybersecurity program applies various tools, methodologies and processes to each lifecycle stage and helps ensure that our products are designed, built, tested, deployed and maintained in accordance with medical device cybersecurity standards, best practices, and guidance documents. This serves to build appropriate cybersecurity controls into our medical device products while also meeting regulatory compliance objectives.
+
+We engage third-partysecurity partners for specialized services such as incident response, penetration testing, and on-demand cybersecurity support.We also use a managed security service provider to enhance our security operations center with AI-enabled monitoring, analysis, and threat correlation capabilities. All third parties undergo security due diligence and risk assessment prior to engagement, with additional reviews performed as needed based on risk. If a third party experiences a cybersecurity incident that could affect our business, we conduct a full assessment and implement appropriate safeguards. Our cybersecurity team also continually monitors third-party security posture to help mitigate risks to our systems.

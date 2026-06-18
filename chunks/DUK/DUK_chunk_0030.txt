@@ -1,0 +1,9 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+|                                               |     |                      |       |      |     |       |      |     |       |      |     | Cost of Delivered Fuel per Net  |      |      |     |      |      |     |      |      |
+|                                               |     | Generation by Source |       |      |     |       |      |     |       |      |     | Kilowatt-hour Generated (Cents) |      |      |     |      |      |     |      |      |
+|                                               |     |                      |       | 2025 |     |       | 2024 |     |       | 2023 |     |                                 |      | 2025 |     |      | 2024 |     |      | 2023 |
+| Natural gas and fuel oil(a)                   |     |                      |  33.5 |    % |     |  34.7 |    % |     |  33.3 |    % |     |                                 | 3.95 |      |     | 3.39 |      |     | 3.81 |      |
+| Nuclear(a)                                    |     |                      |  27.5 |    % |     |  27.5 |    % |     |  28.4 |    % |     |                                 | 0.58 |      |     | 0.58 |      |     | 0.58 |      |
+| Coal(a)                                       |     |                      |  14.5 |    % |     |  14.1 |    % |     |  12.8 |    % |     |                                 | 4.19 |      |     | 4.09 |      |     | 4.07 |      |
+| All fuels (cost based on weighted average)(a) |     |                      |  75.5 |    % |     |  76.3 |    % |     |  74.5 |    % |     |                                 | 2.83 |      |     | 2.51 |      |     | 2.63 |      |

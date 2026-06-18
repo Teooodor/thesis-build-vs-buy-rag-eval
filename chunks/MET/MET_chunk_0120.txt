@@ -1,0 +1,17 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+|                                 |     | December 31, 2025                   |      |     |                  |     |     |            |     |     |                   |      |
+|:--------------------------------|:----|:------------------------------------|-----:|:----|:-----------------|----:|:----|:-----------|----:|:----|:------------------|-----:|
+|                                 |     | Direct & Assumed MRBs               
+ (Liabilities net of Assets)         |      |     | Ceded MRB Assets |     |     | Net Effect 
+ to Pre-tax 
+ Net Income |     |     | Net Effect to OCI |      |
+|                                 |     | Increase / (Decrease) (In millions) |      |     |                  |     |     |            |     |     |                   |      |
+| Assumptions:                    |     |                                     |      |     |                  |     |     |            |     |     |                   |      |
+| Mortality                       |     |                                     |      |     |                  |     |     |            |     |     |                   |      |
+| Effect of an increase by 1%     |     | $                                   |    1 |     | $                |   — |     | $          |  -1 |     | $                 |    — |
+| Effect of a decrease by 1%      |     | $                                   |    — |     | $                |   — |     | $          |   — |     | $                 |    — |
+| Lapse                           |     |                                     |      |     |                  |     |     |            |     |     |                   |      |
+| Effect of an increase by 10%    |     | $                                   |  -11 |     | $                |  -1 |     | $          |  12 |     | $                 |   -2 |
+| Effect of a decrease by 10%     |     | $                                   |   10 |     | $                |   1 |     | $          | -11 |     | $                 |    2 |
+| Nonperformance risk (1)         |     |                                     |      |     |                  |     |     |            |     |     |                   |      |

@@ -1,0 +1,18 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                                 |     |   |  2025 |     |   |  2024 |     | Change | 2025 vs. 2024 |
+|:--------------------------------|:----|:--|------:|:----|:--|------:|:----|:-------|--------------:|
+| Operating Revenues              |     | $ | 9,042 |     | $ | 8,462 |     | $      |           580 |
+| Operating Expenses              |     |   |       |     |   |       |     |        |               |
+| Operation                       |     |   |       |     |   |       |     |        |               |
+| Fuel                            |     |   |   855 |     |   |   783 |     |        |            72 |
+| Energy purchases                |     |   | 1,892 |     |   | 1,679 |     |        |           213 |
+| Other operation and maintenance |     |   | 2,431 |     |   | 2,607 |     |        |          -176 |
+| Depreciation                    |     |   | 1,312 |     |   | 1,279 |     |        |            33 |
+| Taxes, other than income        |     |   |   423 |     |   |   374 |     |        |            49 |
+| Total Operating Expenses        |     |   | 6,913 |     |   | 6,722 |     |        |           191 |
+| Operating Income                |     |   | 2,129 |     |   | 1,740 |     |        |           389 |
+| Other Income (Expense) - net    |     |   |   151 |     |   |   114 |     |        |            37 |
+| Interest Expense                |     |   |   808 |     |   |   738 |     |        |            70 |
+| Income Before Income Taxes      |     |   | 1,472 |     |   | 1,116 |     |        |           356 |
+| Income Taxes                    |     |   |   291 |     |   |   228 |     |        |            63 |

@@ -1,0 +1,17 @@
+[Company: GENUINE PARTS CO | Ticker: GPC | Filing: 10-K]
+
+All activity related to amounts due to suppliers that elected to participate in the SCF program is reflected in cash flows from operating activities in our consolidated statement of cash flows.
+
+|                                                          | (in thousands) |   | December 31, 2025 |     |   | December 31, 2024 |
+|:---------------------------------------------------------|:---------------|:--|------------------:|:----|:--|------------------:|
+| Obligations outstanding at the beginning of the year     |                | $ |         3,331,385 |     | $ |         3,020,465 |
+| Invoices confirmed during the year                       |                |   |         4,110,409 |     |   |         4,293,489 |
+| Confirmed invoices paid during the year                  |                |   |        -4,250,958 |     |   |        -3,982,569 |
+| Confirmed obligations outstanding at the end of the year |                | $ |         3,190,836 |     | $ |         3,331,385 |
+
+#### 8. Derivatives and Hedging
+Net Investment Hedges
+
+We have designated certain derivative instruments and a portion of our foreign currency denominated debt, a non-derivative financial instrument, as hedges of the foreign currency exchange rate exposure of our Euro-denominated net investment in a European subsidiary. We also designated certain derivative instruments as hedges of our CAD-denominated net investment in a Canadian subsidiary. We apply the spot method to assess the hedge effectiveness of the derivative instruments and this assessment for each instrument excludes the initial value related to the difference at contract inception between the foreign exchange spot rate and the forward rate (i.e., the forward points). The initial value of this excluded component is recognized as a reduction to interest expense in a systematic and rational manner over the term of the derivative instrument. All other changes in value for the net investment hedges are included in AOCL within foreign currency translation and would only be reclassified to earnings if the European or Canadian subsidiary were liquidated, or otherwise disposed. Upon settlement, the cash paid or received generally is reflected in investing activities in the statement of cash flows.
+
+The following table summarizes the location and carrying amounts of the derivative instruments and the foreign currency denominated debt, a non-derivative financial instrument, that are designated and qualify as part of hedging relationships (in thousands):

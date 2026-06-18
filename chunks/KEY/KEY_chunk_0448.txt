@@ -1,0 +1,23 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+Additional information regarding our accounting policies for derivatives is provided in Note 1 (“Summary of Significant Accounting Policies”) under the heading “Derivatives and Hedging.”
+
+Derivatives Designated in Hedge Relationships
+
+Net interest income and the EVE change in response to changes in the mix of assets, liabilities, and off-balance sheet instruments and the associated interest rates tied to each instrument. In addition, differences in the repricing and maturity characteristics of interest-earning assets and interest-bearing liabilities cause net interest income and the EVE to fluctuate. We utilize derivatives that have been designated as part of a hedge relationship in accordance with the applicable accounting guidance to manage net interest income and EVE to within our stated risk tolerances. The primary derivative instruments used to manage interest rate risk are interest rate swaps.
+
+We designate certain “receive fixed/pay variable” interest rate swaps as fair value hedges. These contracts convert certain fixed-rate long-term debt into variable-rate obligations, thereby modifying our exposure to changes in interest rates. As a result, we receive fixed-rate interest payments in exchange for making variable-rate payments over the lives of the contracts without exchanging the notional amounts.
+
+Similarly, we designate certain “receive fixed/pay variable” interest rate swaps as cash flow hedges. These contracts effectively convert certain floating-rate loans into fixed-rate loans to reduce the potential adverse effect of interest
+
+<div align='center'>139</div>
+
+{139}------------------------------------------------
+
+Table of contents
+
+rate decreases on future interest income. Again, we receive fixed-rate interest payments in exchange for making variable-rate payments over the lives of the contracts without exchanging the notional amounts.
+
+We designate interest rate floors as cash flow hedges. Interest rate floors also reduce the potential adverse effect of interest rate decreases on future interest income. We receive interest payments when the reference rate specified in the contracts falls below a strike price or floor rate in exchange for an upfront premium.
+
+We designate certain “pay fixed/receive variable” interest rate swaps as fair value hedges. These swaps convert certain fixed-rate securities into floating rate securities. The swaps reduce the potential adverse effects from higher interest rates on valuations and future interest income.

@@ -1,0 +1,18 @@
+[Company: Viatris Inc | Ticker: VTRS | Filing: 10-K]
+
+The U.S. GAAP purchase price allocated to the transaction was $ 695million, which consisted of $ 350million of cash consideration paid and estimated contingent consideration at the date of acquisition valued at approximately $ 345million. The fair value of the contingent consideration was valued using a Monte Carlo simulation model using Level 3 inputs. The fair value is sensitive to changes in the forecasts of operating metrics, probability of success, and discount rates. Refer to Note 9 Financial Instruments and Risk Management for additional information.
+
+<div align='center'>100</div>
+
+{99}------------------------------------------------
+
+The allocation of the purchase price to the assets acquired and liabilities assumed is shown below. There were no measurement period adjustments.
+
+| (In millions)         |     |   |       |
+|:----------------------|:----|:--|------:|
+| Current assets        |     | $ |   2.1 |
+| IPR&D                 |     |   | 675.0 |
+| Goodwill              |     |   |  19.5 |
+| Total assets acquired |     | $ | 696.6 |
+| Current liabilities   |     |   |   1.6 |
+| Net assets acquired   |     | $ | 695.0 |

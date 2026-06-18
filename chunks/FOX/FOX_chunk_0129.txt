@@ -1,0 +1,17 @@
+[Company: Fox Corp | Ticker: FOX | Filing: 10-K]
+
+| Receivables and other assets                                                     |     |                              |    -95 |     |      |   -172 |     |      |   -104 |
+| Inventories net of programming payable                                           |     |                              |    521 |     |      |   -303 |     |      |    145 |
+| Accounts payable and accrued expenses                                            |     |                              |     89 |     |      |     -1 |     |      |    -68 |
+| Other changes, net                                                               |     |                              |    -49 |     |      |    -94 |     |      |   -243 |
+| Net cash provided by operating activities                                        |     |                              |  3,324 |     |      |  1,840 |     |      |  1,800 |
+| INVESTING ACTIVITIES                                                             |     |                              |        |     |      |        |     |      |        |
+| Property, plant and equipment                                                    |     |                              |   -331 |     |      |   -345 |     |      |   -357 |
+| Acquisitions, net of cash acquired                                               |     |                              |    -97 |     |      |      — |     |      |      — |
+| Purchase of investments                                                          |     |                              |    -79 |     |      |   -103 |     |      |    -54 |
+| Other investing activities, net                                                  |     |                              |    -30 |     |      |     -4 |     |      |    -27 |
+| Net cash used in investing activities                                            |     |                              |   -537 |     |      |   -452 |     |      |   -438 |
+| FINANCING ACTIVITIES                                                             |     |                              |        |     |      |        |     |      |        |
+| Repurchase of shares                                                             |     |                              | -1,000 |     |      | -1,000 |     |      | -2,000 |
+| Repayment of borrowings                                                          |     |                              |   -600 |     |      | -1,250 |     |      |      — |
+| Borrowings                                                                       |     |                              |      — |     |      |  1,232 |     |      |      — |

@@ -1,0 +1,20 @@
+[Company: AES CORP | Ticker: AES | Filing: 10-K]
+
+The following table shows the future lease receipts as of December 31, 2025 for 2026 through 2030 and thereafter (in millions):
+
+|                                       |     | Future Cash Receipts for 
+ Sales-Type Leases        |       |     | Operating Leases |     |
+|:--------------------------------------|:----|:-------------------------|------:|:----|:-----------------|----:|
+| 2026                                  |     | $                        |    63 |     | $                | 144 |
+| 2027                                  |     |                          |    63 |     |                  |  65 |
+| 2028                                  |     |                          |    63 |     |                  |   1 |
+| 2029                                  |     |                          |    63 |     |                  |   — |
+| 2030                                  |     |                          |    63 |     |                  |   — |
+| Thereafter                            |     |                          |   945 |     |                  |   — |
+| Total                                 |     | $                        | 1,260 |     | $                | 210 |
+| Less: Imputed interest                |     |                          |  -659 |     |                  |     |
+| Present value of total lease receipts |     | $                        |   601 |     |                  |     |
+
+Battery Storage Lease Arrangements — The Company constructs and operates projects consisting only of a stand-alone BESS facility, as well as projects that pair a BESS with solar energy systems. These projects allow more flexibility on when to provide energy to the grid. The Company will enter into PPAs for the full output of the facility that allow customers the ability to determine when to charge and discharge the BESS. Generally, these arrangements include both lease and non-lease elements under ASC 842, with the BESS component typically constituting a sales-type lease. Generally, losses recognized on the commencement of sales-type leases primarily relate to PPAs that contain no variable lease payments and the exclusion of the value of ITCs from the fair value of the renewable asset, which is used in the determination of the rate implicit in the lease. This results in a higher discount rate, reducing the lease receivable to an amount below the carrying value of the associated lease asset, and a resulting pre-tax loss on commencement.
+
+{164}------------------------------------------------

@@ -1,0 +1,17 @@
+[Company: CARNIVAL CORP | Ticker: CCL | Filing: 10-K]
+
+| Changes in operating assets and liabilities                                                       |     |                          |         |     |      |        |     |      |        |
+| Receivables                                                                                       |     |                          |     -84 |     |      |    -49 |     |      |   -180 |
+| Inventories                                                                                       |     |                          |       2 |     |      |      9 |     |      |    -85 |
+| Prepaid expenses and other assets                                                                 |     |                          |    -214 |     |      |    352 |     |      |    397 |
+| Accounts payable                                                                                  |     |                          |      61 |     |      |    -26 |     |      |     77 |
+| Accrued liabilities and other                                                                     |     |                          |    -218 |     |      |    167 |     |      |    147 |
+| Customer deposits                                                                                 |     |                          |     308 |     |      |    507 |     |      |  1,169 |
+| Net cash provided by operating activities                                                         |     |                          |   6,218 |     |      |  5,923 |     |      |  4,281 |
+| INVESTING ACTIVITIES                                                                              |     |                          |         |     |      |        |     |      |        |
+| Purchases of property and equipment                                                               |     |                          |  -3,611 |     |      | -4,626 |     |      | -3,284 |
+| Proceeds from sales of ships and other property and equipment                                     |     |                          |     323 |     |      |     58 |     |      |    340 |
+| Advances to affiliates                                                                            |     |                          |    -100 |     |      |    -64 |     |      |    -21 |
+| Other                                                                                             |     |                          |      67 |     |      |     98 |     |      |    155 |
+| Net cash used in investing activities                                                             |     |                          |  -3,321 |     |      | -4,535 |     |      | -2,810 |
+| FINANCING ACTIVITIES                                                                              |     |                          |         |     |      |        |     |      |        |

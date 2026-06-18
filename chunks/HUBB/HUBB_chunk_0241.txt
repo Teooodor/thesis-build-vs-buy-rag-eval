@@ -1,0 +1,16 @@
+[Company: HUBBELL INC | Ticker: HUBB | Filing: 10-K]
+
+| Details about Accumulated Other Comprehensive Loss Components              
+ Cash flow hedges gain (loss):                                              |     |   |       | 2025 |    |     |   |      | 2024 |    |     | Location of Gain (Loss)  
+ Reclassified into Income |
+|:---------------------------------------------------------------------------|:----|:--|------:|:-----|:---|:----|:--|-----:|:-----|:---|:----|:-------------------------|
+| Forward exchange contracts                                                 |     | $ |   0.7 |      |    |     | $ |  0.6 |      |    |     | Cost of goods sold       |
+|                                                                            |     |   |   0.7 |      |    |     |   |  0.6 |      |    |     | Total before tax         |
+|                                                                            |     |   |  -0.3 |      |    |     |   | -0.1 |      |    |     | Tax (expense)            |
+|                                                                            |     | $ |   0.4 |      |    |     | $ |  0.5 |      |    |     | Gain net of tax          |
+| Amortization of defined benefit pension and post retirement benefit items: |     |   |       |      |    |     |   |      |      |    |     |                          |
+| Prior-service credits                                                      |     | $ |  -0.4 |      | -a |     | $ | -0.4 |      | -a |     |                          |
+| Actuarial gains/(losses)                                                   |     |   | -10.7 |      | -a |     |   | -9.5 |      | -a |     |                          |
+|                                                                            |     |   | -11.1 |      |    |     |   | -9.9 |      |    |     | Total before tax         |
+|                                                                            |     |   |   2.5 |      |    |     |   |  2.4 |      |    |     | Tax benefit              |
+|                                                                            |     | $ |  -8.6 |      |    |     | $ | -7.5 |      |    |     | (Loss) net of tax        |

@@ -1,0 +1,15 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+Forecasting and Reversion. Estimating expected lifetime credit losses requires the consideration of the effect of future economic conditions. Northern Trust employs multiple scenarios over a reasonable and supportable period (currently two years) to project future conditions. Key variables determined to be relevant for projecting credit losses on the portfolios in scope include macroeconomic factors, such as GDP growth, unemployment, non-farm employment, corporate profits, consumer spending, personal income, commercial real estate prices, housing price index, credit spreads, and market volatility. For periods beyond the reasonable and supportable period, Northern Trust reverts to its own historical loss experiences on a straight-line basis over four quarters.
+
+Allowance for Loans. The allowance estimation methodology for the collective assessment is based on data representative of the Corporation’s financial asset portfolio from a historical observation period that includes both expansionary and recessionary periods. The estimation methodology and the related qualitative adjustment framework segregate the loan portfolio into segments and classes based on similar risk characteristics or risk monitoring methods.
+
+| 2025 ANNUAL REPORT | NORTHERN TRUST CORPORATION99 |
+
+{104}------------------------------------------------
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+
+Northern Trust utilizes a quantitative PD/LGD approach for the calculation of its credit allowance on a collective basis. For each of the different parameters, specific credit models or qualitative estimation methodologies for the individual loan classes were developed. For each class, PD and LGD are applied to the exposure at default for each projected quarter to determine the quantitative component of the allowance. The quantitative allowance is then reviewed within a comprehensive qualitative adjustment framework, through which management applies judgment by assessing internal risk factors, potential limitations in the quantitative methodology, and other factors that are not fully contemplated in the forecast to compute an adjustment to the quantitative allowance for each segment and class of the loan portfolio.
+
+Northern Trust analyzes its exposure to credit losses from both on-balance sheet and off-balance sheet activity using a consistent methodology for the quantitative as well as the qualitative framework. For purposes of estimating the allowance for credit losses for undrawn loan commitments and standby letters of credit, the exposure at default includes estimated draw downs of the undrawn commitments based on credit utilization factors, resulting in a proportionate amount of expected credit losses.

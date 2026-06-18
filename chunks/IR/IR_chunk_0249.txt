@@ -1,0 +1,14 @@
+[Company: Ingersoll Rand Inc. | Ticker: IR | Filing: 10-K]
+
+|                                                          |     | December 31, 2025 |      |     |         |       |     |         |      |     |       |       |
+|:---------------------------------------------------------|:----|:------------------|-----:|:----|:--------|------:|:----|:--------|-----:|:----|:------|------:|
+|                                                          |     | Level 1           |      |     | Level 2 |       |     | Level 3 |      |     | Total |       |
+| Financial Assets                                         |     |                   |      |     |         |       |     |         |      |     |       |       |
+| Trading securities held in deferred compensation plan(1) |     | $                 | 24.4 |     | $       |     — |     | $       |    — |     | $     |  24.4 |
+| Interest rate swaps(2)                                   |     |                   |    — |     |         |  19.8 |     |         |    — |     |       |  19.8 |
+| Cross-currency interest rate swaps(3)                    |     |                   |    — |     |         |  10.7 |     |         |    — |     |       |  10.7 |
+| Foreign currency forwards(4)                             |     |                   |    — |     |         |     — |     |         |    — |     |       |     — |
+| Total                                                    |     | $                 | 24.4 |     | $       |  30.5 |     | $       |    — |     | $     |  54.9 |
+| Financial Liabilities                                    |     |                   |      |     |         |       |     |         |      |     |       |       |
+| Deferred compensation plan(1)                            |     | $                 | 30.8 |     | $       |     — |     | $       |    — |     | $     |  30.8 |
+| Cross-currency interest rate swaps(3)                    |     |                   |    — |     |         | 130.5 |     |         |    — |     |       | 130.5 |

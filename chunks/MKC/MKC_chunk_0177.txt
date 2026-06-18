@@ -1,0 +1,20 @@
+[Company: MCCORMICK & CO INC | Ticker: MKC | Filing: 10-K]
+
+|                              |     |            |       |     | Fair value measurements using fair 
+ value hierarchy as of              
+ November 30, 2024                  |       |     |         |       |
+|:-----------------------------|:----|:-----------|------:|:----|:-----------------------------------|------:|:----|:--------|------:|
+| (millions)                   |     | Fair value |       |     | Level 1                            |       |     | Level 2 |       |
+| Assets:                      |     |            |       |     |                                    |       |     |         |       |
+| Cash and cash equivalents    |     | $          | 186.1 |     | $                                  | 186.1 |     | $       |     — |
+| Insurance contracts          |     |            | 129.2 |     |                                    |     — |     |         | 129.2 |
+| Bonds and money market fund  |     |            |   1.3 |     |                                    |   1.3 |     |         |     — |
+| Foreign currency derivatives |     |            |   5.2 |     |                                    |     — |     |         |   5.2 |
+| Cross currency contracts     |     |            |  36.8 |     |                                    |     — |     |         |  36.8 |
+| Total                        |     | $          | 358.6 |     | $                                  | 187.4 |     | $       | 171.2 |
+| Liabilities:                 |     |            |       |     |                                    |       |     |         |       |
+| Interest rate derivatives    |     | $          |  37.9 |     | $                                  |     — |     | $       |  37.9 |
+| Foreign currency derivatives |     |            |  12.5 |     |                                    |     — |     |         |  12.5 |
+| Total                        |     | $          |  50.4 |     | $                                  |     — |     | $       |  50.4 |
+
+At November 30, 2025 and 2024, we had no financial assets or liabilities that were subject to a level 3 fair value measurement.

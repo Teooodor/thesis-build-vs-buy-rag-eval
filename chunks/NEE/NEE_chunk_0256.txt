@@ -1,0 +1,36 @@
+[Company: NEXTERA ENERGY INC | Ticker: NEE | Filing: 10-K]
+
+______________________
+
+(a) Unobservable inputs were weighted by volume.
+
+(b) Megawatt-hours
+
+(c) One millionBritish thermal units
+
+(d) Applies only to full requirements contracts.
+
+The sensitivity of NEE's fair value measurements to increases (decreases) in the significant unobservable inputs is as follows:
+
+| Significant Unobservable Input |     | Position           |     | Impact on              
+ Fair Value Measurement |
+| Forward price                  |     | Purchase power/gas |     | Increase (decrease)    |
+|                                |     | Sell power/gas     |     | Decrease (increase)    |
+| Implied correlations           |     | Purchase option    |     | Decrease (increase)    |
+|                                |     | Sell option        |     | Increase (decrease)    |
+| Implied volatilities           |     | Purchase option    |     | Increase (decrease)    |
+|                                |     | Sell option        |     | Decrease (increase)    |
+| Customer migration rate        |     | Sell power(a)      |     | Decrease (increase)    |
+
+————————————
+
+(a) Assumes the contract is in a gain position.
+
+<div align='center'>88</div>
+
+{88}------------------------------------------------
+
+<div align='center'>NEXTERA ENERGY, INC. AND FLORIDA POWER & LIGHT COMPANY</div>
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (Continued)
+The reconciliation of changes in the fair value of commodity contract derivatives that are based on significant unobservable inputs is as follows:

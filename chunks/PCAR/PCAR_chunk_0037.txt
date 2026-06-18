@@ -1,0 +1,16 @@
+[Company: PACCAR INC | Ticker: PCAR | Filing: 10-K]
+
+<div align='center'>14</div>
+
+{14}------------------------------------------------
+
+Stockholder Return Performance Graph The following line graph compares the yearly percentage change in the cumulative total stockholder return on the Company’s common stock, to the cumulative total return of the Standard & Poor’s Composite 500 Stock Index and the return of the industry peer group of companies identified below (the “Peer Group Index”) for the last five fiscal years ended December 31, 2025. The Peer Group Index includes AGCO Corporation, Caterpillar Inc., Cummins Inc., Daimler Truck Holdings AG (effective January 1, 2022), Deere & Company, Eaton Corporation, Iveco Group N.V. (effective January 1, 2022), Oshkosh Corporation, Terex Corporation, TRATON SE and AB Volvo. Standard & Poor’s has calculated a return for each company in the Peer Group Index weighted according to its respective capitalization at the beginning of each period with dividends reinvested on a monthly basis. Management believes that the identified companies and methodology used in the graph for the Peer Group Index provide a better comparison than other indices available. The comparison assumes that $100 was invested December 31, 2020, in the Company’s common stock and in the stated indices and assumes reinvestment of dividends.
+
+|                  |     | 2020 |     |     | 2021 |        |     | 2022 |        |     | 2023 |        |     | 2024 |        |     | 2025 |        |
+| PACCAR Inc       |     |      | 100 |     |      | 105.63 |     |      | 123.58 |     |      | 191.56 |     |      | 212.27 |     |      | 229.33 |
+| S&P 500 Index    |     |      | 100 |     |      | 128.71 |     |      | 105.40 |     |      | 133.10 |     |      | 166.40 |     |      | 196.16 |
+| Peer Group Index |     |      | 100 |     |      | 121.88 |     |      | 132.86 |     |      | 160.50 |     |      | 195.23 |     |      | 248.17 |
+
+<div align='center'>15</div>
+
+{15}------------------------------------------------

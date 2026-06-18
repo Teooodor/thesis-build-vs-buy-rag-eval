@@ -1,0 +1,9 @@
+[Company: Autodesk, Inc. | Ticker: ADSK | Filing: 10-K]
+
+Autodesk measures stock-based compensation cost at the grant date fair value of the award, and recognizes expense ratably over the requisite service period, which is generally the vesting period. Autodesk determines the grant date fair value of
+
+<div align='center'>85</div>
+
+{85}------------------------------------------------
+
+its stock-based payment awards for grants of employee stock purchases related to the employee stock purchase plan using the Black-Scholes-Merton (“BSM”) option-pricing model. To determine the grant-date fair value of our stock-based payment awards for restricted stock units and performance stock units, we use the quoted stock price on the date of grant unless the awards are subject to market conditions, in which case we use the Monte Carlo simulation model. The Monte Carlo simulation model utilizes multiple input variables to estimate the probability that market conditions will be achieved. These variables include our expected stock price volatility over the expected term of the award, actual and projected employee stock option exercise behaviors, the risk-free interest rate for the expected term of the award, and expected dividends. The variables used in these models are reviewed when awards are granted and adjusted as needed. Stock-based compensation cost for restricted stock is measured on the closing fair market value of our common stock on the date of grant. Autodesk uses the following assumptions to estimate the fair value of stock-based awards:

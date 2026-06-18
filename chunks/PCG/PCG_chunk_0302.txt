@@ -1,0 +1,27 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+<div align='center'>118</div>
+
+{118}------------------------------------------------
+
+Volume of Derivative Activity
+
+The volumes of the Utility’s outstanding derivatives were as follows:
+
+|                           | Underlying Product |                              | Instruments | Contract Volume at | December 31, 2025 |     |     | December 31, 2024 |
+|:--------------------------|:-------------------|:-----------------------------|:------------|:-------------------|------------------:|:----|:----|------------------:|
+| Natural Gas(1)(MMBtus(2)) |                    | Forwards, futures, and swaps |             |                    |       232,825,834 |     |     |       179,257,247 |
+|                           |                    | Options                      |             |                    |        48,215,000 |     |     |        37,717,500 |
+| Electricity (MWh)         |                    | Forwards, futures, and swaps |             |                    |         7,196,942 |     |     |         8,576,078 |
+|                           |                    | Options                      |             |                    |         1,650,800 |     |     |         1,663,200 |
+|                           |                    | Congestion Revenue Rights(3) |             |                    |        93,712,644 |     |     |       123,040,895 |
+
+(1) Amounts shown are for the combined positions of the electric fuels and core gas supply portfolios.
+
+(2) Million British Thermal Units.
+
+(3) CRRs are financial instruments that enable the holders to manage variability in electric energy congestion charges due to transmission grid limitations.
+
+Presentation of Derivative Instruments in the Financial Statements
+
+As of December 31, 2025, the Utility’s outstanding derivative balances were as follows:

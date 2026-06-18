@@ -1,0 +1,27 @@
+[Company: CARNIVAL CORP | Ticker: CCL | Filing: 10-K]
+
+## Item 1B.
+
+## Unresolved Staff Comments
+## .
+
+None.
+
+## Item 1C.
+
+## Cybersecurity
+## .
+
+With an increasingly technology-driven business landscape, cybersecurity is critical to safeguarding our company’s shipboard and shoreside assets and maintaining our operational integrity. We have implemented cybersecurity measures that are designed to protect the confidentiality, integrity and availability of our information technology and operational technology systems against the constantly evolving cyber threats.
+
+Risk Management
+
+Our processes to identify and manage cybersecurity risks form part of our overall risk management framework which includes an organization wide, multi-layered approach to risk assessment and management. Our cybersecurity risk management program is designed to proactively identify, assess and mitigate potential cybersecurity threats.It leverages industry-leading cybersecurity frameworks and standards, such as the National Institute of Standards and Technology (“NIST”) Cybersecurity Framework and the ISO/IEC 27001 standard. We conduct regular risk assessments to evaluate the security posture of our systems and processes, including vulnerability assessments, penetration testing, external attack surface mitigations and monitor our network for suspicious activity and potential breaches. We engage third-party advisory firms to conduct assessments of the maturity of our cybersecurity program, including measures to improve our Payment Card Industry Data Security Standard (“PCI DSS”) compliance, as well as to conduct penetration testing of our shoreside and shipboard assets on a periodic basis.We continue to invest in our information technology, operational technology and cybersecurity programs to layer in risk-based controls to protect against evolving threats.
+
+We maintain an incident response plan and related policies and protocols which outline procedures for identifying, reporting and responding to cybersecurity incidents. Our incident response plan is regularly updated to address new threats and tested through crisis simulation exercises involving our shipboard and shoreside employees. We also have an incident response team who is trained to handle a wide range of security events and collaborates with external cybersecurity experts when necessary.
+
+<div align='center'>27</div>
+
+{28}------------------------------------------------
+
+We have data privacy and security standards across the company that are designed to comply with relevant regulations, including the General Data Protection Regulation (“GDPR”), the California Consumer Privacy Act (“CCPA”) and PCI DSS. We employ encryption, access controls, and other data anonymization techniques to safeguard data throughout its lifecycle.

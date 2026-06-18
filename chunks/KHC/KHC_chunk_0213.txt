@@ -1,0 +1,21 @@
+[Company: Kraft Heinz Co | Ticker: KHC | Filing: 10-K]
+
+Stock Options
+
+We use the Black-Scholes model to estimate the fair value of stock option grants. Our weighted average Black-Scholes fair value assumptions were:
+
+|                                                  |     |   | December 27, 2025 |           |     |   | December 28, 2024 |           |     |   | December 30, 2023 |           |
+|:-------------------------------------------------|:----|:--|------------------:|:----------|:----|:--|------------------:|:----------|:----|:--|------------------:|:----------|
+| Risk-free interest rate                          |     |   |              4.00 | %         |     |   |              4.09 | %         |     |   |              4.08 | %         |
+| Expected term                                    |     |   |                   | 5.8 years |     |   |                   | 6.5 years |     |   |                   | 6.5 years |
+| Expected volatility                              |     |   |              25.8 | %         |     |   |              25.0 | %         |     |   |              26.7 | %         |
+| Expected dividend yield                          |     |   |               5.3 | %         |     |   |               4.3 | %         |     |   |               4.0 | %         |
+| Weighted average grant date fair value per share |     | $ |              4.90 |           |     | $ |              6.46 |           |     | $ |              8.00 |           |
+
+The risk-free interest rate represented the constant maturity U.S. Treasury rate in effect at the grant date, with a remaining term equal to the expected term of the options. The expected term is the period over which our employees are expected to hold their options and is derived using historical data. We estimated volatility using a blended volatility approach of term-matched historical volatility from our daily stock prices and weighted average implied volatility. We estimated the expected dividend yield using the quarterly dividend divided by the three-month average stock price, annualized and continuously compounded.
+
+<div align='center'>77</div>
+
+{82}------------------------------------------------
+
+Our stock option activity and related information was:

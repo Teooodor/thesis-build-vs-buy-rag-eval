@@ -1,0 +1,13 @@
+[Company: VICI PROPERTIES INC. | Ticker: VICI | Filing: 10-K]
+
+Given the length of our leases, the Long-Term Period PD and LGD are the most material and significant drivers of the CECL allowance. The PD and LGD for the Long-Term Period are estimated using the average historical default rates and historical loss rates, respectively, of public companies over the past 40 years that have similar credit profiles or characteristics to our tenants and their parent guarantors. We have engaged a nationally recognized data analytics firm to assist us with estimating both the PD and LGD of our tenants and their parent guarantors. Changes to the Long-Term Period PD and LGD are generally driven by (i) updated studies from the nationally recognized data analytics firm we employ to assist us with calculating the allowance and (ii) changes in the credit rating assigned to our tenants and their parent guarantors.
+
+The following table illustrates the impact on the CECL allowance of our investment portfolio as a result of a 10% increase and decrease in the weighted average percentages used to estimate Long-Term PD and LGD of all of our tenants and their parent guarantors. Refer to Note 5 - Allowance for Credit Losses for further information on our CECL Allowance and related balances as of December 31, 2025.
+
+| ($ in thousands) 
+ Change           |     | Long-Term PD               
+ Change in CECL Allowance % |       |   |     | Change in CECL Allowance $ |         |     | Long-Term LGD              
+ Change in CECL Allowance % |       |   |     | Change in CECL Allowance $ |          |
+|:-----------------|:----|:---------------------------|------:|:--|:----|:---------------------------|--------:|:----|:---------------------------|------:|:--|:----|:---------------------------|---------:|
+| 10% increase     |     |                            |  0.20 | % |     | $                          |  91,618 |     |                            |  0.24 | % |     | $                          |  110,132 |
+| 10% decrease     |     |                            | -0.21 | % |     | $                          | -94,688 |     |                            | -0.25 | % |     | $                          | -110,137 |

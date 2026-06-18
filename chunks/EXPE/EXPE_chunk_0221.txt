@@ -1,0 +1,27 @@
+[Company: Expedia Group, Inc. | Ticker: EXPE | Filing: 10-K]
+
+Deferred Income Taxes
+
+As of December 31, 2025 and 2024, the significant components of our deferred tax assets and deferred tax liabilities were as follows:
+
+| Deferred tax assets:                            |     | December 31,  
+ 2025          
+ (In millions) |       |     | 2024 |       |
+|:------------------------------------------------|:----|:--------------|------:|:----|:-----|------:|
+| Provision for accrued expenses                  |     | $             |    54 |     | $    |    47 |
+| Deferred loyalty rewards                        |     |               |   253 |     |      |   217 |
+| Net operating loss and tax credit carryforwards |     |               |   196 |     |      |   130 |
+| Capitalized research and development            |     |               |   207 |     |      |   391 |
+| Operating lease liabilities                     |     |               |   113 |     |      |   118 |
+| Long-term investments                           |     |               |   119 |     |      |   108 |
+| Other                                           |     |               |   133 |     |      |    84 |
+| Total deferred tax assets                       |     |               | 1,075 |     |      | 1,095 |
+| Less valuation allowance                        |     |               |  -206 |     |      |  -176 |
+| Net deferred tax assets                         |     | $             |   869 |     | $    |   919 |
+| Deferred tax liabilities:                       |     |               |       |     |      |       |
+| Goodwill and intangible assets                  |     | $             |  -315 |     | $    |  -308 |
+| Anticipatory foreign tax credits                |     |               |   -32 |     |      |   -17 |
+| Operating lease ROU assets                      |     |               |  -109 |     |      |  -115 |
+| Other                                           |     |               |    -1 |     |      |    -2 |
+| Total deferred tax liabilities                  |     | $             |  -457 |     | $    |  -442 |
+| Net deferred tax assets                         |     | $             |   412 |     | $    |   477 |

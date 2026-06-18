@@ -1,0 +1,20 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+Level 3 Rollforward. The table below presents a summary of the changes in fair value for level 3 other financial assets and liabilities accounted for at fair value.
+
+| $ in millions                 |     | Year Ended December |     |   |         | 2025 |   |         | 2024 |
+|:------------------------------|:----|:--------------------|:----|:--|--------:|:-----|:--|--------:|:-----|
+| Assets                        |     |                     |     |   |         |      |   |         |      |
+| Beginning balance             |     |                     |     | $ |     194 |      | $ |     187 |      |
+| Net unrealized gains/(losses) |     |                     |     |   |     -14 |      |   |      18 |      |
+| Sales                         |     |                     |     |   |       – |      |   |     -11 |      |
+| Ending balance                |     |                     |     | $ |     180 |      | $ |     194 |      |
+| Liabilities                   |     |                     |     |   |         |      |   |         |      |
+| Beginning balance             |     |                     |     | $ | -22,345 |      | $ | -24,275 |      |
+| Net realized gains/(losses)   |     |                     |     |   |    -303 |      |   |    -210 |      |
+| Net unrealized gains/(losses) |     |                     |     |   |  -1,684 |      |   |     715 |      |
+| Issuances                     |     |                     |     |   | -15,452 |      |   |  -9,768 |      |
+| Settlements                   |     |                     |     |   |   8,527 |      |   |  11,040 |      |
+| Transfers into level 3        |     |                     |     |   |    -512 |      |   |  -1,835 |      |
+| Transfers out of level 3      |     |                     |     |   |   4,456 |      |   |   1,988 |      |
+| Ending balance                |     |                     |     | $ | -27,313 |      | $ | -22,345 |      |

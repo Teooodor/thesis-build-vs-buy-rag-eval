@@ -1,0 +1,11 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| AFS securities:                                                   |     |                |        |      |     |                  |     |     |   |         |     |                               |         |     |     |            |        |   |
+| U.S. Treasury                                                     |     | $              | 14,279 |      |     | $                | 156 |     | $ |     -24 |     | $                             |     132 |     |     | $          | 14,411 |   |
+| GSE                                                               |     |                |    441 |      |     |                  |   1 |     |   |     -39 |     |                               |     -38 |     |     |            |    403 |   |
+| Agency MBS – residential                                          |     |                | 55,769 |      |     |                  |   6 |     |   |  -5,816 |     |                               |  -5,810 |     |     |            | 49,959 |   |
+| Agency MBS – commercial                                           |     |                |  2,938 |      |     |                  |   — |     |   |    -645 |     |                               |    -645 |     |     |            |  2,293 |   |
+| States and political subdivisions                                 |     |                |    390 |      |     |                  |  11 |     |   |     -19 |     |                               |      -8 |     |     |            |    382 |   |
+| Other                                                             |     |                |     16 |      |     |                  |   — |     |   |       — |     |                               |       — |     |     |            |     16 |   |
+| Total AFS securities, excluding portfolio level basis adjustments |     |                | 73,833 |      |     |                  | 174 |     |   |  -6,543 |     |                               |  -6,369 |     |     |            | 67,464 |   |
+| Portfolio level basis adjustments(1)                              |     |                |        | -385 |     |                  |     |     |   |         |     |                               |         | 385 |     |            |        | — |

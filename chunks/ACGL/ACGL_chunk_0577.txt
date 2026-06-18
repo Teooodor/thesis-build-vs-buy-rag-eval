@@ -1,0 +1,19 @@
+[Company: ARCH CAPITAL GROUP LTD. | Ticker: ACGL | Filing: 10-K]
+
+| Assets measured at fair value:                    
+ Available for sale securities:                    
+ Fixed maturities:                                 |     | Estimated  
+ Fair Value |        |     | Fair Value Measurement Using:                        
+ Quoted Prices in Active Markets for Identical Assets 
+ (Level 1)                                            |        |     | Significant Other Observable Inputs 
+ (Level 2)                           |        |     | Significant Unobservable Inputs 
+ (Level 3)                       |     |
+|:--------------------------------------------------|:----|:-----------|-------:|:----|:-----------------------------------------------------|-------:|:----|:------------------------------------|-------:|:----|:--------------------------------|----:|
+| Corporate bonds                                   |     | $          | 12,487 |     | $                                                    |      — |     | $                                   | 12,390 |     | $                               |  97 |
+| U.S. government and government agencies           |     |            |  6,710 |     |                                                      |  6,709 |     |                                     |      1 |     |                                 |   — |
+| Asset backed securities                           |     |            |  2,900 |     |                                                      |      — |     |                                     |  2,900 |     |                                 |   — |
+| Non-U.S. government securities                    |     |            |  2,538 |     |                                                      |      — |     |                                     |  2,538 |     |                                 |   — |
+| Residential mortgage backed securities            |     |            |  1,079 |     |                                                      |      — |     |                                     |  1,079 |     |                                 |   — |
+| Commercial mortgage backed securities             |     |            |  1,058 |     |                                                      |      — |     |                                     |  1,058 |     |                                 |   — |
+| Municipal bonds                                   |     |            |    263 |     |                                                      |      — |     |                                     |    263 |     |                                 |   — |
+| Total                                             |     |            | 27,035 |     |                                                      |  6,709 |     |                                     | 20,229 |     |                                 |  97 |

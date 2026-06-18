@@ -1,0 +1,21 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+price changes in securities;
+
+lack of liquidity in securities in which we have positions; and
+
+the required performance of our market making obligations.
+
+These risks may limit or restrict our ability to either resell securities we purchased or to repurchase securities we sold. In addition, we may experience difficulty borrowing securities to make delivery to purchasers to whom we sold short, or lenders from whom we have borrowed. From time to time, we may have large position concentrations in securities of a single issuer or issuers engaged in a specific industry or traded in a particular market. Such a concentration could result in higher trading losses than would occur if our positions and activities were less concentrated.
+
+In our role as a market maker, we attempt to derive a profit from the difference between the prices at which we buy and sell, or sell and buy, securities. However, competitive forces often require us to match the quotes other market makers display and to hold varying amounts of securities in inventory. By having to maintain inventory positions, we are subjected to a high degree of risk. We cannot assure you that we will be able to manage such risk successfully or that we will not experience significant losses from such activities, which could have a material adverse effect on our business, financial condition and results of operations.
+
+Reduced spreads in securities pricing, levels of trading activity and trading through market makers could harm our business.
+
+Computer-generated buy/sell programs and other technological advances and regulatory changes in the marketplace may continue to tighten spreads on securities transactions. Tighter spreads and increased competition could make our remaining market making activities less profitable.
+
+We may incur losses in our market making activities in the event of failures of our proprietary pricing model.
+
+Our market making activities are substantially dependent on the accuracy of our proprietary pricing mathematical model, which continuously evaluates and monitors the risks inherent in our portfolio, assimilates market data and reevaluates our outstanding quotes many times per second. Our model is designed to automatically rebalance our positions throughout the trading day to manage risk exposures on our positions in options, futures and the underlying securities. In the event of a flaw in our pricing model and/or a failure in the related software, our pricing model may lead to unexpected and/or unprofitable trades, which may result in material trading losses.
+
+The valuation of the financial instruments we hold may result in large and occasionally anomalous swings in the value of our positions and in our earnings in any period.

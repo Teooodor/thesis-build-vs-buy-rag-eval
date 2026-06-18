@@ -1,0 +1,13 @@
+[Company: AKAMAI TECHNOLOGIES INC | Ticker: AKAM | Filing: 10-K]
+
+Our level of profitability is impacted by our expenses, including direct costs to support our revenue such as bandwidth and co-location costs, which includes energy to power our network. We have observed the following trends related to our profitability in recent years:
+
+• Co-location costs are a significant portion of our cost of revenue. As we continue to build out our new compute locations to provide us with the ability to scale our platform, we have experienced a significant increase in our co-location costs due to the market dynamics driven by the hyperscalers. We have entered into, and expect to continue to enter into, longer term leases that include certain financial commitments. The costs of the financial commitments are expensed ratably over the lease term, and, as a result, in some cases, we are incurring costs in advance of these compute locations being fully utilized. We continue to improve our internal-use software and remain disciplined in managing our hardware deployments, which enables us to use servers more efficiently. We will need to continue to effectively manage our co-location costs to maintain or improve current levels of profitability.
+
+<div align='center'>29</div>
+
+{29}------------------------------------------------
+
+• Network bandwidth costs are also a significant portion of our cost of revenue. We have been able to manage these costs through investment in internal-use software development to improve the performance and efficiency of our network and, more recently, improved pricing on contract renewals with our bandwidth providers. We will need to continue to focus on effectively managing our bandwidth costs to maintain or improve current levels of profitability.
+
+• Network build-out and supporting service costs represent another significant portion of our cost of revenue. These costs include maintenance and supporting services, as well as partner program costs, incurred as we continue to build out our compute platform and maintain our global network, and costs of third-party cloud providers used for some of our operations. We have seen some of these costs increase in recent years as a result of our network expansion, and particularly the build out of our compute platform. While we have previously experienced increased costs from third-party cloud providers, we have been able to manage those costs by migrating to our own compute solutions. We will need to continue to effectively manage our network build-out and supporting service costs in an effort to control costs.

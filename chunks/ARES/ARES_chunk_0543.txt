@@ -1,0 +1,13 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+| Financial Instruments of the Company                        
+ Assets, at fair value                                       
+ Cash equivalents:                                           |     | Level I |           |     | Level II |         |     | Level III |         |     | Investments Measured at NAV |     |     | Total |           |
+|:------------------------------------------------------------|:----|:--------|----------:|:----|:---------|--------:|:----|:----------|--------:|:----|:----------------------------|----:|:----|:------|----------:|
+| Money market funds                                          |     | $       | 1,071,071 |     | $        |       — |     | $         |       — |     | $                           |   — |     | $     | 1,071,071 |
+| Investments:                                                |     |         |           |     |          |         |     |           |         |     |                             |     |     |       |           |
+| Common stock and other equity securities                    |     |         |         — |     |          | 104,037 |     |           | 411,179 |     |                             |   — |     |       |   515,216 |
+| Collateralized loan obligations and fixed income securities |     |         |         — |     |          |       — |     |           |  41,833 |     |                             |   — |     |       |    41,833 |
+| Partnership interests                                       |     |         |         — |     |          |       — |     |           |       — |     |                             | 238 |     |       |       238 |
+| Total investments, at fair value                            |     |         |         — |     |          | 104,037 |     |           | 453,012 |     |                             | 238 |     |       |   557,287 |
+| Derivatives-foreign currency forward contracts              |     |         |         — |     |          |   3,737 |     |           |       — |     |                             |   — |     |       |     3,737 |

@@ -1,0 +1,19 @@
+[Company: SEMPRA | Ticker: SRE | Filing: 10-K]
+
+| EARNINGS PER COMMON SHARE COMPUTATIONS                               
+ (Dollars in millions, except per share amounts; shares in thousands) 
+ Sempra:                                                              
+ Numerator:                                                           |     | Years ended December 31, 
+ 2025                     |         |     | 2024 |         |     | 2023 |         |
+|:---------------------------------------------------------------------|:----|:-------------------------|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Earnings attributable to common shares                               |     | $                        |   1,796 |     | $    |   2,817 |     | $    |   3,030 |
+| Denominator:                                                         |     |                          |         |     |      |         |     |      |         |
+| Weighted-average common shares outstanding for basic EPS(1)          |     |                          | 652,697 |     |      | 633,795 |     |      | 630,296 |
+| Dilutive effect of common shares sold forward                        |     |                          |     209 |     |      |   2,036 |     |      |      96 |
+| Dilutive effect of stock options and RSUs(2)                         |     |                          |     920 |     |      |   2,112 |     |      |   2,341 |
+| Weighted-average common shares outstanding for diluted EPS           |     |                          | 653,826 |     |      | 637,943 |     |      | 632,733 |
+| EPS:                                                                 |     |                          |         |     |      |         |     |      |         |
+| Basic                                                                |     | $                        |    2.75 |     | $    |    4.44 |     | $    |    4.81 |
+| Diluted                                                              |     | $                        |    2.75 |     | $    |    4.42 |     | $    |    4.79 |
+
+(1) Includes fully vested RSUs held in our deferred compensation plan of 500in 2025, 617in 2024 and 717in 2023. These fully vested RSUs are included in weighted-average common shares outstanding for basic EPS because there are no conditions under which the corresponding shares will not be issued.

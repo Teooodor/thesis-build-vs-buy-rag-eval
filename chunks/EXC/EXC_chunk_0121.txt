@@ -1,0 +1,11 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+Discount Rate. The discount rates are determined by developing a spot rate curve based on the yield to maturity of a universe of high-quality bonds with similar maturities to the related pension and OPEB obligations. The spot rates are used to discount the estimated future benefit distribution amounts under the pension and OPEB plans. The discount rate is the single level rate that produces the same result as the spot rate curve. Exelon utilizes an analytical tool developed by its actuaries to determine the discount rates.
+
+Mortality. The mortality assumption is composed of a base table that represents the current expectation of life expectancy of the population adjusted by an improvement scale that attempts to anticipate future improvements in life expectancy. Exelon’s mortality assumption utilizes the SOA 2019 base table (Pri-2012) and MP-2021 improvement scale adjusted to use Proxy SSA ultimate improvement rates.
+
+<div align='center'>50</div>
+
+{56}------------------------------------------------
+
+Sensitivity to Changes in Key Assumptions. The following tables illustrate the effects of changing certain of the actuarial assumptions discussed above, while holding all other assumptions constant:

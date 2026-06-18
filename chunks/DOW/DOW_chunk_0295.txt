@@ -1,0 +1,24 @@
+[Company: DOW INC. | Ticker: DOW | Filing: 10-K]
+
+The following table summarizes the lease-related assets and liabilities recorded in the consolidated balance sheets at December 31, 2025 and 2024:
+
+|                            | Lease Position |                                          | Balance Sheet Classification |   | Dec 31, 2025 |     |   | Dec 31, 2024 |
+|:---------------------------|:---------------|:-----------------------------------------|:-----------------------------|:--|-------------:|:----|:--|-------------:|
+| In millions                |                |                                          |                              |   |              |     |   |              |
+| Assets                     |                |                                          |                              |   |              |     |   |              |
+| Operating lease assets     |                | Operating lease right-of-use assets      |                              | $ |        1,356 |     | $ |        1,268 |
+| Finance lease assets       |                | Property                                 |                              |   |        1,754 |     |   |        1,495 |
+| Finance lease amortization |                | Accumulated depreciation                 |                              |   |         -739 |     |   |         -619 |
+| Total lease assets         |                |                                          |                              | $ |        2,371 |     | $ |        2,144 |
+| Liabilities                |                |                                          |                              |   |              |     |   |              |
+| Current                    |                |                                          |                              |   |              |     |   |              |
+| Operating                  |                | Operating lease liabilities - current    |                              | $ |          340 |     | $ |          318 |
+| Finance                    |                | Long-term debt due within one year       |                              |   |          136 |     |   |          106 |
+| Noncurrent                 |                |                                          |                              |   |              |     |   |              |
+| Operating                  |                | Operating lease liabilities - noncurrent |                              |   |        1,097 |     |   |          984 |
+| Finance                    |                | Long-Term Debt                           |                              |   |          990 |     |   |          833 |
+| Total lease liabilities    |                |                                          |                              | $ |        2,563 |     | $ |        2,241 |
+
+<div align='center'>118</div>
+
+{118}------------------------------------------------

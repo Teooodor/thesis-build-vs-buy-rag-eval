@@ -1,0 +1,18 @@
+[Company: ALIGN TECHNOLOGY INC | Ticker: ALGN | Filing: 10-K]
+
+1 The Weighted Average Amortization Period decreased from 10years to 7years due to an intangible asset with a useful life of 15years becoming fully amortized in 2025.
+
+|                                          |     |    | Weighted Average Amortization Period (in years) |   |    Gross Carrying 
+      Amount as of 
+ December 31, 2024 |     |   |  Accumulated 
+ Amortization |     |   | Accumulated Impairment Loss |     |   |      Net Carrying 
+       Value as of 
+ December 31, 2024 |
+|:-----------------------------------------|:----|---:|:------------------------------------------------|:--|------------------:|:----|:--|-------------:|:----|:--|----------------------------:|:----|:--|------------------:|
+| Existing technology                      |     | 11 |                                                 | $ |           146,651 |     | $ |      -52,238 |     | $ |                           — |     | $ |            94,413 |
+| Customer relationships                   |     | 10 |                                                 |   |            21,500 |     |   |      -10,079 |     |   |                           — |     |   |            11,421 |
+| Trademarks and tradenames                |     | 10 |                                                 |   |            16,600 |     |   |       -9,255 |     |   |                      -4,122 |     |   |             3,223 |
+| Patents                                  |     | 12 |                                                 |   |               480 |     |   |         -280 |     |   |                           — |     |   |               200 |
+|                                          |     |    |                                                 | $ |           185,231 |     | $ |      -71,852 |     | $ |                      -4,122 |     | $ |           109,257 |
+| Foreign currency translation adjustments |     |    |                                                 |   |                   |     |   |              |     |   |                             |     |   |            -5,769 |
+| Total intangible assets, net             |     |    |                                                 |   |                   |     |   |              |     |   |                             |     | $ |           103,488 |

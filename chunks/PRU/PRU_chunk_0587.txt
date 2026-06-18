@@ -1,0 +1,13 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+|                                                  |     |                   |        |     | Net Asset Value      |     | Share price             |     |                             $3 |     |  $1,810 |     |     $779 |     | Increase    |
+| Reinsurance recoverables and deposit receivables |     | $                 |    613 |     | Discounted cash flow |     | Lapse rate(8)           |     |                             1% |     |     50% |     |          |     | Increase    |
+|                                                  |     |                   |        |     |                      |     | Spread over SOFR(9)     |     |                          0.29% |     |   1.71% |     |          |     | Increase    |
+|                                                  |     |                   |        |     |                      |     | Option Budget(13)       |     |                             0% |     |      6% |     |          |     | Decrease    |
+| Liabilities:                                     |     |                   |        |     |                      |     |                         |     |                                |     |         |     |          |     |             |
+| Market risk benefit liabilities(6)               |     | $                 |  4,455 |     | Discounted           
+ cash flow            |     | Lapse rate(8)           |     |                             1% |     |     20% |     |          |     | Decrease    |
+|                                                  |     |                   |        |     |                      |     | Spread over SOFR(9)     |     |                          0.29% |     |   1.71% |     |          |     | Decrease    |
+|                                                  |     |                   |        |     |                      |     | Utilization rate(10)    |     |                            37% |     |     94% |     |          |     | Increase    |
+|                                                  |     |                   |        |     |                      |     | Withdrawal rate         |     | See table footnote (11) below. |     |         |     |          |     |             |
+|                                                  |     |                   |        |     |                      |     | Mortality rate(12)      |     |                             0% |     |     16% |     |          |     | Decrease    |

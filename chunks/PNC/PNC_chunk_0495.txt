@@ -1,0 +1,17 @@
+[Company: PNC FINANCIAL SERVICES GROUP, INC. | Ticker: PNC | Filing: 10-K]
+
+{143}------------------------------------------------
+
+(decreases) in prepayment rates and spread over the benchmark curve would have resulted in lower (higher) fair market value of residential MSRs.
+
+As a benchmark for the reasonableness of our residential MSRs fair value, we obtained opinions of value from independent brokers. These brokers provided a range (+/- 10bps) based upon their own discounted cash flow calculations of our portfolio that reflect conditions in the secondary market and any recently executed servicing transactions. We compare our internally-developed residential MSRs value to the ranges of values received from the brokers. If our residential MSRs fair value falls outside of the brokers’ ranges, management will assess whether a valuation adjustment is warranted. For the periods presented, our residential MSRs value did not fall outside of the brokers’ ranges.
+
+Commercial MSRs
+
+The fair value of commercial MSRs is estimated by using a discounted cash flow model incorporating unobservable inputs for assumptions such as constant prepayment rates, discount rates and other factors. Due to the nature of the unobservable valuation inputs and the limited availability of market pricing, commercial MSRs are classified as Level 3. Significant increases (decreases) in constant prepayment rates and discount rates would have resulted in significantly lower (higher) commercial MSR value determined based on current market conditions and expectations.
+
+Financial Derivatives
+
+Exchange-traded derivatives are valued using quoted market prices and are classified as Level 1. The majority of derivatives that we enter into are executed over-the-counter and are valued using internal models. These derivatives are primarily classified as Level 2, as the readily observable market inputs to these models are validated to external sources, such as industry pricing services, or are corroborated through recent trades, dealer quotes, yield curves, implied volatility or other market-related data. Level 2 financial derivatives are primarily estimated using observable benchmark interest rate swaps to construct projected discounted cash flows.
+
+Financial derivatives that are priced using significant management judgment or assumptions are classified as Level 3. Unobservable inputs related to interest rate contracts include probability of funding of residential mortgage loan commitments and estimated servicing cash flows of commercial and residential mortgage loan commitments. Probability of default and loss severity are the significant unobservable inputs used in the valuation of risk participation agreements. The fair values of Level 3 assets and liabilities related to these interest rate contract financial derivatives as of December 31, 2025 and 2024 are included in the Insignificant Level 3 assets, net of liabilities line item in Table 85 of this Note 14.

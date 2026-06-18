@@ -1,0 +1,21 @@
+[Company: Snap-on Inc | Ticker: SNA | Filing: 10-K]
+
+| Location                      |     | Principal Property Use                    |     | Owned/Leased     |     | Segment*       |
+| U.S. Locations:               |     |                                           |     |                  |     |                |
+| Elkmont, Alabama              |     | Manufacturing                             |     | Owned            |     | SOT            |
+| Conway, Arkansas              |     | Manufacturing and distribution            |     | Owned and leased |     | RS&I           |
+| City of Industry, California  |     | Manufacturing                             |     | Leased           |     | C&I            |
+| San Diego, California         |     | Software development                      |     | Owned            |     | RS&I           |
+| San Jose, California          |     | Software development                      |     | Leased           |     | RS&I           |
+| Tustin, California            |     | Manufacturing and distribution            |     | Leased           |     | C&I            |
+| Columbus, Georgia             |     | Distribution                              |     | Owned            |     | C&I            |
+| Crystal Lake, Illinois        |     | Distribution                              |     | Owned and leased |     | SOT            |
+| Libertyville, Illinois        |     | Financial services                        |     | Leased           |     | FS             |
+| Lincolnshire, Illinois        |     | Software development                      |     | Owned            |     | RS&I           |
+| Algona, Iowa                  |     | Manufacturing and distribution            |     | Owned            |     | SOT            |
+| Louisville, Kentucky          |     | Manufacturing and distribution            |     | Leased           |     | RS&I           |
+| Olive Branch, Mississippi     |     | Distribution                              |     | Owned            |     | SOT            |
+| Carson City, Nevada           |     | Distribution                              |     | Owned and leased |     | SOT            |
+| Murphy, North Carolina        |     | Manufacturing and distribution            |     | Owned and leased |     | C&I            |
+| Richfield, Ohio               |     | Software development                      |     | Owned            |     | RS&I           |
+| Robesonia, Pennsylvania       |     | Distribution                              |     | Owned            |     | SOT            |

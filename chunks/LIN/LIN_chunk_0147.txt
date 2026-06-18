@@ -1,0 +1,16 @@
+[Company: LINDE PLC | Ticker: LIN | Filing: 10-K]
+
+Basic and Diluted earnings per share - Linde plc shareholders is computed by dividing Net income – Linde plc for the period by the weighted average number of either basic or diluted shares outstanding, as follows:
+
+| Numerator (Millions of dollars)                            |     | 2025 |         |     | 2024 |         |     | 2023 |         |
+|:-----------------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net Income – Linde plc                                     |     | $    |   6,898 |     | $    |   6,565 |     | $    |   6,199 |
+| Denominator (Thousands of shares)                          |     |      |         |     |      |         |     |      |         |
+| Weighted average shares outstanding                        |     |      | 468,673 |     |      | 477,998 |     |      | 487,656 |
+| Shares earned and issuable under compensation plans        |     |      |     815 |     |      |     775 |     |      |     535 |
+| Weighted average shares used in basic earnings per share   |     |      | 469,488 |     |      | 478,773 |     |      | 488,191 |
+| Effect of dilutive securities                              |     |      |         |     |      |         |     |      |         |
+| Stock options and awards                                   |     |      |   2,707 |     |      |   3,319 |     |      |   4,099 |
+| Weighted average shares used in diluted earnings per share |     |      | 472,195 |     |      | 482,092 |     |      | 492,290 |
+| Basic Earnings Per Share                                   |     | $    |   14.69 |     | $    |   13.71 |     | $    |   12.70 |
+| Diluted Earnings Per Share                                 |     | $    |   14.61 |     | $    |   13.62 |     | $    |   12.59 |

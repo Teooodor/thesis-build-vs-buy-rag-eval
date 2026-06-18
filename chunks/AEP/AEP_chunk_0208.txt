@@ -1,0 +1,15 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+Accrued unbilled revenues for the Transmission and Distribution Utilities segment were $206 million and $199 million as of December 31, 2025 and 2024, respectively. The changes in unbilled electric utility revenues for AEP’s Transmission and Distribution Utilities segment were $7 million, $8 million and $(30) million for the years ended December 31, 2025, 2024 and 2023, respectively. The changes in unbilled electric revenues are primarily due to changes in weather, rates and usage.
+
+Accrued unbilled revenues for the Generation & Marketing segment were $159 million and $121 million as of December 31, 2025 and 2024, respectively. The changes in unbilled electric utility revenues for AEP’s Generation & Marketing segment were $38 million, $10 million and $2 million for the years ended December 31, 2025, 2024 and 2023, respectively.
+
+Assumptions and Approach Used
+
+For each Registrant except AEPTCo, the monthly estimate for unbilled revenues is based upon a primary computation of net generation (generation plus purchases less sales) less the current month’s billed KWhs and estimated line losses, plus the prior month’s unbilled KWhs. However, due to the potential for meter reading issues, meter drift and other anomalies, a secondary computation is made, based upon an allocation of billed KWhs to the current month and previous month, on a billing cycle-by-cycle basis, and by dividing the current month aggregated result by the billed KWhs. The two methodologies are evaluated to confirm that they are not statistically different.
+
+For AEP’s Generation & Marketing segment, management calculates unbilled revenues based on a primary computation of load as provided by PJM less the current month’s billed KWhs and estimated line losses, plus the prior month’s unbilled KWhs. However, due to the potential for meter reading issues, meter drift and other anomalies, a secondary computation is made, based upon using the most recent historic daily activity on a per contract basis. The two methodologies are evaluated to confirm that they are not statistically different.
+
+Effect if Different Assumptions Used
+
+For each Registrant except AEPTCo, if the two methodologies used to estimate unbilled revenue are statistically different, a limiter adjustment is made to bring the primary computation within one standard deviation of the secondary computation.

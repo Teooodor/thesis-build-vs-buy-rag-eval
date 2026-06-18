@@ -1,0 +1,19 @@
+[Company: TAPESTRY, INC. | Ticker: TPR | Filing: 10-K]
+
+|                                   |     |           | June 28, 2025 |     |   | June 29, 2024 |     |                                                |
+|:----------------------------------|:----|:----------|--------------:|:----|:--|--------------:|:----|:-----------------------------------------------|
+|                                   |     | -millions |               |     |   |               |     |                                                |
+| Assets:                           |     |           |               |     |   |               |     |                                                |
+| Operating leases                  |     | $         |       1,331.0 |     | $ |       1,314.4 |     | Operating lease right-of-use assets            |
+| Finance leases                    |     |           |             — |     |   |           0.6 |     | Property and equipment, net                    |
+| Total lease assets                |     | $         |       1,331.0 |     | $ |       1,315.0 |     |                                                |
+| Liabilities:                      |     |           |               |     |   |               |     |                                                |
+| Operating leases:                 |     |           |               |     |   |               |     |                                                |
+| Current lease liabilities         |     | $         |         299.0 |     | $ |         299.7 |     | Current portion of operating lease liabilities |
+| Long-term lease liabilities       |     |           |       1,205.6 |     |   |       1,224.2 |     | Long-term operating lease liabilities          |
+| Total operating lease liabilities |     | $         |       1,504.6 |     | $ |       1,523.9 |     |                                                |
+| Finance leases:                   |     |           |               |     |   |               |     |                                                |
+| Current lease liabilities         |     | $         |             — |     | $ |           1.2 |     | Accrued liabilities                            |
+| Long-term lease liabilities       |     |           |             — |     |   |             — |     | Other liabilities                              |
+| Total finance lease liabilities   |     | $         |             — |     | $ |           1.2 |     |                                                |
+| Total lease liabilities           |     | $         |       1,504.6 |     | $ |       1,525.1 |     |                                                |

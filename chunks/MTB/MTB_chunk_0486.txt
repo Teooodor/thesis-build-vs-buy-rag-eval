@@ -1,0 +1,15 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+The computations of diluted earnings per common share follow:
+
+|                                                                                      | (Dollars in millions, except per share, shares in thousands) | Year Ended December 31, |    2025 |     |   |  2024 |         |     |   |  2023 |         |
+|:-------------------------------------------------------------------------------------|:-------------------------------------------------------------|:------------------------|--------:|:----|:--|------:|--------:|:----|:--|------:|--------:|
+| Net income available to common equity                                                |                                                              | $                       |   2,705 |     | $ | 2,454 |         |     | $ | 2,641 |         |
+| Less: Income attributable to unvested stock-based compensation awards                |                                                              |                         |      -6 |     |   |    -5 |         |     |   |    -5 |         |
+| Net income available to common shareholders                                          |                                                              | $                       |   2,699 |     | $ | 2,449 |         |     | $ | 2,636 |         |
+| Adjusted weighted-average shares outstanding:                                        |                                                              |                         |         |     |   |       |         |     |   |       |         |
+| compensation awards                                                                  |                                                              |                         | 158,198 |     |   |       | 166,806 |     |   |       | 166,662 |
+| Less: Unvested stock-based compensation awards                                       |                                                              |                         |    -323 |     |   |       |    -327 |     |   |       |    -301 |
+| Plus: Incremental shares from assumed conversion of  stock-based compensation awards |                                                              |                         |     916 |     |   |       |     840 |     |   |       |     641 |
+| Adjusted weighted-average shares outstanding                                         |                                                              |                         | 158,791 |     |   |       | 167,319 |     |   |       | 167,002 |
+| Diluted earnings per common share                                                    |                                                              | $                       |   17.00 |     | $ | 14.64 |         |     | $ | 15.79 |         |

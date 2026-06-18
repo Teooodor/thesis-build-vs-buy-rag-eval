@@ -1,0 +1,15 @@
+[Company: Arthur J. Gallagher & Co. | Ticker: AJG | Filing: 10-K]
+
+During a cybersecurity incident, we might have to take our systems offline, which could interfere with services to our clients or damage our reputation. While we endeavor to design and implement technologies, controls, policies and procedures to identify such incidents as quickly as possible, any response could take substantial time, and there may be extensive delays before we obtain full and reliable information. During such time we would not necessarily know the extent of the harm or how best to remediate it, and certain errors or actions could be repeated or compounded before they are discovered and remediated, all of which may further increase the costs and consequences of such incident. Any of these losses may not be insured against or be fully covered by insurance we maintain. Further, we cannot ensure that our and our third-party vendors’ existing insurance coverage will continue to be available on acceptable terms or at all. Certain
+
+<div align='center'>23</div>
+
+{24}------------------------------------------------
+
+regulations and contractual obligations require us to inform regulators, clients or affected persons in the event of a breach of confidential, personal or proprietary information on our or our third-party vendors’ systems, which we may need to deliver before we fully understand the impact of such breach resulting in damage to our reputation and our relationship with regulators and clients.
+
+In addition, the competition for talent is high in the cybersecurity and privacy space, and we may not be able to hire, develop or retain suitable talent that we need to be capable of minimizing, identifying, mitigating or remediating these risks.
+
+With respect to our commercial arrangements with third-party vendors, we have processes designed to require third party IT outsourcing, offsite storage and other vendors to agree to maintain certain standards with respect to their storage, protection and transfer of confidential, personal and proprietary information. However, we have limited control over their security, privacy and data governance practices so there can be no assurance that we can prevent, mitigate, or remediate a potential failure of those standards and we remain at risk of a cyber or data incident due to the intentional or unintentional non-compliance by a vendor’s employee or agent, the breakdown of a vendor’s processes, or a cybersecurity incident involving vendor’s information systems. We cannot ensure that any provisions in our agreements with these vendors would be enforceable or adequate or would otherwise protect us from any liability in connection with these incidents. See also “Our business or reputation could be harmed by our reliance on third-party providers.”
+
+Any of the foregoing may have a material adverse effect on our business, financial condition and reputation.

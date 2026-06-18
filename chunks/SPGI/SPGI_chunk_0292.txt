@@ -1,0 +1,19 @@
+[Company: S&P Global Inc. | Ticker: SPGI | Filing: 10-K]
+
+{114}------------------------------------------------
+
+#### Table of Contents
+Accumulated Other Comprehensive Loss
+
+The following table summarizes the changes in the components of accumulated other comprehensive loss for the year ended December 31, 2025:
+
+| (in millions)                                                                        |     | Foreign Currency Translation Adjustments |      |     |   |     | Pension and Postretirement Benefit Plans |      |     |   |     | Unrealized Gain (Loss) 
+ on Cash Flow Hedges3   |    |     |   |     | Accumulated Other Comprehensive Loss |      |
+|:-------------------------------------------------------------------------------------|:----|:-----------------------------------------|-----:|:----|--:|:----|:-----------------------------------------|-----:|:----|--:|:----|:-----------------------|---:|:----|--:|:----|:-------------------------------------|-----:|
+| Balance as of December 31, 2024                                                      |     | $                                        | -609 |     |   |     | $                                        | -372 |     |   |     | $                      | 98 |     |   |     | $                                    | -883 |
+| Other comprehensive income (loss) before reclassifications                           |     |                                          |  202 |     | 1 |     |                                          |  -18 |     |   |     |                        | -2 |     |   |     |                                      |  182 |
+| Reclassifications from accumulated other comprehensive income (loss) to net earnings |     |                                          |    4 |     |   |     |                                          |    4 |     | 2 |     |                        | -4 |     | 3 |     |                                      |    4 |
+| Net other comprehensive income (loss)                                                |     |                                          |  206 |     |   |     |                                          |  -14 |     |   |     |                        | -6 |     |   |     |                                      |  186 |
+| Balance as of December 31, 2025                                                      |     | $                                        | -403 |     |   |     | $                                        | -386 |     |   |     | $                      | 92 |     |   |     | $                                    | -697 |
+
+1 Includes an unrealized loss related to our cross currency swaps. See Note 6 – Derivative Instruments for additional detail of items recognized in accumulated other comprehensive loss.

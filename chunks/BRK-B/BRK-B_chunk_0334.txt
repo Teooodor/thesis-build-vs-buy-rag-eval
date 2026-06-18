@@ -1,0 +1,19 @@
+[Company: BERKSHIRE HATHAWAY INC | Ticker: BRK-B | Filing: 10-K]
+
+| Plan assets                                                 |     | 2025 |        |   |     | 2024 |        |   |
+|:------------------------------------------------------------|:----|:-----|-------:|:--|:----|:-----|-------:|:--|
+| Balance at the beginning of the year                        |     | $    | 14,180 |   |     | $    | 13,379 |   |
+| Employer contributions                                      |     |      |    108 |   |     |      |    111 |   |
+| Benefits paid                                               |     |      | (1,084 | ) |     |      |   (810 | ) |
+| Settlements paid                                            |     |      |   (115 | ) |     |      |   (354 | ) |
+| Actual return on plan assets                                |     |      |    319 |   |     |      |  1,909 |   |
+| Other                                                       |     |      |    185 |   |     |      |    (55 | ) |
+| Balance at the end of the year                              |     | $    | 13,593 |   |     | $    | 14,180 |   |
+| Projected benefit obligations                               |     |      |        |   |     |      |        |   |
+| Balance at the beginning of the year                        |     | $    | 11,720 |   |     | $    | 12,767 |   |
+| Service cost                                                |     |      |     95 |   |     |      |    107 |   |
+| Interest cost                                               |     |      |    627 |   |     |      |    617 |   |
+| Benefits paid                                               |     |      | (1,084 | ) |     |      |   (810 | ) |
+| Settlements paid                                            |     |      |   (115 | ) |     |      |   (354 | ) |
+| Actuarial (gains) losses and other                          |     |      |    296 |   |     |      |   (607 | ) |
+| Balance at the end of the year                              |     | $    | 11,539 |   |     | $    | 11,720 |   |

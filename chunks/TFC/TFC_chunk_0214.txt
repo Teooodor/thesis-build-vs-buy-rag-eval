@@ -1,0 +1,16 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Table 23: Activity in ACL    | (Dollars in millions) | Year Ended December 31, |     |   |   2025 |     |   |   2024 |     |   |   2023 |
+|:-----------------------------|:----------------------|:------------------------|:----|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| Balance, beginning of period |                       |                         |     | $ |  5,161 |     | $ |  5,093 |     | $ |  4,649 |
+| Provision for credit losses  |                       |                         |     |   |  1,894 |     |   |  1,870 |     |   |  2,109 |
+| Charge-offs:                 |                       |                         |     |   |        |     |   |        |     |   |        |
+| Commercial and industrial    |                       |                         |     |   |   -461 |     |   |   -395 |     |   |   -390 |
+| CRE                          |                       |                         |     |   |   -147 |     |   |   -316 |     |   |   -166 |
+| Commercial construction      |                       |                         |     |   |      — |     |   |      — |     |   |     -5 |
+| Residential mortgage         |                       |                         |     |   |     -6 |     |   |     -3 |     |   |    -10 |
+| Home equity                  |                       |                         |     |   |    -10 |     |   |     -9 |     |   |    -10 |
+| Indirect auto                |                       |                         |     |   |   -591 |     |   |   -591 |     |   |   -531 |
+| Other consumer               |                       |                         |     |   |   -633 |     |   |   -606 |     |   |   -477 |
+| Student                      |                       |                         |     |   |      — |     |   |      — |     |   |   -108 |
+| Credit card                  |                       |                         |     |   |   -260 |     |   |   -296 |     |   |   -223 |

@@ -1,0 +1,13 @@
+[Company: BERKSHIRE HATHAWAY INC | Ticker: BRK-B | Filing: 10-K]
+
+| Expected future policy benefits:                               | Annuities 
+ 2025      |        |   |     | 2024 |        |   |     | Life and health 
+ 2025            |         |   |     | 2024 |         |   |
+|:---------------------------------------------------------------|:----------|-------:|:--|:----|:-----|-------:|:--|:----|:----------------|--------:|:--|:----|:-----|--------:|:--|
+| Balance at the beginning of the year                           | $         | 10,276 |   |     | $    | 11,212 |   |     | $               |  43,784 |   |     | $    |  52,665 |   |
+| Balance at the beginning of the year - original discount rates |           | 11,757 |   |     |      | 11,681 |   |     |                 |  55,170 |   |     |      |  65,871 |   |
+| Effects of cash flow assumption changes                        |           |     21 |   |     |      |      — |   |     |                 |      80 |   |     |      |    (348 | ) |
+| Effects of actual versus expected experience                   |           |    (14 | ) |     |      |      3 |   |     |                 |   1,161 |   |     |      | (12,711 | ) |
+| Change in benefits, net                                        |           |   (499 | ) |     |      |   (478 | ) |     |                 |   2,138 |   |     |      |   1,991 |   |
+| Interest accrual                                               |           |    557 |   |     |      |    550 |   |     |                 |   1,362 |   |     |      |   1,234 |   |
+| Foreign currency effect                                        |           |    108 |   |     |      |      1 |   |     |                 |   1,336 |   |     |      |    (867 | ) |

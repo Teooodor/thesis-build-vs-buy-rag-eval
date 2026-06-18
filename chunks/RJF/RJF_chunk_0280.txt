@@ -1,0 +1,16 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+{104}------------------------------------------------
+
+| RAYMOND JAMES FINANCIAL, INC. AND SUBSIDIARIES 
+ Notes to Consolidated Financial Statements     |     | Index |
+
+Held for investment bank loans
+
+Raymond James Bank: The allowance for credit losses for the C&I, CRE, REIT, residential mortgage, and tax-exempt portfolio segments is estimated using credit risk models that project a probability of default (“PD”), which is then multiplied by the loss given default (“LGD”) and the estimated exposure at default (“EAD”) at the loan-level for every period remaining in the loan’s expected life, including the maturity period. Historical information, combined with macroeconomic variables, are used in estimating the PD, LGD and EAD. Our credit risk models consider several factors when estimating the expected credit losses which may include, but are not limited to, financial performance and position, estimated prepayments, geographic location, industry or sector type, debt type, loan size, capital structure, initial risk levels and the economic outlook. Additional factors considered by the residential mortgage model include FICO scores and loan-to-value (“LTV”) ratios.
+
+TriState Capital Bank: The allowance for credit losses utilizes a lifetime or cumulative loss rate methodology, which identifies macroeconomic factors and asset-specific characteristics correlated with credit loss experience including loan age, loan type, and leverage. The lifetime loss rate is applied to the amortized cost of the loan and builds on default and recovery probabilities by utilizing pool-specific historical loss rates. These pool-specific historical loss rates may be adjusted for forecasted macroeconomic variables and other factors such as differences in underwriting standards, portfolio mix, or when historical asset terms do not reflect the contractual terms of the financial assets. Each quarter, the relevancy of historical loss information is assessed and management considers any necessary adjustments. Loss rates are based on historical averages for each loan pool, adjusted to reflect the impact of a single, forward-looking forecast of certain macroeconomic variables, including GDP, unemployment rates, corporate bond credit spreads, and commercial property values, which management considers to be both reasonable and supportable.
+
+See Note 7 for additional information about our bank loans, including credit quality indicators considered in developing the allowance for credit losses.
+
+Unfunded lending commitments

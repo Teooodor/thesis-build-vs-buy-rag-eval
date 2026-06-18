@@ -1,0 +1,12 @@
+[Company: REALTY INCOME CORP | Ticker: O | Filing: 10-K]
+
+| Derivatives in Cash Flow Hedging Relationships             |     | Location of (Decrease) Increase Recognized in Income |     | Years ended December 31, |     | 2025 |         |     | 2024 |        |     | 2023 |        |
+|:-----------------------------------------------------------|:----|:-----------------------------------------------------|:----|:-------------------------|:----|:-----|--------:|:----|:-----|-------:|:----|:-----|-------:|
+| Interest rate swaps                                        |     | Interest                                             |     |                          |     | $    |  10,053 |     | $    | 31,385 |     | $    | 15,794 |
+| Foreign currency forwards                                  |     | Foreign currency and derivative (loss) gain, net     |     |                          |     |      | -12,542 |     |      |  3,831 |     |      |  4,251 |
+| Interest rate swaptions                                    |     | Interest                                             |     |                          |     |      |     296 |     |      |    -13 |     |      | -6,859 |
+| Total derivatives in cash flow hedging relationships       |     |                                                      |     |                          |     | $    |  -2,193 |     | $    | 35,203 |     | $    | 13,186 |
+| Derivatives in Fair Value Hedging Relationships            |     |                                                      |     |                          |     |      |         |     |      |        |     |      |        |
+| Cross-currency swaps - Fair Value                          |     | Foreign currency and derivative (loss) gain, net     |     |                          |     | $    |    -404 |     | $    |  1,806 |     | $    |  1,415 |
+| Total derivatives in fair value hedging relationships      |     |                                                      |     |                          |     | $    |    -404 |     | $    |  1,806 |     | $    |  1,415 |
+| Derivatives in Net Investment Hedging Relationships        |     |                                                      |     |                          |     |      |         |     |      |        |     |      |        |

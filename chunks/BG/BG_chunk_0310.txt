@@ -1,0 +1,15 @@
+[Company: Bunge Global SA | Ticker: BG | Filing: 10-K]
+
+|                                         | (US$ in millions) |                                                                                     |     |   | December 31, 2025 |     |   | December 31, 2024 |     |     | Unit of 
+ Measure |            |
+|:----------------------------------------|:------------------|:------------------------------------------------------------------------------------|:----|:--|------------------:|:----|:--|------------------:|:----|:----|:--------|:-----------|
+| Hedging instrument type:                |                   |                                                                                     |     |   |                   |     |   |                   |     |     |         |            |
+| Fair value hedges of interest rate risk |                   |                                                                                     |     |   |                   |     |   |                   |     |     |         |            |
+|                                         |                   | Interest rate swap - notional amount                                                |     | $ |             6,500 |     | $ |             4,900 |     |     |         | $ Notional |
+|                                         |                   | Cumulative adjustment to long-term debt from active application of hedge accounting |     | $ |              -108 |     | $ |              -246 |     |     |         | $ Notional |
+|                                         |                   | Carrying value of hedged debt                                                       |     | $ |             6,321 |     | $ |             4,600 |     |     |         | $ Notional |
+| Cash flow hedges of currency risk       |                   |                                                                                     |     |   |                   |     |   |                   |     |     |         |            |
+|                                         |                   | Foreign currency forward - notional amount                                          |     | $ |                86 |     | $ |                 — |     |     |         | $ Notional |
+|                                         |                   | Foreign currency option - notional amount                                           |     | $ |                84 |     | $ |               120 |     |     |         | $ Notional |
+|                                         |                   | Cross currency swaps - notional amount                                              |     | $ |               588 |     | $ |                 — |     |     |         | $ Notional |
+|                                         |                   | Carrying value of hedged debt under the cross currency swap                         |     | $ |               556 |     | $ |                 — |     |     |         | $ Notional |

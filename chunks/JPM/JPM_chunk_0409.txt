@@ -1,0 +1,27 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+2025 compared with 2024 Average Total VaR decreased by $7 million for the year ended December 31, 2025 when compared with the prior year driven by decreased exposure to Visa Class C common shares in Corporate VaR and market volatility rolling out of the one-year historical look-back period in the foreign exchange and fixed income risk types. This decrease was predominantly offset by increased risk exposure in the commodities and equities risk types.
+
+| 136 |     | JPMorgan Chase & Co./2025 Form 10-K |
+
+{138}------------------------------------------------
+
+The following graph presents daily Risk Management VaR for the four trailing quarters. The movements in the first quarter of 2025 were due to a client-driven equity position that has since matured.
+
+### Daily Risk Management VaR
+| First Quarter 
+ 2025          |     | Second Quarter 
+ 2025           |     | Third Quarter 
+ 2025          |     | Fourth Quarter 
+ 2025           |
+
+| JPMorgan Chase & Co./2025 Form 10-K |     | 137 |
+
+{139}------------------------------------------------
+
+#### Management’s discussion and analysis
+
+#### VaR backtesting
+The Firm performs daily VaR model backtesting, which compares the daily Risk Management VaR results with the daily gains and losses that are utilized for VaR backtesting purposes. The gains and losses depicted in the chart below do not reflect the Firm’s reported revenue as they exclude certain components of total net revenue, such as those associated with the execution of new transactions (i.e., intraday client-driven trading and intraday risk management activities), fees, commissions, other valuation adjustments and net interest income. These excluded components of total net revenue may more than offset the backtesting gain or loss on a particular day. The definition of backtesting gains and losses above is consistent with the requirements for backtesting under Basel III capital rules.
+
+A backtesting exception occurs when the daily backtesting loss exceeds the daily Risk Management VaR for the prior day. Under the Firm’s Risk Management VaR methodology, assuming current changes in market values are consistent with the historical changes used in the simulation, the Firm would expect to incur VaR backtesting exceptions five times every 100 trading days on average. The number of VaR backtesting exceptions observed can differ from the statistically expected number of backtesting exceptions if the current level of market volatility is materially different from the level of market volatility during the 12 months of historical data used in the VaR calculation.

@@ -1,0 +1,27 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Intangible Assets by Type
+
+| $ in millions          
+ At December 31, 2025   |     | Non-amortizable 
+ Gross           
+ Carrying        
+ Amount          |       |     | Amortizable 
+ Gross       
+ Carrying    
+ Amount      |       |     | Accumulated  
+ Amortization |       |
+|:-----------------------|:----|:----------------|------:|:----|:------------|------:|:----|:-------------|------:|
+| Management contracts   |     | $               | 2,117 |     | $           |   235 |     | $            |   100 |
+| Customer relationships |     |                 |     — |     |             | 4,746 |     |              | 1,514 |
+| Trade names            |     |                 |     — |     |             |   766 |     |              |   259 |
+| Other                  |     |                 |     — |     |             |    28 |     |              |     9 |
+| Total                  |     | $               | 2,117 |     | $           | 5,775 |     | $            | 1,882 |
+| At December 31, 2024   |     |                 |       |     |             |       |     |              |       |
+| Management contracts   |     |                 | 2,112 |     |             |   245 |     |              |    93 |
+| Customer relationships |     |                 |     — |     |             | 8,746 |     |              | 5,121 |
+| Trade names            |     |                 |     — |     |             |   769 |     |              |   223 |
+| Other                  |     |                 |     — |     |             |    26 |     |              |     8 |
+| Total                  |     | $               | 2,112 |     | $           | 9,786 |     | $            | 5,445 |
+
+Intangible Assets Estimated Future Amortization Expense

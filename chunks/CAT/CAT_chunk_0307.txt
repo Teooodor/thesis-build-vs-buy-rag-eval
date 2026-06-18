@@ -1,0 +1,17 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+| (Millions of dollars)                              
+ Foreign currency translation                       |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:---------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Beginning balance                                  |     | $    | -2,310 |     | $    | -1,782 |     | $    | -2,328 |
+| Gains (losses) on foreign currency translation     |     |      |    559 |     |      |   -535 |     |      |     32 |
+| Less: Tax provision /(benefit)                     |     |      |      2 |     |      |     21 |     |      |    -21 |
+| Net gains (losses) on foreign currency translation |     |      |    557 |     |      |   -556 |     |      |     53 |
+| (Gains) losses reclassified to earnings            |     |      |      — |     |      |     28 |     |      |    493 |
+| Less: Tax provision /(benefit)                     |     |      |      — |     |      |      — |     |      |      — |
+| Net (gains) losses reclassified to earnings        |     |      |      — |     |      |     28 |     |      |    493 |
+| Other comprehensive income (loss), net of tax      |     |      |    557 |     |      |   -528 |     |      |    546 |
+| Ending balance                                     |     | $    | -1,753 |     | $    | -2,310 |     | $    | -1,782 |
+| Pension and other postretirement benefits          |     |      |        |     |      |        |     |      |        |
+| Beginning balance                                  |     | $    |    -61 |     | $    |    -49 |     | $    |    -39 |
+| Current year prior service credit (cost)           |     |      |     -7 |     |      |      — |     |      |      1 |

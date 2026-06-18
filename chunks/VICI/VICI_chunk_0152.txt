@@ -1,0 +1,12 @@
+[Company: VICI PROPERTIES INC. | Ticker: VICI | Filing: 10-K]
+
+We use industry standard practices to estimate both the value assigned to the land and building property components upon acquisition and the unguaranteed residual value of such components, including comparable sales and replacement cost analyses. Although we believe our estimate of both the value assigned to the land and building property components upon acquisition and the unguaranteed residual value of such components is reasonable, no assurance can be given that such amounts will be correct. In particular a change in the estimates could have a material impact on the lease classification determination and the timing and amount of income recognized over the life of the lease.
+
+<div align='center'>55</div>
+
+{59}------------------------------------------------
+
+#### Allowance for Credit Losses
+ASC 326 “Financial Instruments-Credit Losses” (“ASC 326”) requires that we measure and record current expected credit losses (“CECL”) for the majority of our investments, the scope of which includes our Investments in leases - sales-type, Investments in leases - financing receivables and Investments in loans. We have elected to use a discounted cash flow model to estimate the Allowance for credit losses, or CECL allowance for our leases. This model requires us to develop cash flows that project estimated credit losses over the life of the lease and discount these cash flows at the investment’s effective interest rate. We then record a CECL allowance equal to the difference between the amortized cost basis of the investment and the present value of the expected credit loss cash flows.
+
+Expected losses within our cash flows are determined by estimating the probability of default (“PD”) and loss given default (“LGD”) of our tenants and their parent guarantors over the life of each individual lease or financial asset. The PD and LGD are estimated during a reasonable and supportable period for which we believe we are able to estimate future economic conditions (the “R&S Period”) and a long-term period for which we revert to long-term historical averages (the “Long-Term Period”). We are unable to use our historical data to estimate losses as we have no loss history to date.

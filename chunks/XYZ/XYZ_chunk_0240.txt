@@ -1,0 +1,8 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+| Long-term debt securities:  |     |                   |         |     |                        |       |     |                         |      |     |            |         |
+| U.S. agency securities      |     | $                 |  49,017 |     | $                      |    23 |     | $                       |  -10 |     | $          |  49,030 |
+| Corporate bonds             |     |                   | 195,035 |     |                        |   693 |     |                         | -384 |     |            | 195,344 |
+| Municipal securities        |     |                   |   4,592 |     |                        |     4 |     |                         | -251 |     |            |   4,345 |
+| U.S. government securities  |     |                   | 222,164 |     |                        | 1,218 |     |                         | -124 |     |            | 223,258 |
+| Total                       |     | $                 | 470,808 |     | $                      | 1,938 |     | $                       | -769 |     | $          | 471,977 |

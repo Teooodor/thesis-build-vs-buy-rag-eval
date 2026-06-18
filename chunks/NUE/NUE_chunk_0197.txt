@@ -1,0 +1,14 @@
+[Company: NUCOR CORP | Ticker: NUE | Filing: 10-K]
+
+| Sales                                                                       |     | 2024        
+ Steel Mills |        |     | Steel Products |        |     | Raw Materials |        |     | Totals |         |   |
+|:----------------------------------------------------------------------------|:----|:------------|-------:|:----|:---------------|-------:|:----|:--------------|-------:|:----|:-------|--------:|:--|
+| Net sales to external customers                                             |     | $           | 18,734 |     | $              | 10,085 |     | $             |  1,915 |     | $      |  30,734 |   |
+| Intercompany sales                                                          |     |             |  4,309 |     |                |    553 |     |               |  9,312 |     |        |  14,174 |   |
+| Total Sales                                                                 |     |             | 23,043 |     |                | 10,638 |     |               | 11,227 |     |        |  44,908 |   |
+| Reconciliation of Sales                                                     |     |             |        |     |                |        |     |               |        |     |        |         |   |
+| Elimination of intercompany sales                                           |     |             |        |     |                |        |     |               |        |     |        | (14,174 | ) |
+| Net sales to external customers                                             |     |             |        |     |                |        |     |               |        |     |        |  30,734 |   |
+| Less:                                                                       |     |             |        |     |                |        |     |               |        |     |        |         |   |
+| Cost of products sold                                                       |     |             | 20,766 |     |                |  8,644 |     |               | 11,028 |     |        |  40,438 |   |
+| Other segment items                                                         |     |             |     51 |     |                |    398 |     |               |    159 |     |        |     608 |   |

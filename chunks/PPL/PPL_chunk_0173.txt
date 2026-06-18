@@ -1,0 +1,21 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Actuarial assumption           
+ PPL                            |     | Increase (Decrease) 
+ Defined Benefit     
+ Asset               |     |     |     | (Increase) Decrease 
+ Defined Benefit     
+ Liabilities         |     |     |     | (Increase) Decrease 
+ AOCI                
+ (pre-tax)           |    |     |     | Increase (Decrease) 
+ Net Regulatory      
+ Assets              |    |     |     | Increase (Decrease) 
+ Defined Benefit     
+ Costs               |    |
+|:-------------------------------|:----|:--------------------|----:|:----|:----|:--------------------|----:|:----|:----|:--------------------|---:|:----|:----|:--------------------|---:|:----|:----|:--------------------|---:|
+| Discount rates                 |     | $                   | -17 |     |     | $                   | -73 |     |     | $                   | 26 |     |     | $                   | 64 |     |     | $                   |  4 |
+| Expected return on plan assets |     |                     |     | n/a |     |                     |     | n/a |     |                     |    | n/a |     |                     |    | n/a |     |                     | 10 |
+| Rate of compensation increase  |     |                     |  -2 |     |     |                     |  -6 |     |     |                     |  2 |     |     |                     |  6 |     |     |                     |  1 |
+| PPL Electric                   |     |                     |     |     |     |                     |     |     |     |                     |    |     |     |                     |    |     |     |                     |    |
+| Discount rates                 |     |                     |   — |     |     |                     | -31 |     |     |                     |  — |     |     |                     | 31 |     |     |                     |  1 |
+| Expected return on plan assets |     |                     |     | n/a |     |                     |     | n/a |     |                     |  — |     |     |                     |    | n/a |     |                     |  3 |

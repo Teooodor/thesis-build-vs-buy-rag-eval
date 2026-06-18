@@ -1,0 +1,23 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+__________
+
+(a) Our balances include unrestricted assets f or current UEC assets of $ 17million and $ 22million, disclosed within other current assets in the table above and noncurrent UEC assets of $ 116million and $ 133million, disclosed within other noncurrent assets in the table above as of December 31, 2025 and 2024, respectively.
+
+<div align='center'>159</div>
+
+{163}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, unless otherwise noted)</div>
+
+Note 21 — Variable Interest Entities
+
+As of December 31, 2025 and 2024, our consolidated VIEs included the following:
+
+| Consolidated VIE or VIE groups:                                                                                                                                                              |     | Reason entity is a VIE:                                                                                                              |     | Reason we are the primary beneficiary: |
+| CRP - A collection of wind and solar project entities. We have a51% equity ownership in CRP. See additional discussion below.                                                                |     | Similar structure to a limited partnership and the limited partners do not have kick-out rights with respect to the general partner. |     | We conduct the operational activities. |
+| Bluestem Wind Energy Holdings, LLC - A Tax Equity structure which is consolidated by CRP.                                                                                                    |     | Similar structure to a limited partnership and the limited partners do not have kick-out rights with respect to the general partner. |     | We conduct the operational activities. |
+| Antelope Valley - A solar generating facility, which is100% owned by us. Antelope Valley sells all of its output to PG&E through a PPA.                                                      |     | The PPA contract absorbs variability through a performance guarantee.                                                                |     | We conduct all activities.             |
+| NER - A bankruptcy remote, special purpose entity which is100% owned by us, which purchases certain of our customer accounts receivable arising from the sale of retail electricity.         
+ NER’s assets will be available first and foremost to satisfy the claims of the creditors of NER. Refer to Note 7 —Accounts Receivable for additional information on the sale of receivables. |     | Equity capitalization is insufficient to support its operations.                                                                     |     | We conduct all activities.             |

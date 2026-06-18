@@ -1,0 +1,13 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+We rely on a number of third-party payment service providers, including payment card networks, banks, payment processors, and payment gateways, to link us to payment card and bank clearing networks to process payments made by our guests and to remit payments to hosts on our platform. If these providers, some of whom are the sole providers of their particular service, become unable or unwilling to offer services on acceptable terms or at all, our business could be disrupted, requiring us to find alternatives providers and they may not be able to be replaced in a timely manner, or at all, or on favorable terms. Transitioning to new providers would demand significant resources and might not be well-received by users, potentially leading to losses and necessitating payments to hosts from our funds, which could materially adversely affect our business, results of operations, and financial condition.
+
+In addition, the software and services from these providers may fail to meet our expectations, contain errors or vulnerabilities, be compromised, or experience outages, all of which could impact our ability to process payments, make timely payments to hosts, or comply with regulatory requirements, which could deter users and harm our reputation, possibly leading to regulatory scrutiny, investigations, or enforcement action. Agreements with providers may even allow them to hold our cash as a reserve under certain conditions, such as adverse business changes, which could materially affect our business, results of operations, and financial condition.
+
+<div align='center'>11</div>
+
+{13}------------------------------------------------
+
+For certain payment methods, including credit and debit cards, we pay interchange and other fees, and such fees result in significant costs. Payment card networks may impose special fees or assessments on any transaction that accesses their network. Our payment card processors have the right to pass any increases in interchange fees, assessments or special fees on to us. Such interchange and other fees may increase over time and raise our operating costs and lower profitability.
+
+Credit card transactions result in higher fees to us than transactions made through debit cards. Any material increase in interchange fees in the United States or other geographies, including as a result of changes in interchange fee limitations imposed by law in some geographies, or other network fees or assessments, or a shift from payment with debit cards to credit cards among our guests could increase our operating costs and materially adversely affect our business, results of operations, and financial condition.

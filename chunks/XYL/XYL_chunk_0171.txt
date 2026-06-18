@@ -1,0 +1,21 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+Property, Plant and Equipment
+
+These assets are recorded at historical cost and are depreciated using the straight-line method of depreciation over the estimated useful lives as follows:
+
+|                                    |     | Estimated Life |
+| Buildings and improvements         |     | 5to40years     |
+| Machinery and equipment            |     | 2to10years     |
+| Furniture and fixtures             |     | 3to7years      |
+| Equipment held for lease or rental |     | 2to16years     |
+
+Leasehold improvements are depreciated over the shorter of their estimated useful life or the term of the lease. Costs related to maintenance and repairs that do not prolong the assets' useful lives are expensed as incurred.
+
+Leases
+
+We determine if an arrangement is a lease at inception. We have recorded right of use (“ROU”) assets and liabilities for lease arrangements that are reasonably certain to extend beyond 12 months. ROU assets represent our right to use an underlying asset for the lease term and lease liabilities represent our obligation to make lease payments under the lease. ROU assets and liabilities are recognized at lease commencement date based on the present value of lease payments over the lease term. The implicit rate within our leases is generally not determinable, and we use our incremental borrowing rate at the lease commencement date to determine the net present value of lease payments. The determination of the appropriate incremental borrowing rate requires judgment. We determine the appropriate incremental borrowing rate for each lease using our current borrowing rate, adjusted for various factors including geographic region, level of collateralization and term, to align with the term of the underlying lease.
+
+Lease expense for lease payments is recognized on a straight-line basis over the lease term. Many of our leases are subject to payment adjustments to reflect annual changes in price indexes, such as the Consumer Price Index. While associated lease liabilities are not re-measured as a result of changes in the applicable price indexes, changes to required lease payments are treated as variable lease payments and recognized in the period in which the obligation for those payments was incurred.
+
+Leases with a lease term of 12 months or less, including renewal options that are reasonably certain to be exercised, that also do not include an option to purchase the underlying asset that is reasonably certain of exercise, are not recorded on the Consolidated Balance Sheets. Instead, lease payments for these leases are recognized as a lease cost on a straight-line basis over the lease term.

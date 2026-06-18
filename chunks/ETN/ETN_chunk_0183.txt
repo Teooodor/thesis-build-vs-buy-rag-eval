@@ -1,0 +1,22 @@
+[Company: Eaton Corp plc | Ticker: ETN | Filing: 10-K]
+
+The Company uses a Monte Carlo simulation to estimate the fair value of PSUs with market conditions. The principal assumptions utilized in valuing these PSUs include the expected stock price volatility (based on the most recent 3-year period as of the grant date) and the risk-free interest rate (an estimate based on the yield of United States Treasury zero coupon bonds with a three-year maturity as of the grant date). A summary of the assumptions used in determining fair value of these PSUs is as follows:
+
+| Expected volatility                         
+ Risk-free interest rate                     |     | 2025 |     29 
+   3.96 | % 
+ % |     | 2024 |     26 
+   4.36 | % 
+ % |     | 2023 |     27 
+   4.35 | % 
+ % |
+|:--------------------------------------------|:----|:-----|-------:|:--|:----|:-----|-------:|:--|:----|:-----|-------:|:--|
+| Weighted-average fair value of PSUs granted |     | $    | 296.52 |   |     | $    | 362.38 |   |     | $    | 203.18 |   |
+
+A summary of these PSUs that vested is as follows:
+
+| (Performance share units in millions) |     | 2025 |     |   |     | 2024 |     |   |     | 2023 |     |   |
+| Percent payout                        |     |      | 138 | % |     |      | 163 | % |     |      | 187 | % |
+| Shares vested                         |     |      | 0.2 |   |     |      | 0.2 |   |     |      | 0.3 |   |
+
+A summary of the 2025 activity for these PSUs is as follows:

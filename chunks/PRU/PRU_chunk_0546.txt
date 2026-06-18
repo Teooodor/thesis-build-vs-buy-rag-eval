@@ -1,0 +1,32 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+|                                               |     | (in millions) |        |
+|:----------------------------------------------|:----|:--------------|-------:|
+| Balance, December 31, 2022                    |     | $             |  2,616 |
+| Amount recorded in AOCI                       |     |               |        |
+| Interest Rate                                 |     |               |    -15 |
+| Currency                                      |     |               |   -108 |
+| Currency/Interest Rate                        |     |               | -1,448 |
+| Total amount recorded in AOCI                 |     |               | -1,571 |
+| Amount reclassified from AOCI to income       |     |               |        |
+| Interest Rate                                 |     |               |     38 |
+| Currency                                      |     |               |    -14 |
+| Currency/Interest Rate                        |     |               |   -200 |
+| Total amount reclassified from AOCI to income |     |               |   -176 |
+| Balance, December 31, 2023                    |     | $             |    869 |
+| Amount recorded in AOCI                       |     |               |        |
+| Interest Rate                                 |     |               |    -28 |
+| Currency                                      |     |               |     55 |
+| Currency/Interest Rate                        |     |               |  1,469 |
+| Total amount recorded in AOCI                 |     |               |  1,496 |
+| Amount reclassified from AOCI to income       |     |               |        |
+| Interest Rate                                 |     |               |     30 |
+| Currency                                      |     |               |     -3 |
+| Currency/Interest Rate                        |     |               |   -612 |
+| Total amount reclassified from AOCI to income |     |               |   -585 |
+| Balance, December 31, 2024                    |     | $             |  1,780 |
+| Amount recorded in AOCI                       |     |               |        |
+| Interest Rate                                 |     |               |     -4 |
+| Currency                                      |     |               |   -115 |
+| Currency/Interest Rate                        |     |               | -2,020 |
+| Total amount recorded in AOCI                 |     |               | -2,139 |

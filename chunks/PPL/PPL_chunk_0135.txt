@@ -1,0 +1,19 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Operating Revenues              |     | 2025 |       |     | 2024 |       |     | Change        
+ 2025 vs. 2024 |     |
+|:--------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:--------------|----:|
+| Retail and wholesale            |     | $    | 1,718 |     | $    | 1,617 |     | $             | 101 |
+| Electric revenue from affiliate |     |      |    30 |     |      |    31 |     |               |  -1 |
+| Total Operating Revenues        |     |      | 1,748 |     |      | 1,648 |     |               | 100 |
+| Operating Expenses              |     |      |       |     |      |       |     |               |     |
+| Operation                       |     |      |       |     |      |       |     |               |     |
+| Fuel                            |     |      |   338 |     |      |   308 |     |               |  30 |
+| Energy purchases                |     |      |   187 |     |      |   151 |     |               |  36 |
+| Energy purchases from affiliate |     |      |    22 |     |      |    20 |     |               |   2 |
+| Other operation and maintenance |     |      |   364 |     |      |   349 |     |               |  15 |
+| Depreciation                    |     |      |   307 |     |      |   305 |     |               |   2 |
+| Taxes, other than income        |     |      |    51 |     |      |    49 |     |               |   2 |
+| Total Operating Expenses        |     |      | 1,269 |     |      | 1,182 |     |               |  87 |
+| Operating Income                |     |      |   479 |     |      |   466 |     |               |  13 |
+| Other Income (Expense) - net    |     |      |    24 |     |      |    12 |     |               |  12 |

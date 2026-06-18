@@ -1,0 +1,22 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Assets                                                   
+ Current Assets                                           |     | 2025 |       |     | 2024 |       |
+|:---------------------------------------------------------|:----|:-----|------:|:----|:-----|------:|
+| Cash and cash equivalents                                |     | $    |   162 |     | $    |     8 |
+| Accounts receivable (less reserve: 2025, $5; 2024, $3)   |     |      |       |     |      |       |
+| Customer                                                 |     |      |   154 |     |      |   134 |
+| Other                                                    |     |      |    26 |     |      |    23 |
+| Unbilled revenues (less reserve: 2025, $0; 2024, $0)     |     |      |    97 |     |      |    87 |
+| Accounts receivable from affiliates                      |     |      |    46 |     |      |    40 |
+| Notes receivable from affiliates                         |     |      |    36 |     |      |     — |
+| Fuel, materials and supplies                             |     |      |   160 |     |      |   157 |
+| Prepayments                                              |     |      |    11 |     |      |     9 |
+| Regulatory assets                                        |     |      |    19 |     |      |     8 |
+| Other current assets                                     |     |      |     2 |     |      |     2 |
+| Total Current Assets                                     |     |      |   713 |     |      |   468 |
+| Property, Plant and Equipment                            |     |      |       |     |      |       |
+| Regulated utility plant                                  |     |      | 8,270 |     |      | 7,748 |
+| Less: accumulated depreciation - regulated utility plant |     |      | 1,842 |     |      | 1,643 |
+| Regulated utility plant, net                             |     |      | 6,428 |     |      | 6,105 |
+| Construction work in progress                            |     |      |   689 |     |      |   443 |

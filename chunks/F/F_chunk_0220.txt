@@ -1,0 +1,16 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+Discount rates and interest rates have the largest impact on our obligations and fixed income assets. The table below estimates the effect on our funded status of an increase/decrease in discount rates and interest rates (in millions):
+
+|                                     |     | Basis        
+ Point Change |     |            |     | Increase/(Decrease) in          
+ December 31, 2025 Funded Status |     |                |     |                 |
+|:------------------------------------|:----|:-------------|:----|:-----------|:----|:--------------------------------|:----|:---------------|:----|:----------------|
+| Factor                              |     |              |     | U.S. Plans |     |                                 |     | Non-U.S. Plans |     |                 |
+| Discount rate - obligation          |     | +/- 100 bps  |     |            |     | $2,500/$(2,900)                 |     |                |     | $1,700/$(2,100) |
+| Interest rate - fixed income assets |     | +/- 100      |     |            |     | (2,400)/2,800                   |     |                |     | (1,400)/1,700   |
+| Net impact on funded status         |     |              |     |            |     | $100/$(100)                     |     |                |     | $300/$(400)     |
+
+The fixed income asset sensitivity shown excludes other fixed income return components (e.g., changes in credit spreads, bond coupon and active management excess returns), and growth asset returns. Other factors that affect net funded status (e.g., contributions) are not reflected.
+
+Interest rates and the expected long-term rate of return on assets have the largest effect on pension expense. These assumptions are generally set at each year-end for expense recorded throughout the following year. The table below estimates the effect on pension expense of a higher/lower assumption for these factors (in millions):

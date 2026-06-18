@@ -1,0 +1,9 @@
+[Company: PRINCIPAL FINANCIAL GROUP INC | Ticker: PFG | Filing: 10-K]
+
+| Reconciling items:                                     | ​     | ​                  |       ​ | ​     | ​                    |    ​ | ​     | ​          |    ​ | ​     | ​            |       ​ | ​ |
+| Reinsurance recoverable on unpaid claims               | ​     | ​                  |    31.8 | ​     | ​                    |    — | ​     | ​          |  0.9 | ​     | ​            |    32.7 | ​ |
+| Impact of discounting                                  | ​     | ​                  |  -230.5 | ​     | ​                    |    — | ​     | ​          |    — | ​     | ​            |  -230.5 | ​ |
+| Loss adjustment expense liability                      | ​     | ​                  |    17.1 | ​     | ​                    |  4.3 | ​     | ​          |  9.3 | ​     | ​            |    30.7 | ​ |
+| Liability for unpaid claims - short-duration contracts | ​     | $                  | 1,021.0 | ​     | $                    | 92.3 | ​     | $          | 77.7 | ​     | ​            | 1,191.0 | ​ |
+| Insurance contracts other than short-duration          | ​     | ​                  |       ​ | ​     | ​                    |    ​ | ​     | ​          |    ​ | ​     | ​            |   151.4 | ​ |
+| Liability for unpaid claims                            | ​     | ​                  |       ​ | ​     | ​                    |    ​ | ​     | ​          |    ​ | ​     | $            | 1,342.4 | ​ |

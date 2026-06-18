@@ -1,0 +1,13 @@
+[Company: Monster Beverage Corp | Ticker: MNST | Filing: 10-K]
+
+<div align='center'>32</div>
+
+{32}------------------------------------------------
+
+Cybersecurity incidents could lead to disruptions in or loss of access to our data or business systems; an inability to process customer orders or lost customer orders; unauthorized release of confidential, proprietary or otherwise protected information belonging to us or our employees, customers, consumers, partners, suppliers, or other third party service providers; lost revenues or other costs due to office, plant, production, warehouse or other facility disruption or shutdown; additional expenses, including the cost of remediating incidents or improving security measures, increased insurance costs, or ransomware payments; and corruption or destruction of data. Moreover, if our data management systems do not effectively collect, store, process and report relevant data for the operation of our business (such as due to a cybersecurity incident), our ability to effectively plan, forecast and execute our business plan and comply with applicable laws and regulations will be impaired, perhaps materially. We also may suffer reputational damage because of lost or misappropriated confidential or proprietary information belonging to us, or employees, customers, suppliers or other third-party service providers, which could result in legal action and increased regulatory oversight, including governmental inquiries, investigations, enforcement actions and regulatory fines. Any such consequences could materially and adversely affect our financial condition, results of operations and cash flows.
+
+Although we maintain cybersecurity insurance coverage that may, subject to the relevant policy’s terms and conditions, cover certain aspects of a breach or disruption, such insurance coverage may be insufficient to cover all losses that might arise from a cybersecurity incident or interruption.
+
+We are upgrading our enterprise resource planning system, including implementing SAP S4 HANA with a planned go-live date of January 1, 2028, in order to improve operational efficiency, scalability, and overall business management. These upgrades involve personnel training, data migration, and potential security and stability risks, and any significant delays or failures could disrupt our business and negatively affect our operations and financial results.
+
+Cybersecurity incidents, business interruptions and compliance issues experienced by third parties could materially and adversely affect our financial condition, results of operation and cash flows.

@@ -1,0 +1,23 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+The fair value for certain financial instruments that are not required to be measured or reported at fair value was presented on our consolidated balance sheets as follows:
+
+|                                    |     | December 31, 2024 |     |     |         |    |     |         |   |     |       |     |
+|:-----------------------------------|:----|:------------------|----:|:----|:--------|---:|:----|:--------|:--|:----|:------|----:|
+| (in millions)                      |     | Level 1           |     |     | Level 2 |    |     | Level 3 |   |     | Total |     |
+| Assets                             |     |                   |     |     |         |    |     |         |   |     |       |     |
+| Held-to-maturity investments:      |     |                   |     |     |         |    |     |         |   |     |       |     |
+| U.S. Treasury securities           |     | $                 | 338 |     | $       |  — |     | $       | — |     | $     | 338 |
+| Corporate debt securities          |     |                   |   — |     |         | 51 |     |         | — |     |       |  51 |
+| U.S. government agency securities  |     |                   |   — |     |         | 10 |     |         | — |     |       |  10 |
+| Total held-to-maturity investments |     | $                 | 338 |     | $       | 61 |     | $       | — |     | $     | 399 |
+
+The fair values used for held-to-maturity investments are obtained from an independent pricing service and represent fair values determined by pricing models using a market approach that considers observable market data, such as interest rate volatility, relevant yield curves, credit spreads and prices from market makers and live trading systems. Management reviews the valuation methodology and quality controls utilized by the pricing services in management's overall assessment of the reasonableness of the fair values provided.
+
+<div align='center'>164</div>
+
+{166}------------------------------------------------
+
+NOTE 8: INCOME TAXES
+
+The components of income (loss) before income taxes were as follows:

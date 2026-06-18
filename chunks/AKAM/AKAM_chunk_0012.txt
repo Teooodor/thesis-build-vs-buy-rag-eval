@@ -1,0 +1,17 @@
+[Company: AKAMAI TECHNOLOGIES INC | Ticker: AKAM | Filing: 10-K]
+
+Also in 2025, Akamai launched Akamai Inference Cloud ("AIC"), a platform that expands AI inference from core data centers to the edge of the internet. AIC is designed to provide low-latency, real-time edge AI processing on a global scale, redefining where and how AI is used by bringing intelligent, agentic AI inference close to users and devices. Agentic workloads increasingly require low-latency inference, localizable context, and the ability to rapidly scale across regions. AIC addresses this need by leveraging Akamai’s expertise in globally distributed infrastructure and other architectures, such as those provided by NVIDIA, to place AI inferencing capacity and performance closer to where data is created and decisions need to be made.
+
+Delivery
+
+Our delivery solutions consist primarily of web and mobile performance focused solutions and media delivery solutions. Our web and mobile performance solutions are architected to enable dynamic websites and applications to have rapid response times, no matter where the user is, what device or browser they are using or how they are connected to the internet. These services leverage intelligent performance optimization and real-time monitoring, origin offload and network reliability and insights that enable enterprises to identify and address performance issues. Akamai web and mobile performance capabilities also include global traffic management, site acceleration, application load balancing, large-scale load testing and real-user monitoring.
+
+Our media delivery solutions are designed to enable enterprises to execute their digital media distribution strategies by addressing volume and global reach requirements, improving the end-user experience, boosting reliability and reducing the cost
+
+<div align='center'>5</div>
+
+{5}------------------------------------------------
+
+of internet-related infrastructure. Underlying these solutions is technology to address variable connection speeds and device types, facilitate access to disparate locations around the world, accelerate large file downloads, reliably deliver high-quality live content across various devices and platforms and enable comprehensive insights and real-time online video monitoring. Akamai media delivery solutions include video streaming and video player services, game and software delivery, broadcast operations, authoritative DNS, resolution and data and analytics.
+
+Services and Support

@@ -1,0 +1,18 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+State Street Corporation | 96
+
+{96}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION
+
+### AND RESULTS OF OPERATIONS
+observation period calibrated to a one-tail, 99% confidence interval and a ten-business-day holding period. We also use the same platform to calculate a one-tail, 99% confidence interval, one-business-day VaR for internal risk management purposes. A 99% one-tail confidence interval implies that daily trading losses are not expected to exceed the estimated VaR more than 1% of the time, or less than three business days out of a year.
+
+Our market risk models, including our VaR model, are subject to change in connection with the governance, validation and back-testing processes described below. These models can change as a result of changes in our business activities, our historical experiences, market forces and events, regulations and regulatory interpretations and other factors. In addition, the models are subject to continuing regulatory review and approval. Changes in our models may result in changes in our measurements of our market risk exposures, including VaR, and related measures, including regulatory capital. These changes could result in material changes in those risk measurements and related measures as calculated and compared from period to period.
+
+Value-at-Risk Measures
+
+VaR measures are based on the most recent two years of historical price movements for instruments and related risk factors to which we have exposure. The instruments in question are limited to foreign exchange spot, forward and options contracts and interest rate contracts, including futures and interest rate swaps. Historically, these instruments have exhibited a higher degree of liquidity relative to other available capital markets instruments. As a result, the VaR measures shown reflect our ability to rapidly adjust exposures in highly dynamic markets. For this reason, risk inventory, in the form of net open positions, across all currencies is typically limited. In addition, long and short positions in major, as well as minor, currencies provide risk offsets that limit our potential downside exposure.
+
+Our VaR methodology uses a historical simulation approach based on market-observed changes in foreign exchange rates, U.S. and non-U.S. interest rates and implied volatilities, and incorporates the resulting diversification benefits provided from the mix of our trading positions. Our VaR model incorporates approximately 5,000 risk factors and includes correlations among currency, interest rates and other market rates.

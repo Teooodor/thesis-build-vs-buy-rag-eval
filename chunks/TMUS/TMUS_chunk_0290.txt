@@ -1,0 +1,22 @@
+[Company: T-Mobile US, Inc. | Ticker: TMUS | Filing: 10-K]
+
+Income taxes paid, net of refunds received, were as follows:
+
+|                              | (in millions) | Year Ended December 31, | 2025 |    |     |   | 2024 |    |     |   | 2023 |
+|:-----------------------------|:--------------|:------------------------|-----:|:---|:----|:--|-----:|:---|:----|:--|-----:|
+| Federal                      |               | $                       |   97 |    |     | $ |  113 |    |     | $ |   10 |
+| State & local                |               |                         |      |    |     |   |      |    |     |   |      |
+| Texas                        |               |                         |   34 |    |     |   |   27 |    |     |   |   26 |
+| Illinois                     |               |                         |   42 |    |     |   |      | NM |     |   |   18 |
+| California                   |               |                         |  190 |    |     |   |  -10 |    |     |   |  -10 |
+| Other                        |               |                         |   65 |    |     |   |   40 |    |     |   |   26 |
+| Total state & local          |               |                         |  331 |    |     |   |   57 |    |     |   |   60 |
+| Foreign                      |               |                         |      |    |     |   |      |    |     |   |      |
+| Puerto Rico                  |               |                         |      | NM |     |   |      | NM |     |   |   35 |
+| Other                        |               |                         |   23 |    |     |   |    9 |    |     |   |    3 |
+| Total foreign                |               |                         |   23 |    |     |   |    9 |    |     |   |   38 |
+| Total income taxes paid, net |               | $                       |  451 |    |     | $ |  179 |    |     | $ |  108 |
+
+NM - Not meaningful, the amount of income taxes paid does not meet the 5% disaggregation threshold for reporting.
+
+Note 15 – Stockholder Return Programs

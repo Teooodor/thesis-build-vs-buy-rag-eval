@@ -1,0 +1,21 @@
+[Company: COPART INC | Ticker: CPRT | Filing: 10-K]
+
+Income tax expense (benefit) from continuing operations consisted of the following:
+
+|                    | (In thousands) | Year Ended July 31, |    2025 |     |   |    2024 |     |   |    2023 |
+|:-------------------|:---------------|:--------------------|--------:|:----|:--|--------:|:----|:--|--------:|
+| Federal:           |                |                     |         |     |   |         |     |   |         |
+| Current            |                | $                   | 272,836 |     | $ | 271,820 |     | $ | 243,253 |
+| Deferred           |                |                     | -12,654 |     |   |  -1,174 |     |   |  -4,642 |
+|                    |                |                     | 260,182 |     |   | 270,646 |     |   | 238,611 |
+| State:             |                |                     |         |     |   |         |     |   |         |
+| Current            |                |                     |  37,487 |     |   |  49,539 |     |   |  47,507 |
+| Deferred           |                |                     |  -2,576 |     |   |  -1,611 |     |   |     813 |
+|                    |                |                     |  34,911 |     |   |  47,928 |     |   |  48,320 |
+| International:     |                |                     |         |     |   |         |     |   |         |
+| Current            |                |                     |  51,113 |     |   |  34,179 |     |   |  26,150 |
+| Deferred           |                |                     |   1,012 |     |   |    -499 |     |   |   3,506 |
+|                    |                |                     |  52,125 |     |   |  33,680 |     |   |  29,656 |
+| Income tax expense |                | $                   | 347,218 |     | $ | 352,254 |     | $ | 316,587 |
+
+A reconciliation of the expected U.S. statutory tax rate to the actual effective income tax rate is as follows:

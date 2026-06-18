@@ -1,0 +1,13 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+{48}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+We have in the past incurred and may in the future incur losses as a result of ineffective risk management processes and strategies.
+
+We seek to monitor and control our risk exposure through a risk and control framework encompassing a variety of separate but complementary financial, credit, operational, compliance and legal systems, internal controls, management review processes and other mechanisms. Our risk management process seeks to balance our ability to profit from market-making, investing or lending positions, and underwriting activities, with our exposure to potential losses. While we employ a broad and diversified set of risk monitoring and risk mitigation techniques, those techniques and the judgments that accompany their application cannot anticipate every economic and financial outcome or the specifics and timing of such outcomes. Thus, in the course of our activities, we have incurred and may in the future incur losses. Market conditions in recent years have involved unprecedented dislocations and highlight the limitations inherent in using historical data to manage risk.
+
+The models that we use to assess and control our risk exposures reflect assumptions about the degrees of correlation or lack thereof among prices of various asset classes or other market indicators. In times of market stress or other unforeseen circumstances, previously uncorrelated indicators may become correlated, or conversely previously correlated indicators may move in different directions. These types of market movements have at times limited the effectiveness of our hedging strategies and have caused us to incur significant losses, and they may do so in the future. These changes in correlation have been and may in the future be exacerbated where other market participants are using risk or trading models with assumptions or algorithms that are similar to ours. In these and other cases, it may be difficult to reduce our risk positions due to the activity of other market participants or widespread market dislocations, including circumstances where asset values are declining significantly or no market exists for certain assets.
+
+In addition, the use of models in connection with risk management and numerous other critical activities presents risks that the models may be ineffective, either because of poor design, ineffective testing, or improper or flawed inputs, as well as unpermitted access to the models resulting in unapproved or malicious changes to the model or its inputs.

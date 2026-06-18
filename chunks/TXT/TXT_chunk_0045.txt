@@ -1,0 +1,30 @@
+[Company: TEXTRON INC | Ticker: TXT | Filing: 10-K]
+
+#### Strategy
+Our Security Culture
+
+We protect our information assets and manage risk by promoting a culture that communicates security risks, designs secure IT systems and operates according to approved processes to reduce the likelihood and impact of security incidents. We achieve this objective by:
+
+• Designing, implementing and maintaining solutions with appropriate security controls.
+
+• Sustaining solutions with required patching and vulnerability remediation.
+
+• Creating and executing controls in support of policy as well as regulatory compliance.
+
+• Ensuring that our policies, processes, practices and technologies proactively protect, shield, defend and remediate cyber threats.
+
+• Delivering quality communications and annual training to stakeholders on cyber awareness and computing hygiene.
+
+We believe that the conduct of our employees is critical to the success of our information security. Through our security awareness program, we keep our employees apprised of threats, risks and the part that they play in protecting both themselves and the Company. We conduct periodic compliance training for our employees regarding the protection of sensitive information, which includes mandatory annual cyber safety training for all users with access to our computer network intended to reduce the likelihood of success of cyberattacks which target our employees. We also conduct regular phishing simulations to increase employee awareness on how to spot phishing attempts, and what to do if they suspect an email to be a phishing attack.
+
+We execute penetration testing against our technical environment and processes, and continuously monitor our network and systems for signs of intrusion. We also retain consultants to enhance our penetration testing program with current trends and methodologies utilized against other companies, ensuring we are proactively reducing risk from emerging threats. In addition, we conduct tabletop exercises to prepare for responding to potential cybersecurity events.
+
+We have a rigorous process, including a formal IT risk assessment, to assess our service providers prior to allowing our information to be processed, stored or transmitted by third parties, and we include standardized contractual requirements in each contract where appropriate. We validate our service providers’ security via questionnaires, open-source intelligence and, where appropriate, SOC1 reports on financially significant third-party service providers. Our process also includes regular monitoring of risk related to third partieson a periodic basis or when services or product purchases expand beyond their original scope or intended use.
+
+Protections against insider threat is a critical component of our security strategy, particularly within our defense businesses. Our insider threat detection processes are designed to identify and evaluate potential insider threats so that appropriate mitigation can be implemented.
+
+18
+
+{18}------------------------------------------------
+
+Table o f Contents

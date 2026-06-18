@@ -1,0 +1,28 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+__________________
+
+nm - not meaningful
+
+(1) Includes various other crypto asset balances, none of which individually represented more than 5% of the fair value of total Crypto assets held for investment.
+
+The following table provides a reconciliation of Crypto assets held for investment (in thousands):
+
+|                                                           |     | Year Ended December 31, |      2025 |     |   |      2024 |
+|:----------------------------------------------------------|:----|:------------------------|----------:|:----|:--|----------:|
+| Beginning balance                                         |     | $                       | 1,552,995 |     | $ |   330,610 |
+| Cumulative-effect adjustment upon adoption of ASU 2023-08 |     |                         |         — |     |   |   717,373 |
+| Additions(1)                                              |     |                         | 1,195,708 |     |   |   107,580 |
+| Dispositions                                              |     |                         |  -265,373 |     |   |  -243,595 |
+| Lending activity:                                         |     |                         |           |     |   |           |
+| Origination of loan receivables(2)                        |     |                         |  -160,095 |     |   |  -213,232 |
+| Customer repayment of loan receivables(2)                 |     |                         |   204,493 |     |   |   167,204 |
+| Gains(3)                                                  |     |                         |   168,641 |     |   |   799,804 |
+| Losses(3)                                                 |     |                         |  -697,498 |     |   |  -112,749 |
+| Ending balance                                            |     | $                       | 1,998,871 |     | $ | 1,552,995 |
+
+__________________
+
+(1) Additions represent purchases of, and staking rewards earned on, Crypto assets held for investment.
+
+(2) Represents loans originated from Crypto assets held for investment. See Note 5. Collateralized Arrangements and Financing for loans originated from borrowed assets.

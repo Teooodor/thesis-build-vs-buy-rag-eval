@@ -1,0 +1,23 @@
+[Company: PINNACLE WEST CAPITAL CORP | Ticker: PNW | Filing: 10-K]
+
+{87}------------------------------------------------
+
+The table below shows the impact that hypothetical price movements of 10% would have on the market value of our risk management assets and liabilities included on Pinnacle West’s Consolidated Balance Sheets (dollars in millions):
+
+|                                     |     | December 31, 2025 
+ Gain (Loss)       |    |     |                |     |     | December 31, 2024 
+ Gain (Loss)       |    |     |                |     |
+|:------------------------------------|:----|:------------------|---:|:----|:---------------|----:|:----|:------------------|---:|:----|:---------------|----:|
+|                                     |     | Price Up  10%     |    |     | Price Down 10% |     |     | Price Up  10%     |    |     | Price Down 10% |     |
+| Mark-to-market changes reported in: |     |                   |    |     |                |     |     |                   |    |     |                |     |
+| Regulatory asset (liability) (a)    |     |                   |    |     |                |     |     |                   |    |     |                |     |
+| Electricity                         |     | $                 |  3 |     | $              |  -3 |     | $                 |  3 |     | $              |  -3 |
+| Natural gas                         |     |                   | 58 |     |                | -58 |     |                   | 75 |     |                | -75 |
+| Total                               |     | $                 | 61 |     | $              | -61 |     | $                 | 78 |     | $              | -78 |
+
+(a) These contracts are economic hedges of our forecasted purchases of natural gas and electricity. The impact of these hypothetical price movements would substantially offset the impact that these same price movements would have on the physical exposures being hedged. To the extent the amounts are eligible for inclusion in the PSA, the amounts are recorded as either a regulatory asset or liability.
+
+#### Credit Risk
+We are exposed to losses in the event of non-performance or non-payment by counterparties. See Note 13 for a discussion of our credit valuation adjustment policy.
+
+## ITEM 7A. QUANTITATIVE AND QUALITATIVE

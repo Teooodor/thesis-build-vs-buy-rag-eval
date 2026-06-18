@@ -1,0 +1,10 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+|                                |     | Significant Unobservable Inputs 
+ December 31, 2024               |     |     |             |     |     |                      |     |                                          |     |             |      |   |     |      |        |   |     |                  |       |   |
+|:-------------------------------|:----|:--------------------------------|----:|:----|:------------|----:|:----|:---------------------|:----|:-----------------------------------------|:----|:------------|-----:|:--|:----|:-----|-------:|:--|:----|:-----------------|------:|:--|
+|                                |     | Fair Value                      |     |     |             |     |     |                      |     |                                          |     | Input/Range |      |   |     |      |        |   |     |                  |       |   |
+| (in millions, except as noted) |     | Assets                          |     |     | Liabilities |     |     | Valuation Technique  |     | Significant Unobservable Input           |     | Low         |      |   |     | High |        |   |     | Weighted Average |       |   |
+| Natural Gas Contracts          |     | $                               |  56 |     | $           |  15 |     | Discounted Cash Flow |     | Forward Market Price ($ per MMBtu)       |     | $           |    2 |   |     | $    |     27 |   |     | $                |     4 |   |
+| Power Contracts                |     |                                 |  57 |     |             |  86 |     | Discounted Cash Flow |     | Forward Market Price ($ per MWh)         |     |             |    0 |   |     |      |    109 |   |     |                  |    39 |   |
+| Capacity Contracts             |     |                                 |  34 |     |             |  13 |     | Discounted Cash Flow |     | Forward Market Price ($ per MW/Day)      |     |             |   16 |   |     |      |    510 |   |     |                  |   220 |   |

@@ -1,0 +1,3 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+yield curve. The scenarios are shifts of +/−100 and +/−200 basis points. For U.S. government securities, the stress test is configured to calculate the change in value of each fixed income security in the portfolio over one day in three scenarios each of which represents a parallel shift of the U.S. Treasury yield curve. The scenarios are shifts of +/−50 basis points. VaR and Stress Test Measures

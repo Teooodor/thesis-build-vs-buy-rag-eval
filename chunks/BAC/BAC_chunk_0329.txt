@@ -1,0 +1,8 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Equity                                      |     |                                        |     |      |  20 |     |         |   24 |     |         |  63 |     |        | 13 |     |      |     |      |   20 |     |         |   21 |     |         |  34 |     |        | 12 |
+| Commodities                                 |     |                                        |     |      |  10 |     |         |    9 |     |         |  13 |     |        |  7 |     |      |     |      |    9 |     |         |   10 |     |         |  17 |     |        |  7 |
+| Portfolio diversification                   |     |                                        |     |      | -97 |     |         | -107 |     | n/a     |     |     | n/a    |    |     |      |     |      | -114 |     |         | -124 |     | n/a     |     |     | n/a    |    |
+| Total trading positions portfolio VaR       |     |                                        |     |      |  44 |     |         |   72 |     |         | 119 |     |        | 42 |     |      |     |      |   87 |     |         |   67 |     |         |  89 |     |        | 53 |
+| Fair value option loans                     |     |                                        |     |      |  17 |     |         |   20 |     |         |  35 |     |        | 12 |     |      |     |      |   31 |     |         |   19 |     |         |  45 |     |        | 12 |
+| Fair value option hedges                    |     |                                        |     |      |   7 |     |         |   13 |     |         |  28 |     |        |  6 |     |      |     |      |   22 |     |         |   10 |     |         |  26 |     |        |  5 |

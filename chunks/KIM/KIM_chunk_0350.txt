@@ -1,0 +1,15 @@
+[Company: KIMCO REALTY CORP | Ticker: KIM | Filing: 10-K]
+
+| Instrument          |     | Number of Swap 
+     Agreements |     | Associated Debt          
+ Instrument               |     | Effective Date |     | Maturity 
+ Date     |     | Notional   
+ Amount (1) |         |     | Derivative      
+ Liabilities (2) |        |   |
+|:--------------------|:----|---------------:|:----|:-------------------------|:----|:---------------|:----|:---------|:----|:-----------|--------:|:----|:----------------|:-------|:--|
+| Interest rate swap  |     |              1 |     | $200.0 Million Term Loan |     | Jan-24         |     | Jan-29   |     | $          | 200,000 |     | $               | (1,889 | ) |
+| Interest rate swaps |     |              3 |     | $50.0 Million Term Loan  |     | Jan-24         |     | Nov-26   |     |            |  50,000 |     |                 | (186   | ) |
+| Interest rate swaps |     |              3 |     | $100.0 Million Term Loan |     | Jan-24         |     | Feb-27   |     |            | 100,000 |     |                 | (504   | ) |
+| Interest rate swaps |     |              7 |     | $50.0 Million Term Loan  |     | Jan-24         |     | Aug-27   |     |            |  50,000 |     |                 | (350   | ) |
+| Interest rate swaps |     |              7 |     | $110.0 Million Term Loan |     | Jan-24         |     | Feb-28   |     |            | 110,000 |     |                 | (913   | ) |
+| Interest rate swaps |     |              4 |     | $300.0 Million Term Loan |     | Jul-24         |     | Jan-29   |     |            | 300,000 |     |                 | (4,619 | ) |

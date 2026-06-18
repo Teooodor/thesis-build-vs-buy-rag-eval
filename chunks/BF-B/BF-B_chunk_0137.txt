@@ -1,0 +1,18 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+<div align='center'>62</div>
+
+{62}------------------------------------------------
+
+| April 30,                                                  |     | 2024 |      |     | 2025 |      |
+|:-----------------------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|
+| Accumulated other comprehensive income (loss), net of tax: |     |      |      |     |      |      |
+| Currency translation adjustments                           |     | $    | -111 |     | $    |  -92 |
+| Cash flow hedge adjustments                                |     |      |   10 |     |      |   -5 |
+| Postretirement benefits adjustments                        |     |      | -120 |     |      | -123 |
+|                                                            |     | $    | -221 |     | $    | -220 |
+
+#### 3. Earnings per Share
+We calculate basic earnings per share by dividing net income available to common stockholders by the weighted average number of common shares outstanding during the period. Diluted earnings per share further includes the dilutive effect of stock-based compensation awards. We calculate that dilutive effect using the “treasury stock method” (as defined by GAAP).
+
+The following table presents information concerning basic and diluted earnings per share:

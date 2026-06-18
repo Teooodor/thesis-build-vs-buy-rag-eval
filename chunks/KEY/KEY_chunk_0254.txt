@@ -1,0 +1,17 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| Year ended December 31,                                  | Dollars in millions |   |  2025 |     |   |  2024 |     |   |  2023 |
+|:---------------------------------------------------------|:--------------------|:--|------:|:----|:--|------:|:----|:--|------:|
+| Adjusted noninterest expense                             |                     |   |       |     |   |       |     |   |       |
+| Noninterest expense (GAAP)                               |                     | $ | 4,703 |     | $ | 4,545 |     | $ | 4,734 |
+| Adjustments:                                             |                     |   |       |     |   |       |     |   |       |
+| Efficiency related expenses                              |                     |   |     — |     |   |     — |     |   |  -131 |
+| Pension settlement (other expense)                       |                     |   |     — |     |   |     — |     |   |   -18 |
+| FDIC special assessment (other expense)                  |                     |   |    26 |     |   |   -25 |     |   |  -190 |
+| Adjusted noninterest expense (non-GAAP)                  |                     | $ | 4,729 |     | $ | 4,520 |     | $ | 4,395 |
+| Adjusted noninterest income                              |                     |   |       |     |   |       |     |   |       |
+| Noninterest income (GAAP)                                |                     | $ | 2,842 |     | $ |   809 |     | $ | 2,470 |
+| Adjustments:                                             |                     |   |       |     |   |       |     |   |       |
+| Loss on sale of securities for securities repositioning  |                     |   |     — |     |   | 1,833 |     |   |     — |
+| Scotiabank investment agreement valuation (other income) |                     |   |     — |     |   |     3 |     |   |     — |
+| Adjusted noninterest income (non-GAAP)                   |                     | $ | 2,842 |     | $ | 2,645 |     | $ | 2,470 |

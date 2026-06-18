@@ -1,0 +1,13 @@
+[Company: CVS HEALTH Corp | Ticker: CVS | Filing: 10-K]
+
+| Effect of actual variances from expected experience                                          |     |            |   -27 |     |           |     6 |
+| Adjusted beginning liability for future policy benefits - original (locked-in) discount rate |     |            | 2,224 |     |           | 1,638 |
+| Issuances                                                                                    |     |            |    30 |     |           |     — |
+| Interest accrual (using locked-in discount rate)                                             |     |            |    91 |     |           |    83 |
+| Benefit payments (actual)                                                                    |     |            |  -255 |     |           |   -74 |
+| Ending liability for future policy benefits at original (locked-in) discount rate            |     |            | 2,090 |     |           | 1,647 |
+| Effect of changes in discount rate assumptions                                               |     |            |  -173 |     |           |   -95 |
+| Liability for future policy benefits, end of period - current discount rate                  |     | $          | 1,917 |     | $         | 1,552 |
+| Net liability for future policy benefits                                                     |     | $          | 1,917 |     | $         | 1,277 |
+| Less: Reinsurance recoverable                                                                |     |            |     — |     |           |     — |
+| Net liability for future policy benefits, net of reinsurance recoverable                     |     | $          | 1,917 |     | $         | 1,277 |

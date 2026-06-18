@@ -1,0 +1,21 @@
+[Company: HARTFORD INSURANCE GROUP, INC. | Ticker: HIG | Filing: 10-K]
+
+<div align='center'>Non-Qualifying Strategies Recognized within Net Realized Gains (Losses)</div>
+
+|                                                    |     | For the Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:---------------------------------------------------|:----|:--------------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Interest rate contracts                            |     |                                 |      |     |   |      |     |   |      |
+| Interest rate swaps and futures                    |     |                                 |   -2 |     |   |    8 |     |   |   -3 |
+| Credit contracts                                   |     |                                 |      |     |   |      |     |   |      |
+| Credit derivatives that purchase credit protection |     |                                 |    — |     |   |    — |     |   | -105 |
+| Equity contracts                                   |     |                                 |      |     |   |      |     |   |      |
+| Equity index options                               |     |                                 |  -14 |     |   |    5 |     |   |    — |
+| Total [1]                                          |     | $                               |  -16 |     | $ |   13 |     | $ | -108 |
+
+[1] Excludes investments that contain an embedded credit derivative for which the Company has elected the fair value option. For further discussion, see the Fair Value Option section in Note 4 - Fair Value Measurements.
+
+Credit Risk Assumed through Credit Derivatives The Company enters into credit default swaps that assume credit risk of a single entity or referenced index in order to synthetically replicate investment transactions that are permissible under the Company's investment policies. The Company will receive periodic payments based on an agreed upon rate and notional amount and will only make a payment if there is a credit event. A credit event payment will typically be equal to the notional value of the swap contract less the value of the referenced security issuer’s debt obligation after the occurrence of the credit event. A credit event is generally defined as a default on contractually obligated interest or principal payments or bankruptcy of the referenced entity. The credit default swaps in which the Company assumes credit risk may reference investment grade single corporate issuers and baskets, which include standard diversified portfolios of corporate and CMBS issuers.
+
+<div align='center'>159</div>
+
+{159}------------------------------------------------

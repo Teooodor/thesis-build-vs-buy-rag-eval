@@ -1,0 +1,25 @@
+[Company: FISERV INC | Ticker: FISV | Filing: 10-K]
+
+Revenue — Refer to Note 1 and Note 3 to the financial statements
+
+Critical Audit Matter Description
+
+The Company generates revenue from the delivery of processing, service and product solutions. Revenue is measured based on consideration specified in a contract with a customer, and the Company recognizes revenue when it satisfies a performance obligation by transferring control over a product or service to a customer, which may be at a point in time or over time. The Company’s revenue consists of a significant volume of transactions sourced from multiple systems and applications. The processing of such transactions and recording of the majority of revenue is system-driven and based on contractual terms with customers. In addition, contract modifications occur when the Company and its customers agree to modify existing customer contracts to change the scope or price (or both) of the contract. Contract modifications also occur when a customer terminates some, or all, of the existing services provided by the Company, which may result in the customer paying a termination fee to the Company based upon the terms in the initial contract. When a contract modification occurs, it requires the Company to exercise judgment to determine if the modification should be accounted for as: (i) a separate contract, (ii) the termination of the original contract and creation of a new contract, or (iii) a cumulative catch-up adjustment to the original contract. Further, contract modifications require the identification and evaluation of the performance obligations of the modified contract,
+
+<div align='center'>93</div>
+
+{96}------------------------------------------------
+
+Table of Contents
+
+including the allocation of consideration to the remaining performance obligations and the period of recognition for each identified performance obligation.
+
+We identified the complexity of revenue processing and revenue recognition, including contract modifications, as a critical audit matter because of the increased extent of effort and involvement of professionals in our firm having expertise in information technology (IT) to identify, test, and evaluate the Company’s systems and automated controls and the management judgments necessary to determine the appropriate accounting. This required an increased extent of effort and a high degree of auditor judgment when performing audit procedures to evaluate whether revenue transactions were recognized appropriately.
+
+How the Critical Audit Matter Was Addressed in the Audit
+
+Our audit procedures related to revenue recognition included the following, among others:
+
+• We evaluated management’s significant accounting policies.
+
+• We tested internal controls within the relevant revenue business processes, including those in place to reconcile the various reports extracted from the IT systems to the Company’s general ledger and those related to the Company’s accounting for contract modifications.

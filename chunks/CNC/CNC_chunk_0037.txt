@@ -1,0 +1,15 @@
+[Company: CENTENE CORP | Ticker: CNC | Filing: 10-K]
+
+• enhanced data availability to improve our ability to identify and analyze member care gaps, enabling more informed decision-making and personalized interventions to improve member satisfaction;
+
+• advanced local relationships with providers to improve access and quality of care for our members as this will drive greater quality care outcomes.
+
+In connection with these initiatives, we have utilized artificial intelligence (AI), Machine Learning (ML), and predictive modeling in ways that lower costs, advance access to value-based care and increase operational efficiencies for each of our employees, members, vendors and provider partners. We have developed policies and a governance structure to review appropriate use and evaluate model output to consistently keep "Humans in the Loop". We serve a diverse and largely vulnerable member population, and our data science team collaborates closely in the development of the use of AI technology to ensure that the risks of harmful bias are appropriately mitigated. Importantly, we do not use AI to deny requests for prior authorization. Our clinicians are at the forefront of member-facing model development and evaluation, and we employ a layered approach to keep "Humans in the Loop" through model training, monitoring, and active human engagement in decision-making.
+
+We believe these initiatives will improve members' overall health and healthcare experience and help us achieve stronger quality scores overall, such as Medicare Star ratings, Medicaid HPR and Marketplace QRS.
+
+<div align='center'>10</div>
+
+{18}------------------------------------------------
+
+CMS developed the Medicare Advantage Five-Star Quality Rating System to help consumers choose among competing plans, awarding between 1.0 and 5.0 Stars to Medicare Advantage plans based on performance on composite measures of quality. The parent organization's Star rating is used for new Medicare Advantage contracts while existing contracts follow their individual Star ratings to determine bonus payments.

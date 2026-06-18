@@ -1,0 +1,13 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+Our trading platforms have generally experienced very low operational downtime and low latency. We have undertaken significant efforts to upgrade our Cboe Titanium technology platform to help meet increased performance and capacity requirements and help ensure competitiveness, support growth, and advance a consistent world class platform globally. The trading platforms use readily available hardware, thereby minimizing capital outlays required for each new market entry. Also, in order to continue to implement new enhancements to our trading platforms, new releases of software are generally deployed routinely in all of the applicable markets.
+
+<div align='center'>13</div>
+
+{13}------------------------------------------------
+
+#### Disaster Recovery
+We operate and maintain geographically diverse disaster recovery facilities for all of our markets. We expect that, in certain instances, the disaster recovery facilities can be up and running in a short period of time and in certain instances we may also work with our market participants to try to quickly reopen marketplaces. We regularly test our data center recovery plans and periodically carry out weekend tests using our back-up data centers, as well as an annual test with our U.S. trading participants. Cboe Canada, as required by local regulations, conducts internal testing of its disaster recovery data processing capabilities at least annually, and participates in the bi-annual testing coordinated by CIRO. Cboe Australia conducts internal testing of its disaster recovery data processing capabilities at least annually. In Europe, we also regularly test our data center recovery plans and periodically carry out weekend tests which use our back-up data center, as well as an annual test with our European trading participants. We continue to work to improve both the availability of our technology and our disaster recovery facilities.
+
+#### Emerging Technologies
+We are currently utilizing certain technologies, such as artificial intelligence (“AI”) and the cloud, in limited capacities, including using AI to improve internal processes such as code development, documentation, and operational efficiency, and we continue to explore the potential use of other new technologies, such as machine learning, blockchain, distributed ledger technology, tokenization, quantum computing, atomic settlement, and other emerging technologies to potentially help drive new products, increase productivity, improve our self-regulatory oversight responsibilities, and increase automation of tasks.

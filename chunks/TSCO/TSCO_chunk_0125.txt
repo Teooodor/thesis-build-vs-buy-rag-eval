@@ -1,0 +1,19 @@
+[Company: TRACTOR SUPPLY CO /DE/ | Ticker: TSCO | Filing: 10-K]
+
+| 52 |
+
+{56}------------------------------------------------
+
+Share-Based Compensation
+
+The Company has share-based compensation plans covering certain members of management and non-employee directors, which include non-qualified stock options, restricted stock units, and performance-based restricted share units. Performance-based restricted share units are subject to performance conditions that include both Company and market performance. In addition, the Company offers an Employee Stock Purchase Plan (“ESPP”) to eligible team members.
+
+The Company estimates the fair value of its stock option awards at the date of grant utilizing a Black-Scholes option pricing model. The Black-Scholes option valuation model was developed for use in estimating the fair value of short-term traded options that have no vesting restrictions and are fully transferable. However, key assumptions used in the Black-Scholes model are adjusted to incorporate the unique characteristics of the Company’s stock option awards. Option pricing models and generally accepted valuation techniques require management to make subjective assumptions including expected stock price volatility, expected dividend yield, risk-free interest rate, expected term, and forfeiture rates. The Company relies on historical volatility trends to estimate future volatility assumptions. The risk-free interest rates used were actual U.S. Treasury Constant Maturity rates for bonds matching the expected term of the option on the date of grant. The expected term of the option on the date of grant was estimated based on the Company’s historical experience for similar options.
+
+The forfeiture rate at the time of valuation was estimated based on historical experience for similar options and reduces expense ratably over the vesting period. The Company adjusts this estimate periodically, based on the extent to which actual forfeitures differ, or are expected to differ, from the previous estimate.
+
+The fair value of the Company’s restricted stock units is the closing stock price of the Company’s common stock the day preceding the grant date, discounted for the expected dividend yield over the term of the award. The fair value of the Company's performance-based restricted share units is estimated using a Monte Carlo simulation model on the grant date. Key assumptions used in the Monte Carlo simulation include expected volatility, dividend yield and risk-free interest rate.
+
+The Company believes its estimates are reasonable in the context of historical experience. Future results will depend on, among other matters, levels of share-based compensation granted in the future, actual forfeiture rates, and the timing of option exercises.
+
+Depreciation and Amortization

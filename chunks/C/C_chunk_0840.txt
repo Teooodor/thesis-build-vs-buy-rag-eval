@@ -1,0 +1,16 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Change                                                     |     | $      |   2,792 |     | $             |   -557 |     | $         |   2,235 |
+| Balance, December 31, 2023                                 |     | $      | -52,422 |     | $             |  7,622 |     | $         | -44,800 |
+| Change in net unrealized gains (losses) on debt securities |     |        |   1,160 |     |               |   -253 |     |           |     907 |
+| DVA                                                        |     |        |    -573 |     |               |    161 |     |           |    -412 |
+| Cash flow hedges                                           |     |        |   1,570 |     |               |   -384 |     |           |   1,186 |
+| Benefit plans                                              |     |        |     576 |     |               |   -153 |     |           |     423 |
+| CTA                                                        |     |        |  -4,759 |     |               |   -403 |     |           |  -5,162 |
+| Excluded component of fair value hedges                    |     |        |     -19 |     |               |      7 |     |           |     -12 |
+| Long-duration insurance contracts                          |     |        |      28 |     |               |    -10 |     |           |      18 |
+| Change                                                     |     | $      |  -2,017 |     | $             | -1,035 |     | $         |  -3,052 |
+| Balance, December 31, 2024                                 |     | $      | -54,439 |     | $             |  6,587 |     | $         | -47,852 |
+| Change in net unrealized gains (losses) on debt securities |     |        |   2,059 |     |               |   -462 |     |           |   1,597 |
+| DVA                                                        |     |        |  -1,285 |     |               |    263 |     |           |  -1,022 |
+| Cash flow hedges                                           |     |        |     290 |     |               |    -60 |     |           |     230 |

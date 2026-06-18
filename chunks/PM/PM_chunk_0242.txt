@@ -1,0 +1,26 @@
+[Company: Philip Morris International Inc. | Ticker: PM | Filing: 10-K]
+
+The grant date fair value of the PSU awards subject to the other performance factors was determined by using the closing market price of PMI’s stock on the date of the grant. The grant date fair value of the PSU market-based awards subject to the TSR performance factor was determined by using the Monte Carlo simulation model. The following assumptions were used to determine the grant date fair value of the PSU awards subject to the TSR performance factor for the years ended December 31, 2025, 2024 and 2023:
+
+|                                    |     | For the Years Ended December 31, |      |      |     |      |      |     |      |      |
+|                                    |     |                                  |      | 2025 |     |      | 2024 |     |      | 2023 |
+| Average risk-free interest rate(a) |     |                                  |  4.1 |    % |     |  4.2 |    % |     |  4.1 |    % |
+| Average expected volatility(b)     |     |                                  | 21.0 |    % |     | 19.9 |    % |     | 24.3 |    % |
+
+(a) Based on the U.S. Treasury yield curve.
+
+(b) Determined using the observed historical volatility.
+
+As of December 31, 2025, PMI had $ 40million of total unrecognized compensation cost related to non-vested PSU awards. This cost is recognized over a weighted-average performance cycle period of approximately eighteen months, or upon death, disability or reaching the age of 58.
+
+<div align='center'>92</div>
+
+{95}------------------------------------------------
+
+| Note 9. |
+
+Earnings per Share:
+
+Unvested share-based payment awards that contain non-forfeitable rights to dividends or dividend equivalents are participating securities and therefore are included in PMI’s earnings per share calculation pursuant to the two-class method.
+
+Basic and diluted earnings per share (“EPS”) were calculated using the following:

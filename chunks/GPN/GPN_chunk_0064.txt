@@ -1,0 +1,17 @@
+[Company: GLOBAL PAYMENTS INC | Ticker: GPN | Filing: 10-K]
+
+We manage risks associated with cybersecurity threats first and foremost through our information security program. We have implemented a comprehensive, layered security approach, across our computing environment that is designed to facilitate the reduction of cybersecurity risk through the establishment of technical, physical and administrative controls oriented towards the maintenance of the confidentiality, integrity and availability of our information and technical assets. The structure of the information security program is informed by the National Institute of Standards and Technology Cybersecurity Framework, and the program includes controls designed to facilitate the compliance of our cardholder data environments with the PCI DSS.
+
+The information security program is under the responsibility of the Chief Information Security Officer ("CISO"), while governance and oversight is provided by the Technology Committee as set forth in the Technology Committee Charter. The CISO is responsible for assessing and managing risk from cybersecurity threats, as well as the strategy, execution and administration of the program, and reports directly to the Chief Technology Officer ("CTO"), while also maintaining reporting lines to the Technology Committee, its chair and the full Board of Directors.
+
+Our CTO has extensive experience specializing in cloud migrations, launching innovative software products and advanced analytics as well as building high-performance development organizations. Our CISO has over 25 years of leadership experience managing global information technology, information security and IT infrastructure and operations.
+
+We have also established a Management Risk Committee ("MRC"), composed primarily of executive management, which meets regularly and is responsible for identifying, assessing, prioritizing and monitoring action plans to mitigate key risks.
+
+<div align='center'>34</div>
+
+{34}------------------------------------------------
+
+Our GRM organization, under the supervision of the Chief Risk Officer, leads our efforts to consider and assess threats to us and the risks that result therefrom, including cybersecurity threats and related risks. With support from the Information Security, Legal and Privacy teams, our GRM organization conducts periodic evaluations of our information security posture, manages regular meetings with the executive leadership team to discuss risk levels across the Company, and maintains and monitors risk tolerances and escalation criteria that drive executive and the board of director communications, as further described in our disclosures related to the Board of Directors oversight of material risks associated with cybersecurity threats.
+
+To encourage alignment on risk identification, assessment, and management objectives throughout all levels of the Company, we have implemented a security education and awareness program that is designed to reinforce key behaviors that facilitate risk reduction and inform team members about the material cybersecurity risks facing our organization. We also include periodic training on information security to the Board of Directors.

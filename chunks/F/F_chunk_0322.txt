@@ -1,0 +1,25 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+As of December 31, 2025, there was approximately $ 394million in unrecognized compensation cost related to non-vested RSUs. This expense will be recognized over a weighted average period of 1.8years.
+
+The performance-based RSUs granted in March 2023, 2024, and 2025 include a relative Total Shareholder Return (“TSR”) metric. Inputs and assumptions used to calculate the fair value at grant date through a Monte Carlo simulation were as follows:
+
+|                                                   |     |   |  2023 |   |     |   |  2024 |   |     |   |  2025 |   |
+|:--------------------------------------------------|:----|:--|------:|:--|:----|:--|------:|:--|:----|:--|------:|:--|
+| Fair value per stock award                        |     | $ | 18.57 |   |     | $ | 18.50 |   |     | $ | 11.58 |   |
+| Grant date stock price                            |     |   | 13.08 |   |     |   | 12.74 |   |     |   |  9.12 |   |
+| Assumptions:                                      |     |   |       |   |     |   |       |   |     |   |       |   |
+| Ford’s stock price expected volatility (a)        |     |   |  49.5 | % |     |   |  41.9 | % |     |   |  39.2 | % |
+| Expected average volatility of peer companies (a) |     |   |  49.6 |   |     |   |  40.7 |   |     |   |  41.2 |   |
+| Risk-free interest rate                           |     |   |  4.57 |   |     |   |  4.43 |   |     |   |  3.94 |   |
+
+(a) Expected volatility based on three yearsof daily closing share price changes ending on the grant date.
+
+<div align='center'>127</div>
+
+{130}------------------------------------------------
+
+### FORD MOTOR COMPANY AND SUBSIDIARIES
+
+### NOTES TO THE FINANCIAL STATEMENTS
+NOTE 6. SHARE-BASED COMPENSATION (Continued)

@@ -1,0 +1,14 @@
+[Company: Walt Disney Co | Ticker: DIS | Filing: 10-K]
+
+Each year, generally during the first half of the year, the Company awards stock options and restricted stock units to a broad-based group of management, technology and creative personnel. The fair value of options is estimated based on the binomial valuation model. The binomial valuation model takes into account variables such as volatility, dividend yield and the risk-free interest rate. The binomial valuation model also considers the expected exercise multiple (the multiple of exercise price to grant price at which exercises are expected to occur on average) and the termination rate (the probability of a vested option being canceled due to the termination of the option holder) in computing the value of the option.
+
+The weighted average assumptions used in the option-valuation model were as follows:
+
+|                         |     | 2025 |     |       |     | 2024 |     |       |     | 2023 |     |      |
+| Risk-free interest rate |     |      |     |  4.6% |     |      |     |  4.0% |     |      |     | 3.6% |
+| Expected volatility     |     |      |     |   28% |     |      |     |   27% |     |      |     |  31% |
+| Dividend yield          |     |      |     | 0.97% |     |      |     | 0.66% |     |      |     |   —% |
+| Termination rate        |     |      |     |  6.1% |     |      |     |  6.1% |     |      |     | 5.9% |
+| Exercise multiple       |     |      |     |  2.12 |     |      |     |  2.12 |     |      |     | 1.98 |
+
+Although the initial fair value of stock options is not adjusted after the grant date, changes in the Company’s assumptions may change the value of, and therefore the expense related to, future stock option grants. The assumptions that cause the greatest variation in fair value in the binomial valuation model are the expected volatility and expected exercise multiple. Increases or decreases in either the expected volatility or expected exercise multiple will cause the binomial option value to increase or decrease, respectively. The volatility assumption considers both historical and implied volatility and may be impacted by the Company’s performance as well as changes in economic and market conditions.

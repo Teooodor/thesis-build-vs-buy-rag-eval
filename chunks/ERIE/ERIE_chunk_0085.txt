@@ -1,0 +1,18 @@
+[Company: ERIE INDEMNITY CO | Ticker: ERIE | Filing: 10-K]
+
+#### Interest Rate Risk
+We invest primarily in fixed maturity investments, which comprised 85% of our invested assets at December 31, 2025. The value of the fixed maturity portfolio is subject to interest rate risk. As market interest rates decrease, the value of the portfolio increases with the opposite holding true in rising interest rate environments. We do not hedge our exposure to interest rate risk. A common measure of the interest sensitivity of fixed maturity assets is effective duration, a calculation that utilizes maturity, coupon rate, yield, and call terms to calculate an expected change in fair value given a change in interest rates. The longer the duration, the more sensitive the asset is to market interest rate fluctuations. Duration is analyzed at least quarterly to ensure that it remains in the targeted range.
+
+A sensitivity analysis is used to measure the potential loss in future earnings, fair values, or cash flows of interest-sensitive instruments resulting from one or more selected hypothetical changes in interest rates and other market rates or prices over a selected period. The following pro forma information is presented assuming a 100-basis point parallel increase in interest rates across the yield curve at December 31 of each year and reflects the estimated effect on the fair value of our fixed maturity portfolio.
+
+|                                                            | (dollars in thousands) |   |      2025 |     |     |   |      2024 |     |
+|:-----------------------------------------------------------|:-----------------------|:--|----------:|----:|:----|:--|----------:|----:|
+| Fair value of fixed maturity portfolio                     |                        | $ | 1,369,691 |     |     | $ | 1,048,549 |     |
+| Fair value assuming 100-basis point rise in interest rates |                        | $ | 1,327,076 |     |     | $ | 1,018,957 |     |
+| Effective duration (as a percentage)                       |                        |   |           | 3.1 |     |   |           | 2.9 |
+
+<div align='center'>35</div>
+
+{35}------------------------------------------------
+
+While the fixed maturity portfolio is sensitive to interest rates, the future principal cash flows that will be received by contractual maturity date are presented below at December 31, 2025. Actual cash flows may differ from those stated as a result of calls, prepayments, or defaults.

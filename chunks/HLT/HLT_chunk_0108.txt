@@ -1,0 +1,29 @@
+[Company: Hilton Worldwide Holdings Inc. | Ticker: HLT | Filing: 10-K]
+
+<div align='center'>44</div>
+
+{45}------------------------------------------------
+
+The table below provides a reconciliation of net income to Adjusted EBITDA:
+
+|                                            |     | Year Ended December 31, |   2025 |     |   |   2024 |
+|:-------------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|
+|                                            |     | -in millions            |        |     |   |        |
+| Net income                                 |     | $                       |  1,461 |     | $ |  1,539 |
+| Interest expense                           |     |                         |    620 |     |   |    569 |
+| Income tax expense                         |     |                         |    611 |     |   |    244 |
+| Depreciation and amortization expenses     |     |                         |    177 |     |   |    146 |
+| Gain on sales of assets, net               |     |                         |      — |     |   |     -5 |
+| Loss on foreign currency transactions      |     |                         |     11 |     |   |     12 |
+| Loss on debt guarantees(1)                 |     |                         |      — |     |   |     50 |
+| FF&E replacement reserves                  |     |                         |     73 |     |   |     57 |
+| Share-based compensation expense           |     |                         |    170 |     |   |    176 |
+| Amortization of contract acquisition costs |     |                         |     57 |     |   |     50 |
+| Cost reimbursement revenues(2)             |     |                         | -7,085 |     |   | -6,428 |
+| Reimbursed expenses(2)                     |     |                         |  7,550 |     |   |  6,985 |
+| Other adjustments(3)                       |     |                         |     80 |     |   |     34 |
+| Adjusted EBITDA                            |     | $                       |  3,725 |     | $ |  3,429 |
+
+____________
+
+(1) Amount includes losses on debt guarantees for certain hotels that we manage; refer to Note 19: "Commitments and Contingencies" in our consolidated financial statements for additional information.

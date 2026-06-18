@@ -1,0 +1,16 @@
+[Company: ATMOS ENERGY CORP | Ticker: ATO | Filing: 10-K]
+
+| Division                |     | Jurisdiction |     | Bad  Debt 
+ Rider(2)  |     | Formula Rate |     | Infrastructure Mechanism |     | Performance Based 
+ Rate Program(3)   |     | WNA Period       |
+| Atmos Pipeline —  Texas |     | Texas        |     | No        |     | Yes          |     | Yes                      |     | N/A               |     | N/A              |
+| Colorado-Kansas         |     | Colorado     |     | No        |     | No           |     | Yes                      |     | No                |     | N/A              |
+|                         |     | Kansas       |     | Yes       |     | No           |     | Yes                      |     | Yes               |     | October-May      |
+| Kentucky/Mid-States     |     | Kentucky     |     | Yes       |     | No           |     | Yes                      |     | Yes               |     | November-April   |
+|                         |     | Tennessee    |     | Yes       |     | Yes          |     | Yes                      |     | Yes               |     | October-April    |
+|                         |     | Virginia     |     | Yes       |     | No           |     | Yes                      |     | No                |     | January-December |
+| Louisiana               |     | Louisiana    |     | No        |     | Yes          |     | Yes                      |     | No                |     | December-March   |
+| Mid-Tex Cities          |     | Texas        |     | Yes       |     | Yes          |     | Yes                      |     | No                |     | November-April   |
+| Mid-Tex — Dallas        |     | Texas        |     | Yes       |     | Yes          |     | Yes                      |     | No                |     | November-April   |
+| Mississippi             |     | Mississippi  |     | Yes       |     | Yes          |     | Yes                      |     | No                |     | November-April   |
+| West Texas              |     | Texas        |     | Yes       |     | No           |     | Yes                      |     | No                |     | October-May      |

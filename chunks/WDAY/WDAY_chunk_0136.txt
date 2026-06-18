@@ -1,0 +1,17 @@
+[Company: Workday, Inc. | Ticker: WDAY | Filing: 10-K]
+
+| Changes in operating assets and liabilities, net of business combinations:        |     |                        |        |     |   |        |     |   |        |
+| Trade and other receivables, net                                                  |     |                        |   -360 |     |   |   -313 |     |   |    -87 |
+| Deferred costs                                                                    |     |                        |   -404 |     |   |   -337 |     |   |   -342 |
+| Prepaid expenses and other assets                                                 |     |                        |    -14 |     |   |     50 |     |   |     69 |
+| Accounts payable                                                                  |     |                        |      6 |     |   |     25 |     |   |    -72 |
+| Accrued expenses and other liabilities                                            |     |                        |    -26 |     |   |    -41 |     |   |    -95 |
+| Unearned revenue                                                                  |     |                        |    469 |     |   |    398 |     |   |    493 |
+| Net cash provided by operating activities                                         |     |                        |  2,939 |     |   |  2,461 |     |   |  2,149 |
+| Cash flows from investing activities:                                             |     |                        |        |     |   |        |     |   |        |
+| Purchases of marketable securities                                                |     |                        | -2,721 |     |   | -4,786 |     |   | -6,150 |
+| Maturities of marketable securities                                               |     |                        |  2,339 |     |   |  3,846 |     |   |  4,519 |
+| Sales of marketable securities                                                    |     |                        |  2,937 |     |   |    273 |     |   |    144 |
+| Capital expenditures                                                              |     |                        |   -162 |     |   |   -269 |     |   |   -232 |
+| Business combinations, net of cash acquired                                       |     |                        | -2,079 |     |   |   -825 |     |   |     -8 |
+| Purchases of other intangible assets                                              |     |                        |      0 |     |   |     -3 |     |   |    -10 |

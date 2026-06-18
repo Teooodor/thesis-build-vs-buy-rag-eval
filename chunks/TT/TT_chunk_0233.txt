@@ -1,0 +1,25 @@
+[Company: Trane Technologies plc | Ticker: TT | Filing: 10-K]
+
+The average fair value of the stock options granted is determined using the Black Scholes option pricing model. The following assumptions were used during the year ended December 31:
+
+|                          |     | 2025 |       |     |     | 2024 |       |     |     | 2023 |       |     |
+| Dividend yield           |     |      |  0.95 |   % |     |      |  1.11 |   % |     |      |  1.50 |   % |
+| Volatility               |     |      | 27.26 |   % |     |      | 29.99 |   % |     |      | 29.37 |   % |
+| Risk-free rate of return |     |      |  4.30 |   % |     |      |  4.00 |   % |     |      |  3.62 |   % |
+| Expected life in years   |     |      |       | 4.8 |     |      |       | 4.8 |     |      |       | 4.8 |
+
+<div align='center'>F-30</div>
+
+{94}------------------------------------------------
+
+A description of the significant assumptions used to estimate the fair value of the stock option awards is as follows:
+
+• Dividend yield - The Company determines the dividend yield based upon the expected quarterly dividend payments as of the grant date and the current fair market value of the Company's shares.
+
+• Volatility - The expected volatility is based on a weighted average of the Company's implied volatility and the most recent historical volatility of the Company's shares commensurate with the expected life.
+
+• Risk-free rate of return - The Company applies a yield curve of continuous risk-free rates based upon the published US Treasury spot rates on the grant date.
+
+• Expected life in years - The expected life of the Company's stock option awards represents the weighted-average of the actual period since the grant date for all exercised or canceled options and an expected period for all outstanding options.
+
+Changes in options outstanding under the plans for the years 2025, 2024 and 2023 were as follows:

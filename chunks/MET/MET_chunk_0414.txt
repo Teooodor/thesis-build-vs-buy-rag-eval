@@ -1,0 +1,12 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Net premiums collected                                                                       |     |                       |     |                          |   -624 |          |     |      |   -604 |          |     |      |   -611 |          |
+| Effect of foreign currency translation                                                       |     |                       |     |                          |     45 |          |     |      |   -491 |          |     |      |   -277 |          |
+| Balance at December 31, at original discount rate                                            |     |                       |     |                          |  4,337 |          |     |      |  4,286 |          |     |      |  4,793 |          |
+| Effect of changes in discount rate assumptions                                               |     |                       |     |                          |   -433 |          |     |      |   -288 |          |     |      |   -242 |          |
+| Effect of foreign currency translation on the effect of changes in discount rate assumptions |     |                       |     |                          |      6 |          |     |      |     25 |          |     |      |     10 |          |
+| Balance at December 31, at current discount rate at balance sheet date                       |     |                       |     | $                        |  3,910 |          |     | $    |  4,023 |          |     | $    |  4,561 |          |
+| Present Value of Expected FPBs                                                               |     |                       |     |                          |        |          |     |      |        |          |     |      |        |          |
+| Balance at January 1, at current discount rate at balance sheet date                         |     |                       |     | $                        | 15,190 |          |     | $    | 17,435 |          |     | $    | 17,463 |          |
+| Balance at January 1, at original discount rate                                              |     |                       |     | $                        | 15,252 |          |     | $    | 17,198 |          |     | $    | 18,209 |          |
+| Effect of changes in cash flow assumptions (1)                                               |     |                       |     |                          |     28 |          |     |      |     36 |          |     |      |     58 |          |

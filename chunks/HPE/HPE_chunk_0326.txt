@@ -1,0 +1,20 @@
+[Company: Hewlett Packard Enterprise Co | Ticker: HPE | Filing: 10-K]
+
+| Operating Leases                          |     | Balance Sheet Classification                     |     | As of October 31, 
+ 2025              
+ In millions       |       |     | 2024 |       |
+|:------------------------------------------|:----|:-------------------------------------------------|:----|:------------------|------:|:----|:-----|------:|
+| ROU Assets                                |     | Long-term financing receivables and other assets |     | $                 | 1,535 |     | $    | 1,408 |
+| Lease Liabilities:                        |     |                                                  |     |                   |       |     |      |       |
+| Operating lease liabilities – current     |     | Other accrued liabilities                        |     |                   |   316 |     |      |   261 |
+| Operating lease liabilities – non-current |     | Other non-current liabilities                    |     |                   | 1,396 |     |      | 1,309 |
+| Total operating lease liabilities         |     |                                                  |     | $                 | 1,712 |     | $    | 1,570 |
+| Finance Leases                            |     |                                                  |     |                   |       |     |      |       |
+| Finance lease ROU Assets:                 |     | Property, plant and equipment, net               |     |                   |       |     |      |       |
+| Gross finance lease ROU assets            |     |                                                  |     | $                 |    26 |     | $    |    26 |
+| Less: Accumulated depreciation            |     |                                                  |     |                   |   -18 |     |      |   -16 |
+| Net finance lease ROU assets              |     |                                                  |     | $                 |     8 |     | $    |    10 |
+| Lease Liabilities:                        |     |                                                  |     |                   |       |     |      |       |
+| Finance lease liabilities – current       |     | Notes payable and short-term borrowings          |     | $                 |     6 |     | $    |     6 |
+| Finance lease liabilities – non-current   |     | Long-term debt                                   |     |                   |    25 |     |      |    32 |
+| Total finance lease liabilities           |     |                                                  |     | $                 |    31 |     | $    |    38 |

@@ -1,0 +1,6 @@
+[Company: STRYKER CORP | Ticker: SYK | Filing: 10-K]
+
+| Change in selected assumption                  | Percentagedecline in fairvalue | Impairmentcharge |
+| 100 bps increase in discount rate              |                            14% |             $198 |
+| 100 bps decrease in long-term revenue growth   |                              8 |                — |
+| 100 bps decrease in long-term operating margin |                              2 |                — |

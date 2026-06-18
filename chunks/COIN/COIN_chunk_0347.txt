@@ -1,0 +1,20 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+At each reporting date, management considers new evidence, both positive and negative, that could affect its view of the future realization of deferred tax assets. On the basis of this evaluation, only the portion of the deferred tax asset that is more likely than not to be realized was recognized. However, if the Company is not able to generate sufficient taxable income from its operations in the future, then a valuation allowance to reduce the Company’s U.S. deferred tax assets may be required, which would increase the Company’s expenses in the period the allowance is recognized.
+
+On July 4, 2025, One Big Beautiful Bill Act (“OBBB”) was signed into law in the United States. OBBB includes significant changes to U.S. federal tax law, such as an elective deduction for domestic research and experimental expenditures, and changes to the tax rate on income from non-U.S. sources and subsidiaries. OBBB did not have a material impact on our current year effective tax rate. However, it did contribute to a decrease in the Company’s net deferred tax asset balance due to current year expensing of previously capitalized research and experimentation expenditures.
+
+<div align='center'>160</div>
+
+{161}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+Activity related to the Company’s valuation allowance consisted of the following (in thousands):
+
+|                                |     | Year Ended December 31, |     |   |    2025 |     |   |    2024 |     |   |     2023 |
+|:-------------------------------|:----|:------------------------|:----|:--|--------:|:----|:--|--------:|:----|:--|---------:|
+| Balance, beginning of period   |     |                         |     | $ | 124,202 |     | $ | 102,250 |     | $ |  252,258 |
+| Charged (credited) to expenses |     |                         |     |   |  11,159 |     |   |  21,952 |     |   | -150,008 |
+| Balance, end of period         |     |                         |     | $ | 135,361 |     | $ | 124,202 |     | $ |  102,250 |

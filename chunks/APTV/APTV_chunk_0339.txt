@@ -1,0 +1,32 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+<div align='center'>124</div>
+
+{124}------------------------------------------------
+
+| Year Ended December 31, 2024                     |     | Gain (Loss) Recognized in OCI |      |     | Gain Reclassified from OCI into Income |     |
+|:-------------------------------------------------|:----|:------------------------------|-----:|:----|:---------------------------------------|----:|
+|                                                  |     | -in millions                  |      |     |                                        |     |
+| Derivatives designated as cash flow hedges:      |     |                               |      |     |                                        |     |
+| Commodity derivatives                            |     | $                             |   11 |     | $                                      |  16 |
+| Foreign currency derivatives                     |     |                               | -160 |     |                                        | 122 |
+| Derivatives designated as net investment hedges: |     |                               |      |     |                                        |     |
+| Foreign currency derivatives                     |     |                               |    6 |     |                                        |   — |
+| Total                                            |     | $                             | -143 |     | $                                      | 138 |
+
+| Derivatives not designated:  |     | Loss Recognized 
+ in Income       
+ (in millions)   |    |
+|:-----------------------------|:----|:----------------|---:|
+| Foreign currency derivatives |     | $               | -5 |
+| Total                        |     | $               | -5 |
+
+| Year Ended December 31, 2023                     |     | Gain Recognized in OCI |     |     | (Loss) Gain Reclassified from OCI into Income |     |
+|:-------------------------------------------------|:----|:-----------------------|----:|:----|:----------------------------------------------|----:|
+|                                                  |     | -in millions           |     |     |                                               |     |
+| Derivatives designated as cash flow hedges:      |     |                        |     |     |                                               |     |
+| Commodity derivatives                            |     | $                      |   5 |     | $                                             | -28 |
+| Foreign currency derivatives                     |     |                        | 244 |     |                                               | 141 |
+| Derivatives designated as net investment hedges: |     |                        |     |     |                                               |     |
+| Foreign currency derivatives                     |     |                        |   5 |     |                                               |   — |
+| Total                                            |     | $                      | 254 |     | $                                             | 113 |

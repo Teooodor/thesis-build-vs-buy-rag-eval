@@ -1,0 +1,14 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Table 16                                                                                  | (Dollars in billions) | Average Global Liquidity Sources Composition |     | Three Months Ended 
+ December 31        | December 31 
+        2025 |     |   | December 31 
+        2024 |
+|:------------------------------------------------------------------------------------------|:----------------------|:---------------------------------------------|:----|:-------------------|------------:|:----|:--|------------:|
+| Cash on deposit                                                                           |                       |                                              |     | $                  |         227 |     | $ |         315 |
+| U.S. Treasury securities                                                                  |                       |                                              |     |                    |         371 |     |   |         313 |
+| U.S. agency securities, mortgage-backed securities, and other investment-grade securities |                       |                                              |     |                    |         336 |     |   |         296 |
+| Non-U.S. government securities                                                            |                       |                                              |     |                    |          41 |     |   |          29 |
+| Total Average Global Liquidity Sources                                                    |                       |                                              |     | $                  |         975 |     | $ |         953 |
+
+Our GLS are substantially the same in composition to what qualifies as High Quality Liquid Assets (HQLA) under the final U.S. Liquidity Coverage Ratio (LCR) rules. However, HQLA for purposes of calculating LCR is not reported at market value, but

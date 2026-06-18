@@ -1,0 +1,13 @@
+[Company: MID AMERICA APARTMENT COMMUNITIES INC. | Ticker: MAA | Filing: 10-K]
+
+The following is a summary of the key assumptions used in the valuation calculations for market based awards granted during theyears ended December 31, 2025, 2024 and 2023:
+
+|                          |     |    2025 |     |    2024 |     |    2023 |
+| Risk free rate           |     |  4.448% |     |  4.158% |     |  4.096% |
+| Dividend yield           |     |  4.046% |     |  4.449% |     |  3.550% |
+| Volatility               |     |  22.54% |     |  22.87% |     |  28.99% |
+| Requisite service period |     | 3 years |     | 3 years |     | 3 years |
+
+The risk free rate was based on a zero coupon risk-free rate. The dividend yield was based on the closing stock price of MAA stock on the date of grant. Volatility for MAA was obtained by using a blend of both historical and implied volatility calculations. Historical volatility was based on the standard deviation of daily total continuous returns, and implied volatility was based on the trailing month average of daily implied volatilities interpolating between the volatilities implied by stock call option contracts that were closest to the terms shown and closest to the money. The requisite service period is based on the criteria for the separate restricted stock awards according to the related vesting schedule.
+
+A summary of the status of the nonvested restricted shares as ofDecember 31, 2025, and the changes for the year ended December 31, 2025, is presented below:

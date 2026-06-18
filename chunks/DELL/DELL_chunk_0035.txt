@@ -1,0 +1,11 @@
+[Company: Dell Technologies Inc. | Ticker: DELL | Filing: 10-K]
+
+Security incidents, including cyber-attacks, could disrupt our operations and result in the compromise of networks, systems, and assets, and the breach or loss of proprietary, personal, or confidential information of our company or of our workforce, customers, partners, or third parties.
+
+We routinely receive, collect, manage, store, transmit, and process large amounts of proprietary information and confidential data, including personally identifiable and other sensitive information, relating to our operations, products, partners, vendors, and customers. We face numerous sophisticated and evolving cyber threats of significant scale, volume, severity, and complexity, including threats specifically designed for or directly targeted at us, making it increasingly difficult to defend against security incidents successfully or to implement adequate preventative measures.
+
+Our cybersecurity program may not always successfully manage or mitigate the effects of these risks. Future cyber-attacks or incidents, such as some of those we have experienced in the past, could persist undetected in our environments for a period of time. Despite our cybersecurity governance and investment in controls and security measures, threat actors, including nation states and state-sponsored organizations, pose a significant risk of penetrating or bypassing our security defenses, including by utilizing insider threat tactics, deploying AI tools against our defenses, breaching our information technology systems, and misappropriating or compromising confidential and proprietary information of our company, partners, vendors, or customers, causing system disruptions and shutdowns, introducing ransomware, malware, or vulnerabilities into our products, systems, and networks or those of our customers, partners or vendors, or accessing systems and networks of our customers, partners or vendors through connectivity to or credentials taken from our network. In some cases, these incidents, which are common in our industry for companies of our size, have resulted in successful attacks on our IT environments.
+
+<div align='center'>19</div>
+
+{19}------------------------------------------------

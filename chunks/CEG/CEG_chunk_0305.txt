@@ -1,0 +1,27 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+The resulting average remaining service periods (in years) for pension and OPEB as of December 31, 2025 and 2024 were as follows:
+
+|                         |     | December 31, 2025 |     |    |     | December 31, 2024 |     |    |
+|:------------------------|:----|:------------------|:----|---:|:----|:------------------|:----|---:|
+| Pension plans           |     |                   |     | 10 |     |                   |     | 11 |
+| OPEB plans:             |     |                   |     |    |     |                   |     |    |
+| Benefit Eligibility Age |     |                   |     |  8 |     |                   |     |  8 |
+| Expected Retirement     |     |                   |     |  9 |     |                   |     |  9 |
+
+Assumptions
+
+The measurement of the plan obligations and costs of providing benefits under our defined benefit pension and OPEB plans involves various factors, including the development of valuation assumptions and inputs and accounting policy elections. The measurement of benefit obligations and costs is impacted by several assumptions and inputs, as shown below, among other factors. When developing the required assumptions, we consider historical information as well as future expectations.
+
+<div align='center'>126</div>
+
+{130}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, unless otherwise noted)</div>
+
+Note 14 — Retirement Benefits
+
+Discount Rate. The discount rates are determined by developing a spot rate curve based on the yield to maturity of high-quality corporate bonds with similar maturities to the related pension and OPEB obligations. The spot rates are used to discount the estimated future benefit distribution amounts under the pension and OPEB plans. The discount rate is the single level rate that produces the same result as the spot rate curve. We utilize an analytical tool developed by our actuaries to determine the discount rates.
+
+Expected Rate of Return. To determine the EROA, we use third-party expectations for future long-term capital market performance, weighted by our target asset class allocations.

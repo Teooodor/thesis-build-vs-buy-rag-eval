@@ -1,0 +1,21 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+delivery of customer information, such as confirmations, customizable real-time account statements, audit trails and regulatory trade reporting;
+
+compliance;
+
+customer service; and
+
+risk management through automated real-time credit management of all new orders and margin monitoring.
+
+As transaction volumes, customer accounts and supported asset classes continue to grow, we continually evaluate system capacity, scalability and resiliency to support our current and anticipated demand. These evaluations inform us of our technology investment priorities and infrastructure planning. We also assess technology enhancements in light of evolving regulatory requirements and market structure changes across jurisdictions in which we operate.
+
+<div align='center'>10</div>
+
+{12}------------------------------------------------
+
+Research and Development
+
+One of our core strengths is our expertise in the rapid development and deployment of automated technology for the financial markets. Our core software technology is developed internally, and we do not generally rely on outside vendors for software development or maintenance. To achieve optimal performance from our systems and in response to changing market conditions, we continuously upgrade and improve our software. Use of the best available technology not only improves our performance but also helps us attract and retain talented developers. Our software development costs are relatively low, because the employees who oversee the development of the software are often the same employees who design the application, evaluate its performance, and guide our quality assurance professionals in executing robust quality assurance testing procedures. The involvement of our developers in each of these processes enables us to add features and further refine our software rapidly.
+
+Our internally-developed, fully integrated trading and risk management systems are unique and transact across all product classes. These systems have the flexibility to assimilate new trading venues and new product classes without compromising transaction speed or fault tolerance. Fault tolerance, or the ability to maintain system performance despite trading venue malfunctions or hardware failures, is crucial to ensuring best possible executions for our customers. Our systems are designed to detect trading venue malfunctions and quickly take corrective action by rerouting pending orders when possible.

@@ -1,0 +1,13 @@
+[Company: COMCAST CORP | Ticker: CMCSA | Filing: 10-K]
+
+|                                         |     |                      |     | December 31, 2025 |     |     |                                  |      |     | December 31, 2024 |     |     |                                  |      |
+|:----------------------------------------|:----|:---------------------|:----|:------------------|----:|:----|:---------------------------------|-----:|:----|:------------------|----:|:----|:---------------------------------|-----:|
+| (in billions)                           |     | Designation          |     | Notional          |     |     | Net Derivative Asset (Liability) |      |     | Notional          |     |     | Net Derivative Asset (Liability) |      |
+| Foreign Exchange Risk                   |     |                      |     |                   |     |     |                                  |      |     |                   |     |     |                                  |      |
+| Foreign Currency Denominated Debt       |     |                      |     |                   |     |     |                                  |      |     |                   |     |     |                                  |      |
+| Cross-currency swaps                    |     | Fair value hedge     |     | $                 | 2.1 |     | $                                |  0.1 |     | $                 | 1.9 |     | $                                | -0.1 |
+| Cross-currency swaps                    |     | Cash flow hedge      |     |                   | 0.8 |     |                                  | -0.2 |     |                   | 0.8 |     |                                  | -0.2 |
+| Intercompany Loans                      |     |                      |     |                   |     |     |                                  |      |     |                   |     |     |                                  |      |
+| Foreign currency forwards               |     | Fair value hedge     |     |                   | 1.5 |     |                                  |    — |     |                   | 1.7 |     |                                  |  0.1 |
+| Net Investments in Foreign Subsidiaries |     |                      |     |                   |     |     |                                  |      |     |                   |     |     |                                  |      |
+| Foreign currency denominated debt(a)    |     | Net investment hedge |     |                   | 7.3 |     |                                  |      |     |                   | 7.3 |     |                                  |      |

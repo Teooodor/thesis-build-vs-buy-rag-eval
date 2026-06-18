@@ -1,0 +1,19 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+Research and Development Costs
+
+Research and development costs primarily include salaries, stock-based compensation expense, and benefits for personnel involved in performing the activities to develop and refine the Company’s platforms and products, as well as third-party cloud hosting services and other IT-related costs. Research and development costs are expensed as incurred.
+
+Contingencies
+
+Liabilities for loss contingencies arising from claims, disputes, legal proceedings, fines and penalties, and other sources are recorded when it is probable that a liability has been or will be incurred and the amount of the liability can be reasonably estimated. Legal costs incurred in connection with loss contingencies are expensed as incurred. Recoveries of such legal costs from insurance policies are recorded as an offset to legal expenses in the period they are received.
+
+Stock-Based Compensation
+
+The Company accounts for stock-based compensation expense in accordance with the fair value recognition and measurement provisions of GAAP, which require compensation cost for the grant-date fair value of stock-based awards to be recognized over the requisite service period. The Company determines the fair value of stock-based awards granted or modified on the grant date or modification date using appropriate valuation techniques. The assumptions used to determine the grant-date fair value of the awards represent management’s best estimates. These estimates involve inherent uncertainties and the application of management’s judgment. The Company recognizes forfeitures as they occur.
+
+Service-Based Awards
+
+The Company grants awards, including RSUs, stock option awards, and SARs, which vest based upon the satisfaction of a service condition. For such awards, the Company records stock-based compensation expense on a straight-line basis over the requisite service periods. The Company determines the grant-date fair value of the RSUs based on the fair value of the Company’s common stock on the grant date. For stock option awards and SARs that vest over an explicit service period and are exercisable at expiration, during a limited window (“Time-Vesting SARs”), the Company uses the Black-Scholes-Merton (“Black-Scholes”) option pricing model to determine the grant-date fair value of the awards. The Black-Scholes option pricing model requires the input of highly subjective assumptions, including the expected term of the award, the expected volatility rate, risk-free interest rate, and the expected dividend yield of the common stock.
+
+Performance-Based Awards

@@ -1,0 +1,24 @@
+[Company: AMERICAN EXPRESS CO | Ticker: AXP | Filing: 10-K]
+
+Stock-based compensation expense is generally recognized ratably based on the grant-date fair value of the awards, net of expected forfeitures, over the vesting period. Generally, the vesting period is the time from the grant date to the earlier of the vesting date defined in each award agreement or the date the colleague will become eligible to retire. Retirement eligibility is dependent upon age and/or years of service.
+
+STOCK OPTIONS
+
+Each stock option has an exercise price equal to the market price of our common stock on the grant date. Stock options generally vest on the third anniversary of, and have a contractual term of 10years from, the grant date.
+
+The fair value of options without market conditions is estimated on the grant date using a Black-Scholes-Merton option-pricing model. The following weighted-average assumptions were used for options granted in 2025, 2024 and 2023:
+
+TABLE 10.2: WEIGHTED-AVERAGE ASSUMPTIONS FOR OPTIONS GRANTED
+
+|                                             |     |   |        | 2025 |     |   |       | 2024 |     |   |       | 2023 |
+| Dividend yield                              |     |   |    0.9 |    % |     |   |   1.5 |    % |     |   |   1.4 |    % |
+| Expected volatility(a)                      |     |   |     32 |    % |     |   |    31 |    % |     |   |    32 |    % |
+| Risk-free interest rate                     |     |   |    4.4 |    % |     |   |   3.9 |    % |     |   |   3.5 |    % |
+| Expected life of stock option (in years)(b) |     |   |        |  6.9 |     |   |       |  6.9 |     |   |       |  7.1 |
+| Weighted-average fair value per option      |     | $ | 119.68 |      |     | $ | 68.79 |      |     | $ | 60.03 |      |
+
+(a) The expected volatility is based on historical and implied volatilities of our common stock price.
+
+(b) The expected life of stock options was determined using historical option exercise behavior.
+
+<div align='center'>125</div>

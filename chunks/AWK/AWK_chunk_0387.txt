@@ -1,0 +1,18 @@
+[Company: American Water Works Company, Inc. | Ticker: AWK | Filing: 10-K]
+
+{142}------------------------------------------------
+
+Note 17: Earnings per Common Share
+
+Presented in the table below is a reconciliation of the numerator and denominator for the basic and diluted earnings per share (“EPS”) calculations for the years ended December 31:
+
+| Numerator:                                         |     | 2025 |       |     | 2024 |       |     | 2023 |     |
+|:---------------------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|----:|
+| Net income attributable to common shareholders     |     | $    | 1,111 |     | $    | 1,051 |     | $    | 944 |
+| Denominator:                                       |     |      |       |     |      |       |     |      |     |
+| Weighted average common shares outstanding—Basic   |     |      |   195 |     |      |   195 |     |      | 193 |
+| Effect of dilutive common stock equivalents        |     |      |     — |     |      |     — |     |      |   — |
+| Effect of dilutive forward sale agreements         |     |      |     — |     |      |     — |     |      |   — |
+| Weighted average common shares outstanding—Diluted |     |      |   195 |     |      |   195 |     |      | 193 |
+
+The effect of dilutive common stock equivalents is related to outstanding RSUs and PSUs granted under the Company’s 2007 Plan and outstanding RSUs and PSUs granted under the Company’s 2017 Omnibus Plan, as well as estimated shares to be purchased under the ESPP. Less than one millionshare-based awards were excluded from the computation of diluted EPS for the years ended December 31, 2025, 2024 and 2023, because their effect would have been anti-dilutive under the treasury stock method.

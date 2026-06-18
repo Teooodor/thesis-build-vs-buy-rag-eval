@@ -1,0 +1,23 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+| Deferred tax asset:                                    |     | December 31, 
+ 2025         
+ (Thousands)  |            |     | 2024 |            |
+|:-------------------------------------------------------|:----|:-------------|-----------:|:----|:-----|-----------:|
+| NOL carryforwards                                      |     | $            |    789,888 |     | $    |    708,518 |
+| Federal tax credits                                    |     |              |     98,813 |     |      |     89,644 |
+| Interest disallowance limitation                       |     |              |     45,222 |     |      |    106,622 |
+| Incentive compensation and deferred compensation plans |     |              |     26,432 |     |      |     18,032 |
+| State capital loss carryforward                        |     |              |     22,062 |     |      |     44,496 |
+| Net unrealized losses                                  |     |              |          — |     |      |     80,723 |
+| Other                                                  |     |              |          — |     |      |      2,433 |
+| Deferred tax asset                                     |     |              |    982,417 |     |      |  1,050,468 |
+| Valuation allowance                                    |     |              |   -254,460 |     |      |   -257,218 |
+| Net deferred tax asset                                 |     |              |    727,957 |     |      |    793,250 |
+| Deferred tax liability:                                |     |              |            |     |      |            |
+| Property, plant and equipment                          |     |              | -2,792,495 |     |      | -2,516,074 |
+| Investment in partnerships                             |     |              | -1,392,717 |     |      | -1,128,279 |
+| Net unrealized gains                                   |     |              |    -13,070 |     |      |          — |
+| Other                                                  |     |              |     -1,685 |     |      |          — |
+| Deferred tax liability                                 |     |              | -4,199,967 |     |      | -3,644,353 |
+| Net deferred tax liability                             |     | $            | -3,472,010 |     | $    | -2,851,103 |

@@ -1,0 +1,15 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+(1) Transaction expense rate is calculated by dividing transaction expense by TPV.
+
+(2) Transaction and credit loss rate is calculated by dividing transaction and credit losses by TPV.
+
+** Not meaningful.
+
+#### Transaction expense
+Transaction expense is primarily composed of the costs we incur to accept a customer’s funding source of payment. These costs include fees paid to payment processors and other financial institutions when we draw funds from a customer’s credit or debit card, bank account, or other funding source they have stored in their digital wallet. We refer to the allocation of funding sources used by our consumers as our “funding mix.” The cost of funding a transaction with a credit or debit card is generally higher than the cost of funding a transaction from a bank or through internal sources such as a PayPal or Venmo account balance or our consumer credit products. As we expand the availability and presentation of alternative funding sources to our customers, our funding mix may change, which could increase or decrease our transaction expense rate. The cost of funding a transaction is also impacted by the geographic region or country in which a transaction occurs, as we generally pay lower rates for transactions funded with credit or debit cards outside the U.S. Our transaction expense rate is impacted by changes in product mix, merchant mix, regional mix, funding mix, and fees paid to payment processors and other financial institutions. Macroeconomic environment changes may also result in behavioral shifts in consumer spending patterns affecting the type of funding source they use, which could also impact the funding mix.
+
+Transaction expense increased $290 million, or 2%, in 2025 compared to 2024 due to the increase in TPV of 7%, partially offset by favorable changes in merchant mix to lower cost merchants within our Braintree products and services. The decrease in transaction expense rate in 2025 compared to 2024 was primarily attributable to a lower proportion of TPV from Braintree products and services, which generally have higher expense rates than other products and services, and changes in merchant mix.
+
+#### FY 2025 FORM 10-K38
+{38}------------------------------------------------

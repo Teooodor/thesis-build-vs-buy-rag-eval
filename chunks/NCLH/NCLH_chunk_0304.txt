@@ -1,0 +1,11 @@
+[Company: Norwegian Cruise Line Holdings Ltd. | Ticker: NCLH | Filing: 10-K]
+
+The fair values of swap and forward contracts are determined based on inputs that are readily available in public markets or can be derived from information available in publicly quoted markets. The Company determines the value of options and collars utilizing an option pricing model based on inputs that are either readily available in public markets or can be derived from information available in publicly quoted markets. The option pricing model used by the Company is an industry standard model for valuing options and is used by the broker/dealer community. The inputs to this option pricing model are the option strike price, underlying price, risk-free rate of interest, time to expiration, and volatility. The fair value of option contracts considers both the intrinsic value and any remaining time value associated with those derivatives that have not yet settled. The Company also considers counterparty credit risk and its own credit risk in its determination of all estimated fair values.
+
+Our derivatives and financial instruments were categorized as Level 2 in the fair value hierarchy, and we had no derivatives or financial instruments categorized as Level 1 or Level 3. Our derivative contracts include rights of offset with our counterparties. We have elected to net certain assets and liabilities within counterparties when the rights of offset exist. We are not required to post cash collateral related to our derivative instruments.
+
+F-30
+
+{112}------------------------------------------------
+
+The gross and net amounts recognized within assets and liabilities include the following (in thousands):

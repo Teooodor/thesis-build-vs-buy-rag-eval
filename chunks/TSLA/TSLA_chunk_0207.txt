@@ -1,0 +1,25 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+<div align='center'>82</div>
+
+{85}------------------------------------------------
+
+The fair value of restricted stock-based awards that have market, service and performance conditions is estimated on the grant date using a Monte Carlo simulation model. The weighted-average assumptions used in the Monte Carlo simulation model for the purpose of determining the grant date fair value of the 2025 CEO Performance Award is as follows:
+
+| Expected award term (in years) (1)  |     |                  |      | 9.8 |
+| Expected share price volatility     |     |                  |   60 |   % |
+| Dividend yield                      |     |                  |    — |   % |
+| Risk-free rate of return            |     |                  | 4.06 |   % |
+| Dilution adjustment                 |     |                  |   15 |   % |
+| Illiquidity discount (2)            |     | 0% -14%          |      |     |
+| Grant date fair value per share (3) |     | $284.24- $337.74 |      |     |
+
+(1) The expected award term is the period from the shareholder approval date to the end of the performance period.
+
+(2) The illiquidity discount was determined using a valuation model that uses the same expected share price volatility applied in the Monte Carlo simulation model and tax rates utilized are equal to the federal tax rate, plus our best estimate of personal tax rates based on available payroll information.
+
+(3) The stock-based compensation expense recognized will depend on the date a given tranche vests if at all. The range in grant date fair value per share reflects differences in any applicable holding period that may be in effect post-vesting for each tranche.
+
+The fair value of RSAs and RSUs with service or service and performance conditions is measured on the grant date based on the closing fair market value of our common stock less any purchase price or offset amount, adjusted to take into account any illiquidity discounts due to applicable required holding periods that are in effect post-vesting.
+
+Other Performance-Based Grants

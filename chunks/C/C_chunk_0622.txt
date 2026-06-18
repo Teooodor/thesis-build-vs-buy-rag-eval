@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars                                 |     | Non-U.S. pension and postretirement benefit plans 
+ Fair value measurement at December 31, 2024       |       |     |         |        |     |         |     |     |       |        |
+|:-------------------------------------------------------|:----|:--------------------------------------------------|------:|:----|:--------|-------:|:----|:--------|----:|:----|:------|-------:|
+| Asset categories                                       |     | Level 1                                           |       |     | Level 2 |        |     | Level 3 |     |     | Total |        |
+| U.S. equities                                          |     | $                                                 |    46 |     | $       |      — |     | $       |   — |     | $     |     46 |
+| Non-U.S. equities                                      |     |                                                   |   435 |     |         |      — |     |         |   — |     |       |    435 |
+| Mutual funds and other registered investment companies |     |                                                   | 2,990 |     |         |    318 |     |         |   — |     |       |  3,308 |
+| Debt securities                                        |     |                                                   | 2,303 |     |         |  1,021 |     |         |   — |     |       |  3,324 |
+| Real assets                                            |     |                                                   |     — |     |         |      — |     |         |   2 |     |       |      2 |
+| Annuity contracts                                      |     |                                                   |     — |     |         |      — |     |         |   2 |     |       |      2 |
+| Derivatives                                            |     |                                                   |     — |     |         |  1,208 |     |         |   — |     |       |  1,208 |
+| Other investments                                      |     |                                                   |     — |     |         |      — |     |         | 236 |     |       |    236 |
+| Total investments                                      |     | $                                                 | 5,774 |     | $       |  2,547 |     | $       | 240 |     | $     |  8,561 |

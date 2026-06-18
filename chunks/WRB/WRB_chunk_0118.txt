@@ -1,0 +1,21 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+Because many fixed maturity securities do not trade on a daily basis, the Company utilizes pricing models and processes which may include benchmark curves, benchmarking of like securities, sector groupings and matrix pricing. Market inputs used to evaluate securities include benchmark yields, reported trades, broker/dealer quotes, issuer spreads, two-sided markets, benchmark securities, bids, offers and reference data. Quoted prices are often unavailable for recently issued securities that are infrequently traded or securities that are only traded in private transactions. For publicly traded securities for which quoted prices are unavailable, the Company determines fair value based on independent broker quotations and other observable market data. For securities traded only in private negotiations, the Company determines fair value based primarily on the cost of such securities, which is adjusted to reflect prices of recent placements of securities of the same issuer, financial data, projections and business developments of the issuer and other relevant information.
+
+<div align='center'>53</div>
+
+{53}------------------------------------------------
+
+The following is a summary of pricing sources for the Company's fixed maturity securities available for sale as of December 31, 2025:
+
+| (In thousands)                    
+ Pricing source:                   |     | Carrying 
+ Value    |            |     | Percent  
+ of Total |       |   |
+|:----------------------------------|:----|:---------|-----------:|:----|:---------|------:|:--|
+| Independent pricing services      |     | $        | 24,614,659 |     |          |  98.4 | % |
+| Syndicate manager                 |     |          |    150,330 |     |          |   0.6 |   |
+| Directly by the Company based on: |     |          |            |     |          |       |   |
+| Observable data                   |     |          |    232,066 |     |          |   0.9 |   |
+| Cash flow model                   |     |          |     20,001 |     |          |   0.1 |   |
+| Total                             |     | $        | 25,017,056 |     |          | 100.0 | % |

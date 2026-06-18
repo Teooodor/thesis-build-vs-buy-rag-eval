@@ -1,0 +1,20 @@
+[Company: Otis Worldwide Corp | Ticker: OTIS | Filing: 10-K]
+
+| (dollars in millions)                                        
+ Derivatives designated as Cash flow hedging instruments:     |     | Balance Sheet Classification 
+ Asset Derivatives:           |     | 2025 |     |     | 2024 |     |
+|:-------------------------------------------------------------|:----|:-----------------------------|:----|:-----|----:|:----|:-----|----:|
+| Foreign exchange contracts                                   |     | Other current assets         |     | $    |   4 |     | $    |   5 |
+| Foreign exchange contracts                                   |     | Other assets                 |     |      |   2 |     |      |   4 |
+|                                                              |     | Total asset derivatives      |     | $    |   6 |     | $    |   9 |
+|                                                              |     | Liability Derivatives:       |     |      |     |     |      |     |
+| Foreign exchange contracts                                   |     | Accrued liabilities          |     | $    |  -3 |     | $    |  -4 |
+| Foreign exchange contracts                                   |     | Other long-term liabilities  |     |      |  -2 |     |      |  -1 |
+|                                                              |     | Total liability derivatives  |     | $    |  -5 |     | $    |  -5 |
+| Derivatives not designated as Cash flow hedging instruments: |     |                              |     |      |     |     |      |     |
+|                                                              |     | Asset Derivatives:           |     |      |     |     |      |     |
+| Foreign exchange contracts                                   |     | Other current assets         |     | $    |  11 |     | $    |  53 |
+| Commodity contracts                                          |     | Other current assets         |     |      |   1 |     |      |   — |
+| Foreign exchange contracts                                   |     | Other assets                 |     |      |   2 |     |      |   6 |
+|                                                              |     | Total asset derivatives      |     | $    |  14 |     | $    |  59 |
+|                                                              |     | Liability Derivatives:       |     |      |     |     |      |     |

@@ -1,0 +1,24 @@
+[Company: Mastercard Inc | Ticker: MA | Filing: 10-K]
+
+### Note 20. Settlement and Other Risk Management
+Mastercard’s rules guarantee the settlement of many of the payment network transactions between its customers (“settlement risk”). Settlement exposure is the settlement risk to customers under Mastercard’s rules due to the difference in timing between the payment transaction date and subsequent settlement. For those transactions the Company guarantees, the guarantee will cover the full amount of the settlement obligation to the extent the settlement obligation is not otherwise satisfied. The duration of the settlement exposure is short-term and generally limited to a few days.
+
+#### MASTERCARD 2025 FORM 10-K106
+{106}------------------------------------------------
+
+PART II
+
+ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA - NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+
+Gross settlement exposure is estimated using the average daily payment volume for the three months prior to period end multiplied by the estimated number of days of exposure. The Company has global risk management policies, procedures and standards that provide a framework for managing the Company’s settlement risk and exposure. In the event of failed settlement by a customer, Mastercard may pursue one or more remedies available under the Company’s rules to recover potential losses. Historically, the Company has experienced a low level of losses from customer settlement failures.
+
+As part of its policies, Mastercard requires certain customers that do not meet the Company’s risk standards to enter into risk mitigation arrangements, including cash collateral and/or forms of credit enhancement such as letters of credit and guarantees. This requirement is based on a review of the individual risk circumstances for each customer. Mastercard monitors its credit risk portfolio and the adequacy of its risk mitigation arrangements on a regular basis. Additionally, the Company periodically reviews its risk management methodology and standards. The amounts of estimated settlement exposure are revised as necessary.
+
+The Company’s estimated settlement exposure was as follows at December 31:
+
+|                                                             |     | 2025          
+ (in millions) |         |     | 2024 |         |
+|:------------------------------------------------------------|:----|:--------------|--------:|:----|:-----|--------:|
+| Gross settlement exposure                                   |     | $             |  89,599 |     | $    |  78,385 |
+| Risk mitigation arrangements applied to settlement exposure |     |               | -16,722 |     |      | -13,466 |
+| Net settlement exposure                                     |     | $             |  72,877 |     | $    |  64,919 |

@@ -1,0 +1,16 @@
+[Company: CVS HEALTH Corp | Ticker: CVS | Filing: 10-K]
+
+|                                                                      | In millions |   |    2025 |     |   |    2024 |     |   |   2023 |
+|:---------------------------------------------------------------------|:------------|:--|--------:|:----|:--|--------:|:----|:--|-------:|
+| Health care costs payable, beginning of the period                   |             | $ |  15,064 |     | $ |  12,049 |     | $ | 10,142 |
+| Less: Reinsurance recoverables                                       |             |   |      81 |     |   |       5 |     |   |      5 |
+| Less: Impact of discount rate on long-duration insurance reserves(1) |             |   |      -1 |     |   |     -23 |     |   |      8 |
+| Health care costs payable, beginning of the period, net              |             |   |  14,984 |     |   |  12,067 |     |   | 10,129 |
+| Acquisition, net                                                     |             |   |       — |     |   |       — |     |   |  1,098 |
+| Add: Components of incurred health care costs                        |             |   |         |     |   |         |     |   |        |
+| Current year                                                         |             |   | 127,256 |     |   | 115,774 |     |   | 86,639 |
+| Prior years                                                          |             |   |  -1,982 |     |   |    -947 |     |   |   -685 |
+| Total incurred health care costs(2)                                  |             |   | 125,274 |     |   | 114,827 |     |   | 85,954 |
+| Less: Claims paid                                                    |             |   |         |     |   |         |     |   |        |
+| Current year                                                         |             |   | 113,023 |     |   | 101,583 |     |   | 75,529 |
+| Prior years                                                          |             |   |  11,906 |     |   |  10,327 |     |   |  9,585 |

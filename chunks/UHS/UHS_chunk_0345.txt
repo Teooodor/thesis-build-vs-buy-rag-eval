@@ -1,0 +1,17 @@
+[Company: UNIVERSAL HEALTH SERVICES INC | Ticker: UHS | Filing: 10-K]
+
+| (in thousands)                              | Balance at        
+ December 31, 2025 |         |     | Balance Sheet                
+ Location                     | Basis of Fair Value Measurement 
+ Level 1                         |         |     | Level 2 |       |     | Level 3 |         |
+|:--------------------------------------------|:------------------|--------:|:----|:-----------------------------|:--------------------------------|--------:|:----|:--------|------:|:----|:--------|--------:|
+| Assets:                                     |                   |         |     |                              |                                 |         |     |         |       |     |         |         |
+| Money market mutual funds                   | $                 | 150,948 |     | Other noncurrent assets      | $                               | 150,948 |     |         |       |     |         |         |
+| Certificates of deposit                     |                   |   2,200 |     | Other noncurrent assets      |                                 |         |     |         | 2,200 |     |         |         |
+| Non-marketable securities                   |                   | 115,248 |     | Other noncurrent assets      |                                 |         |     |         |       |     |         | 115,248 |
+| Deferred compensation assets                |                   |  55,160 |     | Other noncurrent assets      |                                 |  55,160 |     |         |       |     |         |         |
+| Foreign currency forward exchange contracts |                   |   1,163 |     | Other current assets         |                                 |         |     |         | 1,163 |     |         |         |
+|                                             | $                 | 324,719 |     |                              | $                               | 206,108 |     | $       | 3,363 |     | $       | 115,248 |
+| Liabilities:                                |                   |         |     |                              |                                 |         |     |         |       |     |         |         |
+| Deferred compensation liability             |                   |  55,160 |     | Other noncurrent liabilities |                                 |  55,160 |     |         |       |     |         |         |
+|                                             | $                 |  55,160 |     |                              | $                               |  55,160 |     | $       |     - |     | $       |       - |

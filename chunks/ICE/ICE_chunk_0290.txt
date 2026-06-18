@@ -1,0 +1,23 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+| Options outstanding:                         
+ Number of options exercisable (in thousands) |     | As of December 31, 
+ 2025               | 1,571 |     | 2024 | 1,715 |     | 2023 | 2,000 |
+|:---------------------------------------------|:----|:-------------------|------:|:----|:-----|------:|:----|:-----|------:|
+| Weighted-average exercise price              |     | $                  | 95.89 |     | $    | 85.59 |     | $    | 74.49 |
+
+As of December 31, 2025, there were $ 3million in total unrecognized compensation costs related to stock options, which are expected to be recognized over a weighted average period of less than one year as the stock options vest.
+
+We use the Black-Scholes option pricing model to value our stock option awards. We did notgrant any stock options in 2025. During 2024 and 2023, we used the assumptions in the table below to compute the value:
+
+| Assumptions:                                                       |     | Year Ended December 31, |     |   2024 |     |   2023 |
+|:-------------------------------------------------------------------|:----|:------------------------|:----|-------:|:----|-------:|
+| Risk-free interest rate                                            |     |                         |     |  4.14% |     |  3.47% |
+| Expected life in years                                             |     |                         |     |    6.0 |     |    6.1 |
+| Expected volatility                                                |     |                         |     |    24% |     |    24% |
+| Expected dividend yield                                            |     |                         |     |  1.33% |     |  1.56% |
+| Estimated weighted-average fair value of options granted per share |     |                         |     | $37.56 |     | $27.39 |
+
+The risk-free interest rate was based on the zero-coupon U.S. Treasury yield curve in effect at the date of grant. The expected life is derived from historical and anticipated future exercise patterns. Expected volatility was based on historical volatility data of our stock.
+
+Restricted Stock Units

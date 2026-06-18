@@ -1,0 +1,15 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+When a derivative is designated as a fair value hedge and is determined to be highly effective, changes in its fair value, along with changes in the fair value of the hedged asset or liability (including losses or gains on firm commitments), are reported on a net basis in the Consolidated Statements of Operations, generally in “Realized investment gains (losses), net.” When swaps are used in hedge accounting relationships, periodic settlements are recorded in the same Consolidated Statements of Operations line as the related settlements of the hedged items.
+
+When a derivative is designated as a cash flow hedge and is determined to be highly effective, changes in its fair value are recorded in AOCI until earnings are affected by the variability of cash flows being hedged (e.g., when periodic settlements on a variable-rate asset or liability are recorded in earnings). At that time, the related portion of deferred gains or losses on the derivative instrument is reclassified and reported in the Consolidated Statements of Operations line item associated with the hedged item.
+
+When a derivative is designated as a foreign currency hedge and is determined to be highly effective, changes in its fair value are recorded either in current period earnings if the hedge transaction is a fair value hedge (e.g., a hedge of a recognized foreign currency asset or liability) or in AOCI if the hedge transaction is a cash flow hedge (e.g., a foreign currency denominated forecasted transaction). When a derivative is used as a hedge of a net investment in a foreign operation, its change
+
+<div align='center'>152</div>
+
+{154}------------------------------------------------
+
+in fair value is accounted for in the same manner as a translation adjustment (i.e., reported in the cumulative translation adjustment account within AOCI).
+
+If it is determined that a derivative no longer qualifies as an effective fair value or cash flow hedge or management removes the hedge designation, the derivative will continue to be carried on the balance sheet at its fair value, with changes in fair value recognized currently in “Realized investment gains (losses), net.” In this scenario, the hedged asset or liability under a fair value hedge will no longer be adjusted for changes in fair value associated with the hedged risk and the existing basis adjustment is amortized to the Consolidated Statements of Operations line associated with the asset or liability. The component of AOCI related to discontinued cash flow hedges is reclassified to the Consolidated Statements of Operations line associated with the hedged cash flows consistent with the earnings impact of the original hedged cash flows.

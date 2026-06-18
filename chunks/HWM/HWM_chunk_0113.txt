@@ -1,0 +1,21 @@
+[Company: Howmet Aerospace Inc. | Ticker: HWM | Filing: 10-K]
+
+| Current liabilities:                                                       |     |      |        |     |      |        |
+| Accounts payable, trade                                                    |     | $    |    845 |     | $    |    948 |
+| Accrued compensation and retirement costs                                  |     |      |    343 |     |      |    305 |
+| Taxes, including income taxes                                              |     |      |     77 |     |      |     60 |
+| Accrued interest payable                                                   |     |      |     47 |     |      |     59 |
+| Deferred revenue                                                           |     |      |    147 |     |      |     60 |
+| Other current liabilities (P)                                              |     |      |    121 |     |      |    111 |
+| Long-term debt due within one year (QandR)                                 |     |      |    191 |     |      |      6 |
+| Total current liabilities                                                  |     |      |  1,771 |     |      |  1,549 |
+| Long-term debt, less amount due within one year (QandR)                    |     |      |  2,859 |     |      |  3,309 |
+| Accrued pension benefits (G)                                               |     |      |    546 |     |      |    625 |
+| Accrued other postretirement benefits (G)                                  |     |      |     38 |     |      |     54 |
+| Other noncurrent liabilities and deferred credits (P)                      |     |      |    612 |     |      |    428 |
+| Total liabilities                                                          |     |      |  5,826 |     |      |  5,965 |
+| Contingencies and commitments (U)                                          |     |      |        |     |      |        |
+| Equity                                                                     |     |      |        |     |      |        |
+| Howmet Aerospace Inc. shareholders’ equity:                                |     |      |        |     |      |        |
+| Preferred stock (I)                                                        |     |      |      — |     |      |     55 |
+| Common stock (I)                                                           |     |      |    402 |     |      |    405 |

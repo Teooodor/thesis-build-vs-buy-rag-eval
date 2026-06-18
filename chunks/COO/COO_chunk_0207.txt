@@ -1,0 +1,23 @@
+[Company: COOPER COMPANIES, INC. | Ticker: COO | Filing: 10-K]
+
+The following table summarizes the amounts recognized with respect to our derivative instruments within the accompanying Consolidated Statements of Income:
+
+| Periods Ended October 31,                  
+ (In millions)                              
+ Derivatives designated as cash flow hedges |     | Location of (Gain)/Loss Recognized on Derivatives |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:-------------------------------------------|:----|:--------------------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Interest rate swap contracts               |     | Interest expense (income)                         |     | $    | -36.1 |     | $    | -55.0 |     | $    | -43.1 |
+
+The cumulative pre-tax impact of the gain on derivatives designated for hedge accounting is recognized in "Accumulated other comprehensive loss". The following table details the changes in the cumulative pre-tax impact of the gain on derivatives designated for hedge accounting:
+
+| (In millions)                                                                                               |     | Amount |       |
+|:------------------------------------------------------------------------------------------------------------|:----|:-------|------:|
+| Balance gain as of October 31, 2023                                                                         |     | $      | 115.1 |
+| Amount recognized in other comprehensive income on interest rate swap contracts, gross ($(0.6), net of tax) |     |        |  -0.9 |
+| Amount reclassified from other comprehensive income into earnings, gross ($(41.9), net of tax)              |     |        | -55.0 |
+| Balance gain as of October 31, 2024                                                                         |     | $      |  59.2 |
+| Amount recognized in other comprehensive income on interest rate swap contracts, gross ($0.5, net of tax)   |     |        |   0.6 |
+| Amount reclassified from other comprehensive income into earnings, gross ($(27.4), net of tax)              |     |        | -36.1 |
+| Balance gain as of October 31, 2025                                                                         |     | $      |  23.7 |
+
+Refer to Note 8. Stockholders’ Equity for amounts presented net of the related tax impact in "Accumulated other comprehensive loss".

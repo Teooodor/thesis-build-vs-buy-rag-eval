@@ -1,0 +1,12 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+| First mortgage bonds           |                      |     |          4.40 |   |     |     |               | Nov. 15, 2048  |     |   |   300 |     |   |   300 |
+| First mortgage bonds           |                      |     |          3.75 |   |     |     |               | June 15, 2049  |     |   |   300 |     |   |   300 |
+| First mortgage bonds           |                      |     |          3.15 |   |     |     |               | May 1, 2050    |     |   |   350 |     |   |   350 |
+| First mortgage bonds           |                      |     |          3.15 |   |     |     |               | May 1, 2050    |     |   |   250 |     |   |   250 |
+| First mortgage bonds           |                      |     |          5.15 |   |     |     |               | June 1, 2052   |     |   |   200 |     |   |   200 |
+| First mortgage bonds           |                      |     |          6.00 |   |     |     |               | Sept. 15, 2053 |     |   |   100 |     |   |   100 |
+| First mortgage bonds(b)        |                      |     |          6.00 |   |     |     |               | June 1, 2054   |     |   |   600 |     |   |   600 |
+| Unamortized discount           |                      |     |               |   |     |     |               |                |     |   |   -14 |     |   |   -14 |
+| Unamortized debt issuance cost |                      |     |               |   |     |     |               |                |     |   |   -40 |     |   |   -35 |
+| Total long-term debt           |                      |     |               |   |     |     |               |                |     | $ | 4,046 |     | $ | 3,551 |

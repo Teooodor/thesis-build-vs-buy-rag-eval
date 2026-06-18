@@ -1,0 +1,14 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+Our platform currently addresses the IT Operations Management market. According to Gartner, the IT Operations Management market represents a $82 billion opportunity in 2029. Within the IT Operations Management market, the Gartner Health and Performance Analytics (Observability) market represents a $39 billion opportunity in 2029. Beyond Gartner’s IT Operations Management market, we have also been expanding our platform and product suite into certain segments of Gartner’s Security Software, Application Development, and Analytic Platforms markets. We believe the markets we participate in across Gartner’s IT Operations Management, Security Software, Application Development, and Analytic Platforms market in total represent a $187 billion market opportunity in 2029.
+
+We employ a land-and-expand business model centered around offering products that are easy to adopt and have a very short time to value. Our customers can expand their footprint with us on a self-service basis. Our customers often significantly increase their usage of the products they initially buy from us and expand their usage to other products we offer on our platform. We grow with our customers as they expand their workloads in the public and private cloud.
+
+#### Our Solution and Key Strengths
+<div align='center'>5</div>
+
+{6}------------------------------------------------
+
+Datadog was founded on the premise that the old model of siloed developers and IT operations engineers is broken, and that legacy tools used for monitoring static on-premise architectures do not work in modern cloud or hybrid environments. Datadog’s cloud-native platform enables development and operations teams to collaborate, quickly build and improve applications, and drive business performance. In recent years, as the platform has expanded to more use cases, Datadog has additionally enabled security teams, data engineers, product designers, developers, and business users to collaborate and improve outcomes. Empowered by our out-of-the box functionality and simple, self-service installation, our customers are able to rapidly deploy our platform to provide application- and infrastructure-wide visibility, often within minutes.
+
+• Built for dynamic cloud and hybrid infrastructures . Our innovative platform was born in the cloud and was built to work with ephemeral cloud technologies such as microservices, containers and serverless computing. Our data model was built to work at cloud scale with highly dynamic data sets and processes trillions of events per hour.

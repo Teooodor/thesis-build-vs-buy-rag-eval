@@ -1,0 +1,41 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+• 24x7x365 security operations monitoring of our systems, networks and services to detect and act on weaknesses and potential intrusions;
+
+• Regular internal and external security audits and penetration tests;
+
+• Assessment of new products and services to identify potential security vulnerabilities before release;
+
+• Regular network and endpoint monitoring;
+
+• Periodic red- and purple-team assessments;
+
+• Business resiliency planning with IT disaster recovery and business continuity testing;
+
+• Role-based access controls to identify, authenticate and authorize individuals to access systems based on their job responsibilities;
+
+• Protection, including encryption, for the secure communication of sensitive data;
+
+• Monitoring of emerging data protection laws and implementation of changes to our processes designed to comply therewith;
+
+• Regular review of policies and standards related to cybersecurity;
+
+• At least annual security awareness training and testing of our employees;
+
+• Regular review of critical third-party security practices;
+
+• Tabletop exercises to simulate a response to a cybersecurity incident and to use the findings to improve our processes and technologies;
+
+<div align='center'>31</div>
+
+{33}------------------------------------------------
+
+• A cross-functional approach to addressing cybersecurity risk, with participation from Technology, Operations, Risk, Finance, Legal, Compliance, Privacy and Internal Audit functions; and
+
+• Cybersecurity risk insurance to provide protection against potential losses arising from a cybersecurity incident.
+
+Our IT risk program also includes an incident response plan for how we detect, respond to and recover from cybersecurity incidents, including processes designed to triage, assess severity, escalate, contain, investigate and remediate the incident, as well as to comply with potentially applicable legal obligations and mitigate damage to our brand and reputation. We periodically conduct cross‑functional tabletop exercises, and lessons learned are incorporated into our playbooks and controls.
+
+As part of the above processes, we regularly engage with assessors, consultants, auditors and other third parties, including by annually having a third-party review our cybersecurity program to help identify areas for continued focus, improvement and compliance.
+
+Our processes also address cybersecurity risks associated with our use of third-party service providers, including those in our supply chain or who have access to our client or employee data or our systems. Cybersecurity considerations affect the selection and oversight of our third-party service providers. Although we perform diligence on third parties and monitor cybersecurity risks identified through such diligence, we cannot guarantee that we can prevent or mitigate the risk of any compromise or failure in the information systems, software, networks and other assets owned or controlled by third parties.

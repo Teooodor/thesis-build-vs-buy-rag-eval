@@ -1,0 +1,15 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+The Black-Scholes model incorporates assumptions to value stock-based awards. The risk-free rate of interest for periods within the contractual life of the option is based on a zero-coupon U.S. government instrument whose maturity period equals or approximates the option’s expected term. Expected volatility is based on the average historical stock price volatility of a group of peer companies for the expected term of the option. The dividend yield is calculated by dividing the Company’s annual common stock dividend, based on the most recent quarterly dividend rate, by the closing stock price on the grant date. To estimate the option exercise timing used in the valuation model (which impacts the risk-free interest rate and the expected years until exercise), in addition to considering the vesting period and contractual term of the option, the Company analyzes and considers actual historical exercise experience for previously granted options.
+
+The amount of stock-based compensation expense recognized during a period is also based on the portion of the awards that are ultimately expected to vest. The Company estimates pre-vesting forfeitures at the time of grant by analyzing historical data and revises those estimates in subsequent periods if actual forfeitures differ from those estimates. Ultimately, the total expense recognized over the vesting period will equal the fair value of awards that actually vest.
+
+The Company’s total stock-based compensation expense for the years ended December 31, 2025, 2024 and 2023 was $ 74million, $ 65million, and $ 55million, respectively.
+
+Stock-based compensation has been recognized as a component of selling, general and administrative expenses in the accompanying Consolidated and Combined Statements of Earnings. As of December 31, 2025, $ 41million of total unrecognized compensation cost related to RSUs and PSUs is expected to be recognized over a weighted average period of approximately twoyears. As of December 31, 2025, $ 36million of total unrecognized compensation cost related to stock options is expected to be recognized over a weighted average period of approximately twoyears. Future compensation amounts will be adjusted for any changes in estimated forfeitures.
+
+<div align='center'>82</div>
+
+{85}------------------------------------------------
+
+The following summarizes option activity under the Company’s stock plans:

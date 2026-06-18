@@ -1,0 +1,18 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                               
+ Year Ended December 2025                    |     |   |       | Wholesale |   |        | Consumer |   |        | Total |
+|:--------------------------------------------|:----|:--|------:|:----------|:--|-------:|:---------|:--|-------:|:------|
+| Allowance for loan losses                   |     |   |       |           |   |        |          |   |        |       |
+| Beginning balance                           |     | $ | 2,099 |           | $ |  2,567 |          | $ |  4,666 |       |
+| Charge-offs                                 |     |   |  -104 |           |   | -1,353 |          |   | -1,457 |       |
+| Recoveries                                  |     |   |    42 |           |   |    165 |          |   |    207 |       |
+| Net (charge-offs)/recoveries                |     |   |   -62 |           |   | -1,188 |          |   | -1,250 |       |
+| Provision                                   |     |   |   225 |           |   | -1,379 |          |   | -1,154 |       |
+| Other                                       |     |   |  -114 |           |   |      – |          |   |   -114 |       |
+| Ending balance                              |     | $ | 2,148 |           | $ |      – |          | $ |  2,148 |       |
+| Allowance ratio                             |     |   |   1.0 | %         |   |      – |          |   |    1.0 | %     |
+| Net charge-off ratio                        |     |   |       | 0.0%      |   |    6.1 | %        |   |    0.6 | %     |
+| Allowance for losses on lending commitments |     |   |       |           |   |        |          |   |        |       |
+| Beginning balance                           |     | $ |   674 |           | $ |      – |          | $ |    674 |       |
+| Provision                                   |     |   |    52 |           |   |      – |          |   |     52 |       |

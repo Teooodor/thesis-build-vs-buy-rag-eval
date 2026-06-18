@@ -1,0 +1,22 @@
+[Company: IDEXX LABORATORIES INC /DE | Ticker: IDXX | Filing: 10-K]
+
+<div align='center'>F-43</div>
+
+{107}------------------------------------------------
+
+The following tables set forth our assets and liabilities that were measured at fair value on a recurring basis by level within the fair value hierarchy:
+
+| (in thousands)                         
+ As of December 31, 2025                |     | Quoted Prices in Active Markets for Identical Assets 
+ (Level 1)                                            |   |     | Significant Other Observable Inputs 
+ (Level 2)                           |        |     | Significant Unobservable Inputs 
+ (Level 3)                       |       |     | Balance as of December 31, 2025 |        |
+|:---------------------------------------|:----|:-----------------------------------------------------|:--|:----|:------------------------------------|-------:|:----|:--------------------------------|------:|:----|:--------------------------------|-------:|
+| Assets                                 |     |                                                      |   |     |                                     |        |     |                                 |       |     |                                 |        |
+| Cross currency swaps(1)                |     | $                                                    | — |     | $                                   |  1,700 |     | $                               |     — |     | $                               |  1,700 |
+| Foreign currency exchange contracts(1) |     | $                                                    | — |     | $                                   |  2,793 |     | $                               |     — |     | $                               |  2,793 |
+| Liabilities                            |     |                                                      |   |     |                                     |        |     |                                 |       |     |                                 |        |
+| Cross currency swaps(1)                |     | $                                                    | — |     | $                                   | 13,270 |     | $                               |     — |     | $                               | 13,270 |
+| Foreign currency exchange contracts(1) |     | $                                                    | — |     | $                                   |  6,661 |     | $                               |     — |     | $                               |  6,661 |
+| Interest rate swap(2)                  |     | $                                                    | — |     | $                                   |    446 |     | $                               |     — |     | $                               |    446 |
+| Contingent Consideration               |     | $                                                    | — |     | $                                   |      — |     | $                               | 1,800 |     | $                               |  1,800 |

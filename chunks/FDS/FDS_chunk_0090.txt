@@ -1,0 +1,28 @@
+[Company: FACTSET RESEARCH SYSTEMS INC | Ticker: FDS | Filing: 10-K]
+
+Refer to Part II, Item 8. Note 9, Income Taxes in the Notes to the Consolidated Financial Statements included in this Annual Report on Form 10-K for further information.
+
+#### Stock-based Compensation
+We measure and recognize stock-based compensation expense for all stock-based awards and purchases of common stock under the employee stock purchase plan ("ESPP") based on their estimated grant date fair value.
+
+We utilize a lattice-binomial option-pricing model ("binomial model") to estimate the grant date fair value for our employee stock options and the Black-Scholes model to estimate the grant date fair value for stock options granted to the members of the Board of Directors ("non-employee directors") and common stock purchased by eligible employees under our ESPP.
+
+Both the binomial model and Black-Scholes model involve certain estimates and assumptions such as:
+
+• Risk-free interest rate - based on the U.S. Treasury yield curve in effect at the time of grant with maturities equal to the expected terms of the stock-based awards granted.
+
+• Expected life - the weighted average period the stock-based awards are expected to remain outstanding.
+
+• Expected volatility - based on a blend of historical volatility of the stock-based award's useful life and the weighted average implied volatility for call option contracts traded in the 90 days preceding the stock-based award's valuation date.
+
+• Dividend yield - the expectation of dividend payouts based on our history.
+
+The binomial model also incorporates market conditions, vesting restrictions and exercise patterns.
+
+For our performance share units ("PSUs"), management makes quarterly assessments of the probability of achieving specified performance criteria established at the time of grant. The ultimate number of common shares that may be earned from a PSU is determined pursuant to a payout range based on the achievement of specified performance levels.
+
+We estimate expected forfeitures of equity awards at the date of grant and recognize compensation expense only for those awards expected to vest. The forfeiture assumption is revised if actual forfeitures differ from those estimates.
+
+The assumptions we use to calculate and account for stock-based compensation awards represent management's best estimates, which involve inherent uncertainties. As a result, if we revise our assumptions and estimates, our stock-based compensation expense could differ from amounts recorded.
+
+Refer to Part II, Item 8. Note 15, Stock-Based Compensation in the Notes to the Consolidated Financial Statements included in this Annual Report on Form 10-K for further information.

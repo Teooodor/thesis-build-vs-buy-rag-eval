@@ -1,0 +1,20 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+| 2025                       |     |   |      | Gain (Loss) 
+ Recognized  
+ in OCI      |     | Financial Statement Line Item Impacted |     |   |      | Gain (Loss)       
+ Reclassified from 
+ AOCI into Income  |
+|:---------------------------|:----|:--|-----:|:------------|:----|:---------------------------------------|:----|:--|-----:|:------------------|
+| Foreign currency contracts |     | $ | -729 |             |     | Net operating revenues                 |     | $ | -247 |                   |
+| Foreign currency contracts |     |   |   -2 |             |     | Cost of goods sold                     |     |   |    7 |                   |
+| Foreign currency contracts |     |   |    — |             |     | Interest expense                       |     |   |   -4 |                   |
+| Foreign currency contracts |     |   |   28 |             |     | Other income (loss) — net              |     |   |   70 |                   |
+| Interest rate contracts    |     |   |   16 |             |     | Interest expense                       |     |   |   -3 |                   |
+| Commodity contracts        |     |   |  -17 |             |     | Cost of goods sold                     |     |   |   -6 |                   |
+| Total                      |     | $ | -704 |             |     |                                        |     | $ | -183 |                   |
+| 2024                       |     |   |      |             |     |                                        |     |   |      |                   |
+| Foreign currency contracts |     | $ |  457 |             |     | Net operating revenues                 |     | $ |   84 |                   |
+| Foreign currency contracts |     |   |   37 |             |     | Cost of goods sold                     |     |   |   16 |                   |
+| Foreign currency contracts |     |   |    — |             |     | Interest expense                       |     |   |   -4 |                   |
+| Foreign currency contracts |     |   |  -18 |             |     | Other income (loss) — net              |     |   |  -45 |                   |

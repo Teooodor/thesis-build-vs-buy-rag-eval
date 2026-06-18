@@ -1,0 +1,18 @@
+[Company: BECTON DICKINSON & CO | Ticker: BDX | Filing: 10-K]
+
+The notional amounts of the Company’s foreign currency-related derivative instruments as of September 30, 2025 and 2024 were as follows:
+
+|                                       | (Millions of dollars) |                       | Hedge Designation |   |  2025 |     |   |  2024 |
+|:--------------------------------------|:----------------------|:----------------------|:------------------|:--|------:|:----|:--|------:|
+| Foreign exchange contracts (a)        |                       | Undesignated          |                   | $ | 5,710 |     | $ | 4,521 |
+| Foreign exchange contracts (b)        |                       | Cash flow hedges      |                   |   | 1,170 |     |   |   543 |
+| Foreign currency-denominated debt (c) |                       | Net investment hedges |                   |   | 2,630 |     |   | 3,065 |
+| Cross-currency swaps (d)              |                       | Net investment hedges |                   |   | 1,054 |     |   | 1,366 |
+
+(a) Represents hedges of transactional foreign exchange exposures resulting primarily from intercompany payables and receivables. Gains and losses on these instruments are recognized immediately in income. These gains and losses are largely offset by gains and losses on the underlying hedged items, as well as the hedging costs associated with the derivative instruments. Net amounts recognized in Other expense, net , during the years ending September 30, 2025, 2024 and 2023 are detailed in Note 19.
+
+(b) Represents foreign exchange contracts related to anticipated intercompany purchases and sales, which generally have durations of less than eighteen months.
+
+(c) Represents foreign currency-denominated long-term notes outstanding, which were effective as economic hedges of net investments in certain of the Company's foreign subsidiaries.
+
+(d) Represents cross-currency swaps, which were effective as economic hedges of net investments in certain of the Company’s foreign subsidiaries.

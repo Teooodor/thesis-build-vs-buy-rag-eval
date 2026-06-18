@@ -1,0 +1,16 @@
+[Company: SLB LIMITED/NV | Ticker: SLB | Filing: 10-K]
+
+SLB provides healthcare benefits to certain former US employees who have retired.
+
+The actuarial assumptions used to determine the accumulated postretirement benefit obligation and net periodic benefit cost for the US postretirement medical plan were as follows:
+
+|                                                    | Benefit Obligation |      |   |     |      |      |   |     | Net Periodic Benefit |      |   |     |      |      |   |     |      |      |   |
+|                                                    |    At December 31, |      |   |     |      |      |   |     |    Cost for the Year |      |   |     |      |      |   |     |      |      |   |
+|                                                    |               2025 |      |   |     | 2024 |      |   |     |                 2025 |      |   |     | 2024 |      |   |     | 2023 |      |   |
+| Discount rate                                      |                    | 5.70 | % |     |      | 5.25 | % |     |                      | 5.70 | % |     |      | 5.25 | % |     |      | 5.50 | % |
+| Return on plan assets                              |                  - |      |   |     |    - |      |   |     |                      | 4.91 | % |     |      | 4.43 | % |     |      | 4.41 | % |
+| Current medical cost trend rate                    |                    | 7.75 | % |     |      | 7.25 | % |     |                      | 7.75 | % |     |      | 7.25 | % |     |      | 7.50 | % |
+| Ultimate medical cost trend rate                   |                    | 4.50 | % |     |      | 4.50 | % |     |                      | 4.50 | % |     |      | 4.50 | % |     |      | 4.50 | % |
+| Year that the rate reaches the ultimate trend rate |                    | 2039 |   |     |      | 2035 |   |     |                      | 2039 |   |     |      | 2035 |   |     |      | 2035 |   |
+
+The net credit for the US postretirement medical plan included the following components:

@@ -1,0 +1,37 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+• the continuing migration of technology systems of customer and client-facing services, including digital banking and other internet-based products, to the cloud, and modernization of those services
+
+| 22 |
+
+{24}------------------------------------------------
+
+• strengthening network security and managing outbound connections to reduce the risk of data loss
+
+• identifying, assessing and mitigating insider threat activities that could lead to the misuse of JPMorganChase’s systems or client and customer information, and
+
+• integrating acquired businesses, including where system integration may be complex or may require extensive and lengthy remediation or enhancement of controls.
+
+Any of the above cybersecurity risks to which JPMorganChase may be exposed could also affect JPMorganChase’s vendors or other third parties with which it does business or is interconnected, including governmental entities and other market participants. A successful circumvention of JPMorganChase’s systems of any of those third parties could cause serious negative consequences, including:
+
+• significant disruption of or loss of access to JPMorganChase’s operational systems and those of its clients, customers and counterparties
+
+• misappropriation of confidential information of JPMorganChase or that of its clients, customers, counterparties, employees, regulators or other parties
+
+• disruption of or damage to JPMorganChase’s systems and those of its clients, customers and counterparties
+
+• the inability, or extended delays in the ability, to fully recover and restore affected data, or the inability to prevent systems from processing fraudulent transactions
+
+• demands that JPMorganChase pay a ransom to a malicious actor that has perpetrated a cybersecurity breach
+
+• unintended violations by JPMorganChase of applicable privacy and other laws
+
+• financial loss to JPMorganChase outside of cyber insurance policy coverage, or losses to its clients, customers, counterparties or employees
+
+• loss of confidence in JPMorganChase’s cybersecurity and business resiliency measures
+
+• significant exposure to litigation, investigations by governmental authorities and penalties, and
+
+• reputational harm.
+
+The extent of a particular cyber attack, the methods used by threat actors, and the steps that JPMorganChase may need to take to investigate the attack may not be immediately clear, and it could take a significant amount of time before such an investigation can be completed. While such an investigation is ongoing, JPMorganChase may not know the full extent of the harm caused by the cyber attack, and that damage could continue to spread. These factors could

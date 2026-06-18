@@ -1,0 +1,31 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+(1) Amounts include interest rate swaps as fair value hedges of fixed-rate investment securities using the portfolio layer method.
+
+(2) Forward starting swaps effective starting from February 2026 to October 2027.
+
+(3) Forward starting swaps and forward-starting floor spreads effective starting from January 2026 to December 2026.
+
+(4) The weighted average fixed rates for floor spreads are the weighted-average strike rates for the upper and lower bounds of the instruments.
+
+(5) Basis swaps have variable pay and variable receive resets. Weighted-average fixed rate column represents pay rate reset.
+
+(6) Forward starting swaps effective starting from April 2025 to October 2027.
+
+(7) Forward starting swaps effective starting from January 2025 to June 2026.
+
+#### Use of Derivatives to Manage Credit Risk
+We may utilize credit derivatives as a tool to manage credit risk within the portfolio by purchasing credit protection over certain types of loan products. When we purchase credit protection, such as a CDS, we pay a fee to the seller, or CDS counterparty, in return for the right to receive a payment if a specified credit event occurs.
+
+#### 78Huntington Bancshares Incorporated
+{78}------------------------------------------------
+
+MSRs
+
+(This section should be read in conjunction with Note 7 - “ Mortgage Loan Sales and Servicing Rights ” of Notes to Consolidated Financial Statements.)
+
+At December 31, 2025, we had a total of $593 million of capitalized MSRs representing the right to service $34.4 billion in mortgage loans.
+
+MSR fair values are sensitive to movements in interest rates as expected future net servicing income depends on the projected outstanding principal balances of the underlying loans, which can be reduced by prepayments and declines in credit quality. Prepayments usually increase when mortgage interest rates decline and decrease when mortgage interest rates rise. We also employ hedging strategies to reduce the risk of MSR fair value changes. However, volatile changes in interest rates can diminish the effectiveness of these economic hedges. We report changes in the MSR value net of hedge-related trading activity in the mortgage banking income category of noninterest income.
+
+MSR assets are included in servicing rights and other intangible assets in the Consolidated Financial Statements.

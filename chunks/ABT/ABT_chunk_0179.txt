@@ -1,0 +1,24 @@
+[Company: ABBOTT LABORATORIES | Ticker: ABT | Filing: 10-K]
+
+| (dollars in millions)                    |     | 2025   
+ Amount |       |     | Percent |      |   |
+|:-----------------------------------------|:----|:-------|------:|:----|:--------|-----:|:--|
+| U.S. federal statutory tax rate          |     | $      | 1,778 |     |         | 21.0 | % |
+| Foreign tax effects                      |     |        |       |     |         |      |   |
+| Costa Rica                               |     |        |       |     |         |      |   |
+| Tax rate differential                    |     |        |  -116 |     |         | -1.4 |   |
+| Germany                                  |     |        |       |     |         |      |   |
+| Affiliate financing                      |     |        |   100 |     |         |  1.2 |   |
+| Other                                    |     |        |    40 |     |         |  0.5 |   |
+| Luxembourg                               |     |        |       |     |         |      |   |
+| Affiliate investing                      |     |        |   596 |     |         |  7.0 |   |
+| Malta                                    |     |        |       |     |         |      |   |
+| Tax rate differential                    |     |        |  -137 |     |         | -1.6 |   |
+| Affiliate financing                      |     |        |  -159 |     |         | -1.9 |   |
+| Other                                    |     |        |   -40 |     |         | -0.5 |   |
+| Other foreign jurisdictions              |     |        |   128 |     |         |  1.5 |   |
+| Effect of cross-border tax laws          |     |        |       |     |         |      |   |
+| Foreign derived intangible income (FDII) |     |        |  -148 |     |         | -1.7 |   |
+| Other                                    |     |        |    40 |     |         |  0.5 |   |
+| Other adjustments                        |     |        |  -140 |     |         | -1.7 |   |
+| Effective tax rate                       |     | $      | 1,942 |     |         | 22.9 | % |

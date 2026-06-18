@@ -1,0 +1,23 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+| Description                     
+ Cash equivalents (1):           |     | Quoted Prices in     
+ Active Markets       
+ for Identical Assets 
+ (Level 1)            |       |     | Significant Other 
+ Observable        
+ Inputs            
+ (Level 2)         |       |     | Significant  
+ Unobservable 
+ Inputs       
+ (Level 3)    |   |     | Fair Value |       |
+|:--------------------------------|:----|:---------------------|------:|:----|:------------------|------:|:----|:-------------|--:|:----|:-----------|------:|
+| Time deposits                   |     | $                    |     0 |     | $                 | 1,393 |     | $            | 0 |     | $          | 1,393 |
+| Money market mutual funds       |     |                      | 3,204 |     |                   |     0 |     |              | 0 |     |            | 3,204 |
+| Cash equivalent securities      |     |                      |     0 |     |                   |   567 |     |              | 0 |     |            |   567 |
+| Marketable securities:          |     |                      |       |     |                   |       |     |              |   |     |            |       |
+| Corporate notes and obligations |     |                      |     0 |     |                   | 1,353 |     |              | 0 |     |            | 1,353 |
+| U.S. treasury securities        |     |                      |     0 |     |                   |   170 |     |              | 0 |     |            |   170 |
+| Mortgage-backed obligations     |     |                      |     0 |     |                   |    31 |     |              | 0 |     |            |    31 |
+| Asset-backed securities         |     |                      |     0 |     |                   |   622 |     |              | 0 |     |            |   622 |
+| Municipal securities            |     |                      |     0 |     |                   |    17 |     |              | 0 |     |            |    17 |

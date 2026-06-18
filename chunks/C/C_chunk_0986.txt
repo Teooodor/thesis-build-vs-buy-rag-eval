@@ -1,0 +1,13 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| As of December 31, 2025                                                      
+ Assets                                                                       |     | Fair value(1) 
+ (in millions) |        |     | Methodology    |     | Input                     |     | Low(2)(3) |        |            | High(2)(3) |        |            | Weighted   
+ average(4) |        |            |
+|:-----------------------------------------------------------------------------|:----|:--------------|-------:|:----|:---------------|:----|:--------------------------|:----|:----------|-------:|:-----------|:-----------|-------:|:-----------|:-----------|-------:|:-----------|
+| Mortgage-backed securities                                                   |     | $             |    352 |     | Price-based    |     | Price                     |     | $         |   0.80 |            | $          | 145.12 |            | $          |  37.47 |            |
+|                                                                              |     |               |    214 |     | Yield analysis |     | Yield                     |     |           |   4.78 | %          |            |  26.14 | %          |            |  12.86 | %          |
+| State and municipal, foreign government, corporate and other debt securities |     | $             |    866 |     | Price-based    |     | Price                     |     | $         |  20.77 |            | $          | 194.45 |            | $          | 114.31 |            |
+|                                                                              |     |               |    389 |     | Model-based    |     | Credit spread             |     |           |        | 167.00 bps |            |        | 508.30 bps |            |        | 399.15 bps |
+|                                                                              |     |               |    159 |     | Cash flow      |     | Yield                     |     |           |   2.30 | %          |            |   9.30 | %          |            |   8.72 | %          |
+|                                                                              |     |               |        |     |                |     | WAL                       |     |           |        | 3.24 years |            |        | 8.14 years |            |        | 6.80 years |

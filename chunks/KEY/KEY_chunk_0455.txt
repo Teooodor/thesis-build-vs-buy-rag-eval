@@ -1,0 +1,17 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+The following tables summarize the amounts that were recorded on the balance sheet as of December 31, 2025 and December 31, 2024, related to cumulative basis adjustments for fair value hedges.
+
+|                         |     | December 31, 2025                                           |     |                |                                   |        |     |                                                   |      |     |                                                         |    |
+|:------------------------|:----|:------------------------------------------------------------|:----|:---------------|:----------------------------------|-------:|:----|:--------------------------------------------------|-----:|:----|:--------------------------------------------------------|---:|
+| Dollars in millions     |     | Balance sheet line item in which the hedge item is included |     |                | Carrying amount of hedged item(a) |        |     | Hedge accounting basis adjustment - active hedges |      |     | Hedge accounting basis adjustment - discontinued hedges |    |
+| Interest rate contracts |     |                                                             |     | Long-term debt | $                                 |  8,504 |     | $                                                 | -199 |     | $                                                       | -3 |
+| Interest rate contracts |     | Securities available for sale(b)                            |     |                |                                   | 12,843 |     |                                                   | -100 |     |                                                         | 14 |
+
+|                         |     | December 31, 2024                                           |     |                |                                   |        |     |                                                   |      |     |                                                         |    |
+|:------------------------|:----|:------------------------------------------------------------|:----|:---------------|:----------------------------------|-------:|:----|:--------------------------------------------------|-----:|:----|:--------------------------------------------------------|---:|
+| Dollars in millions     |     | Balance sheet line item in which the hedge item is included |     |                | Carrying amount of hedged item(a) |        |     | Hedge accounting basis adjustment - active hedges |      |     | Hedge accounting basis adjustment - discontinued hedges |    |
+| Interest rate contracts |     |                                                             |     | Long-term debt | $                                 | 10,249 |     | $                                                 | -490 |     | $                                                       | -4 |
+| Interest rate contracts |     | Securities available for sale(b)                            |     |                |                                   | 12,097 |     |                                                   |    5 |     |                                                         | 17 |
+
+(a) The carrying amount represents the portion of the asset or liability designated as the hedged item.

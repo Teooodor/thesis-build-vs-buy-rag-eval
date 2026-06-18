@@ -1,0 +1,25 @@
+[Company: Gen Digital Inc. | Ticker: GEN | Filing: 10-K]
+
+<div align='center'>60</div>
+
+{60}------------------------------------------------
+
+Accounts receivable, net:
+
+|                                 | (In millions) |   | March 28, 2025 |     |   | March 29, 2024 |
+|:--------------------------------|:--------------|:--|---------------:|:----|:--|---------------:|
+| Accounts receivable             |               | $ |            173 |     | $ |            165 |
+| Allowance for doubtful accounts |               |   |             -2 |     |   |             -2 |
+| Accounts receivable, net        |               | $ |            171 |     | $ |            163 |
+
+Other current assets:
+
+|                                                | (In millions) |   | March 28, 2025 |     |   | March 29, 2024 |
+|:-----------------------------------------------|:--------------|:--|---------------:|:----|:--|---------------:|
+| Prepaid expenses                               |               | $ |            136 |     | $ |            142 |
+| Income tax receivable and prepaid income taxes |               |   |             76 |     |   |            174 |
+| Other tax receivable                           |               |   |             15 |     |   |              1 |
+| Other                                          |               |   |             18 |     |   |             17 |
+| Total other current assets                     |               | $ |            245 |     | $ |            334 |
+
+Property and equipment, net:

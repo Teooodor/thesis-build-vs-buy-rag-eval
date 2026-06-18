@@ -1,0 +1,19 @@
+[Company: CVS HEALTH Corp | Ticker: CVS | Filing: 10-K]
+
+| In millions, except remaining lease term and discount rate 
+ Operating leases:                                          |     | 2025 |     |        |     | 2024 |     |        |
+|:-----------------------------------------------------------|:----|:-----|----:|-------:|:----|:-----|----:|-------:|
+| Operating lease right-of-use assets                        |     | $    |     | 14,973 |     | $    |     | 15,944 |
+| Current portion of operating lease liabilities             |     | $    |     |  1,737 |     | $    |     |  1,751 |
+| Long-term operating lease liabilities                      |     |      |     | 13,643 |     |      |     | 14,899 |
+| Total operating lease liabilities                          |     | $    |     | 15,380 |     | $    |     | 16,650 |
+| Finance leases:                                            |     |      |     |        |     |      |     |        |
+| Property and equipment, gross                              |     | $    |     |  1,622 |     | $    |     |  1,587 |
+| Accumulated depreciation                                   |     |      |     |   -528 |     |      |     |   -447 |
+| Property and equipment, net                                |     | $    |     |  1,094 |     | $    |     |  1,140 |
+| Current portion of long-term debt                          |     | $    |     |     61 |     | $    |     |     65 |
+| Long-term debt                                             |     |      |     |  1,265 |     |      |     |  1,295 |
+| Total finance lease liabilities                            |     | $    |     |  1,326 |     | $    |     |  1,360 |
+| Weighted average remaining lease term(in years)            |     |      |     |        |     |      |     |        |
+| Operating leases                                           |     |      |     |   10.0 |     |      |     |   10.7 |
+| Finance leases                                             |     |      |     |   15.7 |     |      |     |   16.5 |

@@ -1,0 +1,19 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+Citi’s CVA and FVA methodologies primarily consist of two steps: • First, the exposure profile for each counterparty is determined using the terms of all individual derivative positions, and a Monte Carlo simulation or other quantitative analysis is used to generate a series of expected cash flows at future points in time. The calculation of this exposure profile considers the effect of credit risk mitigants and sources of funding, including pledged cash or other collateral and any legal right of offset that exists with a counterparty through arrangements such as netting agreements. • Second, for CVA, market-based views of default probabilities and recovery estimates are applied to the expected future cash flows determined in step one. Citi’s own credit CVA is determined using Citi-specific CDS spreads for the relevant tenor. Proxy approaches are applied where counterparty-specific CDS data are not available. For FVA, a term structure of spreads is applied to the expected funding exposures (e.g., the market liquidity spread used to represent the term funding premium associated with certain OTC derivatives). The CVA and FVA are designed to incorporate a market view of the credit and funding risk, respectively, inherent in the derivative portfolio. The table below summarizes the CVA and FVA applied to the fair value of derivative instruments (recorded in Trading account assets and Trading account liabilities on the Consolidated Balance Sheet) at December 31, 2025 and 2024:
+
+|                                          | In millions of dollars | Credit and funding              
+ valuation adjustments           
+ contra-liability (contra-asset) | December 31, 
+         2025 |     |   | December 31, 
+         2024 |
+|:-----------------------------------------|:-----------------------|:--------------------------------|-------------:|:----|:--|-------------:|
+| Counterparty CVA                         |                        | $                               |         -561 |     | $ |         -561 |
+| Asset FVA                                |                        |                                 |         -573 |     |   |         -539 |
+| Citigroup (own credit) CVA               |                        |                                 |          331 |     |   |          346 |
+| Liability FVA                            |                        |                                 |          185 |     |   |          209 |
+| Total CVA and FVA—derivative instruments |                        | $                               |         -618 |     | $ |         -545 |
+
+<div align='center'>258</div>
+
+{258}------------------------------------------------

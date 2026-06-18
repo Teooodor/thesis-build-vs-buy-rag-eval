@@ -1,0 +1,19 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| GAAP Financial Measures             |     | 2023 |        |   |     | 2024 |        |   |     | H / (L) |      |            |
+|:------------------------------------|:----|:-----|-------:|:--|:----|:-----|-------:|:--|:----|:--------|-----:|:-----------|
+| Total Net Receivables ($B)          |     | $    |  133.2 |   |     | $    |  143.6 |   |     | $       | 10.4 |            |
+| Loss-to-Receivables (bps) (a)       |     |      |     35 |   |     |      |     50 |   |     |         |   15 |            |
+| Auction Values (b)                  |     | $    | 31,655 |   |     | $    | 30,510 |   |     |         |   -4 | %          |
+| EBT ($M)                            |     |      |  1,331 |   |     |      |  1,654 |   |     | $       |  323 |            |
+| ROE (%)                             |     |      |   10.6 | % |     |      |    9.1 | % |     |         |      | (1.5) ppts |
+| Other Balance Sheet Metrics         |     |      |        |   |     |      |        |   |     |         |      |            |
+| Debt ($B)                           |     | $    |  129.3 |   |     | $    |  137.9 |   |     | $       |  8.6 |            |
+| Net Liquidity ($B)                  |     |      |   25.7 |   |     |      |   25.2 |   |     |         | -0.5 |            |
+| Financial Statement Leverage (to 1) |     |      |    9.7 |   |     |      |   10.0 |   |     |         |  0.3 |            |
+
+__________
+
+(a) U.S. retail financing only.
+
+(b) U.S. portfolio off-lease auction values at full year 2025 mix.

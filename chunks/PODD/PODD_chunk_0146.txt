@@ -1,0 +1,16 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+|                              |     | Fair Value Measurements at December 31, 2024 |       |     |         |     |     |         |     |     |       |       |
+|:-----------------------------|:----|:---------------------------------------------|------:|:----|:--------|----:|:----|:--------|----:|:----|:------|------:|
+| (in millions)                |     | Level 1                                      |       |     | Level 2 |     |     | Level 3 |     |     | Total |       |
+| Cash(1)                      |     | $                                            | 133.4 |     | $       |   — |     | $       |   — |     | $     | 133.4 |
+| Money market mutual funds(1) |     |                                              | 819.9 |     |         |   — |     |         |   — |     |       | 819.9 |
+| Interest rate swaps(2)       |     |                                              |     — |     |         | 5.4 |     |         |   — |     |       |   5.4 |
+| Debt securities(3)           |     |                                              |     — |     |         |   — |     |         | 4.7 |     |       |   4.7 |
+| Total assets at fair value   |     | $                                            | 953.3 |     | $       | 5.4 |     | $       | 4.7 |     | $     | 963.5 |
+
+(1) Cash and cash equivalents are carried at face amounts, which approximate their fair values.
+
+(2) Fair value represents the estimated amounts the Company would receive or pay to terminate the contracts and is determined using industry standard valuation models and market-based observable inputs, including credit risk and interest rate yield curves. The fair value of the swaps is included in other assetsand other liabilities at December 31, 2025 and in prepaid expenses and other current assetsat December 31, 2024.
+
+(3) Fair value is determined using a discounted cash flow valuation model and market-based unobservable inputs, including credit spread, and risk free rate ranging from 4.0% - 4.7%.

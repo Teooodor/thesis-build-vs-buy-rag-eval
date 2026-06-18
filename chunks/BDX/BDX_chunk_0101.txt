@@ -1,0 +1,17 @@
+[Company: BECTON DICKINSON & CO | Ticker: BDX | Filing: 10-K]
+
+#### Foreign Exchange Risk
+BD and its subsidiaries transact business in various foreign currencies throughout Europe, Greater Asia, Canada and Latin America. We face foreign currency exposure from the effect of fluctuating exchange rates on payables and receivables relating to transactions that are denominated in currencies other than our functional currency. These payables and receivables primarily arise from intercompany transactions. We hedge substantially all such exposures, primarily through the use of forward contracts. We have also hedged the currency exposure associated with investments in certain foreign subsidiaries with instruments such as foreign currency-denominated debt and cross-currency swaps, which are designated as net investment hedges, as well as currency exchange contracts. In order to mitigate transactional foreign currency exposures resulting from anticipated intercompany purchases and sales, we have hedged a portion of this currency risk with certain instruments such as foreign exchange forward and option contracts, which are designated as cash flow hedges. We also face currency exposure that arises from translating the results of our worldwide operations, including sales, to the U.S. dollar at exchange rates that have fluctuated from the beginning of a reporting period. We did not enter into contracts to hedge cash flows against these foreign currency impacts in fiscal year 2025 or 2024.
+
+Derivative financial instruments are recorded on our balance sheet at fair value. For foreign currency derivatives, market risk is determined by calculating the impact on fair value of an assumed change in foreign exchange rates relative to the U.S. dollar. Fair values were estimated based upon observable inputs, specifically spot currency rates and foreign currency prices for similar assets and liabilities.
+
+With respect to the foreign currency derivative instruments outstanding at September 30, 2025 and 2024, the impact that changes in the U.S. dollar would have on pre-tax earnings was estimated as follows:
+
+|                                 | (Millions of dollars) | Increase (decrease) | 2025 |     |   | 2024 |
+|:--------------------------------|:----------------------|:--------------------|-----:|:----|:--|-----:|
+| 10% appreciation in U.S. dollar |                       | $                   |  -42 |     | $ | -143 |
+| 10% depreciation in U.S. dollar |                       | $                   |   68 |     | $ |  147 |
+
+These calculations do not reflect the impact of exchange gains or losses on the underlying transactions that would substantially offset the results of the derivative instruments.
+
+<div align='center'>48</div>

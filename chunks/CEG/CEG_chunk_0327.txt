@@ -1,0 +1,14 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+| Rating as of December 31, 2025          |     | Total Exposure Before Credit Collateral |       |     | Credit Collateral(a) |    |     | Net Exposure |       |     | Number of Counterparties Greater than 10% of Net Exposure |   |     | Net Exposure of Counterparties Greater than 10% of Net Exposure |     |
+|:----------------------------------------|:----|:----------------------------------------|------:|:----|:---------------------|---:|:----|:-------------|------:|:----|:----------------------------------------------------------|--:|:----|:----------------------------------------------------------------|----:|
+| Investment grade                        |     | $                                       |   966 |     | $                    | 10 |     | $            |   956 |     |                                                           | 1 |     | $                                                               | 152 |
+| Non-investment grade                    |     |                                         |    10 |     |                      |  1 |     |              |     9 |     |                                                           | — |     |                                                                 |   — |
+| No external ratings                     |     |                                         |       |     |                      |    |     |              |       |     |                                                           |   |     |                                                                 |     |
+| Internally rated — investment grade     |     |                                         |   172 |     |                      |  6 |     |              |   166 |     |                                                           | — |     |                                                                 |   — |
+| Internally rated — non-investment grade |     |                                         |   156 |     |                      | 23 |     |              |   133 |     |                                                           | — |     |                                                                 |   — |
+| Total                                   |     | $                                       | 1,304 |     | $                    | 40 |     | $            | 1,264 |     |                                                           | 1 |     | $                                                               | 152 |
+
+__________
+
+(a) As of December 31, 2025, credit collateral held from counterparties was entirely in the form of letters of credit.

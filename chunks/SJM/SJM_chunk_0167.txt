@@ -1,0 +1,28 @@
+[Company: J M SMUCKER Co | Ticker: SJM | Filing: 10-K]
+
+<div align='center'>61</div>
+
+{62}------------------------------------------------
+
+The following table summarizes the fair values of the assets acquired and liabilities assumed at the acquisition date.
+
+| Assets acquired:                       |     |   |         |
+|:---------------------------------------|:----|:--|--------:|
+| Cash and cash equivalents              |     | $ |   135.0 |
+| Trade receivables – net                |     |   |   181.1 |
+| Inventories                            |     |   |    66.0 |
+| Other current assets                   |     |   |     6.0 |
+| Property, plant, and equipment – net   |     |   |   534.5 |
+| Operating lease right-of-use assets    |     |   |    17.2 |
+| Goodwill                               |     |   | 2,446.8 |
+| Other intangible assets – net          |     |   | 3,038.6 |
+| Other noncurrent assets                |     |   |    43.2 |
+| Total assets acquired                  |     | $ | 6,468.4 |
+| Liabilities assumed:                   |     |   |         |
+| Accounts payable                       |     | $ |    67.3 |
+| Other current liabilities              |     |   |   249.0 |
+| Deferred income taxes                  |     |   |   639.4 |
+| Noncurrent operating lease liabilities |     |   |    14.5 |
+| Other noncurrent liabilities           |     |   |     1.4 |
+| Total liabilities assumed              |     |   |   971.6 |
+| Net assets acquired                    |     | $ | 5,496.8 |

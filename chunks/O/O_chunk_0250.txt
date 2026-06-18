@@ -1,0 +1,15 @@
+[Company: REALTY INCOME CORP | Ticker: O | Filing: 10-K]
+
+| Derivative Type                                   
+ Derivatives Designated as Hedging Instruments     
+ Interest rate swaps(4)                            |     | Number of Instruments(1) 
+                       10 |     |   |         |     | Notional Amount   
+ as of             
+ December 31, 2025 | 2,105.0 |     |   |         |     | December 31, 2024 |         | 2,180.0 | Weighted Average Strike Rate(2) 
+                           3.47% |     | Maturity Date(3)    
+ Jan 2026 - Jan 2028 |        |     | Fair Value - asset (liability) 
+ as of                          
+ December 31, 2025              |    5.1 |     |   |       |     | December 31, 2024 |  24.3 |
+|:--------------------------------------------------|:----|-------------------------:|:----|:--|--------:|:----|:------------------|--------:|:----|:--|--------:|:----|:------------------|--------:|--------:|--------------------------------:|:----|:--------------------|-------:|:----|:-------------------------------|-------:|:----|:--|------:|:----|:------------------|------:|
+| Cross-currency swaps - Fair Value                 |     |                        8 |     |   |         |     |                   |   720.0 |     |   |         |     |                   |         |   320.0 |                              -5 |     | Feb 2029 - Oct 2032 |        |     |                                |  -81.0 |     |   |       |     |                   | -42.2 |
+| Cross-currency swaps - Net Investment             |     |                        3 |     |   |         |     |                   |   280.0 |     |   |         |     |                   |         |   280.0 |                              -6 |     | Oct 2032            |        |     |                                |  -66.1 |     |   |       |     |                   | -37.6 |

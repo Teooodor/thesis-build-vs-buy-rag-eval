@@ -1,0 +1,15 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+| Facility Name  |     | Location   |     | Commodity Handled                                 |     | Interest |     |   |     | Gross Loading Capacity* |    |     |
+| Marine         |     |            |     |                                                   |     |          |     |   |     |                         |    |     |
+| Beaumont       |     | Texas      |     | Crude Oil, Refined Petroleum Products             |     |          | 100 | % |     |                         | 85 |     |
+| Clifton Ridge  |     | Louisiana  |     | Crude Oil, Refined Petroleum Products             |     |          | 100 |   |     |                         | 50 |     |
+| Hartford       |     | Illinois   |     | Refined Petroleum Products                        |     |          | 100 |   |     |                         |  3 |     |
+| Pecan Grove    |     | Louisiana  |     | Lubricant Base Stocks, Refined Petroleum Products |     |          | 100 |   |     |                         |  6 |     |
+| Portland       |     | Oregon     |     | Refined Petroleum Products                        |     |          | 100 |   |     |                         | 10 |     |
+| Richmond       |     | California |     | Refined Petroleum Products                        |     |          | 100 |   |     |                         |  5 |     |
+| Tacoma         |     | Washington |     | Crude Oil                                         |     |          | 100 |   |     |                         | 12 |     |
+| Tremley Point  |     | New Jersey |     | Refined Petroleum Products                        |     |          | 100 |   |     |                         |  7 |     |
+| Rail           |     |            |     |                                                   |     |          |     |   |     |                         |    |     |
+| Bayway         |     | New Jersey |     | Crude Oil                                         |     |          | 100 |   |     |                         | 75 |     |
+| Beaumont       |     | Texas      |     | Crude Oil                                         |     |          | 100 |   |     |                         | 20 |     |

@@ -1,0 +1,17 @@
+[Company: COMCAST CORP | Ticker: CMCSA | Filing: 10-K]
+
+| Year ended December 31 (in millions)                  |     | 2024        
+ As Reported |      |        | Effects of Foreign Currency |     |          | Constant Currency Amounts |      |        |
+|:------------------------------------------------------|:----|:------------|-----:|-------:|:----------------------------|:----|---------:|:--------------------------|-----:|-------:|
+| Revenue                                               |     |             |      |        |                             |     |          |                           |      |        |
+| Residential Connectivity & Platforms                  |     | $           |      | 71,574 | $                           |     |      533 | $                         |      | 72,107 |
+| Business Services Connectivity                        |     |             |      |  9,701 |                             |     |        2 |                           |      |  9,703 |
+| Total Connectivity & Platforms revenue                |     | $           |      | 81,275 | $                           |     |      535 | $                         |      | 81,811 |
+| Adjusted EBITDA                                       |     |             |      |        |                             |     |          |                           |      |        |
+| Residential Connectivity & Platforms                  |     | $           |      | 27,338 | $                           |     |       71 | $                         |      | 27,409 |
+| Business Services Connectivity                        |     |             |      |  5,500 |                             |     |       -1 |                           |      |  5,499 |
+| Total Connectivity & Platforms Adjusted EBITDA        |     | $           |      | 32,838 | $                           |     |       71 | $                         |      | 32,909 |
+| Adjusted EBITDA Margin                                |     |             |      |        |                             |     |          |                           |      |        |
+| Residential Connectivity & Platforms                  |     |             | 38.2 |      % |                             |     | (20) bps |                           | 38.0 |      % |
+| Business Services Connectivity                        |     |             | 56.7 |        |                             |     |    — bps |                           | 56.7 |        |
+| Total Connectivity & Platforms Adjusted EBITDA margin |     |             | 40.4 |      % |                             |     | (20) bps |                           | 40.2 |      % |

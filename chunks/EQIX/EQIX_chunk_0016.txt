@@ -1,0 +1,14 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+• Equinix Internet Exchange enables networks, content providers and large enterprises to exchange internet traffic through the largest global peering solution. Service providers can aggregate traffic to multiple counterparties, called peers, on one physical port and handle multiple small peers while moving high-traffic peers to private interconnections. This reduces latency for end users when accessing content and applications.
+
+• Equinix Internet Access is an agile, scalable, resilient and high-performing managed internet access solution. Offering multiple upstream Tier 1 providers per metro and connections to all Equinix and major third-party internet exchanges, with over 300 private peering relationships, it delivers superior availability and performance. Internet Access serves as a one-stop shop for businesses, offering both physical and virtual connection options with Equinix Fabric and Network Edge to deliver primary and secondary internet access solutions. Available in 60+ markets, Internet Access allows scalable bandwidth to meet growing usage needs, empowering businesses to innovate in the digital age.
+
+• Fiber Connect provides dark fiber links between customers and partners between multiple Equinix data centers. Fiber Connect enables fast, convenient and affordable integration with partners, customers and service providers across the global Equinix digital ecosystem. It supports highly reliable, extremely low-latency communication, system integration and data exchange.
+
+• Metro Connect ® provides direct, dedicated, carrier-grade network links between customers in one IBX and partners in another IBX within the same metro. Metro Connect provides integration with customers, partners and service providers within the Equinix digital ecosystem, supplying highly reliable, extremely low-latency communication, system integration and data exchange.
+
+• Equinix Network Edge allows customers to modernize networks within minutes, by deploying network functions virtualization ("NFV") from multiple vendors across Equinix metros. Companies can select, deploy and connect virtual network solutions at the edge quickly, with no additional hardware requirements.
+
+#### Competitive Landscape
+While a large number of enterprises and service providers, such as hyperscale cloud service providers, own their own data centers, we believe enterprises are shifting away from single-tenant solutions toward those that enable customers to outsource some or all of their IT infrastructure and interconnection requirements to third-party facilities, such as those operated by Equinix. This shift is being accelerated by the proliferation of hybrid multi-cloud architectures and the adoption of AI.

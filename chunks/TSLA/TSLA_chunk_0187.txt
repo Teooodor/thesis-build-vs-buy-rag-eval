@@ -1,0 +1,24 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+<div align='center'>75</div>
+
+{78}------------------------------------------------
+
+The balances for the operating and finance leases where we are the lessee are presented as follows (in millions) within our consolidated balance sheets:
+
+|                                                           |     |   | December 31, 2025 |     |   | December 31, 2024 |
+|:----------------------------------------------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Operating leases:                                         |     |   |                   |     |   |                   |
+| Operating lease right-of-use assets                       |     | $ |             6,027 |     | $ |             5,160 |
+| Accrued liabilities and other                             |     | $ |               954 |     | $ |               807 |
+| Other long-term liabilities                               |     |   |             5,389 |     |   |             4,603 |
+| Total operating lease liabilities                         |     | $ |             6,343 |     | $ |             5,410 |
+| Finance leases:                                           |     |   |                   |     |   |                   |
+| Energy generation and storage systems, net                |     | $ |                19 |     | $ |                21 |
+| Property, plant and equipment, net                        |     |   |               229 |     |   |               350 |
+| Total finance lease assets                                |     | $ |               248 |     | $ |               371 |
+| Current portion of long-term debt and finance leases      |     | $ |                71 |     | $ |               113 |
+| Long-term debt and finance leases, net of current portion |     |   |               152 |     |   |               222 |
+| Total finance lease liabilities                           |     | $ |               223 |     | $ |               335 |
+
+The components of lease expense are as follows (in millions) within our consolidated statements of operations:

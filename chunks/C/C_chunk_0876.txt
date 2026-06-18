@@ -1,0 +1,19 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+|                               |     | December 31, 2024               |     |    |                                |    |     |                       |   |
+|:------------------------------|:----|:--------------------------------|----:|:---|:-------------------------------|---:|:----|:----------------------|:--|
+|                               |     |                                 |     |    | Non-agency-sponsored mortgages |    |     |                       |   |
+| In millions of dollars        |     | U.S. agency-sponsored mortgages |     |    | Seniorinterests                |    |     | Subordinatedinterests |   |
+| Discount rate                 |     |                                 |     |    |                                |    |     |                       |   |
+| Adverse change of 10%         |     | $                               | -28 |    | $                              |  — |     | $                     | — |
+| Adverse change of 20%         |     |                                 | -55 |    |                                | -1 |     |                       | — |
+| Constant prepayment rate      |     |                                 |     |    |                                |    |     |                       |   |
+| Adverse change of 10%         |     |                                 | -19 |    |                                |  — |     |                       | — |
+| Adverse change of 20%         |     |                                 | -37 |    |                                | -1 |     |                       | — |
+| Anticipated net credit losses |     |                                 |     |    |                                |    |     |                       |   |
+| Adverse change of 10%         |     |                                 |     | NM |                                |  — |     |                       | — |
+| Adverse change of 20%         |     |                                 |     | NM |                                |  — |     |                       | — |
+
+NM Anticipated net credit losses are not meaningful due to U.S. agency guarantees.
+
+The following table includes information about loan delinquencies and liquidation losses for assets held in non-consolidated, non-agency-sponsored securitization entities at December 31:

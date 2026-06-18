@@ -1,0 +1,9 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+| Marketable equity securities                |     |                         |        | 4,402 |     |                   |        |  1,911 |     |       |         |  6,313 |
+| Time deposits                               |     |                         |      0 |       |     |                   |      0 |        |     |       |       0 |        |
+| Government bonds                            |     |                         |        |     0 |     |                   |        | 50,549 |     |       |         | 50,549 |
+| Corporate debt securities                   |     |                         |        |     0 |     |                   |        | 21,565 |     |       |         | 21,565 |
+| Mortgage-backed and asset-backed securities |     |                         |        |     0 |     |                   |        | 17,708 |     |       |         | 17,708 |
+| Total marketable securities                 |     |                         |  4,402 |       |     |                   | 91,733 |        |     |       |  96,135 |        |
+| Total                                       |     | $                       | 15,751 |       |     | $                 | 95,787 |        |     | $     | 126,843 |        |

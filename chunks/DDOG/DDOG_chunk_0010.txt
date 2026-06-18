@@ -1,0 +1,23 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+<div align='center'>3</div>
+
+{4}------------------------------------------------
+
+#### MARKET, INDUSTRY AND OTHER DATA
+The statistical data, estimates and forecasts referenced throughout this Annual Report on Form 10-K are based on independent industry publications or other publicly available information, as well as information based on our internal sources. While we believe the industry and market data included in this Annual Report on Form 10-K are reliable and are based on reasonable assumptions, these data involve many assumptions and limitations, and you are cautioned not to give undue weight to these estimates. We have not independently verified the accuracy or completeness of the data contained in these industry publications and other publicly available information. None of the industry publications referred to in this Annual Report on Form 10-K were prepared on our or on our affiliates’ behalf or at our expense. The industry in which we operate is subject to a high degree of uncertainty and risk due to a variety of factors, including those described in the section titled “Risk Factors” and “Special Note Regarding Forward-Looking Statements,” that could cause results to differ materially from those expressed in these publications and other publicly available information.
+
+The Gartner content referenced herein (the “Gartner Content”) represents research opinion or viewpoints published, as part of a syndicated subscription service, by Gartner, Inc. (“Gartner”), and are not representations of fact. The Gartner Content speaks as of its original publication date in December 2025 (and not as of the date of this Annual Report on Form 10-K) and the opinions expressed in the Gartner Content are subject to change without notice.
+
+<div align='center'>4</div>
+
+{5}------------------------------------------------
+
+# PART I
+
+## Item 1. Business
+
+### Overview
+Datadog is the AI-powered observability and security platform for cloud applications.
+
+Our SaaS platform integrates and automates infrastructure monitoring, application performance monitoring, log management, user experience monitoring, cloud security, service management, and many other capabilities to provide unified, real-time observability and security for our customers’ entire technology stack. Datadog is used by organizations of all sizes and across a wide range of industries to enable digital transformation and cloud migration, drive collaboration among development, operations, security and business teams, accelerate time to market for applications, reduce time to problem resolution, secure applications and infrastructure, understand user behavior, and track key business metrics.

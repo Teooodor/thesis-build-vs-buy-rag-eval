@@ -1,0 +1,19 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+{142}------------------------------------------------
+
+143
+
+|                               |     |  As of December 31,2025 |
+| ($ in thousands)              |     | Interest-Sensitive Life |
+| Balance                       |     |              $6,168,750 |
+| Hypothetical Change:          |     |                         |
+| +50 bps Interest Rates        |     |                   1,690 |
+| -50 bps Interest Rates        |     |                  -1,689 |
+| +10% Equity Market Prices     |     |                  -1,365 |
+| -10% Equity Market Prices     |     |                   1,211 |
+| 1% Lower Annual Equity Growth |     |                   6,942 |
+| 95% of Expected Mortality     |     |                 -51,329 |
+| 105% of Expected Mortality    |     |                  50,561 |
+| 90% of Expected Surrenders    |     |                  22,909 |
+| 110% of Expected Surrenders   |     |                 -22,410 |

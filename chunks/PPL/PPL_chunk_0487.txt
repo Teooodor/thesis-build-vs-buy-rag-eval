@@ -1,0 +1,24 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+<div align='center'>173</div>
+
+{187}------------------------------------------------
+
+(LG&E)
+
+The following table presents the fair value and the location on the Balance Sheets of derivatives not designated as hedging instruments:
+
+|                               |     | December 31, 2025 |   |     |             |   |     | December 31, 2024 |   |     |             |   |
+|:------------------------------|:----|:------------------|:--|:----|:------------|--:|:----|:------------------|:--|:----|:------------|--:|
+|                               |     | Assets            |   |     | Liabilities |   |     | Assets            |   |     | Liabilities |   |
+| Current:                      |     |                   |   |     |             |   |     |                   |   |     |             |   |
+| Price Risk Management         |     |                   |   |     |             |   |     |                   |   |     |             |   |
+| Assets/Liabilities:           |     |                   |   |     |             |   |     |                   |   |     |             |   |
+| Interest rate derivatives (a) |     | $                 | — |     | $           | 1 |     | $                 | — |     | $           | — |
+| Total current                 |     |                   | — |     |             | 1 |     |                   | — |     |             | — |
+| Noncurrent:                   |     |                   |   |     |             |   |     |                   |   |     |             |   |
+| Price Risk Management         |     |                   |   |     |             |   |     |                   |   |     |             |   |
+| Assets/Liabilities:           |     |                   |   |     |             |   |     |                   |   |     |             |   |
+| Interest rate derivatives     |     | $                 | — |     | $           | 4 |     | $                 | — |     | $           | 3 |
+| Total noncurrent              |     |                   | — |     |             | 4 |     |                   | — |     |             | 3 |
+| Total derivatives             |     | $                 | — |     | $           | 5 |     | $                 | — |     | $           | 3 |

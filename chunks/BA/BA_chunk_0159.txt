@@ -1,0 +1,17 @@
+[Company: BOEING CO | Ticker: BA | Filing: 10-K]
+
+| (In millions - except per share amounts)                                            
+ Years ended December 31,                                                            |     |        | 2025 |     |          | 2024 |     |         | 2023 |
+|:------------------------------------------------------------------------------------|:----|-------:|:-----|:----|---------:|:-----|:----|--------:|:-----|
+| Basic                                                                               |     |        |      |     |          |      |     |         |      |
+| Net earnings/(loss) attributable to Boeing shareholders                             |     | $2,235 |      |     | -$11,817 |      |     | -$2,222 |      |
+| Less: Mandatory convertible preferred stock dividends accumulated during the period |     |    345 |      |     |       58 |      |     |         |      |
+| Less: earnings available to participating securities                                |     |      1 |      |     |          |      |     |         |      |
+| Net earnings/(loss) available to common shareholders                                |     | $1,889 |      |     | -$11,875 |      |     | -$2,222 |      |
+| Diluted                                                                             |     |        |      |     |          |      |     |         |      |
+| Basic Net earnings/(loss) available to common shareholders                          |     | $1,889 |      |     | -$11,875 |      |     | -$2,222 |      |
+| Add: Mandatory convertible preferred stock dividends accumulated during the period  |     |        |      |     |          |      |     |         |      |
+| Add: interest expense on Exchangeable Notes, net of tax                             |     |        |      |     |          |      |     |         |      |
+| Net earnings/(loss) available to common shareholders                                |     | $1,889 |      |     | -$11,875 |      |     | -$2,222 |      |
+| Basic                                                                               |     |        |      |     |          |      |     |         |      |
+| Basic weighted average shares outstanding                                           |     |  760.0 |      |     |    647.2 |      |     |   606.1 |      |

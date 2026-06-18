@@ -1,0 +1,21 @@
+[Company: TEXAS INSTRUMENTS INC | Ticker: TXN | Filing: 10-K]
+
+## ITEM 1B. Unresolved staff comments
+Not applicable.
+
+<div align='center'>14</div>
+
+{14}------------------------------------------------
+
+## ITEM 1C. Cybersecurity
+Cybersecurity risk management and strategy
+
+Our cybersecurity risk management is based on recognized cybersecurity industry frameworks and standards, including those of the National Institute of Standards and Technology, the Center for Internet Security Controls, and the International Organization for Standardization.We use these frameworks, together with information collected from internal assessments, to develop policies for use of our information assets (for example, TI business information and information resources such as mobile phones, computers and workstations), access to specific intellectual property or technologies, and protection of personal information. We protect these information assets through industry-standard techniques, such as multifactor authentication and malware defenses. We also work with internal stakeholders across the company to integrate foundational cybersecurity principles throughout our organization’s operations, including employment of multiple layers of cybersecurity defenses, restricted access based on business need, and integrity of our business information. Throughout the year, we also regularly train our employees on cybersecurity awareness, confidential information protection and simulated phishing attacks.
+
+We regularly engage third-party assessors to conduct penetration testing and measure our program to industry standard frameworks.We also have standing engagements with incident response experts and external counsel. We frequently collaborate with industry experts and cybersecurity practitioners at other companies to exchange information about potential cybersecurity threats, best practices and trends.
+
+Our cybersecurity risk management extends to risks associated with our use of third-party service providers. For instance, we conduct risk and compliance assessments of third-party service providers that request access to our information assets.
+
+Our cybersecurity risk management is an important part of our comprehensive business continuity program and enterprise risk management. Our global information security team periodically engages with a cross-functional group of subject matter experts and leaders to assess and refine our cybersecurity risk posture and preparedness. For example, we regularly evaluate and update contingency strategies for our business in the event that a portion of our information resources were to be unavailable due to a cybersecurity incident. We practice our response to potential cybersecurity incidents through regular tabletop exercises, threat hunting and red team exercises.
+
+For more information about cybersecurity risks, see the Risk factors discussion in Item 1A of this Form 10-K.

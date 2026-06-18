@@ -1,0 +1,28 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+Time-Vesting SARs
+
+The Company grants Time-Vesting SARs that vest over explicit service periods of up to nine yearsand are exercisable at expiration, during a limited window, if the Company’s stock price reaches a certain threshold. Time-Vesting SARs have exercise prices of between $ 39–$ 250and maximum appreciation values of between $ 60–$ 300.
+
+The Company determined the grant-date fair value of Time-Vesting SARs using a Black-Scholes option-pricing model, calculated as the difference in fair value between a SAR with a strike price at the exercise price and a SAR with the strike price at its maximum appreciation, using the following assumptions:
+
+|                          |     | Years Ended December 31, |     |             |
+|                          |     |                     2025 |     |        2024 |
+| Expected volatility rate |     |              56.7%–66.1% |     | 54.9%–59.2% |
+| Expected term (in years) |     |                  3.4–9.3 |     |     3.7–9.2 |
+| Risk-free interest rate  |     |                3.9%–4.6% |     |   3.4%–3.9% |
+| Expected dividend yield  |     |                       —% |     |          —% |
+
+The expected volatility rate is based on a combination of the Company’s implied and historical volatility, and the historical volatility of comparable publicly-traded companies. The expected term represents the period of time the SARs are expected to be outstanding. The risk-free interest rate is based on the U.S. Treasury zero coupon issues in effect at the time of grant for periods corresponding with the expected term of the SAR. The Company has never paid and has no plans to pay dividends on its common stock, therefore the expected dividend yield is zero.
+
+<div align='center'>105</div>
+
+{105}------------------------------------------------
+
+<div align='center'>Palantir Technologies Inc.
+
+Notes to Consolidated Financial Statements (continued)</div>
+
+Market-Vesting SARs
+
+During the year ended December 31, 2024, the Company granted SARs that vested upon the satisfaction of a market-based vesting condition and were subject to continued service (“Market-Vesting SARs”). All Market-Vesting SARs were vested during the year ended December 31, 2024.

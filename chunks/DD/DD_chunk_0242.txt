@@ -1,0 +1,15 @@
+[Company: DuPont de Nemours, Inc. | Ticker: DD | Filing: 10-K]
+
+1. Finished goods are presented net of obsolete inventory.
+
+#### NOTE 12 - PROPERTY, PLANT AND EQUIPMENT
+|                                           |     |     | Estimated Useful Lives (Years) |   |   |     |    |     |   | December 31, 2025 |     |   | December 31, 2024 |
+|:------------------------------------------|:----|:----|:-------------------------------|--:|:--|:----|---:|:----|:--|------------------:|:----|:--|------------------:|
+| In millions                               |     |     |                                |   |   |     |    |     |   |                   |     |   |                   |
+| Land and land improvements                |     |     |                                | 1 | - |     | 25 |     | $ |               407 |     | $ |               384 |
+| Buildings                                 |     |     |                                | 1 | - |     | 50 |     |   |             1,593 |     |   |             1,516 |
+| Machinery, equipment, and other           |     |     |                                | 1 | - |     | 25 |     |   |             4,761 |     |   |             4,676 |
+| Construction in progress                  |     |     |                                |   |   |     |    |     |   |               268 |     |   |               355 |
+| Total property, plant and equipment       |     |     |                                |   |   |     |    |     | $ |             7,029 |     | $ |             6,931 |
+| Total accumulated depreciation            |     |     |                                |   |   |     |    |     | $ |             3,565 |     | $ |             3,477 |
+| Total property, plant and equipment – net |     |     |                                |   |   |     |    |     | $ |             3,464 |     | $ |             3,454 |

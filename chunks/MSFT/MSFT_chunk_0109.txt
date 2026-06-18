@@ -1,0 +1,15 @@
+[Company: MICROSOFT CORP | Ticker: MSFT | Filing: 10-K]
+
+| (In millions, except per share amounts)  
+ Year Ended June 30,                      |     | 2025 |         |   |     | 2024 |         |   |     | 2023 |         |   |
+|:-----------------------------------------|:----|:-----|--------:|:--|:----|:-----|--------:|:--|:----|:-----|--------:|:--|
+| Common stock and paid-in capital         |     |      |         |   |     |      |         |   |     |      |         |   |
+| Balance, beginning of period             |     | $    | 100,923 |   |     | $    |  93,718 |   |     | $    |  86,939 |   |
+| Common stock issued                      |     |      |   2,056 |   |     |      |   2,002 |   |     |      |   1,866 |   |
+| Common stock repurchased                 |     |      |  (5,856 | ) |     |      |  (5,712 | ) |     |      |  (4,696 | ) |
+| Stock-based compensation expense         |     |      |  11,974 |   |     |      |  10,734 |   |     |      |   9,611 |   |
+| Other, net                               |     |      |      (2 | ) |     |      |     181 |   |     |      |      (2 | ) |
+| Balance, end of period                   |     |      | 109,095 |   |     |      | 100,923 |   |     |      |  93,718 |   |
+| Retained earnings                        |     |      |         |   |     |      |         |   |     |      |         |   |
+| Balance, beginning of period             |     |      | 173,144 |   |     |      | 118,848 |   |     |      |  84,281 |   |
+| Net income                               |     |      | 101,832 |   |     |      |  88,136 |   |     |      |  72,361 |   |

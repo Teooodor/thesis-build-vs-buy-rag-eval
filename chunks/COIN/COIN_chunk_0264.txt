@@ -1,0 +1,20 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Crypto asset borrowings are accounted for as hybrid instruments. The liability host contract is not accounted for as a debt instrument because it is not a financial liability and is carried at the initial fair value of the assets acquired. The embedded derivative relates to the changes in the fair value of the underlying crypto asset and is subsequently measured at fair value, with changes in fair value recognized in Transaction expense in the Consolidated Statements of Operations.
+
+The term of these crypto asset borrowings either can be for a fixed term of less than one year or open-ended and repayable at the option of the Company or the lender. These borrowings bear a fee payable by the Company to the lender, which is based on a percentage of the amount borrowed. Fee expenses for crypto asset borrowings are accrued and expensed over the term of the loan and are included in Transaction expense in the Consolidated Statements of Operations.
+
+Under the terms of the Company’s payment stablecoin and crypto asset borrowing arrangements, the Company may be required to maintain a collateral to borrowing ratio and pledge fiat, payment stablecoins, or crypto assets as collateral. The lender is not obligated to return collateral equal to the fair value of the borrowings if the Company defaults on its borrowings. As of December 31, 2025, the Company has not defaulted on any of its borrowings.
+
+The Company’s accounting for pledged collateral is determined by whether control is retained or surrendered. The Company derecognizes collateral it pledges when it loses control of the collateral, resulting in the recognition of the related collateral receivable within Other current assets in the Consolidated Balance Sheets. When the Company retains control of the collateral, fiat and payment stablecoins pledged as collateral are reclassified to Restricted cash and cash equivalents and where crypto assets are pledged, the collateral remains recorded within Crypto assets borrowed or Crypto assets held for investment, each within the Consolidated Balance Sheets.
+
+<div align='center'>127</div>
+
+{128}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+Customer derivatives and margin
+
+The Company executes trade matching and other trading activities of derivative contracts between customers on its platform. These transactions are subject to margin requirements with customers to help the Company mitigate its exposure to credit risk from a customer’s failure to fulfill its obligations in a trade.

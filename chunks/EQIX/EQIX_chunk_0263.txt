@@ -1,0 +1,14 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+| Net investment hedges:                                  |     | Location of gain (loss)      |     | 2025 |      |     | 2024 |     |     | 2023 |     |
+|:--------------------------------------------------------|:----|:-----------------------------|:----|:-----|-----:|:----|:-----|----:|:----|:-----|----:|
+| Foreign currency forward contracts (excluded component) |     | Interest expense             |     | $    |   15 |     | $    |  10 |     | $    |   2 |
+| Cross-currency interest rate swaps (excluded component) |     | Interest expense             |     |      |   11 |     |      |  27 |     |      |  45 |
+| Total                                                   |     |                              |     | $    |   26 |     | $    |  37 |     | $    |  47 |
+| Cash flow hedges:                                       |     |                              |     |      |      |     |      |     |     |      |     |
+| Foreign currency forward contracts                      |     | Revenues                     |     | $    |  -43 |     | $    |  11 |     | $    |  -9 |
+| Foreign currency forward contracts                      |     | Costs and operating expenses |     |      |   19 |     |      |  -6 |     |      |  15 |
+| Cross-currency interest rate swaps (excluded component) |     | Interest expense             |     |      |   13 |     |      |   8 |     |      |  -1 |
+| Cross-currency interest rate swaps (included component) |     | Other income (expense)       |     |      |  -79 |     |      |  29 |     |      |  17 |
+| Interest rate locks                                     |     | Interest expense             |     |      |    3 |     |      |   1 |     |      |   1 |
+| Total                                                   |     |                              |     | $    |  -87 |     | $    |  43 |     | $    |  23 |

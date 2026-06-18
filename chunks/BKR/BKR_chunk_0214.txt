@@ -1,0 +1,11 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+|                                     |     | 2024 
+ OFSE |         |     | IET |        |     | Total |         |
+|:------------------------------------|:----|:-----|--------:|:----|:----|-------:|:----|:------|--------:|
+| Revenue                             |     | $    |  15,628 |     | $   | 12,201 |     | $     |  27,829 |
+| Cost of goods and services sold     |     |      | -12,448 |     |     | -8,738 |     |       | -21,186 |
+| Research and development costs      |     |      |    -260 |     |     |   -383 |     |       |    -643 |
+| Selling, general and administrative |     |      |    -932 |     |     | -1,250 |     |       |  -2,182 |
+| Add: Depreciation and amortization  |     |      |     893 |     |     |    220 |     |       |   1,113 |
+| Segment EBITDA                      |     | $    |   2,881 |     | $   |  2,050 |     | $     |   4,931 |

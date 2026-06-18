@@ -1,0 +1,9 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| Equities                         |     |   |   -8 |         |   | -126,650 |         |   | -1,848 |         |   | -128,506 |       |
+| Gross fair value                 |     |   | -100 |         |   | -388,544 |         |   | -4,051 |         |   | -392,695 |       |
+| Counterparty netting in levels   |     |   |    – |         |   |  279,215 |         |   |    750 |         |   |  279,965 |       |
+| Subtotal                         |     | $ | -100 |         | $ | -109,329 |         | $ | -3,301 |         | $ | -112,730 |       |
+| Cross-level counterparty netting |     |   |      |         |   |          |         |   |        |         |   |      947 |       |
+| Cash collateral netting          |     |   |      |         |   |          |         |   |        |         |   |   36,803 |       |
+| Net fair value                   |     |   |      |         |   |          |         |   |        |         | $ |  -74,980 |       |

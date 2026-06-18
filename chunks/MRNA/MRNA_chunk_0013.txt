@@ -1,0 +1,19 @@
+[Company: Moderna, Inc. | Ticker: MRNA | Filing: 10-K]
+
+#### THE mRNA OPPORTUNITY
+
+#### mRNA, the software of life
+mRNA transfers the information stored in our genes to the cellular machinery that makes all the proteins required for life. Our genes are stored as sequences of DNA which contain the instructions to make specific proteins. DNA serves as a hard drive, safely storing these instructions in the cell’s nucleus until they are needed by the cell.
+
+When a cell needs to produce a protein, the instructions to make that protein are copied from the DNA to mRNA, which serves as the template for protein production. Each mRNA molecule contains the instructions to produce a specific protein with a distinct function in the body. mRNA transmits those instructions to cellular machinery, called ribosomes, that make copies of the required protein.
+
+We see mRNA functioning as the “software of life.” Every cell uses mRNA to provide real time instructions to make the proteins necessary to drive all aspects of biology, including in human health and disease. This was codified as the central dogma of molecular biology over 60 years ago, and is exemplified in the schematic below.
+
+<div align='center'>6</div>
+
+{6}------------------------------------------------
+
+Table of Contents
+
+#### The structure of mRNA
+mRNA is a linear polymer comprising four monomers called nucleotides: adenosine (A), guanosine (G), cytosine (C) and uridine (U). Within the region of the molecule that codes for a protein (the coding region), the sequence of these four nucleotides forms a language made up of three-letter words called codons. The first codon, or start codon (AUG), signals where the ribosome should start protein synthesis. To know what protein to make, the ribosome then progresses along the mRNA one codon at a time, appending the appropriate amino acid to the growing protein. To end protein synthesis, three different codons (UAA, UAG, and UGA) serve as stop signals, telling the ribosome where to terminate protein synthesis. In total, there are 64 potential codons, but only 20 amino acids that are used to build proteins; therefore, multiple codons can encode for the same amino acid.

@@ -1,0 +1,23 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+#### Ford Blue Segment
+| Key Metrics               
+ Wholesale Units (000) (a) |     | 2023 |   2,920 |   |     | 2024 |   2,862 |   |     | H / (L) |   (58) |            |
+|:--------------------------|:----|:-----|--------:|:--|:----|:-----|--------:|:--|:----|:--------|-------:|:-----------|
+| Revenue ($M)              |     | $    | 101,934 |   |     | $    | 101,935 |   |     | $       |      1 |            |
+| EBIT ($M)                 |     |      |   7,453 |   |     |      |   5,269 |   |     |         | -2,184 |            |
+| EBIT Margin (%)           |     |      |     7.3 | % |     |      |     5.2 | % |     |         |        | (2.1) ppts |
+
+__________
+
+(a) Includes Ford and Lincoln brand and JMC brand vehicles produced and sold in China by our unconsolidated affiliates (about 455,000 units in 2023 and 438,000 units in 2024).
+
+| Change in EBIT by Causal Factor (in millions) |     |   |        |
+|:----------------------------------------------|:----|:--|-------:|
+| 2023 Full Year EBIT                           |     | $ |  7,453 |
+| Volume / Mix                                  |     |   | -1,130 |
+| Net Pricing                                   |     |   |    732 |
+| Cost                                          |     |   |   -905 |
+| Exchange                                      |     |   | -1,194 |
+| Other                                         |     |   |    313 |
+| 2024 Full Year EBIT                           |     | $ |  5,269 |

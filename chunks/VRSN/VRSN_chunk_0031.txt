@@ -1,0 +1,13 @@
+[Company: VERISIGN INC/CA | Ticker: VRSN | Filing: 10-K]
+
+<div align='center'>12</div>
+
+{12}------------------------------------------------
+
+We face risks from the operation of the root server system and our performance of the Root Zone Maintainer functions under the RZMA.
+
+Although the overall root server system is redundant and dispersed, an infrastructure or services failure or other disruption of one or more organizations involved in the operation of the root server system could impact the effectiveness of our . com and . net authoritative servers and therefore negatively impact directory services necessary for the operation of the internet. We also have an important operational role in support of a key Internet Assigned Numbers Authority (“IANA”) function as the Root Zone Maintainer. In this role, we provision and publish the authoritative root zone data and make it available to all root server operators under the RZMA with ICANN. If we make errors in the publication of the root zone or experience operational issues that impact the timeliness of updates to the root zone data, we may be subject to material claims challenging the RZMA or our performance under it, including tort claims, and we may not have immunity from, or sufficient indemnification or insurance for, such claims.
+
+Contractual, Regulatory, Legal and Compliance Risk Factors
+
+Any loss or modification of our right to operate the . com and . net gTLDs could have a material adverse impact on our business and result in loss of revenues.

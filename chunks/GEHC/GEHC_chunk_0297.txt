@@ -1,0 +1,15 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+Stock options provide employees the opportunity to purchase GE HealthCare shares in the future at the market price of our stock on the date the award is granted. The options become exercisable over the vesting period, typically becoming fully vested in threeto three and a half years, and expire ten yearsfrom the grant date if not exercised. We value stock options using a Black-Scholes option pricing model.
+
+RSUs provide an employee the right to shares of GE HealthCare stock when the restrictions lapse over the vesting period of threeto three and a half years. Upon vesting, each RSU is converted into one share of GE HealthCare common stock. We value RSUs using the market price on the grant date.
+
+PSUs provide an employee with the right to receive shares of GE HealthCare stock based upon achievement of certain performance metrics. PSUs are subject to an employee service period of three years. PSUs may include a relative total shareholder return (“TSR”) modifier to determine the number of shares earned at the end of the performance period. We engage third-party valuation specialists to assist with the fair value estimate of the PSUs that include the TSR modifier using a Monte Carlo simulation to model the probability of possible outcomes.
+
+The following tables provide the weighted average fair value of options, RSUs, and PSUs granted to employees during the years ended December 31, 2025, 2024, and 2023, and the related weighted average stock option valuation assumptions used in the Black-Scholes model.
+
+| Weighted Average Grant Date Fair Value | (In dollars) | For the years ended December 31 | 2025 |     |   | 2024 |     |   | 2023 |
+|:---------------------------------------|:-------------|:--------------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Stock options                          |              | $                               |   30 |     | $ |   32 |     | $ |   25 |
+| RSUs                                   |              |                                 |   83 |     |   |   89 |     |   |   73 |
+| PSUs                                   |              |                                 |   85 |     |   |   96 |     |   |   85 |

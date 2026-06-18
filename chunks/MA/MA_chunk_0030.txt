@@ -1,0 +1,22 @@
+[Company: Mastercard Inc | Ticker: MA | Filing: 10-K]
+
+#### 16MASTERCARD 2025 FORM 10-K
+{16}------------------------------------------------
+
+PART I
+
+ITEM 1. BUSINESS
+
+#### Processing and Gateway
+We extend our processing capabilities in the payments value chain in various regions with an expanded suite of offerings, including:
+
+• Issuer solutions designed to provide customers with a complete processing solution to help them create differentiated products and services and allow quick deployment of payments portfolios across banking channels.
+
+• Payment gateways that offer a single interface to enable e-commerce merchants to process secure online and in-app payments and offer other solutions, including outsourced electronic payments, fraud prevention and alternative payment options.
+
+#### Other Solutions
+We provide several additional solutions to help differentiate our payments products. These other solutions include ACH batch and real-time account-based payments and solutions, bill payments, cross-border services and open finance.
+
+We discuss ACH batch and real-time account-based payments and solutions, bill payments and cross-border services in more detail in “Our Payment Products and Applications”.
+
+Our open finance platform enables data providers and third parties, on a permissioned basis, to reliably access, securely transmit and confidently manage consumer and small business data to improve the customer experience. Our platform enables individuals to have choice of financial services, providing them the ability to access, control and benefit from the use of their data. This choice provides individuals with an improved digital experience. Our platform also serves the needs of the lending market, including through streamlining loan application processes and improving credit decisioning, thereby driving further financial inclusion. The network connections that underpin this platform utilize API technology and our Data and Tech Responsibility Principles (including data usage guardrails, consumer protection and consent management). Our advanced open finance data enrichment and insights solutions include account opening (providing seamless onboarding through our open finance APIs), lending (focusing on empowering confident lending decisions and hassle-free experiences), payments (centered on enabling secure and cost-effective account-to-account payments with valuable transaction insights) and small business solutions (providing real-time data and financial insights to drive informed decision-making).

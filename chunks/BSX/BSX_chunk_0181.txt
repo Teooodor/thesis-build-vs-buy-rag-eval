@@ -1,0 +1,13 @@
+[Company: BOSTON SCIENTIFIC CORP | Ticker: BSX | Filing: 10-K]
+
+The recurring Level 3 fair value measurements of our contingent consideration liability that we expect to be required to settle include the following significant unobservable inputs:
+
+| Contingent Consideration Liability                      |     | Fair Value as of December 31, 2025 |     |      | Valuation Technique  |     | Unobservable Input |     | Range |   |   |   |     |     |     | Weighted Average(1) |
+| Revenue-based Payments and Commercialization Milestones |     | $143 million                       |     |      | Discounted Cash Flow |     |      Discount Rate |     |       | 6 | % | - |     | 15% |     | 8%                  |
+| Probability of Payment                                  |     | 15%                                |     |      | -                    |     |               100% |     |   99% |   |   |   |     |     |     |                     |
+| Projected Year of Payment                               |     |                                    |     | 2026 | -                    |     |               2032 |     |  2028 |   |   |   |     |     |     |                     |
+| Clinical-based, Regulatory and Other Milestones         |     | $242 million                       |     |      | Discounted Cash Flow |     |      Discount Rate |     |       | 4 | % | - |     | 5%  |     | 5%                  |
+| Probability of Payment                                  |     | 74%                                |     |      | -                    |     |                86% |     |   79% |   |   |   |     |     |     |                     |
+| Projected Year of Payment                               |     |                                    |     | 2026 | -                    |     |               2029 |     |  2028 |   |   |   |     |     |     |                     |
+
+(1) Unobservable inputs were weighted by the relative fair value of the contingent consideration liability. For projected year of payment, the amount represents the median of the inputs and is not a weighted average.

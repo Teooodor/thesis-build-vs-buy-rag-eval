@@ -1,0 +1,12 @@
+[Company: Workday, Inc. | Ticker: WDAY | Filing: 10-K]
+
+• the limited ability of third parties to influence corporate matters due to our dual class structure and to seek a merger, tender offer, or proxy contest due to Delaware law and provisions in our organizational documents.
+
+### Risks Related to Our Business and Industry
+Any slowdown or failure in our technical operations infrastructure or applications may subject us to liabilities and adversely affect our reputation and operating results.
+
+We have experienced significant growth in the number of users, transactions, and data that our operations infrastructure supports. If we do not accurately predict our infrastructure requirements or fail to adapt and scale, we may see an increase in service outages or delays, or significant increases in operating costs, which may adversely affect our business and operating results.
+
+We have experienced, and may in the future experience, defects, system disruptions, outages, and other performance problems, including the failure of our applications to perform properly. These problems may be caused by a variety of factors, including infrastructure and software or code changes, vendor issues, software and system defects, human error, viruses, worms, security attacks (internal and external), fraud, spikes in customer usage, and denial of service issues. For example, in July 2025, we identified and subsequently remediated an issue impacting reporting from high-volume data sources in the tenants of certain customers that may have yielded incomplete queries without displaying an error message. In addition, we may also encounter difficulties integrating acquired technologies, which may result in the failure of our applications to perform properly. All of these issues may result in increased operational costs, delays in new feature rollouts, customer loss, reputational damage, and legal or regulatory liability, including liability under customer contracts.
+
+Such issues have, and may in the future, result in certain parties having unauthorized access to data, which could increase the scope of our liability. Because of the large amount of data that we collect and process in our systems, and the sensitive nature of such data, it is possible that these issues could result in significant disruption, data loss or corruption, or cause the data to be incomplete or contain inaccuracies that our customers and other users regard as significant.

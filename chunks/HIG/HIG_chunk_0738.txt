@@ -1,0 +1,13 @@
+[Company: HARTFORD INSURANCE GROUP, INC. | Ticker: HIG | Filing: 10-K]
+
+| Pension Plan Asset Fair Value Measurements Using Significant Unobservable Inputs (Level 3) 
+ Assets                                                                                     |     | Corporate |     |     | Foreign government |    |     | Mortgage loans |     |     | CMBS |   |     | Totals |     |
+|:-------------------------------------------------------------------------------------------|:----|:----------|----:|:----|:-------------------|---:|:----|:---------------|----:|:----|:-----|--:|:----|:-------|----:|
+| Fair Value as of January 1, 2025                                                           |     | $         |  33 |     | $                  |  9 |     | $              | 131 |     | $    | 1 |     | $      | 174 |
+| Realized gains (losses), net                                                               |     |           |   — |     |                    | -2 |     |                |   — |     |      | — |     |        |  -2 |
+| Changes in unrealized gains, net                                                           |     |           |   3 |     |                    |  2 |     |                |   6 |     |      | — |     |        |  11 |
+| Purchases                                                                                  |     |           |   2 |     |                    |  — |     |                |   — |     |      | — |     |        |   2 |
+| Sales                                                                                      |     |           | -11 |     |                    | -8 |     |                | -35 |     |      | — |     |        | -54 |
+| Transfers into Level 3 [1]                                                                 |     |           |   2 |     |                    |  — |     |                |   — |     |      | 2 |     |        |   4 |
+| Transfers out of Level 3 [1]                                                               |     |           |   — |     |                    |  — |     |                |   — |     |      | — |     |        |   — |
+| Fair Value as of December 31, 2025                                                         |     | $         |  29 |     | $                  |  1 |     | $              | 102 |     | $    | 3 |     | $      | 135 |

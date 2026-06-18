@@ -1,0 +1,11 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+<div align='center'>78</div>
+
+{78}------------------------------------------------
+
+Table of contents
+
+Stressed VaR is calculated by running the portfolios through a predetermined stress period which is approved by the Market Risk Committee and is calculated at the 99% confidence level using the same model and assumptions used for general VaR. The aggregate stressed VaR for all covered positions was $2.6 million at December 31, 2025, and $5.2 million at December 31, 2024. Figure 24 summarizes our stressed VaR at the 99% confidence level with a one day holding period for significant portfolios of covered positions for the three months ended December 31, 2025, and December 31, 2024. Changes in VaR are dependent on portfolio composition, inventory levels, and other market factors.
+
+<div align='center'>Figure 24. Stressed VaR for Significant Portfolios of Covered Positions</div>

@@ -1,0 +1,30 @@
+[Company: Edwards Lifesciences Corp | Ticker: EW | Filing: 10-K]
+
+|                                             |     | Notional Amount    
+ As of December 31, 
+ 2025               
+ (in millions)      |         |     | 2024 |         |
+|:--------------------------------------------|:----|:-------------------|--------:|:----|:-----|--------:|
+| Foreign currency forward exchange contracts |     | $                  | 2,079.5 |     | $    | 1,926.9 |
+| Cross-currency swap contracts               |     |                    |   300.0 |     |      |   300.0 |
+
+The following table presents the location and fair value amounts of derivative instruments reported in the consolidated balance sheets (in millions):
+
+| Derivatives designated as hedging instruments     
+ Assets                                            |     | Balance Sheet Location        |     | Fair Value         
+ As of December 31, 
+ 2025               |      |     | 2024 |      |
+|:--------------------------------------------------|:----|:------------------------------|:----|:-------------------|-----:|:----|:-----|-----:|
+| Foreign currency contracts                        |     | Other current assets          |     | $                  | 15.6 |     | $    | 47.4 |
+| Foreign currency contracts                        |     | Other assets                  |     | $                  |  1.5 |     | $    |    — |
+| Cross-currency swap contracts                     |     | Other assets                  |     | $                  |  4.3 |     | $    | 34.7 |
+| Liabilities                                       |     |                               |     |                    |      |     |      |      |
+| Foreign currency contracts                        |     | Accrued and other liabilities |     | $                  | 25.3 |     | $    |  6.4 |
+| Foreign currency contracts                        |     | Other liabilities             |     | $                  |  1.7 |     | $    |    — |
+| Derivatives not designated as hedging instruments |     |                               |     |                    |      |     |      |      |
+| Liabilities                                       |     |                               |     |                    |      |     |      |      |
+| Foreign currency contracts                        |     | Accrued and other liabilities |     | $                  |    — |     | $    |  1.8 |
+
+<div align='center'>81</div>
+
+{83}------------------------------------------------

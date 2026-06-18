@@ -1,0 +1,24 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+<div align='center'>193</div>
+
+{193}------------------------------------------------
+
+13. BROKERAGE RECEIVABLES AND BROKERAGE PAYABLES
+
+The Company has receivables and payables for financial instruments sold to and purchased from brokers, dealers and customers, which arise in the ordinary course of business. Citi is exposed to risk of loss from the inability of brokers, dealers or customers to pay for purchases or to deliver the financial instruments sold, in which case Citi would have to sell or purchase the financial instruments at prevailing market prices. Credit risk is reduced to the extent that an exchange or clearing organization acts as a counterparty to the transaction and replaces the broker, dealer or customer in question.
+
+Citi seeks to protect itself from the risks associated with customer activities by requiring customers to maintain margin collateral in compliance with regulatory and internal guidelines. Margin levels are monitored daily, and customers deposit additional collateral as required. Where customers cannot meet collateral requirements, Citi may liquidate sufficient underlying financial instruments to bring the customer into compliance with the required margin level.
+
+Exposure to credit risk is impacted by market volatility, which may impair the ability of clients to satisfy their obligations to Citi. Credit limits are established and closely monitored for customers and for brokers and dealers engaged in forwards, futures and other transactions deemed to be credit sensitive.
+
+Brokerage receivables and Brokerage payables consisted of the following:
+
+|                                                              | In millions of dollars | December 31, |   2025 |     |   |   2024 |
+|:-------------------------------------------------------------|:-----------------------|:-------------|-------:|:----|:--|-------:|
+| Receivables from customers                                   |                        | $            | 27,953 |     | $ | 18,512 |
+| Receivables from brokers, dealers and clearing organizations |                        |              | 34,726 |     |   | 32,329 |
+| Total brokerage receivables(1)                               |                        | $            | 62,679 |     | $ | 50,841 |
+| Payables to customers                                        |                        | $            | 61,166 |     | $ | 51,993 |
+| Payables to brokers, dealers and clearing organizations      |                        |              | 13,670 |     |   | 14,608 |
+| Total brokerage payables(1)                                  |                        | $            | 74,836 |     | $ | 66,601 |

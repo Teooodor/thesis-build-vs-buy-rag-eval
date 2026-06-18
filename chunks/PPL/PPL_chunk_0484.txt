@@ -1,0 +1,24 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+<div align='center'>172</div>
+
+{186}------------------------------------------------
+
+|               | Derivatives Not Designated as 
+ Hedging Instruments           |                              | Location of Gain (Loss) Recognized in 
+ Income on Derivative                  |   | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------|:------------------------------|:-----------------------------|:--------------------------------------|:--|-----:|:----|:--|-----:|:----|:--|-----:|
+| Gas contracts |                               | Energy Purchases             |                                       | $ |   -9 |     | $ |  -40 |     | $ |  -19 |
+|               |                               | Other income (expense) - net |                                       |   |   -1 |     |   |    — |     |   |   -1 |
+|               |                               | Total                        |                                       | $ |  -10 |     | $ |  -40 |     | $ |  -20 |
+
+|                           | Derivatives Not Designated as 
+ Hedging Instruments           |                                | Location of Gain (Loss) Recognized as 
+ Regulatory Liabilities/Assets         |   | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------------------|:------------------------------|:-------------------------------|:--------------------------------------|:--|-----:|:----|:--|-----:|:----|:--|-----:|
+| Gas contracts             |                               | Regulatory assets - current    |                                       | $ |    3 |     | $ |   48 |     | $ |    9 |
+|                           |                               | Regulatory assets - noncurrent |                                       |   |   -2 |     |   |    7 |     |   |   -8 |
+| Interest rate derivatives |                               | Regulatory assets - noncurrent |                                       |   |    — |     |   |    4 |     |   |    — |
+|                           |                               | Total                          |                                       | $ |    1 |     | $ |   59 |     | $ |    1 |
+
+The following table presents the effect of cash flow hedge activity on the Statement of Income for the year ended December 31, 2025:

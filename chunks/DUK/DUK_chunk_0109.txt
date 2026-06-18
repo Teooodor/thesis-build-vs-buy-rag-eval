@@ -1,0 +1,9 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+|                                     |     |            |     |              |     |          |     |       | Owned MW |
+| Facility                            |     | Plant Type |     | Primary Fuel |     | Location |     |       | Capacity |
+| Duke Energy Ohio                    |     |            |     |              |     |          |     |       |          |
+| East Bend                           |     | Fossil     |     | Coal         |     | KY       |     |   600 |          |
+| Woodsdale CT                        |     | Fossil     |     | Gas/Propane  |     | OH       |     |   564 |          |
+| Distributed generation (four sites) |     | Renewable  |     | Solar        |     | KY       |     |     9 |          |
+| Total Duke Energy Ohio              |     |            |     |              |     |          |     | 1,173 |          |

@@ -1,0 +1,13 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| OTC-cleared                                                                                      |     |               |     -7 |     |             |     -7 |     |        |     -5 |     |             |     -5 |
+| Exchange-traded                                                                                  |     |               |      — |     |             |      — |     |        |     -1 |     |             |     -1 |
+| Cash collateral: (3), (4)                                                                        |     |               |        |     |             |        |     |        |        |     |             |        |
+| OTC-bilateral                                                                                    |     |               | -1,808 |     |             |      — |     |        | -2,597 |     |             |      — |
+| OTC-cleared                                                                                      |     |               |   -105 |     |             |   -555 |     |        |   -126 |     |             |   -289 |
+| Exchange-traded                                                                                  |     |               |      — |     |             |     -1 |     |        |      — |     |             |     -6 |
+| Securities collateral: (5)                                                                       |     |               |        |     |             |        |     |        |        |     |             |        |
+| OTC-bilateral                                                                                    |     |               | -2,211 |     |             | -3,945 |     |        | -1,955 |     |             | -3,325 |
+| OTC-cleared                                                                                      |     |               |      — |     |             |     -6 |     |        |      — |     |             |     -4 |
+| Exchange-traded                                                                                  |     |               |      — |     |             |     -5 |     |        |      — |     |             |      — |
+| Net amount after application of master netting agreements and collateral                         |     | $             |     32 |     | $           |     13 |     | $      |     53 |     | $           |      9 |

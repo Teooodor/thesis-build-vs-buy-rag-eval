@@ -1,0 +1,12 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+The estimated fair value and carrying value of loans held for sale and loans held for investment were as follows (in thousands):
+
+|                           |     |                | December 31, 2025 |     |                      |           |     |                | December 31, 2024 |     |                      |           |
+|:--------------------------|:----|:---------------|------------------:|:----|:---------------------|----------:|:----|:---------------|------------------:|:----|:---------------------|----------:|
+|                           |     | Carrying Value |                   |     | Fair Value (Level 3) |           |     | Carrying Value |                   |     | Fair Value (Level 3) |           |
+| Loans held for sale       |     | $              |           782,966 |     | $                    |   812,658 |     | $              |         1,111,107 |     | $                    | 1,112,746 |
+| Loans held for investment |     |                |         3,382,957 |     |                      | 3,445,631 |     |                |           365,062 |     |                      |   382,542 |
+| Total                     |     | $              |         4,165,923 |     | $                    | 4,258,289 |     | $              |         1,476,169 |     | $                    | 1,495,288 |
+
+For the years ended December 31, 2025, 2024, and 2023, the Company recorded incremental charges for the excess of amortized cost over the fair value of the loans of $ 263.0million, $ 290.2million, and $ 111.2million, respectively. To determine the fair value of the loans held for sale, the Company utilizes discounted cash flow valuation modeling, taking into account the probability of default and estimated timing and amounts of periodic repayments. In estimating the expected timing and amounts of the future periodic repayments for the loans outstanding, the Company considered other relevant market data in developing such estimates and assumptions. As of December 31, 2025, there were no material changes to the Company's estimates of fair value, and the Company will continue to evaluate facts and circumstances that could impact its estimates and affect its results of operations in future periods.

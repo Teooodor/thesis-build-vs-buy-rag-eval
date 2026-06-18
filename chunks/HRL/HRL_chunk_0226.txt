@@ -1,0 +1,20 @@
+[Company: HORMEL FOODS CORP /DE/ | Ticker: HRL | Filing: 10-K]
+
+#### Note O
+Income Taxes
+
+The components of the Provision for Income Taxes are as follows:
+
+|                                  | In thousands | Fiscal Year Ended |     |   | October 26, 2025 |     |   | October 27, 2024 |     |   | October 29, 2023 |
+|:---------------------------------|:-------------|:------------------|:----|:--|-----------------:|:----|:--|-----------------:|:----|:--|-----------------:|
+| Current                          |              |                   |     |   |                  |     |   |                  |     |   |                  |
+| U.S. Federal                     |              |                   |     | $ |           97,519 |     | $ |          110,928 |     | $ |          161,016 |
+| State                            |              |                   |     |   |           17,618 |     |   |           17,002 |     |   |           20,166 |
+| Foreign                          |              |                   |     |   |           17,675 |     |   |           15,203 |     |   |            7,576 |
+| Total Current                    |              |                   |     |   |          132,812 |     |   |          143,133 |     |   |          188,758 |
+| Deferred                         |              |                   |     |   |                  |     |   |                  |     |   |                  |
+| U.S. Federal                     |              |                   |     |   |           46,851 |     |   |           74,461 |     |   |           23,221 |
+| State                            |              |                   |     |   |            7,658 |     |   |           14,868 |     |   |            8,602 |
+| Foreign                          |              |                   |     |   |           -1,637 |     |   |           -1,659 |     |   |              -29 |
+| Total Deferred                   |              |                   |     |   |           52,872 |     |   |           87,670 |     |   |           31,794 |
+| Total Provision for Income Taxes |              |                   |     | $ |          185,684 |     | $ |          230,803 |     | $ |          220,552 |

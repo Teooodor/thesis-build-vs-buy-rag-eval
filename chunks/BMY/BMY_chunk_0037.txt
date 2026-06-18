@@ -1,0 +1,14 @@
+[Company: BRISTOL MYERS SQUIBB CO | Ticker: BMY | Filing: 10-K]
+
+| Oncology                |     |                              |     |                |     | Immunology     |     |              |     |                 |
+| Asset                   |     | Indication                   |     | Trial          |     | Asset          |     | Indication   |     | Trial           |
+| AR LDD                  |     | mCRPC                        |     | rechARge       |     | Sotyktu        |     | SjD          |     | POETYK SjS-1    |
+| Opdivo                  |     | Adjuvant HCC                 |     | CheckMate -9DX |     | Sotyktu        |     | SLE          |     | POETYK SLE-1    |
+| Opdivo                  |     | Peri-adjuvant MIUC           |     | CA017-078      |     | Sotyktu        |     | SLE          |     | POETYK SLE-2    |
+| Krazati                 |     | 2L CRC                       |     | KRYSTAL-10*    |     | admilparant    |     | IPF          |     | ALOFT-IPF       |
+| Opdivo Qvantig + Yervoy |     | 1L NSCLC                     |     | CheckMate-1533 |     | admilparant    |     | PPF          |     | ALOFT-PPF       |
+| Krazati                 |     | 2L+ NSCLC                    |     | KRYSTAL-12*    |     |                |     |              |     |                 |
+| RYZ101                  |     | 2L+ SSTR2+ GEP-NETs          |     | ACTION-1       |     | Cardiovascular |     |              |     |                 |
+|                         |     |                              |     |                |     | Asset          |     | Indication   |     | Trial           |
+| Hematology              |     |                              |     |                |     | milvexian      |     | SSP          |     | LIBREXIA-STROKE |
+| Asset                   |     | Indication                   |     | Trial          |     | milvexian      |     | AF           |     | LIBREXIA-AF     |

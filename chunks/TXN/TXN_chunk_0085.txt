@@ -1,0 +1,29 @@
+[Company: TEXAS INSTRUMENTS INC | Ticker: TXN | Filing: 10-K]
+
+<div align='center'>42</div>
+
+{42}------------------------------------------------
+
+The primary components of deferred tax assets and liabilities are as follows:
+
+| Deferred tax assets:                                  |     | December 31, 
+ 2025         |       |     | 2024 |       |
+|:------------------------------------------------------|:----|:-------------|------:|:----|:-----|------:|
+| Capitalized R&D                                       |     | $            | 1,019 |     | $    | 1,076 |
+| Accrued expenses                                      |     |              |   315 |     |      |   297 |
+| Deferred loss and tax credit carryforwards            |     |              |   230 |     |      |   216 |
+| Stock compensation                                    |     |              |   226 |     |      |   186 |
+| Inventories                                           |     |              |   112 |     |      |   105 |
+| Other                                                 |     |              |    31 |     |      |    40 |
+| Total deferred tax assets, before valuation allowance |     |              | 1,933 |     |      | 1,920 |
+| Valuation allowance                                   |     |              |  -230 |     |      |  -212 |
+| Total deferred tax assets, after valuation allowance  |     |              | 1,703 |     |      | 1,708 |
+| Deferred tax liabilities:                             |     |              |       |     |      |       |
+| Property, plant and equipment                         |     |              |  -443 |     |      |  -441 |
+| CHIPS Act incentives                                  |     |              |  -299 |     |      |  -336 |
+| International earnings                                |     |              |   -35 |     |      |   -33 |
+| Other                                                 |     |              |   -25 |     |      |   -15 |
+| Total deferred tax liabilities                        |     |              |  -802 |     |      |  -825 |
+| Net deferred tax asset                                |     | $            |   901 |     | $    |   883 |
+
+The deferred tax assets and liabilities based on tax jurisdictions are presented on our Consolidated Balance Sheets as follows:

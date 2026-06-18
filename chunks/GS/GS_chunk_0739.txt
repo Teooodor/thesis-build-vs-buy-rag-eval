@@ -1,0 +1,17 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+The table below presents information about the provision for taxes.
+
+| $ in millions                        |     | Year Ended December |       | 2025 |   |       | 2024 |        |        | 2023 |
+|:-------------------------------------|:----|:--------------------|------:|:-----|:--|------:|:-----|-------:|-------:|:-----|
+| Current taxes                        |     |                     |       |      |   |       |      |        |        |      |
+| U.S. federal                         |     | $                   | 1,120 |      | $ | 2,000 |      | $1,230 |        |      |
+| State and local                      |     |                     |   571 |      |   |   659 |      |        |    389 |      |
+| Non-U.S.                             |     |                     | 2,781 |      |   | 2,262 |      |        |  1,964 |      |
+| Total current tax expense            |     |                     | 4,472 |      |   | 4,921 |      |        |  3,583 |      |
+| Deferred taxes                       |     |                     |       |      |   |       |      |        |        |      |
+| U.S. federal                         |     |                     |   371 |      |   |  -869 |      |        |   -954 |      |
+| State and local                      |     |                     |   -83 |      |   |  -140 |      |        |   -356 |      |
+| Non-U.S.                             |     |                     |   -84 |      |   |   209 |      |        |    -50 |      |
+| Total deferred tax (benefit)/expense |     |                     |   204 |      |   |  -800 |      |        | -1,360 |      |
+| Provision for taxes                  |     | $                   | 4,676 |      | $ | 4,121 |      |      $ |  2,223 |      |

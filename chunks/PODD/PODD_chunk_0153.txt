@@ -1,0 +1,25 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+The Company uses the Black-Scholes pricing model to determine the fair value of options granted. The assumptions used in the Black-Scholes pricing model are as follows:
+
+• Risk-free Interest Rate —The risk-free interest rate is the implied yield available on U.S. treasury zero-coupon issues with a remaining term equal to the option’s expected term on the grant date.
+
+• Expected Term —The expected term of options granted represents the period of time for which the options are expected to be outstanding. The Company estimates the expected term using both historical and hypothetical exercise data for outstanding options.
+
+• Dividend Yield —The Company has never declared or paid any cash dividends on any of its capital stock and does not expect to do so in the foreseeable future. Accordingly, the Company uses an expected dividend yield of zeroto calculate the grant-date fair value of a stock option.
+
+• Expected Volatility —The expected volatility is a measure of the amount by which the Company’s stock price is expected to fluctuate during the expected term of options granted. The Company determines the expected volatility based primarily upon the historical volatility of the Company’s common stock over a period commensurate with the option’s expected term.
+
+<div align='center'>64</div>
+
+{64}------------------------------------------------
+
+The weighted-average assumptions used in the Black-Scholes pricing model for options granted during each year, along with the weighted-average grant-date fair values, were as follows:
+
+|                                     |     | Years Ended December 31, |     |        |     |         |
+|                                     |     |                     2025 |     |   2024 |     |    2023 |
+| Risk-free interest rate             |     |                     4.1% |     |   4.4% |     |    4.3% |
+| Expected life of options (in years) |     |                      4.2 |     |    4.1 |     |     4.2 |
+| Dividend yield                      |     |                       —% |     |     —% |     |      —% |
+| Expected stock price volatility     |     |                    42.9% |     |  46.2% |     |   45.7% |
+| Fair value per option               |     |                  $108.51 |     | $69.48 |     | $115.32 |

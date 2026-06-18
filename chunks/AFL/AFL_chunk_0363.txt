@@ -1,0 +1,25 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+| Total derivative    
+ assets subject to a 
+ master netting      
+ agreement or        
+ offsetting          
+ arrangement         |     |                                   |     |   |   134 |     |                                      |     |   | 0 |     |                                                 |     |   |   134 |     |                                           |     |   | -13 |     |                       | -34 |     |                          |     |   |    -84 |     |            |     |   |  3 |
+| Derivative          
+ assets not subject  
+ to a master netting 
+ agreement or        
+ offsetting          
+ arrangement         |     |                                   |     |   |       |     |                                      |     |   |   |     |                                                 |     |   |       |     |                                           |     |   |     |     |                       |     |     |                          |     |   |        |     |            |     |   |    |
+| OTC - bilateral     |     |                                   |     |   |    45 |     |                                      |     |   |   |     |                                                 |     |   |    45 |     |                                           |     |   |     |     |                       |     |     |                          |     |   |        |     |            |     |   | 45 |
+| Total derivative    
+ assets not subject  
+ to a master netting 
+ agreement or        
+ offsetting          
+ arrangement         |     |                                   |     |   |    45 |     |                                      |     |   |   |     |                                                 |     |   |    45 |     |                                           |     |   |     |     |                       |     |     |                          |     |   |        |     |            |     |   | 45 |
+| Total derivative    
+ assets              |     |                                   |     |   |   179 |     |                                      |     |   | 0 |     |                                                 |     |   |   179 |     |                                           |     |   | -13 |     |                       | -34 |     |                          |     |   |    -84 |     |            |     |   | 48 |
+| Securities lending  
+ and similar

@@ -1,0 +1,20 @@
+[Company: GoDaddy Inc. | Ticker: GDDY | Filing: 10-K]
+
+<div align='center'>86</div>
+
+{86}------------------------------------------------
+
+Property and equipment consisted of the following:
+
+|                                                 |     | Estimated                                     
+ Useful Lives                                  |     | 2025 |     | December 31, |        |     | 2024 |     |   |        |
+|:------------------------------------------------|:----|:----------------------------------------------|:----|:-----|:----|:-------------|-------:|:----|:-----|:----|:--|-------:|
+| Computer equipment                              |     | 3 years                                       |     |      |     | $            |  338.1 |     |      |     | $ |  394.3 |
+| Software                                        |     | 3-5years                                      |     |      |     |              |  104.4 |     |      |     |   |  103.2 |
+| Land                                            |     | Indefinite                                    |     |      |     |              |    4.8 |     |      |     |   |    4.8 |
+| Buildings, including improvements               |     | 5-25years                                     |     |      |     |              |  115.9 |     |      |     |   |  113.8 |
+| Leasehold improvements                          |     | Lesser of useful life or remaining lease term |     |      |     |              |   52.1 |     |      |     |   |   62.0 |
+| Other                                           |     | 1-20years                                     |     |      |     |              |   11.0 |     |      |     |   |   14.8 |
+| Total property and equipment                    |     |                                               |     |      |     |              |  626.3 |     |      |     |   |  692.9 |
+| Less: accumulated depreciation and amortization |     |                                               |     |      |     |              | -480.9 |     |      |     |   | -536.5 |
+| Property and equipment, net                     |     |                                               |     |      |     | $            |  145.4 |     |      |     | $ |  156.4 |

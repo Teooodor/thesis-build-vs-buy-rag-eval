@@ -1,0 +1,18 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+#### Technology Risk
+Technology risk is the risk associated with the disruption or failure of technology that negatively impacts business operations. Truist has defined and adopted a technology risk framework that provides the foundation for its technology risk strategy, program, and oversight and defines key objectives, operating model components, risk domains, and capabilities to manage this risk.
+
+Refer to “Item 1C. Cybersecurity” for a discussion regarding Truist’s cybersecurity risk management, strategy, and governance.
+
+Truist Financial Corporation 81
+
+{84}------------------------------------------------
+
+Data Analytics, AI, and Generative AI Risks
+
+Data risk is the risk to current or projected financial condition, operations, strategic objectives, and regulatory compliance arising from inadequate data accuracy, completeness, consistency, timeliness, relevance, integrity, and validity (i.e., data fidelity). Inadequate data fidelity can negatively impact regulatory and management reporting, public disclosures, and business decisions.
+
+Truist recognizes the importance of maintaining accurate and reliable data and maintains a formal Data Risk Management program that is designed to mitigate risks related to data fidelity. Through active data risk monitoring and accuracy testing, Truist seeks to provide reasonable assurance regarding data-related processes, risks, and controls, as well as the quality and retention of key data used for operational, strategic, regulatory, and compliance purposes. Management and the Board provide oversight of the Data Risk Management program and receive regular updates from the RMO.
+
+Truist’s AI program is foundationally based on the National Institute of Standards and Technology AI Risk Management Framework Core, which provides outcomes and actions that enable dialogue, understanding, and activities to manage AI risks and develop trustworthy AI systems. Oversight of Truist’s AI program is a regular focus of the Board, the BRC, and the BTC.

@@ -1,0 +1,25 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+| Column A                             
+ Description                          
+ (In millions)                        
+ For the year ended December 31, 2025 |     | Column B   
+ Balance at 
+ Beginning  
+ of Period  |    |     | Column C                  
+ Additions and adjustments 
+ Charged to                
+ Costs and                 
+ Expenses                  |    |     |    |     | Charged  
+ to Other 
+ Accounts |    |     | Column D   
+ Deductions |    |     |    |     | Column E   
+ Balance at 
+ End        
+ of Period  |    |
+|:-------------------------------------|:----|:-----------|---:|:----|:--------------------------|---:|:----|:---|:----|:---------|---:|:----|:-----------|---:|:----|:---|:----|:-----------|---:|
+| Allowance for credit losses          |     | $          | 62 |     | $                         | 44 |     | -a |     | $        | -3 |     | $          | 31 |     | -b |     | $          | 72 |
+| Deferred tax valuation allowance     |     |            |  3 |     |                           |  — |     |    |     |          |  — |     |            |  — |     |    |     |            |  3 |
+| For the year ended December 31, 2024 |     |            |    |     |                           |    |     |    |     |          |    |     |            |    |     |    |     |            |    |
+| Allowance for credit losses          |     | $          | 53 |     | $                         | 39 |     | -a |     | $        |  4 |     | $          | 34 |     | -b |     | $          | 62 |
+| Deferred tax valuation allowance     |     |            |  3 |     |                           |  — |     |    |     |          |  — |     |            |  — |     |    |     |            |  3 |

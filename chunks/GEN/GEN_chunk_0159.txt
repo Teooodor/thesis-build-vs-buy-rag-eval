@@ -1,0 +1,29 @@
+[Company: Gen Digital Inc. | Ticker: GEN | Filing: 10-K]
+
+<div align='center'>61</div>
+
+{61}------------------------------------------------
+
+Other current liabilities:
+
+|                                     | (In millions) |   | March 28, 2025 |     |   | March 29, 2024 |
+|:------------------------------------|:--------------|:--|---------------:|:----|:--|---------------:|
+| Income taxes payable                |               | $ |            215 |     | $ |            198 |
+| Other taxes payable                 |               |   |            105 |     |   |             72 |
+| Accrued legal fees                  |               |   |             12 |     |   |            103 |
+| Accrued royalties                   |               |   |             41 |     |   |             52 |
+| Accrued interest                    |               |   |             86 |     |   |             78 |
+| Current operating lease liabilities |               |   |             14 |     |   |             13 |
+| Other accrued liabilities           |               |   |             42 |     |   |             83 |
+| Total other current liabilities     |               | $ |            515 |     | $ |            599 |
+
+Other long-term liabilities:
+
+|                                       | (In millions) |   | March 28, 2025 |     |   | March 29, 2024 |
+|:--------------------------------------|:--------------|:--|---------------:|:----|:--|---------------:|
+| Long-term accrued legal fees          |               | $ |            601 |     | $ |            586 |
+| Long-term operating lease liabilities |               |   |             42 |     |   |             38 |
+| Other                                 |               |   |             45 |     |   |             47 |
+| Total other long-term liabilities     |               | $ |            688 |     | $ |            671 |
+
+Long-term income taxes payable:

@@ -1,0 +1,13 @@
+[Company: EBAY INC | Ticker: EBAY | Filing: 10-K]
+
+Under the master netting agreements with the respective counterparties to our derivative contracts, subject to applicable requirements, we are allowed to net settle transactions of the same type with a single net amount payable by one party to the other. However, we have elected to present the derivative assets and derivative liabilities on a gross basis on our consolidated balance sheet. As of December 31, 2025, the potential effect of rights of set-off associated with the foreign exchange contracts would be an offset to both assets and liabilities by $ 8million, resulting in net derivative assets of $ 21million. As of December 31, 2025, there was nopotential effect of rights of set-off associated with the interest rate contracts as there were no liability positions.
+
+Effect of Derivative Contracts on Accumulated Other Comprehensive Income
+
+The following tables present the activity of derivative instruments designated as cash flow hedges as of December 31, 2025 and 2024, and the impact of these derivative contracts on AOCI for the periods indicated (in millions):
+
+|                                                           |     |   | December 31, 2024 |     |   | Amount of Loss Recognized in Other Comprehensive Income |     |   | Less: Amount of Gain (Loss) Reclassified From AOCI to Earnings |     |   | December 31, 2025 |
+|:----------------------------------------------------------|:----|:--|------------------:|:----|:--|--------------------------------------------------------:|:----|:--|---------------------------------------------------------------:|:----|:--|------------------:|
+| Foreign exchange contracts designated as cash flow hedges |     | $ |                25 |     | $ |                                                    -112 |     | $ |                                                            -43 |     | $ |               -44 |
+| Interest rate contracts designated as cash flow hedges    |     |   |                50 |     |   |                                                      -5 |     |   |                                                              8 |     |   |                37 |
+| Total                                                     |     | $ |                75 |     | $ |                                                    -117 |     | $ |                                                            -35 |     | $ |                -7 |

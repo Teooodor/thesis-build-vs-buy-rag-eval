@@ -1,0 +1,20 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>81</div>
+
+{81}------------------------------------------------
+
+#### Cash Flow Activities
+The following table summarizes our cash flow activities (in thousands):
+
+|                                                                                        |     | Year Ended December 31, |       2025 |     |   |      2024 |
+|:---------------------------------------------------------------------------------------|:----|:------------------------|-----------:|:----|:--|----------:|
+| Net cash provided by operating activities                                              |     | $                       |  2,579,714 |     | $ | 1,707,350 |
+| Net cash provided by (used in) investing activities                                    |     |                         | -2,801,932 |     |   |   649,952 |
+| Net cash provided by (used in) financing activities                                    |     |                         |   -613,099 |     |   | 1,952,662 |
+| Effect of foreign exchange rate on cash and cash equivalents                           |     |                         |     86,081 |     |   |   -88,539 |
+| Net increase (decrease) in cash, cash equivalents, restricted cash, and customer funds |     | $                       |   -749,236 |     | $ | 4,221,425 |
+
+Cash Flows from Operating Activities
+
+For the year ended December 31, 2025, cash provided by operating activities was $2.6 billion, primarily due to net income of $1.3 billion, adjusted for non-cash expenses of $3.4 billion consisting primarily of transaction, loan, and consumer receivable losses; share-based compensation; depreciation and amortization; changes in deferred income taxes; non-cash lease expense; and losses on bitcoin remeasurement, each of which contributed positively to cash provided by operating activities. Additionally, there were net inflows from loans originally classified as held for sale of $57.3 million. These were partially offset by amortization of discounts and premiums and other non-cash adjustments on consumer receivables of $1.1 billion; gains on the revaluation of certain equity investments of $172.3 million; and net outflows related to changes in other assets and liabilities, including settlements receivable, customers payable, and prepaid expenses, of $841.5 million due to timing of period end.

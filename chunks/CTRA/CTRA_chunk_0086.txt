@@ -1,0 +1,38 @@
+[Company: Coterra Energy Inc. | Ticker: CTRA | Filing: 10-K]
+
+Our CIRT is supported by dedicated Information Technology (“IT”) and Operational Technology (“OT”) security resources, and further supported by various external parties, including but not limited to, cybersecurity service providers, assessors, consultants, auditors, and other third parties engaged on an as-needed basis.
+
+The CIRT determines whether a cybersecurity incident warrants escalation to the CIMT. In the event of a cybersecurity incident, the IRP describes processes to detect, analyze, contain, eradicate and remediate such incident. These processes include, but are not limited to:
+
+• Maintaining an updated inventory and management of digital assets;
+
+• Conducting risk assessments to validate our cybersecurity policies, practices, and tools;
+
+• Employing appropriate next generation firewalls, endpoint detection and response (EDR) software, identity and access management (IAM), multifactor authentication (MFA), virtual private network (VPN), account change monitoring, encryption, patch management, web content filter, spam filter and reporting, and security information and event management (SIEM) software;
+
+• Conducting regular vulnerability scans of our IT and OT infrastructure;
+
+• Obtaining and applying vulnerability patches appropriately;
+
+• Conducting penetration tests and assessing recommended corrective actions;
+
+• Requiring employees to complete a security awareness training program;
+
+• Conducting regular phishing simulations and tabletop exercises to test familiarity with cybersecurity policies and procedures; and
+
+• Reviewing and evaluating developments in the cyber threat landscape.
+
+Our IRP also describes processes to identify material risks from cybersecurity incidents associated with our use of third-party service providers.
+
+Currently, we are not aware of any material risks from cybersecurity threats that have materially affected or are reasonably likely to materially affect our operations. However, the nature of potential cybersecurity risks and threats are
+
+<div align='center'>35</div>
+
+{35}------------------------------------------------
+
+uncertain, and any future incidents, outages or breaches could have a material adverse effect on our reputation, business strategy, results of operations or financial condition.
+
+## ITEM 3. LEGAL PROCEEDINGS
+
+#### Legal Matters
+We are involved in various legal proceedings incidental to our business. The information set forth under the heading “Legal Matters” in Note 8 of the Notes to the Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K is incorporated by reference in response to this item.

@@ -1,0 +1,17 @@
+[Company: Seagate Technology Holdings plc | Ticker: STX | Filing: 10-K]
+
+### Industry Overview
+
+#### Data Storage Industry
+The data storage industry includes companies that manufacture components or subcomponents designed for data storage devices, as well as providers of storage solutions, software and services. These providers address data storage needs for cloud, enterprise and other edge markets. The rapid growth of data generation, the intelligent application of data and the rise in data value are driving demand for data storage. As more data is created at endpoints outside traditional data centers, the need for real-time decision making we expect will drive an increase in processing at the edge and in the cloud. Additionally, the need for data storage and management between the edge and cloud continues to increase. Use cases include connected and autonomous vehicles, smart manufacturing, smart cities and emerging generative AI (“Gen AI”) applications. We believe the proliferation and creation of media-rich digital content, further enabled by Gen AI, ML, fifth-generation wireless (“5G”) technology, the edge and the Internet of Things (“IoT”) will continue to create demand for higher capacity storage solutions. The resulting mass data ecosystem is expected to require increasing amounts of data storage at the edge, in the cloud and in between.
+
+#### Markets
+The principal data storage markets include:
+
+Mass Capacity Storage Markets
+
+Mass capacity storage supports scalable, high capacity, cost efficient storage applications, including nearline cloud, nearline enterprise, video and image applications (“VIA”) and network-attached storage (“ NAS”) and edge-to-cloud data storage infrastructures.
+
+Nearline. Nearline applications require mass capacity devices and mass capacity subsystems that provide end-to-end solutions to businesses for the purpose of modular and scalable storage. Cloud and enterprise storage applications require both high-capacity and energy efficient storage devices to support low total cost of ownership. Seagate systems offer mass capacity storage solutions that provide foundational infrastructure for private and public clouds. The nearline market includes storage for cloud computing, content delivery, archival, backup services and emerging use cases such as generative AI.
+
+VIA and NAS. VIA and NAS drives are specifically designed to ensure the appropriate performance and reliability of the system for video analytics and camera enabled environments or network storage environments. These markets include storage for security and smart video installations.

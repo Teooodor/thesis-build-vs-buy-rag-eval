@@ -1,0 +1,23 @@
+[Company: PULTEGROUP INC/MI/ | Ticker: PHM | Filing: 10-K]
+
+Our assets and liabilities measured or disclosed at fair value are summarized below ($000’s omitted):
+
+| Financial Instrument                             
+ December 31,                                     
+ 2025                                             |     | Fair Value   
+ Hierarchy    
+ December 31, 
+ 2024         |     | Fair Value |           |     |   |           |
+|:-------------------------------------------------|:----|:-------------|:----|:-----------|----------:|:----|:--|----------:|
+| Measured at fair value on a recurring basis:     |     |              |     |            |           |     |   |           |
+| Residential mortgage loans available-for-sale    |     | Level 2      |     | $          |   613,665 |     | $ |   629,582 |
+| IRLCs                                            |     | Level 2      |     |            |   -19,370 |     |   |   -13,494 |
+| Forward contracts                                |     | Level 2      |     |            |       -91 |     |   |    11,290 |
+| Whole loan commitments                           |     | Level 2      |     |            |       -61 |     |   |       -30 |
+| Measured at fair value on a non-recurring basis: |     |              |     |            |           |     |   |           |
+| House and land inventory                         |     | Level 3      |     | $          |    55,119 |     | $ |    20,016 |
+| Disclosed at fair value:                         |     |              |     |            |           |     |   |           |
+| Cash and equivalents (including restricted cash) |     | Level 1      |     | $          | 2,008,776 |     | $ | 1,653,680 |
+| Financial Services debt                          |     | Level 2      |     |            |   532,338 |     |   |   526,906 |
+| Senior notes payable                             |     | Level 2      |     |            | 1,708,211 |     |   | 1,665,504 |
+| Other notes payable                              |     | Level 2      |     |            |    47,185 |     |   |    35,766 |

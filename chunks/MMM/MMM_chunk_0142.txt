@@ -1,0 +1,20 @@
+[Company: 3M CO | Ticker: MMM | Filing: 10-K]
+
+|                                | Net sales by geographic area (millions) |   |   2025 |     |   |   2024 |     |   |   2023 |
+|:-------------------------------|:----------------------------------------|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| Americas                       |                                         | $ | 13,579 |     | $ | 13,405 |     | $ | 13,268 |
+| Asia Pacific                   |                                         |   |  7,095 |     |   |  6,994 |     |   |  7,068 |
+| Europe, Middle East and Africa |                                         |   |  4,274 |     |   |  4,176 |     |   |  4,274 |
+| Worldwide                      |                                         | $ | 24,948 |     | $ | 24,575 |     | $ | 24,610 |
+
+|                 | Net sales by particular country (millions) |   |   2025 |     |   |   2024 |     |   |   2023 |
+|:----------------|:-------------------------------------------|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| United States   |                                            | $ | 10,936 |     | $ | 10,788 |     | $ | 10,607 |
+| China/Hong Kong |                                            |   |  2,951 |     |   |  2,824 |     |   |  2,625 |
+
+<div align='center'>51</div>
+
+{51}------------------------------------------------
+
+#### Note 4. Divestitures
+2025 Divestitures and Previously Announced Divestitures: In June 2025, 3M completed the sale of its fused silica business, formerly part of the Transportation and Electronics business, for immaterial proceeds slightly below the business's book value.

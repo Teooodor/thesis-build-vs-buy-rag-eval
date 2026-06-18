@@ -1,0 +1,23 @@
+[Company: AMETEK INC/ | Ticker: AME | Filing: 10-K]
+
+Foreign Defined Benefit Pension Plans:
+
+| Change in projected benefit obligation:                       |     | 2025           
+ (In thousands) |         |     | 2024 |         |
+|:--------------------------------------------------------------|:----|:---------------|--------:|:----|:-----|--------:|
+| Net projected benefit obligation at the beginning of the year |     | $              | 190,803 |     | $    | 215,482 |
+| Service cost                                                  |     |                |   1,402 |     |      |   1,623 |
+| Interest cost                                                 |     |                |  10,148 |     |      |   9,087 |
+| Foreign currency translation adjustments                      |     |                |  16,096 |     |      |  -5,162 |
+| Actuarial (gains) losses                                      |     |                |  -3,831 |     |      | -18,872 |
+| Expenses paid from assets                                     |     |                |    -645 |     |      |    -579 |
+| Gross benefits paid                                           |     |                | -11,462 |     |      | -10,776 |
+| Net projected benefit obligation at the end of the year       |     | $              | 202,332 |     | $    | 190,803 |
+| Change in plan assets:                                        |     |                |         |     |      |         |
+| Fair value of plan assets at the beginning of the year        |     | $              | 165,767 |     | $    | 174,443 |
+| Actual return on plan assets                                  |     |                |   8,839 |     |      |  -2,327 |
+| Employer contributions                                        |     |                |   7,850 |     |      |   8,044 |
+| Foreign currency translation adjustments                      |     |                |  12,511 |     |      |  -3,038 |
+| Expenses paid from assets                                     |     |                |    -645 |     |      |    -579 |
+| Gross benefits paid                                           |     |                | -11,462 |     |      | -10,776 |
+| Fair value of plan assets at the end of the year              |     | $              | 182,681 |     | $    | 165,767 |

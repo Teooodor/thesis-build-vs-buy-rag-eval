@@ -1,0 +1,20 @@
+[Company: NEWS CORP | Ticker: NWSA | Filing: 10-K]
+
+| Assets:                                            
+ Current assets:                                    |     | Notes |     | As of June 30, 
+ 2025           |        |     | 2024 |        |
+|:---------------------------------------------------|:----|------:|:----|:---------------|-------:|:----|:-----|-------:|
+| Cash and cash equivalents                          |     |       |     | $              |  2,403 |     | $    |  1,872 |
+| Receivables, net                                   |     |     2 |     |                |  1,562 |     |      |  1,420 |
+| Inventory, net                                     |     |       |     |                |    327 |     |      |    266 |
+| Other current assets                               |     |       |     |                |    519 |     |      |    474 |
+| Current assets of discontinued operations          |     |       |     |                |      — |     |      |    340 |
+| Total current assets                               |     |       |     |                |  4,811 |     |      |  4,372 |
+| Non-current assets:                                |     |       |     |                |        |     |      |        |
+| Investments                                        |     |     6 |     |                |  1,016 |     |      |    429 |
+| Property, plant and equipment, net                 |     |     7 |     |                |  1,331 |     |      |  1,272 |
+| Operating lease right-of-use assets                |     |       |     |                |    789 |     |      |    805 |
+| Intangible assets, net                             |     |     8 |     |                |  1,930 |     |      |  1,948 |
+| Goodwill                                           |     |     8 |     |                |  4,373 |     |      |  4,336 |
+| Deferred income tax assets, net                    |     |    19 |     |                |    254 |     |      |    332 |
+| Other non-current assets                           |     |    21 |     |                |  1,000 |     |      |    957 |

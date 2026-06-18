@@ -1,0 +1,17 @@
+[Company: BXP, Inc. | Ticker: BXP | Filing: 10-K]
+
+Recurring Fair Value
+
+In addition to the financial instruments noted above, the Company uses interest rate swap agreements to manage its interest rate risk (See Note 8). The valuation of these instruments is determined using widely accepted valuation techniques, including discounted cash flow analysis on the expected cash flows of each derivative. This analysis reflects the contractual terms of the derivatives, including the period to maturity, and uses observable market-based inputs, including interest rate curves. To comply with the provisions of ASC 820, the Company incorporates credit valuation adjustments to appropriately reflect both its own nonperformance risk and the respective counterparty’s nonperformance risk in the fair value measurements. Although the Company has determined that the majority of the inputs used to value its derivatives fall within Level 2 of the fair value hierarchy, the credit valuation adjustments associated with its derivatives utilize Level 3 inputs, such as estimates of current credit spreads to evaluate the likelihood of default by the Company and its counterparties. The Company assessed the significance of the impact of the credit valuation adjustments on the overall valuation of its derivative positions and determined that the credit valuation adjustments were not significant to the overall valuation of its derivatives. As a result, the Company has determined that its derivative valuations in their entirety are classified in Level 2 of the fair value hierarchy. The fair value of the Company’s interest rate swap agreements is shown within Prepaid and Other Assets or Other Liabilities on the Consolidated Balance Sheets.
+
+The following table presents the aggregate fair value of the Company’s interest rate swaps as of December 31, 2025 and December 31, 2024 (in thousands):
+
+<div align='center'>130</div>
+
+{135}------------------------------------------------
+
+|                     | Fair value |   | December 31, 2025 |     |   | December 31, 2024 |
+|:--------------------|:-----------|:--|------------------:|:----|:--|------------------:|
+| Interest rate swaps |            | $ |            -8,283 |     | $ |             5,252 |
+
+Derivative Instruments and Hedging Activities

@@ -1,0 +1,15 @@
+[Company: Super Micro Computer, Inc. | Ticker: SMCI | Filing: 10-K]
+
+◦ replaced certain existing financial personnel with appropriate qualified personnel to ensure that procedures are implemented, adequate reviews are performed, and financial information as presented is accurate.
+
+◦ Promoted our controller to Chief Accounting Officer.
+
+• In June 2025, we launched a global learning management and communication system, to develop and roll out appropriate compliance and other mandatory training courses, across various areas, including Finance, Compliance, Information Technology and Sales, to our global workforce to ensure that our personnel stay current on a wide variety of areas;
+
+• Established and implemented a standard policy for manual journal entry creation and posting, including clear documentation criteria, review and approval requirements based on the risk profile of the financial statement line item impacted, with automated workflow mapping that more extensively utilizes the functionality and automation solutions available in our ERP system. This includes more rigorous enforcement of user roles and access controls to ensure oversight and prevent unauthorized entries. We believe these actions have remediated the material weakness we previously identified relating to the review and approval of manual journal entries and the prevention of any unauthorized access to post journal entries;
+
+• Completed a risk-based review of our overall IT architecture, including the composition of our IT organization and applications, to ensure that all systems that support our financial reporting processes were appropriately identified to be part of the population over which we design and maintain ITGCs. In addition, we also either designed additional controls or have executed on existing controls diligently, including expanding the applications that are included within the scope of our Information Technology General Controls, with an increased emphasis on provisioning, change management and privileged and firefighter access related processes, thereby strengthening the design and implementation and operating effectiveness (for certain applications) of our overall information technology related processes and controls;
+
+• Re-evaluated and established and/or amended additional key entity level controls covering a wide variety of areas including but not limited to our global SOX program, fraud risk assessment, hiring practices and global corporate trainings to align closely with our overall strategies and the overall COSO framework; and
+
+• Began implementing a full redesign of our ERP system security role structure and segregation of duties (“SOD”) rulesets. This redesign is foundational to both remediating the SOD-related material weakness and building a sustainable, compliant access model. As part of this reset, we are adopting a leading practice, template driven approach, that will bring standardization to our ruleset and eliminate SOD conflicts and/or mitigate them as appropriate.

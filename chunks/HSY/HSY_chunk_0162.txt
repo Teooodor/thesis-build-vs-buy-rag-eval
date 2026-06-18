@@ -1,0 +1,15 @@
+[Company: HERSHEY CO | Ticker: HSY | Filing: 10-K]
+
+The following table presents the classification of derivative assets and liabilities within the Consolidated Balance Sheets as of December 31, 2025 and 2024:
+
+| December 31,                                             |     | 2025       |       |     |                 |        |     | 2024       |         |     |                 |        |
+|:---------------------------------------------------------|:----|:-----------|------:|:----|:----------------|-------:|:----|:-----------|--------:|:----|:----------------|-------:|
+|                                                          |     | Assets (1) |       |     | Liabilities (1) |        |     | Assets (1) |         |     | Liabilities (1) |        |
+| Derivatives designated as cash flow hedging instruments: |     |            |       |     |                 |        |     |            |         |     |                 |        |
+| Foreign exchange contracts                               |     | $          |   691 |     | $               |  3,095 |     | $          |   8,598 |     | $               |  3,280 |
+| Derivatives not designated as hedging instruments:       |     |            |       |     |                 |        |     |            |         |     |                 |        |
+| Commodities futures and options (2)                      |     |            |   465 |     |                 | 20,829 |     |            | 514,623 |     |                 | 14,321 |
+| Deferred compensation derivatives                        |     |            |   775 |     |                 |      — |     |            |     460 |     |                 |      — |
+| Foreign exchange contracts                               |     |            | 1,752 |     |                 |      — |     |            |     164 |     |                 |  4,800 |
+|                                                          |     |            | 2,992 |     |                 | 20,829 |     |            | 515,247 |     |                 | 19,121 |
+| Total                                                    |     | $          | 3,683 |     | $               | 23,924 |     | $          | 523,845 |     | $               | 22,401 |

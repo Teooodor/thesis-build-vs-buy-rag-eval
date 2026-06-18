@@ -1,0 +1,13 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Liabilities                                                |     |   |         |     |   |         |     |   |        |     |   |         |
+|:-----------------------------------------------------------|:----|:--|--------:|:----|:--|--------:|:----|:--|-------:|:----|:--|--------:|
+| Payables                                                   |     | $ |  24,845 |     | $ |     964 |     | $ |      — |     | $ |  25,809 |
+| Other liabilities and deferred revenue                     |     |   |  29,118 |     |   |   2,661 |     |   |      — |     |   |  31,779 |
+| Company excluding Ford Credit debt payable within one year |     |   |   5,550 |     |   |       — |     |   |      — |     |   |   5,550 |
+| Ford Credit debt payable within one year                   |     |   |       — |     |   |  51,752 |     |   |      — |     |   |  51,752 |
+| Payable to other segments                                  |     |   |   3,640 |     |   |       — |     |   | -3,640 |     |   |       — |
+| Total current liabilities                                  |     |   |  63,153 |     |   |  55,377 |     |   | -3,640 |     |   | 114,890 |
+| Other liabilities and deferred revenue                     |     |   |  29,545 |     |   |   1,357 |     |   |      — |     |   |  30,902 |
+| Company excluding Ford Credit long-term debt               |     |   |  16,369 |     |   |       — |     |   |      — |     |   |  16,369 |
+| Ford Credit long-term debt                                 |     |   |       — |     |   |  89,665 |     |   |      — |     |   |  89,665 |

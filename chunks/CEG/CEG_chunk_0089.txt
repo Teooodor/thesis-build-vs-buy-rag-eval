@@ -1,0 +1,15 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+<div align='center'>45</div>
+
+{49}------------------------------------------------
+
+Table of Contents
+
+To assist in detecting cybersecurity events, we deploy security logging and monitoring, malicious code detection, and data loss protection tools. If we are the target of a cybersecurity attack, we have established processes for incident response and crisis management to triage potential incidents, determine severity, contain, and eradicate a threat. These processes require notifications to regulatory and other governmental authorities of cybersecurity events as required by law, including providing notice to investors for material cybersecurity events. To recover our systems and information, we utilize established system recovery plans, data and configuration backup strategies, and business continuity plans.
+
+As part of our process to continuously improve, we utilize our internal audit, risk, and legal functions to evaluate security controls and risk management practices. We also engage third-party subject matter experts to independently assess our programs, processes and technical controls, as needed.For our regulated cyber assets associated with critical infrastructure, such as those within the scope of NERC and the NRC, regulatory auditors and inspectors monitor our adherence to mandatory cybersecurity requirements on a regular frequency using a variety of compliance monitoring and enforcement mechanisms.
+
+Board Governance and Management
+
+Our Board is actively engaged in monitoring the performance of the Company's cybersecurity program and maintains oversight of the Company’s enterprise risk program, including with respect to commodity markets, market design, enterprise security (physical and cyber), operating risks, and financial performance. While the full Board retains ultimate responsibility and oversight of the Company's cybersecurity risk management practices, the Nuclear Oversight Committee and the Audit and Risk Committeealso have cybersecurity risk management as part of their charters.The Nuclear Oversight Committee is tasked with overseeing compliance with policies and procedures to manage and mitigate cybersecurity risks associated with our nuclear assets. The Audit and Risk Committee oversees policies and processes established by management to identify, assess, monitor, manage and control technology and cyber risks, among other risks. Our Chief Information Officer (CIO) and Chief Information Security Officer (CISO) provide regular reports to the Board, or one or both of its designated Committees, regarding the security of our operational and information technology programs, systems, and risks.We also report on the state of our cybersecurity program, provide key risk indicators to track performance, and schedule additional informational sessions on cybersecurity practices, as needed. Emergent matters or events are reported to the Board between scheduled meetings on an ad hoc basis through our incident response and crisis management protocols.

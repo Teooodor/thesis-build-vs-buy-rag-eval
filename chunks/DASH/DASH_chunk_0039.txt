@@ -1,0 +1,7 @@
+[Company: DoorDash, Inc. | Ticker: DASH | Filing: 10-K]
+
+Because techniques used to obtain unauthorized access to or to sabotage or exfiltrate data from information systems change frequently and may not be known until launched against us or our vendors, we and our vendors may be unable to anticipate or prevent these attacks, react in a timely manner, or implement adequate detective or preventive measures, and we and our vendors may face delays in our response to or remediation of breaches and other incidents. Unauthorized parties have in the past gained access, and may in the future gain access, to systems used in our business through various means. In addition, there have been, and we expect in the future will be additional, attempts to fraudulently induce our employees, merchants, consumers, Dashers, vendors, or others into disclosing user names, passwords, payment card information, or other sensitive information resulting in user account takeovers or the fraudulent transfer of funds to bad actors. These risks are heightened by the potential for misconfigurations, excessive or improperly managed access permissions, and other human errors in administering our systems and data. Even as we enhance training, access management, and monitoring, insider threats, including social-engineering attacks on personnel with elevated privileges or access to sensitive systems, remain a significant risk.
+
+<div align='center'>20</div>
+
+{20}------------------------------------------------

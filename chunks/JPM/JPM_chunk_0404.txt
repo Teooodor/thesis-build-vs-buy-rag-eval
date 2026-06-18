@@ -1,0 +1,12 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+The Firm calculates separately a daily aggregated VaR in accordance with regulatory rules (“Regulatory VaR”), which is used to derive the Firm’s regulatory VaR-based capital requirements under Basel III capital rules. This Regulatory VaR model framework currently assumes a ten business-day holding period and an expected tail-loss methodology which approximates a 99% confidence level. Regulatory VaR is applied to “covered” positions as defined by Basel III capital rules, which may be different than the positions included in the Firm’s Risk Management VaR. For example, credit derivative hedges of accrual loans are included in the Firm’s Risk Management VaR, while Regulatory VaR excludes these credit derivative hedges. In addition, in contrast to the Firm’s Risk Management VaR, Regulatory VaR currently excludes the diversification benefit for certain VaR models.
+
+Refer to JPMorganChase’s Basel III Pillar 3 Regulatory Capital Disclosures reports, which are available on the Firm’s website, for additional information on Regulatory VaR and the other components of market risk regulatory capital for the Firm (e.g., VaR-based measure, stressed VaR-based measure and the respective backtesting).
+
+| JPMorgan Chase & Co./2025 Form 10-K |     | 135 |
+
+{137}------------------------------------------------
+
+#### Management’s discussion and analysis
+The table below shows the results of the Firm’s Risk Management VaR measure using a 95% confidence level. VaR can vary significantly as positions change, market volatility fluctuates, and diversification benefits change.

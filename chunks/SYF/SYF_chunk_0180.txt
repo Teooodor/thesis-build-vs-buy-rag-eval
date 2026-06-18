@@ -1,0 +1,19 @@
+[Company: Synchrony Financial | Ticker: SYF | Filing: 10-K]
+
+• Identity and Access Management: We maintain identity and access management controls to reduce the risk of unauthorized or unintended access to critical systems and sensitive information.
+
+• Information Security Incident Response: We have a systematic, coordinated and cross-functional approach to analyze, investigate, contain and resolve information security incidents.
+
+• Business Continuity and Recovery: We employ business continuity, backup and disaster recovery procedures for all the systems that are used for storing, processing and transferring customer information, and we periodically test and validate our disaster recovery plans to assess our resilience capabilities.
+
+• Supplier Risk Management: Our comprehensive supplier risk management program includes an information security assessment component designed to provide oversight of third partieswho store, process or have access to sensitive data, and we require similar levels of protection from third-party service providers as are required for the Company. We maintain supplier risk assessment processes to identify risks associated with third-party service providers and have implemented cybersecurity incident and data breach response requirements for critical supplier relationships.
+
+• Monitoring and Testing: We test the effectiveness of our controls and data protection processes through internal and independent external audits and assessments, including regular penetration tests, application code reviews, vulnerability scans, disaster recovery tests and cyber exercises to simulate hacker attacks.
+
+• Training and Education: Our information security program is supported by regular training of information security employees and awareness training and activities for executives, directors, and employees companywide through which we communicate our information security policies, standards, processes and practices. Training topics include social engineering (such as phishing), AI, including AI-related threats, and outbound data sharing. We routinely review and update our training programs in an effort to align with the evolving information security risk landscape.
+
+We maintain insurance coverage that, subject to applicable terms and conditions, may cover certain aspects of cybersecurity and information risks. However, the liabilities or losses we may incur may not be covered under such policies and the amount of insurance may not be adequate.
+
+<div align='center'>86</div>
+
+{86}------------------------------------------------

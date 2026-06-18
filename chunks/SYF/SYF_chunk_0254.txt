@@ -1,0 +1,11 @@
+[Company: Synchrony Financial | Ticker: SYF | Filing: 10-K]
+
+<div align='center'>114</div>
+
+{114}------------------------------------------------
+
+attributes, over the reasonable and supportable forecast period and considers historical loss information beyond the reasonable and supportable period.
+
+We use a statistical, account-level model that analyzes probability of default and exposure at default to estimate the expected loan loss, which considers uncollectible principal, interest and fees reflected in the loan receivables, segmented into pools of loans with similar risk characteristics, as well as individual credit characteristics for each account. The probability of default estimates the likelihood an account will be written off and the exposure at default estimates the balance of an account at the time of write-off. The model also considers a macroeconomic forecast, with unemployment and certain income measures as primary variables. Additionally, the estimate of expected credit losses includes expected recoveries of amounts previously charged-off and expected to be charged-off. We also perform a qualitative assessment in addition to model estimates and apply qualitative adjustments as necessary.
+
+Our credit card loan receivables generally do not have a stated life. The life of a credit card loan receivable is dependent upon the allocation of payments received, as well as a variety of other factors, including the principal balance, promotional terms, interest charges and fees and overall consumer credit profile and usage pattern. We determine the expected credit losses for credit card loan receivables as of the measurement date by using the estimated probability of default and exposure at default model discussed above, and other historical analyses, which considers the payments attributable to the measurement date balance. To do so, we utilize an approach which implicitly considers total expected future payments and applies appropriate allocations to reduce those payments in order to estimate losses pertaining to measurement date loan receivables. Based on our payments analyses, we also ensure that expected future payments from an account do not exceed the measurement date balance.

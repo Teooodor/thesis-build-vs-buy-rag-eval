@@ -1,0 +1,9 @@
+[Company: ALLIANT ENERGY CORP | Ticker: LNT | Filing: 10-K]
+
+| Cooling degree days (a):                         |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |
+| Cedar Rapids, Iowa (IPL) (normal - 831)          |     |      |   1,054 |     |     |      |     890 |     |     |      |     974 |     |     |      |         | N/A |     |      |         | N/A |     |      |         | N/A |
+| Madison, Wisconsin (WPL) (normal - 716)          |     |      |         | N/A |     |      |         | N/A |     |      |         | N/A |     |      |     755 |     |     |      |     742 |     |     |      |     781 |     |
+| Sources of electric energy (000s MWh):           |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |
+| Gas                                              |     |      |   5,707 |     |     |      |   5,965 |     |     |      |   6,636 |     |     |      |   6,733 |     |     |      |   7,918 |     |     |      |   8,128 |     |
+| Purchased power:                                 |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |     |      |         |     |
+| Wind (b)                                         |     |      |   2,622 |     |     |      |   2,681 |     |     |      |   2,504 |     |     |      |   1,543 |     |     |      |   1,604 |     |     |      |   1,563 |     |

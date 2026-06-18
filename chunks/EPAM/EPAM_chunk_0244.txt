@@ -1,0 +1,16 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+| Foreign currency translation                                                             |     | For the Years Ended December 31, 
+ 2025                             |          |     | 2024 |          |     | 2023 |          |
+|:-----------------------------------------------------------------------------------------|:----|:---------------------------------|---------:|:----|:-----|---------:|:----|:-----|---------:|
+| Beginning balance                                                                        |     | $                                | -103,975 |     | $    |  -43,601 |     | $    | -101,780 |
+| Foreign currency translation                                                             |     |                                  |  157,693 |     |      |  -71,584 |     |      |   45,035 |
+| Net loss reclassified into Loss on sale of business                                      |     |                                  |        — |     |      |        — |     |      |   23,931 |
+| Income tax benefit (expense)                                                             |     |                                  |  -23,527 |     |      |   11,210 |     |      |  -10,787 |
+| Foreign currency translation, net of tax                                                 |     |                                  |  134,166 |     |      |  -60,374 |     |      |   58,179 |
+| Ending balance                                                                           |     | $                                |   30,191 |     | $    | -103,975 |     | $    |  -43,601 |
+| Cash flow hedging instruments                                                            |     |                                  |          |     |      |          |     |      |          |
+| Beginning balance                                                                        |     | $                                |  -11,265 |     | $    |    7,819 |     | $    |    8,306 |
+| Unrealized gain (loss) in fair value                                                     |     |                                  |   30,046 |     |      |  -18,570 |     |      |   25,352 |
+| Net gain reclassified into Cost of revenues (exclusive of depreciation and amortization) |     |                                  |  -18,215 |     |      |   -6,333 |     |      |  -25,695 |
+| Net loss (gain) reclassified into Foreign exchange loss                                  |     |                                  |      196 |     |      |       87 |     |      |     -234 |

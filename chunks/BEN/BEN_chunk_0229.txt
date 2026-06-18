@@ -1,0 +1,22 @@
+[Company: FRANKLIN RESOURCES INC | Ticker: BEN | Filing: 10-K]
+
+| (in millions)                                      
+ as of September 30,                                |     | 2025 |         |     | 2024 |         |
+|:---------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|
+| Deferred Tax Assets                                |     |      |         |     |      |         |
+| Capitalized mixed service costs                    |     | $    |   127.5 |     | $    |   162.6 |
+| Net operating loss and state credit carry-forwards |     |      |   328.3 |     |      |   325.8 |
+| Deferred compensation and benefits                 |     |      |   209.3 |     |      |   210.5 |
+| Foreign tax credit carry-forwards                  |     |      |    70.4 |     |      |    81.6 |
+| Operating lease liability                          |     |      |   199.1 |     |      |   186.4 |
+| Debt premium                                       |     |      |    43.7 |     |      |    48.6 |
+| Other                                              |     |      |   118.9 |     |      |   116.1 |
+| Total deferred tax assets                          |     |      | 1,097.2 |     |      | 1,131.6 |
+| Valuation allowance                                |     |      |  -297.1 |     |      |  -290.5 |
+| Deferred tax assets, net of valuation allowance    |     |      |   800.1 |     |      |   841.1 |
+| Deferred Tax Liabilities                           |     |      |         |     |      |         |
+| Goodwill and other purchased intangibles           |     |      |   697.7 |     |      |   800.8 |
+| Right of use asset                                 |     |      |   151.0 |     |      |   160.3 |
+| Other                                              |     |      |   129.7 |     |      |    88.8 |
+| Total deferred tax liabilities                     |     |      |   978.4 |     |      | 1,049.9 |
+| Net Deferred Tax Liability                         |     | $    |   178.3 |     | $    |   208.8 |

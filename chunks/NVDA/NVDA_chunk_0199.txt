@@ -1,0 +1,24 @@
+[Company: NVIDIA CORP | Ticker: NVDA | Filing: 10-K]
+
+{78}------------------------------------------------
+
+#### NVIDIA Corporation and Subsidiaries
+
+### Notes to the Consolidated Financial Statements
+<div align='center'>(Continued)</div>
+
+The following table summarizes revenue by specialized markets:
+
+|                            |     | Year Ended   | Jan 25, 2026 |     |   | Jan 26, 2025 |     |   | Jan 28, 2024 |
+|:---------------------------|:----|:-------------|-------------:|:----|:--|-------------:|:----|:--|-------------:|
+| Revenue by End Market:     |     | -In millions |              |     |   |              |     |   |              |
+| Data Center                |     | $            |      193,737 |     | $ |      115,186 |     | $ |       47,525 |
+| Compute                    |     |              |      162,361 |     |   |      102,196 |     |   |       38,950 |
+| Networking                 |     |              |       31,376 |     |   |       12,990 |     |   |        8,575 |
+| Gaming                     |     |              |       16,042 |     |   |       11,350 |     |   |       10,447 |
+| Professional Visualization |     |              |        3,191 |     |   |        1,878 |     |   |        1,553 |
+| Automotive                 |     |              |        2,349 |     |   |        1,694 |     |   |        1,091 |
+| OEM and Other              |     |              |          619 |     |   |          389 |     |   |          306 |
+| Total revenue              |     | $            |      215,938 |     | $ |      130,497 |     | $ |       60,922 |
+
+The following table presents summarized information for long-lived assets by country. Long-lived assets consist of property and equipment and exclude other assets, operating lease assets, goodwill, and intangible assets.

@@ -1,0 +1,10 @@
+[Company: Blackstone Inc. | Ticker: BX | Filing: 10-K]
+
+|                            |     | Year Ended December 31, |    2025 |     |   |    2024 |     |   |    2023 |
+|:---------------------------|:----|:------------------------|--------:|:----|:--|--------:|:----|:--|--------:|
+|                            |     | -Dollars in Thousands   |         |     |   |         |     |   |         |
+| Taxes                      |     | $                       | 575,650 |     | $ | 604,508 |     | $ | 580,925 |
+| Related Payables           |     |                         | 114,699 |     |   | 105,689 |     |   |  89,585 |
+| Taxes and Related Payables |     | $                       | 690,349 |     | $ | 710,197 |     | $ | 670,510 |
+
+| (k) | This adjustment removes Interest and Dividend Revenue less Interest Expense on a segment basis. The Segment Adjustment represents (1) the add back of Interest and Dividend Revenue earned from consolidated Blackstone Funds which have been eliminated in consolidation, and (2) the removal of interest expense associated with the Tax Receivable Agreement. |

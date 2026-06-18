@@ -1,0 +1,25 @@
+[Company: BECTON DICKINSON & CO | Ticker: BDX | Filing: 10-K]
+
+(a) Represents fixed-to-floating interest rate swap agreements the Company entered into to convert the interest payments on certain long-term notes from the fixed rate to a floating interest rate based on secured overnight financing rates (“SOFR”).
+
+Other Risk Exposures
+
+The Company purchases resins, which are oil-based components used in the manufacture of certain products. Significant increases in world oil prices that lead to increases in resin purchase costs could impact future operating results. From time to time, the Company has managed price risks associated with these commodity purchases through commodity derivative forward contracts. The Company’s commodity derivative forward contracts at September 30, 2025 and 2024 were immaterial to the Company's consolidated financial results.
+
+Note 15 — Financial Instruments and Fair Value Measurements
+
+The following reconciles cash and equivalents and restricted cash reported within the Company's consolidated balance sheets at September 30, 2025 and 2024 to the total of these amounts shown on the Company's consolidated statements of cash flows:
+
+|                                          | (Millions of dollars) |   | 2025 |     |   |  2024 |
+|:-----------------------------------------|:----------------------|:--|-----:|:----|:--|------:|
+| Cash and equivalents                     |                       | $ |  641 |     | $ | 1,717 |
+| Restricted cash                          |                       |   |  210 |     |   |   139 |
+| Cash and equivalents and restricted cash |                       | $ |  851 |     | $ | 1,856 |
+
+The fair values of the Company’s financial instruments are as follows:
+
+|                                         | (Millions of dollars) |         | Basis of fair value measurement (See Note 1) |   |   2025 |     |   |   2024 |
+|:----------------------------------------|:----------------------|:--------|:---------------------------------------------|:--|-------:|:----|:--|-------:|
+| Institutional money market accounts (a) |                       | Level 1 |                                              | $ |     18 |     | $ |    285 |
+| Current portion of long-term debt (b)   |                       | Level 2 |                                              |   |    700 |     |   |  1,748 |
+| Long-term debt (b)                      |                       | Level 2 |                                              |   | 16,745 |     |   | 17,199 |

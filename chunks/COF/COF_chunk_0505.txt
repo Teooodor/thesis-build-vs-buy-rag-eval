@@ -1,0 +1,14 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+| (Dollars in millions)                                          
+ Allowance for credit losses:                                   |     | Credit Card |        |     | Consumer Banking |        |     | Commercial Banking |       |     | Total |         |
+|:---------------------------------------------------------------|:----|:------------|-------:|:----|:-----------------|-------:|:----|:-------------------|------:|:----|:------|--------:|
+| Balance as of December 31, 2022                                |     | $           |  9,545 |     | $                |  2,237 |     | $                  | 1,458 |     | $     |  13,240 |
+| Cumulative effects of accounting standards adoption(1)         |     |             |    -63 |     |                  |      0 |     |                    |     0 |     |       |     -63 |
+| Balance as of January 1, 2023                                  |     |             |  9,482 |     |                  |  2,237 |     |                    | 1,458 |     |       |  13,177 |
+| Charge-offs                                                    |     |             | -7,787 |     |                  | -2,327 |     |                    |  -588 |     |       | -10,702 |
+| Recoveries(2)                                                  |     |             |  1,315 |     |                  |    963 |     |                    |    10 |     |       |   2,288 |
+| Net charge-offs                                                |     |             | -6,472 |     |                  | -1,364 |     |                    |  -578 |     |       |  -8,414 |
+| Provision for credit losses                                    |     |             |  8,651 |     |                  |  1,169 |     |                    |   665 |     |       |  10,485 |
+| Allowance build (release) for credit losses                    |     |             |  2,179 |     |                  |   -195 |     |                    |    87 |     |       |   2,071 |
+| Other changes(3)                                               |     |             |     48 |     |                  |      0 |     |                    |     0 |     |       |      48 |

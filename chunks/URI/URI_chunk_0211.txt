@@ -1,0 +1,20 @@
+[Company: UNITED RENTALS, INC. | Ticker: URI | Filing: 10-K]
+
+|                         |     |                                                          | Classification |   | December 31, 2025 |     |   | December 31, 2024 |
+|:------------------------|:----|:---------------------------------------------------------|:---------------|:--|------------------:|:----|:--|------------------:|
+| Assets                  |     |                                                          |                |   |                   |     |   |                   |
+| Operating lease assets  |     | Operating lease right-of-use assets                      |                | $ |             1,395 |     | $ |             1,337 |
+| Finance lease assets    |     | Rental equipment                                         |                |   |               597 |     |   |               493 |
+|                         |     | Less accumulated depreciation                            |                |   |              -161 |     |   |              -141 |
+|                         |     | Rental equipment, net                                    |                |   |               436 |     |   |               352 |
+|                         |     | Property and equipment, net:                             |                |   |                   |     |   |                   |
+|                         |     | Non-rental vehicles                                      |                |   |                 4 |     |   |                11 |
+|                         |     | Buildings                                                |                |   |                85 |     |   |                71 |
+|                         |     | Less accumulated depreciation and amortization           |                |   |               -33 |     |   |               -33 |
+|                         |     | Property and equipment, net                              |                |   |                56 |     |   |                49 |
+| Total leased assets     |     |                                                          |                |   |             1,887 |     |   |             1,738 |
+| Liabilities             |     |                                                          |                |   |                   |     |   |                   |
+| Current                 |     |                                                          |                |   |                   |     |   |                   |
+| Operating               |     | Accrued expenses and other liabilities                   |                |   |               317 |     |   |               294 |
+| Finance                 |     | Short-term debt and current maturities of long-term debt |                |   |               108 |     |   |                83 |
+| Long-term               |     |                                                          |                |   |                   |     |   |                   |

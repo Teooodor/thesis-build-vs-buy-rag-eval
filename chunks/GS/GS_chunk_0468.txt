@@ -1,0 +1,21 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                 |     | Year Ended December |       | 2025 |   |       | 2024 |
+|:------------------------------|:----|:--------------------|------:|:-----|:--|------:|:-----|
+| Assets                        |     |                     |       |      |   |       |      |
+| Beginning balance             |     | $                   | 1,213 |      | $ | 1,791 |      |
+| Net realized gains/(losses)   |     |                     |   104 |      |   |   161 |      |
+| Net unrealized gains/(losses) |     |                     |   -11 |      |   |     7 |      |
+| Purchases                     |     |                     |   455 |      |   |   512 |      |
+| Sales                         |     |                     |  -356 |      |   |  -618 |      |
+| Settlements                   |     |                     |  -498 |      |   |  -382 |      |
+| Transfers into level 3        |     |                     |   119 |      |   |   222 |      |
+| Transfers out of level 3      |     |                     |  -122 |      |   |  -480 |      |
+| Ending balance                |     | $                   |   904 |      | $ | 1,213 |      |
+| Liabilities                   |     |                     |       |      |   |       |      |
+| Beginning balance             |     | $                   |   -75 |      | $ |   -78 |      |
+| Net realized gains/(losses)   |     |                     |     4 |      |   |     4 |      |
+| Net unrealized gains/(losses) |     |                     |    -4 |      |   |   -25 |      |
+| Purchases                     |     |                     |    42 |      |   |    57 |      |
+| Sales                         |     |                     |   -77 |      |   |   -43 |      |
+| Settlements                   |     |                     |     1 |      |   |     1 |      |

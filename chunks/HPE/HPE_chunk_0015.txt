@@ -1,0 +1,13 @@
+[Company: Hewlett Packard Enterprise Co | Ticker: HPE | Filing: 10-K]
+
+#### Hybrid Cloud
+The Hybrid Cloud segment offers a wide variety of cloud-native and hybrid solutions across storage, private cloud, and the infrastructure software-as-a-service (“SaaS”) space. Storage includes data storage and data management offerings with the HPE Alletra Storage portfolio; unstructured data solutions and analytics for AI; data protection and archiving; and storage networking. It also includes AI-native, networking operations (“AIOps”)-driven intelligence with HPE InfoSight and HPE CloudPhysics. In private cloud, the HPE GreenLake offerings include new cloud-native offerings and capabilities for virtual machines, containers, and bare metal; a full suite of private cloud offerings that enable customers to self-manage or choose a fully managed experience: and a portfolio of world-class Private Cloud AI infrastructure delivered as-a-service (“aaS”). This segment also provides self-service private cloud on-demand with HPE GreenLake for Private Cloud Business Edition, which includes an integrated VM Essentials virtualization software. Infrastructure software includes monitoring and observability for day two operations and beyond through our acquisition of OpsRamp and unified data access through HPE Ezmeral Data Fabric and analytics suite, which helps move and transform data for use in AI and other applications. The Hybrid Cloud segment also includes data lifecycle management and protection through our suite of offerings, including Zerto Disaster Recovery.
+
+#### Networking
+The Networking segment develops and sells high-performance networking and security products and services that empower customers of all sizes to build scalable, reliable, secure, agile, and efficient automated networks. Our platforms are purpose-built using AI to deliver secure and sustainable user experiences from the edge to the data center and cloud. Our solutions include hardware products, such as Wi-Fi and private cellular access points; QFX, EX, and CX switches; MX and PTX routers; and gateways. Additionally, HPE provides software products, such as Mist and Aruba Central for cloud-based and on-premise management, network access control, software-defined wide area networking, network security, analytics and assurance, and private cellular core software. We also offer a variety of services, including professional, maintenance, and support services; management software; and education and training programs, as well as aaS and flexible consumption models through the HPE GreenLake platform.
+
+<div align='center'>4</div>
+
+{6}------------------------------------------------
+
+Table of Content

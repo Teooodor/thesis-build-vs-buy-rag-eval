@@ -1,0 +1,24 @@
+[Company: GLOBAL PAYMENTS INC | Ticker: GPN | Filing: 10-K]
+
+#### NOTE 11— ACCOUNTS PAYABLE AND ACCRUED LIABILITIES
+As of December 31, 2025 and 2024, accounts payable and accrued liabilities consisted of the following:
+
+|                                                |     | 2025           
+ (in thousands) |           |     | 2024 |           |
+|:-----------------------------------------------|:----|:---------------|----------:|:----|:-----|----------:|
+| Funds held for customers                       |     | $              |   620,205 |     | $    |   938,971 |
+| Trade accounts payable                         |     |                |   278,091 |     |      |   254,292 |
+| Payment network fees                           |     |                |   250,276 |     |      |   221,864 |
+| Compensation and benefits                      |     |                |   224,727 |     |      |   228,209 |
+| Interest                                       |     |                |   204,319 |     |      |   171,220 |
+| Contract liabilities                           |     |                |   177,452 |     |      |   202,366 |
+| Income taxes                                   |     |                |   117,509 |     |      |   207,554 |
+| Third-party commissions                        |     |                |    89,140 |     |      |    86,947 |
+| Miscellaneous taxes and withholdings           |     |                |    72,966 |     |      |    58,624 |
+| Operating leases                               |     |                |    58,065 |     |      |    59,820 |
+| Third-party processing fees                    |     |                |    41,410 |     |      |    36,251 |
+| Audit and legal                                |     |                |    29,065 |     |      |    15,575 |
+| Unclaimed property                             |     |                |    19,570 |     |      |    24,406 |
+| Current portion of accrued buyout liability(1) |     |                |     6,278 |     |      |    14,358 |
+| Other                                          |     |                |   471,063 |     |      |   315,844 |
+|                                                |     | $              | 2,660,136 |     | $    | 2,836,301 |

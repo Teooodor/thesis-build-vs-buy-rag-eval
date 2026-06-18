@@ -1,0 +1,29 @@
+[Company: EDISON INTERNATIONAL | Ticker: EIX | Filing: 10-K]
+
+|                                                          |     | December 31, 2024 |     |     |                        |     |
+|:---------------------------------------------------------|:----|:------------------|----:|:----|:-----------------------|----:|
+| (in millions)                                            |     | Derivative Assets 
+ Short-Term1       |     |     | Derivative Liabilities 
+ Short-Term2            |     |
+| Commodity derivative contracts                           |     |                   |     |     |                        |     |
+| Gross amounts recognized                                 |     | $                 | 213 |     | $                      |  47 |
+| Gross amounts offset in the consolidated balance sheets  |     |                   |  -1 |     |                        |  -1 |
+| Cash collateral posted                                   |     |                   |   — |     |                        | -46 |
+| Net amounts presented in the consolidated balance sheets |     | $                 | 212 |     | $                      |   — |
+
+1 Included in "Other current assets" on SCE's consolidated balance sheets.
+
+2 Included in "Other current liabilities" on SCE's consolidated balance sheets.
+
+At December 31, 2025, SCE posted $ 66million of cash collateral, of which $ 57million was offset against derivative liabilities and $ 9million was reflected in "Other current assets" on the consolidated balance sheets.
+
+Financial Statement Impact of Derivative Instruments
+
+SCE recognizes realized gains and losses on derivative instruments as purchased power expense and unrealized gains and losses as regulatory assets or liabilities. Both realized and unrealized gains and losses are expected to be recovered from customers and therefore do not affect earnings. Cash flows from derivative activities, including cash collateral, are reported in cash flows from operating activities in SCE's consolidated statements of cash flows.
+
+The following table summarizes the gains/(losses) of SCE's economic hedging activity:
+
+|            | (in millions) | Years ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:-----------|:--------------|:-------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Realized   |               | $                        | -126 |     | $ | -409 |     | $ |  -14 |
+| Unrealized |               |                          | -174 |     |   |  149 |     |   | -322 |

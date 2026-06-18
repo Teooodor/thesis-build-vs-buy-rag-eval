@@ -1,0 +1,27 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Components of income tax expense (benefit) 
+ ($ in millions)                            |     | For the year ended December 31, 
+ 2025                            |       |
+|:-------------------------------------------|:----|:--------------------------------|------:|
+| Current                                    |     |                                 |       |
+| U.S. federal                               |     | $                               | 2,513 |
+| U.S. state and local                       |     |                                 |   122 |
+| Foreign                                    |     |                                 |    99 |
+| Total current                              |     |                                 | 2,734 |
+| Deferred                                   |     |                                 |       |
+| U.S. federal                               |     |                                 |   103 |
+| U.S. state and local                       |     |                                 |    46 |
+| Foreign                                    |     |                                 |     7 |
+| Total deferred                             |     |                                 |   156 |
+| Total income tax expense (benefit)         |     |                                 |       |
+| U.S. federal                               |     |                                 | 2,616 |
+| U.S. state and local                       |     |                                 |   168 |
+| Foreign                                    |     |                                 |   106 |
+| Total income tax expense (benefit)         |     | $                               | 2,890 |
+
+| Components of income tax expense (benefit) | ($ in millions) | For the years ended December 31, |     |   |  2024 |     |   | 2023 |
+|:-------------------------------------------|:----------------|:---------------------------------|:----|:--|------:|:----|:--|-----:|
+| Current                                    |                 |                                  |     | $ | 1,179 |     | $ |  114 |
+| Deferred                                   |                 |                                  |     |   |   -17 |     |   | -249 |
+| Total income tax expense (benefit)         |                 |                                  |     | $ | 1,162 |     | $ | -135 |

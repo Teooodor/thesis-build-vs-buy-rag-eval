@@ -1,0 +1,14 @@
+[Company: MOLSON COORS BEVERAGE CO | Ticker: TAP | Filing: 10-K]
+
+The weighted-average assumptions used in determining the periodic pension and OPEB cost for the years ended December 31, 2025, 2024 and 2023 were as follows:
+
+|                                |     | For the years ended 
+ December 31, 2025   |     |                                                   |     | December 31, 2024 |     |                                                   |     | December 31, 2023 |     |                                                   |
+|:-------------------------------|:----|:--------------------|:----|:--------------------------------------------------|:----|:------------------|:----|:--------------------------------------------------|:----|:------------------|:----|:--------------------------------------------------|
+|                                |     | Pension             |     | OPEB                                              |     | Pension           |     | OPEB                                              |     | Pension           |     | OPEB                                              |
+| Discount rate                  |     | 5.41%               |     | 5.15%                                             |     | 4.74%             |     | 4.64%                                             |     | 5.01%             |     | 4.90%                                             |
+| Rate of compensation increase  |     | 2.00%               |     | N/A                                               |     | 2.00%             |     | N/A                                               |     | 2.00%             |     | N/A                                               |
+| Expected return on plan assets |     | 5.70%               |     | N/A                                               |     | 5.47%             |     | N/A                                               |     | 4.91%             |     | N/A                                               |
+| Health care cost trend rate    |     | N/A                 |     | Ranging ratably from7.00% in 2025 to3.57% in 2040 |     | N/A               |     | Ranging ratably from6.75% in 2024 to3.57% in 2040 |     | N/A               |     | Ranging ratably from6.50% in 2023 to3.57% in 2040 |
+
+Annually, benefit obligations are actuarially calculated at the end of each year based on the assumptions detailed in the table below. Obligations under the OPEB plans are determined by the application of the terms of medical, dental, vision and life insurance plans, together with relevant actuarial assumptions and health care cost trend rates.

@@ -1,0 +1,18 @@
+[Company: Dell Technologies Inc. | Ticker: DELL | Filing: 10-K]
+
+{122}------------------------------------------------
+
+#### DELL TECHNOLOGIES INC.
+
+### NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS (continued)
+The following table presents the assumptions utilized in the Monte Carlo valuation model for the periods indicated:
+
+|                                                |     | Fiscal Year Ended | January 30, 2026 |        |     |   | January 31, 2025 |        |     |   | February 2, 2024 |       |
+|:-----------------------------------------------|:----|:------------------|-----------------:|-------:|:----|:--|-----------------:|-------:|:----|:--|-----------------:|------:|
+| Weighted-average grant date fair value         |     | $                 |                  | 116.03 |     | $ |                  | 172.99 |     | $ |                  | 43.91 |
+| Term (in years)                                |     |                   |                  |      3 |     |   |                  |      3 |     |   |                  |     3 |
+| Risk-free rate (U.S. Government Treasury Note) |     |                   |              3.9 |      % |     |   |              4.4 |      % |     |   |              3.8 |     % |
+| Expected volatility                            |     |                   |               47 |      % |     |   |               39 |      % |     |   |               35 |     % |
+| Expected dividend yield                        |     |                   |                — |      % |     |   |                — |      % |     |   |                — |     % |
+
+The following table presents RSU activity settled in Class C Common Stock for the periods indicated :

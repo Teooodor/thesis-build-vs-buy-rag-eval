@@ -1,0 +1,23 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+<div align='center'>90</div>
+
+{91}------------------------------------------------
+
+The following table sets forth the value of AOP by asset (in millions, except percentages):
+
+|                                                |     | December 31, |    2025 |     |   |    2024 |     | Change |   % |
+|:-----------------------------------------------|:----|:-------------|--------:|:----|:--|--------:|:----|:-------|----:|
+| Bitcoin                                        |     | $            | 252,803 |     | $ | 235,378 |     |        |   7 |
+| Ethereum                                       |     |              |  56,229 |     |   |  54,209 |     |        |   4 |
+| XRP                                            |     |              |  17,233 |     |   |  16,501 |     |        |   4 |
+| Solana                                         |     |              |  13,319 |     |   |  21,298 |     |        | -37 |
+| USDC                                           |     |              |   9,261 |     |   |   6,091 |     |        |  52 |
+| Other crypto assets and payment stablecoins(1) |     |              |  27,284 |     |   |  70,557 |     |        | -61 |
+| Total                                          |     | $            | 376,129 |     | $ | 404,034 |     |        |  -7 |
+
+__________________
+
+(1) Includes various other crypto asset and payment stablecoin balances, none of which individually represented more than 5% of total AOP.
+
+AOP at December 31, 2025 decreased as compared to December 31, 2024, primarily reflecting a $77.0 billion aggregate decline in prices of most assets, offset in part by growth attributable to units, primarily Bitcoin.

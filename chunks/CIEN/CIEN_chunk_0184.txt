@@ -1,0 +1,22 @@
+[Company: CIENA CORP | Ticker: CIEN | Filing: 10-K]
+
+(22) INCOME TAXES
+
+For the periods indicated, the provision for income taxes consists of the following (in thousands):
+
+|                             |     | Year Ended | November 1, 2025 |     |   | November 2, 2024 |     |   | October 28, 2023 |
+|:----------------------------|:----|:-----------|-----------------:|:----|:--|-----------------:|:----|:--|-----------------:|
+| Provision for income taxes: |     |            |                  |     |   |                  |     |   |                  |
+| Current:                    |     |            |                  |     |   |                  |     |   |                  |
+| Federal                     |     | $          |           14,881 |     | $ |           70,208 |     | $ |           36,537 |
+| State                       |     |            |            4,208 |     |   |           14,106 |     |   |           18,860 |
+| Foreign                     |     |            |           37,034 |     |   |           28,390 |     |   |           28,281 |
+| Total current               |     |            |           56,123 |     |   |          112,704 |     |   |           83,678 |
+| Deferred:                   |     |            |                  |     |   |                  |     |   |                  |
+| Federal                     |     |            |          -36,359 |     |   |          -52,300 |     |   |           -8,010 |
+| State                       |     |            |           13,643 |     |   |           -4,868 |     |   |          -17,354 |
+| Foreign                     |     |            |             -458 |     |   |          -19,642 |     |   |           10,512 |
+| Total deferred              |     |            |          -23,174 |     |   |          -76,810 |     |   |          -14,852 |
+| Provision for income taxes  |     | $          |           32,949 |     | $ |           35,894 |     | $ |           68,826 |
+
+For the periods indicated, income before provision for income taxes consists of the following (in thousands):

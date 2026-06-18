@@ -1,0 +1,28 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+A reconciliation of the beginning and ending balances of Level 3 contingent consideration liabilities using significant unobservable inputs is as follows:
+
+|                                                                                              |     | Amount |         |
+|:---------------------------------------------------------------------------------------------|:----|:-------|--------:|
+| Contingent consideration liabilities as of January 1, 2023                                   |     | $      |  24,308 |
+| Acquisition date fair value of contingent consideration — 2023 Acquisitions                  |     |        |  14,850 |
+| Changes in fair value of contingent consideration included in Interest and other income, net |     |        |   2,814 |
+| Payment of contingent consideration for previously acquired businesses                       |     |        | -18,844 |
+| Effect of net foreign currency exchange rate changes                                         |     |        |      22 |
+| Contingent consideration liabilities as of December 31, 2023                                 |     | $      |  23,150 |
+| Acquisition date fair value of assumed contingent consideration — NEORIS                     |     |        |   4,654 |
+| Acquisition date fair value of contingent consideration — Other 2024 Acquisitions            |     |        |   9,755 |
+| Changes in fair value of contingent consideration included in Interest and other income, net |     |        |   5,699 |
+| Payment of contingent consideration for previously acquired businesses                       |     |        | -10,125 |
+| Effect of net foreign currency exchange rate changes                                         |     |        |    -155 |
+| Contingent consideration liabilities as of December 31, 2024                                 |     | $      |  32,978 |
+| Acquisition date fair value of contingent consideration - 2025 Acquisition                   |     |        |     935 |
+| NEORIS purchase accounting adjustment                                                        |     |        |  -1,529 |
+| Changes in fair value of contingent consideration included in Interest and other income, net |     |        |   3,466 |
+| Payment of contingent consideration for previously acquired businesses                       |     |        | -13,266 |
+| Effect of net foreign currency exchange rate changes                                         |     |        |     251 |
+| Contingent consideration liabilities as of December 31, 2025                                 |     | $      |  22,835 |
+
+<div align='center'>F-22</div>
+
+{73}------------------------------------------------

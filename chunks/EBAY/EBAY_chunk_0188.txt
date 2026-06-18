@@ -1,0 +1,22 @@
+[Company: EBAY INC | Ticker: EBAY | Filing: 10-K]
+
+Our financial assets and liabilities are valued using market prices on both active markets (Level 1), less active markets (Level 2) and little or no market activity (Level 3). Level 1 instrument valuations are obtained from real-time quotes for transactions in active exchange markets involving identical assets. Level 2 instrument valuations are obtained from readily available pricing sources for comparable instruments, identical instruments in less active markets, or models using market observable inputs. Level 3 instrument valuations typically reflect management’s estimate of assumptions that market participants would use in pricing the asset or liability. We did not have any transfers of financial instruments between valuation levels during 2025 or 2024.
+
+Other financial instruments, including accounts receivable, funds receivable, accounts payable and funds payable, are carried at cost, which approximates their fair value due to the short-term nature of these instruments.
+
+Fair value measurement of derivative instruments
+
+The majority of our derivative instruments are valued using pricing models that take into account the contract terms as well as multiple inputs where applicable, such as equity prices, interest rate yield curves, option volatility and currency rates.
+
+The Adyen warrant, which was accounted for as a derivative instrument, was valued using a Black-Scholes model. Key assumptions used in the valuation included risk-free interest rates; Adyen’s common stock price, equity volatility and common stock outstanding; exercise price; and details specific to the warrant. The value was also probability adjusted for management’s assumptions with respect to vesting of the remaining tranches which were each subject to meeting processing volume milestone targets. In the fourth quarter of 2024, we met the processing
+
+<div align='center'>91</div>
+
+{91}------------------------------------------------
+
+#### eBay Inc.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS—(Continued)
+volume milestone required to vest in the second tranche of the Adyen warrant. As of December 31, 2024, the probability of meeting the processing volume milestone requirements for the remaining twotranches of the Adyen warrant was zero. The Adyen warrant expired on January 31, 2025.
+
+The following table presents a reconciliation of the opening to closing balance of the Adyen warrant measured using significant unobservable inputs (Level 3) as of the dates indicated (in millions):

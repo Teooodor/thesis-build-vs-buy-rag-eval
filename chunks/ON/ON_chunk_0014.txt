@@ -1,0 +1,18 @@
+[Company: ON SEMICONDUCTOR CORP | Ticker: ON | Filing: 10-K]
+
+#### Products and Technology
+The following provides certain information regarding the products and technologies for each of our operating segments.
+
+PSG
+
+PSG provides a broad portfolio of discrete, module, and integrated semiconductor devices designed to enable high‑efficiency and high‑power conversion across AI data centers, energy infrastructure, automotive and industrial. Our offerings include power switching devices, signal conditioning products, and circuit‑protection technologies that support increasing demands for performance, power density and system reliability.
+
+Market demand for PSG products continues to be driven by vehicle electrification, renewable energy expansion, modernization of global power infrastructure, and the rapid scaling of AI and high‑performance computing systems. PSG’s Silicon & WBG power technologies, spanning FETs and diodes, play a critical role in high‑power conversion for energy infrastructure, energy storage, AI data centers, fast-charging systems, electric vehicles and industrial drives. Our vertically integrated SiC manufacturing strategy enhances supply assurance, cost competitiveness, and device performance. PSG continues to advance its manufacturing footprint through network optimization initiatives that improve overall utilization and flexibility. These actions support long‑term gross margin expansion and enable efficient scaling of differentiated high‑value power products.
+
+AMG
+
+AMG designs and develops a comprehensive range of analog and mixed-signal solutions including power‑management, sensor‑interface, connectivity, and standard products that serve automotive, industrial automation, AI data center, computing, and mobile end markets. These products include multi‑phase controllers, gate drivers, DC‑DC and AC‑DC converters, power protection devices, ultrasonic sensors, AFEs, LDOs, single pair Ethernet connectivity, isolation, logic, and more.
+
+AMG enables solutions across the power‑tree architectures in its target markets, enabling high‑efficiency power management, along with high performance, precise sensing and robust communication interfaces for next‑generation system designs. AMG delivers advanced analog and mixed-signal technology through our Treo Platform. The Treo Platform is a single, scalable technology platform supporting a wide voltage range, high temperature and an ever-evolving SoC, like architecture accelerating time to market. This technology platform supports intelligent power and sensing solutions used in electrified transportation, factory automation, and other high performance, next-generation applications.
+
+ISG

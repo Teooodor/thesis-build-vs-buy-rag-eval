@@ -1,0 +1,13 @@
+[Company: BOSTON SCIENTIFIC CORP | Ticker: BSX | Filing: 10-K]
+
+Information related to shares issued or to be issued in connection with the employee stock purchase plan based on employee contributions and the range of purchase prices is as follows:
+
+|                                             |     | Year Ended December 31, |  2025 |     |   |   |       |     |   |  2024 |     |   |   |       |     |   |  2023 |     |   |   |       |
+|:--------------------------------------------|:----|:------------------------|------:|:----|:--|:--|------:|:----|:--|------:|:----|:--|:--|------:|:----|:--|------:|:----|:--|:--|------:|
+| Shares issued or to be issued(in thousands) |     |                         |       |     |   |   | 2,113 |     |   |       |     |   |   | 2,409 |     |   |       |     |   |   | 2,623 |
+| Range of purchase prices                    |     | $                       | 75.97 |     | - | $ | 81.05 |     | $ | 49.16 |     | - | $ | 64.95 |     | $ | 39.11 |     | - | $ | 45.51 |
+| Expense recognized(in millions)             |     | $                       |       |     |   |   |    45 |     | $ |       |     |   |   |    34 |     | $ |       |     |   |   |    29 |
+
+We use the Black-Scholes option-pricing model to calculate the grant-date fair value of shares issued under the employee stock purchase plan. We recognize expense related to shares purchased through the employee stock purchase plan ratably over the offering period.
+
+NOTE L – WEIGHTED AVERAGE SHARES OUTSTANDING

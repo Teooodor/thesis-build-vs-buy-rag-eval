@@ -1,0 +1,21 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+Average Annual Percentage Payout
+
+The following is supplementary information about average historical claims duration at December 31, 2025:
+
+|                            |     | Average Annual Percentage Payout of Incurred Claims by Age, Net of Reinsurance |     |       |     |       |     |      |     |      |     |      |     |      |     |      |     |      |     |      |
+| Years                      |     |                                                                              1 |     |     2 |     |     3 |     |    4 |     |    5 |     |    6 |     |    7 |     |    8 |     |    9 |     |   10 |
+| Group Long-term Disability |     |                                                                           5.2% |     | 24.7% |     | 13.5% |     | 9.1% |     | 6.5% |     | 5.8% |     | 4.7% |     | 4.6% |     | 4.8% |     | 2.9% |
+
+Significant Methodologies and Assumptions
+
+Group Life - Term and Group Long-term Disability incurred but not paid (“IBNP”) liabilities are developed using a combination of loss ratio and development methods. Claims in the course of settlement are then subtracted from the IBNP liabilities, resulting in the IBNR liabilities. The loss ratio method is used in the period in which the claims are neither sufficient nor credible. In developing the loss ratios, any material rate increases that could change the underlying premium without affecting the estimated incurred losses are taken into account. For periods where sufficient and credible claim data exists, the development method is used based on the claim triangles which categorize claims according to both the period in which they were incurred and the period in which they were paid, adjudicated or reported. The end result is a triangle of known data that is used to develop known completion ratios and factors. Claims paid are then subtracted from the estimated ultimate incurred claims to calculate the IBNP liability.
+
+<div align='center'>180</div>
+
+{181}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)

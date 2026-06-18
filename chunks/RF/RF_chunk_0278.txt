@@ -1,0 +1,20 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+CALCULATION OF ALLOWANCE FOR CREDIT LOSSES
+
+Pooled allowances
+
+The allowance is measured on a collective (pool) basis when similar risk characteristics exist. Segmentation variables for commercial and investor real estate segments include product, loan size, collateral type, risk rating and term. Segmentation variables considered for consumer segments include product, FICO, LTV, age, etc. The allowance is estimated for most portfolios and classes using econometric models to estimate expected credit losses. In general, discounted cash flow models are not used for the purpose of estimating expected losses for the purpose of the allowance. Most of the econometric models include PD, LGD, and EAD components. Less complex estimation methods are used for smaller loan portfolios.
+
+Specific reserves
+
+Due to their size, complexity and individualized risk characteristics and monitoring, the allowance for significant non-accrual commercial and investor real estate loans and unfunded commitments is measured on an individual basis. Loans evaluated individually are not included in the collective evaluation. Regions generally measures the allowance for these loans based on the present value of estimated cash flows, considering all facts and circumstances specific to the borrower and market and economic conditions. The allowance measurement for collateral-dependent loans that meet the individually evaluated threshold is based on the fair value of collateral less cost to sell, if applicable.
+
+Qualitative framework
+
+While quantitative allowance methodologies strive to reflect all risk factors, any estimate involves assumptions and uncertainties resulting in some level of imprecision. Imprecision exists in the estimation process due to the inherent time lag between obtaining information, performing the calculation, as well as variations between estimates and actual outcomes. Regions adjusts the allowance considering quantitative and qualitative factors which may not be directly measured in the modeled calculations. Regions' qualitative framework provides for specific quantitatively supported model adjustments and general imprecision adjustments. Specific model adjustments capture highly specific issues or events that Regions believes are not adequately captured in model outcomes. General imprecision adjustments address other sources of imprecision that are not specifically identifiable or quantifiable to a particular loan portfolio and have not been captured by the model or by a specific model adjustment. Regions considers general imprecision in three dimensions; economic forecast imprecision, model imprecision, and process imprecision.
+
+Refer to Note 5 for further discussion regarding the calculation of the allowance for credit losses.
+
+### LEASES
+LESSEES

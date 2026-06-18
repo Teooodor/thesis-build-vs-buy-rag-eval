@@ -1,0 +1,12 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Net liability for FPBs                                                                       |     |                       |     |                          | 10,140 |          |     |      | 11,167 |          |     |      | 12,874 |          |
+| Less: Amount due to reinsurer                                                                |     |                       |     |                          |     -2 |          |     |      |     -2 |          |     |      |     -1 |          |
+| Net liability for FPBs, net of reinsurance                                                   |     |                       |     | $                        | 10,142 |          |     | $    | 11,169 |          |     | $    | 12,875 |          |
+| Undiscounted:                                                                                |     |                       |     |                          |        |          |     |      |        |          |     |      |        |          |
+| Expected future gross premiums                                                               |     |                       |     | $                        |  9,138 |          |     | $    |  8,678 |          |     | $    |  9,331 |          |
+| Expected future benefit payments                                                             |     |                       |     | $                        | 26,455 |          |     | $    | 25,422 |          |     | $    | 28,130 |          |
+| Discounted (at current discount rate at balance sheet date):                                 |     |                       |     |                          |        |          |     |      |        |          |     |      |        |          |
+| Expected future gross premiums                                                               |     |                       |     | $                        |  7,363 |          |     | $    |  7,316 |          |     | $    |  8,067 |          |
+| Expected future benefit payments                                                             |     |                       |     | $                        | 14,050 |          |     | $    | 15,190 |          |     | $    | 17,435 |          |
+| Weighted-average duration of the liability                                                   |     |                       |     |                          |        | 16 years |     |      |        | 17 years |     |      |        | 17 years |

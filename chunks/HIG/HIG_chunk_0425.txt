@@ -1,0 +1,36 @@
+[Company: HARTFORD INSURANCE GROUP, INC. | Ticker: HIG | Filing: 10-K]
+
+|                                                                         |     | Level 2                                                                                                                                
+ Primary Observable Inputs                                                                                                              |     | Level 3                                                                                                                                                            
+ Primary Unobservable Inputs                                                                                                                                        |
+| Fixed Maturity Investments                                              |     |                                                                                                                                        |     |                                                                                                                                                                    |
+| Structured securities (includes ABS, CLOs, CMBS and RMBS)               |     |                                                                                                                                        |     |                                                                                                                                                                    |
+|                                                                         |     | • Benchmark yields and spreads                                                                                                         
+ • Monthly payment information                                                                                                          
+ • Collateral performance, which varies by vintage year and includes delinquency rates, loss severity rates and refinancing assumptions 
+ • Credit default swap indices                                                                                                          
+ Other inputs for ABS, CLOs, and RMBS:                                                                                                  
+ • Estimate of future principal prepayments, derived from the characteristics of the underlying structure                               
+ • Prepayment speeds previously experienced at the interest rate levels projected for the collateral                                    |     | • Independent broker quotes                                                                                                                                        
+ • Credit spreads beyond observable curve                                                                                                                           
+ • Interest rates beyond observable curve                                                                                                                           
+ Other inputs for less liquid securities or those that trade less actively, including subprime RMBS:                                                                
+ • Estimated cash flows                                                                                                                                             
+ • Credit spreads, which include illiquidity premium                                                                                                                
+ • Constant prepayment rates                                                                                                                                        
+ • Constant default rates                                                                                                                                           
+ • Loss severity                                                                                                                                                    |
+| Corporates                                                              |     |                                                                                                                                        |     |                                                                                                                                                                    |
+|                                                                         |     | • Benchmark yields and spreads                                                                                                         
+ • Reported trades, bids, offers of the same or similar securities                                                                      
+ • Issuer spreads and credit default swap curves                                                                                        
+ Other inputs for investment grade privately placed securities that utilize internal matrix pricing:                                    
+ • Credit spreads for public securities of similar quality, maturity, and sector, adjusted for non-public nature                        |     | • Independent broker quotes                                                                                                                                        
+ • Credit spreads beyond observable curve                                                                                                                           
+ • Interest rates beyond observable curve                                                                                                                           
+ Other inputs for below investment grade privately placed securities and private bank loans:                                                                        
+ • Credit spreads for public securities of similar quality, maturity, and sector, adjusted for non-public nature                                                    |
+| U.S. Treasuries, Municipals, and Foreign government/government agencies |     |                                                                                                                                        |     |                                                                                                                                                                    |
+|                                                                         |     | • Benchmark yields and spreads                                                                                                         
+ • Issuer credit default swap curves                                                                                                    
+ • Political events in emerging market economies

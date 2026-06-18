@@ -1,0 +1,30 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+(1) Included in mortgage banking income.
+
+The following table summarizes the changes in MSRs recorded using the fair value method.
+
+|                                                                                   | (dollar amounts in millions) | Year Ended December 31, |   2025 |     |   |   2024 |
+|:----------------------------------------------------------------------------------|:-----------------------------|:------------------------|-------:|:----|:--|-------:|
+| Fair value, beginning of period                                                   |                              | $                       |    573 |     | $ |    515 |
+| New servicing assets created                                                      |                              |                         |     93 |     |   |     54 |
+| Servicing assets sold                                                             |                              |                         |     -1 |     |   |     -1 |
+| Change in fair value during the period due to:                                    |                              |                         |        |     |   |        |
+| Time decay (1)                                                                    |                              |                         |    -27 |     |   |    -25 |
+| Payoffs (2)                                                                       |                              |                         |    -41 |     |   |    -30 |
+| Changes in valuation inputs or assumptions (3)                                    |                              |                         |     -4 |     |   |     60 |
+| Fair value, end of period                                                         |                              | $                       |    593 |     | $ |    573 |
+| Related loans serviced for third parties, unpaid principal balance, end of period |                              | $                       | 34,407 |     | $ | 33,696 |
+
+(1) Represents decrease in value due to passage of time, including the impact from both regularly scheduled principal payments and partial loan paydowns.
+
+(2) Represents decrease in value associated with loans that paid off during the period.
+
+(3) Represents change in value resulting primarily from market-driven changes in interest rates.
+
+MSRs do not trade in an active, open market with readily observable prices. Therefore, the fair value of MSRs is estimated using a discounted future cash flow model. Changes in the assumptions used may have a significant impact on the valuation of MSRs. MSR values are sensitive to movement in interest rates as expected future net servicing income depends on the projected outstanding principal balances of the underlying loans, which are impacted by the level of prepayments.
+
+#### 134Huntington Bancshares Incorporated
+{134}------------------------------------------------
+
+The following table summarizes key assumptions and the sensitivity of the MSR value to changes in these assumptions.

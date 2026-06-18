@@ -1,0 +1,13 @@
+[Company: CISCO SYSTEMS, INC. | Ticker: CSCO | Filing: 10-K]
+
+The following tables present the hypothetical fair values of our available-for-sale debt investments, including the hedging effects when applicable, as a result of selected potential market decreases and increases in interest rates. The market changes reflect immediate hypothetical parallel shifts in the yield curve of plus or minus 50 basis points (BPS), plus 100 BPS, and plus 150 BPS. The hypothetical fair values as of July 26, 2025 and July 27, 2024 are as follows (in millions):
+
+|                                     |     |    VALUATION OF SECURITIES 
+     GIVEN AN INTEREST RATE 
+ DECREASE OF X BASIS POINTS |     |          |     |         |     |          FAIR VALUE 
+ AS OF JULY 26, 2025 |     |    VALUATION OF SECURITIES 
+     GIVEN AN INTEREST RATE 
+ INCREASE OF X BASIS POINTS |     |         |     |        |
+|:------------------------------------|:----|---------------------------:|:----|---------:|:----|--------:|:----|--------------------:|:----|---------------------------:|:----|--------:|:----|-------:|
+|                                     |     |                   -150 BPS |     | -100 BPS |     | -50 BPS |     |              50 BPS |     |                    100 BPS |     | 150 BPS |     |        |
+| Available-for-sale debt investments |     |                     $7,454 |     |   $7,430 |     |  $7,405 |     |              $7,381 |     |                     $7,356 |     |  $7,332 |     | $7,307 |

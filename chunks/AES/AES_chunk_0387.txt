@@ -1,0 +1,15 @@
+[Company: AES CORP | Ticker: AES | Filing: 10-K]
+
+8. ALLOWANCE FOR CREDIT LOSSES
+
+The following table represents the rollforward of the allowance for credit losses for the periods indicated (in millions):
+
+| Twelve Months Ended December 31, 2025                |     | Accounts Receivable |     |     | Financing Receivables |    |     | Other(1) |     |     | Total |     |
+|:-----------------------------------------------------|:----|:--------------------|----:|:----|:----------------------|---:|:----|:---------|----:|:----|:------|----:|
+| CECL reserve balance at beginning of period          |     | $                   |  52 |     | $                     | 15 |     | $        |  29 |     | $     |  96 |
+| Reclassification from held-for-sale to held and used |     |                     |   — |     |                       | 21 |     |          | -21 |     |       |   — |
+| Current period provision                             |     |                     |  46 |     |                       |  5 |     |          |   — |     |       |  51 |
+| Write-offs charged against allowance                 |     |                     | -55 |     |                       |  — |     |          |   — |     |       | -55 |
+| Recoveries collected                                 |     |                     |  -5 |     |                       | -3 |     |          |   — |     |       |  -8 |
+| Foreign exchange                                     |     |                     |   1 |     |                       |  — |     |          |  -2 |     |       |  -1 |
+| CECL reserve balance at end of period                |     | $                   |  39 |     | $                     | 38 |     | $        |   6 |     | $     |  83 |

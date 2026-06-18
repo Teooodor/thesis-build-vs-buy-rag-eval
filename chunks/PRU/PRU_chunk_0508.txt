@@ -1,0 +1,13 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+Loan Commitments. In its mortgage operations, the Company enters into commitments to fund commercial mortgage loans at specified interest rates and other applicable terms within specified periods of time. These commitments are legally binding agreements to extend credit to a counterparty. Loan commitments for loans that will be held for sale are recognized as derivatives and recorded at fair value. The determination of the fair value of loan commitments accounted for as derivatives considers various factors including, among others, terms of the related loan, the intended exit strategy for the loans based upon either securitization valuation models or investor purchase commitments, prevailing interest rates, origination income or expense, and the value of service rights. Loan commitments that relate to the origination of mortgage loans that will be held for investment are not accounted for as derivatives and accordingly are not recognized in the Company’s financial statements. See Note 25 for additional information.
+
+Embedded Derivatives. The Company offers certain products (for example, indexed universal life) which may include features that are accounted for as embedded derivatives. These embedded derivatives are carried at fair value through “Realized investment gains (losses), net” based on the change in value of the underlying contractual features, which are determined using valuation models. As part of certain funds withheld reinsurance and modified coinsurance arrangements that are described in Note 15, the reinsurance arrangements may contain embedded derivatives, which would also be carried at fair value through “Realized investment gains (losses), net” based on the total return of the underlying asset portfolio.
+
+<div align='center'>177</div>
+
+{179}------------------------------------------------
+
+Synthetic Guarantees. The Company sells synthetic GICs, through investment-only sales channels, to investment vehicles primarily used by qualified defined contribution pension plans. The synthetic GICs are issued in respect of assets that are owned by the trustees of such plans, who invest the assets according to the contract terms agreed to with the Company. The contracts establish participant balances and credit interest thereon. The participant balances are supported by the underlying assets. In connection with certain participant-initiated withdrawals, the contract guarantees that after all underlying assets are liquidated, any remaining participant balances will be paid by the Company. These contracts are accounted for as derivatives and recorded at fair value.
+
+Primary Risks Managed by Derivatives

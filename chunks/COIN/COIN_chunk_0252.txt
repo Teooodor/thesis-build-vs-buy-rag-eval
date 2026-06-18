@@ -1,0 +1,15 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+|                                                   |     | Year Ended December 31, 2024 |            |     |            |            |     |             |            |
+|:--------------------------------------------------|:----|:-----------------------------|-----------:|:----|:-----------|-----------:|:----|:------------|-----------:|
+|                                                   |     | Previously Reported          |            |     | Adjustment |            |     | As Adjusted |            |
+| Changes in operating assets and liabilities       |     | $                            |   -478,002 |     | $          |    547,091 |     | $           |     69,089 |
+| Loans originated                                  |     |                              | -1,700,055 |     |            | -5,664,138 |     |             | -7,364,193 |
+| Proceeds from repayment of loans                  |     |                              |  1,488,500 |     |            |  5,700,988 |     |             |  7,189,488 |
+| Assets pledged as collateral                      |     |                              |     -2,895 |     |            |    -98,034 |     |             |   -100,929 |
+| Return of assets pledged as collateral            |     |                              |      1,191 |     |            |    145,905 |     |             |    147,096 |
+| Purchase of investments                           |     |                              |    -41,333 |     |            |    -18,582 |     |             |    -59,915 |
+| Dispositions of investments                       |     |                              |      4,914 |     |            |         87 |     |             |      5,001 |
+| Purchases of crypto assets held for investment    |     |                              |    -12,451 |     |            |    -22,731 |     |             |    -35,182 |
+| Dispositions of crypto assets held for investment |     |                              |     54,039 |     |            |     37,886 |     |             |     91,925 |
+| Proceeds from short-term borrowings               |     |                              |          — |     |            |    122,566 |     |             |    122,566 |

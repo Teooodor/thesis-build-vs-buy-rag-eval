@@ -1,0 +1,16 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+<div align='center'>258</div>
+
+{259}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)
+
+#### 13. Fair Value (continued)
+(8) Mortality rates vary by age and by demographic characteristics such as gender. Mortality rate assumptions are based on Company experience. A mortality improvement assumption is also applied. For any given contract, mortality rates vary throughout the period over which cash flows are projected for purposes of valuing the MRBs. For contracts that contain only a GMDB, any increase (decrease) in mortality rates result in an increase (decrease) in the estimated fair value of MRBs. Generally, for contracts that contain both a GMDB and a living benefit (e.g., GMIB, GMWB, GMAB), any increase (decrease) in mortality rates result in a decrease (increase) in the estimated fair value of MRBs.
+
+(9) Base lapse rates are adjusted at the contract level based on a comparison of the actuarially calculated guaranteed values and the current policyholder account value, as well as other factors, such as the applicability of any surrender charges. A dynamic lapse function reduces the base lapse rate when the guaranteed amount is greater than the account value as in the money contracts are less likely to lapse. Lapse rates are also generally assumed to be lower in periods when a surrender charge applies. For any given contract, lapse rates vary throughout the period over which cash flows are projected for purposes of valuing the MRBs.
+
+(10) The utilization rate assumption estimates the percentage of contractholders with GMIBs or a lifetime withdrawal benefit who will elect to utilize the benefit upon becoming eligible. The rates may vary by the type of guarantee, the amount by which the guaranteed amount is greater than the account value, the contract’s withdrawal history and by the age of the policyholder. For any given contract, utilization rates vary throughout the period over which cash flows are projected for purposes of valuing the MRBs.

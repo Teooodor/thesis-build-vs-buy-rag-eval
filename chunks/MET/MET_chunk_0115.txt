@@ -1,0 +1,16 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+|                              |     | December 31, 2025                   |      |     |                          |     |     |            |      |     |                   |      |
+|:-----------------------------|:----|:------------------------------------|-----:|:----|:-------------------------|----:|:----|:-----------|-----:|:----|:------------------|-----:|
+|                              |     | FPBs (1)                            |      |     | Reinsurance Recoverables |     |     | Net Effect 
+ to Pre-tax 
+ Net Income |      |     | Net Effect to OCI |      |
+|                              |     | Increase / (Decrease) (In millions) |      |     |                          |     |     |            |      |     |                   |      |
+| Assumptions (2):             |     |                                     |      |     |                          |     |     |            |      |     |                   |      |
+| Mortality                    |     |                                     |      |     |                          |     |     |            |      |     |                   |      |
+| Effect of an increase by 1%  |     | $                                   | -117 |     | $                        | -25 |     | $          |  135 |     | $                 |  -43 |
+| Effect of a decrease by 1%   |     | $                                   |  122 |     | $                        |  25 |     | $          | -141 |     | $                 |   44 |
+| Morbidity (3)                |     |                                     |      |     |                          |     |     |            |      |     |                   |      |
+| Effect of an increase by 5%  |     | $                                   |  594 |     | $                        |   3 |     | $          | -946 |     | $                 |  355 |
+| Effect of a decrease by 5%   |     | $                                   | -475 |     | $                        |  -3 |     | $          |  822 |     | $                 | -350 |
+| Lapse (4)                    |     |                                     |      |     |                          |     |     |            |      |     |                   |      |

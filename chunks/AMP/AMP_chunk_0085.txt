@@ -1,0 +1,16 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+|                                 |     | December 31, 2025 |   |     |         |       |     |         |    |     |       |       |
+|:--------------------------------|:----|:------------------|:--|:----|:--------|------:|:----|:--------|---:|:----|:------|------:|
+|                                 |     | Level 1           |   |     | Level 2 |       |     | Level 3 |    |     | Total |       |
+|                                 |     | -in millions      |   |     |         |       |     |         |    |     |       |       |
+| Assets                          |     |                   |   |     |         |       |     |         |    |     |       |       |
+| Investments:                    |     |                   |   |     |         |       |     |         |    |     |       |       |
+| Corporate debt securities       |     | $                 | — |     | $       |    71 |     | $       |  — |     | $     |    71 |
+| Syndicated loans                |     |                   | — |     |         | 2,458 |     |         | 89 |     |       | 2,547 |
+| Total investments               |     |                   | — |     |         | 2,529 |     |         | 89 |     |       | 2,618 |
+| Receivables                     |     |                   | — |     |         |    30 |     |         |  — |     |       |    30 |
+| Total assets at fair value      |     | $                 | — |     | $       | 2,559 |     | $       | 89 |     | $     | 2,648 |
+| Liabilities                     |     |                   |   |     |         |       |     |         |    |     |       |       |
+| Debt(1)                         |     | $                 | — |     | $       | 2,585 |     | $       |  — |     | $     | 2,585 |
+| Other liabilities               |     |                   | — |     |         |   159 |     |         |  — |     |       |   159 |

@@ -1,0 +1,23 @@
+[Company: ARCH CAPITAL GROUP LTD. | Ticker: ACGL | Filing: 10-K]
+
+The benchmark return index included weightings to the following indices:
+
+|                                                         |     | % |       |   |
+| ICE BofA 1-10 Year U.S. Corporate Index                 |     |   | 26.70 |   |
+| Yield on 3-5 Year U.S. Treasury Index plus 6%           |     |   | 17.00 |   |
+| ICE BofA 1-10 Year U.S. Treasury Index                  |     |   | 15.00 |   |
+| ICE BofA 0-3 Month U.S. Treasury Index                  |     |   |  3.00 |   |
+| JPM CLOIE Investment Grade                              |     |   |  6.00 |   |
+| ICE BofA 1-5 Year U.K. Gilt Index                       |     |   |  5.25 |   |
+| ICE BofA U.S. High Yield Constrained Index              |     |   |  5.00 |   |
+| ICE BofA U.S. ABS & CMBS Index                          |     |   |  4.70 |   |
+| S&P 500 Total Return Index                              |     |   |  4.50 |   |
+| ICE BofA 3-5 Year US Agency CMO Excluding IO & PO Index |     |   |  3.50 |   |
+| ICE BofA German Government 1-5 Year Index               |     |   |  3.25 |   |
+| ICE BofA German Government 5-7 Year Index               |     |   |  0.60 |   |
+| ICE BofA 1-5 Year Canada Government Index               |     |   |  2.60 |   |
+| ICE BofA 15+ Year Canada Government Index               |     |   |  0.30 |   |
+| ICE BofA 1-5 Year Australia Government Index            |     |   |  1.90 |   |
+| ICE BofA 5-10 Year Australia Government Index           |     |   |  0.45 |   |
+| ICE BofA 1-5 Year Japan Government Index                |     |   |  0.25 |   |
+| Total                                                   |     |   |   100 | % |

@@ -1,0 +1,24 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+| ($ in millions)                             
+ Deferred tax assets:                        |     | June 30, 
+ 2025     |        |     | 2024 |      |
+|:--------------------------------------------|:----|:---------|-------:|:----|:-----|-----:|
+| Inventories                                 |     | $        |     17 |     | $    |   15 |
+| Accrued employee benefits                   |     |          |    152 |     |      |   78 |
+| Derivatives and financial instruments       |     |          |     20 |     |      |    — |
+| Provisions                                  |     |          |     32 |     |      |    9 |
+| Net operating loss carryforwards            |     |          |    708 |     |      |  345 |
+| Tax credit carryforwards                    |     |          |     54 |     |      |   31 |
+| Accruals and other                          |     |          |     64 |     |      |   50 |
+| Total deferred tax assets                   |     |          |  1,047 |     |      |  528 |
+| Valuation allowance                         |     |          |   -664 |     |      | -403 |
+| Net deferred tax assets                     |     |          |    383 |     |      |  125 |
+| Deferred tax liabilities:                   |     |          |        |     |      |      |
+| Property, plant, and equipment              |     |          |   -821 |     |      | -267 |
+| Other intangible assets                     |     |          | -1,655 |     |      | -245 |
+| Derivatives and other financial instruments |     |          |      — |     |      |  -26 |
+| Undistributed foreign earnings              |     |          |   -171 |     |      |  -23 |
+| Total deferred tax liabilities              |     |          | -2,647 |     |      | -561 |
+| Net deferred tax liability                  |     |          | -2,264 |     |      | -436 |
+| Balance sheet location:                     |     |          |        |     |      |      |

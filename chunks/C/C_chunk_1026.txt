@@ -1,0 +1,16 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+The following table provides information about the carrying value of notes carried at fair value, disaggregated by type of risk:
+
+|                         | In billions of dollars |   | December 31, 2025 |     |   | December 31, 2024 |
+|:------------------------|:-----------------------|:--|------------------:|:----|:--|------------------:|
+| Interest rate linked    |                        | $ |              66.9 |     | $ |              58.0 |
+| Foreign exchange linked |                        |   |               0.1 |     |   |               0.1 |
+| Equity linked           |                        |   |              49.6 |     |   |              41.8 |
+| Commodity linked        |                        |   |               7.0 |     |   |               6.9 |
+| Credit linked           |                        |   |               7.1 |     |   |               5.9 |
+| Total                   |                        | $ |             130.7 |     | $ |             112.7 |
+
+The portion of the changes in fair value attributable to changes in Citigroup’s own credit spreads (DVA) is reflected as a component of AOCI while all other changes in fair value are reported in Principal transactions . Changes in the fair value of these liabilities include accrued interest, which is also included in the change in fair value reported in Principal transactions . Certain Non-Structured Liabilities The Company has elected the fair value option for certain non-structured liabilities with fixed and floating interest rates. The Company has elected the fair value option where the interest rate risk of such liabilities may be economically hedged with derivative contracts or the proceeds are used to purchase financial assets that will also be accounted for at fair value through earnings. The elections have been made to mitigate accounting mismatches and to achieve operational simplifications. These positions are reported in Short-term borrowings and Long-term debt on the Company’s Consolidated Balance Sheet. The portion of the changes in fair value attributable to changes in Citigroup’s own credit spreads (i.e., DVA) is reflected as a component of AOCI while all other changes in fair value are reported in Principal transactions . Interest expense on non-structured liabilities is measured based on the contractual interest rates and reported as Interest expense in the Consolidated Statement of Income.
+
+The following table provides information about long-term debt and short-term borrowings carried at fair value:

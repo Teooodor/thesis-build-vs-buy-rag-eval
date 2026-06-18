@@ -1,0 +1,35 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+# PART II
+
+## Item 8. Financial Statements and Supplementary Data
+NOTE 7. Leases, continued
+
+The following table presents information about future lease payments and balances related to operating leases as of December 31, 2025 .
+
+| (Dollars in Millions)                        
+ Maturity of Lease Liabilities                |     | December 2025  
+ Lease Payments |       |
+|:---------------------------------------------|:----|:---------------|------:|
+| 2026                                         |     | $              |    69 |
+| 2027                                         |     |                |    62 |
+| 2028                                         |     |                |    49 |
+| 2029                                         |     |                |    44 |
+| 2030                                         |     |                |    39 |
+| Thereafter                                   |     |                | 1,055 |
+| Total Undiscounted Operating Lease Payments  |     | $              | 1,318 |
+| Less: Imputed Interest                       |     |                |  -772 |
+| Present Value of Operating Lease Liabilities |     | $              |   546 |
+
+| (Dollars in Millions)                                             
+ Balance Sheet Classification                                      |     | 2025 |     |          | 2024 |     |          |
+|:------------------------------------------------------------------|:----|:-----|----:|:---------|:-----|----:|:---------|
+| Right of Use Asset                                                |     | $    | 464 |          | $    | 487 |          |
+| Current Lease Liabilities (Included in Other Current Liabilities) |     |      |  67 |          |      |  73 |          |
+| Long-term Lease Liabilities                                       |     |      | 479 |          |      | 486 |          |
+| Total Operating Lease Liabilities                                 |     | $    | 546 |          | $    | 559 |          |
+| Other Information                                                 |     |      |     |          |      |     |          |
+| Weighted-average Remaining Lease Term for Operating Leases        |     |      |     | 30 years |      |     | 30 years |
+| Weighted-average Discount Rate for Operating Leases               |     |      | 5.1 | %        |      | 5.1 | %        |
+
+Cash Flows

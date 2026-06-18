@@ -1,0 +1,23 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+<div align='center'>236</div>
+
+{236}------------------------------------------------
+
+The following tables present assets and liabilities related to consolidated VIEs, which are included on Citi’s Consolidated Balance Sheet. These assets can only be used to settle obligations of consolidated VIEs. In addition, the assets and liabilities of consolidated VIEs include only third-party balances and exclude intercompany balances that eliminate in consolidation. The liabilities also exclude amounts where creditors or beneficial interest holders have recourse to the general credit of Citigroup.
+
+| In millions of dollars                                                                  
+ Assets of consolidated VIEs to be used to settle obligations of consolidated VIEs       |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:----------------------------------------------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Cash and due from banks                                                                 |     | $            |    105 |     | $    |     65 |
+| Trading account assets                                                                  |     |              |  7,488 |     |      |  6,971 |
+| Investments                                                                             |     |              |  2,724 |     |      |    739 |
+| Loans, net of unearned income                                                           |     |              |        |     |      |        |
+| Consumer                                                                                |     |              | 31,181 |     |      | 32,958 |
+| Corporate                                                                               |     |              | 19,902 |     |      | 21,492 |
+| Loans, net of unearned income                                                           |     | $            | 51,083 |     | $    | 54,450 |
+| Allowance for credit losses on loans                                                    |     |              | -2,142 |     |      | -2,376 |
+| Total loans, net                                                                        |     | $            | 48,941 |     | $    | 52,074 |
+| Other assets                                                                            |     |              |    143 |     |      |    190 |
+| Total assets of consolidated VIEs to be used to settle obligations of consolidated VIEs |     | $            | 59,401 |     | $    | 60,039 |

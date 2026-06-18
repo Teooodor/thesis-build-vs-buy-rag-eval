@@ -1,0 +1,17 @@
+[Company: LOWES COMPANIES INC | Ticker: LOW | Filing: 10-K]
+
+The Company’s performance share units contain performance and service conditions that must be satisfied for an employee to earn the right to benefit from the award, as well as a market condition modifier. The performance condition for these awards continues to be based primarily on the achievement of the Company’s return on invested capital (ROIC) targets. The market condition is based on the Company’s total shareholder return (TSR) compared to the median TSR of companies listed in the S&P 500 Index over a three-yearperformance period. The Company uses a Monte-Carlo simulation to determine the grant date fair value for these awards, which takes into consideration the market price of a share of the Company’s common stock on the date of grant less the present value of dividends expected during the requisite service period, as well as the possible outcomes pertaining to the TSR market condition.
+
+| 59 |
+
+{62}------------------------------------------------
+
+The weighted-average assumptions used in the Monte Carlo simulations for these awards granted in 2024, 2023, and 2022 are as follows:
+
+|                                    |     | Years Ended | January 31, 2025 |      |     |     | February 2, 2024 |      |     |     | February 3, 2023 |      |
+|:-----------------------------------|:----|:------------|-----------------:|-----:|:----|:----|-----------------:|-----:|:----|:----|-----------------:|-----:|
+| Weighted-average assumptions used: |     |             |                  |      |     |     |                  |      |     |     |                  |      |
+| Expected volatility                |     |             |             27.1 |    % |     |     |             29.3 |    % |     |     |             37.1 |    % |
+| Dividend yield                     |     |             |             1.77 |    % |     |     |             2.10 |    % |     |     |             1.58 |    % |
+| Risk-free interest rate            |     |             |             4.49 |    % |     |     |             3.83 |    % |     |     |             2.54 |    % |
+| Expected term, in years            |     |             |                  | 2.83 |     |     |                  | 2.82 |     |     |                  | 2.84 |

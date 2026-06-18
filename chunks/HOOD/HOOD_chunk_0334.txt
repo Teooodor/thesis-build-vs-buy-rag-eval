@@ -1,0 +1,29 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+The table below sets forth contract receivables and liabilities balances for the periods indicated:
+
+|                                          |     | December 31, 2024    |     |     |                      |    |
+|:-----------------------------------------|:----|:---------------------|----:|:----|:---------------------|---:|
+| (in millions)                            |     | Contract Receivables |     |     | Contract Liabilities |    |
+| Beginning of the period, January 1, 2024 |     | $                    |  87 |     | $                    |  4 |
+| End of the period, December 31, 2024     |     |                      | 294 |     |                      | 11 |
+| Changes during the period                |     | $                    | 207 |     | $                    |  7 |
+
+|                                          |     | December 31, 2025    |      |     |                      |    |
+|:-----------------------------------------|:----|:---------------------|-----:|:----|:---------------------|---:|
+| (in millions)                            |     | Contract Receivables |      |     | Contract Liabilities |    |
+| Beginning of the period, January 1, 2025 |     | $                    |  294 |     | $                    | 11 |
+| End of the period, December 31, 2025     |     |                      |  185 |     |                      | 57 |
+| Changes during the period                |     | $                    | -109 |     | $                    | 46 |
+
+The difference between the opening and ending balances of our contract receivables was primarily driven by lower cryptocurrency transaction-based revenues due to decreased trading volumes as well as number of traders and timing differences between our performance and counterparty payments, partially offset by higher options and equities transaction-based revenues.
+
+The difference between the opening and ending balances of our contract liabilities was primarily driven by an increase in Robinhood Gold Subscribers, Robinhood Gold Card users, and TradePMR performance obligations, and timing differences between our performance and customer billing. We recognized all revenue from amounts included in the opening contract liabilities balance for the year end December 31, 2025.
+
+<div align='center'>158</div>
+
+{160}------------------------------------------------
+
+NOTE 6: ALLOWANCE FOR CREDIT LOSSES
+
+Allowance for Credit Losses - Brokerage Related

@@ -1,0 +1,10 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+| Liability for Future Policy Benefits, Life Insurance Segment             |     |   |       |           |     |   |        |            |     |   |       |      |     |   |     |       |     |   |        | December 31, 2025 |
+|:-------------------------------------------------------------------------|:----|:--|------:|----------:|:----|:--|-------:|-----------:|:----|:--|------:|-----:|:----|:--|----:|------:|:----|:--|-------:|------------------:|
+| (in millions of U.S. dollars)                                            |     |   |       | Term Life |     |   |        | Whole Life |     |   |       |  A&H |     |   |     | Other |     |   |        |             Total |
+| Net liability for future policy benefits                                 |     | $ |   769 |           |     | $ |  9,042 |            |     | $ | 3,899 |      |     | $ | 658 |       |     | $ | 14,368 |                   |
+| Deferred profit liability                                                |     |   |   319 |           |     |   |  1,922 |            |     |   |   234 |      |     |   |  77 |       |     |   |  2,552 |                   |
+| Net liability for future policy benefits, before reinsurance recoverable |     |   | 1,088 |           |     |   | 10,964 |            |     |   | 4,133 |      |     |   | 735 |       |     |   | 16,920 |                   |
+| Less: Reinsurance recoverable on future policy benefits                  |     |   |   106 |           |     |   |     48 |            |     |   |   121 |      |     |   |   1 |       |     |   |    276 |                   |
+| Net liability for future policy benefits, after reinsurance recoverable  |     | $ |   982 |           |     | $ | 10,916 |            |     | $ | 4,012 |      |     | $ | 734 |       |     | $ | 16,644 |                   |

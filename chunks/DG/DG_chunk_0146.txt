@@ -1,0 +1,39 @@
+[Company: DOLLAR GENERAL CORP | Ticker: DG | Filing: 10-K]
+
+56
+
+{56}------------------------------------------------
+
+3.Income taxes
+
+The provision (benefit) for income taxes consists of the following:
+
+| ​              
+ (In thousands) 
+ Current:       | ​ 
+ ​ | ​    
+ 2024 
+ ​    |       ​ 
+       ​ | ​ 
+ ​ | ​    
+ 2023 
+ ​    |       ​ 
+       ​ | ​ 
+ ​ | ​    
+ 2022 
+ ​    |       ​ 
+       ​ | ​ 
+ ​ |
+|:---------------|:--|:-----|--------:|:--|:-----|--------:|:--|:-----|--------:|:--|
+| Federal        | ​ | $    | 296,598 | ​ | $    | 324,339 | ​ | $    | 400,752 | ​ |
+| Foreign        | ​ |      |     422 | ​ |      |     880 | ​ |      |     279 | ​ |
+| State          | ​ |      |  47,878 | ​ |      |  59,181 | ​ |      |  63,562 | ​ |
+| ​              | ​ |      | 344,898 | ​ |      | 384,400 | ​ |      | 464,593 | ​ |
+| Deferred:      | ​ | ​    |       ​ | ​ | ​    |       ​ | ​ | ​    |       ​ | ​ |
+| Federal        | ​ |      | -24,547 | ​ |      |  72,769 | ​ |      | 195,529 | ​ |
+| Foreign        | ​ | ​    |       4 | ​ | ​    |    -297 | ​ | ​    |     -24 | ​ |
+| State          | ​ |      |  -5,854 | ​ |      |   1,373 | ​ |      |  40,527 | ​ |
+| ​              | ​ |      | -30,397 | ​ |      |  73,845 | ​ |      | 236,032 | ​ |
+| ​              | ​ | $    | 314,501 | ​ | $    | 458,245 | ​ | $    | 700,625 | ​ |
+
+A reconciliation between actual income taxes and amounts computed by applying the federal statutory rate to income before income taxes is summarized as follows:

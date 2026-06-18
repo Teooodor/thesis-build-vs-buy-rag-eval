@@ -1,0 +1,15 @@
+[Company: F5, INC. | Ticker: FFIV | Filing: 10-K]
+
+• F5 Distributed Cloud CDN. A high-performance, multicloud and edge focused content delivery network ("CDN") solution that allows our customers to efficiently connect, secure, and optimize applications and workloads across multi- and hybrid-cloud environments through efficiently leveraging the integrated tools and technologies in the F5 Distributed Cloud Platform. F5 Distributed Cloud CDN can be purchased with other F5 Distributed Cloud offerings or as a stand-alone service.
+
+• F5 Distributed Cloud App Stack. A SaaS-based solution that provides our customers the ability to deploy and orchestrate applications on a managed Kubernetes platform with centralized management of distributed applications through a single pane of glass. F5 Distributed Cloud App Stack simplifies the management of application deployments as one across on-premises, cloud, and edge locations.
+
+F5 NGINX. Built from the F5 NGINX open-source software that powers hundreds of millions of websites and applications across the world, our F5 NGINX technology suite delivers a lightweight, agile ADC and API connectivity solution
+
+<div align='center'>5</div>
+
+{5}------------------------------------------------
+
+for modern, container-native, micro-services-based applications and APIs. F5 NGINX delivers a range of capabilities including web server, load balancer, proxy, API gateways and caches in packaged software subscription consumption models. F5 NGINX product offerings include the following:
+
+• F5 NGINX Plus. F5 NGINX Plus, our all-in-one, high performance load balancer, web server, content cache, and API gateway for modern applications, is offered as packaged software in a subscription consumption model. F5 NGINX Plus software delivers cloud-native, Kubernetes-friendly solutions that drive mission-critical applications and APIs with scalability, visibility, security, and governance . F5 NGINX Plus can be easily integrated into enterprise application workflows and CI/CD pipelines, as well as automation frameworks and ecosystems. F5 NGINX Plus is lightweight and can be used as a per-application ADC, but also scalable and performant enough for an enterprise’s largest and most critical applications. F5 NGINX Plus is also offered as a fully managed native service on the Microsoft Azure Cloud allowing teams to lift-and-shift their applications to the cloud with no configuration change removing the operational burden of self-managed instances from teams.

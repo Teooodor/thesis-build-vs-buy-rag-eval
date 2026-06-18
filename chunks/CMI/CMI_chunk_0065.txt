@@ -1,0 +1,26 @@
+[Company: CUMMINS INC | Ticker: CMI | Filing: 10-K]
+
+| Segment       |     | U.S. Facilities                      |     | Facilities Outside the U.S.                      |
+| Engine        |     | Indiana:Columbus                     |     | Brazil:Sao Paulo                                 |
+|               |     | New York:Lakewood                    |     | India:Phaltan                                    |
+|               |     | North Carolina:Whitakers             |     | Mexico:San Luis Potosi                           |
+|               |     |                                      |     | U.K.:Darlington                                  |
+| Components    |     | Indiana:Columbus                     |     | Brazil:Sao Paulo                                 |
+|               |     | North Carolina:Fletcher, Laurinburg  |     | China:Wuxi                                       |
+|               |     | South Carolina:Charleston, York      |     | India:Phaltan                                    |
+|               |     | Wisconsin:Mineral Point              |     | Italy:Cameri                                     |
+|               |     |                                      |     | Mexico:Ciudad Juarez, Monterrey, San Luis Potosi |
+|               |     |                                      |     | Netherlands:Roermond                             |
+|               |     |                                      |     | Sweden:Lindesberg                                |
+|               |     |                                      |     | U.K.:Darlington, Huddersfield                    |
+| Power Systems |     | Indiana:Elkhart, Seymour             |     | Brazil:Sao Paulo                                 |
+|               |     | Minnesota:Fridley                    |     | China:Wuhan, Wuxi                                |
+|               |     | New Mexico:Clovis                    |     | India:Ahmednagar, Phaltan, Pune, Ranjangaon      |
+|               |     | Wisconsin:Kenosha                    |     | Mexico:San Luis Potosi                           |
+|               |     |                                      |     | Romania:Craiova                                  |
+|               |     |                                      |     | U.K.:Daventry                                    |
+| Accelera      |     | Indiana:Columbus                     |     | Belgium:Oevel                                    |
+|               |     | Minnesota:Fridley                    |     | Canada:Mississauga                               |
+|               |     | North Carolina:Fletcher, Forest City |     | China:Tianjin                                    |
+|               |     |                                      |     | Germany:Herten                                   |
+|               |     |                                      |     | Spain:Guadalajara                                |

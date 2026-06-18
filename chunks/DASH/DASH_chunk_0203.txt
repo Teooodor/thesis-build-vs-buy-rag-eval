@@ -1,0 +1,19 @@
+[Company: DoorDash, Inc. | Ticker: DASH | Filing: 10-K]
+
+Accumulated Other Comprehensive Income (Loss)
+
+Accumulated other comprehensive income (loss) primarily consists of foreign currency translation adjustments and unrealized gains and losses on available-for-sale marketable securities. The financial statements of the Company’s non-U.S. subsidiaries are translated from their functional currency, which is typically the local currency, into U.S. dollars. Assets and liabilities are translated at period end rates of exchange, and revenue and expenses are translated using average monthly exchange rates. The resulting gain or loss is included in accumulated other comprehensive income (loss) on the consolidated balance sheets.
+
+Available-for-sale securities are reported at fair value, with unrealized gains and losses included as a separate component of stockholders’ equity within accumulated other comprehensive income (loss).
+
+Stock-Based Compensation
+
+The fair value of restricted stock and RSUs is estimated based on the fair value of the Company’s common stock on the date of grant. With the exception of the CEO Performance Award (as discussed further in Note 11 - "Common Stock"), the Company only granted RSUs that vest upon the satisfaction of a service-based vesting condition and the compensation expense for these RSUs is recognized on a straight-line basis over the requisite service period.
+
+For the CEO Performance Award, which includes a market-based condition, the fair value of the award was determined using a Monte Carlo simulation model. The associated stock-based compensation is recorded over the derived service period, using the accelerated attribution method. If the stock price goals are met sooner than the derived service period, the Company will adjust the stock-based compensation expense to reflect the cumulative expense associated with the vested award. Provided that Tony Xu continues to be the Chief Executive Officer of the Company, stock-based compensation expense is recognized over the requisite service period, regardless of whether the stock price goals are achieved.
+
+The Company records forfeitures when they occur for all share-based payment awards.
+
+Income Taxes
+
+The Company accounts for income taxes using the asset and liability method. Under this method, deferred income tax assets and liabilities are recorded based on the estimated future tax effects of differences between the financial statement and income tax basis of existing assets and liabilities. These differences are measured using the enacted statutory tax rates that are expected to apply for the years in which differences are expected to reverse. The Company recognizes the effect on deferred income taxes of a change in tax rates in the period that includes the enactment date.

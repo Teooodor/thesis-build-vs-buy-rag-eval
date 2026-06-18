@@ -1,0 +1,25 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+| Company/Facility Type(a)/Facility Name/           
+ Ownership Percentage                              |     | Location                  |     |            | Nameplate      
+ Capacity (KWs) |
+| Thurlow                                           |     | Tallassee, AL             |     |     81,000 |                |
+| Weiss                                             |     | Leesburg, AL              |     |     87,750 |                |
+| Yates                                             |     | Tallassee, AL             |     |     47,000 |                |
+| Total Hydro                                       |     |                           |     |  1,668,079 |                |
+| Cogeneration                                      |     |                           |     |            |                |
+| Lowndes County                                    |     | Burkeville, AL            |     |    104,800 |                |
+| Theodore                                          |     | Theodore, AL              |     |    236,418 |                |
+| Washington County                                 |     | Washington County, AL     |     |    123,428 |                |
+| Total Cogeneration                                |     |                           |     |    464,646 |                |
+| Total Alabama Power Generating Capacity           |     |                           |     | 13,822,077 |                |
+| Georgia Power                                     |     |                           |     |            |                |
+| Natural Gas                                       |     |                           |     |            |                |
+| Combined Cycle:                                   |     |                           |     |            |                |
+| McDonough-Atkinson Units 4 through 6              |     | Atlanta, GA               |     |  2,520,000 |                |
+| McIntosh Units 10 and 11                          |     | Effingham County, GA      |     |  1,318,920 |                |
+| Combustion Turbine:                               |     |                           |     |            |                |
+| McDonough Unit 3                                  |     | Atlanta, GA               |     |     78,800 |                |
+| McIntosh Units 1 through 8                        |     | Effingham County, GA      |     |    640,000 |                |
+| McManus                                           |     | Brunswick, GA             |     |    481,700 |                |
+| Robins                                            |     | Warner Robins, GA         |     |    158,400 |                |

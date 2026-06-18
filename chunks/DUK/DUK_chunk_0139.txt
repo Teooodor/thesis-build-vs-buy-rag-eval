@@ -1,0 +1,14 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+| Operating Income                                         |     |                          |   7,813 |      |     |   |   7,156 |      |     |          |    657 |
+| Other Income and Expenses, net                           |     |                          |     622 |      |     |   |     528 |      |     |          |     94 |
+| Interest Expense                                         |     |                          |   2,132 |      |     |   |   2,006 |      |     |          |    126 |
+| Income Before Income Taxes                               |     |                          |   6,303 |      |     |   |   5,678 |      |     |          |    625 |
+| Income Tax Expense                                       |     |                          |     862 |      |     |   |     820 |      |     |          |     42 |
+| Less: Net Income Attributable to Noncontrolling Interest |     |                          |     104 |      |     |   |      88 |      |     |          |     16 |
+| Segment Income                                           |     | $                        |   5,337 |      |     | $ |   4,770 |      |     | $        |    567 |
+| Duke Energy Carolinas GWh sales                          |     |                          |  92,889 |      |     |   |  91,096 |      |     |          |  1,793 |
+| Duke Energy Progress GWh sales                           |     |                          |  71,376 |      |     |   |  69,059 |      |     |          |  2,317 |
+| Duke Energy Florida GWh sales                            |     |                          |  43,003 |      |     |   |  43,846 |      |     |          |   -843 |
+| Duke Energy Ohio GWh sales                               |     |                          |  24,354 |      |     |   |  23,982 |      |     |          |    372 |
+| Duke Energy Indiana GWh sales                            |     |                          |  32,386 |      |     |   |  30,685 |      |     |          |  1,701 |

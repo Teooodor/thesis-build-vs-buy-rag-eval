@@ -1,0 +1,20 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+<div align='center'>F-13</div>
+
+{94}------------------------------------------------
+
+#### EQUINIX, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS - (Continued)
+between an agreed upon rate at inception and the prevailing benchmark rate at settlement. It effectively fixes the benchmark rate component of an upcoming debt issuance. The interest rate lock transactions are designated as cash flow hedges, with all changes in value recorded in other comprehensive income (loss). Subsequent to settlement, amounts in other comprehensive income (loss) are amortized to interest expense over the term of the interest rate locks.
+
+When two or more derivative instruments in combination are jointly designated as a cash flow hedging instrument, they are treated as a single instrument. For hedge relationships that are discontinued because the forecasted transaction is not expected to occur according to the original strategy, any related derivative amounts recorded in other comprehensive income (loss) are immediately recognized in earnings.
+
+We classify cash flows from derivative instruments designated as cash flow hedges in the same category as the cash flows from the item being hedged.
+
+Net Investment Hedges
+
+We use cross-currency swaps, which we designate as net investment hedges, to hedge the currency exposure associated with our net investment in our foreign subsidiaries. We use the spot method to assess effectiveness of cross-currency interest rate swaps that are designated as net investment hedges, whereby the change in fair value due to foreign currency exchange spot rates is recorded in other comprehensive income (loss) and the change in fair value of the excluded component is recorded in other comprehensive income (loss) and amortized to interest expense through the swap accrual process.
+
+Occasionally, we also use foreign exchange forward contracts, which we designate as net investment hedges, to hedge against the effect of foreign exchange rate fluctuations on a portion of our net investment in foreign subsidiaries. We use the spot method to assess hedge effectiveness and recognize fair value changes from spot rates in other comprehensive income (loss). We exclude forward points from the assessment of hedge effectiveness and amortize the initial value of the excluded component through interest expense. The difference between fair value changes from the excluded component and the amount amortized is recognized in other comprehensive income (loss).

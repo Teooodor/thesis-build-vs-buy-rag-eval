@@ -1,0 +1,18 @@
+[Company: Motorola Solutions, Inc. | Ticker: MSI | Filing: 10-K]
+
+|                                     |     |                    2025 |      |   |     |                    2024 |      |   |                    2023 |      |   |
+|                                     |     | Performance Stock Units |      |   |     | Performance Stock Units |      |   | Performance Stock Units |      |   |
+| Expected volatility of common stock |     |                         | 24.9 | % |     |                         | 21.7 | % |                         | 25.1 | % |
+| Expected volatility of the S&P 500  |     |                         | 29.8 | % |     |                         | 30.8 | % |                         | 33.3 | % |
+| Risk-free interest rate             |     |                         |  3.9 | % |     |                         |  4.3 | % |                         |  4.6 | % |
+| Dividend yield                      |     |                         |  1.1 | % |     |                         |  1.1 | % |                         |  1.4 | % |
+
+The Company uses the implied volatility for traded options on the Company’s stock as the expected volatility assumption in the valuation of stock options, performance options, MSUs, and PSUs. The selection of the implied volatility approach was based upon the availability of actively-traded options on the Company’s stock and the Company’s assessment that implied volatility is more representative of future stock price trends than historical volatility. At the conclusion of each three-year PSU and performance option cycle, the Company uses the historical volatility as the expected volatility to calculate the actual TSR compared to the S&P 500.
+
+The risk-free interest rate assumption is based upon the average daily closing rates during the year for U.S. treasury notes that have a life which approximates the expected life of the grant. The dividend yield assumption is based on the Company’s future expectation of dividend payouts. The expected life represents the average of the contractual term of the options and the weighted average vesting period for all option tranches.
+
+The Company has applied forfeiture rates, estimated based on historical data, of 10% to the stock option fair values calculated by the Black-Scholes option pricing model and 15% to RSUs. These estimated forfeiture rates are applied to grants based on their remaining vesting term and may be revised in subsequent periods if actual forfeitures differ from these estimates.
+
+90
+
+{90}------------------------------------------------

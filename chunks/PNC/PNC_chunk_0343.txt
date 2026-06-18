@@ -1,0 +1,27 @@
+[Company: PNC FINANCIAL SERVICES GROUP, INC. | Ticker: PNC | Filing: 10-K]
+
+Variable Interest Entities
+
+A VIE is a corporation, partnership, LLC, or any other legal structure used to conduct activities or hold assets generally that either:
+
+• Does not have equity investors with voting rights that can directly or indirectly make decisions about the entity’s most significant economic activities through those voting rights or similar rights, or
+
+• Has equity investors that do not provide sufficient equity for the entity to finance its activities without additional subordinated financial support.
+
+A VIE often holds financial assets, including loans or receivables, real estate or other property.
+
+VIEs are assessed for consolidation under ASC 810 – Consolidation when we hold a variable interest in these entities. We consolidate a VIE if we are its primary beneficiary. The primary beneficiary of a VIE is determined to be the party that meets both of the following criteria: (i) has the power to make decisions that most significantly affect the economic performance of the VIE; and (ii) has the obligation to absorb losses or the right to receive benefits that in either case could potentially be significant to the VIE. Upon consolidation of a VIE, we recognize all of the VIE’s assets, liabilities and noncontrolling interests on our Consolidated Balance Sheet. On a quarterly basis, we determine whether any changes occurred requiring a reassessment of whether we are the primary beneficiary of an entity.
+
+See Note 4 Loan Sale and Servicing Activities and Variable Interest Entities for information about VIEs that we consolidate as well as those that we do not consolidate but in which we hold a significant variable interest.
+
+Mortgage Servicing Rights
+
+We provide servicing under various loan servicing contracts for commercial and residential loans. These contracts are either purchased in the open market or retained as part of a loan securitization or loan sale. All acquired or originated servicing rights are initially measured at fair value. Fair value is based on the present value of the expected future net cash flows, including assumptions as to:
+
+• Deposit balances and interest rates for escrow and commercial reserve earnings,
+
+• Discount rates,
+
+• Estimated prepayment speeds, and
+
+• Estimated servicing costs.

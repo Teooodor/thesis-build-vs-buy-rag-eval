@@ -1,0 +1,16 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+#### Networking at Scale for the AI Center
+The rapid expansion of generative, agentic, and physical AI computing and distributed applications is blurring the lines between frontend and backend AI, Cloud, and Data Centers. Modern workloads are both data- and compute-intensive and place significant demands on the underlying network. For instance, a typical AI job involves large, sparse matrix math, distributed across hundreds or thousands of AI accelerators (XPU, GPU, TPU, etc.) with intense computations for a period of time. This type of workload requires a high-bandwidth, scalable, lossless, and power-efficient network, based on open standards, to eliminate operational costs and complexities associated with proprietary approaches.
+
+<div align='center'>2</div>
+
+{6}------------------------------------------------
+
+As a pioneer of leaf and spine networking for cloud and data centers, Arista’s "AI Center" now delivers a unified, data-driven network architecture that integrates distinct connectivity layers to optimize time-to-first-job, AI job completion times, and XPU utilization/efficiency. This strategy addresses the massive bandwidth and traffic fidelity requirements of AI workloads through three specific domains:
+
+• Scale Up: Currently dominated by proprietary technologies, this domain involves high-bandwidth, low-latency interconnects linking multiple XPUs within a single rack. We believe Scale Up represents a future incremental opportunity as the market shifts toward open standards like Ethernet for Scale Up Networks (ESUN).
+
+• Scale Out: This network connects XPUs across multiple racks to support massive training or inferencing clusters. The industry trend toward replacing legacy, proprietary approaches, such as InfiniBand, with Ethernet, as defined by the Ultra Ethernet Consortium, creates an opportunity for us to gain share while enabling customers to scale from thousands to a million XPUs and beyond.
+
+• Scale Across: Power and space constraints, along with the need for AI inference closer to the edge, are driving the need for distributed clusters spread across large geographic distances. Our Scale Across solutions deliver the capabilities necessary to enable long-distance routed access while accounting for factors such as packet loss and delays, as well as data security on the wire.

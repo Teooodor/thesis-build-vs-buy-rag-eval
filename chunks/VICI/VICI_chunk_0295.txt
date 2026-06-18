@@ -1,0 +1,14 @@
+[Company: VICI PROPERTIES INC. | Ticker: VICI | Filing: 10-K]
+
+| ($ In thousands)                 |     | December 31, 2025 |     |               |     |                  |            |     |                   |            |
+|:---------------------------------|:----|:------------------|:----|:--------------|:----|:-----------------|-----------:|:----|:------------------|-----------:|
+| Description of Debt              |     | Maturity          |     | Interest Rate |     | Principal Amount |            |     | Carrying Value(1) |            |
+| Revolving Credit Facility        |     |                   |     |               |     |                  |            |     |                   |            |
+| USD Borrowings(2)                |     | February 3, 2029  |     | SOFR +0.85%   |     | $                |          — |     | $                 |          — |
+| CAD Borrowings(2)                |     | February 3, 2029  |     | CORRA +0.85%  |     |                  |    120,219 |     |                   |    120,219 |
+| GBP Borrowings(2)                |     | February 3, 2029  |     | SONIA +0.85%  |     |                  |     22,234 |     |                   |     22,234 |
+| MGM Grand/Mandalay Bay CMBS Debt |     | March 5, 2032     |     | 3.558%        |     |                  |  3,000,000 |     |                   |  2,827,515 |
+| 2026 Maturities                  |     |                   |     |               |     |                  |            |     |                   |            |
+| 4.500% Notes                     |     | September 1, 2026 |     | 4.500%        |     |                  |    500,000 |     |                   |    496,596 |
+| 4.250% Notes                     |     | December 1, 2026  |     | 4.250%        |     |                  |  1,250,000 |     |                   |  1,247,385 |
+| 2027 Maturities                  |     |                   |     |               |     |                  |            |     |                   |            |

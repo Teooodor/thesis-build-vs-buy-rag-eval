@@ -1,0 +1,5 @@
+[Company: Corteva, Inc. | Ticker: CTVA | Filing: 10-K]
+
+| 101.LAB |     | Inline XBRL Taxonomy Extension Label Linkbase Document                                                                                                                                                                                                                                                                                                 |
+| 101.PRE |     | Inline XBRL Taxonomy Extension Presentation Linkbase Document                                                                                                                                                                                                                                                                                          |
+| 104     |     | Cover Page Interactive Data File – The Cover Page XBRL tags are embedded within the Inline XBRL document (included in Exhibit 101.INS)                                                                                                                                                                                                                 |

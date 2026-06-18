@@ -1,0 +1,8 @@
+[Company: AMEREN CORP | Ticker: AEE | Filing: 10-K]
+
+| Deferred taxes:                                 |     |                 |      |     |                 |     |     |       |     |     |        |      |
+| Federal                                         |     |                 |  102 |     |                 | 123 |     |       |  35 |     |        |  260 |
+| State                                           |     |                 |    9 |     |                 |  71 |     |       | -10 |     |        |   70 |
+| Amortization of excess deferred income taxes    |     |                 |  -80 |     |                 | -17 |     |       |  -1 |     |        |  -98 |
+| Amortization of deferred investment tax credits |     |                 |   -3 |     |                 |   — |     |       |   — |     |        |   -3 |
+| Total income tax expense (benefit)              |     | $               |   -8 |     | $               | 209 |     | $     | -18 |     | $      |  183 |

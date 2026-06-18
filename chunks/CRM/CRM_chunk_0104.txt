@@ -1,0 +1,27 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+<div align='center'>42</div>
+
+{43}------------------------------------------------
+
+The following table sets forth selected balance sheet data and other metrics for each of the periods indicated (in millions, except remaining performance obligation, which is presented in billions):
+
+|                                                       |     | As of | January 31, 2026 |     |   | January 31, 2025 |
+|:------------------------------------------------------|:----|:------|-----------------:|:----|:--|-----------------:|
+| Cash, cash equivalents and marketable securities      |     | $     |            9,565 |     | $ |           14,032 |
+| Unearned revenue                                      |     |       |           24,317 |     |   |           20,743 |
+| Remaining performance obligation                      |     |       |             72.4 |     |   |             63.4 |
+| Principal due on our outstanding debt obligations (1) |     |       |           14,500 |     |   |            8,500 |
+
+(1) Amounts do not include operating or financing lease obligations.
+
+Remaining performance obligation represents contracted revenue that has not yet been recognized, which includes unearned revenue and unbilled amounts that will be recognized as revenue in future periods.
+
+#### Fiscal Year Ended January 31, 2026 and 2025
+
+#### Revenues
+|                                 | (in millions) | Fiscal Year Ended January 31, |   2026 |     |   |   2025 |     | Variance | Dollars |     |     | Percent |   |
+|:--------------------------------|:--------------|:------------------------------|-------:|:----|:--|-------:|:----|:---------|--------:|:----|:----|--------:|:--|
+| Subscription and support        |               | $                             | 39,388 |     | $ | 35,679 |     | $        |   3,709 |     |     |      10 | % |
+| Professional services and other |               |                               |  2,137 |     |   |  2,216 |     |          |     -79 |     |     |      -4 |   |
+| Total revenues                  |               | $                             | 41,525 |     | $ | 37,895 |     | $        |   3,630 |     |     |      10 | % |

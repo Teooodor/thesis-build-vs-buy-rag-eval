@@ -1,0 +1,15 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Certain blockchain protocols, such as Ethereum and Solana, rely on staking to validate blockchain transactions, an essential operation to these protocols’ operations and an alternative consensus
+
+<div align='center'>9</div>
+
+{10}------------------------------------------------
+
+mechanism to mining. Network participants can designate a certain amount of their crypto assets on the network to validate transactions and earn rewards. Today, many users choose to outsource the technical processes involved in staking by staking through a service provider.
+
+We provide an onchain staking service, which allows our customers to stake their assets with a few clicks. Our customers maintain full ownership of their crypto assets while earning staking rewards. Customers who stake their assets receive rewards, paid out by applicable blockchain protocols, in the form of the network’s crypto asset. The rewards rates, expressed as an annual percentage yield, vary by asset. In return for the services we provide, we earn a fixed percentage commission on all staking rewards received.
+
+Because staking rewards depend on the relevant protocol and network conditions, the estimated rewards rate for each asset made available for staking is displayed on our website and through our platform, and is calculated by periodically consulting onchain data to determine the total amount. We only facilitate staking of a consumer’s crypto assets in response to a direct instruction from that consumer, and the staked crypto assets remain the property of the consumer and in our custody while staked. According to certain protocol rules, staked crypto assets cannot be sold or transferred while they remain staked, and we do not use or allocate consumers’ staked crypto assets for any other purpose.
+
+Subject to jurisdiction, we support eight staking assets through our platform for consumers as of December 31, 2025: Cardano (ADA), Avalanche (AVAX), Cosmos (ATOM), Polkadot (DOT), Ethereum (ETH), MATIC (POL), Solana (SOL), and Tezos (XTZ). As of December 31, 2025, approximately $7.5 billion worth of these assets were held on behalf of individual consumers staked through our platform, as measured in U.S. dollar equivalents.

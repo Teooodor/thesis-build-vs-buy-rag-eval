@@ -1,0 +1,25 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+<div align='center'>132</div>
+
+{132}------------------------------------------------
+
+A summary of the status of the Company’s non-vested Subsidiary Awards is provided below:
+
+| Nonvested, January 1, 2023   |     | Subsidiary Award Stock Options 
+ (in thousands)                 |      — |     | Weighted Average Grant Date Fair Value |    — |
+|:-----------------------------|:----|:-------------------------------|-------:|:----|:---------------------------------------|-----:|
+| Granted                      |     |                                |  8,102 |     | $                                      | 3.66 |
+| Vested                       |     |                                | -2,305 |     | $                                      | 3.69 |
+| Forfeited                    |     |                                |   -731 |     | $                                      | 3.69 |
+| Nonvested, December 31, 2023 |     |                                |  5,066 |     | $                                      | 3.65 |
+| Granted                      |     |                                |  1,780 |     | $                                      | 3.19 |
+| Vested                       |     |                                | -1,898 |     | $                                      | 3.65 |
+| Forfeited                    |     |                                | -1,535 |     | $                                      | 3.66 |
+| Nonvested, December 31, 2024 |     |                                |  3,413 |     | $                                      | 3.41 |
+| Granted                      |     |                                |    527 |     | $                                      | 3.20 |
+| Vested                       |     |                                | -2,082 |     | $                                      | 3.47 |
+| Forfeited                    |     |                                |   -588 |     | $                                      | 3.43 |
+| Nonvested, December 31, 2025 |     |                                |  1,270 |     | $                                      | 3.21 |
+
+The following summarizes the weighted average inputs used in the Black-Scholes model to value the Subsidiary Awards granted during the years ended December 31, 2025, 2024 and 2023:

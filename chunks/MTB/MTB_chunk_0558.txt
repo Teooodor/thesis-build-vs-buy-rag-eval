@@ -1,0 +1,17 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+|                                                                            | (Dollars in millions) | Year Ended December 31, |   2025 |     |   |   2024 |     |   |  2023 |
+|:---------------------------------------------------------------------------|:----------------------|:------------------------|-------:|:----|:--|-------:|:----|:--|------:|
+| Cash flows from operating activities                                       |                       |                         |        |     |   |        |     |   |       |
+| Net income                                                                 |                       | $                       |  2,851 |     | $ |  2,588 |     | $ | 2,741 |
+| Adjustments to reconcile net income to net cash from operating activities: |                       |                         |        |     |   |        |     |   |       |
+| Equity in undistributed income of subsidiaries                             |                       |                         |   -280 |     |   | -1,438 |     |   |  -847 |
+| Provision for deferred income taxes                                        |                       |                         |    -26 |     |   |     -8 |     |   |    -5 |
+| Net change in accrued income and expense                                   |                       |                         |     55 |     |   |     -5 |     |   |    32 |
+| Net cash from operating activities                                         |                       |                         |  2,600 |     |   |  1,137 |     |   | 1,921 |
+| Cash flows from investing activities                                       |                       |                         |        |     |   |        |     |   |       |
+| Net investment in consolidated subsidiaries                                |                       |                         |      — |     |   |    -30 |     |   |    -1 |
+| Advances to consolidated subsidiaries                                      |                       |                         |   -750 |     |   | -2,000 |     |   |     — |
+| Other, net                                                                 |                       |                         |     93 |     |   |    -64 |     |   |   -41 |
+| Net cash from investing activities                                         |                       |                         |   -657 |     |   | -2,094 |     |   |   -42 |
+| Cash flows from financing activities                                       |                       |                         |        |     |   |        |     |   |       |

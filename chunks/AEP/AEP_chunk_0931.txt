@@ -1,0 +1,24 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+<div align='center'>308</div>
+
+{320}------------------------------------------------
+
+Monte Carlo Valuation
+
+AEP engages a third-party for a Monte Carlo valuation to calculate the fair value of the total shareholder return metric for the performance shares awarded during and after 2017. The valuations use a lattice model and the expected volatility assumptions used were the historical volatilities for AEP and the members of their peer group. The assumptions used in the Monte Carlo valuations were as follows:
+
+|                                 |     | Years Ended December 31, |       |      |     |      |       |      |     |      |       |      |
+| Assumptions                     |     |                     2025 |       |      |     | 2024 |       |      |     | 2023 |       |      |
+| Valuation Period (in years) (a) |     |                          |       | 2.86 |     |      |       | 2.85 |     |      |       | 2.87 |
+| Expected Volatility Minimum     |     |                          | 18.86 |    % |     |      | 18.79 |    % |     |      | 21.23 |    % |
+| Expected Volatility Maximum     |     |                          | 46.96 |    % |     |      | 33.29 |    % |     |      | 39.00 |    % |
+| Expected Volatility Average     |     |                          | 23.26 |    % |     |      | 22.34 |    % |     |      | 25.35 |    % |
+| Dividend Rate (b)               |     |                          |     — |    % |     |      |     — |    % |     |      |     — |    % |
+| Risk Free Rate                  |     |                          |  4.28 |    % |     |      |  4.43 |    % |     |      |  4.32 |    % |
+
+(a) Period from award date to vesting date.
+
+(b) Equivalent to reinvesting dividends.
+
+Restricted Stock Units and Unrestricted Shares

@@ -1,0 +1,12 @@
+[Company: ONEOK INC /NEW/ | Ticker: OKE | Filing: 10-K]
+
+|                              |     | December 31, 2024    |     |     |         |     |     |         |   |     |               |     |     |             |     |     |             |    |
+|:-----------------------------|:----|:---------------------|----:|:----|:--------|----:|:----|:--------|:--|:----|:--------------|----:|:----|:------------|----:|:----|:------------|---:|
+|                              |     | Level 1              |     |     | Level 2 |     |     | Level 3 |   |     | Total - Gross |     |     | Netting (a) |     |     | Total - Net |    |
+|                              |     | -Millions of dollars |     |     |         |     |     |         |   |     |               |     |     |             |     |     |             |    |
+| Derivative assets            |     |                      |     |     |         |     |     |         |   |     |               |     |     |             |     |     |             |    |
+| Commodity contracts          |     | $                    |  41 |     | $       |  34 |     | $       | — |     | $             |  75 |     | $           | -72 |     | $           |  3 |
+| Total derivative assets      |     | $                    |  41 |     | $       |  34 |     | $       | — |     | $             |  75 |     | $           | -72 |     | $           |  3 |
+| Derivative liabilities       |     |                      |     |     |         |     |     |         |   |     |               |     |     |             |     |     |             |    |
+| Commodity contracts          |     | $                    | -40 |     | $       | -46 |     | $       | — |     | $             | -86 |     | $           |  81 |     | $           | -5 |
+| Total derivative liabilities |     | $                    | -40 |     | $       | -46 |     | $       | — |     | $             | -86 |     | $           |  81 |     | $           | -5 |

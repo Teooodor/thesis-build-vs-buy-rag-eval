@@ -1,0 +1,16 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+| TABLE 37:  Home Equity Portfolio Loans Outstanding by Refreshed FICO Score 
+ As of December 31 ($ in millions)                                          
+ Senior Liens:                                                              |     | 2025        
+ Outstanding |       |     | % of Total |     |   |     | 2024        
+ Outstanding |       |     | % of Total |     |   |
+|:---------------------------------------------------------------------------|:----|:------------|------:|:----|:-----------|----:|:--|:----|:------------|------:|:----|:-----------|----:|:--|
+| FICO ≤ 659                                                                 |     | $           |    95 |     |            |   2 | % |     | $           |   111 |     |            |   3 | % |
+| FICO 660-719                                                               |     |             |   159 |     |            |   3 |   |     |             |   160 |     |            |   4 |   |
+| FICO ≥ 720                                                                 |     |             | 1,099 |     |            |  23 |   |     |             | 1,013 |     |            |  24 |   |
+| Total senior liens                                                         |     | $           | 1,353 |     |            |  28 | % |     | $           | 1,284 |     |            |  31 | % |
+| Junior Liens:                                                              |     |             |       |     |            |     |   |     |             |       |     |            |     |   |
+| FICO ≤ 659                                                                 |     |             |   276 |     |            |   6 |   |     |             |   242 |     |            |   6 |   |
+| FICO 660-719                                                               |     |             |   579 |     |            |  12 |   |     |             |   521 |     |            |  12 |   |
+| FICO ≥ 720                                                                 |     |             | 2,638 |     |            |  54 |   |     |             | 2,141 |     |            |  51 |   |

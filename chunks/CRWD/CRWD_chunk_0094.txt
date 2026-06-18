@@ -1,0 +1,25 @@
+[Company: CrowdStrike Holdings, Inc. | Ticker: CRWD | Filing: 10-K]
+
+The terms of many open source licenses have not been interpreted by U.S. courts, and there is a risk that these licenses could be construed in ways that could impose unanticipated conditions or restrictions on our ability to commercialize products and subscriptions incorporating such software. Moreover, we cannot assure you that our processes for controlling our use of open source software in our products and subscriptions will be effective. From time to time, we may face claims from third parties asserting ownership of, or demanding release of, the open source software or derivative works that we developed using such software (which could include our proprietary source code), or otherwise seeking to enforce the terms of the applicable open source license. These claims could result in litigation. Litigation could be costly for us to defend, have a negative effect on our results of operations and financial condition or require us to devote additional research and development resources to change our solutions. Responding to any infringement or noncompliance claim by an open source vendor, regardless of its validity, discovering certain open source software code in our Falcon platform, or a finding that we have breached the terms of an open source software license, could harm our business, results of operations and financial condition, by, among other things:
+
+• resulting in time-consuming and costly litigation;
+
+• diverting management’s time and attention from developing our business;
+
+• requiring us to pay monetary damages or enter into royalty and licensing agreements that we would not normally find acceptable;
+
+• causing delays in the deployment of our Falcon platform or service offerings to our customers;
+
+• requiring us to stop offering certain services or features of our Falcon platform;
+
+<div align='center'>43</div>
+
+{44}------------------------------------------------
+
+• requiring us to redesign certain components of our Falcon platform using alternative non-infringing or non-open source technology, which could require significant effort and expense;
+
+• requiring us to disclose our software source code and the detailed program commands for our software; and
+
+• requiring us to satisfy indemnification obligations to our customers.
+
+We utilize AI, which could expose us to liability or adversely affect our business.

@@ -1,0 +1,24 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| December 31,                               
+ Dollars in millions                        
+ ASSETS                                     |     | 2025 |        |     | 2024 |        |
+|:-------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Cash and due from banks                    |     | $    |  4,868 |     | $    |  5,149 |
+| Short-term investments                     |     |      |     28 |     |      |     26 |
+| Other investments                          |     |      |    119 |     |      |     96 |
+| Loans to:                                  |     |      |        |     |      |        |
+| Banks                                      |     |      |    300 |     |      |    300 |
+| Nonbank subsidiaries                       |     |      |      — |     |      |      — |
+| Total loans                                |     |      |    300 |     |      |    300 |
+| Investment in subsidiaries:                |     |      |        |     |      |        |
+| Banks                                      |     |      | 19,075 |     |      | 16,770 |
+| Nonbank subsidiaries                       |     |      |    914 |     |      |    888 |
+| Total investment in subsidiaries           |     |      | 19,989 |     |      | 17,658 |
+| Accrued income and other assets            |     |      |    756 |     |      |    777 |
+| Total assets                               |     | $    | 26,060 |     | $    | 24,006 |
+| LIABILITIES                                |     |      |        |     |      |        |
+| Accrued expense and other liabilities      |     | $    |    573 |     | $    |    536 |
+| Long-term debt due to:                     |     |      |        |     |      |        |
+| Subsidiaries                               |     |      |    447 |     |      |    444 |
+| Unaffiliated companies(a)                  |     |      |  4,659 |     |      |  4,850 |

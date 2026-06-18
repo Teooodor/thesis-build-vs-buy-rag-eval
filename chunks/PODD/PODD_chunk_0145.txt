@@ -1,0 +1,20 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+<div align='center'>61</div>
+
+{61}------------------------------------------------
+
+Financial Instruments Measured at Fair Value on a Recurring Basis
+
+The following tables provide a summary of financial instruments that are measured at fair value on a recurring basis:
+
+|                              |     | Fair Value Measurements at December 31, 2025 |       |     |         |     |     |         |   |     |       |       |
+|:-----------------------------|:----|:---------------------------------------------|------:|:----|:--------|----:|:----|:--------|:--|:----|:------|------:|
+| (in millions)                |     | Level 1                                      |       |     | Level 2 |     |     | Level 3 |   |     | Total |       |
+| Assets:                      |     |                                              |       |     |         |     |     |         |   |     |       |       |
+| Cash(1)                      |     | $                                            | 138.7 |     | $       |   — |     | $       | — |     | $     | 138.7 |
+| Money market mutual funds(1) |     |                                              | 577.4 |     |         |   — |     |         | — |     |       | 577.4 |
+| Interest rate swaps(2)       |     |                                              |     — |     |         | 1.0 |     |         | — |     |       |   1.0 |
+| Total assets at fair value   |     | $                                            | 716.1 |     | $       | 1.0 |     | $       | — |     | $     | 717.1 |
+| Liabilities:                 |     |                                              |       |     |         |     |     |         |   |     |       |       |
+| Interest rate swaps(2)       |     | $                                            |     — |     | $       | 0.8 |     | $       | — |     | $     |   0.8 |

@@ -1,0 +1,23 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+<div align='center'>70</div>
+
+{71}------------------------------------------------
+
+Fair Value of Financial Instruments
+
+The accounting guidance for fair value provides a framework for measuring fair value, clarifies the definition of fair value, and expands disclosures regarding fair value measurements. Fair value is defined as the price that would be received to sell an asset or paid to transfer a liability (an exit price) in an orderly transaction between market participants at the reporting date. The accounting guidance establishes a three-tiered hierarchy, which prioritizes the inputs used in the valuation methodologies in measuring fair value as follows:
+
+Level 1 Inputs: Unadjusted quoted prices in active markets for identical assets or liabilities accessible to the reporting entity at the measurement date.
+
+Level 2 Inputs: Other than quoted prices included in Level 1 inputs that are observable for the asset or liability, either directly or indirectly, for substantially the full term of the asset or liability.
+
+Level 3 Inputs: Unobservable inputs for the asset or liability used to measure fair value to the extent that observable inputs are not available, thereby allowing for situations in which there is little, if any, market activity for the asset or liability at measurement date.
+
+The Company’s financial instruments consist of cash equivalents, marketable securities, accounts receivable, accounts payable and accrued expenses. Cash equivalents are stated at amortized cost, which approximates fair value at the balance sheet dates, due to the short period of time to maturity. Marketable securities are recorded at fair value. Accounts receivable, accounts payable, and accrued expenses are stated at their carrying value, which approximates fair value due to the short time to the expected receipt or payment date.
+
+A financial instrument’s categorization within the valuation hierarchy is based upon the lowest level of input that is significant to the fair value measurement.
+
+Accounts Receivable and Allowance for Credit Losses
+
+Accounts receivable includes billed and unbilled receivables. Trade accounts receivable are recorded at invoiced amounts and do not bear interest. The expectation of collectability is based on a review of credit profiles of customers, contractual terms and conditions, current economic trends, and historical payment experience. The Company regularly reviews the adequacy of the allowance for credit losses by considering the age of each outstanding invoice and the collection history to determine the appropriate amount of allowance for credit losses. Accounts receivable deemed uncollectible are charged against the allowance for credit losses when identified.

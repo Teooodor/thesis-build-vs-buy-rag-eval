@@ -1,0 +1,18 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+The following table sets forth, for the quarterly periods indicated, certain of management’s key financial performance indicators:
+
+|                                 |     | Three Months Ended 
+ August 31, 2025    |     |         |     | May 31, 2025 |     |         |     | August 31, 2024 |     |         |
+|:--------------------------------|:----|:-------------------|:----|:--------|:----|:-------------|:----|:--------|:----|:----------------|:----|:--------|
+| Sales cycle(1)                  |     |                    |     | 18 days |     |              |     | 24 days |     |                 |     | 34 days |
+| Inventory turns (annualized)(2) |     |                    |     | 5 turns |     |              |     | 5 turns |     |                 |     | 5 turns |
+| Days in accounts receivable(3)  |     |                    |     | 44 days |     |              |     | 46 days |     |                 |     | 46 days |
+| Days in inventory(4)            |     |                    |     | 69 days |     |              |     | 74 days |     |                 |     | 76 days |
+| Days in accounts payable(5)     |     |                    |     | 96 days |     |              |     | 96 days |     |                 |     | 88 days |
+
+(1) The sales cycle is calculated as the sum of days in accounts receivable and days in inventory, less the days in accounts payable; accordingly, the variance in the sales cycle quarter over quarter is a direct result of changes in these indicators.
+
+(2) Inventory turns (annualized) are calculated as 360 days divided by days in inventory.
+
+(3) Days in accounts receivable is calculated as accounts receivable, net, divided by net revenue multiplied by 90 days. During the three months ended August 31, 2025, the decrease in days in accounts receivable from the prior sequential quarter and the three months ended August 31, 2024, was primarily driven by an increase in net revenue and the timing of payments.

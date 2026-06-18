@@ -1,0 +1,24 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+Embedded derivatives related to interest sensitive contract liabilities with indexed annuity products are classified as Level 3. The valuations include significant unobservable inputs associated with economic assumptions and actuarial assumptions for policyholder behavior.
+
+AmerUs Closed Block
+
+Athene elected the fair value option for the future policy benefits liability in the AmerUs Closed Block. The valuation technique is to set the fair value of policyholder liabilities equal to the fair value of assets. There is an additional component which captures the fair value of the open block’s obligations to the closed block business. This component is the present value of the projected release of required capital and future earnings before income taxes on required capital supporting the AmerUs Closed Block, discounted at a rate which represents a market participant’s required rate of return, less the initial required capital. Unobservable inputs include estimates for these items. The AmerUs Closed Block policyholder liabilities and any corresponding reinsurance recoverable are classified as Level 3.
+
+ILICO Closed Block
+
+Athene elected the fair value option for the ILICO Closed Block. The valuation technique is to set the fair value of policyholder liabilities equal to the fair value of assets. There is an additional component which captures the fair value of the open block’s obligations to the closed block business. This component uses the present value of future cash flows which include commissions, administrative expenses, reinsurance premiums and benefits, and an explicit cost of capital. The discount rate includes a margin to reflect the business and nonperformance risk. Unobservable inputs include estimates for these items. The ILICO Closed Block policyholder liabilities and corresponding reinsurance recoverable are classified as Level 3.
+
+Universal life liabilities and other life benefits
+
+Athene elected the fair value option for certain blocks of universal and other life business ceded to Global Atlantic. Athene uses a present value of liability cash flows. Unobservable inputs include estimates of mortality, persistency, expenses, premium payments and a risk margin used in the discount rates that reflect the riskiness of the business. The universal life policyholder liabilities and corresponding reinsurance recoverable are classified as Level 3.
+
+<div align='center'>212</div>
+
+{212}------------------------------------------------
+
+#### APOLLO GLOBAL MANAGEMENT, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Other liabilities

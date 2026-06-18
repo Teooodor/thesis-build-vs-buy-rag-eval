@@ -1,0 +1,13 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+The following table shows the Bancorp’s estimated EVE sensitivity profile as of December 31:
+
+| TABLE 57:  Estimated EVE Sensitivity Profile |     |                  |       |     |   |              |        |     |     |                  |       |     |              |        |     |
+|                                              |     |             2025 |       |     |   |              |        |     |     |             2024 |       |     |              |        |     |
+| Change in Interest Rates (bps)               |     | % Change in  EVE |       |     |   | Policy Limit |        |     |     | % Change in  EVE |       |     | Policy Limit |        |     |
+| +200 Shock                                   |     |                  | -5.12 |     | % |              | -12.00 |     |     |                  | -6.57 |     |              | -12.00 |     |
+| +100 Shock                                   |     |                  | -2.20 |     |   |              |        | N/A |     |                  | -3.04 |     |              |        | N/A |
+| -100 Shock                                   |     |                  |  0.69 |     |   |              |        | N/A |     |                  |  1.79 |     |              |        | N/A |
+| -200 Shock                                   |     |                  | -1.02 |     |   |              | -12.00 |     |     |                  |  2.48 |     |              | -12.00 |     |
+
+The EVE sensitivity is negative in both a +200 bps and +100 bps rising-rate scenario, positive in a -100 bps falling-rate scenario and negative in a -200 bps falling-rate scenario at December 31, 2025. The changes in the estimated EVE sensitivity profile from December 31, 2024 were primarily related to lower market rates and changes in forward interest rate expectations, an increase in core deposit balances, a reduction in notional outstanding of receive-fixed interest rate swaps and the impacts of shorter investment securities portfolio durations, partially offset by the impacts of an increase in fixed-rate loans and reduced wholesale funding.

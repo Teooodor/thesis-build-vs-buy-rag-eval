@@ -1,0 +1,22 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars at December 31, 2025                            |     | Derivatives classified in                
+ Trading account assets/liabilities(1)(2) 
+ Assets                                   |          |     | Liabilities |          |
+|:-----------------------------------------------------------------------|:----|:-----------------------------------------|---------:|:----|:------------|---------:|
+| Derivatives instruments designated as ASC 815 hedges                   |     |                                          |          |     |             |          |
+| Over-the-counter                                                       |     | $                                        |      342 |     | $           |      152 |
+| Cleared                                                                |     |                                          |       52 |     |             |      134 |
+| Interest rate contracts                                                |     | $                                        |      394 |     | $           |      286 |
+| Over-the-counter                                                       |     | $                                        |      893 |     | $           |    1,082 |
+| Cleared                                                                |     |                                          |        — |     |             |        — |
+| Foreign exchange contracts                                             |     | $                                        |      893 |     | $           |    1,082 |
+| Total derivatives instruments designated as ASC 815 hedges             |     | $                                        |    1,287 |     | $           |    1,368 |
+| Derivatives instruments not designated as ASC 815 hedges               |     |                                          |          |     |             |          |
+| Over-the-counter                                                       |     | $                                        |   93,346 |     | $           |   82,794 |
+| Cleared                                                                |     |                                          |  132,155 |     |             |  134,275 |
+| Exchange traded                                                        |     |                                          |       16 |     |             |       17 |
+| Interest rate contracts                                                |     | $                                        |  225,517 |     | $           |  217,086 |
+| Over-the-counter                                                       |     | $                                        |  157,116 |     | $           |  147,903 |
+| Cleared                                                                |     |                                          |    3,672 |     |             |    3,877 |
+| Exchange traded                                                        |     |                                          |        3 |     |             |        2 |

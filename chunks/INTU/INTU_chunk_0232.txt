@@ -1,0 +1,13 @@
+[Company: INTUIT INC. | Ticker: INTU | Filing: 10-K]
+
+|                                      |     | Twelve Months Ended July 31, |       |   |     |              |      |   |     |                |       |   |
+|                                      |     |                         2025 |       |   |     |         2024 |      |   |     |           2023 |       |   |
+| Assumptions for stock options:       |     |                              |       |   |     |              |      |   |     |                |       |   |
+| Expected volatility (range)          |     |                              | 29.54 | % |     |              |   31 | % |     | 30.41% -33.19% |       |   |
+| Weighted-average expected volatility |     |                              | 29.54 | % |     |              |   31 | % |     |                | 30.67 | % |
+| Risk-free interest rate (range)      |     |                              |  3.95 | % |     |              | 4.13 | % |     |   3.52% -4.46% |       |   |
+| Expected dividend yield              |     |                              |  0.53 | % |     |              | 0.57 | % |     |                |  0.63 | % |
+| Assumptions for ESPP:                |     |                              |       |   |     |              |      |   |     |                |       |   |
+| Expected volatility (range)          |     |                     30% -31% |       |   |     |     27% -36% |      |   |     |       38% -48% |       |   |
+| Weighted-average expected volatility |     |                              |    30 | % |     |              |   31 | % |     |                |    42 | % |
+| Risk-free interest rate (range)      |     |                 4.29% -5.39% |       |   |     | 4.94% -5.55% |      |   |     |   1.59% -4.74% |       |   |

@@ -1,0 +1,27 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+<div align='center'>99</div>
+
+{102}------------------------------------------------
+
+#### A.
+
+#### Income Tax Expense
+The components of income taxes were as follows:
+
+| (In millions)                       
+ Current taxes                       |     | For the Years Ended December 31, 
+ 2025                             |       |     | 2024 |       |     | 2023 |        |
+|:------------------------------------|:----|:---------------------------------|------:|:----|:-----|------:|:----|:-----|-------:|
+| U.S. income taxes                   |     | $                                |   807 |     | $    | 1,167 |     | $    |  1,459 |
+| Foreign income taxes                |     |                                  |   191 |     |      |   248 |     |      |    161 |
+| State income taxes                  |     |                                  |   169 |     |      |   171 |     |      |    180 |
+| Total current taxes                 |     |                                  | 1,167 |     |      | 1,586 |     |      |  1,800 |
+| Deferred taxes (tax benefits)       |     |                                  |       |     |      |       |     |      |        |
+| U.S. income tax benefits            |     |                                  |   -69 |     |      |  -142 |     |      |   -533 |
+| Foreign income taxes (tax benefits) |     |                                  |   447 |     |      |    64 |     |      | -1,046 |
+| State income tax benefits           |     |                                  |   -52 |     |      |   -17 |     |      |    -80 |
+| Total deferred taxes (tax benefits) |     |                                  |   326 |     |      |   -95 |     |      | -1,659 |
+| Total income taxes                  |     | $                                | 1,493 |     | $    | 1,491 |     | $    |    141 |
+
+Total income taxes were different from the amount computed using the statutory federal income tax rate in 2025 for the following reasons:

@@ -1,0 +1,33 @@
+[Company: Kraft Heinz Co | Ticker: KHC | Filing: 10-K]
+
+Level 1 derivative financial assets and liabilities consist of commodity future and options contracts and are valued using quoted prices in active markets for identical assets and liabilities.
+
+<div align='center'>90</div>
+
+{95}------------------------------------------------
+
+Level 2 derivative financial assets and liabilities consist of commodity swaps, foreign exchange forwards, options, and swaps, and cross-currency contracts. Commodity swaps are valued using an income approach based on the observable market commodity index prices less the contract rate multiplied by the notional amount. Foreign exchange forwards and swaps are valued using an income approach based on observable market forward rates less the contract rate multiplied by the notional amount. Foreign exchange options are valued using an income approach based on a Black-Scholes-Merton formula. This formula uses present value techniques and reflects the time value and intrinsic value based on observable market rates. Cross-currency contracts are valued based on observable market spot and swap rates.
+
+We did not have any Level 3 derivative financial assets or liabilities in any period presented.
+
+Our calculation of the fair value of derivative financial instruments takes into consideration the risk of nonperformance, including counterparty credit risk.
+
+Net Investment Hedging:
+
+At December 27, 2025, we had the following items designated as net investment hedges:
+
+• Non-derivative foreign currency denominated debt with principal amounts of € 2.4billion;
+
+• Cross-currency contracts with notional amounts of € 954million ($ 1.0billion), C$ 1.3billion ($ 900million), and JPY 9.6billion ($ 68million); and
+
+• Foreign exchange contracts with notional amounts of CNY 4.0billion ($ 571million).
+
+The components of the gains and losses on our net investment in these designated foreign operations, driven by changes in foreign exchange rates, are economically offset by fair value movements on the effective portion of our cross-currency contracts and foreign exchange contracts.
+
+Cash Flow Hedge Coverage:
+
+At December 27, 2025, we had entered into foreign exchange contracts designated as cash flow hedges for periods not exceeding the next 2years.
+
+Fair Value Hedge Coverage:
+
+At December 27, 2025, we had fair value hedges of the foreign currency exposure of both intercompany and external foreign currency denominated loans:

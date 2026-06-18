@@ -1,0 +1,17 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+<div align='center'>82</div>
+
+{82}------------------------------------------------
+
+| RAYMOND JAMES FINANCIAL, INC. AND SUBSIDIARIES 
+ Management’s Discussion and Analysis           |     | Index |
+
+Periods of severe market volatility can result in a significantly higher level of transactions on specific days, which may present operational challenges from time to time that may result in losses. These losses can result from, but are not limited to, trade errors, failed transaction settlements, late collateral calls to borrowers and counterparties, or interruptions to our system processing. We did not incur any significant losses related to such operational challenges during the years ended September 30, 2025, 2024, or 2023.
+
+As more fully described in the discussion of our business technology risks included in various risk factors presented in “Item 1A - Risk Factors” and “Item 1C - Cybersecurity” of this Form 10-K, despite our implementation of protective measures and endeavoring to modify them as circumstances warrant, our computer systems, software and networks may be vulnerable to human error, natural disasters, power loss, cyber-attacks and other information security breaches, and other events that could have an impact on the security and stability of our operations.
+
+#### Model risk
+Model risk refers to the possibility of unintended business outcomes arising from the design, implementation or use of models. Models are used throughout the firm for a variety of purposes such as the valuation of financial instruments, the calculation of our allowance for credit losses, assessing risk, stress testing, and to assist in making certain business decisions. Model risk includes the potential risk that management makes incorrect decisions based upon either incorrect model results or incorrect understanding and use of model results. Model risk may also occur when model outputs differ from the expected result. Model errors or misuse could result in significant financial loss, inaccurate financial or regulatory reporting, or misaligned business strategies.
+
+Model Risk Management is a separate department within our Risk Management department and is independent of model owners, users, and developers. Our model risk management framework consists primarily of model governance, maintaining the firmwide model inventory, validating and approving models used across the firm, and ongoing monitoring. Validation issues identified are reported to the Enterprise Risk Management Committee and Risk Committee of the Board of Directors. Model Risk Management assumes responsibility for the independent and effective challenge of model completeness, integrity and design based on intended use.

@@ -1,0 +1,15 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+|                                     |     | Fair Value Measurement as of December 31, 2025 |         |     |         |           |     |         |   |     |       |           |
+|:------------------------------------|:----|:-----------------------------------------------|--------:|:----|:--------|----------:|:----|:--------|:--|:----|:------|----------:|
+|                                     |     | Level 1                                        |         |     | Level 2 |           |     | Level 3 |   |     | Total |           |
+| Financial Assets:                   |     |                                                |         |     |         |           |     |         |   |     |       |           |
+| Cash equivalents:                   |     |                                                |         |     |         |           |     |         |   |     |       |           |
+| Money market funds                  |     | $                                              | 311,106 |     | $       |         — |     | $       | — |     | $     |   311,106 |
+| Commercial paper                    |     |                                                |       — |     |         |    29,879 |     |         | — |     |       |    29,879 |
+| Corporate debt securities           |     |                                                |       — |     |         |     1,524 |     |         | — |     |       |     1,524 |
+| Marketable Securities:              |     |                                                |         |     |         |           |     |         |   |     |       |           |
+| Corporate debt securities           |     |                                                |       — |     |         | 2,583,393 |     |         | — |     |       | 2,583,393 |
+| U.S. government treasury securities |     |                                                |       — |     |         |   695,894 |     |         | — |     |       |   695,894 |
+| Commercial paper                    |     |                                                |       — |     |         |   599,967 |     |         | — |     |       |   599,967 |
+| Certificates of deposit             |     |                                                |       — |     |         |   192,784 |     |         | — |     |       |   192,784 |

@@ -1,0 +1,13 @@
+[Company: NEXTERA ENERGY INC | Ticker: NEE | Filing: 10-K]
+
+| Transaction Type                                |     |       |     | Fair Value at     
+ December 31, 2025 |       |     |             |       |     | Valuation            
+ Technique(s)         |     | Significant                  
+ Unobservable Inputs          |     | Range |     |   |     |      |     | Weighted-average(a) |
+|:------------------------------------------------|:----|:------|:----|:------------------|------:|:----|:------------|------:|:----|:---------------------|:----|:-----------------------------|:----|------:|:----|:--|:----|-----:|:----|--------------------:|
+|                                                 |     |       |     | Assets            |       |     | Liabilities |       |     |                      |     |                              |     |       |     |   |     |      |     |                     |
+|                                                 |     |       |     | -millions         |       |     |             |       |     |                      |     |                              |     |       |     |   |     |      |     |                     |
+| Forward contracts – power                       |     |       |     | $                 |   486 |     | $           |   378 |     | Discounted cash flow |     | Forward price (per MWh(b))   |     |    $— |     | — |     | $333 |     |                 $53 |
+| Forward contracts – gas                         |     |       |     |                   |   455 |     |             |   129 |     | Discounted cash flow |     | Forward price (per MMBtu(c)) |     |    $— |     | — |     |  $15 |     |                  $4 |
+| Forward contracts – congestion                  |     |       |     |                   |    47 |     |             |    23 |     | Discounted cash flow |     | Forward price (per MWh(b))   |     | $(63) |     | — |     |  $58 |     |                  $— |
+| Options – power                                 |     |       |     |                   |    23 |     |             |     1 |     | Option models        |     | Implied correlations         |     |   69% |     | — |     |  75% |     |                 71% |

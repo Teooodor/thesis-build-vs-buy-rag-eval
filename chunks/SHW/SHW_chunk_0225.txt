@@ -1,0 +1,20 @@
+[Company: SHERWIN WILLIAMS CO | Ticker: SHW | Filing: 10-K]
+
+The following table summarizes the Company’s option activity:
+
+|                                  |     | Optioned 
+ Shares   |            |     | Weighted       
+ Average        
+ Exercise Price 
+ Per Share      |        |     | Aggregate       
+ Intrinsic Value |         |     | Weighted Average Remaining Term 
+ (in Years)                      |     |      |
+|:---------------------------------|:----|:---------|-----------:|:----|:---------------|-------:|:----|:----------------|--------:|:----|:--------------------------------|:----|-----:|
+| Outstanding at January 1, 2025   |     |          |  7,934,866 |     | $              | 209.39 |     | $               | 1,074.4 |     |                                 |     | 5.69 |
+| Granted                          |     |          |    997,620 |     |                | 333.33 |     |                 |         |     |                                 |     |      |
+| Exercised                        |     |          | -1,104,640 |     |                | 129.38 |     |                 |         |     |                                 |     |      |
+| Forfeited                        |     |          |    -62,897 |     |                | 314.19 |     |                 |         |     |                                 |     |      |
+| Outstanding at December 31, 2025 |     |          |  7,764,949 |     |                | 235.79 |     | $               |   744.0 |     |                                 |     | 5.71 |
+| Exercisable at December 31, 2025 |     |          |  5,867,455 |     | $              | 204.28 |     | $               |   719.3 |     |                                 |     | 4.61 |
+
+The following table summarizes fair value and intrinsic value information for option activity:

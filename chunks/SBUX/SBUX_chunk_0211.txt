@@ -1,0 +1,23 @@
+[Company: STARBUCKS CORP | Ticker: SBUX | Filing: 10-K]
+
+<div align='center'>75</div>
+
+{78}------------------------------------------------
+
+Provision/(benefit) for income taxes (in millions):
+
+|                          | Fiscal Year Ended |   | Sep 28, 2025 |     |   | Sep 29, 2024 |     |   | Oct 1, 2023 |
+|:-------------------------|:------------------|:--|-------------:|:----|:--|-------------:|:----|:--|------------:|
+| Current taxes:           |                   |   |              |     |   |              |     |   |             |
+| U.S. federal             |                   | $ |        179.4 |     | $ |        681.2 |     | $ |       678.2 |
+| U.S. state and local     |                   |   |        120.4 |     |   |        210.9 |     |   |       235.9 |
+| Foreign                  |                   |   |        362.5 |     |   |        328.8 |     |   |       422.4 |
+| Total current taxes      |                   |   |        662.3 |     |   |      1,220.9 |     |   |     1,336.5 |
+| Deferred taxes:          |                   |   |              |     |   |              |     |   |             |
+| U.S. federal             |                   |   |         30.2 |     |   |         10.7 |     |   |       117.0 |
+| U.S. state and local     |                   |   |        -11.3 |     |   |         -0.7 |     |   |        -0.8 |
+| Foreign                  |                   |   |        -30.6 |     |   |        -23.6 |     |   |      -175.5 |
+| Total deferred taxes     |                   |   |        -11.7 |     |   |        -13.6 |     |   |       -59.3 |
+| Total income tax expense |                   | $ |        650.6 |     | $ |      1,207.3 |     | $ |     1,277.2 |
+
+Reconciliation of the statutory U.S. federal income tax rate with our effective income tax rate:

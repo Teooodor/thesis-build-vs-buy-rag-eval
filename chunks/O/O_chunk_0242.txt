@@ -1,0 +1,14 @@
+[Company: REALTY INCOME CORP | Ticker: O | Filing: 10-K]
+
+|                         |     | December 31, 2024 |          |          |     |                 |   |     |         |          |     |         |         |
+|:------------------------|:----|:------------------|---------:|---------:|:----|:----------------|:--|:----|:--------|---------:|:----|:--------|--------:|
+|                         |     |                   |          |          |     | Hierarchy Level |   |     |         |          |     |         |         |
+|                         |     | Carrying Value    |          |          |     | Level 1         |   |     | Level 2 |          |     | Level 3 |         |
+| Assets:                 |     |                   |          |          |     |                 |   |     |         |          |     |         |         |
+| Loans receivable        |     | $                 |    828.5 |          |     | $               | — |     | $       |    791.4 |     | $       |    43.7 |
+| Derivative assets       |     |                   |     47.2 |          |     |                 | — |     |         |     47.2 |     |         |       — |
+| Total assets            |     | $                 |    875.7 |          |     | $               | — |     | $       |    838.6 |     | $       |    43.7 |
+| Liabilities:            |     |                   |          |          |     |                 |   |     |         |          |     |         |         |
+| Mortgages payable       |     | $                 |          |     81.3 |     | $               | — |     | $       |        — |     | $       |    80.0 |
+| Notes and bonds payable |     |                   |          | 22,938.7 |     |                 | — |     |         | 20,665.5 |     |         |   928.0 |
+| Derivative liabilities  |     |                   |     81.5 |          |     |                 | — |     |         |     81.5 |     |         |       — |

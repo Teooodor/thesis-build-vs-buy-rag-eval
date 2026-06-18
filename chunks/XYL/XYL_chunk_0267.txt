@@ -1,0 +1,22 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+Expected volatility is calculated based on an analysis of historic volatility measures for Xylem. We use historical data to estimate option exercise and employee termination behavior within the valuation model. The expected term represents an estimate of the period of time options are expected to remain outstanding. The risk-free rate is based on the U.S. Treasury yield curve in effect at the time of option grant.
+
+Restricted Stock Unit Grants
+
+Restricted stock units awarded to employees vest over a three-yearperiod. Prior to the time a restricted stock unit becomes fully vested, the awardees cannot transfer, pledge or encumber such units. Prior to the time a restricted stock unit is fully vested, the awardees do not have certain rights of a stockholder, such as the right to vote and receive dividends; however, dividends accrue during the vesting period and are paid upon vesting. If an employee leaves prior to vesting, whether through resignation or termination for cause, the restricted stock unit and related accrued dividends are forfeited. If an employee retires prior to vesting, a pro-rata portion of the restricted stock unit may vest in accordance with the terms of the applicable grant agreements. Restricted stock units awarded to member of our Board become fully vested upon the day prior to the next annual meeting. The fair value of the restricted stock unit awards is determined using the closing price of our common stock on date of grant.
+
+The following is a summary of the changes in outstanding restricted stock units for 2025:
+
+|                                  |     | Share Units    
+ (in thousands) |      |     | Weighted Average 
+ Grant Date Fair  
+ Value / Share    |        |
+|:---------------------------------|:----|:---------------|-----:|:----|:-----------------|-------:|
+| Outstanding at January 1, 2025   |     |                |  632 |     | $                | 111.33 |
+| Granted                          |     |                |  252 |     |                  | 130.14 |
+| Vested                           |     |                | -332 |     |                  | 106.03 |
+| Forfeited                        |     |                |  -46 |     |                  | 120.01 |
+| Outstanding at December 31, 2025 |     |                |  506 |     | $                | 123.27 |
+
+Performance Share Units

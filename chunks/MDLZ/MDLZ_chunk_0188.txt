@@ -1,0 +1,17 @@
+[Company: Mondelez International, Inc. | Ticker: MDLZ | Filing: 10-K]
+
+Fair Value Measurements of Derivative Instruments
+
+Level 1 fair value measurements use quoted prices in active markets for identical assets or liabilities. Level 1 financial assets and liabilities consist of exchange-traded commodity futures and listed options. The fair value of these instruments is determined based on quoted market prices on commodity exchanges.
+
+Level 2 fair value measurements use quoted prices for similar assets or liabilities in active markets, quoted prices for identical or similar assets or liabilities in markets with insufficient volume or infrequent transactions, or model-based valuations in which significant inputs are observable in the market. Level 2 financial assets and liabilities
+
+| 82 |
+
+{84}------------------------------------------------
+
+consist primarily of OTC foreign currency forwards, options and swaps; OTC commodity options; interest rate swaps; and cross-currency swaps. Commodity derivatives are valued using an income approach based on the observable market commodity index prices less the contract rate multiplied by the notional amount or based on pricing models that rely on market observable inputs such as commodity prices. Our calculation of the fair value of foreign currency contracts, interest rate swaps, and cross-currency swaps is derived from a discounted cash flow model based on the terms of the contract and the observable market inputs such as interest rate curves and forward rates. Our calculation of the fair value of financial instruments takes into consideration the risk of nonperformance, including counterparty credit risk.
+
+Level 3 fair value measurements use significant unobservable inputs and include the use of judgment by management about the assumptions market participants would use in pricing the asset or liability.
+
+The fair value measurements (asset/(liability)) of our derivative instruments were classified in the fair value hierarchy as follows:

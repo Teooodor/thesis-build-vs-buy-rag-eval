@@ -1,0 +1,26 @@
+[Company: Walt Disney Co | Ticker: DIS | Filing: 10-K]
+
+{100}------------------------------------------------
+
+#### TABLE OF CONTENTS
+Deferred Tax Assets and Liabilities
+
+|                                                                  | Components of Deferred Tax (Assets) and Liabilities |   | September 27, 2025 |     |   | September 28, 2024 |
+|:-----------------------------------------------------------------|:----------------------------------------------------|:--|-------------------:|:----|:--|-------------------:|
+| Deferred tax assets                                              |                                                     |   |                    |     |   |                    |
+| Net operating losses and tax credit carryforwards(1)             |                                                     | $ |             -3,629 |     | $ |             -3,444 |
+| Accrued liabilities                                              |                                                     |   |             -1,011 |     |   |             -1,199 |
+| Licensing revenues                                               |                                                     |   |               -807 |     |   |               -130 |
+| Lease liabilities                                                |                                                     |   |               -786 |     |   |               -862 |
+| Other                                                            |                                                     |   |               -413 |     |   |               -655 |
+| Total deferred tax assets                                        |                                                     |   |             -6,646 |     |   |             -6,290 |
+| Deferred tax liabilities                                         |                                                     |   |                    |     |   |                    |
+| Depreciable, amortizable and other property                      |                                                     |   |              3,998 |     |   |              6,584 |
+| Investment in U.S. entities                                      |                                                     |   |                916 |     |   |              1,102 |
+| Investment in foreign entities                                   |                                                     |   |                879 |     |   |                465 |
+| Right-of-use lease assets                                        |                                                     |   |                628 |     |   |                692 |
+| Other                                                            |                                                     |   |                 89 |     |   |                 78 |
+| Total deferred tax liabilities                                   |                                                     |   |              6,510 |     |   |              8,921 |
+| Net deferred tax (asset) liability before valuation allowance(2) |                                                     |   |               -136 |     |   |              2,631 |
+| Valuation allowance                                              |                                                     |   |              2,931 |     |   |              2,991 |
+| Net deferred tax liability                                       |                                                     | $ |              2,795 |     | $ |              5,622 |

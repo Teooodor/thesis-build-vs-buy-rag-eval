@@ -1,0 +1,10 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+#### Annual Recurring Revenue (“ARR”)
+Accounting Standards Codification Topic 606, Revenue from Contracts with Customers, requires us to recognize a significant portion of revenue from our on-premises software subscriptions at the point in time when the software is first made available to the customer, or at the beginning of the subscription term, despite the fact that our contracts typically call for billing these amounts ratably over the life of the subscription. The remaining portion of our on-premises software subscription revenue including maintenance and usage-based fees are recognized over the life of the contract. This point-in-time recognition of a portion of our on-premises software subscription revenue creates significant variability in the revenue recognized period to period based on the timing of the subscription start date and the subscription term. Furthermore, this point-in-time revenue recognition can create a significant difference between the timing of our revenue recognition and the actual customer billing under the contract. We use ARR to measure the underlying performance of our subscription-based contracts and mitigate the impact of this variability. ARR is defined as the annualized revenue run-rate of on-premises and SaaS software agreements within a quarterly reporting period, and as such, is different from the timing and amount of revenue recognized. All components of our software licensing and subscription arrangements that are not expected to recur (primarily perpetual licenses) are excluded. We calculate ARR as the quarterly recurring revenue run-rate multiplied by four.
+
+<div align='center'>37</div>
+
+{39}------------------------------------------------
+
+The following table summarizes our ARR for on-premises and SaaS software exiting each of the dates presented:

@@ -1,0 +1,8 @@
+[Company: NORDSON CORP | Ticker: NDSN | Filing: 10-K]
+
+| Hedged item                                  |     |                      $ |   -11,486 |     |                                 $ |       — |     |            $ |      — |     | Interest expense       |        |     |                             |        |     |                |
+| Cross-currency swap - interest component     |     |                      $ |    14,876 |     |                                 $ |  13,533 |     |            $ |  7,975 |     | Interest expense       |        |     |                             |        |     |                |
+| Cross-currency swap - effective portion      |     |                      $ |   -39,851 |     |                                 $ | -21,580 |     |            $ | 20,187 |     | Cumulative translation |        |     |                             |        |     |                |
+| Derivatives not designated as hedges         |     |                        |           |     |                                   |         |     |              |        |     |                        |        |     |                             |        |     |                |
+| Foreign currency forward contracts           |     |                      $ |    -8,213 |     |                                 $ |   7,553 |     |            $ | -3,041 |     | Other-net              |        |     |                             |        |     |                |
+| Foreign currency balance sheet remeasurement |     |                      $ |    -1,395 |     |                                 $ | -13,052 |     |            $ | -4,701 |     | Other-net              |        |     |                             |        |     |                |

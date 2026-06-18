@@ -1,0 +1,13 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+The NYSE electronic trading platform features an open system architecture that allows users to access our system via front-end trading applications developed by ISVs. We developed core technology and architecture known as NYSE Pillar and have migrated all our Cash Equity Securities markets, Security Information Processor, or SIP, and Options Price Reporting Authority, or OPRA, NYSE American Options and Arca Options platforms to this architecture. This integrated platform was designed to improve performance and reduce the complexity of operating multiple trading systems for our customers, while enhancing consistency, performance and resiliency.
+
+• Clearing Technology: A broad range of clearing and risk management services are offered through the integrated technology infrastructure that serves our clearing houses. ICE clearing technology is an integrated service-oriented platform that enables post-trade management, position management, management of the clearing house risk waterfall, contract settlement and treasury management functions. The primary focus of our derivatives clearing houses is the risk management of clearing members throughout all facets of the position management and settlement lifecycles. Our extensive technology and rules-based risk systems provide analytical tools that allow us to determine margin, evaluate credit risk and monitor the trading activities and overall risk of clearing members.
+
+• Data Services Technology: ICE Data Services technology uses integrated platforms to capture, store and process information, perform analytics and maintain connectivity solutions using a single configurable data capture mechanism and flexible delivery capability. Together, the platforms are intended to enable real-time processing and delivery of information, accelerate new product development and improve production reliability.
+
+<div align='center'>9</div>
+
+{11}------------------------------------------------
+
+Our data and analytics are delivered via real-time messaging, files, web services and other on-demand facilities and state-of-the-art front-ends. In addition, the technology underpinning our ICE Global Network supports scalable bandwidth and a wide variety of connectivity options including fiber, wireless, colocation and hosting.

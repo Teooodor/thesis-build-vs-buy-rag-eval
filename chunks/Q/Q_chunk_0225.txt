@@ -1,0 +1,16 @@
+[Company: Qnity Electronics, Inc. | Ticker: Q | Filing: 10-K]
+
+The Company determines the dividend yield by dividing the annualized dividend on Qnity's common stock by the option exercise price. Expected volatility was derived from a blended historical and implied volatility of peer companies as Qnity does not have sufficient historical volatility based on the expected term of the underlying options. The risk-free interest rate is determined by reference to the yield on an outstanding U.S. Treasury note with a term equal to the expected life of the option granted. Expected life is determined using a simplified approach, calculated as the mid-point between the vesting period and the contractual life of each vesting tranche of the award.
+
+The following table summarizes stock option activity for 2025 under the EIP:
+
+| EIP Stock Options                  
+ Outstanding at January 1, 2025     |     | Number of Shares 
+ (in thousands)   |   — |     | Weighted Average Exercise Price (per share) |     — |     | Weighted Average Remaining Contractual Term (in years) |     |      | Aggregate Intrinsic Value (in thousands) |       |
+|:-----------------------------------|:----|:-----------------|----:|:----|:--------------------------------------------|------:|:----|:-------------------------------------------------------|:----|-----:|:-----------------------------------------|------:|
+| Awards converted from DuPont plans |     |                  | 330 |     | $                                           | 83.27 |     |                                                        |     |      |                                          |       |
+| Granted                            |     |                  | 599 |     | $                                           | 80.28 |     |                                                        |     |      |                                          |       |
+| Exercised                          |     |                  |  -9 |     | $                                           | 79.01 |     |                                                        |     |      |                                          |       |
+| Forfeited/Expired                  |     |                  |   — |     | $                                           |     — |     |                                                        |     |      |                                          |       |
+| Outstanding at December 31, 2025   |     |                  | 920 |     | $                                           | 81.36 |     |                                                        |     | 7.83 | $                                        | 2,098 |
+| Exercisable at December 31, 2025   |     |                  | 321 |     | $                                           | 83.39 |     |                                                        |     | 3.91 | $                                        | 1,276 |

@@ -1,0 +1,19 @@
+[Company: GoDaddy Inc. | Ticker: GDDY | Filing: 10-K]
+
+Equity-Based Compensation
+
+We typically grant restricted stock units (RSUs) with vesting based solely upon the continued service of the recipient and performance-based awards (PSUs) with vesting based on our relative total stockholder return (TSR) as compared to a selected index of public internet companies. We recognize the accounting grant date fair value of equity-based awards as compensation expense over the required service period of each award.
+
+On the settlement date of each three-yearperformance period associated with our TSR-based PSU grants, and only if a participant remains a Service Provider (as defined in the equity plan applicable to each grant) on such date, a participant will receive shares of our Class A common stock ranging from 0% to 200% of the originally granted PSUs based on our relative TSR as compared to the companies within the selected index. Vesting of the PSUs is subject to the TSR market condition as well as approval of the performance by our board of directors, or a delegated committee, following the end of each performance period.
+
+<div align='center'>92</div>
+
+{92}------------------------------------------------
+
+Equity-based awards are valued using the fair value method, which for RSUs is the fair market value of the underlying common stock on the grant date. The fair value of shares issued under our employee stock purchase plan is estimated on the first day of each offering period using the Black-Scholes option pricing model.
+
+We estimate the grant-date fair value of the TSR-based PSUs using a Monte Carlo simulation which requires assumptions for expected volatility, risk-free rate of return and dividend yield. Expected volatilities for GoDaddy and the companies within the index are derived using historical volatilities over a period equal to the length of the performance period. We base the risk-free rate of return on the yield of a zero-coupon U.S. Treasury bond with a maturity equal to the performance period, and assume a 0% dividend rate. Equity-based compensation expense for these PSUs is recognized over the requisite service period, regardless of whether the TSR market condition is satisfied.
+
+We utilize an estimated forfeiture rate in our equity-based compensation expense calculations, which is based on an analysis of historical data. The cumulative effect of any changes to the forfeiture rate is recognized in the period in which the estimate is changed.
+
+Income Taxes

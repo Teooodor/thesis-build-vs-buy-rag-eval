@@ -1,0 +1,28 @@
+[Company: C. H. ROBINSON WORLDWIDE, INC. | Ticker: CHRW | Filing: 10-K]
+
+<div align='center'>56</div>
+
+{57}------------------------------------------------
+
+| Deferred tax assets:                                   |     | As of December 31, 
+ 2025               |         |     | 2024 |         |
+|:-------------------------------------------------------|:----|:-------------------|--------:|:----|:-----|--------:|
+| Lease liabilities                                      |     | $                  |  57,430 |     | $    |  72,532 |
+| Compensation                                           |     |                    |  45,359 |     |      |  64,202 |
+| Accrued expenses                                       |     |                    |  36,432 |     |      |  42,718 |
+| Foreign affiliate prepayment                           |     |                    |  57,121 |     |      |  49,409 |
+| Foreign net operating loss carryforwards               |     |                    |  59,096 |     |      |  69,555 |
+| Long-lived assets                                      |     |                    | 117,473 |     |      | 109,308 |
+| Other                                                  |     |                    |  22,484 |     |      |  32,855 |
+| Total deferred tax assets (before valuation allowance) |     |                    | 395,395 |     |      | 440,579 |
+| Less: valuation allowance                              |     |                    | -48,802 |     |      | -64,198 |
+| Total deferred tax assets                              |     |                    | 346,593 |     |      | 376,381 |
+| Deferred tax liabilities:                              |     |                    |         |     |      |         |
+| Right-of-use assets                                    |     |                    | -50,063 |     |      | -64,686 |
+| Prepaid assets                                         |     |                    |  -7,053 |     |      |  -4,928 |
+| Foreign withholding tax                                |     |                    |  -8,803 |     |      | -10,645 |
+| Other(1)                                               |     |                    |  -8,745 |     |      |  -7,778 |
+| Total deferred tax liabilities                         |     |                    | -74,664 |     |      | -88,037 |
+| Net deferred tax assets                                |     | $                  | 271,929 |     | $    | 288,344 |
+
+________________________________

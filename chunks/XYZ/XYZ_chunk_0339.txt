@@ -1,0 +1,14 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                                                            |     | Year Ended December 31, |       2025 |     |   |      2024 |     |   |      2023 |
+|:-----------------------------------------------------------|:----|:------------------------|-----------:|:----|:--|----------:|:----|:--|----------:|
+| Total segment gross profit                                 |     | $                       | 10,270,584 |     | $ | 8,837,923 |     | $ | 7,452,117 |
+| Add: Corporate and other gross profit                      |     |                         |     89,345 |     |   |    51,113 |     |   |    52,769 |
+| Less: Product development                                  |     |                         |  2,907,889 |     |   | 2,914,415 |     |   | 2,720,819 |
+| Less: Sales and marketing                                  |     |                         |  2,273,072 |     |   | 1,984,265 |     |   | 2,019,009 |
+| Less: General and administrative                           |     |                         |  1,997,587 |     |   | 2,149,099 |     |   | 2,209,190 |
+| Less: Transaction, loan, and consumer receivable losses    |     |                         |  1,337,246 |     |   |   794,221 |     |   |   660,663 |
+| Less: Amortization of customer and other intangible assets |     |                         |    135,729 |     |   |   154,709 |     |   |   174,044 |
+| Less: Interest expense (income), net                       |     |                         |    129,363 |     |   |     9,302 |     |   |   -47,221 |
+| Less: Remeasurement loss (gain) on bitcoin investment      |     |                         |     55,900 |     |   |  -420,918 |     |   |  -207,084 |
+| Less: Other expense (income), net                          |     |                         |   -166,768 |     |   |   -53,211 |     |   |     4,609 |

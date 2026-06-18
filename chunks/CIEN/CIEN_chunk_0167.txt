@@ -1,0 +1,12 @@
+[Company: CIENA CORP | Ticker: CIEN | Filing: 10-K]
+
+|                                                          |     | Unrealized Gain (Loss) on     
+ Available-for-Sale Securities |        |     | Foreign                    
+ Currency Forward Contracts |         |     | Interest Rate Swaps |         |     | Cumulative Translation Adjustment |         |     | Total |         |
+|:---------------------------------------------------------|:----|:------------------------------|-------:|:----|:---------------------------|--------:|:----|:--------------------|--------:|:----|:----------------------------------|--------:|:----|:------|--------:|
+| Balance at October 29, 2022                              |     | $                             | -2,965 |     | $                          | -10,197 |     | $                   |   9,397 |     | $                                 | -42,880 |     | $     | -46,645 |
+| Other comprehensive gain (loss) before reclassifications |     |                               |  2,593 |     |                            |  -8,455 |     |                     |  19,600 |     |                                   |  -5,321 |     |       |   8,417 |
+| Amounts reclassified from AOCI                           |     |                               |      — |     |                            |  10,496 |     |                     | -10,035 |     |                                   |       — |     |       |     461 |
+| Balance at October 28, 2023                              |     |                               |   -372 |     |                            |  -8,156 |     |                     |  18,962 |     |                                   | -48,201 |     |       | -37,767 |
+| Other comprehensive gain (loss) before reclassifications |     |                               |  1,170 |     |                            |  -1,424 |     |                     |   4,574 |     |                                   |  -3,096 |     |       |   1,224 |
+| Amounts reclassified from AOCI                           |     |                               |      — |     |                            |   4,700 |     |                     | -14,868 |     |                                   |       — |     |       | -10,168 |

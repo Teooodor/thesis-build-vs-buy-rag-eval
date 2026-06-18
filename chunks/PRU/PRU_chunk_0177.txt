@@ -1,0 +1,28 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+| Hypothetical change in current assumptions: 
+ Long-term interest rate:                    |     | Increase (Decrease) in Net Income due to changes in Future Policy Benefits, Market Risk Benefits(1), and Policyholders' Account Balances, Net of Reinsurance 
+ (in millions)                                                                                                                                                |      |
+|:--------------------------------------------|:----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----:|
+| Increase by 25 bps                          |     | $                                                                                                                                                            |    0 |
+| Decrease by 25 bps                          |     | $                                                                                                                                                            |    0 |
+| Long-term equity expected rate of return:   |     |                                                                                                                                                              |      |
+| Increase by 50 bps                          |     | $                                                                                                                                                            |    0 |
+| Decrease by 50 bps                          |     | $                                                                                                                                                            |   -5 |
+| Mortality:                                  |     |                                                                                                                                                              |      |
+| Increase by 1%                              |     | $                                                                                                                                                            |   85 |
+| Decrease by 1%                              |     | $                                                                                                                                                            |  -85 |
+| Lapse(2):                                   |     |                                                                                                                                                              |      |
+| Increase by 10%                             |     | $                                                                                                                                                            |  150 |
+| Decrease by 10%                             |     | $                                                                                                                                                            | -115 |
+| Long-term care disability claim incidence:  |     |                                                                                                                                                              |      |
+| Increase by 5%                              |     | $                                                                                                                                                            | -100 |
+| Decrease by 5%                              |     | $                                                                                                                                                            |  105 |
+
+__________
+
+(1) “Market risk benefits” reflects the net impact of market risk benefit assets and liabilities prior to hedging.
+
+(2) Assumes the same shock across all products; however, we would not expect lapse rates of different products to move uniformly.
+
+#### Other Accounting Policies

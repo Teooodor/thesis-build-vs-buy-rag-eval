@@ -1,0 +1,16 @@
+[Company: NVR INC | Ticker: NVR | Filing: 10-K]
+
+| Stock Options                               |     | Shares |         |     | Weighted Avg. Per Share 
+ Exercise Price          |          |     | Weighted Avg. Remaining 
+ Contract Life (years)   |     |     |     | Aggregate       
+ Intrinsic Value |           |
+|:--------------------------------------------|:----|:-------|--------:|:----|:------------------------|---------:|:----|:------------------------|:----|----:|:----|:----------------|----------:|
+| Outstanding at December 31, 2024            |     |        | 365,682 |     | $                       | 3,815.26 |     |                         |     |     |     |                 |           |
+| Granted                                     |     |        |   4,204 |     |                         | 7,475.57 |     |                         |     |     |     |                 |           |
+| Exercised                                   |     |        | -24,687 |     |                         | 3,246.50 |     |                         |     |     |     |                 |           |
+| Forfeited                                   |     |        | -11,907 |     |                         | 4,460.21 |     |                         |     |     |     |                 |           |
+| Outstanding at December 31, 2025            |     |        | 333,292 |     | $                       | 3,880.52 |     |                         |     | 4.6 |     | $               | 1,138,593 |
+| Exercisable at December 31, 2025            |     |        | 231,016 |     | $                       | 3,492.82 |     |                         |     | 3.8 |     | $               |   877,848 |
+| RSUs                                        |     |        |         |     |                         |          |     |                         |     |     |     |                 |           |
+| Outstanding at December 31, 2024            |     |        |  23,047 |     |                         |          |     |                         |     |     |     |                 |           |
+| Granted                                     |     |        |   1,428 |     |                         |          |     |                         |     |     |     |                 |           |

@@ -1,0 +1,17 @@
+[Company: Accenture plc | Ticker: ACN | Filing: 10-K]
+
+| Deferred tax assets                             |     |   |            | August 31, 2025 |     |   |            | August 31, 2024 (1) |
+|:------------------------------------------------|:----|:--|-----------:|:----------------|:----|:--|-----------:|:--------------------|
+| Pensions                                        |     | $ |    494,346 |                 |     | $ |    542,749 |                     |
+| Compensation and benefits                       |     |   |    902,451 |                 |     |   |    756,863 |                     |
+| Share-based compensation                        |     |   |    603,195 |                 |     |   |    558,772 |                     |
+| Tax credit carryforwards                        |     |   |  1,544,834 |                 |     |   |  1,481,510 |                     |
+| Net operating loss carryforwards                |     |   |    266,770 |                 |     |   |    287,818 |                     |
+| Deferred amortization deductions                |     |   |    649,143 |                 |     |   |    788,681 |                     |
+| Indirect effects of unrecognized tax benefits   |     |   |    369,406 |                 |     |   |    399,504 |                     |
+| Licenses and other intangibles                  |     |   |    651,160 |                 |     |   |    866,606 |                     |
+| Leases                                          |     |   |    725,001 |                 |     |   |    771,755 |                     |
+| Capitalized research costs                      |     |   |    287,480 |                 |     |   |    667,999 |                     |
+| Other                                           |     |   |  1,185,022 |                 |     |   |    858,875 |                     |
+| Total deferred tax assets                       |     |   |  7,678,808 |                 |     |   |  7,981,132 |                     |
+| Valuation allowance                             |     |   | -1,689,015 |                 |     |   | -1,618,414 |                     |

@@ -1,0 +1,15 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+|                                                  |     | Asset Derivatives           
+ Balance Sheet Location      |     | December 31, 2024 |    |     | Liability Derivatives       
+ Balance Sheet Location      |     | December 31, 2024 |     |     | Net Amounts of Assets and (Liabilities) Presented in the Balance Sheet 
+ December 31, 2024                                                      |     |
+|:-------------------------------------------------|:----|:----------------------------|:----|:------------------|---:|:----|:----------------------------|:----|:------------------|----:|:----|:-----------------------------------------------------------------------|----:|
+|                                                  |     | -in millions                |     |                   |    |     |                             |     |                   |     |     |                                                                        |     |
+| Derivatives designated as cash flow hedges:      |     |                             |     |                   |    |     |                             |     |                   |     |     |                                                                        |     |
+| Commodity derivatives                            |     | Other current assets        |     | $                 |  5 |     | Accrued liabilities         |     | $                 |   5 |     |                                                                        |     |
+| Foreign currency derivatives*                    |     | Other current assets        |     |                   | 10 |     | Other current assets        |     |                   |   3 |     | $                                                                      |   7 |
+| Foreign currency derivatives*                    |     | Accrued liabilities         |     |                   | 10 |     | Accrued liabilities         |     |                   |  80 |     |                                                                        | -70 |
+| Commodity derivatives                            |     | Other long-term assets      |     |                   |  1 |     | Other long-term liabilities |     |                   |   7 |     |                                                                        |     |
+| Foreign currency derivatives*                    |     | Other long-term liabilities |     |                   |  3 |     | Other long-term liabilities |     |                   |  35 |     |                                                                        | -32 |
+| Derivatives designated as net investment hedges: |     |                             |     |                   |    |     |                             |     |                   |     |     |                                                                        |     |

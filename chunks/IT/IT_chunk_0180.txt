@@ -1,0 +1,21 @@
+[Company: GARTNER INC | Ticker: IT | Filing: 10-K]
+
+The components of long-term deferred tax assets (liabilities) are summarized in the table below (in thousands).
+
+|                                                |     | December 31, |    2025 |     |   |    2024 |
+|:-----------------------------------------------|:----|:-------------|--------:|:----|:--|--------:|
+| Accrued liabilities                            |     | $            | 110,054 |     | $ |  86,831 |
+| Operating leases                               |     |              |  32,590 |     |   |  41,777 |
+| Intangible assets                              |     |              |       — |     |   | 132,292 |
+| Property, equipment and leasehold improvements |     |              |   5,480 |     |   |  11,592 |
+| Loss and credit carryforwards                  |     |              | 191,660 |     |   |  61,313 |
+| Assets relating to equity compensation         |     |              |  40,078 |     |   |  37,247 |
+| Other assets                                   |     |              |   7,547 |     |   |  16,870 |
+| Gross deferred tax assets                      |     |              | 387,409 |     |   | 387,922 |
+| Valuation allowance                            |     |              | -86,787 |     |   | -76,285 |
+| Net deferred tax assets                        |     |              | 300,622 |     |   | 311,637 |
+| Intangible assets                              |     |              |  -1,879 |     |   |       — |
+| Prepaid expenses                               |     |              | -70,155 |     |   | -79,559 |
+| Other liabilities                              |     |              | -12,468 |     |   | -18,063 |
+| Gross deferred tax liabilities                 |     |              | -84,502 |     |   | -97,622 |
+| Net deferred tax assets                        |     | $            | 216,120 |     | $ | 214,015 |

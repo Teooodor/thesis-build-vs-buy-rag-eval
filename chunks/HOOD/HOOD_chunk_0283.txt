@@ -1,0 +1,17 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+### CONSOLIDATED STATEMENTS OF CASH FLOWS
+|                                                                                                      | (in millions) | Year Ended December 31, |   2023 |     |   |   2024 |     |   |   2025 |
+|:-----------------------------------------------------------------------------------------------------|:--------------|:------------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+| Operating activities:                                                                                |               |                         |        |     |   |        |     |   |        |
+| Net income (loss)                                                                                    |               | $                       |   -541 |     | $ |  1,411 |     | $ |  1,883 |
+| Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:   |               |                         |        |     |   |        |     |   |        |
+| Depreciation and amortization                                                                        |               |                         |     71 |     |   |     77 |     |   |     86 |
+| Provision for credit losses                                                                          |               |                         |     43 |     |   |     76 |     |   |    114 |
+| Deferred income taxes                                                                                |               |                         |      — |     |   |   -369 |     |   |    181 |
+| Share-based compensation                                                                             |               |                         |    871 |     |   |    304 |     |   |    305 |
+| Other                                                                                                |               |                         |      8 |     |   |      — |     |   |      3 |
+| Changes in operating assets and liabilities:                                                         |               |                         |        |     |   |        |     |   |        |
+| Securities segregated under federal and other regulations                                            |               |                         |      — |     |   |   -397 |     |   |    197 |
+| Receivables from brokers, dealers, and clearing organizations                                        |               |                         |    -13 |     |   |   -382 |     |   |     62 |
+| Receivables from users, net                                                                          |               |                         |   -298 |     |   | -4,592 |     |   | -9,106 |

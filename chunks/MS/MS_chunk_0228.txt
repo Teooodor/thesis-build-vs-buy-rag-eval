@@ -1,0 +1,11 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                    |     | At December 31, 2025 |        |     |                     |         |     |       |         |
+|:-----------------------------------|:----|:---------------------|-------:|:----|:--------------------|--------:|:----|:------|--------:|
+| $ in millions                      |     | Loans                |        |     | Lending Commitments |         |     | Total |         |
+| Corporate                          |     | $                    |  7,277 |     | $                   | 119,390 |     | $     | 126,667 |
+| Secured lending facilities         |     |                      | 69,149 |     |                     |  26,947 |     |       |  96,096 |
+| Commercial real estate             |     |                      |  8,039 |     |                     |     353 |     |       |   8,392 |
+| Securities-based lending and Other |     |                      |  3,780 |     |                     |     938 |     |       |   4,718 |
+| Total, before ACL                  |     | $                    | 88,245 |     | $                   | 147,628 |     | $     | 235,873 |
+| ACL                                |     | $                    |   -764 |     | $                   |    -780 |     | $     |  -1,544 |

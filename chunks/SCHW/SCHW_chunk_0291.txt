@@ -1,0 +1,24 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+Annual maturities on FHLB borrowings and other short-term borrowings outstanding at December 31, 2025 are as follows:
+
+|                             |     | 2026 |       |
+|:----------------------------|:----|:-----|------:|
+| FHLB borrowings             |     | $    | 1,850 |
+| Other short-term borrowings |     |      | 6,913 |
+| Total                       |     | $    | 8,763 |
+
+#### 14. Leases
+The following table details the amounts and locations of lease assets and liabilities on the consolidated balance sheets:
+
+| December 31,                |     |                                                  |     | 2025 |     |     | 2024 |     |
+|:----------------------------|:----|:-------------------------------------------------|:----|:-----|----:|:----|:-----|----:|
+|                             |     | Balance Sheet Classification                     |     |      |     |     |      |     |
+| Lease assets:               |     |                                                  |     |      |     |     |      |     |
+| Operating lease ROU assets  |     | Other assets                                     |     | $    | 705 |     | $    | 591 |
+| Finance lease ROU assets    |     | Equipment, office facilities, and property — net |     |      |  35 |     |      |  47 |
+| Lease liabilities:          |     |                                                  |     |      |     |     |      |     |
+| Operating lease liabilities |     | Accrued expenses and other liabilities           |     | $    | 903 |     | $    | 816 |
+| Finance lease liabilities   |     | Long-term debt                                   |     |      |  37 |     |      |  49 |
+
+The components of lease expense are as follows:

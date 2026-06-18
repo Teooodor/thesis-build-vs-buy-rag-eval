@@ -1,0 +1,12 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+| W.S. Lee CT                        |     | Fossil     |     | Gas/Oil      |     | SC       |     |     96 |          |
+| Clemson CHP                        |     | Fossil     |     | Gas          |     | SC       |     |     15 |          |
+| Bad Creek                          |     | Hydro      |     | Water        |     | SC       |     |  1,640 |          |
+| Jocassee                           |     | Hydro      |     | Water        |     | SC       |     |    780 |          |
+| Cowans Ford                        |     | Hydro      |     | Water        |     | NC       |     |    324 |          |
+| Keowee                             |     | Hydro      |     | Water        |     | SC       |     |    152 |          |
+| Other small facilities (18 plants) |     | Hydro      |     | Water        |     | NC/SC    |     |    584 |          |
+| Utility-Scale Solar (seven sites)  |     | Renewable  |     | Solar        |     | NC       |     |    170 |          |
+| Battery Storage (two sites)        |     | Renewable  |     | Storage      |     | NC       |     |     75 |          |
+| Total Duke Energy Carolinas        |     |            |     |              |     |          |     | 20,901 |          |

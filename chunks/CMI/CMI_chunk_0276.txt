@@ -1,0 +1,23 @@
+[Company: CUMMINS INC | Ticker: CMI | Filing: 10-K]
+
+<div align='center'>98</div>
+
+{98}------------------------------------------------
+
+The reconciliation of Level 3 assets was as follows:
+
+| In millions                                                          |     | Fair Value Measurements                         
+ Using Significant Unobservable Inputs (Level 3) 
+ Insurance Annuity                               |     |     | Real Assets |    |     | Private Markets |    |     | Total |     |
+|:---------------------------------------------------------------------|:----|:------------------------------------------------|----:|:----|:------------|---:|:----|:----------------|---:|:----|:------|----:|
+| Balance at December 31, 2023                                         |     | $                                               | 436 |     | $           |  7 |     | $               | 96 |     | $     | 539 |
+| Actual return on plan assets                                         |     |                                                 |     |     |             |    |     |                 |    |     |       |     |
+| Unrealized (losses) gains on assets still held at the reporting date |     |                                                 | -53 |     |             |  — |     |                 |  1 |     |       | -52 |
+| Purchases, sales and settlements, net                                |     |                                                 |   — |     |             | -1 |     |                 | -1 |     |       |  -2 |
+| Balance at December 31, 2024                                         |     |                                                 | 383 |     |             |  6 |     |                 | 96 |     |       | 485 |
+| Actual return on plan assets                                         |     |                                                 |     |     |             |    |     |                 |    |     |       |     |
+| Unrealized losses on assets still held at the reporting date         |     |                                                 |  -5 |     |             | -1 |     |                 |  — |     |       |  -6 |
+| Purchases, sales and settlements, net                                |     |                                                 | 320 |     |             |  — |     |                 | -2 |     |       | 318 |
+| Balance at December 31, 2025                                         |     | $                                               | 698 |     | $           |  5 |     | $               | 94 |     | $     | 797 |
+
+Level 3 Assets

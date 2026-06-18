@@ -1,0 +1,15 @@
+[Company: INTUITIVE SURGICAL INC | Ticker: ISRG | Filing: 10-K]
+
+Hospitals bill for inpatient services by reporting ICD-10-PCS codes. CMS is primarily responsible for overseeing changes and modifications to ICD-10-PCS codes. Medicare payments to hospitals for services provided during an inpatient stay are based on the Inpatient Prospective Payment System (“IPPS”). Under the IPPS, each patient discharge is categorized into a Medicare Severity Adjusted Diagnosis-Related Group (“MS-DRG” or “DRG”). Each DRG has an assigned payment weight based on the average resources used for Medicare patients in that DRG, taking into account the patient’s principal diagnosis, surgical procedures, age, discharge status, and additional or secondary diagnoses, among other things. The DRG is a single, bundled payment intended to cover all costs associated with the inpatient admission.
+
+<div align='center'>22</div>
+
+{22}------------------------------------------------
+
+Table of Contents
+
+The use of robotic technology does not influence the MS-DRG assignment or payment for an inpatient admission related to a surgical procedure. CMS annually updates hospital inpatient and outpatient payments based on hospitals’ charge data. Hospital inpatient and outpatient payments are also adjusted based on whether the hospital is a teaching hospital, its geographic location, and any failures to meet certain quality metrics, among other factors.
+
+Commercial payors commonly establish inpatient facility payment for providers using published Medicare DRG rates as a benchmark. In some uncommon cases, commercial payors pay for inpatient hospital admissions on a per diem basis. Commercial payment to providers varies depending on the procedure performed, geographic location, contractual allowances, and other factors.
+
+Medicare and commercial payor payments to facilities for medical and surgical services may not always fully reimburse providers for all costs associated with furnishing these procedures. If payment is insufficient for procedures involving our technology, hospitals and physicians may decide not to use our products.

@@ -1,0 +1,14 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+The following table presents the fair values of Northern Trust’s Level 3 liabilities as of December 31, 2025 and 2024, as well as the valuation techniques, significant unobservable inputs, and quantitative information used to develop significant unobservable inputs for such liabilities as of such dates.
+
+TABLE 46: LEVEL 3 SIGNIFICANT UNOBSERVABLE INPUTS
+
+|                                                             |     | DECEMBER 31, 2025 |     |    |                      |     |                     |     |              |     |                                  |
+|:------------------------------------------------------------|:----|:------------------|:----|---:|:---------------------|:----|:--------------------|:----|-------------:|:----|:---------------------------------|
+| FINANCIAL INSTRUMENT                                        |     | FAIR VALUE        |     |    | VALUATION TECHNIQUE  |     | UNOBSERVABLE INPUTS |     | INPUT VALUES |     | WEIGHTED-AVERAGE INPUT VALUES(1) |
+| Swaps Related to Sale of Certain Visa Class B Common Shares |     | $29.7 million     |     |    | Discounted Cash Flow |     | Conversion Rate     |     |        1.51x |     | 1.51x                            |
+| Visa Class A Appreciation                                   |     | 9.69%             |     |    |                      |     |                     |     |        9.69% |     |                                  |
+| Expected Duration                                           |     |                   |     | 14 | -                    |     | 26 months           |     |           23 |     |                                  |
+
+(1) Weighted average of expected duration based on scenario probability.

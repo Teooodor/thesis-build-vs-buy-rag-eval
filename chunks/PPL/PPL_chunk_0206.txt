@@ -1,0 +1,23 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Liabilities and Equity                                  
+ Current Liabilities                                     |     | 2025 |        |     | 2024 |        |
+|:--------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Short-term debt                                         |     | $    |    456 |     | $    |    303 |
+| Long-term debt due within one year                      |     |      |    904 |     |      |    551 |
+| Accounts payable                                        |     |      |  1,559 |     |      |  1,196 |
+| Taxes                                                   |     |      |    190 |     |      |    103 |
+| Interest                                                |     |      |    195 |     |      |    157 |
+| Dividends                                               |     |      |    198 |     |      |    186 |
+| Regulatory liabilities                                  |     |      |    376 |     |      |    223 |
+| Other current liabilities                               |     |      |    668 |     |      |    614 |
+| Total Current Liabilities                               |     |      |  4,546 |     |      |  3,333 |
+| Long-term Debt                                          |     |      | 17,990 |     |      | 15,952 |
+| Deferred Credits and Other Noncurrent Liabilities       |     |      |        |     |      |        |
+| Deferred income taxes                                   |     |      |  3,506 |     |      |  3,356 |
+| Investment tax credits                                  |     |      |    109 |     |      |    111 |
+| Accrued pension obligations                             |     |      |    281 |     |      |    317 |
+| Asset retirement obligations                            |     |      |    133 |     |      |    136 |
+| Regulatory liabilities                                  |     |      |  3,318 |     |      |  3,335 |
+| Other deferred credits and noncurrent liabilities       |     |      |    480 |     |      |    452 |
+| Total Deferred Credits and Other Noncurrent Liabilities |     |      |  7,827 |     |      |  7,707 |

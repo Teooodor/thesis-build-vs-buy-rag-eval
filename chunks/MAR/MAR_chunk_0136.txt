@@ -1,0 +1,24 @@
+[Company: MARRIOTT INTERNATIONAL INC /MD/ | Ticker: MAR | Filing: 10-K]
+
+| (in millions)                                 
+ Deferred Tax Assets                           |     | At Year-End 2025 |        |     | At Year-End 2024 |        |
+|:----------------------------------------------|:----|:-----------------|-------:|:----|:-----------------|-------:|
+| Employee benefits                             |     | $                |    289 |     | $                |    302 |
+| Net operating loss carry-forwards             |     |                  |    982 |     |                  |  1,046 |
+| Accrued expenses and other reserves           |     |                  |    134 |     |                  |    153 |
+| Tax credits                                   |     |                  |     64 |     |                  |     62 |
+| Loyalty Program                               |     |                  |    343 |     |                  |    313 |
+| Deferred income                               |     |                  |    114 |     |                  |    114 |
+| Lease liabilities                             |     |                  |    255 |     |                  |    239 |
+| Interest limitation                           |     |                  |    106 |     |                  |    123 |
+| Property and equipment                        |     |                  |     29 |     |                  |     15 |
+| Other                                         |     |                  |     47 |     |                  |     36 |
+| Deferred tax assets                           |     |                  |  2,363 |     |                  |  2,403 |
+| Valuation allowance                           |     |                  | -1,011 |     |                  | -1,070 |
+| Deferred tax assets after valuation allowance |     |                  |  1,352 |     |                  |  1,333 |
+| Deferred Tax Liabilities                      |     |                  |        |     |                  |        |
+| Intangibles                                   |     |                  |   -584 |     |                  |   -477 |
+| Right-of-use assets                           |     |                  |   -245 |     |                  |   -223 |
+| Other                                         |     |                  |    -32 |     |                  |    -64 |
+| Deferred tax liabilities                      |     |                  |   -861 |     |                  |   -764 |
+| Net deferred taxes                            |     | $                |    491 |     | $                |    569 |

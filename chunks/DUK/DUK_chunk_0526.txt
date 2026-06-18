@@ -1,0 +1,12 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+| Deferred fuel and purchased power                   |     |              |     — |      |   |   108 |      |     | -e  |     |            |      |     |                 |
+| Renewable energy credits                            |     |              |   121 |      |   |   102 |      |     | Yes |     |            |   -b |     |                 |
+| Storm cost recovery                                 |     |              |   172 |      |   |     — |      |     | Yes |     |            |   -b |     |                 |
+| DSM / EE(c)                                         |     |              |     — |      |   |    53 |      |     | Yes |     |            |   -h |     |                 |
+| Accrued pension and OPEB(c)                         |     |              |    18 |      |   |    35 |      |     | Yes |     |            |   -g |     |                 |
+| Nuclear insurance distributions reserve(c)          |     |              |   163 |      |   |   152 |      |     | Yes |     |            |   -b |     |                 |
+| Other                                               |     |              |   323 |      |   |   261 |      |     |     |     |            |   -b |     |                 |
+| Total regulatory liabilities                        |     |              | 8,178 |      |   | 7,210 |      |     |     |     |            |      |     |                 |
+| Less: Current portion                               |     |              |   569 |      |   |   618 |      |     |     |     |            |      |     |                 |
+| Total noncurrent regulatory liabilities             |     | $            | 7,609 |      | $ | 6,592 |      |     |     |     |            |      |     |                 |

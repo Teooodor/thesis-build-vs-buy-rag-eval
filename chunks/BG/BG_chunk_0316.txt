@@ -1,0 +1,13 @@
+[Company: Bunge Global SA | Ticker: BG | Filing: 10-K]
+
+| Futures                  |     |              |  5,760,755 |     |         |           — |     |              |  7,058,632 |     |         |           — |     |         |     | MMBtus      |
+| Options                  |     |              |    609,579 |     |         |           — |     |              |          — |     |         |           — |     |         |     | MMBtus      |
+| Electricity              |     |              |            |     |         |             |     |              |            |     |         |             |     |         |     |             |
+| Futures                  |     |              |    139,435 |     |         |           — |     |              |    123,565 |     |         |           — |     |         |     | Mwh         |
+| Energy - other           |     |              |            |     |         |             |     |              |            |     |         |             |     |         |     |             |
+| Swaps                    |     |              |    449,326 |     |         |           — |     |              |    339,947 |     |         |           — |     |         |     | Metric Tons |
+| Energy - CO2             |     |              |            |     |         |             |     |              |            |     |         |             |     |         |     |             |
+| Futures                  |     |              |    503,000 |     |         |           — |     |              |    418,000 |     |         |           — |     |         |     | Metric Tons |
+| Options                  |     |              |    100,000 |     |         |           — |     |              |          — |     |         |           — |     |         |     | Metric Tons |
+| Other                    |     |              |            |     |         |             |     |              |            |     |         |             |     |         |     |             |
+| Swaps and futures        |     |              |        130 |     |         |        -130 |     |              |         90 |     |         |         -90 |     |         |     | $ Notional  |

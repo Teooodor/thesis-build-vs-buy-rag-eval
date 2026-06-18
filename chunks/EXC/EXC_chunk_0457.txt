@@ -1,0 +1,22 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+{190}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, except per share data unless otherwise noted)</div>
+
+Note 3 — Revenue from Contracts with Customers
+
+| Revenue Source                          |     | Description                                                                                                                                                                                                                                                                                         |     | Performance Obligation                                                                                                                                                 |     | Timing of Revenue Recognition                                                                                                                                                                    |     | Payment Terms                                                                          |
+| Regulated Electric and Gas Tariff Sales |     | Sales of electricity and electricity distribution services (the Utility Registrants) and natural gas and gas distribution services (PECO, BGE, and DPL) to residential, commercial, industrial, and governmental customers through regulated tariff rates approved by state regulatory commissions. |     | Delivery of electricity and/or natural gas.                                                                                                                            |     | Over time (each day) as the electricity and/or natural gas is delivered to customers. Tariff sales are generally considered daily contracts as customers can discontinue service at any time.(a) |     | Within the month following delivery of the electricity or natural gas to the customer. |
+| Regulated Transmission Services         |     | The Utility Registrants provide open access to their transmission facilities to PJM, which directs and controls the operation of these transmission facilities and accordingly compensates the Utility Registrants pursuant to filed tariffs at cost-based rates approved by FERC.                  |     | Various including (i) Network Integration Transmission Services (NITS), (ii) scheduling, system control and dispatch services, and (iii) access to the wholesale grid. |     | Over time utilizing output methods to measure progress towards completion.(b)                                                                                                                    |     | Paid weekly by PJM.                                                                    |
+
+__________
+
+(a) Electric and natural gas utility customers have the choice to purchase electricity or natural gas from competitive electric generation and natural gas suppliers. While the Utility Registrants are required under state legislation to bill their customers for the supply and distribution of electricity and/or natural gas, they recognize revenue related only to the distribution services when customers purchase their electricity or natural gas from competitive suppliers.
+
+(b) Passage of time is used for NITS and access to the wholesale grid and MWhs of energy transported over the wholesale grid is used for scheduling, system control and dispatch services.
+
+The Utility Registrants do not incur any material costs to obtain or fulfill contracts with customers.
+
+Contract Liabilities

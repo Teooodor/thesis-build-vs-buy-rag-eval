@@ -1,0 +1,9 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+<div align='center'>F-44</div>
+
+{147}------------------------------------------------
+
+To hedge our exposure to foreign currency exchange rate risk associated with certain of our long-term debt denominated in foreign currencies, we enter into cross-currency swap contracts. Under the terms of such contracts, we paid euros and pounds sterling and received U.S. dollars for the notional amounts at the inception of the contracts; and based on these notional amounts, we exchange interest payments at fixed rates over the terms of the contracts by paying U.S. dollars and receiving euros and pounds sterling. In addition, we will pay U.S. dollars to and receive euros and pounds sterling from the counterparties at the maturities of the contracts for these same notional amounts. The terms of these contracts correspond to the related hedged debt, thereby effectively converting the interest payments and principal repayment on the debt from euros and pounds sterling to U.S. dollars. We have designated these cross-currency swap contracts as cash flow hedges. Accordingly, the unrealized gains and losses on these contracts are recorded in AOCI in the Consolidated Balance Sheets and reclassified to Other income, net, in the Consolidated Statements of Income in the same periods during which the hedged debt affects earnings.
+
+The notional amounts and interest rates of our cross-currency swaps as of December 31, 2025, were as follows (notional amounts in millions):

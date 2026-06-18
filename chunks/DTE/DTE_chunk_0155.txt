@@ -1,0 +1,18 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+### Consolidated Statements of Cash Flows
+|                                                                            |     | Year Ended December 31, |   2025 |     |   |   2024 |     |   |   2023 |
+|:---------------------------------------------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+| Operating Activities                                                       |     | -In millions            |        |     |   |        |     |   |        |
+| Net Income                                                                 |     | $                       |  1,152 |     | $ |  1,072 |     | $ |    772 |
+| Adjustments to reconcile Net Income to Net cash from operating activities: |     |                         |        |     |   |        |     |   |        |
+| Depreciation and amortization                                              |     |                         |  1,530 |     |   |  1,432 |     |   |  1,326 |
+| Nuclear fuel amortization                                                  |     |                         |     67 |     |   |     55 |     |   |     59 |
+| Allowance for equity funds used during construction                        |     |                         |   -103 |     |   |    -84 |     |   |    -40 |
+| Deferred income taxes                                                      |     |                         |    339 |     |   |    196 |     |   |     82 |
+| Asset (gains) losses and impairments, net                                  |     |                         |     46 |     |   |     12 |     |   |     26 |
+| Changes in assets and liabilities:                                         |     |                         |        |     |   |        |     |   |        |
+| Accounts receivable, net                                                   |     |                         |    -64 |     |   |     33 |     |   |    -14 |
+| Inventories                                                                |     |                         |    -62 |     |   |   -130 |     |   |    -99 |
+| Prepaid postretirement benefit costs — affiliates                          |     |                         |    -35 |     |   |    -50 |     |   |    -33 |
+| Accounts payable                                                           |     |                         |     57 |     |   |     25 |     |   |     -9 |

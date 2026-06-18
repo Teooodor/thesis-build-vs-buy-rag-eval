@@ -1,0 +1,16 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| Income before income taxes                                               |     |      |  7,699 |     |      | 10,013 |     |      | 11,467 |
+| Provision for (benefit from) income taxes                                |     |      |   -557 |     |      |   -499 |     |      |   -520 |
+| Net income before undistributed gain of subsidiaries                     |     |      |  8,256 |     |      | 10,512 |     |      | 11,987 |
+| Undistributed (loss) gain of subsidiaries                                |     |      |  8,605 |     |      |  2,878 |     |      | -2,900 |
+| Net income                                                               |     |      | 16,861 |     |      | 13,390 |     |      |  9,087 |
+| Other comprehensive income (loss), net of tax:                           |     |      |        |     |      |        |     |      |        |
+| Foreign currency translation adjustments                                 |     |      |    307 |     |      |   -324 |     |      |     51 |
+| Change in net unrealized gains (losses) on available-for-sale securities |     |      |    988 |     |      |    521 |     |      |  1,098 |
+| Pensions and other                                                       |     |      |     25 |     |      |     12 |     |      |    -87 |
+| Change in net debt valuation adjustment                                  |     |      |   -849 |     |      |   -551 |     |      | -1,250 |
+| Net change in cash flow hedges                                           |     |      |     58 |     |      |    -51 |     |      |     20 |
+| Comprehensive income                                                     |     | $    | 17,390 |     | $    | 12,997 |     | $    |  8,919 |
+| Net income                                                               |     | $    | 16,861 |     | $    | 13,390 |     | $    |  9,087 |
+| Preferred stock dividends and other                                      |     |      |    612 |     |      |    590 |     |      |    557 |

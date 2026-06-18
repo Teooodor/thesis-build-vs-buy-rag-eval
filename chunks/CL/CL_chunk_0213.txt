@@ -1,0 +1,26 @@
+[Company: COLGATE PALMOLIVE CO | Ticker: CL | Filing: 10-K]
+
+The components of deferred tax assets (liabilities) are as follows at December 31:
+
+| Deferred tax liabilities:                   |     | 2025 |       |     | 2024 |        |
+|:--------------------------------------------|:----|:-----|------:|:----|:-----|-------:|
+| Goodwill and intangible assets              |     | $    |  -283 |     | $    |   -389 |
+| Property, plant and equipment               |     |      |  -384 |     |      |   -397 |
+| Right-of-use assets                         |     |      |  -124 |     |      |   -126 |
+| Deferred withholding tax                    |     |      |  -114 |     |      |   -110 |
+| Other                                       |     |      |   -71 |     |      |   -130 |
+| Total deferred tax liabilities              |     |      |  -976 |     |      | -1,152 |
+| Deferred tax assets:                        |     |      |       |     |      |        |
+| Pension and other retiree benefits          |     |      |   245 |     |      |    272 |
+| Tax credits and tax loss carryforwards      |     |      |   493 |     |      |    430 |
+| Lease liabilities                           |     |      |   134 |     |      |    137 |
+| Accrued liabilities                         |     |      |   266 |     |      |    223 |
+| Stock-based compensation                    |     |      |    61 |     |      |     61 |
+| Research and experimentation capitalization |     |      |   132 |     |      |    108 |
+| Other                                       |     |      |    99 |     |      |    101 |
+| Total deferred tax assets                   |     |      | 1,430 |     |      |  1,332 |
+| Valuation allowance                         |     | $    |  -430 |     | $    |   -328 |
+| Net deferred tax assets                     |     | $    | 1,000 |     | $    |  1,004 |
+| Net deferred income taxes                   |     | $    |    24 |     | $    |   -148 |
+
+The changes in valuation allowance for deferred tax assets are as follows:

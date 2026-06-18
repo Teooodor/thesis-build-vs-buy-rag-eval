@@ -1,0 +1,33 @@
+[Company: DOMINION ENERGY, INC | Ticker: D | Filing: 10-K]
+
+(1) Averages weighted by volume.
+
+(2) Includes basis.
+
+(3) Represents market prices beyond defined terms for Levels 1 and 2.
+
+(4) Represents volatilities unrepresented in published markets.
+
+Sensitivity of the fair value measurements to changes in the significant unobservable inputs is as follows:
+
+| Significant Unobservable Inputs |     | Position |     | Change to Input     |     | Impact on Fair Value Measurement |
+| Market price                    |     | Buy      |     | Increase (decrease) |     | Gain (loss)                      |
+| Market price                    |     | Sell     |     | Increase (decrease) |     | Loss (gain)                      |
+| Price volatility                |     | Buy      |     | Increase (decrease) |     | Gain (loss)                      |
+| Price volatility                |     | Sell     |     | Increase (decrease) |     | Loss (gain)                      |
+
+Nonrecurring Fair Value Measurements
+
+See Note 10 for information regarding impairment charges recorded by Dominion Energy associated with corporate office buildings and nonregulatedrenewable natural gas facilities. See Note 22 for information regarding Dominion Energy’s pension and other postretirement benefit plan remeasurements.
+
+102
+
+{102}------------------------------------------------
+
+In 2023, Dominion Energy recorded a charge of $15million ($11million after-tax) presented within discontinued operations in its Consolidated Statements of Income to adjust certain nonregulated solar assets down to their estimated fair value, using a market approach, of $22million. The valuation is considered a Level 2 fair value measurement given that it is based on bids received. As discussed in Note 3, these assets were sold in August 2023.
+
+Recurring Fair Value Measurements
+
+Fair value measurements are separately disclosed by level within the fair value hierarchy with a separate reconciliation of fair value measurements categorized as Level 3. Fair value disclosures for assets held in the Companies’ pension and other postretirement benefit plans are presented in Note22.
+
+The following table presents the Companies’ assets and liabilities that are measured at fair value on a recurring basis for each hierarchy level, including both current and noncurrent portions:

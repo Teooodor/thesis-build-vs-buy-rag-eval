@@ -1,0 +1,9 @@
+[Company: BOSTON SCIENTIFIC CORP | Ticker: BSX | Filing: 10-K]
+
+100
+
+{101}------------------------------------------------
+
+We use our historical volatility and implied volatility as a basis to estimate expected volatility in our valuation of stock options. We estimate the expected term of options using historical exercise and forfeiture data. We believe that this historical data provides the best estimate of the expected term of new option grants. We use yield rates on U.S. Treasury securities for a period approximating the expected term of the award to estimate the risk-free interest rate in our grant-date fair value assessment. We have not historically paid cash dividends on our common stock and currently we do not intend to pay cash dividends on our common stock. Therefore, we have assumed an expected dividend yield of zero in our grant-date fair value assessment.
+
+Information related to stock options under stock incentive plans are as follows:

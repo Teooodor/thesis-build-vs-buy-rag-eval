@@ -1,0 +1,18 @@
+[Company: ASSURANT, INC. | Ticker: AIZ | Filing: 10-K]
+
+The fair value hierarchy for the Company’s qualified pension plan assets at December 31, 2024 by asset category is as follows:
+
+| Qualified Pension Benefits                                        |     | December 31, 2024 |       |     |         |      |     |         |       |
+|:------------------------------------------------------------------|:----|:------------------|------:|:----|:--------|-----:|:----|:--------|------:|
+| Financial Assets                                                  |     | Total             |       |     | Level 1 |      |     | Level 2 |       |
+| Cash and cash equivalents:                                        |     |                   |       |     |         |      |     |         |       |
+| Short-term investment funds                                       |     | $                 |   7.8 |     | $       |    — |     | $       |   7.8 |
+| Equity securities:                                                |     |                   |       |     |         |      |     |         |       |
+| Mutual funds - U.S. listed large cap                              |     |                   |  29.2 |     |         | 29.2 |     |         |     — |
+| Fixed maturity securities:                                        |     |                   |       |     |         |      |     |         |       |
+| U.S. & foreign government and government agencies and authorities |     |                   | 144.0 |     |         |    — |     |         | 144.0 |
+| Corporate - U.S. & foreign investment grade                       |     |                   | 334.7 |     |         |    — |     |         | 334.7 |
+| Corporate - U.S. & foreign high yield                             |     |                   |  10.9 |     |         |    — |     |         |  10.9 |
+| Mutual funds - U.S. investment grade                              |     |                   |  14.4 |     |         | 14.4 |     |         |     — |
+| Other investments measured at net asset value(1)                  |     |                   | 106.6 |     |         |    — |     |         |     — |
+| Total financial assets(2)                                         |     | $                 | 647.6 |     | $       | 43.6 |     | $       | 497.4 |

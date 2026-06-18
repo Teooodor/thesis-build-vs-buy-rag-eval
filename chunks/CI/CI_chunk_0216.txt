@@ -1,0 +1,18 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+Market risk benefits activity was as follows:
+
+|                                                                                               | (In millions) | For the Years Ended December 31, | 2025 |     |   |  2024 |
+|:----------------------------------------------------------------------------------------------|:--------------|:---------------------------------|-----:|:----|:--|------:|
+| Balance, beginning of year                                                                    |               | $                                |  785 |     | $ | 1,003 |
+| Balance, beginning of year, before the effect of nonperformance risk (own credit risk)        |               |                                  |  838 |     |   | 1,085 |
+| Changes due to expected run-off                                                               |               |                                  |  -20 |     |   |   -12 |
+| Changes due to capital markets versus expected                                                |               |                                  |  -63 |     |   |  -233 |
+| Changes due to policyholder behavior versus expected                                          |               |                                  |  -24 |     |   |   -39 |
+| Assumption changes                                                                            |               |                                  |  -17 |     |   |    37 |
+| Balance, end of period, before the effect of changes in nonperformance risk (own credit risk) |               |                                  |  714 |     |   |   838 |
+| Nonperformance risk (own credit risk), end of period                                          |               |                                  |  -40 |     |   |   -53 |
+| Balance, end of period                                                                        |               | $                                |  674 |     | $ |   785 |
+| Reinsured market risk benefit, end of period                                                  |               | $                                |  712 |     | $ |   836 |
+
+The following table presents the account value, net amount at risk, average attained age of contractholders (weighted by exposure) and the number of contractholders for guarantees assumed by the Company. The net amount at risk is the amount that the Company would have to pay to contractholders if all deaths or annuitizations occurred as of the earliest possible date in accordance with the insurance contract. As of December 31, 2025, the account value and net amount at risk decreased, reflecting a reduction in contractholders and favorable equity market performance. The Company should be reimbursed in full for these payments unless the Berkshire reinsurance limit is exceeded.

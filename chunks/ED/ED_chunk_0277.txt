@@ -1,0 +1,27 @@
+[Company: CONSOLIDATED EDISON INC | Ticker: ED | Filing: 10-K]
+
+#### Consolidated Balance Sheet
+| (Millions)                                                                  |     | December 31, 2025 |     | December 31, 2024 |
+|:----------------------------------------------------------------------------|:----|------------------:|:----|------------------:|
+| LIABILITIES AND SHAREHOLDER’S EQUITY                                        |     |                   |     |                   |
+| CURRENT LIABILITIES                                                         |     |                   |     |                   |
+| Long-term debt due within one year                                          |     |              $250 |     |                $— |
+| Term Loan                                                                   |     |               500 |     |               500 |
+| Notes payable                                                               |     |             1,240 |     |             1,694 |
+| Accounts payable                                                            |     |             1,752 |     |             1,534 |
+| Accounts payable to affiliated companies                                    |     |                35 |     |                22 |
+| Customer deposits                                                           |     |               481 |     |               397 |
+| Accrued taxes                                                               |     |                95 |     |                65 |
+| Accrued taxes to affiliated companies                                       |     |                 2 |     |                 1 |
+| Accrued interest                                                            |     |               206 |     |               185 |
+| Accrued wages                                                               |     |               128 |     |               116 |
+| Fair value of derivative liabilities                                        |     |                41 |     |                44 |
+| Regulatory liabilities                                                      |     |               205 |     |                40 |
+| System benefit charge                                                       |     |               382 |     |               406 |
+| Operating lease liabilities                                                 |     |               122 |     |               118 |
+| Other current liabilities                                                   |     |               505 |     |               437 |
+| TOTAL CURRENT LIABILITIES                                                   |     |             5,944 |     |             5,559 |
+| NONCURRENT LIABILITIES                                                      |     |                   |     |                   |
+| Provision for injuries and damages                                          |     |               197 |     |               176 |
+| Pensions and retiree benefits                                               |     |               522 |     |               506 |
+| Superfund and other environmental costs                                     |     |               980 |     |               942 |

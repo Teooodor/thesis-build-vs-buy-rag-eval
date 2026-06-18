@@ -1,0 +1,24 @@
+[Company: Qnity Electronics, Inc. | Ticker: Q | Filing: 10-K]
+
+| Deferred Tax Balances at December 31,          |     | 2025 |      |     | 2024 |      |
+|:-----------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|
+| (In millions)                                  |     |      |      |     |      |      |
+| Deferred tax assets:                           |     |      |      |     |      |      |
+| Lease liability                                |     | $    |  113 |     | $    |   28 |
+| Research and development                       |     |      |  110 |     |      |  127 |
+| Tax losses and credit carryforwards            |     |      |   63 |     |      |   77 |
+| Goodwill                                       |     |      |   35 |     |      |    9 |
+| Pension and postretirement benefit obligations |     |      |   24 |     |      |   25 |
+| Inventory                                      |     |      |   11 |     |      |    7 |
+| Other accruals and reserves                    |     |      |   10 |     |      |   10 |
+| Other - net                                    |     |      |   10 |     |      |    8 |
+| Gross deferred tax assets                      |     | $    |  376 |     | $    |  291 |
+| Valuation allowances1                          |     |      |  -72 |     |      |  -43 |
+| Total deferred tax assets                      |     | $    |  304 |     | $    |  248 |
+| Deferred tax liabilities:                      |     |      |      |     |      |      |
+| Intangibles                                    |     |      | -207 |     |      | -239 |
+| Property                                       |     |      | -120 |     |      | -111 |
+| Operating lease assets                         |     |      | -112 |     |      |  -27 |
+| Investments                                    |     |      |  -93 |     |      |  -88 |
+| Total deferred tax liabilities                 |     | $    | -532 |     | $    | -465 |
+| Total net deferred tax liability               |     | $    | -228 |     | $    | -217 |

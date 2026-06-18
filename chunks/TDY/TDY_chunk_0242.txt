@@ -1,0 +1,28 @@
+[Company: TELEDYNE TECHNOLOGIES INC | Ticker: TDY | Filing: 10-K]
+
+All derivative assets are presented in Other current assets or Other non-current assets. All derivative liabilities are presented in Accrued liabilities or Other non-current liabilities.
+
+#### Note 15. Fair Value Measurements
+The Company’s financial assets and liabilities carried at fair value are primarily comprised of derivative contracts used to hedge the Company’s foreign currency risk. The Company has not elected to measure any additional financial instruments or other items at fair value.
+
+<div align='center'>83</div>
+
+{85}------------------------------------------------
+
+Financial Instruments Recorded at Fair Value
+
+The fair values of the Company’s derivative financial instruments are presented below. All fair values for these derivatives were measured using Level 2 hierarchy information as defined by the accounting policies (in millions):
+
+|                                          |     |   | December 28, 2025 |     |   | December 29, 2024 |
+|:-----------------------------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Assets:                                  |     |   |                   |     |   |                   |
+| Foreign currency forward contracts       |     | $ |              16.0 |     | $ |               1.0 |
+| Cross-currency swaps                     |     |   |               6.0 |     |   |                 — |
+| Total assets recorded at fair value      |     | $ |              22.0 |     | $ |               1.0 |
+| Liabilities:                             |     |   |                   |     |   |                   |
+| Foreign currency forward contracts       |     | $ |              -1.4 |     | $ |             -16.9 |
+| Cross-currency swaps                     |     |   |             -40.4 |     |   |                 — |
+| Total liabilities recorded at fair value |     | $ |             -41.8 |     | $ |             -16.9 |
+| Net derivatives at fair value            |     | $ |             -19.8 |     | $ |             -15.9 |
+
+Gross derivative assets and liabilities are subject to legally enforceable master netting agreements, for which the Company has not elected to present net amounts on the consolidated balance sheets. The effect of such right of setoff on the Company’s financial position were $ 0.4million and $ 0.2million, as of December 28, 2025, and December 29, 2024, respectively.

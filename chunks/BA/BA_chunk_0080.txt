@@ -1,0 +1,22 @@
+[Company: BOEING CO | Ticker: BA | Filing: 10-K]
+
+<div align='center'>38</div>
+
+{40}------------------------------------------------
+
+Deliveries of new-build production units, remanufactures and modifications, were as follows:
+
+| Years ended December 31,      |     |     | 2025 |     |     | 2024 |     |     | 2023 |
+|:------------------------------|:----|----:|:-----|:----|----:|:-----|:----|----:|:-----|
+| F/A-18 Models                 |     |  14 |      |     |  11 |      |     |  22 |      |
+| F-15 Models                   |     |   9 |      |     |  14 |      |     |   9 |      |
+| T-7A Red Hawk                 |     |     |      |     |   2 |      |     |   3 |      |
+| CH-47 Chinook (New)           |     |   3 |      |     |   4 |      |     |  11 |      |
+| CH-47 Chinook (Renewed)       |     |  11 |      |     |   9 |      |     |   9 |      |
+| AH-64 Apache (New)            |     |  19 |      |     |  16 |      |     |  20 |      |
+| AH-64 Apache (Remanufactured) |     |  42 |      |     |  34 |      |     |  57 |      |
+| MH-139 Grey Wolf              |     |   9 |      |     |   6 |      |     |   2 |      |
+| KC-46 Tanker                  |     |  14 |      |     |  10 |      |     |  13 |      |
+| P-8 Models                    |     |   6 |      |     |   4 |      |     |  11 |      |
+| Commercial Satellites         |     |   4 |      |     |   2 |      |     |   5 |      |
+| Total                         |     | 131 |      |     | 112 |      |     | 162 |      |

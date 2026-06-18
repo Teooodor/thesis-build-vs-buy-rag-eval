@@ -1,0 +1,27 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+In addition, Operational Risk and Compliance assesses operational risks through quantitative means, including operational risk-based capital and estimation of operational risk losses under both baseline and stressed conditions.
+
+The primary component of the operational risk-based capital estimate is the Loss Distribution Approach (“LDA”) statistical model, which simulates the projected frequency and severity of operational risk losses based on historical data. The LDA model is used to estimate an aggregate operational risk loss over a one-year time horizon, at a 99.9% confidence level. The LDA model incorporates actual internal operational risk losses in the quarter following the period in which those losses were realized, and the calculation generally continues to reflect such losses even after the issues or business activities giving rise to the losses have been remediated or reduced.
+
+As required under the Basel III capital framework, the Firm’s operational risk capital methodology, which uses the Advanced Measurement Approach (“AMA”), incorporates internal and external losses as well as management’s view of tail risk captured through operational risk scenario analysis, and evaluation of key business environment and internal control metrics. The Firm does not reflect the impact of insurance in its AMA estimate of operational risk capital.
+
+The Firm considers the impact of stressed economic conditions on operational risk losses and develops a forward looking view of material operational risk events that may occur in a stressed environment. The Firm’s operational risk stress testing framework is utilized in calculating results for the Firm’s CCAR and other stress testing processes.
+
+Refer to Capital Risk Management on pages 89–99 for information related to operational risk RWA, and CCAR.
+
+Operational Risk Monitoring and Testing
+
+Independent testing and monitoring of controls are integral components of the CCOR Management Framework. These testing and monitoring activities are
+
+| 146 |     | JPMorgan Chase & Co./2025 Form 10-K |
+
+{148}------------------------------------------------
+
+conducted under the CCOR organization’s Monitoring and Testing Program (“M&T Program”) and:
+
+• are based upon the Firm’s compliance, conduct and operational risk assessments;
+
+• are designed to identify control gaps or deficiencies, including potential non-compliance with applicable laws, rules and regulations; and
+
+• assess whether the procedures, processes and controls used by the Firm to mitigate compliance, conduct and operational risk are well-designed and functioning as intended.

@@ -1,0 +1,13 @@
+[Company: EXPAND ENERGY Corp | Ticker: EXE | Filing: 10-K]
+
+|                      |     | Production        |       |       |     |             |   |     |     |             |   |      |     |              |     |       |
+|                      |     | Natural Gas (Bcf) |       |       |     | Oil (MMBbl) |   |     |     | NGL (MMBbl) |   |      |     | Total (Bcfe) |     |       |
+| 2025                 |     |                   |       |       |     |             |   |     |     |             |   |      |     |              |     |       |
+| Haynesville          |     |                   |       | 1,095 |     |             | — |     |     |             | — |      |     |              |     | 1,095 |
+| Northeast Appalachia |     |                   |       |   958 |     |             | — |     |     |             | — |      |     |              |     |   958 |
+| Southwest Appalachia |     |                   |       |   356 |     |             |   | 5.9 |     |             |   | 29.6 |     |              |     |   569 |
+| Total Production     |     |                   |       | 2,409 |     |             |   | 5.9 |     |             |   | 29.6 |     |              |     | 2,622 |
+| 2024                 |     |                   |       |       |     |             |   |     |     |             |   |      |     |              |     |       |
+| Haynesville          |     |                   |       |   561 |     |             | — |     |     |             | — |      |     |              |     |   561 |
+| Northeast Appalachia |     |                   |       |   662 |     |             | — |     |     |             | — |      |     |              |     |   662 |
+| Southwest Appalachia |     |                   |    98 |       |     |             |   | 1.2 |     |             |   |  7.8 |     |              | 152 |       |

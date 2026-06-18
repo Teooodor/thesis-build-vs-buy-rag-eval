@@ -1,0 +1,28 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+The fair values of pension assets by category are as follows:
+
+|                                                                          | (In millions) |   | December 31, 2025 |     |   | December 31, 2024 |
+|:-------------------------------------------------------------------------|:--------------|:--|------------------:|:----|:--|------------------:|
+| Debt securities:                                                         |               |   |                   |     |   |                   |
+| Federal government and agency                                            |               | $ |               100 |     | $ |                99 |
+| Corporate                                                                |               |   |             2,674 |     |   |             2,673 |
+| Asset-backed                                                             |               |   |               138 |     |   |               138 |
+| Fund investments                                                         |               |   |                66 |     |   |                76 |
+| Total debt securities                                                    |               |   |             2,978 |     |   |             2,986 |
+| Equity securities:                                                       |               |   |                   |     |   |                   |
+| Domestic                                                                 |               |   |                23 |     |   |                21 |
+| International, including funds and pooled separate accounts(1)           |               |   |                 — |     |   |                 6 |
+| Total equity securities                                                  |               |   |                23 |     |   |                27 |
+| Securities partnerships, including pooled separate accounts(1)           |               |   |               447 |     |   |               402 |
+| Real estate and real estate funds, including pooled separate accounts(1) |               |   |               212 |     |   |               228 |
+| Commercial mortgage loans                                                |               |   |                21 |     |   |                27 |
+| Guaranteed deposit account contract                                      |               |   |                48 |     |   |                47 |
+| Cash equivalents and other current assets, net                           |               |   |               119 |     |   |               137 |
+| Total pension assets at fair value                                       |               | $ |             3,848 |     | $ |             3,854 |
+
+(1) A pooled separate account has several participating benefit plans and each owns a share of the total pool of investments.
+
+<div align='center'>92</div>
+
+{95}------------------------------------------------

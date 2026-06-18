@@ -1,0 +1,15 @@
+[Company: Ventas, Inc. | Ticker: VTR | Filing: 10-K]
+
+#### Cash Flows
+The following table sets forth our sources and uses of cash flows for the years ended December 31, 2025 and 2024 (dollars in thousands):
+
+|                                                                 |     | For the Years Ended 
+        December 31, |            |     |      |            |     | Change |          |     |   |       |   |
+|:----------------------------------------------------------------|:----|--------------------:|-----------:|:----|-----:|-----------:|:----|:-------|---------:|:----|:--|------:|:--|
+|                                                                 |     |                2025 |            |     | 2024 |            |     | $      |          |     | % |       |   |
+| Cash, cash equivalents and restricted cash at beginning of year |     |                   $ |    957,233 |     |    $ |    563,462 |     | $      |  393,771 |     |   |  69.9 | % |
+| Net cash provided by operating activities                       |     |                     |  1,646,726 |     |      |  1,329,625 |     |        |  317,101 |     |   |  23.8 |   |
+| Net cash used in investing activities                           |     |                     | -2,694,418 |     |      | -2,377,089 |     |        | -317,329 |     |   | -13.3 |   |
+| Net cash provided by financing activities                       |     |                     |    873,757 |     |      |  1,445,220 |     |        | -571,463 |     |   | -39.5 |   |
+| Effect of foreign currency translation                          |     |                     |      2,839 |     |      |     -3,985 |     |        |    6,824 |     |   | 171.2 |   |
+| Cash, cash equivalents and restricted cash at end of year       |     |                   $ |    786,137 |     |    $ |    957,233 |     | $      | -171,096 |     |   | -17.9 |   |

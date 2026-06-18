@@ -1,0 +1,16 @@
+[Company: S&P Global Inc. | Ticker: SPGI | Filing: 10-K]
+
+| (in millions)                                                                             |     | Year ended December 31, 
+ 2025                    |      |     | 2024 |     |     | 2023 |     |
+|:------------------------------------------------------------------------------------------|:----|:------------------------|-----:|:----|:-----|----:|:----|:-----|----:|
+| Cash Flow Hedges                                                                          |     |                         |      |     |      |     |     |      |     |
+| Foreign exchange forward contracts                                                        |     |                         |      |     |      |     |     |      |     |
+| Net unrealized gains on cash flow hedges, net of taxes, beginning of period               |     | $                       |    1 |     | $    |   5 |     | $    |   — |
+| Change in fair value, net of tax                                                          |     |                         |   -3 |     |      |   4 |     |      |  12 |
+| Reclassification into earnings, net of tax                                                |     |                         |   -3 |     |      |  -8 |     |      |  -7 |
+| Net unrealized (losses) gains on cash flow hedges, net of taxes, end of period            |     | $                       |   -5 |     | $    |   1 |     | $    |   5 |
+| Interest rate swap contracts                                                              |     |                         |      |     |      |     |     |      |     |
+| Net unrealized gains (losses) on cash flow hedges, net of taxes, beginning of period      |     | $                       |   99 |     | $    |  84 |     | $    |  48 |
+| Change in fair value, net of tax                                                          |     |                         |    — |     |      |  16 |     |      |  32 |
+| Reclassification into earnings, net of tax                                                |     |                         |   -1 |     |      |  -1 |     |      |   4 |
+| Net unrealized gains on cash flow hedges, net of taxes, end of period                     |     | $                       |   98 |     | $    |  99 |     | $    |  84 |

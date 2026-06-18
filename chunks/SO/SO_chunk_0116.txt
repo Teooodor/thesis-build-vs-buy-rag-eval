@@ -1,0 +1,22 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+| Company/Facility Type(a)/Facility Name/           
+ Ownership Percentage                              |     | Location                      |     |            | Nameplate      
+ Capacity (KWs) |    |
+| Grant Plains                                      |     | Grant County, OK              |     |    147,200 |                |    |
+| Grant                                             |     | Grant County, OK              |     |    151,800 |                |    |
+| Kay                                               |     | Kay County, OK                |     |    299,000 |                |    |
+| Passadumkeag                                      |     | Penobscot County, ME          |     |     42,900 |                |    |
+| Reading                                           |     | Osage & Lyon Counties, KS     |     |    200,100 |                |    |
+| Salt Fork                                         |     | Donley & Gray Counties, TX    |     |    174,000 |                |    |
+| Skookumchuck                                      |     | Lewis & Thurston Counties, WA |     |    136,800 |                |    |
+| Tyler Bluff                                       |     | Cooke County, TX              |     |    125,580 |                |    |
+| Wake                                              |     | Crosby & Floyd Counties, TX   |     |    257,250 |                |    |
+| Wildhorse                                         |     | Pushmataha County, OK         |     |    100,000 |                |    |
+| Total Wind                                        |     |                               |     |  2,534,580 |                | -e |
+| Battery Energy Storage                            |     |                               |     |            |                |    |
+| Garland                                           |     | Kern County, CA               |     |     88,000 |                | -f |
+| Tranquillity                                      |     | Fresno County, CA             |     |     72,000 |                | -f |
+| Total Battery Energy Storage                      |     |                               |     |    160,000 |                |    |
+| Fuel Cell                                         |     |                               |     |            |                |    |
+| Red Lion and Brookside                            |     | New Castle and Newark, DE     |     |     27,500 |                | -g |

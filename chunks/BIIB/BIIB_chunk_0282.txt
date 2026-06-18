@@ -1,0 +1,15 @@
+[Company: BIOGEN INC. | Ticker: BIIB | Filing: 10-K]
+
+Royalty Cost of Sales
+
+We make royalty payments to a number of third parties under license or purchase agreements associated with our acquisition of intellectual property. These royalty payments are typically calculated as a percentage (royalty rate) of the sales of our products in a particular year. That royalty rate may remain constant, increase or decrease within each year based on the total amount of sales during the annual period. Each quarterly period, we estimate our total royalty obligation for the full year and recognize the proportional amount as cost of sales based on actual quarterly sales as a percentage of full year estimated sales. For example, if the level of net sales in any calendar year increases the royalty rate within the year, we will record our cost of sales at an even rate over the year, based on the estimated blended royalty rate.
+
+Accounting for Share-Based Compensation
+
+Our share-based compensation programs grant awards that have included stock options, time-vested RSUs, performance-vested stock units that vest based upon meeting both a performance condition and a service condition and shares issued under our ESPP. Compensation expense is recognized based on the estimated fair value of the awards at grant date. We recognize compensation expense for the number of awards expected to vest after taking into consideration an estimate of award forfeitures over the requisite service period, which is generally the vesting period. Where awards are made with non-substantive vesting periods (for instance, where a portion of the award vests upon retirement eligibility), we estimate and recognize expense based on the period from the grant date to the date the employee becomes retirement eligible.
+
+The fair values of our stock option grants are estimated as of the date of grant using a Black-Scholes option valuation model. The estimated fair values of the stock options are then expensed over the options' vesting periods.
+
+The fair values of our RSUs are based on the market value of our stock on the date of grant. Compensation expense for RSUs is recognized straight-line over the applicable service period. If the service condition is not met or not expected to be met, any compensation expense previously recognized to date associated with the awards will be reversed.
+
+The fair values of our PSUs that settle in stock and have market-based metrics are estimated using a lattice model with a Monte Carlo simulation. Compensation expense is recognized straight-line over the applicable service period for these awards. The probability of actual shares expected to be earned is considered in the grant date valuation, therefore the expense is not adjusted to reflect the actual units earned.

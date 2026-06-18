@@ -1,0 +1,15 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Quantitative Information about Level 3 Fair Value Measurements at December 31, 2025 |     |       |        |     |                                                                                 |     |                           |     |                      |     |      |                     |    |     |
+|:------------------------------------------------------------------------------------|:----|:------|-------:|:----|:--------------------------------------------------------------------------------|:----|:--------------------------|:----|:---------------------|----:|-----:|:--------------------|---:|----:|
+| (Dollars in millions)                                                               |     |       |        |     |                                                                                 |     | Inputs                    |     |                      |     |      |                     |    |     |
+| Financial Instrument                                                                |     | Fair  
+ Value |        |     | Valuation                                                                       
+ Technique                                                                       |     | Significant Unobservable  
+ Inputs                    |     | Ranges of            
+ Inputs               |     |      | Weighted Average(1) |    |     |
+| Loans and Securities(2)                                                             |     |       |        |     |                                                                                 |     |                           |     |                      |     |      |                     |    |     |
+| Instruments backed by residential real estate assets                                |     | $     |    327 |     | Discounted cash flow, Market comparables                                        |     | Yield                     |     | 0% to15%             |     |      |                     |  8 |   % |
+| Trading account assets – Mortgage trading loans, MBS and ABS                        |     |       |    120 |     | Prepayment speed                                                                |     | 0% to40% CPR              |     | 7% CPR               |     |      |                     |    |     |
+| Loans and leases                                                                    |     |       |     73 |     | Default rate                                                                    |     | 0% to7% CDR               |     | 7% CDR               |     |      |                     |    |     |
+| AFS debt securities – Non-agency residential                                        |     |       |      9 |     | Price                                                                           |     | $0to $115                 |     |                      |     |  $53 |                     |    |     |

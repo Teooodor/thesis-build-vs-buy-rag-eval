@@ -1,0 +1,9 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+|                                       |     |            |   13,217 |     | Broker quotes and/or third-party pricing services |     | N/A                               |     | N/A          |     | N/A              |
+|                                       |     |            |   11,252 |     | Market yield analysis                             |     | Market interest rate              |     | 16.5%        |     | 16.5%            |
+| Total assets                          |     | $          |  750,059 |     |                                                   |     |                                   |     |              |     |                  |
+| Liabilities                           |     |            |          |     |                                                   |     |                                   |     |              |     |                  |
+| Contingent consideration              |     | $          | -765,370 |     | Monte Carlo simulation                            |     | Discount rate                     |     | 5.8% -6.6%   |     | 5.8%             |
+|                                       |     |            |          |     |                                                   |     | Volatility                        |     | 10.0% -11.1% |     | 10.0%            |
+| Total liabilities                     |     | $          | -765,370 |     |                                                   |     |                                   |     |              |     |                  |

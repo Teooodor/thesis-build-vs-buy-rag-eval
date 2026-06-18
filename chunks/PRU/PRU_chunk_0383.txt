@@ -1,0 +1,15 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+When an AFS debt security’s fair value is below amortized cost and the Company has the intent to sell the AFS debt security, or it is more likely than not the Company will be required to sell the AFS debt security before its anticipated recovery,
+
+<div align='center'>138</div>
+
+{140}------------------------------------------------
+
+the amortized cost basis of the AFS debt security is written down to fair value and any previously recognized allowance is reversed. The write-down is reported in “Realized investment gains (losses), net.”
+
+Interest income, including amortization of premium and accretion of discount, are included in “Net investment income” under the effective yield method. Prepayment premiums are also included in “Net investment income.”
+
+For high credit quality mortgage-backed and asset-backed AFS debt securities (those rated AA or above), the amortized cost and effective yield of the securities are adjusted as necessary to reflect historical prepayment experience and changes in estimated future prepayments. The adjustments to amortized cost are recorded as a charge or credit to “Net investment income” in accordance with the retrospective method.
+
+For mortgage-backed and asset-backed AFS debt securities rated below AA, the effective yield is adjusted prospectively for any changes in the estimated timing and amount of cash flows unless the investment is purchased with credit deterioration or an allowance is currently recorded for the respective security. If an investment is impaired, any changes in the estimated timing and amount of cash flows will be recorded as the credit impairment, as opposed to a yield adjustment. If the asset is purchased with credit deterioration (or previously impaired), the effective yield will be adjusted if there are favorable changes in cash flows subsequent to the allowance being reduced to zero.

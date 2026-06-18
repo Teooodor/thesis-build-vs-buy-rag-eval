@@ -1,0 +1,18 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+<div align='center'>48</div>
+
+{52}------------------------------------------------
+
+Table of Contents
+
+| Station(a)     |     | Location |     |                 |     | No. of Units |     |   |     | Percent Owned(b) |     |     | Primary Fuel Type |     |         |     | Primary Dispatch Type(c) |     |              |     | Net Generation Capacity (MWs)(d) |        |
+| Wyman 4        |     |          |     | Yarmouth, ME    |     |              |     | 1 |     |                  | 5.9 |     |                   |     | Oil     |     |                          |     | Intermediate |     |                                  |     34 |
+| West Medway II |     |          |     | West Medway, MA |     |              |     | 2 |     |                  |     |     |                   |     | Oil/Gas |     |                          |     | Peaking      |     |                                  |    189 |
+| West Medway    |     |          |     | West Medway, MA |     |              |     | 3 |     |                  |     |     |                   |     | Oil     |     |                          |     | Peaking      |     |                                  |    123 |
+| Grand Prairie  |     |          |     | Alberta, Canada |     |              |     | 1 |     |                  |     |     |                   |     | Gas     |     |                          |     | Peaking      |     |                                  |    105 |
+| Framingham     |     |          |     | Framingham, MA  |     |              |     | 3 |     |                  |     |     |                   |     | Oil     |     |                          |     | Peaking      |     |                                  |     31 |
+| Total Other    |     |          |     |                 |     |              |     |   |     |                  |     |     |                   |     |         |     |                          |     |              |     |                                  |  1,849 |
+| Total          |     |          |     |                 |     |              |     |   |     |                  |     |     |                   |     |         |     |                          |     |              |     |                                  | 31,676 |
+
+__________

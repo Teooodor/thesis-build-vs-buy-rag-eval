@@ -1,0 +1,21 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+In management’s view, the appropriate measure of current credit risk should also take into consideration other collateral, which generally represents securities that do not qualify as high quality liquid assets under the LCR rule. The benefits of these additional collateral amounts for each counterparty are subject to a legally enforceable master netting agreement and limited to the net amount of the derivative receivables for each counterparty.
+
+The Firm also holds additional collateral (primarily cash, G7 government securities, other liquid government agency and guaranteed securities, and corporate debt and equity securities) delivered by clients at the initiation of transactions, as well as collateral related to contracts that have a non-daily call frequency and collateral that the Firm has agreed to return but has not yet settled as of the reporting date. Although this collateral does not reduce the receivables balances and is not included in the tables below, it is available as security against potential exposure that could arise should the fair value of the client’s derivative contracts move in the Firm’s favor. Refer to Note 5 for additional information on the Firm’s use of collateral agreements for derivative transactions.
+
+| 126 |     | JPMorgan Chase & Co./2025 Form 10-K |
+
+{128}------------------------------------------------
+
+The following tables summarize the net derivative receivables and the internal ratings profile for the periods presented.
+
+| Derivative receivables                                                          
+ December 31,                                                                    
+ (in millions)                                                                   |     |   |         | 2025 |   |         | 2024 |
+|:--------------------------------------------------------------------------------|:----|:--|--------:|:-----|:--|--------:|:-----|
+| Total, net of cash collateral                                                   |     | $ |  57,777 |      | $ |  60,967 |      |
+| Liquid securities and other cash collateral held against derivative receivables |     |   | -28,891 |      |   | -28,160 |      |
+| Total, net of liquid securities and other cash collateral                       |     | $ |  28,886 |      | $ |  32,807 |      |
+| Other collateral held against derivative receivables                            |     |   |    -949 |      |   |  -1,021 |      |
+| Total, net of collateral                                                        |     | $ |  27,937 |      | $ |  31,786 |      |

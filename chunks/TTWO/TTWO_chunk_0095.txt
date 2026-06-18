@@ -1,0 +1,17 @@
+[Company: TAKE TWO INTERACTIVE SOFTWARE INC | Ticker: TTWO | Filing: 10-K]
+
+<div align='center'>34</div>
+
+{36}------------------------------------------------
+
+We have a documented incident monitoring, escalation and reporting process and procedure that we believe to be effective in detecting and analyzing cyber incidents as they occur to determine appropriate response action and reporting, including the materiality of any such incidents to our financial condition and operations. This process includes:
+
+a. continual monitoring of our systems and logs by both dedicated cybersecurity internal and outsourced staff;
+
+b. immediate escalation to and review by our CISO of certain signals, including evidence of external threat actors, ransomware attacks, data exfiltration, identity compromise or unusual requests from management or certain departments;
+
+c. if deemed appropriate, reporting by our CISO to the Company’s Management and its Disclosure Committee, comprised of multi-disciplinary senior leaders across the organization, including representatives of our accounting, human resources, finance, information technology and legal functions, and consultation with internal and external legal counsel, for further review and determination of the scope and materiality of the incident or incidents, including whether public disclosure is appropriate or required; and
+
+d. informing the Audit Committee of our Board of significant or material cybersecurity incidents, as appropriate.
+
+All incidents are documented and recorded and catalogued for further review by the CISO and their team. Incidents that are deemed to be significant and/or rise to the level of a “security breach” are documented in a security incident register as part of our established vulnerability monitoring and incident response procedures.

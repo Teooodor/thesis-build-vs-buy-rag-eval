@@ -1,0 +1,16 @@
+[Company: Fox Corp | Ticker: FOXA | Filing: 10-K]
+
+|                     |     | DMA/Rank |     | Station    |     | Digital    
+ Channel RF 
+ (Virtual)  |     | Type |     | Percentage of U.S. Television Households in the DMA(a) |
+|                     |     |          |     | KTXH(b)    |     | 19(20)     |     | UHF  |     |                                                        |
+| Atlanta, GA*        |     |        7 |     | WAGA-TV    |     | 27(5)      |     | UHF  |     | 2.2%                                                   |
+| Washington, DC*     |     |        8 |     | WTTG       |     | 36(5)      |     | UHF  |     | 2.1%                                                   |
+|                     |     |          |     | WDCA(b)(e) |     | 36(20)     |     | UHF  |     |                                                        |
+| San Francisco, CA*  |     |       10 |     | KTVU       |     | 31(2)      |     | UHF  |     | 2.0%                                                   |
+|                     |     |          |     | KICU-TV(b) |     | 36(36)     |     | UHF  |     |                                                        |
+| Tampa, FL*          |     |       11 |     | WTVT       |     | 12(13)     |     | VHF  |     | 1.8%                                                   |
+| Phoenix, AZ*        |     |       12 |     | KSAZ-TV    |     | 10(10)     |     | VHF  |     | 1.7%                                                   |
+|                     |     |          |     | KUTP(b)    |     | 26(45)     |     | UHF  |     |                                                        |
+| Seattle-Tacoma, WA* |     |       13 |     | KCPQ       |     | 13(13)     |     | VHF  |     | 1.7%                                                   |
+|                     |     |          |     | KZJO(b)    |     | 36(22)     |     | UHF  |     |                                                        |

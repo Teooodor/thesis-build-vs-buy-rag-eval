@@ -1,0 +1,35 @@
+[Company: CONSOLIDATED EDISON INC | Ticker: ED | Filing: 10-K]
+
+| Environmental    |     |                                                                                                                 |
+| CO2              |     | Carbon dioxide                                                                                                  |
+| GHG              |     | Greenhouse gases                                                                                                |
+| MGP Sites        |     | Manufactured gas plant sites                                                                                    |
+| PCBs             |     | Polychlorinated biphenyls                                                                                       |
+| PRP              |     | Potentially responsible party                                                                                   |
+| RGGI             |     | Regional Greenhouse Gas Initiative                                                                              |
+| Superfund        |     | Federal Comprehensive Environmental Response, Compensation and Liability Act of 1980 and similar state statutes |
+| Units of Measure |     |                                                                                                                 |
+| Bcf              |     | Billion cubic feet                                                                                              |
+| Dt               |     | Dekatherms                                                                                                      |
+| kV               |     | Kilovolt                                                                                                        |
+| kWh              |     | Kilowatt-hour                                                                                                   |
+| MDt              |     | Thousand dekatherms                                                                                             |
+| Mlb              |     | Thousands of pounds                                                                                             |
+| MMlb             |     | Million pounds                                                                                                  |
+| MVA              |     | Megavolt ampere                                                                                                 |
+| MW               |     | Megawatt or thousand kilowatts                                                                                  |
+| MWh              |     | Megawatt hour                                                                                                   |
+| Other            |     |                                                                                                                 |
+| AMI              |     | Advanced Metering Infrastructure                                                                                |
+| CLCPA            |     | Climate Leadership and Community Protection Act                                                                 |
+| COSO             |     | Committee of Sponsoring Organizations of the Treadway Commission                                                |
+| COVID-19         |     | Coronavirus Disease 2019 and any mutations or variants thereof                                                  |
+| DER              |     | Distributed energy resources                                                                                    |
+| DG               |     | Distributed generation                                                                                          |
+| Fitch            |     | Fitch Ratings                                                                                                   |
+| IRA              |     | The federal Inflation Reduction Act, as enacted on August 16, 2022                                              |
+| LTIP             |     | Long Term Incentive Plan                                                                                        |
+| Moody’s          |     | Moody’s Investors Service                                                                                       |
+| OBBBA            |     | The One Big Beautiful Bill Act, as enacted on July 4, 2025                                                      |
+| S&P              |     | S&P Global Ratings                                                                                              |
+| TCJA             |     | The federal Tax Cuts and Jobs Act of 2017, as enacted on December 22, 2017                                      |

@@ -1,0 +1,9 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+| Interest expense (income), net                          |     |                         |   129,363 |     |   |      9,302 |     |   |   -47,221 |
+| Remeasurement loss (gain) on bitcoin investment         |     |                         |    55,900 |     |   |   -420,918 |     |   |  -207,084 |
+| Other expense (income), net                             |     |                         |  -166,768 |     |   |    -53,211 |     |   |     4,609 |
+| Provision for (benefit from) income taxes               |     |                         |   385,701 |     |   | -1,509,343 |     |   |    -8,019 |
+| Loss on disposal of property and equipment              |     |                         |     2,546 |     |   |      2,634 |     |   |     3,186 |
+| Acquired deferred revenue and cost adjustment           |     |                         |        39 |     |   |         67 |     |   |        99 |
+| Adjusted EBITDA                                         |     | $                       | 3,466,568 |     | $ |  3,029,031 |     | $ | 1,792,420 |

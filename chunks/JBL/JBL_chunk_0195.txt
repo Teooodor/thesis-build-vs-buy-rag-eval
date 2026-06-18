@@ -1,0 +1,14 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+|                                                                               |     |                                         | Financial Statement Line Item | Fiscal Year Ended August 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:------------------------------------------------------------------------------|:----|:----------------------------------------|:------------------------------|:-----------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Derivative instruments designated as cash flow hedges:                        |     |                                         |                               |                              |      |     |   |      |     |   |      |
+| Gains (losses) recognized in OCI(1)                                           |     |                                         |                               | $                            |   14 |     | $ |  -21 |     | $ |  -25 |
+| Losses (gains) reclassified from AOCI into earnings(1)(2)                     |     |                                         |                               |                              |      |     |   |      |     |   |      |
+| Forward foreign exchange contracts                                            |     | Cost of revenue                         |                               | $                            |    8 |     | $ |   22 |     | $ |   44 |
+| Interest rate contracts                                                       |     | Interest expense, net                   |                               | $                            |   -3 |     | $ |   -3 |     | $ |   -2 |
+| Derivative instruments designated as net investment hedges:                   |     |                                         |                               |                              |      |     |   |      |     |   |      |
+| Losses recognized in OCI(1)                                                   |     |                                         |                               | $                            |  -18 |     | $ |  -16 |     | $ |   -4 |
+| Gains reclassified from AOCI into earnings(1)                                 |     | Gain from the divestiture of businesses |                               | $                            |    — |     | $ |   -4 |     | $ |    — |
+| Derivative instruments not designated as hedging instruments:                 |     |                                         |                               |                              |      |     |   |      |     |   |      |
+| (Losses) gains recognized in earnings from forward foreign exchange contracts |     | Cost of revenue                         |                               | $                            |  -36 |     | $ |   16 |     | $ | -111 |

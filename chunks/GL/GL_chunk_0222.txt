@@ -1,0 +1,14 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+(1) Unobservable inputs were weighted by the relative fair value of the instruments.
+
+Private placement fixed maturities and asset-backed securities are valued based on the contractual cash flows discounted by a yield determined as a treasury benchmark rate adjusted for a credit spread. The credit spread is developed from observable indices for similar securities and unobservable indices for private securities or private comparable securities for corresponding credit ratings. The credit ratings for the securities may be considered unobservable inputs, as they are private letter ratings issued by a nationally recognized statistical rating organization or are assigned by the third-party investment manager based on a quantitative and qualitative assessment of the credit underwritten. A higher (lower) credit rating would result in a higher (lower) valuation.
+
+The collateral underlying collateralized debt obligations consists primarily of trust preferred securities issued by banks and insurance companies. Collateralized debt obligations are valued at the present value of expected future cash flows using an unobservable discount rate. Expected cash flows are determined by scheduling the projected repayment of the collateral assuming no future defaults, deferrals, or recoveries. The discount rate is risk-adjusted to take these items into account. A significant increase (decrease) in the discount rate will produce a significant decrease (increase) in fair value. Additionally, a significant increase (decrease) in the cash flow expectations would result in a significant increase (decrease) in fair value. For more information regarding valuation procedures, please refer to Note 1—Significant Accounting Policies under the caption Fair Value Measurements, Investments in Securities.
+
+Unrealized Loss Analysis : The following table discloses information about fixed maturities available for sale in an unrealized loss position.
+
+|                                 |     | Less than Twelve Months |     |     | Twelve Months or Longer |       |     | Total |       |
+| Number of issues (CUSIPs) held: |     |                         |     |     |                         |       |     |       |       |
+| As of December 31, 2025         |     |                         | 395 |     |                         | 1,583 |     |       | 1,978 |
+| As of December 31, 2024         |     |                         | 705 |     |                         | 1,498 |     |       | 2,203 |

@@ -1,0 +1,29 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+<div align='center'>41</div>
+
+{41}------------------------------------------------
+
+ITEM 1B. UNRESOLVED STAFF COMMENTS
+
+There are no unresolved written comments that were received from the SEC staff 180 days or more before the end of our fiscal year relating to our periodic or current reports under the Securities Exchange Act of 1934.
+
+ITEM 1C. CYBERSECURITY
+
+Cybersecurity Risk Management and Strategy
+
+The Company has a documented information security program (the "Program"), which is integrated into its overall risk management processes, to identify, assess, monitor and manage potential cybersecurity threats and incidents.The Program is designed to protect the confidentiality, integrity and availability of our information systems and assets that store, process, or transmit information, as well as the information processed thereon. The Program is modeled on the global standard for information security management systems, International Organization for Standardization 27001, and is guided by the six domains of cybersecurity established by the National Institute of Standards and Technology Cybersecurity Framework (i.e., govern, identify, protect, detect, respond, and recovery). The Program seeks to adhere to applicable U.S. and international laws and regulations, including New York State’s cybersecurity regulation applicable to financial services institutions authorized by the New York State Department of Financial Services.
+
+The Program’s security and risk policies and standards, implemented by either the Company or third party assessors or consultants, include:
+
+– information security management tools, such as firewalls, intrusion prevention and detection systems, anti-malware functionality, and access privilege controls;
+
+– vulnerability management, including penetration and control testing and vulnerability scans of information systems, and patching of systems when vulnerabilities have been identified;
+
+– incident monitoring, breach notification and escalation procedures, including disaster recovery and incident response plans and resources;
+
+– risk based assessment of third party service providers; and
+
+– annual cybersecurity awareness training for employees and contractors.
+
+The Company engages third party consultants with respect to cybersecurity, including to conduct vulnerability assessments and penetration testing of its information technology systems. The Company has established a regular vendor risk management process to evaluate and address potential risks associated with the use of such third parties.

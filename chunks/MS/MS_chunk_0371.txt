@@ -1,0 +1,18 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| Beginning balance                              |     | $    |    110 |     | $    |     60 |     | $    |     74 |
+| Realized and unrealized losses (gains)         |     |      |     -1 |     |      |    -27 |     |      |      8 |
+| Purchases                                      |     |      |    -32 |     |      |    -27 |     |      |    -38 |
+| Sales                                          |     |      |     64 |     |      |    101 |     |      |     22 |
+| Net transfers                                  |     |      |    -59 |     |      |      3 |     |      |     -6 |
+| Ending balance                                 |     | $    |     82 |     | $    |    110 |     | $    |     60 |
+| Unrealized losses (gains)                      |     | $    |     -1 |     | $    |    -21 |     | $    |      8 |
+| Securities sold under agreements to repurchase |     |      |        |     |      |        |     |      |        |
+| Beginning balance                              |     | $    |    444 |     | $    |    449 |     | $    |    512 |
+| Realized and unrealized losses (gains)         |     |      |      1 |     |      |     -5 |     |      |      2 |
+| Issuances                                      |     |      |      — |     |      |      — |     |      |      1 |
+| Settlements                                    |     |      |      — |     |      |      — |     |      |     -9 |
+| Net transfers                                  |     |      |      — |     |      |      — |     |      |    -57 |
+| Ending balance                                 |     | $    |    445 |     | $    |    444 |     | $    |    449 |
+| Unrealized losses (gains)                      |     | $    |      1 |     | $    |     -5 |     | $    |      2 |
+| Other secured financings                       |     |      |        |     |      |        |     |      |        |

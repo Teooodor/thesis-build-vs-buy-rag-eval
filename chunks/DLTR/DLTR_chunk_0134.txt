@@ -1,0 +1,25 @@
+[Company: DOLLAR TREE, INC. | Ticker: DLTR | Filing: 10-K]
+
+<div align='center'>55</div>
+
+{55}------------------------------------------------
+
+#### Note 6 - Short-Term Borrowings and Long-Term Debt
+Short-term borrowings and long-term debt consist of the following:
+
+| (in millions)                          |     | January 31, 2026 |         |     | February 1, 2025 |         |
+|:---------------------------------------|:----|:-----------------|--------:|:----|:-----------------|--------:|
+| Short-Term Borrowings:                 |     |                  |         |     |                  |         |
+| Unsecured commercial paper notes       |     | $                |       — |     | $                |       — |
+| $1.5billion revolving credit facility  |     |                  |       — |     |                  |       — |
+| $1.0billion revolving credit facility  |     |                  |       — |     |                  |       — |
+| Total Short-Term Borrowings            |     | $                |       — |     | $                |       — |
+| Long-Term Debt:                        |     |                  |         |     |                  |         |
+| 4.00% Senior Notes, due May 2025       |     | $                |       — |     | $                | 1,000.0 |
+| 4.20% Senior Notes, due May 2028       |     |                  | 1,250.0 |     |                  | 1,250.0 |
+| 2.65% Senior Notes, due December 2031  |     |                  |   800.0 |     |                  |   800.0 |
+| 3.375% Senior Notes, due December 2051 |     |                  |   400.0 |     |                  |   400.0 |
+| Debt discount and issuance costs       |     |                  |   -18.3 |     |                  |   -18.8 |
+| Total Long-Term Debt                   |     | $                | 2,431.7 |     | $                | 3,431.2 |
+| Less: Current portion                  |     | $                |       — |     | $                | 1,000.0 |
+| Non-current portion of long-term debt  |     | $                | 2,431.7 |     | $                | 2,431.2 |

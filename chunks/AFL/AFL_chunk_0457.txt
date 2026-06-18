@@ -1,0 +1,19 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+(1) Elimination entry necessary due to the internal reinsurance transactions with Aflac Re and to recapture a portion of policy liabilities ceded externally as a result of the reinsurance retrocession transaction. See Note 8 for additional details.
+
+There were no changes to the inputs, judgments or methods used in measuring the liability for future policy benefits in 2025 and 2024.
+
+Discount Rate Methodology
+
+The Company’s discount rate methodology involves constructing a current discount rate curve separately for discounting cash flows used to calculate the Japan and U.S. LFPB, reflective of the characteristics of the insurance liabilities, such as currency and tenor. Discount rates are updated each reporting period and require estimation techniques (e.g., interpolation, extrapolation) for determination of points on the curve for which there is limited or no observable market data.
+
+Discount rates are determined using upper-medium grade (low credit risk) fixed-income instrument yields that reflect the duration characteristics of the liability. Locked-in discount rates are determined separately for each issue-year cohort as a single discount rate, calculated as the weighted-average of monthly upper-medium grade (low credit risk) fixed-income instrument forward curves in the calendar year, where the weights are the annualized premiums issued for each month of the cohort. The single discount rate for each issue-year cohort is determined by solving for a rate that produces an equivalent NPR to the forward curve and will remain unchanged after the calendar year of issue.
+
+In the Aflac Japan segment, all long-duration insurance policies are denominated in Japanese yen. A significant portion of policies are characterized by tenors exceeding the availability of liquid market data in Japan for single-A rated (as a proxy for upper-medium grade) corporate Japanese yen-denominated debt. The discount rate curve is designed to prioritize the observable inputs where available, while past the last liquid point, the data is derived based on estimation techniques consistent with the fair value guidance in ASC 820. The Aflac Japan segment's curve utilizes liquid market indices tracking publicly traded Japanese yen-denominated single-A corporate debt for the initial 10-year tenor. For the bonds within these market indices where only local ratings are available, the Company prioritizes the bonds with local ratings that are equivalent to a single-A rating based on international rating standards.
+
+<div align='center'>152</div>
+
+{154}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data

@@ -1,0 +1,15 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+• Custom Silicon Solutions : We provide advanced technology and intellectual property (“IP”) platforms for customers to design and develop application specific integrated circuits (“ASICs”) for AI and high-performance computing, networking and storage applications. Our custom silicon solutions provide the platform to integrate embedded logic, high-bandwidth memory, serializer/deserializer technology, IP cores and processor cores using advanced packaging technologies. ASICs are custom products built to our individual customers’ specifications, such as our custom accelerators or XPUs, for hyperscalers, companies with AI frontier models and system integrators, and in some cases used in racks or systems.
+
+<div align='center'>3</div>
+
+{4}------------------------------------------------
+
+• Ethernet Switching & Routing : Ethernet is a ubiquitous interconnection technology that enables high-performance and cost-effective networking infrastructure. We offer a broad set of Ethernet switching and routing products that are optimized for enterprise and AI data center, service provider and enterprise networks. For our hyperscaler and other customers with AI frontier models, our high capacity, low-latency, switching silicon supports advanced protocols around virtualization and multi-pathing for data centers. Our Ethernet switching fabric technologies provide the ability to build highly scalable flat networks supporting tens of thousands of servers. Our service provider switch portfolio enables carrier networks to support prioritized delivery of data traffic in the wireless backhaul, access, aggregation and core of their networks. For enterprise networks, we offer product families with secure, encrypted switching capabilities and support lower power modes that comply with industry standards around energy efficient Ethernet.
+
+• Ethernet NIC Controllers : Our Ethernet NIC controllers are designed for high-performance virtualization, intelligent flow processing, secure data center connectivity and machine learning.
+
+• Physical Layer Devices : These devices are transceivers that enable the reception and transmission of Ethernet data packets over a physical medium such as copper wire or optical fibers. Our high-performance Ethernet transceivers are built upon a proprietary digital signal processing (DSP) communication architecture optimized for high-speed network connections and support the latest standards and advanced features, such as energy efficient Ethernet, data encryption and time synchronization. We also offer a range of automotive Ethernet products, including PHYs, switches and camera microcontrollers for in-vehicle connectivity and smart vision.
+
+• Fiber Optic Components : We supply a wide array of optical components for the Ethernet networking, storage, and access, metro- and long-haul telecommunication markets. Our optical components enable the high-speed reception and transmission of data through optical fibers.

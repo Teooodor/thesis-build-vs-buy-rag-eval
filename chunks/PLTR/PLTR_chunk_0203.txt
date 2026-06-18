@@ -1,0 +1,27 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+• identification of the contract(s) with the customer, including whether collectability of the consideration is probable by considering the customers’ ability and intention to pay;
+
+• identification of the performance obligations in the contract;
+
+• determination of the transaction price;
+
+• allocation of the transaction price to the performance obligations in the contract; and
+
+• recognition of revenue when, or as, we satisfy a performance obligation.
+
+Each of our significant performance obligations and our application of ASC 606 to our revenue arrangements is discussed in further detail below.
+
+Palantir Cloud
+
+Our Palantir Cloud subscriptions grant customers the right to access the software functionality in a hosted environment controlled by Palantir and are also sold together with stand-ready O&M services. We agree to provide continuous access to our hosted software platforms throughout the contract term. Revenue associated with Palantir Cloud subscriptions is generally recognized over the contract term on a ratable basis, which is consistent with the transfer of control of the Palantir Cloud services to the customer.
+
+On-Premises Software
+
+Sales of our software licenses, primarily term licenses, grant customers the right to use functional intellectual property, either on their internal hardware infrastructure or on their own cloud instance, over the contractual term and are also sold together with stand-ready O&M services. The O&M services include critical updates, support, and maintenance services required to operate our software and, as such, are necessary for our software to maintain its intended utility over the contractual term. Because of this requirement, we have concluded that the software licenses and O&M services, which together we refer to as our On-Premises Software, are highly interdependent and interrelated and represent a single distinct performance obligation within the context of the contract. Revenue is generally recognized over the contract term on a ratable basis.
+
+Professional Services
+
+Our professional services support the customers’ use of the software platforms and include, as needed, on-demand user support, user-interface configuration, training, and ongoing ontology and data modeling support. Professional services contracts typically include the provision of on-demand professional services for the duration of the contractual term, which may be coterminous or non-coterminous with a Palantir Cloud subscription or the On-Premises Software. Professional services are on-demand, whereby we perform services throughout the service period; therefore, the revenue is recognized over the related term.
+
+Areas of Judgment and Estimation

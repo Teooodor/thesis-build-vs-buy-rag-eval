@@ -1,0 +1,16 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+|                                               |     | June 30, 2024 |   |     |         |     |     |         |    |     |       |     |
+|:----------------------------------------------|:----|:--------------|:--|:----|:--------|----:|:----|:--------|---:|:----|:------|----:|
+| ($ in millions)                               |     | Level 1       |   |     | Level 2 |     |     | Level 3 |    |     | Total |     |
+| Assets                                        |     |               |   |     |         |     |     |         |    |     |       |     |
+| Commodity contracts                           |     | $             | — |     | $       |   2 |     | $       |  — |     | $     |   2 |
+| Forward exchange contracts                    |     | $             | — |     | $       |   2 |     | $       |  — |     | $     |   2 |
+| Total assets measured at fair value           |     | $             | — |     | $       |   4 |     | $       |  — |     | $     |   4 |
+| Liabilities                                   |     |               |   |     |         |     |     |         |    |     |       |     |
+| Contingent purchase consideration liabilities |     | $             | — |     | $       |   — |     | $       | 36 |     | $     |  36 |
+| Commodity contracts                           |     |               | — |     |         |   1 |     |         |  — |     |       |   1 |
+| Forward exchange contracts                    |     |               | — |     |         |   4 |     |         |  — |     |       |   4 |
+| Interest rate swaps                           |     |               | — |     |         |  92 |     |         |  — |     |       |  92 |
+| Cross currency swaps                          |     |               | — |     |         |  16 |     |         |  — |     |       |  16 |
+| Total liabilities measured at fair value      |     | $             | — |     | $       | 113 |     | $       | 36 |     | $     | 149 |

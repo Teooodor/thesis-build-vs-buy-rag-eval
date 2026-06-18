@@ -1,0 +1,21 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+The following table presents metrics related to the Company's Foreign Currency Exchange Risk Hedge Program, including associated amortized hedge costs/income, for the years ended December 31. See the Results of Operations section of this MD&A for the Company's definition of amortized hedge costs/income.
+
+| Aflac Japan:                                             
+ FX Forwards                                              |     | 2025 |      |     | 2024 |      |
+|:---------------------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|
+| FX forward notional at end of period (in billions)(1)    |     | $    |  0.9 |     | $    |  0.0 |
+| Amortized hedge income (cost) for period (in millions)   |     | $    |  -12 |     | $    |    1 |
+| FX Options                                               |     |      |      |     |      |      |
+| FX option notional at the end of period (in billions)(1) |     | $    | 25.0 |     | $    | 24.2 |
+| Amortized hedge income (cost) for period (in millions)   |     | $    |  -33 |     | $    |  -27 |
+| Corporate and other (Parent Company):                    |     |      |      |     |      |      |
+| FX Forwards                                              |     |      |      |     |      |      |
+| FX forward notional at end of period (in billions)(1)    |     | $    |  1.8 |     | $    |  1.8 |
+| Amortized hedge income (cost) for period (in millions)   |     | $    |   98 |     | $    |  113 |
+| FX Options                                               |     |      |      |     |      |      |
+| FX option notional at the end of period (in billions)(1) |     | $    |  0.0 |     | $    |  0.0 |
+| Amortized hedge income (cost) for period (in millions)   |     | $    |    0 |     | $    |    0 |
+
+(1) Notional is reported net of any offsetting positions within Aflac Japan or the Parent Company, respectively.

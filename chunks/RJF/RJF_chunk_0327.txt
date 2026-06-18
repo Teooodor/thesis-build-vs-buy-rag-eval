@@ -1,0 +1,10 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+| Agency commercial MBS               |     |                    |      |   |     |                   |       |   |     |                  |       |   |     |                 |       |   |     |       |       |   |
+| Amortized cost                      |     | $                  |  223 |   |     | $                 |   816 |   |     | $                |   138 |   |     | $               |    46 |   |     | $     | 1,223 |   |
+| Fair value                          |     | $                  |  219 |   |     | $                 |   760 |   |     | $                |   121 |   |     | $               |    38 |   |     | $     | 1,138 |   |
+| Weighted-average yield              |     |                    | 1.59 | % |     |                   |  1.35 | % |     |                  |  1.27 | % |     |                 |  1.85 | % |     |       |  1.40 | % |
+| Agency CMOs                         |     |                    |      |   |     |                   |       |   |     |                  |       |   |     |                 |       |   |     |       |       |   |
+| Amortized cost                      |     | $                  |    — |   |     | $                 |     — |   |     | $                |    33 |   |     | $               | 1,388 |   |     | $     | 1,421 |   |
+| Fair value                          |     | $                  |    — |   |     | $                 |     — |   |     | $                |    30 |   |     | $               | 1,247 |   |     | $     | 1,277 |   |
+| Weighted-average yield              |     |                    |    — | % |     |                   |     — | % |     |                  |  1.35 | % |     |                 |  2.34 | % |     |       |  2.31 | % |

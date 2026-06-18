@@ -1,0 +1,17 @@
+[Company: HORMEL FOODS CORP /DE/ | Ticker: HRL | Filing: 10-K]
+
+The weighted-average grant date fair value of stock options granted and the total intrinsic value of options exercised are:
+
+|                                        | In thousands, except per share amounts | Fiscal Year Ended | October 26, 2025 |     |   | October 27, 2024 |     |   | October 29, 2023 |
+|:---------------------------------------|:---------------------------------------|:------------------|-----------------:|:----|:--|-----------------:|:----|:--|-----------------:|
+| Weighted-average Grant Date Fair Value |                                        | $                 |             6.15 |     | $ |             5.95 |     | $ |            10.06 |
+| Intrinsic Value of Exercised Options   |                                        |                   |            4,764 |     |   |           16,259 |     |   |            6,350 |
+
+The fair value of each option award is calculated on the date of grant using the Black-Scholes valuation model utilizing the following weighted-average assumptions:
+
+|                         |     | Fiscal Year Ended | October 26, 2025 |           |     |     | October 27, 2024 |           |     |     | October 29, 2023 |           |
+|:------------------------|:----|:------------------|-----------------:|:----------|:----|:----|-----------------:|:----------|:----|:----|-----------------:|:----------|
+| Risk-free Interest Rate |     |                   |              4.3 | %         |     |     |              4.1 | %         |     |     |              3.5 | %         |
+| Dividend Yield          |     |                   |              3.7 | %         |     |     |              3.6 | %         |     |     |              2.4 | %         |
+| Stock Price Volatility  |     |                   |             22.5 | %         |     |     |             21.5 | %         |     |     |             21.1 | %         |
+| Expected Option Life    |     |                   |                  | 7.5 years |     |     |                  | 7.5 years |     |     |                  | 7.4 years |

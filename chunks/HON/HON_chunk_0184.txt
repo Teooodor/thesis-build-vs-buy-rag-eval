@@ -1,0 +1,22 @@
+[Company: HONEYWELL INTERNATIONAL INC | Ticker: HON | Filing: 10-K]
+
+TAX EXPENSE
+
+Tax expense consists of:
+
+| 2025                                 
+ Current                              |     | Years Ended December 31, |       |     | 2024 |     |   |       |     | 2023 |     |   |       |
+|:-------------------------------------|:----|:-------------------------|------:|:----|:-----|:----|:--|------:|:----|:-----|:----|:--|------:|
+| U.S. Federal                         |     | $                        |    49 |     |      |     | $ |   478 |     |      |     | $ |    13 |
+| U.S. State                           |     |                          |    27 |     |      |     |   |    57 |     |      |     |   |    22 |
+| Non-U.S.                             |     |                          |   914 |     |      |     |   |   943 |     |      |     |   | 1,038 |
+| Total current tax expense            |     |                          |   990 |     |      |     |   | 1,478 |     |      |     |   | 1,073 |
+| Deferred                             |     |                          |       |     |      |     |   |       |     |      |     |   |       |
+| U.S. Federal                         |     |                          |    10 |     |      |     |   |  -209 |     |      |     |   |    58 |
+| U.S. State                           |     |                          |   -54 |     |      |     |   |   -23 |     |      |     |   |    17 |
+| Non-U.S.                             |     |                          |    62 |     |      |     |   |     3 |     |      |     |   |   114 |
+| Total deferred tax expense (benefit) |     |                          |    18 |     |      |     |   |  -229 |     |      |     |   |   189 |
+| Total Tax expense                    |     | $                        | 1,008 |     |      |     | $ | 1,249 |     |      |     | $ | 1,262 |
+
+#### 76Honeywell International Inc.
+{78}------------------------------------------------

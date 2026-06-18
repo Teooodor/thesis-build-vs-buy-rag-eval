@@ -1,0 +1,24 @@
+[Company: HONEYWELL INTERNATIONAL INC | Ticker: HON | Filing: 10-K]
+
+The following table summarizes the assets and liabilities classified as held for sale in the Consolidated Balance Sheet as of December 31, 2025 and December 31, 2024:
+
+|                                             |     |   | December 31, 2025 |     |   | December 31, 2024 |
+|:--------------------------------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Assets held for sale                        |     |   |                   |     |   |                   |
+| Accounts receivable                         |     | $ |               489 |     | $ |               174 |
+| Inventories                                 |     |   |               394 |     |   |               197 |
+| Other current assets                        |     |   |                47 |     |   |                29 |
+| Investments and long-term receivables       |     |   |                29 |     |   |                 4 |
+| Property, plant and equipment—net           |     |   |               153 |     |   |               155 |
+| Goodwill                                    |     |   |             1,138 |     |   |               411 |
+| Other intangible assets—net                 |     |   |               262 |     |   |               597 |
+| Deferred income taxes                       |     |   |               136 |     |   |                 — |
+| Other assets                                |     |   |                99 |     |   |                17 |
+| Valuation allowance on assets held for sale |     |   |              -255 |     |   |              -219 |
+| Total Assets held for sale                  |     | $ |             2,492 |     | $ |             1,365 |
+| Liabilities held for sale                   |     |   |                   |     |   |                   |
+| Accounts payable                            |     | $ |               532 |     | $ |               152 |
+| Accrued liabilities                         |     |   |               484 |     |   |               110 |
+| Deferred income taxes                       |     |   |                 — |     |   |               124 |
+| Other liabilities                           |     |   |               182 |     |   |                22 |
+| Total Liabilities held for sale             |     | $ |             1,198 |     | $ |               408 |

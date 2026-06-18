@@ -1,0 +1,16 @@
+[Company: American Water Works Company, Inc. | Ticker: AWK | Filing: 10-K]
+
+| Components of net periodic pension benefit cost (credit):                                      |     | 2025 |     |     | 2024 |     |     | 2023 |     |
+|:-----------------------------------------------------------------------------------------------|:----|:-----|----:|:----|:-----|----:|:----|:-----|----:|
+| Service cost                                                                                   |     | $    |  15 |     | $    |  17 |     | $    |  17 |
+| Interest cost                                                                                  |     |      |  87 |     |      |  83 |     |      |  85 |
+| Expected return on plan assets                                                                 |     |      | -90 |     |      | -94 |     |      | -94 |
+| Amortization of prior service (credit) cost                                                    |     |      |  -3 |     |      |  -3 |     |      |  -3 |
+| Amortization of actuarial loss                                                                 |     |      |  21 |     |      |  22 |     |      |  13 |
+| Settlements                                                                                    |     |      |   — |     |      |   1 |     |      |   1 |
+| Net periodic pension benefit cost (credit)                                                     |     | $    |  30 |     | $    |  26 |     | $    |  19 |
+| Other changes in plan assets and benefit obligations recognized in other comprehensive income: |     |      |     |     |      |     |     |      |     |
+| Current year actuarial (gain) loss                                                             |     | $    |   — |     | $    |  -1 |     | $    |   3 |
+| Amortization of actuarial loss                                                                 |     |      |  -1 |     |      |   — |     |      |  -4 |
+| Total recognized in other comprehensive income                                                 |     |      |  -1 |     |      |  -1 |     |      |  -1 |
+| Total recognized in net periodic benefit cost (credit) and other comprehensive income          |     | $    |  29 |     | $    |  25 |     | $    |  18 |

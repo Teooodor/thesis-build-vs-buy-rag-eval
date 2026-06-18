@@ -1,0 +1,27 @@
+[Company: WESTERN DIGITAL CORP | Ticker: WDC | Filing: 10-K]
+
+Deferred Taxes
+
+Temporary differences and carryforwards, which give rise to a significant portion of deferred tax assets and liabilities were as follows:
+
+|                                                                      |     |              | June 27, 
+     2025 |     |   | June 28, 
+     2024 |
+|:---------------------------------------------------------------------|:----|:-------------|---------:|:----|:--|---------:|
+|                                                                      |     | -in millions |          |     |   |          |
+| Deferred tax assets:                                                 |     |              |          |     |   |          |
+| Sales related reserves and accrued expenses not currently deductible |     | $            |       38 |     | $ |       34 |
+| Accrued compensation and benefits not currently deductible           |     |              |       75 |     |   |       75 |
+| Net operating loss carryforward                                      |     |              |      133 |     |   |      134 |
+| Business credit carryforward                                         |     |              |      562 |     |   |      520 |
+| Long-lived assets                                                    |     |              |      796 |     |   |       42 |
+| Interest and hedging costs not currently deductible                  |     |              |      166 |     |   |      187 |
+| Other                                                                |     |              |       29 |     |   |       11 |
+| Total deferred tax assets                                            |     |              |    1,799 |     |   |    1,003 |
+| Deferred tax liabilities:                                            |     |              |          |     |   |          |
+| Long-lived assets                                                    |     |              |      -40 |     |   |      -33 |
+| Unremitted earnings of certain non-U.S. entities                     |     |              |     -149 |     |   |     -218 |
+| Other                                                                |     |              |      -12 |     |   |        — |
+| Total deferred tax liabilities                                       |     |              |     -201 |     |   |     -251 |
+| Valuation allowances                                                 |     |              |     -598 |     |   |     -527 |
+| Deferred tax assets, net                                             |     | $            |    1,000 |     | $ |      225 |

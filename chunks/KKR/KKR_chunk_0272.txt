@@ -1,0 +1,13 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+{118}------------------------------------------------
+
+119
+
+| Leveraged Credit Strategy        |     | Inception Date |     | GrossReturns |     | NetReturns |     | Benchmark(1)                                            |     | BenchmarkGrossReturns |
+| Multi-Asset Credit Composite     |     | Jul 2008       |     | 7.18%        |     | 6.49%      |     | 50% S&P/LSTA Loan Index, 50% BoAML HY Master IIIndex(2) |     | 5.89%                 |
+| Opportunistic Credit(3)          |     | May 2008       |     | 10.36%       |     | 8.87%      |     | 50% S&P/LSTA Loan Index, 50% BoAML HY Master IIIndex(3) |     | 6.06%                 |
+| Bank Loans                       |     | Apr 2011       |     | 5.89%        |     | 5.32%      |     | S&P/LSTA Loan Index(4)                                  |     | 4.93%                 |
+| High-Yield                       |     | Apr 2011       |     | 6.34%        |     | 5.76%      |     | BoAML HY Master II Index(5)                             |     | 5.74%                 |
+| European Leveraged Loans(6)      |     | Sep 2009       |     | 4.95%        |     | 4.43%      |     | CS Inst West European Leveraged Loan Index(7)           |     | 4.05%                 |
+| European Credit Opportunities(6) |     | Sept 2007      |     | 6.84%        |     | 5.61%      |     | S&P European Leveraged Loans (All Loans)(8)             |     | 4.50%                 |

@@ -1,0 +1,32 @@
+[Company: HORTON D R INC /DE/ | Ticker: DHI | Filing: 10-K]
+
+<div align='center'>25</div>
+
+{27}------------------------------------------------
+
+Table of Contents
+
+## ITEM 1C. CYBERSECURITY
+Risk Management and Strategy
+
+We have processes in place for assessing, identifying, and managing risks from cybersecurity threats that may result in material adverse effects to the confidentiality, integrity and availability of our systems, operations and data. These processes are a part of our overall risk assessment process.Risks from cybersecurity threats include, among other things, unauthorized access, data theft, computer viruses, ransomware, malicious software and other disruptions. We have implemented systems and processes utilizing a multilayered, proactive approach to identify, evaluate, mitigate and prevent potential cybersecurity threats. Each of these layers contain multiple levels of protection and leverage industry standard framework including the National Institute of Standards and Technology (NIST) Cybersecurity Framework. At the management level, these systems and processes are overseen primarily by our Chief Information Officer (CIO) and our Cyber Security Risk Officer (CSRO).
+
+We have implemented processes to assess, identify, and manage risks from cybersecurity threats, including the following:
+
+• Muti-factor Authentication: We secure access to our network and systems through multi-factor authentication.
+
+• Layered Email Protection : We have adopted a layered approach to email protection.
+
+• Zero-Trust Security Model : We are working towards a zero-trust security model, utilizing group-based access controls to manage network resources.
+
+• Continuous Monitoring : We continuously monitor our systems for security anomalies, to help enable early detection of issues and facilitating a rapid response.
+
+• Regular Scans : We conduct weekly and monthly scans to identify and prioritize the mitigation of the most critical vulnerabilities.
+
+• Quarterly Penetration Testing : We engage third-party consultants to perform quarterly penetration testing, examining our environment from various perspectives, including end-user and employee use cases, to thoroughly assess system vulnerabilities.
+
+• Collaborative Evaluation and Remediation : In collaboration with our third-party consultants, we evaluate the outcomes of our testing, address and remediate any identified issues, and subsequently re-test the environment to confirm that the mitigations have effectively resolved the vulnerabilities.
+
+• Regular Assessments and Gap Analyses : Our cybersecurity team regularly meets with the third-party consultants to assess overall risk and conduct gap analyses, ensuring the effectiveness of our current cybersecurity measures.
+
+• Comprehensive Risk Assessment : Our comprehensive risk assessment includes evaluating potential security risks associated with the use of external service providers.

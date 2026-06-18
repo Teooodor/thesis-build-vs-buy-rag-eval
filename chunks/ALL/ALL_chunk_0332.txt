@@ -1,0 +1,11 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Rollforward of credit loss allowance for bank loans | ($ in millions) | For the years ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:----------------------------------------------------|:----------------|:---------------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Beginning balance                                   |                 | $                                |  -10 |     | $ |  -22 |     | $ |  -57 |
+| Net (increases) decreases related to credit losses  |                 |                                  |  -12 |     |   |    6 |     |   |  -18 |
+| Reduction related to sales                          |                 |                                  |    — |     |   |    — |     |   |   50 |
+| Write-offs                                          |                 |                                  |    5 |     |   |    6 |     |   |    3 |
+| Ending balance                                      |                 | $                                |  -17 |     | $ |  -10 |     | $ |  -22 |
+
+| Note 7 |     | Fair Value of Assets and Liabilities |

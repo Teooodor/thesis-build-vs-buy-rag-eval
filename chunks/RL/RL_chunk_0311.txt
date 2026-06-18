@@ -1,0 +1,18 @@
+[Company: RALPH LAUREN CORP | Ticker: RL | Filing: 10-K]
+
+For performance-based RSUs subject to cliff vesting, the number of shares that may be earned ranges between 0% (if the specified threshold performance level is not attained) and 200% (if performance meets or exceeds the maximum achievement level) of the awards originally granted. If actual performance exceeds the pre-established threshold, the number of shares earned is calculated based on the relative performance between specified levels of achievement.
+
+| F-44 |
+
+{125}------------------------------------------------
+
+### RALPH LAUREN CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (Continued)
+Market-based RSUs
+
+The Company grants cliff vesting RSU awards to its senior executives and other key employees, which, in addition to being subject to continuing employment requirements (except for awards granted to retirement-eligible employees, or employees who become retirement-eligible prior to the end of the awards' respective stated vesting periods, as previously discussed), are also subject to a market condition based on a TSR performance metric. The number of shares that vest upon the completion of a three-yearperiod of time is determined by comparing the Company's TSR relative to that of a pre-established peer group over the related three-yearperformance period. Depending on the Company's level of achievement against its TSR performance goals, the number of shares that ultimately vest may range from 0% to 200% of the awards originally granted.
+
+The Company estimates the fair value of its TSR awards on the date of grant using a Monte Carlo simulation, which models multiple stock price paths of the Company's Class A common stock and that of its peer group to evaluate and determine its ultimate expected relative TSR performance ranking. Compensation expense, net of estimated forfeitures, is recorded regardless of whether, and the extent to which, the market condition is ultimately satisfied.
+
+The assumptions used to estimate the fair value of TSR awards granted were as follows:

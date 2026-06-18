@@ -1,0 +1,16 @@
+[Company: ABBOTT LABORATORIES | Ticker: ABT | Filing: 10-K]
+
+The table below summarizes the fair value of an option granted in 2025, 2024, and 2023 and the assumptions included in the Black-Scholes option-pricing model used to estimate the fair value:
+
+|                                 |     |   |  2025 |     |     |   |  2024 |     |     |   |  2023 |     |
+|:--------------------------------|:----|:--|------:|----:|:----|:--|------:|----:|:----|:--|------:|----:|
+| Fair value                      |     | $ | 36.27 |     |     | $ | 31.10 |     |     | $ | 26.87 |     |
+| Risk-free interest rate         |     |   |   4.2 |   % |     |   |   4.3 |   % |     |   |   4.0 |   % |
+| Average life of options (years) |     |   |       | 6.0 |     |   |       | 6.0 |     |   |       | 6.0 |
+| Volatility                      |     |   |  24.8 |   % |     |   |  25.2 |   % |     |   |  24.4 |   % |
+| Dividend yield                  |     |   |   1.7 |   % |     |   |   1.9 |   % |     |   |   1.9 |   % |
+
+The risk-free interest rate is based on the rates available at the time of the grant for zero-coupon U.S. government issues with a remaining term equal to the option’s expected life. The average life of an option is based on both historical and projected exercise and lapsing data. Expected volatility is based on implied volatilities from traded options on Abbott’s stock and historical volatility of Abbott’s stock over the expected life of the option. Dividend yield is based on the option’s exercise price and annual dividend rate at the time of grant.
+
+#### Note 10 — Debt and Lines of Credit
+The following is a summary of long-term debt at December 31:

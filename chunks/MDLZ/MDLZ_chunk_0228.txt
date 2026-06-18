@@ -1,0 +1,16 @@
+[Company: Mondelez International, Inc. | Ticker: MDLZ | Filing: 10-K]
+
+Our weighted-average Black-Scholes Model fair value assumptions were:
+
+|      |     | Risk-Free     
+ Interest Rate |     | Expected Life |     | Expected   
+ Volatility |     | Expected       
+ Dividend Yield |     |    Fair Value 
+ at Grant Date |
+| 2025 |     | 4.06%         |     | 6 years       |     | 22.52%     |     | 3.09%          |     |        $12.63 |
+| 2024 |     | 4.21%         |     | 5 years       |     | 20.93%     |     | 2.33%          |     |        $15.23 |
+| 2023 |     | 4.18%         |     | 5 years       |     | 20.97%     |     | 2.32%          |     |        $13.57 |
+
+The risk-free interest rate represents the constant maturity U.S. government treasuries rate with a remaining term equal to the expected life of the options. The expected life is the period over which our employees are expected to hold their options. Volatility reflects historical movements in our stock price for a period commensurate with the expected life of the options. The dividend yield reflects the dividend yield in place at the time of the historical grants.
+
+Stock option activity is reflected below:

@@ -1,0 +1,18 @@
+[Company: CrowdStrike Holdings, Inc. | Ticker: CRWD | Filing: 10-K]
+
+The following table summarizes the activity of deferred contract acquisition costs (in thousands):
+
+|                                                     |     | Year Ended January 31, |      2026 |     |   |     2025 |
+|:----------------------------------------------------|:----|:-----------------------|----------:|:----|:--|---------:|
+| Beginning balance                                   |     | $                      |   847,950 |     | $ |  582,303 |
+| Capitalization of contract acquisition costs        |     |                        |   704,576 |     |   |  584,484 |
+| Amortization of deferred contract acquisition costs |     |                        |  -449,413 |     |   | -318,837 |
+| Ending balance                                      |     | $                      | 1,103,113 |     | $ |  847,950 |
+| Deferred contract acquisition costs, current        |     | $                      |   447,455 |     | $ |  347,042 |
+| Deferred contract acquisition costs, noncurrent     |     |                        |   655,658 |     |   |  500,908 |
+| Total deferred contract acquisition costs           |     | $                      | 1,103,113 |     | $ |  847,950 |
+
+#### 10. Commitments and Contingencies
+July 19 Incident
+
+On July 19, 2024, the Company released a content configuration update for its Falcon sensor that resulted in system crashes for certain Windows systems (the “July 19 Incident”). The Company is subject to a number of legal proceedings in connection with the July 19 Incident, including:

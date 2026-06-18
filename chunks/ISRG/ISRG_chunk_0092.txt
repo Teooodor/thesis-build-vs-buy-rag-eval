@@ -1,0 +1,11 @@
+[Company: INTUITIVE SURGICAL INC | Ticker: ISRG | Filing: 10-K]
+
+Our ability to continue to maintain or use such technologies may be dependent on access to specific third-party software and infrastructure, such as processing hardware, and we cannot control the availability or pricing of such third-party software and infrastructure, especially in a highly competitive environment. Our products and services may not compete effectively with alternative products and services if we are not able to source and integrate the latest technologies into our products and services. In addition, several aspects of intellectual property protection in the field of AI are currently under development, and there is uncertainty and ongoing litigation in different jurisdictions as to the degree and extent of protection warranted for AI technologies and relevant system input and outputs. If we fail to obtain protection for the intellectual property rights concerning our AI technologies, or later have our intellectual property rights invalidated or otherwise diminished, our competitors may be able to take advantage of our research and development efforts to develop competing products, which could adversely affect our business, reputation, financial condition, or results of operations. Refer to our risk factor titled “If we are unable to fully protect and successfully defend our intellectual property from use by third parties, our ability to compete may be harmed” for additional risks related to intellectual property.
+
+<div align='center'>37</div>
+
+{37}------------------------------------------------
+
+Table of Contents
+
+The regulatory landscape surrounding AI is also evolving, and the use of machine learning technologies may expose us to an increased risk of regulatory enforcement and litigation. As the FDA and other regulatory authorities continue to develop and incorporate such principles into their regulation of MLMDs, it is possible that medical products using AI and machine learning will become subject to significant additional oversight, including with respect to premarket review, modification, monitoring, maintenance, and device performance.

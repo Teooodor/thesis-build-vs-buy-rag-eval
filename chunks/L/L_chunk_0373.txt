@@ -1,0 +1,16 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+| (In millions)                                              
+ Present value of future net premiums                       |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:-----------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Balance, January 1                                         |     | $    |  3,425 |     | $    |  3,710 |     | $    |  3,991 |
+| Effect of changes in discount rate                         |     |      |     -7 |     |      |   -125 |     |      |    -74 |
+| Balance, January 1, at original locked in discount rate    |     |      |  3,418 |     |      |  3,585 |     |      |  3,917 |
+| Effect of changes in cash flow assumptions (a)             |     |      |    114 |     |      |    111 |     |      |     28 |
+| Effect of actual variances from expected experience (a)    |     |      |    -10 |     |      |    -41 |     |      |   -126 |
+| Adjusted balance, January 1                                |     |      |  3,522 |     |      |  3,655 |     |      |  3,819 |
+| Interest accrual                                           |     |      |    176 |     |      |    183 |     |      |    202 |
+| Net premiums: earned during period                         |     |      |   -406 |     |      |   -420 |     |      |   -436 |
+| Balance, end of period at original locked in discount rate |     |      |  3,292 |     |      |  3,418 |     |      |  3,585 |
+| Effect of changes in discount rate                         |     |      |     71 |     |      |      7 |     |      |    125 |
+| Balance, December 31                                       |     | $    |  3,363 |     | $    |  3,425 |     | $    |  3,710 |

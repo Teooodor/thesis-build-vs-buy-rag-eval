@@ -1,0 +1,23 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+<div align='center'>42</div>
+
+{44}------------------------------------------------
+
+The following table presents operating expenses by activity category for the years indicated:
+
+|                                                                                 | (in thousands) | Years Ended | December 31, 
+         2025 |     |   | December 31, 
+         2024 |     |     | Increase/(Decrease) |    |
+|:--------------------------------------------------------------------------------|:---------------|:------------|-------------:|:----|:--|-------------:|:----|:----|--------------------:|:---|
+| Operating expenses:                                                             |                |             |              |     |   |              |     |     |                     |    |
+| Cost of revenues                                                                |                | $           |      550,366 |     | $ |      514,382 |     |     |                 7.0 | %  |
+| Selling and marketing                                                           |                |             |      319,829 |     |   |      291,220 |     |     |                 9.8 | %  |
+| Research and development                                                        |                |             |      177,596 |     |   |      158,653 |     |     |                11.9 | %  |
+| General and administrative                                                      |                |             |      180,216 |     |   |      182,340 |     |     |                (1.2 | %) |
+| Amortization of intangible assets                                               |                |             |      169,480 |     |   |      164,037 |     |     |                 3.3 | %  |
+| Depreciation and amortization of property, equipment and leasehold improvements |                |             |       23,405 |     |   |       16,978 |     |     |                37.9 | %  |
+| Total operating expenses                                                        |                | $           |    1,420,892 |     | $ |    1,327,610 |     |     |                 7.0 | %  |
+
+#### Cost of Revenues
+Cost of revenues increased 7.0% for the year ended December 31, 2025, primarily driven by increases in compensation and benefits costs as a result of increased headcount costs and higher severance costs, as well as increases in non-compensation costs reflecting higher information technology and market data costs.

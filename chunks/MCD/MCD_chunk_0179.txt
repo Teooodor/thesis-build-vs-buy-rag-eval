@@ -1,0 +1,14 @@
+[Company: MCDONALDS CORP | Ticker: MCD | Filing: 10-K]
+
+Weighted-average assumptions
+
+|                                    |     |   |       | 2025 |   |       | 2024 |   |       | 2023 |
+| Expected dividend yield            |     |   |   2.3 |    % |   |   2.3 |    % |   |   2.3 |    % |
+| Expected stock price volatility    |     |   |  21.5 |    % |   |  21.2 |    % |   |  21.6 |    % |
+| Risk-free interest rate            |     |   |   4.5 |    % |   |   4.1 |    % |   |   3.9 |    % |
+| Expected life of options(in years) |     |   |       |  5.8 |   |       |  5.8 |   |       |  5.8 |
+| Fair value per option granted      |     | $ | 66.69 |      | $ | 59.82 |      | $ | 54.35 |      |
+
+Intrinsic value for stock options is defined as the difference between the current market value of the Company’s stock and the exercise price. During 2025, 2024 and 2023, the total intrinsic value of stock options exercised was $ 240million, $ 269million and $ 304million, respectively. Cash received from stock options exercised during 2025 was $ 285million and the tax benefit realized from stock options exercised totaled $ 44million. The Company uses treasury shares purchased under the Company’s share repurchase program to satisfy share-based exercises.
+
+A summary of the status of the Company’s stock option grants as of December 31, 2025, 2024 and 2023, and changes during the years then ended, is presented in the following table:

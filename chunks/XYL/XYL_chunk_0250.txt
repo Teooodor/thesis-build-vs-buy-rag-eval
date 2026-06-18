@@ -1,0 +1,18 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+|                                              | (in millions) | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:---------------------------------------------|:--------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Domestic defined benefit pension plans:      |               |                         |      |     |   |      |     |   |      |
+| Service cost                                 |               | $                       |    2 |     | $ |    2 |     | $ |    2 |
+| Interest cost                                |               |                         |    5 |     |   |    5 |     |   |    5 |
+| Expected return on plan assets               |               |                         |   -6 |     |   |   -6 |     |   |   -6 |
+| Amortization of net actuarial loss           |               |                         |    1 |     |   |    1 |     |   |    — |
+| Net periodic benefit cost                    |               | $                       |    2 |     | $ |    2 |     | $ |    1 |
+| International defined benefit pension plans: |               |                         |      |     |   |      |     |   |      |
+| Service cost                                 |               | $                       |   10 |     | $ |    9 |     | $ |    7 |
+| Interest cost                                |               |                         |   17 |     |   |   16 |     |   |   16 |
+| Expected return on plan assets               |               |                         |  -13 |     |   |  -13 |     |   |  -11 |
+| Amortization of net actuarial (gain) loss    |               |                         |    — |     |   |    — |     |   |   -2 |
+| Pension settlements and curtailments expense |               |                         |    1 |     |   |    — |     |   |    — |
+| Net periodic benefit cost                    |               | $                       |   15 |     | $ |   12 |     | $ |   10 |
+| Total net periodic benefit cost              |               | $                       |   17 |     | $ |   14 |     | $ |   11 |

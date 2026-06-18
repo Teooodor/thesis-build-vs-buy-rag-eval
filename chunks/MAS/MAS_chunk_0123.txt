@@ -1,0 +1,10 @@
+[Company: MASCO CORP /DE/ | Ticker: MAS | Filing: 10-K]
+
+| Changes in fair value of plan assets:       |     |                            |      |     |               |      |     |           |      |     |               |      |
+| Fair value of plan assets at January 1      |     | $                          |   92 |     | $             |    — |     | $         |   90 |     | $             |    — |
+| Actual return on plan assets                |     |                            |   -3 |     |               |    — |     |           |    8 |     |               |    — |
+| Foreign currency exchange                   |     |                            |   12 |     |               |    — |     |           |   -5 |     |               |    — |
+| Company contributions                       |     |                            |    5 |     |               |   12 |     |           |    4 |     |               |   12 |
+| Benefit payments                            |     |                            |   -5 |     |               |  -12 |     |           |   -4 |     |               |  -12 |
+| Fair value of plan assets at December 31    |     | $                          |  101 |     | $             |    — |     | $         |   92 |     | $             |    — |
+| Funded status at December 31                |     | $                          |  -25 |     | $             | -100 |     | $         |  -33 |     | $             | -101 |

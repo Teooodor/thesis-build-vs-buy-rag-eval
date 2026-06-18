@@ -1,0 +1,16 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+| SPS                                         
+ Station, Location and Unit at Dec. 31, 2025 |     | Fuel        |     |   Installed |     | MW(a) |       |     |    |
+|:--------------------------------------------|:----|:------------|:----|------------:|:----|:------|------:|:----|:---|
+| Steam:                                      |     |             |     |             |     |       |       |     |    |
+| Cunningham-Hobbs, NM, 1 Unit                |     | Natural Gas |     | 1957 - 1965 |     |       |   183 |     |    |
+| Harrington-Amarillo, TX 3 Units             |     | Natural Gas |     | 2024 - 2025 |     |       | 1,018 |     |    |
+| Jones-Lubbock, TX, 2 Units                  |     | Natural Gas |     | 1971 - 1974 |     |       |   486 |     |    |
+| Maddox-Hobbs, NM, 1 Unit                    |     | Natural Gas |     |        1967 |     |       |   112 |     |    |
+| Nichols-Amarillo, TX, 3 Units               |     | Natural Gas |     | 1960 - 1968 |     |       |   457 |     |    |
+| Plant X-Earth, TX, 1 Unit                   |     | Natural Gas |     | 1952 - 1964 |     |       |   190 |     |    |
+| Tolk-Muleshoe, TX, 2 Units                  |     | Coal        |     | 1982 - 1985 |     |       | 1,067 |     |    |
+| Combustion Turbine:                         |     |             |     |             |     |       |       |     |    |
+| Cunningham-Hobbs, NM, 2 Units               |     | Natural Gas |     |        1997 |     |       |   207 |     |    |
+| Jones-Lubbock, TX, 2 Units                  |     | Natural Gas |     | 2011 - 2013 |     |       |   334 |     |    |

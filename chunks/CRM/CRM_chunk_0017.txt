@@ -1,0 +1,16 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+<div align='center'>7</div>
+
+{8}------------------------------------------------
+
+transformations. In addition, we have free, curated resources such as Trailhead to help companies learn our systems and a community of Trailblazers who drive innovation. With these programs and resources, we aim to reduce attrition and secure renewals of existing customer subscriptions.
+
+Mergers and Acquisitions and Strategic Investments
+
+We evaluate opportunities to acquire or invest in complementary businesses, services, technologies and intellectual property to complement our organic innovation and advance the development of our Agentforce 360 Platform. Our evaluation seeks to confirm that any potential acquisition accelerates our strategy, represents an attractive customer opportunity, provides a pathway to effectively monetize the acquired products and drive significant operational efficiencies and presents a clear timeline for value accretion. Our acquisitions can range in size and complexity, from those that enhance or complement existing products and accelerate development of features to large-scale acquisitions that result in new service offerings. Our goal is to prioritize the use of our balance sheet, through cash and debt, to complete acquisitions.
+
+We also manage a portfolio of strategic investments in both privately held and publicly traded companies focused primarily on enterprise cloud companies, technology startups and system integrators. Our investments range from early to late stage companies, including investments made concurrent with a company’s initial public offering. We invest in companies that we believe are digitally transforming their industries, improving customer experiences, helping us expand our solution ecosystem or supporting other corporate initiatives, including AI. We plan to continue making these types of strategic investments as opportunities arise that we find attractive, including investments in companies representing targeted businesses, technological initiatives and geographies. Our strategy includes growing our strategic investment portfolio, in part, by reinvesting proceeds from the sales of strategic investments.
+
+### Technology, Development and Operations
+We primarily deliver our solutions as highly scalable cloud computing application and platform services on a multi-tenant technology architecture. Multi-tenancy is an architectural approach that allows us to operate a single application instance for multiple organizations, treating all customers as separate tenants who run in virtual isolation from each other. This approach allows us to spread the cost of delivering our services across our user base and scale our business faster than traditional software vendors while focusing our resources on building new functionality and enhancing existing offerings.

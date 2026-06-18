@@ -1,0 +1,39 @@
+[Company: CrowdStrike Holdings, Inc. | Ticker: CRWD | Filing: 10-K]
+
+<div align='center'>25</div>
+
+{26}------------------------------------------------
+
+We face intense competition and could lose market share to our competitors, which could adversely affect our business, financial condition, and results of operations.
+
+The market for security and IT operations solutions is intensely competitive, fragmented, and characterized by rapid changes in technology, customer requirements, industry standards, increasingly sophisticated attackers, and by frequent introductions of new or improved products or services to combat security threats. We expect to continue to face intense competition from current competitors, as well as from new entrants into the market. If we are unable to anticipate or react to these challenges, our competitive position could weaken, and we could experience a decline in revenue or reduced revenue growth, and loss of market share that would adversely affect our business, financial condition, and results of operations. Our ability to compete effectively depends upon numerous factors, many of which are beyond our control, including, but not limited to:
+
+• product capabilities, including performance and reliability, of our Falcon platform, including our cloud modules, services, and features compared to those of our competitors;
+
+• our ability, and the ability of our competitors, to improve existing products, services, and features, or to develop new ones to address evolving customer needs;
+
+• our ability to attract, retain, and motivate talented employees;
+
+• our ability to establish and maintain relationships with channel partners and direct customers;
+
+• the strength of our sales and marketing efforts;
+
+• the strength of our reputation and brand, including the impact to our reputation and brand as a result of the July 19 Incident; and
+
+• acquisitions or consolidation within our industry, which may result in more formidable competitors.
+
+Our competitors include the following by general category:
+
+• legacy antivirus product providers who offer a broad range of approaches and solutions including traditional signature-based anti-virus protection;
+
+• alternative endpoint security providers who generally offer a mix of on-premise and cloud-hosted products that rely heavily on malware-only or application whitelisting techniques;
+
+• network security vendors who are supplementing their core perimeter-based offerings with endpoint or cloud security solutions;
+
+• cloud security vendors, including those who focus on public cloud infrastructure and services;
+
+• identity security vendors that seek to identify and secure user accounts and related activities;
+
+• professional service providers who offer cybersecurity response services; and
+
+• legacy SIEM vendors who offer a range of log management and security capabilities.

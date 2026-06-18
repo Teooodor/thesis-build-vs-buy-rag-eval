@@ -1,0 +1,17 @@
+[Company: CISCO SYSTEMS, INC. | Ticker: CSCO | Filing: 10-K]
+
+<div align='center'>50</div>
+
+{52}------------------------------------------------
+
+#### Foreign Currency Exchange Risk
+Our foreign exchange forward contracts outstanding at fiscal year-end are summarized in U.S. dollar equivalents as follows (in millions):
+
+|                    |     |                 | July 26, 2025 |     |            |     |     |                 | July 27, 2024 |     |            |     |
+|:-------------------|:----|:----------------|--------------:|:----|:-----------|----:|:----|:----------------|--------------:|:----|:-----------|----:|
+|                    |     | Notional Amount |               |     | Fair Value |     |     | Notional Amount |               |     | Fair Value |     |
+| Forward contracts: |     |                 |               |     |            |     |     |                 |               |     |            |     |
+| Purchased          |     | $               |         4,498 |     | $          | -21 |     | $               |         3,586 |     | $          | -59 |
+| Sold               |     | $               |         4,480 |     | $          |  22 |     | $               |         3,848 |     | $          |  60 |
+
+We conduct business globally in numerous currencies. The direct effect of foreign currency fluctuations on revenue has not been material because our revenue is primarily denominated in U.S. dollars. However, if the U.S. dollar strengthens relative to other currencies, such strengthening could have an indirect effect on our revenue to the extent it raises the cost of our products to non-U.S. customers and thereby reduces demand. A weaker U.S. dollar could have the opposite effect. However, the precise indirect effect of currency fluctuations is difficult to measure or predict because our revenue is influenced by many factors in addition to the impact of such currency fluctuations.

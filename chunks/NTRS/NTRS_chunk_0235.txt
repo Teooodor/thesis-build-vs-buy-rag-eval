@@ -1,0 +1,17 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+TABLE 38: SENSITIVITY OF U.S. PENSION PLANS ASSUMPTIONS
+
+| (In Millions)                                                         
+ Increase (Decrease) in 2026 Pension Expense                           |     |   |       | 25 BASIS       
+ POINT INCREASE |   |      | 25 BASIS       
+ POINT DECREASE |
+|:----------------------------------------------------------------------|:----|:--|------:|:---------------|:--|-----:|:---------------|
+| Discount Rate Change                                                  |     | $ |  -2.9 |                | $ |  3.0 |                |
+| Compensation Level Change                                             |     |   |   2.6 |                |   | -2.3 |                |
+| Rate of Return on Plan Assets Change                                  |     |   |  -4.1 |                |   |  4.1 |                |
+| Increase (Decrease) in December 31, 2025 Projected Benefit Obligation |     |   |       |                |   |      |                |
+| Discount Rate Change                                                  |     |   | -31.5 |                |   | 32.9 |                |
+| Compensation Level Change                                             |     |   |   9.9 |                |   | -9.6 |                |
+
+For the measurement of the pension obligation as of December 31, 2024, and determination of 2025 pension expense for the U.S. Qualified Plan and for the U.S. Non-Qualified Plan, Northern Trust utilized a discount rate of 5.70% and 5.55%, respectively. For both plans, the rate of increase in the compensation level was based on a graded schedule from 9.00% to 2.50% that averaged 5.56%. The expected long-term rate of return on U.S. Qualified Plan assets was 7.25% as of December 31, 2024.

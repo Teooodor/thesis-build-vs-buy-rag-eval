@@ -1,0 +1,21 @@
+[Company: PROGRESSIVE CORP/OH/ | Ticker: PGR | Filing: 10-K]
+
+Our business could be materially adversely affected by a security breach or other attack involving our technology systems or the systems of one or more of our vendors.
+
+Our business requires that we develop and maintain large and complex technology systems, and that we rely on third-party systems and applications, to run our operations and to store the significant volume of data that we acquire, including the personal information of our customers and employees and our intellectual property, trade secrets, and other sensitive business and financial information. All of these systems are subject to “cyberattacks” by third parties with substantial computing resources and capabilities, which have become more frequent and more sophisticated, and to unauthorized or illegitimate actions by employees, consultants, agents, and other persons with legitimate access to our systems. Such attacks or actions may include attempts to:
+
+• access our systems
+
+• improperly access, use, steal, sell, corrupt, or destroy data or information, including our intellectual property, financial data, or the personal information of our customers, employees, or other individuals
+
+• misappropriate funds or extract ransom payments
+
+• commit fraud
+
+• disrupt or shut down our systems
+
+• deny customers, agents, brokers, or others access to our systems
+
+• infect our systems with viruses or malware
+
+Some of our systems and operations rely on third-party vendors, through either a connection to, or an integration with, those third parties’ systems or contracted personnel. This approach has increased, and may continue to increase, the risk of loss, corruption, or unauthorized access to or inappropriate disclosure of our data or information or the confidential information of our customers and employees, or other cyberattacks. Although we may review and assess third-party vendor cybersecurity controls, our efforts may not be successful in preventing or mitigating the effects of such events. Third-party risks may include, among other factors, the vendor’s lax security measures, data location uncertainty, and the possibility of data and information storage in inappropriate jurisdictions where laws or security measures may be inadequate.

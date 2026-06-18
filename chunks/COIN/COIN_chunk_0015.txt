@@ -1,0 +1,23 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Institutional Trading and Markets
+
+We service institutional customers via Coinbase Prime, which is our full-service prime brokerage platform where our institutional customers can access deep pools of liquidity across a network of trading venues. We offer volume-based pricing and charge a transaction fee for executed trades.
+
+We also provide market infrastructure in the form of exchanges for customers to trade spot and derivatives. We currently operate four exchanges: the Coinbase Exchange, the Coinbase International Exchange, the Coinbase Derivatives Exchange, and the Deribit Exchange. These exchanges charge a volume-based transaction fee for executed trades.
+
+| Exchanges                       |     | Products                                        |     | Assets(1)                                         |
+| Coinbase Exchange               |     | Spot trading                                    |     | 360+ crypto assets                                |
+| Coinbase International Exchange |     | Perpetual futures, Spot                         |     | 200+ crypto assets                                |
+| Coinbase Derivatives Exchange   |     | Dated futures, Perpetual-style futures          |     | 35+ futures (crypto, commodities, equity indices) |
+| Deribit                         |     | Options, Perpetual futures, Dated futures, Spot |     | 15+ crypto assets                                 |
+
+__________________
+
+(1) Figures are reported as of the filing date of this Annual Report on Form 10-K .
+
+Deribit is the global leader in crypto options trading by volume and open interest. Deribit accelerates both our international expansion ambitions and our derivatives offerings.
+
+Other transaction products
+
+• Base : Base is a decentralized L2 Ethereum blockchain offering fast, low-cost, global onchain transactions. Base has processed billions of transactions since launch and supports an expanding ecosystem of onchain applications across capital markets, trading, payments, and more. Our goal for Base is to bring one million developers and one billion users onchain to build a global economy. Coinbase generates revenue from sequencer fees paid each time a transaction is processed on the Base blockchain.

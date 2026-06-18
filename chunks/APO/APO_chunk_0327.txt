@@ -1,0 +1,5 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+The Finnerty Model proposes to estimate a discount for lack of marketability such as transfer restrictions by using an option pricing theory. This model has gained recognition through its ability to address the magnitude of the discount by considering the volatility of a company’s stock price and the length of restriction. The concept underpinning the Finnerty Model is that a restricted security cannot be sold over a certain period of time. Further simplified, a restricted share of equity in a company can be viewed as having forfeited a put on the average price of the marketable equity over the restriction period (also known as an “Asian Put Option”). If we price an Asian Put Option and compare this value to that of the assumed fully marketable underlying security, we can effectively estimate the marketability discount. The inputs utilized in the Finnerty Model are (i) length of holding period, (ii) volatility and (iii) dividend yield.
+
+The weighted average for the inputs utilized for the shares granted are presented in the table below for service-based and performance-based grants:

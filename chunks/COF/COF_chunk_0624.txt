@@ -1,0 +1,15 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+Derivative Assets and Liabilities
+
+We use both exchange-traded and OTC derivatives to manage our interest rate, foreign currency and commodity risk exposures. When quoted market prices are available and used to value our exchange-traded derivatives, we classify them as Level 1. However, the majority of our derivatives do not have readily available quoted market prices. Therefore, we value most of our derivatives using vendor-based models. We primarily rely on market observable inputs for these models, including, for example, interest rate yield curves, credit curves, option volatility and currency rates. These inputs can vary depending on the type of derivatives and nature of the underlying rate, price or index upon which the value of the derivative is based. We typically classify derivatives as Level 2 when significant inputs can be observed in a liquid market and the model itself does not require significant judgment. When instruments are traded in less liquid markets and significant inputs are unobservable, such as interest rate swaps whose remaining terms do not correlate with market observable interest rate yield curves, such derivatives are classified as Level 3. We consider the impact of credit risk valuation adjustments when measuring the fair value of derivative contracts in order to reflect the credit quality of the counterparty and our own credit quality. Our internal pricing is compared against additional pricing sources such as external valuation agents and other internal sources. Pricing variances among different pricing sources are analyzed and validated. These derivatives are included in other assets or other liabilities on our consolidated balance sheets.
+
+Loans Held for Sale
+
+In our commercial business, we originate multifamily commercial real estate loans with the intent to sell them to GSEs. We elect the fair value option for such loans as part of our management of interest rate risk in our multifamily agency business. These held for sale loans are valued based on market observable inputs and are therefore classified as Level 2. Unrealized gains and losses on these loans are recorded in other non-interest income in our consolidated statements of income.
+
+Retained Interests in Securitizations
+
+We have retained interests in various mortgage securitizations from previous acquisitions. Our retained interests primarily include interest-only bonds and negative amortization bonds. We record these retained interests at fair value using market indications and valuation models to calculate the present value of future cash flows. Due to the use of significant unobservable inputs such as prepayment and discount rate assumptions, retained interests in securitizations are classified as Level 3 under the fair value hierarchy.
+
+Deferred Compensation Plan Assets

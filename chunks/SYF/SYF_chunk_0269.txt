@@ -1,0 +1,19 @@
+[Company: Synchrony Financial | Ticker: SYF | Filing: 10-K]
+
+| ($ in millions)                        |     | Amounts Recognized as of Acquisition Date (as previously reported as of March 31, 2024) |       |     | Measurement Period Adjustments |      |     | Amounts Recognized as of Acquisition Date (as adjusted) |       |
+|:---------------------------------------|:----|:----------------------------------------------------------------------------------------|------:|:----|:-------------------------------|-----:|:----|:--------------------------------------------------------|------:|
+| Assets acquired                        |     |                                                                                         |       |     |                                |      |     |                                                         |       |
+| Cash                                   |     | $                                                                                       |    34 |     | $                              |    — |     | $                                                       |    34 |
+| Loan receivables(a)                    |     |                                                                                         | 1,875 |     |                                | -198 |     |                                                         | 1,677 |
+| Intangible assets, net                 |     |                                                                                         |    23 |     |                                |   -5 |     |                                                         |    18 |
+| Other assets                           |     |                                                                                         |     2 |     |                                |    — |     |                                                         |     2 |
+| Total                                  |     | $                                                                                       | 1,934 |     | $                              | -203 |     | $                                                       | 1,731 |
+| Liabilities assumed                    |     |                                                                                         |       |     |                                |      |     |                                                         |       |
+| Other liabilities                      |     |                                                                                         |   -16 |     |                                |    2 |     |                                                         |   -14 |
+| Total net identifiable assets acquired |     | $                                                                                       | 1,918 |     | $                              | -201 |     | $                                                       | 1,717 |
+| Less: Total cash consideration paid    |     |                                                                                         | 1,969 |     |                                |    — |     |                                                         | 1,969 |
+| Goodwill                               |     | $                                                                                       |    51 |     | $                              |  201 |     | $                                                       |   252 |
+
+_______________________
+
+(a) Loan discounts are recognized into interest income over the estimated remaining life of the acquired loans.

@@ -1,0 +1,16 @@
+[Company: THERMO FISHER SCIENTIFIC INC. | Ticker: TMO | Filing: 10-K]
+
+Stock Options
+
+The weighted average assumptions used in the Black-Scholes option pricing model are as follows:
+
+|                                                                      |     |   |     |   2025 |     |   |     |   2024 |     |   |     |   2023 |
+| Expected stock price volatility                                      |     |   |  25 |      % |     |   |  25 |      % |     |   |  25 |      % |
+| Risk free interest rate                                              |     |   | 4.4 |      % |     |   | 4.3 |      % |     |   | 4.2 |      % |
+| Expected life of options (years)                                     |     |   |     |    5.9 |     |   |     |    5.0 |     |   |     |    4.7 |
+| Expected annual dividend                                             |     |   | 0.3 |      % |     |   | 0.3 |      % |     |   | 0.3 |      % |
+| Weighted average per share grant-date fair values of options granted |     | $ |     | 166.69 |     | $ |     | 166.92 |     | $ |     | 159.32 |
+
+The total intrinsic value of options exercised during the same periods was $ 247million, $ 395million and $ 320million, respectively. The intrinsic value is the difference between the market value of the shares on the exercise date and the exercise price of the option.
+
+A summary of the company’s option activity for the year ended December 31, 2025 is presented below:

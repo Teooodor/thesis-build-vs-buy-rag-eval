@@ -1,0 +1,10 @@
+[Company: Avery Dennison Corp | Ticker: AVY | Filing: 10-K]
+
+#### Risks Related to Information Technology
+Significant disruption to the information technology infrastructure that stores our information and runs our operations could materially adversely affect our business.
+
+We rely on the efficient and uninterrupted operation of a large and complex information technology infrastructure to link our global business. Like all information technology systems, ours are susceptible to a number of risks including, but not limited to, damage or interruptions resulting from obsolescence, natural disasters, power failures, human error, viruses, social engineering, phishing, ransomware or other malicious attacks and cybersecurity events. We upgrade and install new systems, which, if installed or programmed incorrectly or on a delayed timeframe, could cause delays or cancellations of customer orders, impede the manufacture or shipment of products, or disrupt the processing of transactions. We have continued to implement measures to mitigate our risk related to system and network disruptions, but if a significant disruption were to occur, we could incur losses and remediation costs that could have a material adverse effect on our business.
+
+Additionally, we rely on services provided by third-party vendors for certain information technology processes, including system infrastructure management, application management, and software as a service. While we have matured our cybersecurity due diligence process, this reliance on third parties makes our operations vulnerable to a failure by any one of these vendors to perform adequately or maintain effective internal controls.
+
+Cybersecurity or other security breaches could compromise our information and expose us to liability, which could have a material adverse effect on our business and reputation.

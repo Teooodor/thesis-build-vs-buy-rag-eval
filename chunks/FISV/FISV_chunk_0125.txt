@@ -1,0 +1,15 @@
+[Company: FISERV INC | Ticker: FISV | Filing: 10-K]
+
+### Consolidated Statements of Comprehensive Income
+|                                                                                                                                                             | (In millions) | Year Ended December 31, |  2025 |     |   |  2024 |     |   |  2023 |
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------|:------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Net income                                                                                                                                                  |               | $                       | 3,490 |     | $ | 3,180 |     | $ | 3,129 |
+| Other comprehensive income (loss):                                                                                                                          |               |                         |       |     |   |       |     |   |       |
+| Fair market value adjustment on derivatives                                                                                                                 |               |                         |   -10 |     |   |   -13 |     |   |    14 |
+| Reclassification adjustment for net realized losses (gains) on cash flow hedges included in cost of processing and services                                 |               |                         |     7 |     |   |    -3 |     |   |     4 |
+| Reclassification adjustment for net realized losses on cash flow hedges included in net interest expense                                                    |               |                         |    13 |     |   |    14 |     |   |    15 |
+| Tax impacts of derivatives                                                                                                                                  |               |                         |    -2 |     |   |     1 |     |   |    -8 |
+| Unrealized (loss) gain on defined benefit pension plans                                                                                                     |               |                         |     3 |     |   |  -117 |     |   |     7 |
+| Realized loss due to settlement of terminated defined benefit pension plans (see Notes 1 and 14)                                                            |               |                         |     — |     |   |   132 |     |   |     — |
+| Tax impacts of defined benefit pension plans                                                                                                                |               |                         |    -1 |     |   |    -5 |     |   |    -2 |
+| Foreign currency translation                                                                                                                                |               |                         |   378 |     |   |  -607 |     |   |   288 |

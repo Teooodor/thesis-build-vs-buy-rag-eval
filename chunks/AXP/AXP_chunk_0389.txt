@@ -1,0 +1,16 @@
+[Company: AMERICAN EXPRESS CO | Ticker: AXP | Filing: 10-K]
+
+| (Millions, except per share amounts)             
+ Numerator:                                       
+ Basic and diluted:                               |     |   |        | 2025 |     |   |        | 2024 |     |   |       | 2023 |
+|:-------------------------------------------------|:----|:--|-------:|:-----|:----|:--|-------:|:-----|:----|:--|------:|:-----|
+| Net income                                       |     | $ | 10,833 |      |     | $ | 10,129 |      |     | $ | 8,374 |      |
+| Preferred dividends                              |     |   |    -58 |      |     |   |    -58 |      |     |   |   -58 |      |
+| Net income available to common shareholders      |     |   | 10,775 |      |     |   | 10,071 |      |     |   | 8,316 |      |
+| Earnings allocated to participating share awards |     |   |    -74 |      |     |   |    -76 |      |     |   |   -64 |      |
+| Net income attributable to common shareholders   |     | $ | 10,701 |      |     | $ |  9,995 |      |     | $ | 8,252 |      |
+| Denominator:                                     |     |   |        |      |     |   |        |      |     |   |       |      |
+| Basic: Weighted-average common stock             |     |   |    695 |      |     |   |    712 |      |     |   |   735 |      |
+| Add: Weighted-average stock options(a)           |     |   |      1 |      |     |   |      1 |      |     |   |     1 |      |
+| Diluted                                          |     |   |    696 |      |     |   |    713 |      |     |   |   736 |      |
+| Basic EPS                                        |     | $ |  15.41 |      |     | $ |  14.04 |      |     | $ | 11.23 |      |

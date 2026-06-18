@@ -1,0 +1,15 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| Dollarsin millions                                  |     | Level 3 Asset (Liability) 
+ December 31, 2025         |    |     | December 31, 2024 |     |     | Valuation Technique                 
+ December 31, 2025                   |     | Significant            
+ Unobservable Input     
+ December 31, 2024      |     | Range                  
+ (Weighted-Average)(a)  |     |     |                       |     |     |
+|:----------------------------------------------------|:----|:--------------------------|---:|:----|:------------------|----:|:----|:------------------------------------|:----|:-----------------------|:----|:-----------------------|:----|:----|:----------------------|:----|:----|
+| Recurring                                           |     |                           |    |     |                   |     |     |                                     |     |                        |     |                        |     |     |                       |     |     |
+| Loans, net of unearned income (residential)         |     | $                         | 11 |     | $                 |  10 |     | Market comparable pricing           |     | Comparability factor   |     | 74.30%-99.00% (84.99%) |     |     | 68.00-95.00% (77.48%) |     |     |
+| Derivative instruments:                             |     |                           |    |     |                   |     |     |                                     |     |                        |     |                        |     |     |                       |     |     |
+| Interest rate                                       |     |                           | -3 |     |                   |  -4 |     | Discounted cash flows               |     | Probability of default |     | .02-100% (4.40%)       |     |     | .02-100% (5.00%)      |     |     |
+|                                                     |     |                           |    |     |                   |     |     |                                     |     | Loss given default     |     | 0-1(.49)               |     |     | 0-1(.50)              |     |     |
+| Insignificant level 3 assets, net of liabilities(b) |     |                           |  4 |     |                   |   2 |     |                                     |     |                        |     |                        |     |     |                       |     |     |

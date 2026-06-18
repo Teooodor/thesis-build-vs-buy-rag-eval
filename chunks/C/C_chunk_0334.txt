@@ -1,0 +1,9 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+These scenarios include the following:
+
+• a parallel shift involving changes to both short-term and long-term rates by an equal amount
+
+• a steeper yield curve involving holding short-term rates constant and increasing long-term rates or holding long-term rates constant and decreasing short term rates
+
+• a flatter yield curve involving increasing short-term rates and holding long-term rates constant or holding short-term rates constant and decreasing long-term rates

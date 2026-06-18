@@ -1,0 +1,23 @@
+[Company: NVIDIA CORP | Ticker: NVDA | Filing: 10-K]
+
+Adjustments to the carrying value of our non-marketable equity securities during fiscal years 2026 and 2025 were as follows:
+
+|                                                          |     | Year Ended   | Jan 25, 2026 |     |   | Jan 26, 2025 |
+|:---------------------------------------------------------|:----|:-------------|-------------:|:----|:--|-------------:|
+|                                                          |     | -In millions |              |     |   |              |
+| Balance at beginning of period                           |     | $            |        3,387 |     | $ |        1,321 |
+| Adjustments related to non-marketable equity securities: |     |              |              |     |   |              |
+| Net additions                                            |     |              |       17,444 |     |   |        1,309 |
+| Unrealized gains                                         |     |              |        2,369 |     |   |          816 |
+| Reclassification (1)                                     |     |              |         -848 |     |   |            — |
+| Impairments and unrealized losses                        |     |              |         -101 |     |   |          -59 |
+| Balance at end of period                                 |     | $            |       22,251 |     | $ |        3,387 |
+
+(1) Represents reclassifications from non-marketable equity securities to marketable securities following public market trading.
+
+Non-marketable equity securities had cumulative gross unrealized gains of $ 2.7billion and $ 1.1billion, and cumulative gross unrealized losses and impairments of $ 176million and $ 105million on securities held as of January 25, 2026 and January 26, 2025, respectively.
+
+#### Note 9 - Balance Sheet Components
+We refer to customers who purchase products directly from NVIDIA as direct customers, such as AIBs, distributors, ODMs, OEMs, CSPs, AI model makers, and system integrators. Certain direct customers may use either internal resources or third-party system integrators to complete their build. Three direct customers accounted for 25%, 18%, and 13% of our accounts receivable balance as of January 25, 2026. Two direct customers accounted for 17% and 16% of our accounts receivable balance as of January 26, 2025.
+
+Certain balance sheet components are as follows:

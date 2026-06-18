@@ -1,0 +1,14 @@
+[Company: Expedia Group, Inc. | Ticker: EXPE | Filing: 10-K]
+
+In addition, the payment card networks have adopted rules and regulations that apply to all merchants who process and accept payment cards and include payment card association operating rules, the Payment Card Industry Data Security Standards, or the PCI DSS. Moreover, the payment card networks could adopt new operating rules or interpret or reinterpret existing rules that we or our payment processors might find difficult or even impossible to comply with, or costly to implement. If we fail to comply with these rules or requirements, or if our data security systems are breached or compromised, we may lose our ability to accept credit and debit card payments from our customers, or facilitate other types of online payments, and be liable for card issuing banks’ costs, subject to fines and higher transaction fees, and our business and operating results could be adversely affected.
+
+#### We are subject to fraud risks.
+Our results of operations and financial positions have been negatively affected by our acceptance of fraudulent bookings made using payment options including credit and debit cards or fraudulently obtained loyalty points. We are sometimes held
+
+<div align='center'>11</div>
+
+{13}------------------------------------------------
+
+liable for accepting fraudulent bookings on our websites or other bookings for which payment is subsequently disputed by our customers both of which lead to the reversal of payments received by us for such bookings (referred to as a “charge-back”). In addition, the payment card networks have rules around acceptable charge-back ratios. Accordingly, we calculate and record an allowance for the resulting charge-backs. Our ability to detect and combat fraudulent schemes, which have become increasingly common and sophisticated, may be negatively impacted by the adoption of new payment methods, the emergence and innovation of new technology platforms (such as historically occurred with the introduction of smartphones, tablet computers and in-home assistants), and our global expansion, including into markets with a history of elevated fraudulent activity. In addition, we have not broadly adopted certain protective capabilities across our platform, such as mobile application-based multi-factor authentication or third-party identify verification, which approach could result in significantly increased fraudulent activity on our platform in the future.
+
+If we are unable to effectively combat fraudulent bookings on our websites or mobile applications or if we otherwise experience increased levels of charge backs, we may also be subject to significant fines and higher transaction fees or payment card networks may revoke our access to their networks meaning we would be unable to continue to accept card payments, either of which could have a material adverse effect on our results of operations and financial positions.

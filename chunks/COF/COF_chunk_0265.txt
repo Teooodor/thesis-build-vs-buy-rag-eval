@@ -1,0 +1,23 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+Table 20 provides details on the credit scores of our domestic credit card, personal and auto loan portfolios as of December 31, 2025 and 2024.
+
+#### Table 20: Credit Score Distribution
+|                                                | (Percentage of portfolio) |     | December 31, 2025 |   |     |     | December 31, 2024 |     |
+|:-----------------------------------------------|:--------------------------|:----|------------------:|:--|:----|:----|------------------:|:----|
+| Domestic credit card—Refreshed FICO scores:(1) |                           |     |                   |   |     |     |                   |     |
+| Greater than 660                               |                           |     |                73 | % |     |     |                69 | %   |
+| 660 or below                                   |                           |     |                27 |   |     |     |                31 |     |
+| Total                                          |                           |     |               100 | % |     |     |               100 | %   |
+| Personal loans—Refreshed FICO scores:(1)       |                           |     |                   |   |     |     |                   |     |
+| Greater than 660                               |                           |     |                94 | % |     |     |                   | N/A |
+| 621 - 660                                      |                           |     |                 3 |   |     |     |                   | N/A |
+| 620 or below                                   |                           |     |                 3 |   |     |     |                   | N/A |
+| Total                                          |                           |     |               100 | % |     |     |                   | N/A |
+| Auto—At origination FICO scores:(2)            |                           |     |                   |   |     |     |                   |     |
+| Greater than 660                               |                           |     |                51 | % |     |     |                54 | %   |
+| 621 - 660                                      |                           |     |                19 |   |     |     |                19 |     |
+| 620 or below                                   |                           |     |                30 |   |     |     |                27 |     |
+| Total                                          |                           |     |               100 | % |     |     |               100 | %   |
+
+__________

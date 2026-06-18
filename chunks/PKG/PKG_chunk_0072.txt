@@ -1,0 +1,10 @@
+[Company: PACKAGING CORP OF AMERICA | Ticker: PKG | Filing: 10-K]
+
+|                                        |     | 2026 | Year Ending December 31, |   |     | 2025 | Year Ended December 31, |   |     | 2024 |      |   |
+|:---------------------------------------|:----|:-----|-------------------------:|:--|:----|:-----|------------------------:|:--|:----|:-----|-----:|:--|
+| Pension expense                        |     | $    |                      3.7 |   |     | $    |                    10.4 |   |     | $    |  8.0 |   |
+| Assumptions                            |     |      |                          |   |     |      |                         |   |     |      |      |   |
+| Discount rate                          |     |      |                     5.35 | % |     |      |                    5.56 | % |     |      | 4.86 | % |
+| Expected rate of return on plan assets |     |      |                     5.66 | % |     |      |                    5.71 | % |     |      | 5.80 | % |
+
+A change of 0.25% in either direction to the discount rate or the expected rate of return on plan assets would have had the following effect on 2025 and 2026 pension expense (dollars in millions):

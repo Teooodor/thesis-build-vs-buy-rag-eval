@@ -1,0 +1,26 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+<div align='center'>41.</div>
+
+{42}------------------------------------------------
+
+#### Alphabet Inc.
+We monitor our foreign currency exposures and hedge foreign exchange risks with derivative and non-derivative instruments, including forwards, options (including collars), cross-currency swaps, and foreign currency-denominated debt. Gains or losses on these foreign currency exposures are generally offset by corresponding gains or losses on the derivative and non-derivative instruments.
+
+Considering historical trends in foreign exchange rates, we determined that it was reasonably possible that adverse changes in exchange rates of 10% could be experienced. We performed a sensitivity analysis on our foreign currency exposures to estimate the potential impact of this adverse 10% change. The estimated effects on our financial position would be as follows (in millions):
+
+| Foreign currency risk                                           |     | Impact |     | As of December 31, 
+ 2024               |       |     | 2025 |       |
+|:----------------------------------------------------------------|:----|:-------|:----|:-------------------|------:|:----|:-----|------:|
+| Foreign denominated monetary assets and liabilities(1)          |     | OI&E   |     | $                  |   135 |     | $    |   671 |
+| Cash flow hedges of foreign currency revenue(2)                 |     | AOCI   |     | $                  | 1,627 |     | $    | 2,096 |
+| Net investment hedges of investments in foreign subsidiaries(3) |     | AOCI   |     | $                  |   660 |     | $    | 2,942 |
+
+(1) After consideration of the effect of derivative contracts.
+
+(2) The change in accumulated other comprehensive income (AOCI) would be expected to offset a corresponding foreign currency change in forecasted hedged revenues when recognized.
+
+(3) The change in AOCI would be expected to offset a corresponding foreign currency translation gain or loss from our investments in foreign subsidiaries.
+
+#### Interest Rate Risk
+We are exposed to interest rate risk related to our investment portfolio and outstanding debt.

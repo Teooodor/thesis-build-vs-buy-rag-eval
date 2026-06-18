@@ -1,0 +1,18 @@
+[Company: CMS ENERGY CORP | Ticker: CMS | Filing: 10-K]
+
+| Years Ended December 31               |     |        | 2025 |     |        | 2024 |     |        | GWh  
+ 2023 |
+|:--------------------------------------|:----|-------:|:-----|:----|-------:|:-----|:----|-------:|:-----|
+| Owned generation                      |     |        |      |     |        |      |     |        |      |
+| Gas                                   |     | 14,661 |      |     | 14,856 |      |     | 11,221 |      |
+| Coal                                  |     |  7,320 |      |     |  7,932 |      |     |  6,884 |      |
+| Renewable energy                      |     |  2,509 |      |     |  2,521 |      |     |  1,993 |      |
+| Oil                                   |     |    106 |      |     |     96 |      |     |      2 |      |
+| Net pumped storage1                   |     |   -360 |      |     |   -458 |      |     |   -349 |      |
+| Total owned generation                |     | 24,236 |      |     | 24,947 |      |     | 19,751 |      |
+| Purchased power2                      |     |        |      |     |        |      |     |        |      |
+| Gas generation                        |     |  8,439 |      |     |  9,662 |      |     |  7,244 |      |
+| Renewable energy generation           |     |  3,386 |      |     |  3,138 |      |     |  2,585 |      |
+| Battery storage3                      |     |     -8 |      |     |      — |      |     |      — |      |
+| Coal generation                       |     |    352 |      |     |    230 |      |     |    318 |      |
+| Net interchange power4                |     |   -502 |      |     | -2,715 |      |     |  4,532 |      |

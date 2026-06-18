@@ -1,0 +1,31 @@
+[Company: Otis Worldwide Corp | Ticker: OTIS | Filing: 10-K]
+
+Otis has taken a risk-based approach to cybersecurity, which considers the sensitivity and volume of the relevant data, the potential effects on third parties and individuals, the needs of our business, and the costs and/or practicality of remediation. Based on this qualitative and quantitative assessment, we determine if identified cybersecurity risks are at an acceptable level, or should be mitigated or transferred.
+
+We have implemented cybersecurity policies throughout our operations, including designing and incorporating cybersecurity, as appropriate, into our products and services while they are being developed. Our enterprise risk management ("ERM") process considers cybersecurity threat risks alongside other company risks as part of our overall risk assessment process. Additionally, cybersecurity functional groups incorporate external research and intelligence gathering to keep the organization informed of new and evolving cyber risks.
+
+<div align='center'>22</div>
+
+{25}------------------------------------------------
+
+We have implemented several cybersecurity processes, technologies, and controls to aid in our efforts to assess, identify, and manage material risks from cybersecurity threats, and to protect against, detect and respond to cybersecurity incidents (as defined in Item 106(a) of Regulation S-K), including, among others, the following:
+
+• established a global Security Operations Center to support visibility to cybersecurity incidents in real time;
+
+• require all salaried Otis colleagues to complete an annual cybersecurity training program where specific threats and scenarios are highlighted based on our analysis of current risks to the organization;
+
+• conduct regular phishing email simulations for employees and contractors with access to corporate email systems to enhance awareness and responsiveness to such possible threats;
+
+• maintain a robust Cybersecurity Incident Response Plan, which provides a framework for handling cybersecurity incidents based on, among other factors, the potential severity of the incident and facilitates cross-functional coordination across Otis;
+
+• periodically run tabletop exercises to simulate a response to a cybersecurity incident and use the findings to improve our processes and technologies;
+
+• maintain cybersecurity insurance and regularly review our policy and levels of coverage based on current risks;
+
+• monitor emerging data protection and cybersecurity laws, and implement changes to our processes, systems and offerings designed to comply, and through policy, practice and contract (as applicable) require employees, as well as third parties who provide services on our behalf, to treat customer information and data with care;
+
+• conduct several cyber-specific internal audits per year; and
+
+• engage consultants and other third parties in connection with our cybersecurity practices.
+
+As part of the above processes, we conduct monthly third-party scanning of our network.

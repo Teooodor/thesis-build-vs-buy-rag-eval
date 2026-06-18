@@ -1,0 +1,8 @@
+[Company: TransDigm Group INC | Ticker: TDG | Filing: 10-K]
+
+| 101.SCH     |     | Inline XBRL Taxonomy Extension Schema                                                                                                                                                                                             |
+| 101.CAL     |     | Inline XBRL Taxonomy Extension Calculation Linkbase                                                                                                                                                                               |
+| 101.DEF     |     | Inline XBRL Taxonomy Extension Definition Linkbase                                                                                                                                                                                |
+| 101.LAB     |     | Inline XBRL Taxonomy Extension Label Linkbase                                                                                                                                                                                     |
+| 101.PRE     |     | Inline XBRL Taxonomy Extension Presentation Linkbase                                                                                                                                                                              |
+| 104         |     | Cover Page Interactive Data File: the cover page XBRL tags are embedded within the Inline XBRL document and are contained within Exhibit 101                                                                                      |

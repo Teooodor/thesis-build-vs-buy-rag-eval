@@ -1,0 +1,14 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+We could suffer operational, reputational and financial harm if our models fail to properly anticipate and manage risk.
+
+We use models enterprise-wide, including to forecast losses, project revenue and expenses, assess and control our operations and financial condition, assist in capital planning, manage liquidity and measure, forecast and assess capital and liquidity requirements for credit, market, operational and strategic risks. Under our Enterprise Model Risk Policy, Model Risk Management is required to perform end-to-end model oversight, including independent validation before initial use, implementation monitoring, ongoing monitoring reviews through outcomes analysis and benchmarking, and periodic revalidation. However, models are inherently limited by simplifying assumptions, uncertainty in economic and financial outcomes, and emerging risks, including from applications that rely on AI.
+
+Our models may not be sufficiently predictive of future results, including from limited historical patterns, extreme or unanticipated market movements or clients’ behavior and
+
+#### 21Bank of America
+{23}------------------------------------------------
+
+liquidity, especially during severe market downturns or stress events (e.g., geopolitical or pandemic events), which could limit their effectiveness and require timely recalibration. The models that we use to assess and control our market risk exposures also reflect assumptions about the degree of correlation among prices of various asset classes or other market indicators, which may not be representative of future downturns and would magnify the limitations inherent in using historical data to manage risk. Market conditions in recent years have involved unprecedented dislocations and highlight the inherent limitations in using historical data to manage risk. Our models may also be adversely impacted by human error and may be ineffective if we fail to properly oversee, regularly review and detect their flaws during our review and monitoring processes, they contain erroneous data, assumptions, valuations, formulas or algorithms, our applications running the models do not perform as expected or AI applications are not developed and trained properly or contain biases (due to model design or input data). Regardless of steps we take to design effective controls, governance, monitoring and testing, and implement new technology and automated processes, failure of our models to properly anticipate and manage risks could result in operational, reputational and financial harm, including funding or liquidity shortfalls, adverse business decisions and regulatory risk.
+
+Failure to properly manage data may adversely affect our ability to manage compliance risk and business needs, and result in errors in our operations, reporting and decision-making, and compliance with LRRs.

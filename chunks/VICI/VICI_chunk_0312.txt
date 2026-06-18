@@ -1,0 +1,17 @@
+[Company: VICI PROPERTIES INC. | Ticker: VICI | Filing: 10-K]
+
+#### Note 8 — Derivatives
+Interest-Rate Derivatives
+
+Outstanding Derivatives
+
+The following tables detail our outstanding interest rate derivatives that were designated as cash flow hedges of interest rate risk as of December 31, 2024. There were no derivative instruments outstanding as of December 31, 2025.
+
+| ($ In thousands)                    |     |     December 31, 2024 |     |            |     |          |     |                       |     |                |
+|:------------------------------------|:----|----------------------:|:----|:-----------|:----|---------:|:----|:----------------------|:----|:---------------|
+| Instrument                          |     | Number of Instruments |     | Fixed Rate |     | Notional |     | Index                 |     | Maturity       |
+| Forward-starting interest rate swap |     |                     4 |     | 3.5880%    |     | $200,000 |     | USD-SOFR-OIS Compound |     | March 27, 2035 |
+
+Settled Derivatives
+
+We have entered into, and subsequently settled, the following forward-starting interest rate swap agreements and U.S. Treasury Rate Lock agreements to hedge against changes in future cash flows resulting from changes in interest rates from the trade date through the forecasted issuance of the respective senior unsecured notes. In each case, the derivatives were designated as cash-flow hedges and, accordingly, the unrealized gain in Accumulated other comprehensive income is amortized over the term of the respective derivative instruments, which matches that of the underlying note, as a reduction in interest expense.

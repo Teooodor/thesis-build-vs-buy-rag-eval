@@ -1,0 +1,23 @@
+[Company: Booking Holdings Inc. | Ticker: BKNG | Filing: 10-K]
+
+| ASSETS                                         
+ Current assets:                                |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:-----------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Cash and cash equivalents                      |     | $            |  4,007 |     | $    |  4,173 |
+| Receivables from subsidiaries                  |     |              |    292 |     |      |    296 |
+| Other current assets                           |     |              |     25 |     |      |     18 |
+| Total current assets                           |     |              |  4,324 |     |      |  4,487 |
+| Loans receivable from subsidiaries             |     |              |    699 |     |      |    982 |
+| Investment in subsidiaries                     |     |              |  9,733 |     |      | 10,586 |
+| Other assets                                   |     |              |    340 |     |      |     52 |
+| Total assets                                   |     | $            | 15,096 |     | $    | 16,107 |
+| LIABILITIES AND STOCKHOLDERS' DEFICIT          |     |              |        |     |      |        |
+| Current liabilities:                           |     |              |        |     |      |        |
+| Payables to subsidiaries                       |     | $            |     29 |     | $    |     23 |
+| Accrued expenses and other current liabilities |     |              |    462 |     |      |  1,674 |
+| Short-term debt                                |     |              |  1,880 |     |      |  1,745 |
+| Total current liabilities                      |     |              |  2,371 |     |      |  3,442 |
+| Loans payable to subsidiaries                  |     |              |  1,390 |     |      |  1,533 |
+| Other long-term liabilities                    |     |              |     57 |     |      |    299 |
+| Long-term debt                                 |     |              | 16,856 |     |      | 14,853 |

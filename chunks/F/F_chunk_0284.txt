@@ -1,0 +1,14 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Cash flows from operating activities                                                                                  |     | For the years ended December 31, 
+ 2023                             |         |     | 2024 |         |     | 2025 |         |
+|:----------------------------------------------------------------------------------------------------------------------|:----|:---------------------------------|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net income/(loss)                                                                                                     |     | $                                |   4,329 |     | $    |   5,894 |     | $    |  -8,162 |
+| Depreciation and tooling amortization (Note 12 and Note 13)                                                           |     |                                  |   7,690 |     |      |   7,567 |     |      |   7,834 |
+| Other amortization                                                                                                    |     |                                  |  -1,167 |     |      |  -1,700 |     |      |  -1,839 |
+| EV asset impairment/program cancellation asset write-downs (including depreciation of $8,140) (Note 13)               |     |                                  |       — |     |      |       — |     |      |   9,435 |
+| Provision for credit and insurance losses                                                                             |     |                                  |     438 |     |      |     575 |     |      |     616 |
+| Pension and other postretirement employee benefits (“OPEB”) expense/(income) (Note 16)                                |     |                                  |   3,052 |     |      |     149 |     |      |   1,062 |
+| Equity method investment (earnings)/losses and impairments in excess of dividends received (Note 14 and Note 23)      |     |                                  |     -33 |     |      |    -287 |     |      |   3,572 |
+| Foreign currency adjustments                                                                                          |     |                                  |    -234 |     |      |     227 |     |      |     -87 |
+| Net realized and unrealized (gains)/losses on cash equivalents, marketable securities, and other investments (Note 5) |     |                                  |     205 |     |      |      42 |     |      |    -346 |

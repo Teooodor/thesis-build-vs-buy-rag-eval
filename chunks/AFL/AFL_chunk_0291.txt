@@ -1,0 +1,19 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+| (In millions)                                      
+ Available-for-sale:                                |     | Amortized 
+ Cost(1)   |     |   |        |     | Fair  
+ Value |     |   |        |
+|:---------------------------------------------------|:----|:----------|:----|:--|-------:|:----|:------|:----|:--|-------:|
+| Due in one year or less                            |     |           |     | $ |  1,676 |     |       |     | $ |  1,743 |
+| Due after one year through five years              |     |           |     |   |  7,704 |     |       |     |   |  8,618 |
+| Due after five years through 10 years              |     |           |     |   | 16,143 |     |       |     |   | 17,021 |
+| Due after 10 years                                 |     |           |     |   | 35,545 |     |       |     |   | 32,373 |
+| Mortgage- and asset-backed securities              |     |           |     |   |  4,195 |     |       |     |   |  4,366 |
+| Total fixed maturity securities available-for-sale |     |           |     | $ | 65,263 |     |       |     | $ | 64,121 |
+| Held-to-maturity:                                  |     |           |     |   |        |     |       |     |   |        |
+| Due in one year or less                            |     |           |     | $ |     32 |     |       |     | $ |     32 |
+| Due after one year through five years              |     |           |     |   |  1,418 |     |       |     |   |  1,435 |
+| Due after five years through 10 years              |     |           |     |   |  7,182 |     |       |     |   |  7,240 |
+| Due after 10 years                                 |     |           |     |   |  7,488 |     |       |     |   |  6,769 |
+| Total fixed maturity securities held-to-maturity   |     |           |     | $ | 16,120 |     |       |     | $ | 15,476 |

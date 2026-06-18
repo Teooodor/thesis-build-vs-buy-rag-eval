@@ -1,0 +1,16 @@
+[Company: ANALOG DEVICES INC | Ticker: ADI | Filing: 10-K]
+
+| (thousands)                                                             
+ Cash flows from operating activities:                                   |     | 2025 |            |     | 2024 |             |     | 2023 |            |
+|:------------------------------------------------------------------------|:----|:-----|-----------:|:----|:-----|------------:|:----|:-----|-----------:|
+| Net income                                                              |     | $    |  2,267,342 |     | $    |   1,635,273 |     | $    |  3,314,579 |
+| Adjustments to reconcile net income to net cash provided by operations: |     |      |            |     |      |             |     |      |            |
+| Depreciation                                                            |     |      |    406,801 |     |      |     362,771 |     |      |    334,704 |
+| Amortization of intangibles                                             |     |      |  1,592,044 |     |      |   1,741,545 |     |      |  1,958,399 |
+| Stock-based compensation expense                                        |     |      |    321,560 |     |      |     262,710 |     |      |    299,823 |
+| Deferred income taxes                                                   |     |      |   -246,645 |     |      |    -367,563 |     |      |   -452,946 |
+| Other                                                                   |     |      |     -9,909 |     |      |      23,050 |     |      |      8,665 |
+| Change in operating assets and liabilities:                             |     |      |            |     |      |             |     |      |            |
+| Accounts receivable                                                     |     |      |    -90,960 |     |      |     133,402 |     |      |    330,728 |
+| Inventories                                                             |     |      |   -208,636 |     |      |     191,170 |     |      |   -242,299 |
+| Prepaid expenses and other current assets                               |     |      |      9,107 |     |      |     -53,004 |     |      |      4,543 |

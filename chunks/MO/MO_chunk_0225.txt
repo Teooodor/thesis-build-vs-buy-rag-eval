@@ -1,0 +1,27 @@
+[Company: ALTRIA GROUP, INC. | Ticker: MO | Filing: 10-K]
+
+<div align='center'>79</div>
+
+{82}------------------------------------------------
+
+The tax effects of temporary differences that gave rise to deferred income tax assets and liabilities consisted of the following at December 31:
+
+| (in millions)                                      
+ Deferred income tax assets:                        |     | 2025 |        |     | 2024 |        |
+|:---------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Accrued postretirement and postemployment benefits |     | $    |    264 |     | $    |    270 |
+| Settlement charges                                 |     |      |    520 |     |      |    585 |
+| JUUL-related losses                                |     |      |    290 |     |      |    207 |
+| Investment in Cronos                               |     |      |    410 |     |      |    404 |
+| Research and development costs                     |     |      |     14 |     |      |    112 |
+| Net operating losses and tax credit carryforwards  |     |      |    146 |     |      |    224 |
+| Total deferred income tax assets                   |     |      |  1,644 |     |      |  1,802 |
+| Deferred income tax liabilities:                   |     |      |        |     |      |        |
+| Property, plant and equipment                      |     |      |   -231 |     |      |   -235 |
+| Intangible assets                                  |     |      | -2,747 |     |      | -3,032 |
+| Investment in ABI                                  |     |      | -1,085 |     |      | -1,370 |
+| Accrued pension costs                              |     |      |   -126 |     |      |   -108 |
+| Other                                              |     |      |    -35 |     |      |   -133 |
+| Total deferred income tax liabilities              |     |      | -4,224 |     |      | -4,878 |
+| Valuation allowances                               |     |      |   -779 |     |      |   -668 |
+| Net deferred income tax liabilities                |     | $    | -3,359 |     | $    | -3,744 |

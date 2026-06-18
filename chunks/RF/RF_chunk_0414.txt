@@ -1,0 +1,24 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+The table below presents an analysis of residential MSRs under the fair value measurement method for the years ended December 31:
+
+|                                                              |     | 2025          
+ (In millions) |       |     | 2024 |       |     | 2023 |      |
+|:-------------------------------------------------------------|:----|:--------------|------:|:----|:-----|------:|:----|:-----|-----:|
+| Carrying value, beginning of year                            |     | $             | 1,007 |     | $    |   906 |     | $    |  812 |
+| Additions                                                    |     |               |    27 |     |      |    26 |     |      |   27 |
+| Purchases(1)                                                 |     |               |    29 |     |      |   138 |     |      |  158 |
+| Increase (decrease) in fair value(2):                        |     |               |       |     |      |       |     |      |      |
+| Due to change in valuation inputs or assumptions             |     |               |    20 |     |      |    60 |     |      |   17 |
+| Economic amortization associated with borrower repayments(3) |     |               |  -113 |     |      |  -123 |     |      | -108 |
+| Carrying value, end of year                                  |     | $             |   970 |     | $    | 1,007 |     | $    |  906 |
+
+_________
+
+(1) Purchases of residential MSRs can be structured with cash hold back provisions, therefore the timing of payment may be made in future periods.
+
+(2) Included in mortgage income. Amounts presented exclude offsetting impact from related derivatives.
+
+(3) Includes both total loan payoffs as well as partial paydowns. Regions' MSR decay methodology is a discounted net cash flow approach.
+
+Data and assumptions used in the fair value calculation, as well as the valuation’s sensitivity to rate fluctuations, related to residential MSRs (excluding related derivative instruments) as of December 31 are as follows:

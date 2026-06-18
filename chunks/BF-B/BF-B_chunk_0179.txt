@@ -1,0 +1,28 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+| April 30,                                             |     | 2024 |      |     | 2025 |      |
+|:------------------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|
+| Deferred tax assets:                                  |     |      |      |     |      |      |
+| Postretirement and other benefits                     |     | $    |   65 |     | $    |   65 |
+| Accrued liabilities and other                         |     |      |   29 |     |      |   44 |
+| Inventories                                           |     |      |   26 |     |      |   42 |
+| Lease liabilities                                     |     |      |   27 |     |      |   27 |
+| Derivative instruments                                |     |      |    — |     |      |    2 |
+| Loss and credit carryforwards                         |     |      |   65 |     |      |   57 |
+| Interest expense limitation carryforwards             |     |      |   18 |     |      |   23 |
+| Total deferred tax assets                             |     |      |  230 |     |      |  260 |
+| Valuation allowance                                   |     |      |  -16 |     |      |  -35 |
+| Total deferred tax assets, net of valuation allowance |     |      |  214 |     |      |  225 |
+| Deferred tax liabilities:                             |     |      |      |     |      |      |
+| Intangible assets                                     |     |      | -295 |     |      | -294 |
+| Property, plant, and equipment                        |     |      |  -93 |     |      |  -96 |
+| Right-of-use assets                                   |     |      |  -27 |     |      |  -27 |
+| Derivative instruments                                |     |      |   -3 |     |      |    — |
+| Equity method investments                             |     |      |  -37 |     |      |    — |
+| Other                                                 |     |      |   -5 |     |      |   -2 |
+| Total deferred tax liabilities                        |     |      | -460 |     |      | -419 |
+| Net deferred tax liability                            |     | $    | -246 |     | $    | -194 |
+
+<div align='center'>75</div>
+
+{75}------------------------------------------------

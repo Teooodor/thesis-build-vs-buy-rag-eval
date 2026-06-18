@@ -1,0 +1,19 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+Recently adopted accounting pronouncements
+
+ASU 2023-08
+
+In December 2023, the FASB issued ASU No. 2023-08, Accounting for and Disclosure of Crypto Assets (Subtopic 350-60) (“new crypto assets standard”). The new crypto assets standard requires certain crypto assets to be measured at fair value separately on the balance sheet with changes reported in the statement of operations each reporting period. The new crypto assets standard also enhances the other intangible asset disclosure requirements by requiring the name, cost basis, fair value, and number of units for each significant crypto asset holding. We adopted the new crypto assets standard on a modified retrospective approach effective January 1, 2024. The cumulative effect of the changes made on our January 1, 2024 consolidated balance sheet for the adoption of the new crypto assets standard was as follows (in millions):
+
+|                      |     |   |       Balances at 
+ December 31, 2023 |     |   | Adjustments from Adoption of the New Crypto Assets Standard |     |   |     Balances at 
+ January 1, 2024 |
+|:---------------------|:----|:--|------------------:|:----|:--|------------------------------------------------------------:|:----|:--|----------------:|
+| Assets               |     |   |                   |     |   |                                                             |     |   |                 |
+| Digital assets, net  |     | $ |               184 |     | $ |                                                         303 |     | $ |             487 |
+| Deferred tax assets  |     |   |             6,733 |     |   |                                                         -67 |     |   |           6,666 |
+| Stockholders' equity |     |   |                   |     |   |                                                             |     |   |                 |
+| Retained earnings    |     |   |            27,882 |     |   |                                                         236 |     |   |          28,118 |
+
+ASU 2023-09

@@ -1,0 +1,33 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+• Platform Architect TM solution, which provides for early analysis and optimization of multi-core SoC architectures for performance and power; and
+
+• Other principal individual verification solutions, including the PrimeSim solution and the PrimeWave design environment.
+
+#### Manufacturing
+Our manufacturing solutions include Synopsys technology computer-aided design (TCAD), mask synthesis and manufacturing analytics. Synopsys TCAD enables computer-aided simulations to develop and optimize semiconductor process technologies. We also offer Proteus TM mask synthesis tools, CATS ® mask data preparation software, Yield Explorer Odyssey, Yield-Manager ® yield management solutions and QuantumATK ® atomic-scale modeling software. Synopsys enables its customers to realize the benefits of smart manufacturing by using advanced techniques in AI/ML and large data sets. These smart manufacturing solutions are built upon Synopsys’ extensive expertise in IC design, mask synthesis, process modeling, on-chip test and monitoring techniques and cloud-based data analytics.
+
+We also provide consulting and design services that address all phases of the SoC development process, as well as a broad range of expert training and workshops on our latest tools and methodologies.
+
+Synopsys.ai: Synopsys' AI-Driven EDA Stack
+
+Our EDA software stack spanning design, verification, and manufacturing is augmented with AI and machine learning through our Synopsys.ai TM suite of complementary solutions. Synopsys.ai offers industry leading AI-driven workflow optimization and data analytics solutions along with Synopsys.ai Copilot generative AI assistive and creatives capabilities, allowing engineers to accelerate and automate chip design and improve efficiency throughout the entire EDA flow.
+
+The Synopsys.ai suite of solutions include:
+
+• DSO.ai TM – Design Space Optimization for best quality of results and productivity with scaling of exploration design workflows;
+
+• 3DSO.ai TM – AI-driven system analysis solution for 2.5D and 3D multi-die designs that maximizes system performance and quality of results at a rapid pace;
+
+<div align='center'>6</div>
+
+{9}------------------------------------------------
+
+#### Table of Contents
+• VSO.ai TM – Verification Space Optimization for optimal functional verification coverage and faster turnaround time;
+
+• TSO.ai TM – Test Space Optimization for reduced pattern count, turnaround time and higher coverage;
+
+• ASO.ai TM – Analog Space Optimization for analog design and layout optimization and migration;
+
+• Design.da – Design data analytics for actionable insights to unlock untapped power, performance, and area; and

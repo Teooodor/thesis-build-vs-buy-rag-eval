@@ -1,0 +1,21 @@
+[Company: IQVIA HOLDINGS INC. | Ticker: IQV | Filing: 10-K]
+
+The weighted average assumptions used to determine benefit obligations were as follows as of December 31:
+
+|                                |     |    Pension Benefits |      |   |     |      |      |   |     |                         |      |   |     |      |      |   |
+|                                |     | United States Plans |      |   |     |      |      |   |     | Non-United States Plans |      |   |     |      |      |   |
+|                                |     |                2025 |      |   |     | 2024 |      |   |     |                    2025 |      |   |     | 2024 |      |   |
+| Discount rate                  |     |                     | 5.65 | % |     |      | 5.83 | % |     |                         | 3.74 | % |     |      | 3.67 | % |
+| Rate of compensation increases |     |                     | 3.00 | % |     |      | 3.00 | % |     |                         | 3.27 | % |     |      | 3.50 | % |
+
+The discount rate represents the interest rate used to determine the present value of the future cash flows currently expected to be required to settle the Company’s defined benefit plan obligations. The discount rates are derived using weighted average yield curves on AA-rated corporate bonds. The cash flows from the Company’s expected benefit obligation payments are then matched to the yield curve to derive the discount rates.
+
+The Company’s assumption for the expected return on plan assets was determined by the weighted average of the long-term expected rate of return on each of the asset classes invested as of the balance sheet date. For plan assets invested in government bonds, the expected return was based on the yields on the relevant indices as of the balance sheet date. There is considerable uncertainty for the expected return on plan assets invested in equity and diversified growth funds.
+
+<div align='center'>106</div>
+
+{106}------------------------------------------------
+
+Under the Company’s United States qualified retirement plan, participants have a notional retirement account that increases with pay and investment credits. The rate used to determine the investment credit (cash balance crediting rate) varies monthly and is equal to 1/12th of the yield on 30-yearU.S. Government Treasury Bonds, with a minimum of 0.25%. At retirement, the account is converted to a monthly retirement benefit.
+
+Plan Assets

@@ -1,0 +1,65 @@
+[Company: Smurfit Westrock plc | Ticker: SW | Filing: 10-K]
+
+been remediated.
+
+Remediated Material Weakness in Internal Control over Financial Reporting
+
+A material weakness is a control deficiency, or combination of deficiencies, in internal control over financial reporting such that there
+
+is a reasonable possibility that a material misstatement of annual or interim financial statements will not be prevented or detected on a
+
+timely basis.
+
+Smurfit Westrock’s management had previously identified and reported a material weakness relating to the company’s selection and
+
+development of control activities intended to mitigate the risks to achieving its objectives. This related to certain processes and
+
+controls principally at historical Smurfit Kappa that were not subject to the requirements of Section 404 of SOX prior to the
+
+Combination between Smurfit Kappa and Westrock discussed elsewhere in this Annual Report.
+
+This material weakness was the result of:
+
+• A lack of formalization of an existing control process for documenting evidence of management review and performance of
+
+control procedures, including the level of precision in the execution of controls and procedures to ascertain completeness and
+
+accuracy of information produced by the Company.
+
+• Existing controls related to the preparation and review of manual journal entries not designed to adequately mitigate the
+
+associated risks.
+
+• The need to augment General IT Controls, specifically as they pertain to (i) logical access controls to ensure appropriate
+
+segregation of duties and that adequately restrict user and privileged access to financial applications, programs, and data to
+
+appropriate Company personnel and (ii) program change management controls to ensure that information technology
+
+program and data changes affecting financial IT applications and underlying accounting records are identified, tested,
+
+authorized and implemented appropriately.
+
+Remediation Plan
+
+In response to the material weakness, we designed and implemented remediation measures whereby we:
+
+• designed and implemented policies and guidance related to the operation of controls; complemented by training of control
+
+operators, with a specific focus on the priority areas documented in the remediation plan;
+
+• developed appropriate controls over the review of manual journal entries - automated approval workflows for manual journal
+
+entries were implemented at relevant material locations, as well as an additional risk-based interim manual control; and
+
+• enhanced and expanded the general IT processes and controls across the organization which included strengthening user and
+
+privileged access controls as well as change management controls.
+
+Testing to validate the effectiveness of these remediation efforts was conducted over a sustained period in 2025 and confirmed that the
+
+material weakness was remediated as of December 31, 2025 .
+
+{131}------------------------------------------------
+
+133

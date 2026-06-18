@@ -1,0 +1,25 @@
+[Company: CUMMINS INC | Ticker: CMI | Filing: 10-K]
+
+| In millions                                                
+ Change in benefit obligation                               |     | December 31, 
+ 2025         |      |     | 2024 |      |
+|:-----------------------------------------------------------|:----|:-------------|-----:|:----|:-----|-----:|
+| Benefit obligation at the beginning of the year            |     | $            |  120 |     | $    |  150 |
+| Interest cost                                              |     |              |    6 |     |      |    7 |
+| Plan participants' contributions                           |     |              |    5 |     |      |    8 |
+| Actuarial gain                                             |     |              |  -13 |     |      |  -18 |
+| Benefits paid directly by employer                         |     |              |  -10 |     |      |  -27 |
+| Benefit obligation at end of year                          |     | $            |  108 |     | $    |  120 |
+| Funded status at end of year                               |     | $            | -108 |     | $    | -120 |
+| Amounts recognized in consolidated balance sheets          |     |              |      |     |      |      |
+| Accrued compensation, benefits and retirement costs        |     | $            |  -14 |     | $    |  -16 |
+| Other liabilities                                          |     |              |  -94 |     |      | -104 |
+| Net amount recognized                                      |     | $            | -108 |     | $    | -120 |
+| Amounts recognized in accumulated other comprehensive loss |     |              |      |     |      |      |
+| Net actuarial gain                                         |     | $            |  -68 |     | $    |  -60 |
+| Prior service credit                                       |     |              |   -3 |     |      |   -3 |
+| Net amount recognized                                      |     | $            |  -71 |     | $    |  -63 |
+
+In addition to the OPEB plans in the above table, we also maintain less significant OPEB plans in fiveother countries outside the U.S. that comprise approximately 20percent and 17percent of our OPEB obligations at December 31, 2025 and 2024, respectively. These plans are reflected in other liabilities in our Consolidated Balance Sheets .
+
+Components of Net Periodic OPEB Cost

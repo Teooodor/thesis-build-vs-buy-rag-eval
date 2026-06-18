@@ -1,0 +1,18 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+<div align='center'>95</div>
+
+{95}------------------------------------------------
+
+|                                |     | Employee termination costs |     |     | Facility and other exit costs |     |     | Total |     |
+|:-------------------------------|:----|:---------------------------|----:|:----|:------------------------------|----:|:----|:------|----:|
+| Balance at December 31, 2023   |     | $                          |  43 |     | $                             |  25 |     | $     |  68 |
+| Charges                        |     |                            |  85 |     |                               |   8 |     |       |  93 |
+| Payments and other adjustments |     |                            | -60 |     |                               | -15 |     |       | -75 |
+| Balance at December 31, 2024   |     |                            |  67 |     |                               |  18 |     |       |  86 |
+| Charges                        |     |                            |  95 |     |                               |   7 |     |       | 102 |
+| Payments and other adjustments |     |                            | -81 |     |                               | -15 |     |       | -96 |
+| Balance at December 31, 2025   |     | $                          |  82 |     | $                             |  11 |     | $     |  92 |
+
+#### NOTE 16. SHARE-BASED COMPENSATION
+We grant stock options, restricted stock units (“RSUs”), and performance stock units (“PSUs”) to employees under the 2023 Long-Term Incentive Plan (“LTIP”). The Talent, Culture, and Compensation Committee of the Board of Directors approves grants under the LTIP. Under the LTIP, we are authorized to issue up to approximately 41million shares. We record compensation expense for awards expected to vest over the vesting period. We estimate forfeitures based on experience and adjust expense to reflect actual forfeitures. When options are exercised, RSUs vest, and PSUs are earned, we issue shares from authorized unissued common stock.

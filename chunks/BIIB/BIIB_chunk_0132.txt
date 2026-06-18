@@ -1,0 +1,23 @@
+[Company: BIOGEN INC. | Ticker: BIIB | Filing: 10-K]
+
+<div align='center'>53</div>
+
+{61}------------------------------------------------
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## ITEM 1C. CYBERSECURITY
+
+### RISK MANAGEMENT AND STRATEGY
+We maintain a technology and cybersecurity program, which includes information security, as part of our overall risk management process with the aim that our information systems,including those of our vendors and other third parties,will be resilient, effective and capable of safeguarding against emerging risks and cybersecurity threats. We endeavor to assure our program is appropriately resourced and to attract and retain expert talent to execute it.
+
+In designing, operating, evaluating and maintaining our program we use internal and external resources and frameworks, including cybersecurity expert consultants, industry working groups, the U.S. NIST Cybersecurity Framework and the U.S. Cybersecurity Agency's National Cyber Incident Scoring System model to benchmark, inform and evaluate the design of our program, our operational capabilities and our program maturity.
+
+We have designed our cybersecurity policies and procedures to align with international regulatory frameworks, including the NIS2 Directive in the E.U. Our program integrates periodic reviews and updates to ensure our controls remain effective and compliant with evolving international regulations.
+
+Consistent with NIST 800-53, our technology and cybersecurity program and controls include a third party and vendor risk management component. As part of our vendor risk management program, we conduct security assessments prior to engagement of high-risk vendors and other third-party providers and have a monitoring program to evaluate ongoing compliance with our cybersecurity standards.
+
+A key element of our technology and cybersecurity program strategy is fostering training and awareness. Our training and awareness program includes annual cybersecurity awareness training and role-based phishing tests for our employees and for third parties with access to our systems.
+
+Our technology and cybersecurity program focuses on the defense, rapid detection and rapid remediation of cybersecurity threats and incidents. Our program includes systems and processes designed based on defense-in-depth and zero-trust architectural principles and that are intended to provide the control capabilities set forth in NIST's 800-53 Rev 5, Security and Privacy Controls for Information Systems and Organizations. Our program also includes cybersecurity policies and a crisis response and management plan that is intended to allow rapid management and response and appropriate communication of cybersecurity threats and incidents.

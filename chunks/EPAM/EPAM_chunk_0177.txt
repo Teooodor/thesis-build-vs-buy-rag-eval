@@ -1,0 +1,15 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+| December 31, 2024                             |     | Balance |        |     | Estimated Fair Value |        |     | Fair Value Hierarchy 
+ Level 1              |       |     | Level 2 |        |     | Level 3 |   |
+|:----------------------------------------------|:----|:--------|-------:|:----|:---------------------|-------:|:----|:---------------------|------:|:----|:--------|-------:|:----|:--------|:--|
+| Financial Assets:                             |     |         |        |     |                      |        |     |                      |       |     |         |        |     |         |   |
+| Cash equivalents:                             |     |         |        |     |                      |        |     |                      |       |     |         |        |     |         |   |
+| Money market funds                            |     | $       |  5,200 |     | $                    |  5,200 |     | $                    | 5,200 |     | $       |      — |     | $       | — |
+| Time deposits                                 |     |         | 16,907 |     |                      | 16,907 |     |                      |     — |     |         | 16,907 |     |         | — |
+| Total cash equivalents                        |     | $       | 22,107 |     | $                    | 22,107 |     | $                    | 5,200 |     | $       | 16,907 |     | $       | — |
+| Financial Liabilities:                        |     |         |        |     |                      |        |     |                      |       |     |         |        |     |         |   |
+| Borrowings under 2021 Credit Agreement        |     | $       | 25,000 |     | $                    | 25,000 |     | $                    |     — |     | $       | 25,000 |     | $       | — |
+| Deferred consideration for asset acquisitions |     | $       | 33,187 |     | $                    | 33,187 |     | $                    |     — |     | $       | 33,187 |     | $       | — |
+
+Non-Marketable Securities Without Readily Determinable Fair Values

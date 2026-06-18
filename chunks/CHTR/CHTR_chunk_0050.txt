@@ -1,0 +1,11 @@
+[Company: CHARTER COMMUNICATIONS, INC. /MO/ | Ticker: CHTR | Filing: 10-K]
+
+Various events could disrupt or result in unauthorized access to our networks, information systems or properties and could impair our operating activities and negatively impact our reputation and financial results.
+
+Network and information systems technologies are critical to our operating activities, both for our internal uses, such as network management, and supplying services to our customers, including customer service operations and programming delivery. Network or information system shutdowns or other service disruptions caused by events such as computer hacking, phishing, dissemination of computer viruses, worms and other destructive or disruptive software, malicious cyber activities by nation-state threat actors, “cyber attacks” such as ransomware, process breakdowns, denial of service attacks and other malicious activity pose increasing risks. Both unsuccessful and successful “cyber attacks” on companies have continued to increase in frequency, scope and potential harm in recent years, and the increasing use of AI may intensify these cybersecurity risks. While we develop and maintain systems seeking to prevent systems-related events and security breaches from occurring, the development and maintenance of these systems is costly and requires ongoing monitoring and updating as techniques used in such attacks become more sophisticated and change frequently. We, and the third parties on which we rely, may be unable to anticipate these techniques or implement adequate preventive measures. While from time to time attempts have been made to access our network, these events have not as yet resulted in any material release of information, degradation or disruption to our network and information systems.
+
+<div align='center'>21</div>
+
+{24}------------------------------------------------
+
+Our network and information systems are also vulnerable to damage or interruption from power outages, telecommunications failures, accidents, natural disasters (including extreme weather arising from short-term or long-term changes in weather patterns), terrorist attacks and similar events. Our system redundancy may be ineffective or inadequate, and our disaster recovery planning may not be sufficient for all eventualities.

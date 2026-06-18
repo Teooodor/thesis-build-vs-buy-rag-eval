@@ -1,0 +1,29 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+Impact of derivatives on the Consolidated Statements of Operations
+
+The impacts of gains (losses) on derivative instruments recognized in the Consolidated Statements of Operations were as follows (in thousands):
+
+|                                    |     | Year Ended December 31, |     |   |    2025 |     |   |     2024 |
+|:-----------------------------------|:----|:------------------------|:----|:--|--------:|:----|:--|---------:|
+| Short-term borrowings(1)           |     |                         |     | $ |  21,593 |     | $ |   28,304 |
+| Obligation to return collateral(1) |     |                         |     |   | 306,843 |     |   | -142,825 |
+| Other(2)                           |     |                         |     |   | -11,053 |     |   |   83,269 |
+| Total                              |     |                         |     | $ | 317,383 |     | $ |  -31,252 |
+
+__________________
+
+(1) Changes in fair value are recognized in Transaction expense in the Consolidated Statements of Operations. The impact of changes in fair value of Crypto asset borrowings and Obligation to return collateral derivatives is naturally offset, at least in part, by the impact of changes in fair value of the associated naturally offsetting positions, which are also recognized in Transaction expense.
+
+(2) Changes in fair value are recognized in Other operating expense, net or Other income, net in the Consolidated Statements of Operations depending on the nature of the derivative.
+
+<div align='center'>148</div>
+
+{149}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+13. OTHER CONSOLIDATED BALANCE SHEETS DETAILS
+
+The following table presents certain other details of the Consolidated Balance Sheets (in thousands):

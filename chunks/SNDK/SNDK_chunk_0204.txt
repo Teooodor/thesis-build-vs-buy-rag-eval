@@ -1,0 +1,27 @@
+[Company: Sandisk Corp | Ticker: SNDK | Filing: 10-K]
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+RSUs and PSUs
+
+The following table summarizes RSU and PSU award activity under the Company’s incentive plans during the year ended June 27, 2025:
+
+| RSUs and PSUs outstanding at June 28, 2024                 |     | Number of Shares 
+ (in millions)    |    — |     | Weighted Average Grant Date Fair Value |     — |     | Aggregate Intrinsic Value at Vest Date |     — |
+|:-----------------------------------------------------------|:----|:-----------------|-----:|:----|:---------------------------------------|------:|:----|:---------------------------------------|------:|
+| Awards converted from Western Digital Corporation Plans(1) |     |                  |  6.4 |     |                                        | 35.32 |     |                                        |     — |
+| Granted                                                    |     |                  |  1.5 |     |                                        | 50.47 |     |                                        |     — |
+| Vested                                                     |     |                  | -1.1 |     |                                        | 34.07 |     |                                        | 46.95 |
+| Canceled/forfeited                                         |     |                  | -0.2 |     |                                        | 36.14 |     |                                        |     — |
+| RSUs and PSUs outstanding at June 27, 2025                 |     |                  |  6.6 |     | $                                      | 38.98 |     | $                                      |     — |
+
+(1) This amount excludes 3.1million of WDC equity awards held by Sandisk employees, which upon vesting will be issued in WDC shares instead of the Company’s shares.
+
+RSUs and PSUs are generally settled in an equal number of shares of the Company’s common stock upon vesting. Forfeitures are recognized as they occur.
+
+Fair Value Assumptions
+
+RSU and PSU Grants
+
+The fair value of the Company’s RSU and PSU awards with a performance condition is determined based upon the closing price of the Company’s stock price on the grant date. The fair value of PSU awards with a market condition is estimated using a Monte Carlo simulation model on the grant date.
+
+ESPP - Black-Scholes-Merton Model

@@ -1,0 +1,22 @@
+[Company: STARBUCKS CORP | Ticker: SBUX | Filing: 10-K]
+
+<div align='center'>77</div>
+
+{80}------------------------------------------------
+
+#### Note 15: Earnings per Share
+Calculation of net earnings per common share (“EPS”) — basic and diluted (in millions, except EPS) :
+
+|                                                                                            | Fiscal Year Ended |   | Sep 28, 2025 |     |   | Sep 29, 2024 |     |   | Oct 1, 2023 |
+|:-------------------------------------------------------------------------------------------|:------------------|:--|-------------:|:----|:--|-------------:|:----|:--|------------:|
+| Net earnings attributable to Starbucks                                                     |                   | $ |      1,856.4 |     | $ |      3,760.9 |     | $ |     4,124.5 |
+| Weighted average common shares outstanding (for basic calculation)                         |                   |   |      1,136.0 |     |   |      1,133.8 |     |   |     1,146.8 |
+| Dilutive effect of outstanding common stock options and RSUs                               |                   |   |          3.8 |     |   |          3.5 |     |   |         4.5 |
+| Weighted average common and common equivalent shares outstanding (for diluted calculation) |                   |   |      1,139.8 |     |   |      1,137.3 |     |   |     1,151.3 |
+| EPS — basic                                                                                |                   | $ |         1.63 |     | $ |         3.32 |     | $ |        3.60 |
+| EPS — diluted                                                                              |                   | $ |         1.63 |     | $ |         3.31 |     | $ |        3.58 |
+
+Potential dilutive shares consist of the incremental common shares issuable upon the exercise of outstanding stock options (both vested and non-vested) and unvested RSUs, calculated using the treasury stock method. The calculation of dilutive shares outstanding excludes anti-dilutive stock options or unvested RSUs, which were immaterial in the periods presented.
+
+#### Note 16: Commitments and Contingencies
+Legal Proceedings

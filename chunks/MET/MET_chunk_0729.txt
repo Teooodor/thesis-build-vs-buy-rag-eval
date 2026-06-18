@@ -1,0 +1,23 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+The following table presents the estimated fair value and balance sheet location of the Company’s embedded derivatives that have been separated from their host contracts at:
+
+| Embedded derivatives within liability host contracts: |     | Balance Sheet Location |     | December 31,  
+ 2025          
+ (In millions) |     |     | 2024 |      |
+|:------------------------------------------------------|:----|:-----------------------|:----|:--------------|----:|:----|:-----|-----:|
+| Funds withheld on ceded reinsurance (1)               |     | Other liabilities      |     | $             | -10 |     | $    | -163 |
+| Fixed annuities with equity indexed returns           |     | PABs                   |     |               |  67 |     |      |  172 |
+| Total                                                 |     |                        |     | $             |  57 |     | $    |    9 |
+
+__________________
+
+(1) Includes $ 81million at December 31, 2025 related to Chariot Re. See Note 25 for additional related party transactions.
+
+13. Fair Value
+
+When developing estimated fair values, the Company considers three broad valuation approaches: (i) the market approach, (ii) the income approach, and (iii) the cost approach. The Company determines the most appropriate valuation approach to use, given what is being measured and the availability of sufficient inputs, giving priority to observable inputs. The Company categorizes its assets and liabilities measured at estimated fair value into a three-level hierarchy, based on the significant input with the lowest level in its valuation. The input levels are as follows:
+
+| Level 1 |     | Unadjusted quoted prices in active markets for identical assets or liabilities. The Company defines active markets based on average trading volume for equity securities. The size of the bid/ask spread is used as an indicator of market activity for fixed maturity securities AFS. |
+
+| Level 2 |     | Quoted prices in markets that are not active or inputs that are observable either directly or indirectly. These inputs can include quoted prices for similar assets or liabilities other than quoted prices in Level 1, quoted prices in markets that are not active, or other significant inputs that are observable or can be derived principally from or corroborated by observable market data for substantially the full term of the assets or liabilities. |

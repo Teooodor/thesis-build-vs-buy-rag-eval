@@ -1,0 +1,18 @@
+[Company: BROWN & BROWN, INC. | Ticker: BRO | Filing: 10-K]
+
+<div align='center'>74</div>
+
+{74}------------------------------------------------
+
+The right-of-use asset is initially measured at cost, which is primarily composed of the initial lease liability, plus any initial direct costs incurred, less any lease incentives received. The lease liability is initially measured at the present value of the minimum lease payments through the term of the lease. Minimum lease payments are discounted to present value using the incremental borrowing rate at the lease commencement date, which approximates the rate of interest the Company expects to pay on a secured borrowing in an amount equal to the lease payments for the underlying asset under similar terms and economic conditions. The Company has elected not to recognize right-of-use assets and lease liabilities for short-term leases that have a total term of 12 months or less. The effect of short-term leases on the Company’s right-of-use asset and lease liability would not be significant.The balances and classification of operating lease right-of-use assets and operating lease liabilities within the Consolidated Balance Sheets as of December 31, 2025 and 2024 is as follows:
+
+|                                         | (in millions) |                                        |     |   | December 31, 2025 |     |   | December 31, 2024 |
+|:----------------------------------------|:--------------|:---------------------------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Balance Sheet                           |               |                                        |     |   |                   |     |   |                   |
+| Assets:                                 |               |                                        |     |   |                   |     |   |                   |
+| Operating lease right-of-use assets     |               | Operating lease assets                 |     | $ |               269 |     | $ |               200 |
+| Total assets                            |               |                                        |     |   |               269 |     |   |               200 |
+| Liabilities:                            |               |                                        |     |   |                   |     |   |                   |
+| Current operating lease liabilities     |               | Accrued expenses and other liabilities |     |   |                62 |     |   |                47 |
+| Non-current operating lease liabilities |               | Operating lease liabilities            |     |   |               243 |     |   |               189 |
+| Total liabilities                       |               |                                        |     | $ |               305 |     | $ |               236 |

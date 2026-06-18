@@ -1,0 +1,18 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+• Cloud agnostic . Our platform is designed to be deployable across all environments, including public cloud, private cloud, on-premise, multi-cloud, and hybrid environments, allowing organizations to diversify their infrastructure and reduce single vendor dependence.
+
+• Ubiquitous . Datadog is frequently deployed across a customer’s entire infrastructure, making it ubiquitous. Compared to legacy systems that are often used only by a few users in an organization’s IT operations team, Datadog is a daily part of the lives of developers, operations engineers and business leaders.
+
+• Integrates with our customers’ complex environments . We enable development and operations teams to harness the full spectrum of SaaS and open source tools. We have over 1,000 out-of-the-box integrations with technologies to provide significant value to our customers without the need for professional services. Our integrations provide for comprehensive data point aggregation and consistent, up-to-date, high-quality customer experiences across heterogeneous IT environments as they are fully maintained by Datadog.
+
+<div align='center'>6</div>
+
+{7}------------------------------------------------
+
+• Powered by robust artificial intelligence and machine learning capabilities . Our platform ingests massive amounts of data, which we correlate and analyze for actionable insights. Our platform features an increasingly broad and deep set of artificial intelligence and machine learning capabilities that can cross-correlate metrics, traces, logs, sessions, security signals, and other data to identify outliers and notify users of potential anomalies; discover and help resolve issues quickly with automated root cause analysis; augment the troubleshooting workflow with contextual insights; and recommend and implement incident resolution actions; all with the goal of improving business outcomes.
+
+• Scalable . Our SaaS platform is delivered through the cloud. Our platform is massively scalable, currently monitoring trillions of events per hour and millions of servers and containers at any point in time. We offer secure, easily accessible data retention at full granularity for extensive periods of time, which can provide customers with a complete view of their historical data.
+
+#### Key Benefits to Our Customers
+Organizations of all sizes, in all industries, both private and public, purchase our products for a variety of use cases. As of December 31, 2025, we had approximately 32,700 customers in over 160 countries. Our platform provides the following key benefits to our customers:

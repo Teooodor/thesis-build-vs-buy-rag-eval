@@ -1,0 +1,16 @@
+[Company: AKAMAI TECHNOLOGIES INC | Ticker: AKAM | Filing: 10-K]
+
+The components used in the computation of basic and diluted net income per share for the years ended December 31, 2025, 2024 and 2023 were as follows (in thousands, except per share data):
+
+| Numerator:                                               |     | 2025 |         |     | 2024 |         |     | 2023 |         |
+|:---------------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net income                                               |     | $    | 452,031 |     | $    | 504,918 |     | $    | 547,629 |
+| Denominator:                                             |     |      |         |     |      |         |     |      |         |
+| Shares used for basic net income per share               |     |      | 145,402 |     |      | 151,392 |     |      | 152,510 |
+| Effect of dilutive securities:                           |     |      |         |     |      |         |     |      |         |
+| Stock awards                                             |     |      |   1,621 |     |      |   2,210 |     |      |   2,312 |
+| Convertible senior notes                                 |     |      |       — |     |      |     744 |     |      |     575 |
+| Warrants related to issuance of convertible senior notes |     |      |       — |     |      |       — |     |      |       — |
+| Shares used for diluted net income per share             |     |      | 147,023 |     |      | 154,346 |     |      | 155,397 |
+| Basic net income per share                               |     | $    |    3.11 |     | $    |    3.34 |     | $    |    3.59 |
+| Diluted net income per share                             |     | $    |    3.07 |     | $    |    3.27 |     | $    |    3.52 |

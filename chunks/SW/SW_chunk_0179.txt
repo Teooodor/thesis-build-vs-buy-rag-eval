@@ -1,0 +1,18 @@
+[Company: Smurfit Westrock plc | Ticker: SW | Filing: 10-K]
+
+| Year ended December 31, 2023                                                | North America |     | Europe, MEAand APAC |     |  LATAM |     |   Total |
+|:----------------------------------------------------------------------------|--------------:|:----|--------------------:|:----|-------:|:----|--------:|
+| Net sales (unaffiliated customers)                                          |        $1,623 |     |              $9,184 |     | $1,286 |     | $12,093 |
+| Add net sales (intersegment)                                                |             1 |     |                   9 |     |     58 |     |      68 |
+| Net sales (aggregate)                                                       |         1,624 |     |               9,193 |     |  1,344 |     |  12,161 |
+| Less segment expenses:                                                      |               |     |                     |     |        |     |         |
+| Segment cost of goods sold                                                  |        -1,165 |     |              -6,498 |     |   -939 |     |         |
+| Segment selling, general and administrative expenses                        |          -178 |     |              -1,011 |     |   -131 |     |         |
+|                                                                             |        -1,343 |     |              -7,509 |     | -1,070 |     |  -9,922 |
+| Segment Adjusted EBITDA                                                     |          $281 |     |              $1,684 |     |   $274 |     |  $2,239 |
+| Unallocated corporate costs                                                 |               |     |                     |     |        |     |    -111 |
+| Depreciation, depletion and amortization                                    |               |     |                     |     |        |     |    -580 |
+| Impairment and restructuring costs                                          |               |     |                     |     |        |     |     -32 |
+| Transaction and integration-related expenses associated withthe Combination |               |     |                     |     |        |     |     -78 |
+| Interest expense, net                                                       |               |     |                     |     |        |     |    -139 |
+| Pension and other postretirement non-service expense, net                   |               |     |                     |     |        |     |     -49 |

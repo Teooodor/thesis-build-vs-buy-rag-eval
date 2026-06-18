@@ -1,0 +1,15 @@
+[Company: MCCORMICK & CO INC | Ticker: MKC | Filing: 10-K]
+
+| Cash flow hedges (millions) 
+ Derivative                  |     | Loss              
+ recognized in OCI 
+ 2025              |   |     | 2024 |      |     | 2023 |      |     | Income statement location           
+ 2025                                |     | Gain (loss)            
+ reclassified from AOCI 
+ 2024                   |      |     | 2023 |      |     |   |     |
+|:----------------------------|:----|:------------------|:--|:----|:-----|-----:|:----|:-----|-----:|:----|:------------------------------------|:----|:-----------------------|-----:|:----|:-----|-----:|:----|:--|----:|
+| Interest rate contracts     |     | $                 | — |     | $    |    — |     | $    | -2.6 |     | Interest expense, Other income, net |     | $                      | -0.6 |     | $    | -0.6 |     | $ | 0.1 |
+| Foreign exchange contracts  |     |                   | — |     |      | -0.1 |     |      | -0.7 |     | Cost of goods sold                  |     |                        | -0.6 |     |      |  1.6 |     |   | 0.2 |
+| Total                       |     | $                 | — |     | $    | -0.1 |     | $    | -3.3 |     |                                     |     | $                      | -1.2 |     | $    |  1.0 |     | $ | 0.3 |
+
+The amount of gain or loss recognized in income on the ineffective portion of derivative instruments is not material. For all cash flow and settled interest rate fair value hedge derivatives, the net amount of accumulated other comprehensive income expected to be reclassified into income related to these contracts in the next twelve months is a $ 0.7million increase to earnings.

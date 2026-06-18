@@ -1,0 +1,28 @@
+[Company: CINCINNATI FINANCIAL CORP | Ticker: CINF | Filing: 10-K]
+
+{158}------------------------------------------------
+
+#### NOTE 11 – Income Taxes
+The significant components of deferred tax assets and liabilities included in the consolidated balance sheets at December 31 were as follows:
+
+| (Dollars in millions)                        
+ Deferred tax assets:                         |     | At December 31, 
+ 2025            |       |     | 2024 |       |
+|:---------------------------------------------|:----|:----------------|------:|:----|:-----|------:|
+| Unearned premiums                            |     | $               |   210 |     | $    |   193 |
+| Loss and loss expense reserves               |     |                 |   168 |     |      |   141 |
+| Net operating loss on international earnings |     |                 |    13 |     |      |    19 |
+| Foreign tax credits                          |     |                 |    34 |     |      |    23 |
+| Other                                        |     |                 |    62 |     |      |    80 |
+| Total gross deferred tax assets              |     |                 |   487 |     |      |   456 |
+| Deferred tax liabilities:                    |     |                 |       |     |      |       |
+| Investment gains and other, net              |     |                 | 1,783 |     |      | 1,434 |
+| Deferred acquisition costs                   |     |                 |   229 |     |      |   212 |
+| Life policy reserves                         |     |                 |    86 |     |      |    96 |
+| Deferred international earnings              |     |                 |    77 |     |      |    56 |
+| Investments                                  |     |                 |    56 |     |      |    55 |
+| Other                                        |     |                 |    89 |     |      |    79 |
+| Total gross deferred tax liabilities         |     |                 | 2,320 |     |      | 1,932 |
+| Net deferred income tax liability            |     | $               | 1,833 |     | $    | 1,476 |
+
+Deferred tax assets and liabilities reflect temporary differences between the carrying amounts of assets and liabilities for financial reporting purposes and the amount recognized for tax purposes.

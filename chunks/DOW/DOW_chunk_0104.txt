@@ -1,0 +1,18 @@
+[Company: DOW INC. | Ticker: DOW | Filing: 10-K]
+
+| Reconciliation of Cash Flow Conversion (Cash Flow From Operations to Operating EBITDA) 
+ In millions                                                                            |     | Dow Inc. 
+ 2025     |      |        | 2024 |       |       |
+|:---------------------------------------------------------------------------------------|:----|:---------|-----:|-------:|:-----|------:|------:|
+| Net income (loss) (GAAP)                                                               |     | $        |      | -2,444 | $    |       | 1,201 |
+| + Provision (credit) for income taxes                                                  |     |          |      |    -67 |      |       |   399 |
+| Income (loss) before income taxes                                                      |     | $        |      | -2,511 | $    |       | 1,600 |
+| -  Interest income                                                                     |     |          |      |    152 |      |       |   200 |
+| + Interest expense and amortization of debt discount                                   |     |          |      |    865 |      |       |   811 |
+| -  Significant items1                                                                  |     |          |      | -2,220 |      |       |  -377 |
+| Operating EBIT (non-GAAP)                                                              |     | $        |      |    422 | $    |       | 2,588 |
+| + Depreciation and amortization                                                        |     |          |      |  2,834 |      |       | 2,894 |
+| Operating EBITDA (non-GAAP)                                                            |     | $        |      |  3,256 | $    |       | 5,482 |
+| Cash provided by operating activities - continuing operations (GAAP)                   |     | $        |      |  1,062 | $    |       | 2,903 |
+| Cash flow from operations to net income (GAAP)2                                        |     | N/A      |      |        |      | 241.7 |     % |
+| Cash Flow Conversion (Cash flow from operations to Operating EBITDA) (non-GAAP)        |     |          | 32.6 |      % |      |  53.0 |     % |

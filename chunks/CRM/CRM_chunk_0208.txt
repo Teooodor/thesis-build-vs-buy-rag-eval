@@ -1,0 +1,16 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+The fair value of each stock option grant was estimated on the date of grant using the Black-Scholes option pricing model with the following assumptions and fair value per share:
+
+|                                                 |     | Fiscal Year Ended January 31, |     | 2026 |     |     |       |           | 2025 |     |         |        |           | 2024 |     |         |       |           |   |
+|:------------------------------------------------|:----|:------------------------------|:----|:-----|:----|----:|------:|:----------|:-----|:----|:--------|-------:|:----------|:-----|:----|:--------|------:|:----------|:--|
+| Volatility                                      |     |                               |     |      |     |  36 |       |           | %    |     | 33-36   |        |           | %    |     | 35-40   |       |           | % |
+| Estimated life                                  |     |                               |     |      |     |     |       | 4.2 years |      |     |         |        | 5.2 years |      |     |         |       | 3.5 years |   |
+| Risk-free interest rate                         |     |                               |     |      |     | 4.0 |       |           | %    |     | 4.3-4.5 |        |           | %    |     | 3.6-4.3 |       |           | % |
+| Weighted-average fair value per share of grants |     |                               |     |      |     |   $ | 92.06 |           |      |     | $       | 114.96 |           |      |     | $       | 66.95 |           |   |
+
+The Company estimated its future stock price volatility considering both its observed option-implied volatilities and its historical volatility calculations. Management believes this is the best estimate of the expected volatility over the expected life of its stock options and stock purchase rights.
+
+The estimated life for the stock options was based on an analysis of historical exercise activity. The risk-free interest rate is based on the rate for a U.S. government security with the same estimated life at the time of the option grant and the stock purchase rights.
+
+Stock option activity for fiscal 2026 was as follows:

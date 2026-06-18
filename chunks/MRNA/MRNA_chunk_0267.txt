@@ -1,0 +1,15 @@
+[Company: Moderna, Inc. | Ticker: MRNA | Filing: 10-K]
+
+|                            |     | Fair value at December 31, 2025 |       |     |         |     | Fair Value Measurement Using |     |     |         |     |   |       |
+|:---------------------------|:----|:--------------------------------|------:|:----|:--------|:----|:-----------------------------|----:|:----|:--------|:----|:--|------:|
+|                            |     |                                 |       |     | Level 1 |     |                              |     |     | Level 2 |     |   |       |
+| Assets:                    |     |                                 |       |     |         |     |                              |     |     |         |     |   |       |
+| Money market funds         |     | $                               |   963 |     |         |     | $                            | 963 |     |         |     | $ |     — |
+| Certificates of deposit    |     |                                 |    91 |     |         |     |                              |   — |     |         |     |   |    91 |
+| U.S. treasury bills        |     |                                 | 1,445 |     |         |     |                              |   — |     |         |     |   | 1,445 |
+| U.S. treasury notes        |     |                                 | 2,190 |     |         |     |                              |   — |     |         |     |   | 2,190 |
+| Corporate debt securities  |     |                                 | 3,163 |     |         |     |                              |   — |     |         |     |   | 3,163 |
+| Government debt securities |     |                                 |    66 |     |         |     |                              |   — |     |         |     |   |    66 |
+| Equity investments(1)      |     |                                 |     6 |     |         |     |                              |   6 |     |         |     |   |     — |
+| Derivative instruments     |     |                                 |     1 |     |         |     |                              |   — |     |         |     |   |     1 |
+| Total                      |     | $                               | 7,925 |     |         |     | $                            | 969 |     |         |     | $ | 6,956 |

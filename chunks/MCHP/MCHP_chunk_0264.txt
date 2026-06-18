@@ -1,0 +1,21 @@
+[Company: MICROCHIP TECHNOLOGY INC | Ticker: MCHP | Filing: 10-K]
+
+| Deferred tax assets:                             |     | March 31, 
+ 2025      |         |     | 2024 |         |
+|:-------------------------------------------------|:----|:----------|--------:|:----|:-----|--------:|
+| Accrued expenses                                 |     | $         |    51.8 |     | $    |    50.2 |
+| Capital loss carryforward                        |     |           |     9.8 |     |      |    10.5 |
+| Disallowed expense carryforwards                 |     |           |   242.8 |     |      |    97.8 |
+| Income tax credits                               |     |           |   266.8 |     |      |   267.8 |
+| Intangible assets                                |     |           | 1,192.1 |     |      | 1,277.0 |
+| Inventory valuation                              |     |           |   130.4 |     |      |    72.0 |
+| Lease liabilities                                |     |           |    33.2 |     |      |    36.2 |
+| Net operating loss carryforward                  |     |           |    59.3 |     |      |    64.8 |
+| Share-based compensation                         |     |           |    53.5 |     |      |    40.6 |
+| Other                                            |     |           |    25.6 |     |      |    15.5 |
+| Gross deferred tax assets                        |     |           | 2,065.3 |     |      | 1,932.4 |
+| Valuation allowances                             |     |           |  -287.4 |     |      |  -270.8 |
+| Deferred tax assets, net of valuation allowances |     |           | 1,777.9 |     |      | 1,661.6 |
+| Deferred tax liabilities:                        |     |           |         |     |      |         |
+| Intangible assets                                |     |           |   -50.3 |     |      |   -59.0 |
+| ROU assets                                       |     |           |   -31.7 |     |      |   -34.5 |

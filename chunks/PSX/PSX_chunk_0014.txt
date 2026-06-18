@@ -1,0 +1,18 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+| Name                       |     | State of             
+ Origination/Terminus |     | Interest |     |   |     | Length  
+ (Miles) |       |     | Gross Capacity 
+ (MB/D)         |     |
+| Refined Petroleum Products |     |                      |     |          |     |   |     |         |       |     |                |     |
+| ATA Line                   |     | Texas/New Mexico     |     |          |  50 | % |     |         |   293 |     |                |  40 |
+| Borger to Amarillo         |     | Texas                |     |          | 100 |   |     |         |    93 |     |                |  74 |
+| Borger-Denver              |     | Texas                |     |          | 100 |   |     |         |    38 |     |                |  39 |
+| Borger-Denver              |     | Texas/Colorado       |     |          |  65 |   |     |         |   207 |     |                |  39 |
+| Borger-Denver              |     | Colorado             |     |          |  70 |   |     |         |   152 |     |                |  39 |
+| Cherokee East              |     | Oklahoma/Missouri    |     |          | 100 |   |     |         |   320 |     |                |  59 |
+| Cherokee North             |     | Oklahoma/Kansas      |     |          | 100 |   |     |         |    29 |     |                |  55 |
+| Cherokee South             |     | Oklahoma             |     |          | 100 |   |     |         |    98 |     |                |  47 |
+| Cross Channel Connector    |     | Texas                |     |          | 100 |   |     |         |     5 |     |                | 197 |
+| Explorer                   |     | Texas/Indiana        |     |          |  22 |   |     |         | 1,830 |     |                | 660 |
+| Gold Line                  |     | Texas/Illinois       |     |          | 100 |   |     |         |   686 |     |                | 120 |

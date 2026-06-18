@@ -1,0 +1,20 @@
+[Company: Blackstone Inc. | Ticker: BX | Filing: 10-K]
+
+|                                         |     | Year Ended December 31, |    2025 |   |     |   |    2024 |   |     |   |    2023 |   |
+|:----------------------------------------|:----|:------------------------|--------:|:--|:----|:--|--------:|:--|:----|:--|--------:|:--|
+|                                         |     | -Dollars in Thousands   |         |   |     |   |         |   |     |   |         |   |
+| GAAP Interest and Dividend Revenue      |     | $                       | 416,093 |   |     | $ | 411,159 |   |     | $ | 516,497 |   |
+| Segment Adjustment                      |     |                         |       1 |   |     |   |    (179 | ) |     |   |  19,144 |   |
+| Interest and Dividend Revenue           |     |                         | 416,094 |   |     |   | 410,980 |   |     |   | 535,641 |   |
+| GAAP Interest Expense                   |     |                         | 508,314 |   |     |   | 443,688 |   |     |   | 431,868 |   |
+| Segment Adjustment                      |     |                         | (11,219 | ) |     |   |     729 |   |     |   |  (2,347 | ) |
+| Interest Expense                        |     |                         | 497,095 |   |     |   | 444,417 |   |     |   | 429,521 |   |
+| Net Interest and Dividend Income (Loss) |     | $                       | (81,001 | ) |     | $ | (33,437 | ) |     | $ | 106,120 |   |
+
+| (l) | This adjustment removes the total segment amount of Realized Performance Revenues. |
+
+| (m) | This adjustment removes the total segment amount of Realized Performance Compensation. |
+
+| (n) | This adjustment removes the total segment amount of Realized Principal Investment Income. |
+
+| (o) | This adjustment adds back Interest Expense on a segment basis, excluding interest expense related to the Tax Receivable Agreement. |

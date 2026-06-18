@@ -1,0 +1,19 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+<div align='center'>Figure 25. Simulated Change in Net Interest Income</div>
+
+|                               |     |     | December 31, 2025 |      |     |       |      |     | December 31, 2024 |      |     |       |      |
+|:------------------------------|:----|:----|------------------:|-----:|:----|------:|-----:|:----|------------------:|-----:|:----|------:|-----:|
+| Basis point change assumption |     |     |                   | -200 |     |       | +200 |     |                   | -200 |     |       | +200 |
+| Tolerance level               |     |     |             -5.00 |    % |     | -5.00 |    % |     |             -5.50 |    % |     | -5.50 |    % |
+| Interest rate risk assessment |     |     |             -0.35 |    % |     |  0.41 |    % |     |              0.15 |    % |     | -0.39 |    % |
+
+Simulation analyses produce an estimate of interest rate exposure based on assumption inputs within the model. Assumptions are tailored to the specific interest rate environment and validated on a regular basis. However, actual results may differ from those derived in simulation analyses due to unanticipated changes to the balance sheet composition, customer behavior, product pricing, market interest rates, changes in management’s desired interest rate risk positioning, investment, funding and hedging activities or repercussions from exogenous events .
+
+Regular sensitivity analyses are performed on the model inputs that could materially change the resulting risk assessments. Assessments are performed using different yield curve shapes, including steepenings or flattenings of the curve, immediate changes in market interest rates, and changes in the relationship of money market interest rates. Assessments are also performed on changes to the following assumptions: loan and deposit balances, the pricing of deposits without contractual maturities, changes in lending spreads, prepayments on loans and securities, investment, funding and hedging activities, and liquidity and capital management strategies.
+
+<div align='center'>80</div>
+
+{80}------------------------------------------------
+
+Table of contents

@@ -1,0 +1,20 @@
+[Company: MOLINA HEALTHCARE, INC. | Ticker: MOH | Filing: 10-K]
+
+### CYBERSECURITY RISK MANAGEMENT
+We design and assess our Program based on cybersecurity frameworks, such as the National Institute of Standards and Technology Cybersecurity Framework (“NIST CSF”). This does not imply that we meet any particular technical standards, specifications, or requirements, only that we use the NIST CSF framework as a guide to help us identify, assess, and manage cybersecurity risks relevant to our business. The Program is integrated into the Company's overall enterprise risk management system and processes, and shares common methodologies, reporting channels and governance processes that apply across the enterprise risk management program to other legal, compliance, strategic, operational, and financial risk areas.Key elements of our Program, include but are not limited to the following:
+
+• risk assessments designed to help identify material risks from cybersecurity threats to our critical systems and information;
+
+• a security team principally responsible for managing (1) our cybersecurity risk assessment processes, (2) our security controls, and (3) our response to cybersecurity incidents;
+
+• the use of external service providers, where appropriate, to assess, test or otherwise assist with aspects of our security processes;
+
+• cybersecurity awareness training of our employees, including incident response personnel and senior management;
+
+• a cybersecurity incident response plan that includes procedures for responding to cybersecurity incidents; and
+
+• a third-party risk management process for key service providers based on our assessment of their criticality to our operations and respective risk profile.
+
+Control procedures are assessed regularly to confirm their effectiveness. The Company undergoes an annual Service Organization Controls (“SOC”) Type 2 attestation report covering the performance of safeguards deployed to protect certain Company systems and applications.
+
+The Company has a designated Chief Information Security Officer (the “CISO”), who is primarily responsible for assessing and managing material risks from cybersecurity threats. The Program is implemented and managed by the Company’s executive management under the leadership of the CISO. The Company contracts with third-party service providersto support aspects of the Program implementation, operations, and review of information technology operations and cybersecurity technologies. Additionally, the Company has retained a number of well-established and reputable cybersecurity consultants, including forensics experts, auditors, as well as outside cybersecurity legal counsel to assist with cybersecurity matters as needed from time to time.

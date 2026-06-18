@@ -1,0 +1,22 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+The Company monitors other DAC amortization assumptions, such as persistency, mortality, morbidity, and variable annuity benefit utilization each quarter and, when assessed independently, each could impact the Company’s DAC balances. Unamortized DAC is reduced for actual experience in excess of expected experience.
+
+The analysis of DAC balances and the corresponding amortization considers all relevant factors and assumptions described previously. Unless the Company’s management identifies a significant deviation over the course of the quarterly monitoring, management reviews and updates these DAC amortization assumptions annually in the third quarter of each year.
+
+14
+
+{18}------------------------------------------------
+
+Index
+
+#### Ameriprise Financial, Inc.
+
+### Notes to Consolidated Financial Statements (Continued)
+DAC is amortized on a constant-level basis for the grouped contracts over the expected contract term to approximate straight-line amortization. Contracts are grouped by contract type and issue year into cohorts consistent with the grouping used in estimating the associated liability for future policy benefits. DAC related to all long-duration product types (except for life contingent payout annuities) is grouped on a calendar-year annual basis for each legal entity. Further disaggregation is reported for any contracts that include an additional liability for death or other insurance benefit. DAC related to life contingent payout annuities is grouped on a calendar-year annual basis for each legal entity for policies issued prior to 2021 and on a quarterly basis for each legal entity thereafter.
+
+DAC related to annuity products (including variable deferred annuities, structured variable annuities, fixed deferred annuities, and life contingent payout annuities) is amortized based on initial premium. DAC related to life insurance products (including universal life (“UL”) insurance, variable universal life (“VUL”) insurance, IUL insurance, term life insurance, and whole life insurance) is amortized based on original specified amount (i.e., face amount). DAC related to disability income (“DI”) insurance is amortized based on original monthly benefit.
+
+The accounting contract term for annuity products (except for life contingent payout annuities) is the projected accumulation period. Life contingent payout annuities are amortized over the period which annuity payments are expected to be paid. The accounting contract term for life insurance products is the projected life of the contract. DI insurance is amortized over the projected life of the contract, including the claim paying period.
+
+Deferred Sales Inducement Costs

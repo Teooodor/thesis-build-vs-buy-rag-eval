@@ -1,0 +1,22 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+|                                         |     | As of December 31,2025 |
+| ($ in thousands)                        |     |     Variable Annuities |
+| Balance                                 |     |               $258,805 |
+| Hypothetical Change:                    |     |                        |
+| +50 bps Interest Rates                  |     |                -17,208 |
+| -50 bps Interest Rates                  |     |                 18,620 |
+| +50 bps Instrument-specific Credit Risk |     |                -10,391 |
+| -50 bps Instrument-specific Credit Risk |     |                 10,753 |
+| +10% Equity Market Prices               |     |                -13,142 |
+| -10% Equity Market Prices               |     |                 15,683 |
+| 95% of Expected Mortality               |     |                 -4,736 |
+| 105% of Expected Mortality              |     |                  4,528 |
+| 90% of Expected Surrenders              |     |                     65 |
+| 110% of Expected Surrenders             |     |                    -94 |
+
+Note: Hypothetical changes to the liability balances do not reflect the impact of related hedges.
+
+{141}------------------------------------------------
+
+142

@@ -1,0 +1,15 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+Annual expected loss rates are based on historical default and loss experience factors. Using average lives, the annual expected loss rates are converted into life-of-loan loss expectations.
+
+When individual loans no longer have the credit risk characteristics of the commercial mortgage or agricultural property loan pools, they are removed from the pools and are evaluated individually for an allowance. The allowance is determined based on the outstanding loan balance less the present value of expected future cash flows discounted at the loan’s effective interest rate or the fair value of the collateral if the loan is collateral dependent.
+
+For residential mortgage loans, the allowance is calculated using an internally developed CECL model that pools together loans that share similar risk characteristics. The estimated lifetime loss of the pool is calculated from the risk profiles of the loans, including borrower credit score, loan-to-value ratio, property type, and several key attributes of the loan and property including: loan type, loan age, loan performance history, and current performing or nonperforming status. Estimated lifetime loss rates are calculated by weighting projected losses in multiple economic scenarios based on the Company’s view of the current stage of the economic cycle and future economic conditions. The scenario losses are calibrated to industry historical experience of defaults, loss severities, and prepayment rates in multiple economic cycles, reflective of similar loan characteristics. When individual loans become nonperforming, the allowance is determined based on annual expected loss rates for nonperforming loans or the fair value of the collateral if the loan is collateral dependent. The Company defines nonperforming residential mortgage loans as those that are 90 days or more past due and/or in nonaccrual status.
+
+<div align='center'>140</div>
+
+{142}------------------------------------------------
+
+The CECL allowance for other collateralized and uncollateralized loans (e.g., corporate loans) carried at amortized cost is determined based on probability of default and loss given default assumptions by sector, credit quality and average lives of the loans.
+
+The CECL allowance on commercial mortgage and other loans can increase or decrease from period to period based on the factors noted above. The change in allowance is reported in “Realized investment gains (losses), net.” As it relates to unfunded commitments that are in scope of this guidance, the CECL allowance is reported in “Other liabilities,” and the change in the allowance is reported in “Realized investment gains (losses), net.”

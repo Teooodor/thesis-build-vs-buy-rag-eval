@@ -1,0 +1,15 @@
+[Company: IDEXX LABORATORIES INC /DE | Ticker: IDXX | Filing: 10-K]
+
+The following table presents the outstanding cross currency swaps notional amounts that will be delivered to and received from the counterparties at maturity:
+
+| (in thousands) 
+ Maturity Date  |     | Notional Amount to be Delivered at Maturity |           |     | Notional Amount to be Received at Maturity |        |
+|:---------------|:----|:--------------------------------------------|----------:|:----|:-------------------------------------------|-------:|
+| 3/31/2028      |     | €                                           |    35,000 |     | $                                          | 37,755 |
+| 6/30/2028      |     | €                                           |    90,000 |     | $                                          | 98,217 |
+| 6/29/2029      |     | €                                           |    20,000 |     | $                                          | 21,268 |
+| 7/17/2028      |     | €                                           |    76,000 |     | $                                          | 88,113 |
+| 7/31/2028      |     | €                                           |    39,000 |     | $                                          | 45,735 |
+| 9/11/2032      |     | ¥                                           | 3,683,750 |     | $                                          | 25,000 |
+
+In June 2025, we settled twocross currency swaps at maturity for a total notional amount of € 15million. As a result of this settlement, we received a net amount of $ 0.1million.

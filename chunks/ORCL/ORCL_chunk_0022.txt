@@ -1,0 +1,19 @@
+[Company: ORACLE CORP | Ticker: ORCL | Filing: 10-K]
+
+Oracle Infrastructure Technologies – Hardware Business Offerings
+
+Oracle infrastructure technologies include a broad selection of hardware products and related hardware support services to power various IT environments. Our hardware products and services include offerings designed for specific industries, including the communications, food and beverage, healthcare, hospitality and retail industries, among others. We also offer a portfolio of operating systems, including Oracle Linux and Oracle Solaris, virtualization and other hardware-related software and a range of management technologies and products, including Oracle Enterprise Manager and the Oracle Cloud Observability and Management platform. These products are designed to help customers efficiently operate complex IT environments, including both end users’ and service providers’ cloud IT environments. Our primary hardware offerings are further described below.
+
+Oracle Engineered Systems
+
+Oracle Engineered Systems are core to our cloud-based and on-premise data center infrastructure offerings. Oracle Engineered Systems are pre-built products, combining multiple unique Oracle technology components, that may include database, storage, operating system, virtualization and management software with server, storage, networking hardware and other technologies. Oracle Engineered Systems are designed to deliver improved performance, scalability, availability, security and operational efficiency relative to our competitors’ products; to be upgraded effectively and efficiently; and to simplify maintenance cycles and improve security by providing a single solution for patching. For example, Oracle Exadata Database Machine is an integrated platform that is optimized for achieving higher performance, scalability and availability at a lower cost by combining Oracle Database, storage and operating system software with Oracle server, storage and networking hardware. We offer our Oracle Engineered Systems through flexible deployment options, including on-premise, as a cloud offering in OCI, as a platform for Oracle Database services in Oracle multicloud partner data centers and as a hybrid cloud offering in customer data centers.
+
+Oracle Servers and Storage
+
+We offer a wide range of Oracle server products that are designed for mission-critical enterprise environments and that are key components of our Oracle Engineered Systems and Oracle Cloud offerings. We have two families of server products: those using x86 microprocessors and those based on the Oracle SPARC microprocessor. We also offer Oracle storage products, which combine flash, disk and server technologies with optimized software and unique integrations with the Oracle Database offering greater performance and efficiency and lower total cost relative to our competitors’ storage products. Certain of our storage products provide integration with Oracle Cloud Services for backup and archiving.
+
+<div align='center'>10</div>
+
+{12}------------------------------------------------
+
+Oracle Hardware Support

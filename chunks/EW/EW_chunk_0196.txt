@@ -1,0 +1,19 @@
+[Company: Edwards Lifesciences Corp | Ticker: EW | Filing: 10-K]
+
+The components of net periodic pension benefit cost are as follows (in millions):
+
+|                                      |     | Years Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:-------------------------------------|:----|:-------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Service cost, net                    |     | $                        |  5.3 |     | $ |  5.0 |     | $ |  4.3 |
+| Interest cost                        |     |                          |  1.7 |     |   |  1.9 |     |   |  2.3 |
+| Expected return on plan assets       |     |                          | -3.3 |     |   | -3.1 |     |   | -2.7 |
+| Settlements and curtailment gain     |     |                          |  0.4 |     |   |  1.2 |     |   |    — |
+| Amortization of actuarial loss       |     |                          |  0.3 |     |   |  0.2 |     |   |    — |
+| Amortization of prior service credit |     |                          | -0.9 |     |   | -0.8 |     |   | -0.8 |
+| Net periodic pension benefit cost    |     | $                        |  3.5 |     | $ |  4.4 |     | $ |  3.1 |
+
+Expected long-term returns for each of the plans' strategic asset classes were developed through consultation with investment advisors. Several factors were considered, including a survey of investment managers' expectations, current market data, minimum guaranteed returns in certain insurance contracts, and historical market returns over long periods. Using policy target allocation percentages and the asset class expected returns, a weighted-average expected return was calculated.
+
+To select the discount rates for the defined benefit pension plans, the Company uses a modeling process that involves matching the expected duration of its benefit plans to a yield curve constructed from a portfolio of AA-rated fixed-income debt instruments, or their equivalent. For each country, the Company uses the implied yield of this hypothetical portfolio at the appropriate duration as a discount rate benchmark.
+
+The weighted-average assumptions used to determine the benefit obligations are as follows:

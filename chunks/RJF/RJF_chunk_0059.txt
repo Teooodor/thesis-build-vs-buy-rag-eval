@@ -1,0 +1,13 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+<div align='center'>28</div>
+
+{28}------------------------------------------------
+
+| RAYMOND JAMES FINANCIAL, INC. AND SUBSIDIARIES |     | Index |
+
+Our future success also depends in part on our ability to develop, maintain, and enhance our products and services, including factors such as customer experience, and the pricing and range of our offerings. The financial services industry is continually undergoing rapid technological change with frequent introductions of new technology-driven products and services. If we are not able to develop new products and services, enhance existing offerings, effectively implement new technology-driven products and services, or successfully market these products and services to our customers, our business, financial condition, or results of operations may be adversely affected. Furthermore, both financial institutions and their non-banking competitors face the risk that payments processing and other services could be significantly disrupted by technologies (e.g., AI, online trading platforms, digital payment technologies) that require no intermediation. New technologies have required, and could require us in the future, to spend more to modify or adapt our products to attract and retain clients or to match products and services offered by our competitors, including technology companies.
+
+We use, develop, and incorporate within our technology platform and services, systems and tools that incorporate AI and machine learning, including generative AI. Although we strive to establish and maintain appropriate governance and risk management processes, ineffective or inadequate AI development or deployment practices by us or third-party vendors could result in unintended consequences such as AI algorithms that produce inaccurate output or that are based on biased, incomplete, and/or inaccurate datasets. Despite implementing policies and safeguards to prevent unauthorized disclosures, our use of AI may still pose heightened security and privacy risks, which we seek to mitigate by relying on proprietary or “walled-garden” environments to enhance data protection and operational controls and maintain confidentiality. Any of the foregoing may result in harm to our business, results of operations, or reputation. Compliance with new or changing laws, regulations, or industry standards relating to AI may impose significant operational costs and limit our ability to develop, deploy, or use AI and machine learning technologies.
+
+A downgrade in our credit ratings could have a material adverse effect on our operations, earnings, and financial condition.

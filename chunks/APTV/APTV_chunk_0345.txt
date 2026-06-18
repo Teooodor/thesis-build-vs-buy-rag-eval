@@ -1,0 +1,20 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+As of December 31, 2025 and 2024, Aptiv had the following assets measured at fair value on a recurring basis:
+
+| As of December 31, 2025            |     | Total         
+ (in millions) |     |     | Quoted Prices in Active Markets 
+ Level 1                         |    |     | Significant Other Observable Inputs 
+ Level 2                             |     |     | Significant Unobservable Inputs 
+ Level 3                         |     |
+|:-----------------------------------|:----|:--------------|----:|:----|:--------------------------------|---:|:----|:------------------------------------|----:|:----|:--------------------------------|----:|
+| Commodity derivatives              |     | $             |  85 |     | $                               |  — |     | $                                   |  85 |     | $                               |   — |
+| Foreign currency derivatives       |     |               |  82 |     |                                 |  — |     |                                     |  82 |     |                                 |   — |
+| Available-for-sale debt securities |     |               |  58 |     |                                 |  — |     |                                     |   — |     |                                 |  58 |
+| Total                              |     | $             | 225 |     | $                               |  — |     | $                                   | 167 |     | $                               |  58 |
+| As of December 31, 2024            |     |               |     |     |                                 |    |     |                                     |     |     |                                 |     |
+| Commodity derivatives              |     | $             |   6 |     | $                               |  — |     | $                                   |   6 |     | $                               |   — |
+| Foreign currency derivatives       |     |               |  13 |     |                                 |  — |     |                                     |  13 |     |                                 |   — |
+| Publicly traded equity securities  |     |               |  11 |     |                                 | 11 |     |                                     |   — |     |                                 |   — |
+| Available-for-sale debt securities |     |               | 161 |     |                                 |  — |     |                                     |   — |     |                                 | 161 |
+| Total                              |     | $             | 191 |     | $                               | 11 |     | $                                   |  19 |     | $                               | 161 |

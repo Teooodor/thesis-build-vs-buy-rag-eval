@@ -1,0 +1,29 @@
+[Company: Paycom Software, Inc. | Ticker: PAYC | Filing: 10-K]
+
+Technology, Operations and Security
+
+Technology
+
+Our multi-tenant architecture enables us to deliver our solution across our client base from a single platform, while securely partitioning access to our clients’ respective application data. Because a single version of our solution is developed, supported and deployed across all of our clients, the Paycom solution is seamlessly scalable.
+
+Operations
+
+We physically host our solution for our clients in secure data center facilities located in Oklahoma, Texas, and Arizona. Each of these data centers is managed by Paycom, and Paycom is the only tenant occupying the data centers. All of our critical systems are fully redundant and backed up at regular intervals to these facilities, and backups are monitored for success and failure status daily. Client data is backed up in real-time among the data centers. We maintain redundant load-balanced internet lines serviced by multiple service providers to each data center, to ensure optimized client access to our solution and the clients’ stored data. Our server and database clusters are fully redundant to ensure continuous service in the event of a disk failure.
+
+Physical security includes biometric and dedicated ID-oriented access control, redundant alarm systems and continuous camera monitoring by our security guards. The data centers also have environmental monitoring and extensive environmental
+
+<div align='center'>14</div>
+
+{14}------------------------------------------------
+
+controls such as heat and fire protection, moisture, temperature, and humidity sensors, backup power supply and exterior reinforced concrete walls.
+
+Security
+
+We maintain a formal and comprehensive security program designed to ensure the confidentiality, integrity and availability of our clients’ data. For a discussion of our information security program, see “Item 1C. Cybersecurity.”
+
+Software Development
+
+We develop our solutions from the “ground up” with our internal development and engineering teams. We also work closely with our clients to enhance our existing application offerings and develop new applications. Our teams conceive new applications and enhancements, review requests, schedule development in order of priority and subsequently develop the applications or enhancements. New applications and enhancements are independently reviewed by the quality assurance team, in accordance with our software development process, before being fully implemented. Enhancements to our applications are typically released on a monthly scheduled release date to coordinate the communication and release to our clients.
+
+Client Service

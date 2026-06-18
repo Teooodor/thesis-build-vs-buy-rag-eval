@@ -1,0 +1,13 @@
+[Company: GARMIN LTD | Ticker: GRMN | Filing: 10-K]
+
+<div align='center'>19</div>
+
+{19}------------------------------------------------
+
+Some of our products also use signals from Satellite Based Augmentation Systems (SBAS) that augment GPS, such as the U.S. Wide Area Augmentation System (WAAS), Japanese MTSAT-based Satellite Augmentation System (MSAS) and European Geostationary Navigation Overlay Service (EGNOS). Some products also use regional satellite systems like the Indian Regional Navigation Satellite System (IRNSS), operating as NavIC (Navigation with Indian Constellation) and Quasi-Zenith Satellite System (QZSS). Any curtailment of SBAS operating capability could result in decreased user capability for many of our aviation products, thereby impacting our markets, which could materially adversely affect our business, financial condition and results of operations.
+
+Some of our products also use satellite signals from Russia’s GLONASS, the European Union Galileo system, and the Chinese BDS. National or European authorities may provide preferential access to signals to companies associated with their markets, including our competitors, which could harm our competitive position. Use of non-U.S. GNSS signals may also be subject to FCC waiver requirements and to restrictions based upon international trade or geopolitical considerations. If we are unable to develop timely and competitive commercial products using these systems, or obtain timely and equal access to service signals, it could materially adversely affect our business, financial condition and results of operations.
+
+Some of our products and services also utilize non-navigation satellite networks, such as satellite networks utilized for communication, weather, and mapping content, operated by third parties, such as Iridium Communications and Skylo. Any disruption to these satellite systems or extended periods of reduced service by these systems could result in lost customers or revenue. If Garmin is unable to maintain contracts with the third parties that operate these satellite communications systems, the features of the products and services that leverage these systems would no longer function, which could materially adversely affect our business, financial condition and results of operations.
+
+We are dependent on the availability and unimpaired use of allocated bands within the radio frequency spectrum; our products may be subject to harmful interference from new or modified spectrum uses.

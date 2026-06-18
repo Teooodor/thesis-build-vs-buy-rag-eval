@@ -1,0 +1,14 @@
+[Company: Kenvue Inc. | Ticker: KVUE | Filing: 10-K]
+
+|                                                  |     | Fiscal Twelve Months Ended | December 28, 2025 |   |     |     | December 29, 2024 |   |     |     | December 31, 2023 |   |
+|:-------------------------------------------------|:----|:---------------------------|------------------:|:--|:----|:----|------------------:|:--|:----|:----|------------------:|:--|
+| Net Periodic Benefit Cost                        |     |                            |                   |   |     |     |                   |   |     |     |                   |   |
+| Service cost discount rate                       |     |                            |               2.5 | % |     |     |               2.6 | % |     |     |               3.4 | % |
+| Interest cost discount rate                      |     |                            |               3.7 | % |     |     |               3.6 | % |     |     |               4.6 | % |
+| Rate of increase in compensation levels          |     |                            |               3.3 | % |     |     |               3.3 | % |     |     |               3.3 | % |
+| Expected long-term rate of return on plan assets |     |                            |               6.0 | % |     |     |               5.5 | % |     |     |               5.5 | % |
+| Benefit Obligation                               |     |                            |                   |   |     |     |                   |   |     |     |                   |   |
+| Discount rate                                    |     |                            |               4.1 | % |     |     |               3.8 | % |     |     |               3.6 | % |
+| Rate of increase in compensation tables          |     |                            |               3.3 | % |     |     |               3.3 | % |     |     |               3.3 | % |
+
+The Company’s discount rates are determined by considering current yield curves representing high-quality, long-term fixed income instruments. The resulting discount rates are consistent with the duration of plan liabilities. The Company’s methodology in determining service and interest cost uses duration-specific spot rates along that yield curve to the Plans’ liability cash flows.

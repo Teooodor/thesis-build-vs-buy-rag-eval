@@ -1,0 +1,21 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+In general, the reserve for future policy benefits associated with life-contingent payout annuities will decrease when longevity decreases, resulting in remeasurement gains in the consolidated statements of operations. Changes in the discount rate in periods after a cohort has closed will not impact interest expense recognition within the consolidated statements of operations.
+
+<div align='center'>126</div>
+
+{126}------------------------------------------------
+
+However, changes in the discount rate will impact the recorded reserve on the consolidated statements of financial condition, with an offsetting unrealized gain or loss recorded to other comprehensive income (loss). Athene uses a single A rate to calculate the present value of reserves related to its immediate annuities with life contingencies and assumed whole life products.
+
+For limited-payment contracts where premiums are due over a significantly shorter period than the period over which benefits are provided, a deferred profit liability is established to the extent that gross premium exceeds the net premium reserve and included within future policy benefits. When the net premium ratio for the corresponding future policy benefit is updated for actual experience and changes to projected cash flow assumptions, both the future policy benefit reserve and deferred profit liability are retrospectively recalculated from the contract issuance date. Also included within the liability for future policy benefits is negative VOBA that was established for blocks of insurance contracts acquired through the Mergers. Negative VOBA is related to Athene’s immediate annuities with life contingencies and is subsequently measured on a basis generally consistent with the deferred profit liability.
+
+The increase (decrease) to future policy benefit reserves from hypothetical changes in discount rates is summarized as follows:
+
+| (In millions)          |     | December 31, 2025 |        |
+|:-----------------------|:----|:------------------|-------:|
+| +100 bps discount rate |     | $                 | -3,023 |
+| –100 bps discount rate |     |                   |  3,486 |
+
+#### Market Risk Benefits
+Market risk benefits represent contracts or contract features that both provide protection to the contract holder from, and expose the insurance entity to, other-than-nominal capital market risk. Athene issues and reinsures deferred annuity contracts, which include both traditional deferred and indexed annuities, that contain GLWB and GMDB riders. These riders meet the criteria for and are classified as market risk benefits.

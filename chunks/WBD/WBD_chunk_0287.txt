@@ -1,0 +1,23 @@
+[Company: Warner Bros. Discovery, Inc. | Ticker: WBD | Filing: 10-K]
+
+Components of deferred income tax assets and liabilities were as follows (in millions).
+
+| Deferred income tax assets:                                   |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:--------------------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Tax attribute carry-forward                                   |     | $            |  2,894 |     | $    |  2,661 |
+| Lease liabilities                                             |     |              |    937 |     |      |    793 |
+| Accrued liabilities and other                                 |     |              |  1,144 |     |      |  1,180 |
+| Total deferred income tax assets                              |     |              |  4,975 |     |      |  4,634 |
+| Valuation allowance                                           |     |              | -2,398 |     |      | -2,043 |
+| Net deferred income tax assets                                |     |              |  2,577 |     |      |  2,591 |
+| Deferred income tax liabilities:                              |     |              |        |     |      |        |
+| Accounts receivable                                           |     |              |   -248 |     |      |   -267 |
+| Intangible assets                                             |     |              | -5,889 |     |      | -6,916 |
+| Right-of-use assets                                           |     |              |   -756 |     |      |   -636 |
+| Property and equipment                                        |     |              |   -567 |     |      |   -273 |
+| Content rights                                                |     |              |   -272 |     |      |   -342 |
+| Equity method investments and other outside basis differences |     |              |    -85 |     |      |    -61 |
+| Other                                                         |     |              |   -521 |     |      |   -468 |
+| Total deferred income tax liabilities                         |     |              | -8,338 |     |      | -8,963 |
+| Net deferred income tax liabilities                           |     | $            | -5,761 |     | $    | -6,372 |

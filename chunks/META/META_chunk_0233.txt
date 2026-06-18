@@ -1,0 +1,16 @@
+[Company: Meta Platforms, Inc. | Ticker: META | Filing: 10-K]
+
+|                                   | Description |   | December 31, 2025 |     | Fair Value Measurement at Reporting Date Using | Quoted Prices in Active Markets for Identical Assets 
+                                            (Level 1) |     |   | Significant Other Observable Inputs 
+                           (Level 2) |     |   | Significant Unobservable Inputs 
+                       (Level 3) |
+|:----------------------------------|:------------|:--|------------------:|:----|:-----------------------------------------------|-----------------------------------------------------:|:----|:--|------------------------------------:|:----|:--|--------------------------------:|
+| Cash equivalents:                 |             |   |                   |     |                                                |                                                      |     |   |                                     |     |   |                                 |
+| Money market funds                |             | $ |            27,928 |     | $                                              |                                               27,928 |     | $ |                                   — |     | $ |                               — |
+| U.S. government securities        |             |   |             1,623 |     |                                                |                                                1,623 |     |   |                                   — |     |   |                               — |
+| Time deposits                     |             |   |               328 |     |                                                |                                                    — |     |   |                                 328 |     |   |                               — |
+| Corporate debt securities         |             |   |             1,603 |     |                                                |                                                    — |     |   |                               1,603 |     |   |                               — |
+| Total cash equivalents            |             |   |            31,482 |     |                                                |                                               29,551 |     |   |                               1,931 |     |   |                               — |
+| Marketable securities:            |             |   |                   |     |                                                |                                                      |     |   |                                     |     |   |                                 |
+| U.S. government securities        |             |   |            21,483 |     |                                                |                                               21,483 |     |   |                                   — |     |   |                               — |
+| U.S. government agency securities |             |   |               767 |     |                                                |                                                  767 |     |   |                                   — |     |   |                               — |

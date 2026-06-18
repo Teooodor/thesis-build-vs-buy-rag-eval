@@ -1,0 +1,15 @@
+[Company: NIKE, Inc. | Ticker: NKE | Filing: 10-K]
+
+|                            |     | MAY 31, 2025 |       |                      |   |       |                      |   |       |                        |
+|:---------------------------|:----|:-------------|------:|:---------------------|:--|------:|:---------------------|:--|------:|:-----------------------|
+| (Dollars in millions)      |     |              |       | ASSETS AT FAIR VALUE |   |       | CASH AND EQUIVALENTS |   |       | SHORT-TERM INVESTMENTS |
+| Cash                       |     | $            | 1,221 |                      | $ | 1,221 |                      | $ |     — |                        |
+| Level 1:                   |     |              |       |                      |   |       |                      |   |       |                        |
+| U.S. Treasury securities   |     |              | 1,046 |                      |   |     — |                      |   | 1,046 |                        |
+| Level 2:                   |     |              |       |                      |   |       |                      |   |       |                        |
+| Commercial paper and bonds |     |              |   675 |                      |   |    45 |                      |   |   630 |                        |
+| Money market funds         |     |              | 5,902 |                      |   | 5,902 |                      |   |     — |                        |
+| Time deposits              |     |              |   297 |                      |   |   295 |                      |   |     2 |                        |
+| U.S. Agency securities     |     |              |    10 |                      |   |     1 |                      |   |     9 |                        |
+| Total Level 2              |     |              | 6,884 |                      |   | 6,243 |                      |   |   641 |                        |
+| TOTAL                      |     | $            | 9,151 |                      | $ | 7,464 |                      | $ | 1,687 |                        |

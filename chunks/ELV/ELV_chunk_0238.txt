@@ -1,0 +1,14 @@
+[Company: Elevance Health, Inc. | Ticker: ELV | Filing: 10-K]
+
+| December 31, 2024                       |     |              |       |     |                                |     |                |     |     |   |      |
+| Hedging instruments                     |     |              |       |     |                                |     |                |     |     |   |      |
+| Interest rate swaps - fixed to floating |     | $            | 6,475 |     | Other assets/other liabilities |     | $              |   8 |     | $ | -150 |
+| Foreign currency forwards               |     |              |   322 |     | Other current liabilities      |     |                |   — |     |   |   -6 |
+| Subtotal hedging                        |     |              | 6,797 |     | Subtotal hedging               |     |                |   8 |     |   | -156 |
+| Non-hedging instruments                 |     |              |       |     |                                |     |                |     |     |   |      |
+| Interest rate swaps                     |     |              |     5 |     | Other assets/other liabilities |     |                |   — |     |   |    — |
+| Futures/Forwards                        |     |              |   124 |     | Equity securities/other assets |     |                |   3 |     |   |    — |
+| Subtotal non-hedging                    |     |              |   129 |     | Subtotal non-hedging           |     |                |   3 |     |   |    — |
+| Total derivatives                       |     | $            | 6,926 |     | Total derivatives              |     |                |  11 |     |   | -156 |
+|                                         |     |              |       |     | Amounts netted                 |     |                |  -6 |     |   |    6 |
+|                                         |     |              |       |     | Net derivatives                |     | $              |   5 |     | $ | -150 |

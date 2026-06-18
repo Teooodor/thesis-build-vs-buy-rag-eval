@@ -1,0 +1,25 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| RMBS                   |     | Residential mortgage-backed securities                            |
+| ROE                    |     | Return on average common equity                                   |
+| ROTCE                  |     | Return on average tangible common equity                          |
+| ROU                    |     | Right-of-use                                                      |
+| RSU                    |     | Restricted stock unit                                             |
+| RWA                    |     | Risk-weighted assets                                              |
+| SCB                    |     | Stress capital buffer                                             |
+| SEC                    |     | U.S. Securities and Exchange Commission                           |
+| SLR                    |     | Supplementary leverage ratio                                      |
+| SOFR                   |     | Secured Overnight Financing Rate                                  |
+| S&P                    |     | Standard & Poor’s                                                 |
+| SPE                    |     | Special purpose entity                                            |
+| SPOE                   |     | Single point of entry                                             |
+| TLAC                   |     | Total loss-absorbing capacity                                     |
+| U.K.                   |     | United Kingdom                                                    |
+| UPB                    |     | Unpaid principal balance                                          |
+| U.S.                   |     | United States of America                                          |
+| U.S. Bank Subsidiaries |     | MSBNA and MSPBNA                                                  |
+| U.S. GAAP              |     | Accounting principles generally accepted in the U.S.              |
+| VaR                    |     | Value-at-Risk                                                     |
+| VIE                    |     | Variable interest entity                                          |
+| WACC                   |     | Implied weighted average cost of capital                          |
+| WM                     |     | Wealth Management                                                 |

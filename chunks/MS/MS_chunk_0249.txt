@@ -1,0 +1,32 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                              | $ in millions |   |           At 
+ December 31, 
+         2025 |     |   |           At 
+ December 31, 
+         2024 |
+|:-----------------------------|:--------------|:--|-------------:|:----|:--|-------------:|
+| Industry                     |               |   |              |     |   |              |
+| Financials                   |               | $ |        7,233 |     | $ |        5,678 |
+| Utilities                    |               |   |        3,626 |     |   |        3,733 |
+| Industrials                  |               |   |        1,251 |     |   |        1,315 |
+| Consumer discretionary       |               |   |        1,174 |     |   |        1,046 |
+| Materials                    |               |   |          804 |     |   |          409 |
+| Energy                       |               |   |          756 |     |   |          987 |
+| Communications Services      |               |   |          719 |     |   |          914 |
+| Regional governments         |               |   |          637 |     |   |          799 |
+| Healthcare                   |               |   |          618 |     |   |          353 |
+| Consumer staples             |               |   |          541 |     |   |          734 |
+| Sovereign governments        |               |   |          325 |     |   |          683 |
+| Real estate                  |               |   |          301 |     |   |           91 |
+| Information technology       |               |   |          230 |     |   |          634 |
+| Insurance                    |               |   |          159 |     |   |          207 |
+| Not-for-profit organizations |               |   |           98 |     |   |           94 |
+| Other                        |               |   |          684 |     |   |          840 |
+| Total                        |               | $ |       19,156 |     | $ |       18,517 |
+
+1. Counterparty credit ratings are determined internally by the CRM.
+
+| 71 |     | December 2025 Form 10-K |
+
+{71}------------------------------------------------

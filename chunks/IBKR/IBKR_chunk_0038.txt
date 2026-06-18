@@ -1,0 +1,21 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+|                                        |     | Net Capital/    
+ Eligible Equity 
+ (in millions)   |     |        |     | Requirement |     |       |     | Excess |     |        |
+|:---------------------------------------|:----|:----------------|:----|-------:|:----|:------------|:----|------:|:----|:-------|:----|-------:|
+| IB LLC                                 |     | $               |     | 10,609 |     | $           |     | 1,785 |     | $      |     |  8,824 |
+| IBHK                                   |     |                 |     |  1,685 |     |             |     |   547 |     |        |     |  1,138 |
+| IBIE                                   |     |                 |     |  1,698 |     |             |     |   403 |     |        |     |  1,295 |
+| Other regulated operating subsidiaries |     |                 |     |  2,986 |     |             |     |   192 |     |        |     |  2,794 |
+|                                        |     | $               |     | 16,978 |     | $           |     | 2,927 |     | $      |     | 14,051 |
+
+As of December 31, 2025, all of the operating subsidiaries were in compliance with their respective regulatory capital requirements. For additional information regarding our net capital requirements see Note 16 – “Regulatory Requirements” to the audited consolidated financial statements in Part II, Item 8 of this Annual Report on Form 10-K.
+
+<div align='center'>16</div>
+
+{18}------------------------------------------------
+
+Protection of Customer Assets
+
+To conduct customer activities, IB LLC is obligated under rules mandated by its primary regulators, the SEC and the CFTC, to segregate cash or qualified securities belonging to customers. In accordance with the Securities Exchange Act of 1934, IB LLC is required to maintain separate bank accounts for the exclusive benefit of customers. In accordance with the Commodity Exchange Act, IB LLC is required to segregate all monies, securities and property received from commodities customers in specially designated accounts. IBC, IBUK, IBIE, IBI, IBHK, IBSJ, IBSG and IBA are subject to similar requirements within their respective jurisdictions.

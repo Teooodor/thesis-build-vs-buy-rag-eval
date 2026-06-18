@@ -1,0 +1,11 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+Accounting guidance on share-based payments requires companies to estimate the fair value of options on the date of grant using an option-pricing model. The fair value of our option grants was estimated using the Black-Scholes option-pricing model. The Black-Scholes option-pricing model considers a range of assumptions related to volatility, risk-free interest rate and historical employee behavior. Expected volatility was based on historical Caterpillar stock price movement and current implied volatilities from traded options on Caterpillar stock. The risk-free interest rate was based on U.S. Treasury security yields at the time of grant. The weighted-average dividend yield was based on historical information. We determine the expected life from the actual historical employee exercise behavior. The following table provides the assumptions used in determining the fair value of the option awards for the years ended December 31, 2025, 2024 and 2023, respectively:
+
+|                                   |     |  Grant Year |      |         |     |             |      |         |     |             |      |         |
+|                                   |     |        2025 |      |         |     |        2024 |      |         |     |        2023 |      |         |
+| Weighted-average dividend yield   |     |             | 2.13 | %       |     |             | 2.40 | %       |     |             | 2.60 | %       |
+| Weighted-average volatility       |     |             | 30.5 | %       |     |             | 30.7 | %       |     |             | 31.0 | %       |
+| Range of volatilities             |     | 26.6%-32.6% |      |         |     | 26.3%-32.3% |      |         |     | 28.5%-35.5% |      |         |
+| Range of risk-free interest rates |     |  4.13%-4.4% |      |         |     | 4.28%-5.03% |      |         |     | 3.92%-5.03% |      |         |
+| Weighted-average expected lives   |     |             |      | 7 years |     |             |      | 7 years |     |             |      | 7 years |

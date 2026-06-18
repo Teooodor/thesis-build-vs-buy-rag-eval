@@ -1,0 +1,17 @@
+[Company: ALBEMARLE CORP | Ticker: ALB | Filing: 10-K]
+
+The following table summarizes information about the Company’s fixed-price stock options as of and for the year ended December 31, 2025:
+
+|                                  |     | Shares |         |     | Weighted-Average Exercise Price |        |     | Weighted-Average Remaining Contractual Term (Years) |     |     |     | Aggregate Intrinsic Value 
+ (in thousands)            |        |
+|:---------------------------------|:----|:-------|--------:|:----|:--------------------------------|-------:|:----|:----------------------------------------------------|:----|----:|:----|:--------------------------|-------:|
+| Outstanding at December 31, 2024 |     |        | 555,656 |     | $                               | 126.38 |     |                                                     |     | 5.9 |     | $                         |  1,255 |
+| Granted                          |     |        | 226,844 |     |                                 |  78.97 |     |                                                     |     |     |     |                           |        |
+| Exercised                        |     |        | -48,104 |     |                                 |  67.38 |     |                                                     |     |     |     |                           |        |
+| Forfeited                        |     |        | -29,197 |     |                                 |  98.75 |     |                                                     |     |     |     |                           |        |
+| Outstanding at December 31, 2025 |     |        | 705,199 |     | $                               | 116.30 |     |                                                     |     | 6.4 |     | $                         | 26,079 |
+| Exercisable at December 31, 2025 |     |        | 479,837 |     | $                               | 121.06 |     |                                                     |     | 5.3 |     | $                         | 16,189 |
+
+We granted 226,844, 165,350and 51,316stock options during the years ended December 31, 2025, 2024 and 2023, respectively. There were no significant modifications made to any share-based grants during these periods.
+
+The fair value of each option granted during the years ended December 31, 2025, 2024 and 2023 was estimated on the date of grant using the Black-Scholes option-pricing model with the following weighted-average assumptions:

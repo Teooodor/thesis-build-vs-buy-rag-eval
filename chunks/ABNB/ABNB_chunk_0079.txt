@@ -1,0 +1,9 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+We are subject to payment-related fraud , and an increase in or failure to deal effectively with fraud, fraudulent activities, fictitious transactions, or illegal transactions would materially adversely affect our business, results of operations, and financial condition.
+
+We process a significant volume and dollar value of transactions on a daily basis. When hosts do not fulfill their obligations to guests, there are fraudulent listings or bookings on our platform, or there are user account takeovers, we have incurred and will continue to incur losses from claims by hosts and guests, and these losses may be substantial. Such instances have and can lead to the reversal of payments received by us for such bookings, referred to as a “chargeback.” For the year ended December 31, 2025, total chargeback expense was $67 million. The capabilities of criminal fraudsters and the susceptibility of individuals to fraud pose ongoing risks. Despite measures to detect and reduce fraud, these efforts require continuous improvement to address evolving threats, especially with new payment methods and technology platforms.
+
+Our payments platform is vulnerable to illegal uses, such as money laundering and fraudulent listings, which can lead to legal claims, regulatory investigations, and reputational harm. While we strive to combat these activities, our measures may not always be effective, and failure to reduce fraud could result in fines, higher fees, or loss of payment card network access, which could materially adversely affect our business, results of operations, and financial condition.
+
+Our use of third-party open source software and our open source contributions could adversely affect our ability to offer or protect our platform and services and subject us to costly litigation and other disputes.

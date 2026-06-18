@@ -1,0 +1,21 @@
+[Company: HCA Healthcare, Inc. | Ticker: HCA | Filing: 10-K]
+
+| Assets:                          | Balance Sheet Classification                                 | 2025       |       |   | 2024       |       |   |
+|:---------------------------------|:-------------------------------------------------------------|:-----------|------:|:--|:-----------|------:|:--|
+| Operating leases                 | Right-of-use operating lease assets                          | $          | 2,130 |   | $          | 2,131 |   |
+| Finance leases                   | Property and equipment                                       |            |   607 |   |            |   646 |   |
+| Total lease assets               |                                                              | $          | 2,737 |   | $          | 2,777 |   |
+| Liabilities:                     |                                                              |            |       |   |            |       |   |
+| Current:                         |                                                              |            |       |   |            |       |   |
+| Operating leases                 | Other accrued expenses                                       | $          |   352 |   | $          |   343 |   |
+| Finance leases                   | Short-term borrowings and long-term debt due within one year |            |   133 |   |            |   162 |   |
+| Noncurrent:                      |                                                              |            |       |   |            |       |   |
+| Operating leases                 | Right-of-use operating lease obligations                     |            | 1,853 |   |            | 1,863 |   |
+| Finance leases                   | Long-term debt                                               |            |   625 |   |            |   624 |   |
+| Total lease liabilities          |                                                              | $          | 2,963 |   | $          | 2,992 |   |
+| Weighted-average remaining term: |                                                              |            |       |   |            |       |   |
+| Operating leases                 |                                                              | 11.4 years |       |   | 11.3 years |       |   |
+| Finance leases                   |                                                              | 11.1 years |       |   | 10.5 years |       |   |
+| Weighted-average discount rate:  |                                                              |            |       |   |            |       |   |
+| Operating leases                 |                                                              |            |   5.3 | % |            |   5.1 | % |
+| Finance leases                   |                                                              |            |   5.6 | % |            |   5.3 | % |

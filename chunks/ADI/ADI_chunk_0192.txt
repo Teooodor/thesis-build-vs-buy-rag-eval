@@ -1,0 +1,21 @@
+[Company: ANALOG DEVICES INC | Ticker: ADI | Filing: 10-K]
+
+| Change in Benefit Obligation                   |     | 2025 |          |     | 2024 |          |
+|:-----------------------------------------------|:----|:-----|---------:|:----|:-----|---------:|
+| Benefit obligation at beginning of year        |     | $    |  202,779 |     | $    |  167,868 |
+| Service cost                                   |     |      |   12,243 |     |      |    8,643 |
+| Interest cost                                  |     |      |   10,172 |     |      |    9,564 |
+| Plan combinations                              |     |      |        — |     |      |   23,349 |
+| Settlement                                     |     |      |        — |     |      |  -13,240 |
+| Actuarial (gain)/loss                          |     |      |  -19,248 |     |      |    5,438 |
+| Benefits paid                                  |     |      |   -7,213 |     |      |   -3,152 |
+| Exchange rate adjustment                       |     |      |    1,349 |     |      |    4,309 |
+| Benefit obligation at end of year              |     | $    |  200,082 |     | $    |  202,779 |
+| Change in Plan Assets                          |     |      |          |     |      |          |
+| Fair value of plan assets at beginning of year |     | $    |   98,648 |     | $    |   87,606 |
+| Actual return on plan assets                   |     |      |   -1,987 |     |      |    9,479 |
+| Employer contributions                         |     |      |   10,382 |     |      |   10,273 |
+| Plan combinations                              |     |      |        — |     |      |    4,602 |
+| Settlements                                    |     |      |        — |     |      |  -13,240 |
+| Benefits paid                                  |     |      |   -7,213 |     |      |   -3,152 |
+| Exchange rate adjustment                       |     |      |     -372 |     |      |    3,080 |

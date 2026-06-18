@@ -1,0 +1,14 @@
+[Company: REALTY INCOME CORP | Ticker: O | Filing: 10-K]
+
+(1) Our debt service coverage ratio is calculated on a pro forma basis for the preceding four-quarter period on the assumptions that: (i) the incurrence of any Debt (as defined in the covenants) by us since the first day of such four-quarter period and the application of the proceeds therefrom (including to refinance other Debt since the first day of such four-quarter period), (ii) the repayment or retirement of any of our Debt since the first day of such four-quarter period, and (iii) any acquisition or disposition by us of any asset or group since the first day of such four quarters and subject to certain additional adjustments. Such pro forma ratio has been prepared on the basis required by that debt service covenant, reflects various estimates and assumptions and is subject to other uncertainties, and therefore does not purport to reflect what our actual debt service coverage ratio would have been had transactions referred to in clauses (i), (ii) and (iii) of the preceding sentence occurred as of the first day of four-quarter period, nor does it purport to reflect our debt service coverage ratio for any future period. Fixed charge coverage is calculated in the same manner as the debt service coverage. The following is our calculation of debt service and fixed charge coverage as of December 31, 2025 (in thousands, for trailing twelve months):
+
+| Net income attributable to the Company                                         |     | $ |          | 1,058,590 |
+| Plus: interest expense, excluding the amortization of deferred financing costs |     |   |          | 1,106,037 |
+| Plus: provision for taxes                                                      |     |   |          |    85,346 |
+| Plus: depreciation and amortization                                            |     |   |          | 2,524,200 |
+| Plus: provisions for impairment                                                |     |   |          |   471,335 |
+| Plus: pro forma adjustments                                                    |     |   |          |   211,434 |
+| Less: gain on sales of real estate                                             |     |   | -177,640 |           |
+| Income available for debt service, as defined                                  |     | $ |          | 5,279,302 |
+| Total pro forma debt service charge                                            |     | $ |          | 1,121,370 |
+| Debt service and fixed charge coverage ratio                                   |     |   |          |      4.7x |

@@ -1,0 +1,5 @@
+[Company: CENTERPOINT ENERGY INC | Ticker: CNP | Filing: 10-K]
+
+| Rate to which the cost trend rate is assumed to decline (the ultimate trend rate) |     |                                                |  4.50 |      |     |                  |  4.50 |      |     |      |  4.50 |      |     |                    |  4.50 |      |     |                  |  4.50 |      |     |      |  4.50 |      |
+| Year that the cost trend rates reach the ultimate trend rate - Pre-65             |     |                                                |       | 2035 |     |                  |       | 2035 |     |      |       | 2035 |     |                    |       | 2034 |     |                  |       | 2034 |     |      |       | 2034 |
+| Year that the cost trend rates reach the ultimate trend rate - Post-65            |     |                                                |       | 2035 |     |                  |       | 2035 |     |      |       | 2035 |     |                    |       | 2034 |     |                  |       | 2034 |     |      |       | 2034 |

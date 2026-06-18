@@ -1,0 +1,22 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+| (In thousands)                             
+ Deferred tax asset:                        |     | 2025 |         |     | 2024 |         |
+|:-------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|
+| Loss reserve discounting                   |     | $    | 253,980 |     | $    | 218,222 |
+| Unearned premiums                          |     |      | 228,752 |     |      | 216,721 |
+| Unrealized investment losses               |     |      |       — |     |      |  58,701 |
+| Net operating losses & foreign tax credits |     |      |  77,810 |     |      |  62,159 |
+| Other-than-temporary impairments           |     |      |   5,006 |     |      |   7,149 |
+| Employee compensation plans                |     |      |  83,034 |     |      |  70,529 |
+| Other                                      |     |      |  82,948 |     |      |  81,915 |
+| Gross deferred tax asset                   |     |      | 731,530 |     |      | 715,396 |
+| Less valuation allowance                   |     |      | -55,789 |     |      | -36,063 |
+| Deferred tax asset                         |     |      | 675,741 |     |      | 679,333 |
+| Deferred tax liability:                    |     |      |         |     |      |         |
+| Amortization of intangibles                |     |      |  15,541 |     |      |  15,124 |
+| Unrealized investment gains                |     |      |  41,641 |     |      |       — |
+| Deferred policy acquisition costs          |     |      | 204,979 |     |      | 195,150 |
+| Property, furniture and equipment          |     |      |  61,479 |     |      |  45,276 |
+| Investment funds                           |     |      | 229,694 |     |      | 184,899 |
+| Other                                      |     |      |  80,784 |     |      |  83,818 |

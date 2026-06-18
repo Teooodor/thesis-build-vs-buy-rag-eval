@@ -1,0 +1,13 @@
+[Company: BAXTER INTERNATIONAL INC | Ticker: BAX | Filing: 10-K]
+
+The fair value for PSUs based on our CAGR and ROIC and awarded in 2025 is modified by a multiplicative modifier based on our stock performance relative to our peer group and the fair value of other PSUs based on our stock performance relative to our peer group (including those awarded in 2021, 2022, 2023 or 2024) is determined using a Monte Carlo model. The assumptions used in estimating the fair value of these PSUs granted during the period, along with the grant-date fair values, were as follows:
+
+| years ended December 31 |     | 2025      |     |   | 2024      |     |   | 2023      |     |   |
+|:------------------------|:----|:----------|----:|:--|:----------|----:|:--|:----------|----:|:--|
+| Baxter volatility       |     |           |  31 | % |           |  29 | % |           |  27 | % |
+| Peer group volatility   |     | 19%-53%   |     |   | 20%-52%   |     |   | 23%-54%   |     |   |
+| Correlation of returns  |     | 0.06-0.47 |     |   | 0.12-0.51 |     |   | 0.23-0.48 |     |   |
+| Risk-free interest rate |     |           | 3.9 | % |           | 4.3 | % |           | 4.6 | % |
+| Fair value per PSU      |     | $         |  39 |   | $         |  57 |   | $         |  30 |   |
+
+The following table summarizes nonvested PSU activity for the year ended December 31, 2025.

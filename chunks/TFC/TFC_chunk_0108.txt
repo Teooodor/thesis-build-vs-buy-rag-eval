@@ -1,0 +1,16 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+#### Risks Related to Estimates and Assumptions
+Truist’s business and operations rely significantly on the use of models, and any deficiencies in the design, implementation, or use of models could adversely affect our business, results of operations, and financial condition.
+
+Truist relies on models to measure risks, estimate certain financial values, and inform certain business decisions, including AI models. Models may be used in such processes as determining the pricing of various products, grading loans and extending credit, measuring interest rate and other market risks, predicting or estimating losses, assessing capital adequacy and calculating economic and regulatory capital levels, as well as estimating the value of financial instruments and balance sheet items.
+
+Models involve significant judgment and have inherent limitations. Poorly designed, implemented, monitored, used, or interpreted models have in the past and may in the future negatively affect our business and results of operations. For example, models can be ineffective due to erroneous or inadequate data, flawed formulas or algorithms, limited or inapt historical patterns, changes in correlations, extreme or unanticipated market movements, or unexpected client behavior or illiquidity, especially during severe market downturns or stress events (e.g., geopolitical or pandemic events). Also, information Truist provides to the public or to its regulators based on poorly designed, implemented, or incorrectly used models could be inaccurate or misleading. Certain decisions that the regulators make, including those related to capital distributions to Truist’s shareholders, could be adversely affected due to the perception of insufficient model quality or incorrect model use.
+
+Truist employs estimates and assumptions to determine the value or amount of many of our assets and liabilities, and if these estimates or assumptions prove inaccurate, our business, financial condition, results of operations, and prospects could be adversely affected.
+
+Accounting policies and processes are fundamental to how the Company records and reports its financial condition and results of operations. Some of these policies require the use of estimates and assumptions that may affect the value of the Company’s assets or liabilities and financial results. Several of the Company’s accounting policies are critical because they require management to make difficult, subjective, and complex judgments about matters that are inherently uncertain and because it is likely that materially different amounts would be reported under different conditions or using different assumptions. If assumptions or estimates underlying the Company’s financial statements are incorrect or are adjusted periodically, the Company may experience material losses.
+
+38 Truist Financial Corporation
+
+{41}------------------------------------------------

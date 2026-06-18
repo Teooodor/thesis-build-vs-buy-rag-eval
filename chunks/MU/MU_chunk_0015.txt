@@ -1,0 +1,18 @@
+[Company: MICRON TECHNOLOGY INC | Ticker: MU | Filing: 10-K]
+
+Managed NAND : Managed NAND combines NAND flash with a sophisticated controller and firmware in a single package. This integration allows the memory to manage itself, handling tasks like wear leveling, bad block management, and error correction internally, freeing the host system from these tasks. Products such as embedded MultiMediaCards (“e.MMC”) and universal flash storage (“UFS”) offer solutions that are compact and reliable, making them widely used across the mobile, automotive, and industrial markets.
+
+Multi-Chip Packages (“MCPs”) : Designed to provide high-performance, compact, and efficient memory solutions by integrating multiple types of memory, generally LPDDR and NAND, into a single package. MCPs are used in embedded internet of things (“IoT”) applications, automotive systems, mobile devices, and industrial devices where space and power efficiency are critical.
+
+Total reported NAND revenue was $8.50 billion in 2025, $7.23 billion in 2024, and $4.21 billion in 2023.
+
+NOR: NOR products are non-volatile, re-writable semiconductor memory devices that provide fast read speeds. NOR is most commonly used for reliable code storage (e.g., boot, application, operating system, and execute-in-place code in an embedded system) and for frequently changing small data storage and is ideal for automotive, industrial, and consumer applications.
+
+#### Products by Business Unit and Market
+
+#### Cloud Memory Business Unit (“CMBU”)
+CMBU is focused on memory solutions for large hyperscale cloud customers, and HBM for all data center customers. In addition to HBM, CMBU sales include DDR, LPDDR, and GDDR.
+
+Data Center : CMBU sales to the data center end market are driven by server demand across the cloud market and includes our portfolio of HBM, high-capacity dual in-line memory modules (“DIMMs”), and low-power server DRAM solutions.
+
+Overall cloud growth continues to be driven by the shift of both infrastructure and workloads from on-premises to the cloud. Cloud-native workloads are driving growth through use cases such as AI-enabled intelligent edge devices and augmented reality platforms that store and access data in the cloud or rely on the cloud for compute capability. Cloud servers supporting AI and data-centric workloads require significantly increasing quantities of DRAM, including HBM, and NAND as the task of turning data into insight becomes increasingly memory-centric.

@@ -1,0 +1,30 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+DISCONTINUED OPERATIONS LOSS PRESENTATION
+
+The loss recognized in the second quarter of 2024 for the deconsolidation of Corebridge includes (i) $ 8.5billion of retained investment in Corebridge (Corebridge’s quoted stock price is used for fair value measurement, which is classified as level 1 in the fair value hierarchy), (ii) $ 817million of certain other investments (considered level 3 in the fair value hierarchy) which are measured based on valuation techniques (i.e., third-party appraisals) that use significant inputs (i.e., terminal capital rate and discount rate), and (iii) $ 378million of an unsettled receivable. For details on fair value hierarchy, see Note 5. The loss on deconsolidation of Corebridge, as of December 31, 2024, is calculated as follows:
+
+| (in millions)                                                                           |     |   |        |
+|:----------------------------------------------------------------------------------------|:----|:--|-------:|
+| Corebridge retained investment (294.2million shares at $28.90per share at June 9, 2024) |     | $ |  8,502 |
+| Retained interest in certain investment entities and other assets                       |     |   |  1,180 |
+| Net fair value of assets retained                                                       |     |   |  9,682 |
+| Corebridge book value                                                                   |     |   | 12,409 |
+| Less: Noncontrolling interests                                                          |     |   |  5,732 |
+| Corebridge book value excluding noncontrolling interests                                |     |   |  6,677 |
+| Pre-tax gain on sale                                                                    |     |   |  3,005 |
+| Tax expense                                                                             |     |   |    545 |
+| Subtotal: After tax gain on sale before reclassification adjustment                     |     |   |  2,460 |
+| Reclassification adjustment of Accumulated other comprehensive loss                     |     |   | -7,214 |
+| After-tax loss on sale of Corebridge                                                    |     | $ | -4,754 |
+
+#### 96AIG | 2025 Form 10-K
+{97}------------------------------------------------
+
+TABLE OF CONTENTS
+
+ITEM 8 | Notes to Consolidated Financial Statements | 5. Fair Value Measurements
+
+5. Fair Value Measurements
+
+FAIR VALUE MEASUREMENTS ON A RECURRING BASIS

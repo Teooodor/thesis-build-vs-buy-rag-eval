@@ -1,0 +1,14 @@
+[Company: NORTHROP GRUMMAN CORP /DE/ | Ticker: NOC | Filing: 10-K]
+
+<div align='center'>-21-</div>
+
+{24}------------------------------------------------
+
+#### NORTHROP GRUMMAN CORPORATION
+We have an established process governing our response to a cybersecurity incident from detection to mitigation, recovery, assessment, internal and external notifications and functional stakeholder engagements with legal, privacy and risk management, among others. Depending on the nature and severity of an incident, this process provides for escalating notification to our CEO and the Board (including our Lead Independent Director and the Audit and Risk Committee chair), as appropriate.
+
+Our approach to cybersecurity risk management includes the following key elements:
+
+• Multi-Layered Defense and Real Time Monitoring – We maintain a global cybersecurity program designed to identify, assess and manage material risks from cybersecurity threats. Our program is aligned with the National Institute of Standards and Technology (NIST) Cybersecurity Framework. We employ a defense-in-depth strategy that utilizes automation and intelligence-driven threat hunting methodologies, strictly enforced identity controls and real time monitoring to protect our networks and platform integrity. We continue to invest in our compliance capabilities, maintaining readiness for Cybersecurity Maturity Model Certification requirements and meeting evolving DoW standards. We protect our computing environments and products from cybersecurity threats through multi-layered defenses and apply lessons learned from our defense and monitoring efforts to help prevent future attacks. We are proactive — utilizing data analytics to detect anomalies and search for cyber threats. Our Cybersecurity Operations Center provides comprehensive cyber threat detection and response capabilities and maintains a 24x7 monitoring system which complements the technology, processes and threat detection techniques we use to monitor, manage and mitigate cybersecurity threats or vulnerabilities. From time to time, we engage third-party consultants or other advisors to assist in assessing, identifying and/or managing cybersecurity threats.
+
+• Periodic Assessment – The cybersecurity program is subject to periodic internal assessments (including Internal Audit and penetration testing), independent third-party assessments and exercises. We periodically refine our processes to incorporate lessons learned from these assessments and exercises. Additionally, several external entities evaluate our cybersecurity program, including the U.S. Defense Contract Management Agency, the Defense Industrial Base Cybersecurity Assessment Center and a Cybersecurity Maturity Model Certification Third Party Assessment Organization, to assess and certify our cybersecurity regulatory compliance. We also engage with external auditors and consultants who conduct audits and assessments of our cybersecurity controls.

@@ -1,0 +1,14 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+The weighted-average assumptions used in the option valuation model and the resulting weighted-average grant date fair values of stock options granted were as follows:
+
+|                                                                    |     | Years ended December 31, | 2025 |        |     |   |   2024 |     |     |   |   2023 |     |
+|:-------------------------------------------------------------------|:----|:-------------------------|-----:|-------:|:----|:--|-------:|----:|:----|:--|-------:|----:|
+| Closing price of our common stock on grant date                    |     | $                        |      | 270.44 |     | $ | 300.30 |     |     | $ | 235.97 |     |
+| Expected volatility (average of implied and historical volatility) |     |                          | 27.8 |      % |     |   |   26.9 |   % |     |   |   23.3 |   % |
+| Expected life (in years)                                           |     |                          |      |    5.7 |     |   |        | 5.7 |     |   |        | 5.7 |
+| Risk-free interest rate                                            |     |                          |  4.0 |      % |     |   |    4.4 |   % |     |   |    3.4 |   % |
+| Expected dividend yield                                            |     |                          |  3.2 |      % |     |   |    3.2 |   % |     |   |    3.5 |   % |
+| Fair value of stock options granted                                |     | $                        |      |  62.76 |     | $ |  69.34 |     |     | $ |  41.86 |     |
+
+The following table summarizes information regarding our stock options:

@@ -1,0 +1,14 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Payment status of mortgage loans      |     | December 31, 2025 |     |     |             |     |     |       |     |
+|:--------------------------------------|:----|:------------------|----:|:----|:------------|----:|:----|:------|----:|
+| ($ in millions)                       |     | Commercial        |     |     | Residential |     |     | Total |     |
+| Less than 90 days past due            |     | $                 |   — |     | $           |   2 |     | $     |   2 |
+| 90 days or greater past due           |     |                   |   — |     |             |   2 |     |       |   2 |
+| Total past due before allowance       |     |                   |   — |     |             |   4 |     |       |   4 |
+| Current before allowance              |     |                   | 628 |     |             | 257 |     |       | 885 |
+| Total mortgage loans before allowance |     |                   | 628 |     |             | 261 |     |       | 889 |
+| Allowance                             |     |                   |  -9 |     |             |  -1 |     |       | -10 |
+| Total mortgage loans                  |     | $                 | 619 |     | $           | 260 |     | $     | 879 |
+
+Payments on all mortgage loans were current as of December 31, 2024 and 2023.

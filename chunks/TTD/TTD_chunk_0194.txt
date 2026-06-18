@@ -1,0 +1,26 @@
+[Company: Trade Desk, Inc. | Ticker: TTD | Filing: 10-K]
+
+___________
+
+| * |     | Income taxes paid, net of refunds, for California do not meet the disaggregation threshold in years 2024 and 2023. Such amounts are not presented as comparative disclosures because such disclosures are not required. |
+
+Set forth below are the tax effects of temporary differences that give rise to a significant portion of the deferred tax assets and deferred tax liabilities (in thousands):
+
+|                                        |     | As of December 31, |     2025 |     |   |     2024 |
+|:---------------------------------------|:----|:-------------------|---------:|:----|:--|---------:|
+| Reserves and allowances                |     | $                  |    5,971 |     | $ |    5,931 |
+| Accrued expenses                       |     |                    |   13,318 |     |   |   13,761 |
+| Net operating losses                   |     |                    |  321,226 |     |   |  292,022 |
+| Research and development tax credit    |     |                    |   27,762 |     |   |   22,948 |
+| Stock-based compensation               |     |                    |   33,483 |     |   |   23,431 |
+| Prepaid expenses                       |     |                    |   -1,472 |     |   |   -1,167 |
+| Property and equipment                 |     |                    |  -47,327 |     |   |  -27,171 |
+| Intangibles(1)                         |     |                    |  139,822 |     |   |  161,060 |
+| Capitalized software development costs |     |                    |    6,836 |     |   |  181,862 |
+| Operating lease assets                 |     |                    |  -79,563 |     |   |  -57,846 |
+| Operating lease liabilities            |     |                    |  102,815 |     |   |   69,493 |
+| Other                                  |     |                    |    8,218 |     |   |    4,495 |
+| Valuation allowance                    |     |                    | -475,389 |     |   | -458,605 |
+| Total deferred tax assets, net         |     | $                  |   55,700 |     | $ |  230,214 |
+
+____________

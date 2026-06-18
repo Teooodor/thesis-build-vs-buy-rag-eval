@@ -1,0 +1,15 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| Company |     | Jurisdiction  |     | Large Load Tariff               |     | Status (a) |     | Customer Eligibility                                    |
+| APCo    |     | Virginia      |     | Large Power Service             |     | Pending    |     | New load of 150 MWs or more/100 MWs for individual site |
+| APCo    |     | West Virginia |     | Large Capacity/Industrial Power |     | Approved   |     | New load of 150 MWs or more/100 MWs for individual site |
+| I&M     |     | Indiana       |     | Industrial Power                |     | Approved   |     | New load of 150 MWs or more/70 MWs for individual site  |
+| I&M     |     | Michigan      |     | Large Load                      |     | Pending    |     | New load of 50 MWs or more                              |
+| KPCo    |     | Kentucky      |     | Industrial General Service      |     | Approved   |     | New commercial or industrial load of 150 MWs or more    |
+| OPCo    |     | Ohio          |     | Data Center                     |     | Approved   |     | New data center load of 25 MWs or more                  |
+| PSO     |     | Oklahoma      |     | Large Power and Light           |     | Pending    |     | New load of 75 MWs or more                              |
+| SWEPCo  |     | Texas         |     | Electric Service Large Load     |     | Pending    |     | New load of 75 MWs or more                              |
+
+(a) Both the pending and the approved tariffs include certain requirements for cash, or cash related instruments, as deposits.
+
+In June 2025, Texas Senate Bill 6 (SB 6) became effective and was signed into law by the Governor of Texas. SB 6 establishes a standardized process for connecting large load customers within ERCOT in a way that supports business development in Texas while minimizing the potential for stranded infrastructure costs. The new legislation establishes criteria for new large load interconnections and directs the PUCT to ensure that these large load customers pay a reasonable share of allocated transmission costs.

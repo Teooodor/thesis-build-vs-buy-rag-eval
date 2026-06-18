@@ -1,0 +1,24 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+Stock-Based Compensation : Globe Life accounts for stock-based compensation by recognizing an expense in the consolidated financial statements based on the “fair value method.” The fair value method requires that a fair value be assigned to a stock option or other stock grant on its grant date and that this value be amortized over the grantees’ service period.
+
+The fair value method requires the use of an option valuation model to value employee stock options. Globe Life has elected to use the Black-Scholes valuation model for option expensing.
+
+<div align='center'>72</div>
+
+GL 2025 FORM 10-K
+
+{75}------------------------------------------------
+
+#### Globe Life Inc.
+
+### Notes to Consolidated Financial Statements
+<div align='center'>(Dollar amounts in thousands, except per share data)</div>
+
+A summary of assumptions for options granted in each of the three years 2023 through 2025 is as follows:
+
+|                          |     | 2025 |      |      |     | 2024 |      |      |     | 2023 |      |      |
+| Volatility factor        |     |      | 29.9 |    % |     |      | 22.0 |    % |     |      | 23.0 |    % |
+| Dividend yield           |     |      |  0.8 |    % |     |      |  0.7 |    % |     |      |  0.7 |    % |
+| Expected term (in years) |     |      |      | 5.13 |     |      |      | 5.10 |     |      |      | 5.10 |
+| Risk-free rate           |     |      |  4.0 |    % |     |      |  4.3 |    % |     |      |  4.1 |    % |

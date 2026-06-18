@@ -1,0 +1,17 @@
+[Company: M&T BANK CORP | Ticker: MTB | Filing: 10-K]
+
+#### Table 26
+
+### ALLOWANCE FOR LOAN LOSSES SENSITIVITIES
+| December 31, 2025                               |     | Year 1 |       |   |     | Year 2 |      |   |     | Cumulative |       |   |
+|:------------------------------------------------|:----|:-------|------:|:--|:----|:-------|-----:|:--|:----|:-----------|------:|:--|
+| Potential downside economic scenario:           |     |        |       |   |     |        |      |   |     |            |       |   |
+| National unemployment rate                      |     |        |   7.1 | % |     |        |  8.1 | % |     |            |       |   |
+| Real GDP growth/decline rate                    |     |        |  -2.4 |   |     |        |  1.3 |   |     |            |  -1.1 | % |
+| Commercial real estate price index decline rate |     |        | -14.7 |   |     |        | -6.4 |   |     |            | -20.2 |   |
+| Home price index growth/decline rate            |     |        |  -9.0 |   |     |        |  2.6 |   |     |            |  -6.7 |   |
+| Potential upside economic scenario:             |     |        |       |   |     |        |      |   |     |            |       |   |
+| National unemployment rate                      |     |        |   3.9 |   |     |        |  3.8 |   |     |            |       |   |
+| Real GDP growth rate                            |     |        |   3.9 |   |     |        |  2.0 |   |     |            |   6.0 |   |
+| Commercial real estate price index growth rate  |     |        |   2.2 |   |     |        |  4.3 |   |     |            |   6.5 |   |
+| Home price index growth rate                    |     |        |   4.8 |   |     |        |  4.6 |   |     |            |   9.6 |   |

@@ -1,0 +1,14 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| Subtotal                         |     | $ |  -20 |         | $ | -125,942 |         | $ | -4,698 |         | $ | -130,660 |       |
+| Cross-level counterparty netting |     |   |      |         |   |          |         |   |        |         |   |      621 |       |
+| Cash collateral netting          |     |   |      |         |   |          |         |   |        |         |   |   45,634 |       |
+| Net fair value                   |     |   |      |         |   |          |         |   |        |         | $ |  -84,405 |       |
+| As of December 2024              |     |   |      |         |   |          |         |   |        |         |   |          |       |
+| Assets                           |     |   |      |         |   |          |         |   |        |         |   |          |       |
+| Interest rates                   |     | $ |  102 |         | $ |  156,054 |         | $ |    580 |         | $ |  156,736 |       |
+| Credit                           |     |   |    – |         |   |    9,249 |         |   |  2,188 |         |   |   11,437 |       |
+| Currencies                       |     |   |    – |         |   |  114,500 |         |   |    174 |         |   |  114,674 |       |
+| Commodities                      |     |   |    – |         |   |   12,134 |         |   |  1,192 |         |   |   13,326 |       |
+| Equities                         |     |   |  136 |         |   |   79,301 |         |   |    742 |         |   |   80,179 |       |
+| Gross fair value                 |     |   |  238 |         |   |  371,238 |         |   |  4,876 |         |   |  376,352 |       |

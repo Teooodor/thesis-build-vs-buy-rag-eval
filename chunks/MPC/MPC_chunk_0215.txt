@@ -1,0 +1,15 @@
+[Company: Marathon Petroleum Corp | Ticker: MPC | Filing: 10-K]
+
+Income Taxes
+
+Deferred tax assets and liabilities are recognized for the estimated future tax consequences attributable to differences between the financial statement carrying amounts of assets and liabilities and their tax bases. Deferred tax assets are recorded when it is more likely than not that they will be realized. The realization of deferred tax assets is assessed periodically based on several factors, primarily our expectation to generate sufficient future taxable income.
+
+Share-Based Compensation Arrangements
+
+The fair value of stock options granted to our employees is estimated on the date of grant using the Black-Scholes option pricing model. The model employs various assumptions based on management’s estimates at the time of grant, which impact the calculation of fair value and ultimately, the amount of expense that is recognized over the vesting period of the stock option award. Of the required assumptions, the expected life of the stock option award and the expected volatility of our stock price have the most significant impact on the fair value calculation. The average expected life is based on our historical employee exercise behavior. The assumption for expected volatility of our stock price reflects a weighting of 50 percent of our common stock implied volatility and 50 percent of our common stock historical volatility.
+
+The fair value of restricted stock awards granted to our employees is determined based on the fair market value of our common stock on the date of grant. The fair value of performance awards granted to our employees is determined using a Monte Carlo valuation model, which is updated quarterly, with appropriate mark-to-market adjustments made.
+
+Our share-based compensation expense is recognized based on management’s estimate of the awards that are expected to vest, using the straight-line attribution method for all service-based awards with a graded vesting feature. Awards expected to vest are estimated using the historical data of our own employees. If actual forfeiture results are different than expected, adjustments to recognized compensation expense may be required in future periods. Unearned share-based compensation is charged to equity when restricted stock awards are granted. Compensation expense is recognized over the requisite service period and is adjusted if conditions of the restricted stock award are not met.
+
+Business Combinations

@@ -1,0 +1,26 @@
+[Company: UNITED PARCEL SERVICE INC | Ticker: UPS | Filing: 10-K]
+
+| Pension Plans                                                                          
+ Discount Rate:                                                                         |     | 25 Basis Point 
+ Increase       |        |     | 25 Basis Point 
+ Decrease       |       |
+|:---------------------------------------------------------------------------------------|:----|:---------------|-------:|:----|:---------------|------:|
+| Effect on ongoing net periodic benefit cost                                            |     | $              |    -13 |     | $              |    14 |
+| Effect on net periodic benefit cost for amounts recognized outside the 10% corridor    |     |                |    -16 |     |                |   323 |
+| Effect on projected benefit obligation                                                 |     |                | -1,446 |     |                | 1,523 |
+| Return on Assets:                                                                      |     |                |        |     |                |       |
+| Effect on ongoing net periodic benefit cost(1)                                         |     |                |   -106 |     |                |   106 |
+| Effect on net periodic benefit cost for amounts recognized outside the 10% corridor(2) |     | $              |      — |     | $              |     — |
+| Postretirement Medical Benefit Plans                                                   |     |                |        |     |                |       |
+| Discount Rate:                                                                         |     |                |        |     |                |       |
+| Effect on ongoing net periodic benefit cost                                            |     | $              |      2 |     | $              |    -2 |
+| Effect on net periodic benefit cost for amounts recognized outside the 10% corridor    |     |                |      — |     |                |     — |
+| Effect on accumulated postretirement benefit obligation                                |     |                |    -31 |     |                |    36 |
+| Healthcare Cost Trend Rate:                                                            |     |                |        |     |                |       |
+| Effect on ongoing net periodic benefit cost                                            |     |                |      1 |     |                |    -1 |
+| Effect on net periodic benefit cost for amounts recognized outside the 10% corridor    |     |                |      — |     |                |     — |
+| Effect on accumulated postretirement benefit obligation                                |     | $              |      8 |     | $              |    -9 |
+
+(1) Amount calculated based on 25 basis point increase / decrease in the expected return on assets.
+
+(2) Amount calculated based on 25 basis point increase / decrease in the actual return on assets.

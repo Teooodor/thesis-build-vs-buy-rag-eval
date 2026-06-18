@@ -1,0 +1,17 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+### CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+|                                                                           | (In millions) | Year Ended December 31, |  2025 |     |   |  2024 |     |   |  2023 |
+|:--------------------------------------------------------------------------|:--------------|:------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Net income                                                                |               | $                       | 2,624 |     | $ | 3,008 |     | $ | 1,970 |
+| Less: Net income attributable to noncontrolling interests                 |               |                         |    36 |     |   |    29 |     |   |    27 |
+| Net income attributable to Baker Hughes Company                           |               |                         | 2,588 |     |   | 2,979 |     |   | 1,943 |
+| Other comprehensive income (loss):                                        |               |                         |       |     |   |       |     |   |       |
+| Foreign currency translation adjustments                                  |               |                         |   528 |     |   |  -350 |     |   |   153 |
+| Cash flow hedges                                                          |               |                         |    10 |     |   |    -1 |     |   |     3 |
+| Benefit plans                                                             |               |                         |   -28 |     |   |   -14 |     |   |    19 |
+| Other comprehensive income (loss)                                         |               |                         |   510 |     |   |  -365 |     |   |   175 |
+| Less: Other comprehensive income attributable to noncontrolling interests |               |                         |     1 |     |   |     — |     |   |     — |
+| Other comprehensive income (loss) attributable to Baker Hughes Company    |               |                         |   509 |     |   |  -365 |     |   |   175 |
+| Comprehensive income                                                      |               |                         | 3,134 |     |   | 2,643 |     |   | 2,145 |
+| Less: Comprehensive income attributable to noncontrolling interests       |               |                         |    37 |     |   |    29 |     |   |    27 |

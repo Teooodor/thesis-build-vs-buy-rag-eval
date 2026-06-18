@@ -1,0 +1,13 @@
+[Company: EMERSON ELECTRIC CO | Ticker: EMR | Filing: 10-K]
+
+The following gains and losses are included in earnings and other comprehensive income (OCI):
+
+|                       |     | Location              |     | Gain (Loss) to Earnings | 2023 |     | 2024 |     | 2025 |     | Gain (Loss) to OCI | 2023 |     | 2024 |     | 2025 |
+|:----------------------|:----|:----------------------|:----|:------------------------|-----:|:----|-----:|:----|-----:|:----|:-------------------|-----:|:----|-----:|:----|-----:|
+| Commodity             |     | Cost of sales         |     | $                       |  -19 |     |    — |     |    — |     |                    |    6 |     |    — |     |    — |
+| Foreign currency      |     | Sales                 |     |                         |   -3 |     |    — |     |    5 |     |                    |    — |     |    2 |     |    7 |
+| Foreign currency      |     | Cost of sales         |     |                         |   65 |     |   10 |     |    1 |     |                    |   42 |     |   -8 |     |   25 |
+| Foreign currency      |     | Other deductions, net |     |                         | -128 |     |   10 |     |   -8 |     |                    |      |     |      |     |      |
+| Net Investment Hedge  |     |                       |     |                         |      |     |      |     |      |     |                    |      |     |      |     |      |
+| Euro denominated debt |     |                       |     |                         |   16 |     |    — |     |    — |     |                    | -128 |     |  -70 |     | -181 |
+| Total                 |     |                       |     | $                       |  -69 |     |   20 |     |   -2 |     |                    |  -80 |     |  -76 |     | -149 |

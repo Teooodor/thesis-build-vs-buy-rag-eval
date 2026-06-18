@@ -1,0 +1,18 @@
+[Company: FISERV INC | Ticker: FISV | Filing: 10-K]
+
+Among the new services we intend to offer is custody for stablecoin reserves held under the GENIUS Act and other stablecoin regulations to help financial institutions retain funds associated with FIUSD stablecoin issuance. Our stablecoin offering has only recently been enabled by regulation. We have made certain assumptions about future stablecoin regulation, but there is no certainty about the favorability of the final regulatory environment. Additionally, given the relative recency of the GENIUS Act, it is not clear what the market demand will be for our stablecoin offering from our financial institution customers.
+
+Our embedded finance business is an emerging product area that could expose us to liability.
+
+Our embedded finance business involves providing financial services to a merchant’s customers. These financial services may be branded in the name of a merchant. In addition, these financial services may be incorporated into the merchant’s products or services or may be used to facilitate financial transactions that permit the merchant to sell more products or services. In some cases, we resell the services of third parties, including financial institutions, technology providers, or program managers. Those
+
+<div align='center'>13</div>
+
+{16}------------------------------------------------
+
+Table of Contents
+
+third-party services may be integrated with our own technology or services. We are exposed to financial and performance risks related to the third parties whose services we resell. In addition, we may be contractually entitled to a percentage of the revenue earned by the financial institution or other third party, and accordingly, we may assume risks, either contractually or as a matter of law, that would ordinarily be risks assumed by a financial institution and not by a technology provider. These risks include credit risk, consumer fraud risk, operational risk, and compliance risk. It is possible that state or federal regulators may determine that we are directly subject to regulations that have not previously applied directly to us.
+
+#### Operational and Security Risks
+Security incidents or other technological risks involving our systems and data, or those of our clients, partners or vendors, could expose us to liability or damage our reputation.

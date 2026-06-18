@@ -1,0 +1,30 @@
+[Company: Match Group, Inc. | Ticker: MTCH | Filing: 10-K]
+
+|          |                                                                                                             | PageNumber |
+| PART I   |                                                                                                             |            |
+| Item 1.  | Business                                                                                                    |          4 |
+| Item 1A. | Risk Factors                                                                                                |         14 |
+| Item 1B. | Unresolved Staff Comments                                                                                   |         32 |
+| Item 1C. | Cybersecurity                                                                                               |         32 |
+| Item 2.  | Properties                                                                                                  |         33 |
+| Item 3.  | Legal Proceedings                                                                                           |         33 |
+| Item 4.  | Mine Safety Disclosure                                                                                      |         35 |
+| PART II  |                                                                                                             |            |
+| Item 5.  | Market For Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases ofEquity Securities |         36 |
+| Item 6.  | Reserved                                                                                                    |         38 |
+| Item 7.  | Management’s Discussion and Analysis of Financial Condition and Results of Operations                       |         39 |
+| Item 7A. | Quantitative and Qualitative Disclosures About Market Risk                                                  |         61 |
+| Item 8.  | Consolidated Financial Statements and Supplementary Data                                                    |         62 |
+|          | Consolidated Balance Sheet                                                                                  |         64 |
+|          | Consolidated Statement of Operations                                                                        |         65 |
+|          | Consolidated Statement of Comprehensive Operations                                                          |         66 |
+|          | Consolidated Statement of Shareholders’ Equity                                                              |         67 |
+|          | Consolidated Statement of Cash Flows                                                                        |         69 |
+|          | Note 1—Organization                                                                                         |         70 |
+|          | Note 2—Summary of Significant Accounting Policies                                                           |         70 |
+|          | Note 3—Income Taxes                                                                                         |         77 |
+|          | Note 4—Goodwill and Intangible Assets                                                                       |         82 |
+|          | Note 5—Financial Instruments                                                                                |         83 |
+|          | Note 6—Long-term Debt, net                                                                                  |         85 |
+|          | Note 7—Shareholders’ Equity                                                                                 |         92 |
+|          | Note 8—Accumulated Other Comprehensive Loss                                                                 |         93 |

@@ -1,0 +1,27 @@
+[Company: Fortive Corp | Ticker: FTV | Filing: 10-K]
+
+In addition to this component of our overall risk management process, we have separate cybersecurity-specific risk assessment and management processes that are managed centrally and executed at both the corporate and operating company levels. These processes, including corresponding controls, are designed to help us protect against, detect, and respond to cybersecurity threats, and to manage business continuity, the availability of critical systems, product security, disclosure controls and procedures, escalation, and regulatory compliance in the event of any cybersecurity disruption.
+
+As part of our cybersecurity controls and processes:
+
+• we have designed our cybersecurity program based on the National Institute of Security and Technology (“NIST”) framework, Generally Accepted Privacy Program (“GAPP”) guiding principles, and ISO 27001/2 standards;
+
+• our cybersecurity team, led by our Chief Information Officer (“CIO”) and Chief Information Security Officer (“CISO”) coordinates with our privacy and information governance team within our legal department to help ensure compliance with applicable regulatory and reporting requirements;
+
+• the CIO and CISO undertake an annual review of the cybersecurity strategy and initiatives for Fortive and each of the operating companies, with monthly reviews of performance relative to strategic initiatives with the Chief Executive Officer (“CEO”) and the other executive officers;
+
+• the CIO and CISO participate in product design efforts with operating company leaders to enhance our product security;
+
+• through the compliance training program, we conduct mandatory cybersecurity management, data privacy and incident training for all employees;
+
+• we conduct regular phishing email simulations for all employees and all contractors with access to corporate email systems to enhance awareness and responsiveness to possible threats;
+
+• through policy, practice and contract provisions, we require employees, as well as third-party vendors who process data, to treat customer and other personal information and data with care and in compliance with regulations;
+
+• we run tabletop exercises conducted by leading third-party cybersecurity experts, with involvement by the broader IT team, legal team, communications team, executive management team, and the Board, to simulate a response to a cybersecurity incident and use the findings to improve our processes and technologies;
+
+• we conduct regular network and endpoint monitoring, vulnerability assessments, and penetration testing designed to improve our information systems;
+
+• we review and update, and provide training, on cybersecurity incident response plans, business continuity plans, and cyber incident escalation plans, including the involvement of our Disclosure Committee (which includes our CISO as a regular member);
+
+• as part of that cyber incident escalation plan, our Disclosure Committee reviews cybersecurity incidents to assess materiality and consider disclosure requirements;

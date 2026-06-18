@@ -1,0 +1,21 @@
+[Company: Allegion plc | Ticker: ALLE | Filing: 10-K]
+
+| In millions                                               
+ Deferred tax assets:                                      |     | 2025 |        |     | 2024 |        |
+|:----------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Inventory and accounts receivable                         |     | $    |   11.7 |     | $    |   12.7 |
+| Fixed assets and intangibles                              |     |      |    5.7 |     |      |    4.5 |
+| Lease liabilities                                         |     |      |   41.0 |     |      |   36.2 |
+| Postemployment and other benefit liabilities              |     |      |   37.7 |     |      |   31.8 |
+| Other reserves and accruals                               |     |      |   25.4 |     |      |   23.2 |
+| Net operating losses, tax credits and other carryforwards |     |      |  597.9 |     |      |  557.9 |
+| Other                                                     |     |      |    1.7 |     |      |    1.8 |
+| Gross deferred tax assets                                 |     |      |  721.1 |     |      |  668.1 |
+| Less: deferred tax valuation allowances                   |     |      | -255.8 |     |      | -247.0 |
+| Deferred tax assets net of valuation allowances           |     | $    |  465.3 |     | $    |  421.1 |
+| Deferred tax liabilities:                                 |     |      |        |     |      |        |
+| Fixed assets and intangibles                              |     | $    | -193.5 |     | $    |  -96.7 |
+| ROU assets                                                |     |      |  -39.9 |     |      |  -35.4 |
+| Postemployment and other benefit liabilities              |     |      |   -9.7 |     |      |   -6.5 |
+| Unremitted earnings of foreign subsidiaries               |     |      |   -6.1 |     |      |   -4.1 |
+| Other                                                     |     |      |   -7.6 |     |      |   -5.8 |

@@ -1,0 +1,13 @@
+[Company: PAYCHEX INC | Ticker: PAYX | Filing: 10-K]
+
+Black-Scholes fair value assumptions:The fair value of stock option grants was estimated at the date of grant using a Black-Scholes option pricing model.The weighted-average assumptions used for valuation are as follows:
+
+|                               | Year ended May 31, 
+ 2025               |     |      |     |   |     | 2024 |     |      |     |   |     | 2023 |     |      |     |   |
+|:------------------------------|:-------------------|:----|-----:|:----|:--|:----|:-----|:----|-----:|:----|:--|:----|:-----|:----|-----:|:----|:--|
+| Risk-free interest rate       |                    |     |  4.2 |     | % |     |      |     |  4.1 |     | % |     |      |     |  3.2 |     | % |
+| Dividend yield                |                    |     |  3.2 |     | % |     |      |     |  3.1 |     | % |     |      |     |  2.6 |     | % |
+| Volatility factor             |                    |     | 0.25 |     |   |     |      |     | 0.25 |     |   |     |      |     | 0.27 |     |   |
+| Expected option life in years |                    |     |  6.5 |     |   |     |      |     |  6.6 |     |   |     |      |     |  6.6 |     |   |
+
+Risk-free interest rates are yields for zero coupon U.S. Treasury notes maturing approximately at the end of the expected option life. The estimated volatility factor is based on a combination of historical volatility, using stock prices over a period equal to the expected option life, and implied market volatility. The expected option life is based on historical exercise behavior.

@@ -1,0 +1,23 @@
+[Company: CINCINNATI FINANCIAL CORP | Ticker: CINF | Filing: 10-K]
+
+• Level 1 – Financial assets and liabilities for which inputs are observable and are obtained from reliable quoted prices for identical assets or liabilities in active markets. This is the most reliable fair value measurement and includes, for example, active exchange-traded equity securities.
+
+• Level 2 – Financial assets and liabilities for which values are based on quoted prices in markets that are not active or for which values are based on similar assets and liabilities that are actively traded. This also includes pricing models for which the inputs are corroborated by market data.
+
+The technique used for the Level 2 fixed-maturity securities is the application of market-based modeling. The inputs used for all classes of fixed-maturity securities listed in the table below include relevant market information by asset class, trade activity of like securities, marketplace quotes, benchmark yields, spreads off benchmark yields, interest rates, U.S. Treasury or swap curves, yield to maturity and economic events. Specific to asset-backed securities, key inputs also include prepayment and default projections based on performance of the underlying collateral and current market data. Level 2 fixed-maturity securities are priced by a nationally recognized pricing vendor.
+
+The Level 2 nonredeemable preferred equities technique used is the application of market-based modeling. The inputs used, similar to those used by the pricing vendor for our fixed-maturity securities, include relevant market information, trade activity of like securities, yield to maturity, corporate action notices and economic events. Level 2 nonredeemable preferred equities are priced by a nationally recognized pricing vendor.
+
+• Level 3 – Financial assets and liabilities for which values are based on prices or valuation techniques that require inputs that are both unobservable and significant to the overall fair value measurement. Level 3 inputs include the following:
+
+◦ Quotes from brokers or other external sources that are not considered binding;
+
+◦ Quotes from brokers or other external sources where it cannot be determined that market participants would in fact transact for the asset or liability at the quoted price; or
+
+◦ Quotes from brokers or other external sources where the inputs are not deemed observable.
+
+<div align='center'>Cincinnati Financial Corporation - 2025 10-K - Page 134</div>
+
+{134}------------------------------------------------
+
+The following tables illustrate the fair value hierarchy for those assets measured at fair value on a recurring basis at December 31, 2025 and 2024. We do not have any liabilities carried at fair value.

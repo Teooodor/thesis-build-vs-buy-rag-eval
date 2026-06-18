@@ -1,0 +1,17 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+<div align='center'>47</div>
+
+{47}------------------------------------------------
+
+## Item 7A. - Quantitative and Qualitative Disclosures About Market Risk
+
+#### Overview
+Our activities expose us to a variety of market risks and financial risks. Our overall risk management program seeks to minimize potential adverse effects of these risks on Amcor's financial performance. From time to time, we enter into various derivative financial instruments, such as foreign exchange contracts, commodity fixed price swaps (on behalf of customers), cross currency swaps, and interest rate swaps to manage these risks. Our hedging activities are conducted on a centralized basis through standard operating procedures and delegated authorities, which provide guidelines for control, counterparty risk, and ongoing reporting. These derivative instruments are designed to reduce the economic risk associated with movements in foreign exchange rates, raw material prices, and to fixed and variable interest rates, but may not have been designated or qualify for hedge accounting under U.S. GAAP and hence may increase income statement volatility. However, we do not trade in derivative financial instruments for speculative purposes. In addition, we may enter into loan agreements in currencies other than the respective legal entity's functional currency to economically hedge foreign exchange risk in net investments in our non-U.S. subsidiaries, which do not qualify for hedge accounting under U.S. GAAP and hence may increase income statement volatility.
+
+There have been no material changes in the risks described below, other than increased inflation and market volatility attributed to a variety of factors, including the Russia-Ukraine conflict, in the last three fiscal years.
+
+#### Interest Rate Risk
+Our policy is to manage exposure to interest rate risk by maintaining a mixture of fixed-rate and variable-rate debt, monitoring global interest rates and, where appropriate, hedging floating interest rate exposure or debt at fixed interest rates through the use of various interest rate derivative instruments including, but not limited to, interest rate swaps, cross currency interest rate swaps, and interest rate locks.
+
+A hypothetical but reasonably possible increase of 1% in the floating rate on the relevant interest rate yield curve applicable to both derivative and non-derivative instruments denominated in U.S. dollars and Euros, the currencies with the largest interest rate sensitivity, outstanding as of June 30, 2025, would have resulted in an adverse impact on income before income taxes and equity in income/(loss) of affiliated companies of $24 million expense for the fiscal year ended June 30, 2025.

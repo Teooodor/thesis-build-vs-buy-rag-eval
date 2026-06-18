@@ -1,0 +1,27 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+| Total derivative    
+ liabilities subject 
+ to a master netting 
+ agreement or        
+ offsetting          
+ arrangement         |     |                                        |     |   |   207 |     |                                      |     |   | 0 |     |                                                      |     |   |   207 |     |                          |     |   |    -13 |     |                       | -41 |     |                         |     |   | -151 |     |        |     |   |   2 |
+| Derivative          
+ liabilities not     
+ subject to a        
+ master netting      
+ agreement or        
+ offsetting          
+ arrangement         |     |                                        |     |   |       |     |                                      |     |   |   |     |                                                      |     |   |       |     |                          |     |   |        |     |                       |     |     |                         |     |   |      |     |        |     |   |     |
+| OTC - bilateral     |     |                                        |     |   |   765 |     |                                      |     |   |   |     |                                                      |     |   |   765 |     |                          |     |   |        |     |                       |     |     |                         |     |   |      |     |        |     |   | 765 |
+| Total derivative    
+ liabilities not     
+ subject to a        
+ master netting      
+ agreement or        
+ offsetting          
+ arrangement         |     |                                        |     |   |   765 |     |                                      |     |   |   |     |                                                      |     |   |   765 |     |                          |     |   |        |     |                       |     |     |                         |     |   |      |     |        |     |   | 765 |
+| Total derivative    
+ liabilities         |     |                                        |     |   |   972 |     |                                      |     |   | 0 |     |                                                      |     |   |   972 |     |                          |     |   |    -13 |     |                       | -41 |     |                         |     |   | -151 |     |        |     |   | 767 |
+| Securities lending  
+ and similar

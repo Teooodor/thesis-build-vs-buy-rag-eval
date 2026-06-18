@@ -1,0 +1,13 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+| (Dollars in millions)          | AOCI Components |                                                              | Affected Income Statement Line Item | Year Ended December 31, |     |   |   2025 |     |   |   2024 |     |   |   2023 |
+|:-------------------------------|:----------------|:-------------------------------------------------------------|:------------------------------------|:------------------------|:----|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| Securities available for sale: |                 |                                                              |                                     |                         |     |   |        |     |   |        |     |   |        |
+|                                |                 | Non-interest income (expense)                                |                                     |                         |     | $ |      0 |     | $ |    -35 |     | $ |    -34 |
+|                                |                 | Income tax provision (benefit)                               |                                     |                         |     |   |      0 |     |   |     -9 |     |   |     -8 |
+|                                |                 | Net income (loss)                                            |                                     |                         |     |   |      0 |     |   |    -26 |     |   |    -26 |
+| Hedging relationships:         |                 |                                                              |                                     |                         |     |   |        |     |   |        |     |   |        |
+| Interest rate contracts:       |                 | Interest income (expense)                                    |                                     |                         |     |   |   -931 |     |   | -1,207 |     |   | -1,205 |
+| Foreign exchange contracts:    |                 | Interest income                                              |                                     |                         |     |   |     13 |     |   |     11 |     |   |     11 |
+|                                |                 | Interest income (expense)                                    |                                     |                         |     |   |     -1 |     |   |      6 |     |   |     -3 |
+|                                |                 | Non-interest income (expense)                                |                                     |                         |     |   |   -121 |     |   |    129 |     |   |    -66 |

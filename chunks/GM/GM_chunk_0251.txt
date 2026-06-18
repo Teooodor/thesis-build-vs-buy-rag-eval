@@ -1,0 +1,12 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+GM Financial The following table presents debt of GM Financial:
+
+|                                     |     |                 | December 31, 2025 |     |            |         |     |                 | December 31, 2024 |     |            |         |
+|:------------------------------------|:----|:----------------|------------------:|:----|:-----------|--------:|:----|:----------------|------------------:|:----|:-----------|--------:|
+|                                     |     | Carrying Amount |                   |     | Fair Value |         |     | Carrying Amount |                   |     | Fair Value |         |
+| Secured debt                        |     | $               |            46,904 |     | $          |  47,252 |     | $               |            49,573 |     | $          |  49,753 |
+| Unsecured debt                      |     |                 |            67,127 |     |            |  68,607 |     |                 |            64,691 |     |            |  65,258 |
+| Total GM Financial debt             |     | $               |           114,031 |     | $          | 115,860 |     | $               |           114,264 |     | $          | 115,010 |
+| Fair value utilizing Level 2 inputs |     |                 |                   |     | $          | 113,180 |     |                 |                   |     | $          | 112,941 |
+| Fair value utilizing Level 3 inputs |     |                 |                   |     | $          |   2,679 |     |                 |                   |     | $          |   2,070 |

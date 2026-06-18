@@ -1,0 +1,14 @@
+[Company: VERISIGN INC/CA | Ticker: VRSN | Filing: 10-K]
+
+<div align='center'>16</div>
+
+{16}------------------------------------------------
+
+We face competition from services that provide an online identity or presence, including other gTLDs and ccTLDs. In order to remain competitive, we must continually demonstrate the security, stability, and resiliency of our services and must adopt and support new technologies to adapt our services to changing cybersecurity threats, regulations, application environments, market conditions, and our customers’ and internet users’ preferences and practices. Also to remain competitive, we have undertaken important initiatives such as our efforts to acquire the .web gTLD, and we may in the future undertake other initiatives. Any of these initiatives require significant resources, can subject us to regulatory scrutiny and/or negative publicity, and divert management attention from our existing business. Such undertakings, including our efforts to acquire the .web gTLD, may be unsuccessful and costly. In addition, competing technologies developed by others or the emergence of new technologies such as AI or new industry standards may adversely affect our competitive position or render our services or technologies noncompetitive or obsolete. Finally, consolidation and ownership changes within our industry have occurred and are likely to continue to occur. Our ability to participate and benefit from such consolidations and ownership changes may be limited and consolidation and ownership changes within our industry among our competitors or customers have in the past and could in the future harm our competitive position and adversely impact our business.
+
+We are the registry operator for certain new gTLDs, including certain IDN gTLDs. Our new gTLDs may not be as or more successful than the new gTLDs obtained by our competitors. In addition, our new gTLDs may face additional universal acceptance and usability challenges and it is possible that resolution of domain names within some of these new gTLDs may be blocked within certain state or organizational environments, challenging universal resolvability of these domain names and their general acceptance and usability.
+
+See the “Competition” section in Part I, Item 1 of this Form 10-K for further information.
+
+### Strategic, Business and Operating Risk Factors
+The evolution of technologies or internet practices and behaviors, the adoption of substitute technologies, or wholesale price increases of domain names in the gTLDs we operate may materially and negatively impact the demand for the domain names for which we are the registry operator.

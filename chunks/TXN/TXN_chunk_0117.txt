@@ -1,0 +1,19 @@
+[Company: TEXAS INSTRUMENTS INC | Ticker: TXN | Filing: 10-K]
+
+We utilize a variety of methods to select an appropriate discount rate depending on the depth of the corporate bond market in the country in which the benefit plan operates. In the United States, we use a settlement approach whereby a portfolio of bonds is selected from the universe of actively traded high-quality U.S. corporate bonds. The selected portfolio is designed to simulate a portfolio that would provide cash flows sufficient to pay the plan’s expected benefit payments when due. The resulting discount rate reflects the rate of return of the selected portfolio of bonds. For our non-U.S. locations with a sufficient number of actively traded high-quality bonds, an analysis is performed in which the projected cash flows from the defined benefit plans are discounted against a yield curve constructed with an appropriate universe of high-quality corporate bonds available in each country. In this manner, a present value is developed. The discount rate selected is the single equivalent rate that produces the same present value. For countries that lack a sufficient corporate bond market, a government bond index is used to establish the discount rate.
+
+<div align='center'>51</div>
+
+{51}------------------------------------------------
+
+Assumptions for the expected long-term rate of return on plan assets are based on future expectations for returns for each asset class and the effect of periodic target asset allocation rebalancing. We adjust the results for the payment of reasonable expenses of the plan from plan assets. We believe our assumptions are appropriate based on the investment mix and long-term nature of the plans’ investments. Assumptions used for the non-U.S. defined benefit plans reflect the different economic environments within the various countries.
+
+The target allocation ranges for the plans that hold a substantial majority of the defined benefit assets are as follows:
+
+|                                              |     | U.S. Defined Benefit |     | U.S. Retiree Health Care |     | Non-U.S. Defined Benefit |
+| Fixed income securities and cash equivalents |     | 60% –75%             |     | 85% –100%                |     | 60% –100%                |
+| Equity securities                            |     | 25% –40%             |     | 0% –15%                  |     | 0% –40%                  |
+
+We rebalance the plans’ investments when they are outside the target allocation ranges.
+
+Weighted average asset allocations as of December 31 are as follows:

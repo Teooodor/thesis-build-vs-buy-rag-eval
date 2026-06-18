@@ -1,0 +1,13 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+Certain of the Company’s employees have received share-based compensation under various compensation programs. The Company’s compensation expense reflects the fair value method of accounting for share-based payments under ASC Subtopic 718-10, “ Compensation—Stock Compensation. ”
+
+Stock-based compensation awards include restricted stock units (“RSUs”), performance stock units (“PSUs”), performance stock options (“PSOs”) and premium priced options (“PPOs”). PPOs are stock options with an exercise price set above MSCI’s market price on the grant date.
+
+The fair value of RSUs at grant date is measured using the price of MSCI’s common stock. PSUs are subject to market conditions based on the achievement of multi-year total shareholder return targets and PSOs are subject to performance conditions based on the cumulative results of financial targets. The fair value of PSUs at grant date is determined using a Monte Carlo simulation model that creates a normal distribution of future stock prices, which is then used to value the awards based on their individual terms. The fair value of PSOs at grant date is determined using the Black-Scholes option pricing model. For PSOs, the grant-date fair value is adjusted for any changes in the probability of achievement of (i) a cumulative revenue performance goal and (ii) a cumulative adjusted EPS performance goal (each weighted at 50%). The fair value of PPOs at grant date is determined using a lattice model. A lattice model derives the expected term based on an assumption that the likelihood of exercise will increase when the share price reaches a defined multiple of the strike price.
+
+Research and Development
+
+The Company accounts for research and development costs in accordance with several accounting pronouncements, including ASC Subtopic 730-10, “ Research and Development .” ASC Subtopic 730-10 requires that research and development costs generally be expensed as incurred. The majority of the Company’s research and development costs are incurred in developing, reviewing and enhancing the methodologies and data models offered within its product portfolio by monitoring investment trends and drivers globally, as well as analyzing product-specific needs in areas such as capitalization-weighted, factor and specialized indexes, and instrument valuation, risk modeling, portfolio construction, asset allocation and value-at-risk simulation.
+
+Internal Use Software

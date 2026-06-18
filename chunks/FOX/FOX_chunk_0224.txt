@@ -1,0 +1,18 @@
+[Company: Fox Corp | Ticker: FOX | Filing: 10-K]
+
+| Revenues                                                  |     | For the years ended June 30, 
+ 2025                         
+ (in millions)                |        |     | 2024 |        |     | 2023 |        |
+|:----------------------------------------------------------|:----|:-----------------------------|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Cable Network Programming                                 |     | $                            |  6,930 |     | $    |  5,955 |     | $    |  6,043 |
+| Television                                                |     |                              |  9,325 |     |      |  7,875 |     |      |  8,710 |
+| Corporate and Other                                       |     |                              |    244 |     |      |    209 |     |      |    217 |
+| Eliminations                                              |     |                              |   -199 |     |      |    -59 |     |      |    -57 |
+| Total revenues                                            |     | $                            | 16,300 |     | $    | 13,980 |     | $    | 14,913 |
+| Segment EBITDA                                            |     |                              |        |     |      |        |     |      |        |
+| Cable Network Programming                                 |     | $                            |  3,030 |     | $    |  2,693 |     | $    |  2,472 |
+| Television                                                |     |                              |    945 |     |      |    506 |     |      |  1,009 |
+| Corporate and Other                                       |     |                              |   -351 |     |      |   -316 |     |      |   -290 |
+| Amortization of cable distribution investments            |     |                              |    -10 |     |      |    -16 |     |      |    -16 |
+| Depreciation and amortization                             |     |                              |   -385 |     |      |   -389 |     |      |   -411 |
+| Restructuring, impairment and other corporate matters     |     |                              |   -350 |     |      |    -67 |     |      | -1,182 |

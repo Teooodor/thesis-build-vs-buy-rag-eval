@@ -1,0 +1,21 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                              |     | As of December |          | 2025 |   |          | 2024 |
+|:-------------------------------------------|:----|:---------------|---------:|:-----|:--|---------:|:-----|
+| Gross fair value                           |     | $              |  294,817 |      | $ |  312,892 |      |
+| Netting                                    |     |                | -269,833 |      |   | -287,058 |      |
+| Net credit exposure                        |     | $              |   24,984 |      | $ |   25,834 |      |
+| Industry                                   |     |                |          |      |   |          |      |
+| Consumer & Retail                          |     |                |        5 | %    |   |        3 | %    |
+| Diversified Industrials                    |     |                |        8 | %    |   |       10 | %    |
+| Financial Institutions                     |     |                |       21 | %    |   |       19 | %    |
+| Funds                                      |     |                |       24 | %    |   |       28 | %    |
+| Healthcare                                 |     |                |        3 | %    |   |        1 | %    |
+| Municipalities & Nonprofit                 |     |                |        4 | %    |   |        2 | %    |
+| Natural Resources & Utilities              |     |                |       16 | %    |   |       16 | %    |
+| Sovereign                                  |     |                |        5 | %    |   |       11 | %    |
+| Technology, Media & Telecommunications     |     |                |       10 | %    |   |        8 | %    |
+| Other (including Special Purpose Vehicles) |     |                |        4 | %    |   |        2 | %    |
+| Total                                      |     |                |      100 | %    |   |      100 | %    |
+| Region                                     |     |                |          |      |   |          |      |
+| Americas                                   |     |                |       44 | %    |   |       43 | %    |

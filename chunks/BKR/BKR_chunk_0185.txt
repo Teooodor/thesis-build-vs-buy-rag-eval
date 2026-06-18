@@ -1,0 +1,22 @@
+[Company: Baker Hughes Co | Ticker: BKR | Filing: 10-K]
+
+| Deferred tax assets:                                      |     | 2025 |        |     | 2024 |        |
+|:----------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Operating & capital loss carryforwards                    |     | $    |  3,273 |     | $    |  3,442 |
+| Tax credit & other carryforwards                          |     |      |    734 |     |      |    772 |
+| Investment in partnerships & subsidiaries                 |     |      |    324 |     |      |    276 |
+| Property, plant and equipment                             |     |      |    248 |     |      |    250 |
+| Employee benefits                                         |     |      |    290 |     |      |    278 |
+| Goodwill and other intangible assets                      |     |      |    442 |     |      |    198 |
+| Receivables                                               |     |      |    127 |     |      |    150 |
+| Inventory                                                 |     |      |    114 |     |      |    150 |
+| Other                                                     |     |      |    544 |     |      |    376 |
+| Total deferred income tax asset                           |     |      |  6,096 |     |      |  5,892 |
+| Valuation allowances                                      |     |      | -3,498 |     |      | -3,908 |
+| Total deferred income tax asset after valuation allowance |     |      |  2,598 |     |      |  1,984 |
+| Deferred tax liabilities:                                 |     |      |        |     |      |        |
+| Indefinite-lived intangible assets                        |     |      |   -382 |     |      |   -377 |
+| Fair value of derivative financial instruments            |     |      |   -150 |     |      |   -166 |
+| Other                                                     |     |      |   -193 |     |      |   -240 |
+| Total deferred income tax liability                       |     |      |   -725 |     |      |   -783 |
+| Net deferred tax asset                                    |     | $    |  1,873 |     | $    |  1,201 |

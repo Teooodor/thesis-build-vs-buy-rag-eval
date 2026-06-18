@@ -1,0 +1,25 @@
+[Company: IQVIA HOLDINGS INC. | Ticker: IQV | Filing: 10-K]
+
+Below is a summary of the adjustments for amounts reclassified from AOCI into the consolidated statements of income and the affected financial statement line item:
+
+|                                    | (in millions) |                  | Affected Financial Statement Line Item | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:-----------------------------------|:--------------|:-----------------|:---------------------------------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Derivative instruments:            |               |                  |                                        |                         |      |     |   |      |     |   |      |
+| Interest rate swaps                |               | Interest expense |                                        | $                       |    4 |     | $ |   41 |     | $ |   47 |
+| Foreign exchange forward contracts |               | Revenues         |                                        |                         |    6 |     |   |    — |     |   |   21 |
+| Total before income taxes          |               |                  |                                        |                         |   10 |     |   |   41 |     |   |   68 |
+| Income taxes                       |               |                  |                                        |                         |    2 |     |   |   10 |     |   |   17 |
+| Total net of income taxes          |               |                  |                                        | $                       |    8 |     | $ |   31 |     | $ |   51 |
+
+#### 23. Supplemental Cash Flow Information
+The following table presents the Company’s supplemental cash flow information:
+
+| (in millions)                       |     | Year Ended December 31, 
+ 2025                    |     |     |     | 2024 |     |     | 2023 |     |     |
+|:------------------------------------|:----|:------------------------|:----|----:|:----|:-----|----:|:----|:-----|:----|----:|
+| Supplemental Cash Flow Information: |     |                         |     |     |     |      |     |     |      |     |     |
+| Interest paid, net                  |     | $                       |     | 647 |     | $    | 589 |     | $    |     | 556 |
+
+<div align='center'>115</div>
+
+{115}------------------------------------------------

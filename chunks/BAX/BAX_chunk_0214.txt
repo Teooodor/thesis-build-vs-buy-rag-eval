@@ -1,0 +1,19 @@
+[Company: BAXTER INTERNATIONAL INC | Ticker: BAX | Filing: 10-K]
+
+The fair value of stock options is determined using the Black-Scholes model. The weighted-average assumptions used in estimating the fair value of stock options granted during each year, along with the weighted-average grant-date fair values, were as follows:
+
+| years ended December 31     |     | 2025 |     |     |     | 2023 |     |     |
+|:----------------------------|:----|:-----|----:|----:|:----|:-----|----:|----:|
+| Expected volatility         |     |      |  30 |   % |     |      |  27 |   % |
+| Expected life (in years)    |     |      |     | 6.5 |     |      |     | 6.0 |
+| Risk-free interest rate     |     |      | 4.1 |   % |     |      | 4.2 |   % |
+| Dividend yield              |     |      | 2.3 |   % |     |      | 3.0 |   % |
+| Fair value per stock option |     | $    |   9 |     |     | $    |   9 |     |
+
+<div align='center'>84</div>
+
+{86}------------------------------------------------
+
+The expected volatility assumption required in the Black-Scholes model was calculated principally based on our historical volatility, and to a lesser extent, on implied volatility from options trading on our stock. The historical volatility was calculated over a period of time commensurate with the expected term of the options being valued. There were nooptions granted for the year ended December 31, 2024.
+
+The following table summarizes stock option activity for the year ended December 31, 2025 and the outstanding stock options as of December 31, 2025.

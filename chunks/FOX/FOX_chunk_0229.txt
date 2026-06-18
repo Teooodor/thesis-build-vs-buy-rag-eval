@@ -1,0 +1,23 @@
+[Company: Fox Corp | Ticker: FOX | Filing: 10-K]
+
+| Assets                    |     | As of June 30, 
+ 2025           
+ (in millions)  |        |     | 2024 |        |
+|:--------------------------|:----|:---------------|-------:|:----|:-----|-------:|
+| Cable Network Programming |     | $              |  2,895 |     | $    |  2,792 |
+| Television                |     |                |  7,924 |     |      |  7,961 |
+| Corporate and Other       |     |                | 10,755 |     |      | 10,090 |
+| Investments               |     |                |  1,621 |     |      |  1,129 |
+| Total assets              |     | $              | 23,195 |     | $    | 21,972 |
+
+| Goodwill and intangible assets, net       |     | As of June 30, 
+ 2025           
+ (in millions)  |       |     | 2024 |       |
+|:------------------------------------------|:----|:---------------|------:|:----|:-----|------:|
+| Cable Network Programming                 |     | $              | 1,290 |     | $    | 1,288 |
+| Television                                |     |                | 4,636 |     |      | 4,605 |
+| Corporate and Other                       |     |                |   682 |     |      |   689 |
+| Total goodwill and intangible assets, net |     | $              | 6,608 |     | $    | 6,582 |
+
+#### NOTE 18. EARNINGS PER SHARE
+The following table sets forth the computation of basic and diluted earnings per share:

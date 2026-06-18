@@ -1,0 +1,31 @@
+[Company: EVERSOURCE ENERGY | Ticker: ES | Filing: 10-K]
+
+| GWh            |     | Gigawatt-Hours                                                                                                                                                    |
+| IPP            |     | Independent Power Producers                                                                                                                                       |
+| ISO-NE Tariff  |     | ISO-NE FERC Transmission, Markets and Services Tariff                                                                                                             |
+| kV             |     | Kilovolt                                                                                                                                                          |
+| kVa            |     | Kilovolt-ampere                                                                                                                                                   |
+| kW             |     | Kilowatt (equal to one thousand watts)                                                                                                                            |
+| kWh            |     | Kilowatt-Hours                                                                                                                                                    |
+| LNG            |     | Liquefied natural gas                                                                                                                                             |
+| LPG            |     | Liquefied petroleum gas                                                                                                                                           |
+| LRS            |     | Supplier of last resort service                                                                                                                                   |
+| MG             |     | Million gallons                                                                                                                                                   |
+| MGP            |     | Manufactured Gas Plant                                                                                                                                            |
+| MMBtu          |     | Million British thermal units                                                                                                                                     |
+| MMcf           |     | Million cubic feet                                                                                                                                                |
+| Moody's        |     | Moody's Investors Service, Inc.                                                                                                                                   |
+| MW             |     | Megawatt                                                                                                                                                          |
+| MWh            |     | Megawatt-Hours                                                                                                                                                    |
+| NETOs          |     | New England Transmission Owners (including Eversource, National Grid and Avangrid)                                                                                |
+| OCI            |     | Other Comprehensive Income/(Loss)                                                                                                                                 |
+| PAM            |     | Pension and PBOP Rate Adjustment Mechanism                                                                                                                        |
+| PBOP           |     | Postretirement Benefits Other Than Pension                                                                                                                        |
+| PBOP Plan      |     | Postretirement Benefits Other Than Pension Plan                                                                                                                   |
+| Pension Plan   |     | Single uniform noncontributory defined benefit retirement plan                                                                                                    |
+| PPA            |     | Power purchase agreement                                                                                                                                          |
+| RECs           |     | Renewable Energy Certificates                                                                                                                                     |
+| Regulatory ROE |     | The average cost of capital method for calculating the return on equity related to the distribution business segment excluding the wholesale transmission segment |
+| ROE            |     | Return on Equity                                                                                                                                                  |
+| RRBs           |     | Rate Reduction Bonds or Rate Reduction Certificates                                                                                                               |
+| RSUs           |     | Restricted share units                                                                                                                                            |

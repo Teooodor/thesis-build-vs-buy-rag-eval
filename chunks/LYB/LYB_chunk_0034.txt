@@ -1,0 +1,34 @@
+[Company: LyondellBasell Industries N.V. | Ticker: LYB | Filing: 10-K]
+
+#### Description of Properties
+Our principal manufacturing facilities as of December 31, 2025 are set forth below and are identified by the principal segment or segments using the facility. All of the facilities are wholly owned, except as otherwise noted.
+
+| Location                            |     | Segments               |
+| Americas                            |     |                        |
+| Bayport (Pasadena), Texas(1)        |     | I&D                    |
+| Bayport (Pasadena), Texas           |     | O&P-Americas           |
+| Channelview, Texas                  |     | O&P-Americas           |
+| Channelview, Texas(1)(2)            |     | I&D                    |
+| Chocolate Bayou (Alvin), Texas      |     | O&P-Americas           |
+| Clinton, Iowa                       |     | O&P-Americas           |
+| Corpus Christi, Texas               |     | O&P-Americas           |
+| Edison, New Jersey                  |     | Technology             |
+| La Porte, Texas(3)                  |     | O&P-Americas           |
+| La Porte, Texas(3)                  |     | I&D                    |
+| Lake Charles, Louisiana             |     | O&P-Americas           |
+| Lake Charles, Louisiana(4)          |     | O&P-Americas           |
+| Matagorda (Bay City), Texas         |     | O&P-Americas           |
+| Morris, Illinois                    |     | O&P-Americas           |
+| Victoria, Texas†                    |     | O&P-Americas           |
+| Europe                              |     |                        |
+| Botlek, Rotterdam, The Netherlands† |     | I&D                    |
+| Ferrara, Italy                      |     | O&P-EAI and Technology |
+| Fos-sur-Mer, France†                |     | I&D                    |
+| Frankfurt, Germany†                 |     | O&P-EAI and Technology |
+| Knapsack, Germany†                  |     | O&P-EAI and APS        |
+| Kerpen, Germany                     |     | APS                    |
+| Ludwigshafen, Germany†              |     | Technology             |
+| Moerdijk, The Netherlands†          |     | O&P-EAI                |
+| Wesseling, Germany                  |     | O&P-EAI                |
+
+† The facility is located on leased land.

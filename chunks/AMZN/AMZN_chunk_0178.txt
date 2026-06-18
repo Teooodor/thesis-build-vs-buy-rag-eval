@@ -1,0 +1,22 @@
+[Company: AMAZON COM INC | Ticker: AMZN | Filing: 10-K]
+
+Net sales are attributed to countries primarily based on country-focused online and physical stores or, for AWS purposes, the selling entity.
+
+Net sales attributed to countries that represent a significant portion of consolidated net sales are as follows (in millions):
+
+|                |     | Year Ended December 31, |    2023 |     |   |    2024 |     |   |    2025 |
+|:---------------|:----|:------------------------|--------:|:----|:--|--------:|:----|:--|--------:|
+| United States  |     | $                       | 395,637 |     | $ | 438,015 |     | $ | 489,657 |
+| Germany        |     |                         |  37,588 |     |   |  40,856 |     |   |  45,900 |
+| United Kingdom |     |                         |  33,591 |     |   |  37,855 |     |   |  43,212 |
+| Japan          |     |                         |  26,002 |     |   |  27,401 |     |   |  30,688 |
+| Rest of world  |     |                         |  81,967 |     |   |  93,832 |     |   | 107,467 |
+| Consolidated   |     | $                       | 574,785 |     | $ | 637,959 |     | $ | 716,924 |
+
+<div align='center'>69</div>
+
+{69}------------------------------------------------
+
+Total segment assets exclude corporate assets, such as cash and cash equivalents, marketable securities, other long-term investments, corporate facilities, goodwill and other acquired intangible assets, and tax assets. Technology infrastructure assets, which are included in property and equipment, net, net additions, and the depreciation and amortization expense on these assets, are allocated among the segments based on usage, with the majority allocated to the AWS segment. Usage of technology infrastructure assets by the North America and International segments, and the related allocation of total net additions, can fluctuate on a quarter-to-quarter basis, and is affected by seasonality, peak periods, new product or service offerings, and other factors.
+
+Total segment assets reconciled to consolidated amounts are as follows (in millions):

@@ -1,0 +1,11 @@
+[Company: PINNACLE WEST CAPITAL CORP | Ticker: PNW | Filing: 10-K]
+
+| ASSETS                                               |     | Level 1 |         |     | Level 2 |         |     | Level 3 |         |     | Other |         |     |        |     | Total |           |
+|:-----------------------------------------------------|:----|:--------|--------:|:----|:--------|--------:|:----|:--------|--------:|:----|:------|--------:|:----|:-------|:----|:------|----------:|
+| Cash equivalents                                     |     | $       |      23 |     | $       |       — |     | $       |       — |     | $     |       — |     |        |     | $     |        23 |
+| Risk management activities — derivative instruments: |     |         |         |     |         |         |     |         |         |     |       |         |     |        |     |       |           |
+| Commodity contracts                                  |     |         |       — |     |         |  13,152 |     |         |   7,176 |     |       |  -3,770 |     | -a     |     |       |    16,558 |
+| Nuclear decommissioning trusts:                      |     |         |         |     |         |         |     |         |         |     |       |         |     |        |     |       |           |
+| Equity securities                                    |     |         |  11,859 |     |         |     542 |     |         |       — |     |       |   3,335 |     | -b     |     |       |    15,736 |
+| U.S. commingled equity funds                         |     |         |       — |     |         |       — |     |         |       — |     |       | 423,069 |     | -c     |     |       |   423,069 |
+| U.S. Treasury debt                                   |     |         | 367,396 |     |         |       — |     |         |       — |     |       |       — |     |        |     |       |   367,396 |

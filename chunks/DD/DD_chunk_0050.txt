@@ -1,0 +1,15 @@
+[Company: DuPont de Nemours, Inc. | Ticker: DD | Filing: 10-K]
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS.
+None.
+
+<div align='center'>25</div>
+
+{25}------------------------------------------------
+
+## ITEM 1C. CYBERSECURITY.
+
+#### Risk Management and Strategy
+DuPont has implemented processes for assessing, identifying and managing material risks from cybersecurity threats, which are integrated into the Company’s overall risk management systems and processes.DuPont’s cybersecurity risk management program leverages the National Institute of Standards and Technology (NIST) framework. The Company regularly assesses the threat landscape and takes a holistic view of cybersecurity risks, with a layered cybersecurity strategy based on prevention, detection and containment. The Company has other policies and procedures which directly or indirectly relate to cybersecurity, including those related to remote access monitoring, encryption standards, antivirus protection, multifactor authentication, confidential information and the use of the internet, social media, email and wireless devices. The Company also engages third parties in connection with the assessment of its cybersecurity risk management processes against the NIST framework.
+
+DuPont has dedicated Information Technology security professionals that form the DuPont Cyber Incident Response Team (“DCIRT”). The DCIRT is led by our Chief Information Security Officer (“CISO”) and is responsible for the detection and initial assessment of cybersecurity threats and incidents (collectively, “cyber incidents”), whether internal or experienced by significant third-party service providers, using, among other means, third-party software.The DCIRT classifies detected cyber incidents into one of four categories based on potential impact to the functionality of the affected systems, possible or known information involved and recoverability effort. The classification of a cyber incident is designed to allow rapid prioritization, response and escalation. The CISO and the Chief Information Officer (“CIO”) are alerted as to any detected cyber incident that is potentially significant. Incidents are documented for regular internal reporting processes including notations and considerations of related attacks.

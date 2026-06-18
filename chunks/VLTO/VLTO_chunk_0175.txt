@@ -1,0 +1,14 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+| ($ in millions)                   
+ Year ended December 31, 2025:     |     | Notional Amount Outstanding |     |     | Gain (Loss) Recognized in OCI |     |     | Amounts Reclassified from OCI |   |
+|:----------------------------------|:----|:----------------------------|----:|:----|:------------------------------|----:|:----|:------------------------------|:--|
+| Net investment hedges:            |     |                             |     |     |                               |     |     |                               |   |
+| Cross-currency contracts          |     | $                           | 410 |     | $                             |  -9 |     | $                             | — |
+| Foreign currency denominated debt |     |                             | 584 |     |                               | -70 |     | $                             | — |
+| Total                             |     | $                           | 994 |     | $                             | -79 |     | $                             | — |
+| Year ended December 31, 2024:     |     |                             |     |     |                               |     |     |                               |   |
+| Net investment hedges:            |     |                             |     |     |                               |     |     |                               |   |
+| Foreign currency denominated debt |     | $                           | 513 |     | $                             |  34 |     | $                             | — |
+
+Gains or losses related to the net investment hedges are classified as foreign currency translation adjustments in the schedule of changes in OCI in Note 17, as these items are attributable to the Company’s hedges of its net investment in foreign operations.

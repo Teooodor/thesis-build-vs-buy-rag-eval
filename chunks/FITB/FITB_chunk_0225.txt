@@ -1,0 +1,15 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+| TABLE 49:  Rollforward of Portfolio Nonaccrual Loans and Leases 
+ For the year ended December 31, 2024 ($ in millions)            |     | Commercial |      |     | Residential 
+ Mortgage    |     |     | Consumer |      |     | Total |       |
+|:----------------------------------------------------------------|:----|:-----------|-----:|:----|:------------|----:|:----|:---------|-----:|:----|:------|------:|
+| Balance, beginning of period                                    |     | $          |  326 |     |             | 124 |     |          |  199 |     |       |   649 |
+| Transfers to nonaccrual status                                  |     |            |  591 |     |             |  68 |     |          |  342 |     |       | 1,001 |
+| Transfers to accrual status                                     |     |            |   -2 |     |             | -24 |     |          |  -51 |     |       |   -77 |
+| Transfers to held for sale                                      |     |            |  -13 |     |             |   — |     |          |    — |     |       |   -13 |
+| Loan paydowns/payoffs                                           |     |            | -180 |     |             | -29 |     |          |  -67 |     |       |  -276 |
+| Transfers to OREO                                               |     |            |    — |     |             |  -6 |     |          |  -17 |     |       |   -23 |
+| Charge-offs                                                     |     |            | -267 |     |             |   — |     |          | -178 |     |       |  -445 |
+| Draws/other extensions of credit                                |     |            |    1 |     |             |   4 |     |          |    2 |     |       |     7 |
+| Balance, end of period                                          |     | $          |  456 |     |             | 137 |     |          |  230 |     |       |   823 |

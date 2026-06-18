@@ -1,0 +1,17 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+| Current income tax expense (benefit)        |     | Years Ended December 31, 
+ 2025                     |        |     | 2024 |       |     | 2023 |        |      |
+|:--------------------------------------------|:----|:-------------------------|-------:|:----|:-----|------:|:----|:-----|-------:|-----:|
+| U.S. federal                                |     | $                        |    133 |     | $    |   202 |     | $    |    240 |      |
+| U.S. state and local                        |     |                          |    211 |     |      |   309 |     |      |    490 |      |
+| Non-U.S.                                    |     |                          |  1,243 |     |      |   676 |     |      |    874 |      |
+| Total current income tax expense (benefit)  |     |                          |  1,587 |     |      | 1,188 |     |      |  1,605 |      |
+| Deferred income tax expense (benefit)       |     |                          |        |     |      |       |     |      |        |      |
+| U.S. federal                                |     |                          |   -789 |     |      |   891 |     |      |        | -120 |
+| U.S. state and local                        |     |                          |   -177 |     |      |   101 |     |      |        |  -43 |
+| Non-U.S.                                    |     |                          |   -283 |     |      |   376 |     |      |        | -878 |
+| Total deferred income tax expense (benefit) |     |                          | -1,249 |     |      | 1,368 |     |      | -1,041 |      |
+| Total income tax expense (benefit)          |     | $                        |    338 |     | $    | 2,556 |     | $    |    563 |      |
+
+The Non-U.S. deferred income tax benefit in the year ended December 31, 2023 relates primarily to the release of a valuation allowance in Korea.

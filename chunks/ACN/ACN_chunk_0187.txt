@@ -1,0 +1,14 @@
+[Company: Accenture plc | Ticker: ACN | Filing: 10-K]
+
+| Foreign currency translation                       |     | Fiscal |            | 2025 |     |   |            | 2024 |     |   |            | 2023 |
+|:---------------------------------------------------|:----|:-------|-----------:|:-----|:----|:--|-----------:|:-----|:----|:--|-----------:|:-----|
+| Beginning balance                                  |     | $      | -1,295,743 |      |     | $ | -1,510,632 |      |     | $ | -1,852,320 |      |
+| Foreign currency translation                       |     |        |    242,799 |      |     |   |    215,655 |      |     |   |    349,151 |      |
+| Income tax benefit (expense)                       |     |        |       -750 |      |     |   |      1,376 |      |     |   |        918 |      |
+| Portion attributable to noncontrolling interests   |     |        |     -6,368 |      |     |   |     -2,142 |      |     |   |     -8,381 |      |
+| Foreign currency translation, net of tax           |     |        |    235,681 |      |     |   |    214,889 |      |     |   |    341,688 |      |
+| Ending balance                                     |     |        | -1,060,062 |      |     |   | -1,295,743 |      |     |   | -1,510,632 |      |
+| Defined benefit plans                              |     |        |            |      |     |   |            |      |     |   |            |      |
+| Beginning balance                                  |     |        |   -254,172 |      |     |   |   -226,503 |      |     |   |   -348,771 |      |
+| Actuarial gains (losses)                           |     |        |     74,486 |      |     |   |    -67,860 |      |     |   |    147,499 |      |
+| Pension settlement                                 |     |        |       -437 |      |     |   |     -5,276 |      |     |   |     -9,481 |      |

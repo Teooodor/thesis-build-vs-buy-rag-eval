@@ -1,0 +1,27 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+<div align='center'>62</div>
+
+{63}------------------------------------------------
+
+The following table presents the details of IPR&D by category as of the date of the VMware Merger:
+
+| Description                                                    |     | IPR&D                 
+ (Dollars in millions) |       |     | Percentage of Completion |    |   |     | Estimated Cost to Complete |     |     | Expected Release Date 
+      (By Fiscal Year) |     |    |
+|:---------------------------------------------------------------|:----|:----------------------|------:|:----|:-------------------------|---:|:--|:----|:---------------------------|----:|:----|----------------------:|:----|:---|
+| VMware cloud foundation July 2024 releases                     |     | $                     |   790 |     |                          | 67 | % |     | $                          |  38 |     |                  2024 |     | -a |
+| VMware cloud foundation March 2025 releases                    |     | $                     | 2,900 |     |                          | 58 | % |     | $                          | 185 |     |                  2025 |     | -b |
+| VMware cloud foundation July 2025 releases                     |     | $                     |   750 |     |                          | 43 | % |     | $                          |  65 |     |                  2025 |     | -c |
+| VMware cloud foundation networking and security virtualization |     | $                     |   265 |     |                          | 21 | % |     | $                          |  59 |     |                  2024 |     | -a |
+| Application networking and security                            |     | $                     |    25 |     |                          | 21 | % |     | $                          |  47 |     |                  2024 |     | -a |
+
+____________________________
+
+(a) Released during fiscal year 2024.
+
+(b) $ 1,520million and $ 1,380million were released during fiscal years 2025 and 2024, respectively.
+
+(c) Expected to be released during the first half of the fiscal year ending November 1, 2026.
+
+VMware cloud foundation is a private cloud platform that integrates compute, storage, networking, and management into a single solution and provides license portability. It enables customers to modernize infrastructure and accelerate developer productivity with greater resilience and security.

@@ -1,0 +1,26 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+<div align='center'>219</div>
+
+{225}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, except per share data unless otherwise noted)</div>
+
+Note 12 — Retirement Benefits
+
+The following table provides the components of gross AOCI and Regulatory assets (liabilities) for Exelon that have not been recognized as components of periodic benefit cost as of December 31, 2025 and 2024 for all plans combined:
+
+|                                                   |     | Pension Benefits |  2025 |     |   |  2024 |     | OPEB | 2025 |     |   | 2024 |
+|:--------------------------------------------------|:----|:-----------------|------:|:----|:--|------:|:----|:-----|-----:|:----|:--|-----:|
+| Prior service cost (credit)                       |     | $                |    16 |     | $ |    19 |     | $    |  -28 |     | $ |  -37 |
+| Actuarial loss (gain)                             |     |                  | 4,082 |     |   | 4,029 |     |      | -109 |     |   | -157 |
+| Total                                             |     | $                | 4,098 |     | $ | 4,048 |     | $    | -137 |     | $ | -194 |
+| Total included in AOCI                            |     | $                | 1,060 |     | $ | 1,028 |     | $    |  -10 |     | $ |  -18 |
+| Total included in Regulatory assets (liabilities) |     | $                | 3,038 |     | $ | 3,020 |     | $    | -127 |     | $ | -176 |
+
+Average Remaining Service Period
+
+For pension benefits, Exelon amortizes its unrecognized prior service costs (credits) and certain actuarial (gains) losses, as applicable, based on participants’ average remaining service periods.
+
+For OPEB, Exelon amortizes its unrecognized prior service costs (credits) over participants’ average remaining service period to benefit eligibility age and amortizes certain actuarial (gains) losses over participants’ average remaining service period to expected retirement. The resulting average remaining service periods for pension and OPEB were as follows:

@@ -1,0 +1,12 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+(1) The high and low for each portfolio may have occurred on different trading days than the high and low for the components. Therefore, the amount of portfolio diversification, which is the difference between the total portfolio and the sum of the individual components, is not relevant.
+
+n/a = not applicable
+
+The following graph presents the trading positions portfolio VaR for 2025, corresponding to the data in Table 42.
+
+#### 77Bank of America
+{79}------------------------------------------------
+
+Additional VaR statistics produced within our single VaR model are provided in Table 43 at the same level of detail as in Table 42. Evaluating VaR with additional statistics allows for an increased understanding of the risks in the portfolio, as the historical market data used in the VaR calculation does not necessarily follow a predefined statistical distribution. Table 43 presents average trading VaR statistics at 99 percent and 95 percent confidence levels for 2025 and 2024.

@@ -1,0 +1,10 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+#### 5. Fair Value Measurements
+The Company records its financial instruments, which are principally derivative instruments, at fair value in the Consolidated Balance Sheets. The Company estimates the fair value of its financial instruments using quoted market prices when available and, when not available, valuation models that incorporate market-based inputs, including forward price curves, discount rates, volatilities and counterparty non-performance risk. Nonperformance risk considers the effect of the Company's credit standing on the fair value of liabilities and the effect of the counterparty's credit standing on the fair value of assets. The Company estimates nonperformance risk by analyzing publicly available market information, including a comparison of the yield on debt instruments with credit ratings similar to EQT's or the counterparty's credit rating and the yield on a risk-free instrument.
+
+The Company has categorized its assets and liabilities recorded at fair value into a three-level fair value hierarchy based on the priority of the inputs to the valuation technique. The fair value hierarchy gives the highest priority to quoted prices in active markets for identical assets and liabilities (Level 1) and the lowest priority to unobservable inputs (Level 3). Assets and liabilities that use Level 2 inputs primarily include the Company's swap, collar and option agreements.
+
+Exchange traded commodity swaps have Level 1 inputs. The fair value of the commodity swaps with Level 2 inputs is based on standard industry income approach models that use significant observable inputs, including, but not limited to, NYMEX natural gas forward curves, SOFR-based discount rates, basis forward curves and NGLs forward curves. The Company's collars and options are valued using standard industry income approach option models. The significant observable inputs used by the option pricing models include NYMEX forward curves, natural gas volatilities and SOFR-based discount rates.
+
+The table below summarizes assets and liabilities measured at fair value on a recurring basis.

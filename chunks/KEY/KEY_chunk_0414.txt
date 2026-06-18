@@ -1,0 +1,9 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+| Commodity                                              |     |                   |   — |     |         |    249 |     |         |  — |     |       |    249 |     |                   |   — |     |         |    363 |     |         |  — |     |       |    363 |
+| Credit                                                 |     |                   |   — |     |         |      — |     |         |  — |     |       |      — |     |                   |   — |     |         |      — |     |         |  — |     |       |      — |
+| Other                                                  |     |                   |   — |     |         |      7 |     |         |  1 |     |       |      8 |     |                   |   — |     |         |     15 |     |         |  — |     |       |     15 |
+| Derivative assets                                      |     |                   |  39 |     |         |    435 |     |         | -2 |     |       |    472 |     |                   |  93 |     |         |    523 |     |         | -4 |     |       |    612 |
+| Netting adjustments(b)                                 |     |                   |   — |     |         |      — |     |         |  — |     |       |   -297 |     |                   |   — |     |         |      — |     |         |  — |     |       |   -363 |
+| Total derivative assets                                |     |                   |  39 |     |         |    435 |     |         | -2 |     |       |    175 |     |                   |  93 |     |         |    523 |     |         | -4 |     |       |    249 |
+| Total assets on a recurring basis at fair value        |     | $                 |  39 |     | $       | 41,241 |     | $       | 12 |     | $     | 41,078 |     | $                 |  93 |     | $       | 39,606 |     | $       |  8 |     | $     | 39,415 |

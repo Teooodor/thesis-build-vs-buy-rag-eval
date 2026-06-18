@@ -1,0 +1,21 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+Quantitative Disclosure GM Financial measures the sensitivity of its net interest income to changes in interest rates by using interest rate scenarios that assume a hypothetical, instantaneous parallel shift of one hundred basis points in all interest rates across all maturities, as well as a base case that assumes that rates perform at the current market forward curve. However, interest rate changes are rarely instantaneous or parallel and rates could move more or less than the one percentage point assumed in GM Financial's analysis. Therefore, the actual impact to net interest income could be higher or lower than the results detailed in the table below. These interest rate scenarios are purely hypothetical and do not represent GM Financial's view of future interest rate movements.
+
+<div align='center'>48</div>
+
+{51}------------------------------------------------
+
+#### GENERAL MOTORS COMPANY AND SUBSIDIARIES
+At December 31, 2025 and 2024, GM Financial was asset-sensitive, meaning that more assets than liabilities were expected to reprice within the next 12 months. During a period of rising interest rates, the interest earned on assets would increase more than the interest paid on liabilities, which would initially increase net interest income. During a period of falling interest rates, net interest income would be expected to initially decrease.
+
+The following table presents GM Financial's net interest income sensitivity to interest rate movement:
+
+|                                                                      |     | Years Ended December 31, | 2025 |     |   | 2024 |
+|:---------------------------------------------------------------------|:----|:-------------------------|-----:|:----|:--|-----:|
+| One hundred basis points instantaneous increase in interest rates    |     | $                        |  4.0 |     | $ |  5.6 |
+| One hundred basis points instantaneous decrease in interest rates(a) |     | $                        | -4.0 |     | $ | -5.6 |
+
+__________
+
+(a) Net interest income sensitivity given a one hundred basis point decrease in interest rates requires an assumption of negative interest rates in markets where existing interest rates are below one percent.

@@ -1,0 +1,17 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+| Citizens Financial Group, Inc. | 135 |
+
+{136}------------------------------------------------
+
+Mortgage Servicing Rights
+
+MSRs do not trade in an active market with readily observable prices and, therefore, are classified as Level 3 since their valuation utilizes significant unobservable inputs. The fair value is determined using a discounted cash flow model, which includes assumptions associated with weighted-average life, prepayment speed, and weighted-average option adjusted spread. The underlying assumptions and estimated values are corroborated by values received from independent third parties based on their review of the servicing portfolio and comparisons to market transactions. Refer to Note 6 for more information.
+
+Derivatives
+
+The Company’s interest rate derivatives are traded in OTC markets where quoted market prices are not readily available. Fair value is determined through models that primarily use market observable inputs, such as swap rates and yield curves. These pricing models determine the sum of each instrument’s fixed and variable cash flows, which are then discounted using an appropriate yield curve to arrive at the fair value of each derivative instrument. The pricing models do not contain a high level of subjectivity as the methodologies used do not require significant judgment. Certain adjustments that market participants would make to the modeled price when pricing each instrument are also considered, including a credit valuation adjustment that reflects the credit quality of the derivative counterparty. The effect of exposure to a particular counterparty’s credit is incorporated by netting their derivative contracts with the available collateral and calculating a credit valuation adjustment on the basis of the net position with the counterparty where permitted. This adjustment requires judgment on behalf of Company management but is not material to the total fair value of the interest rate derivative portfolio . Therefore, interest rate derivatives are classified as Level 2 in the fair value hierarchy.
+
+The fair value of commodity derivatives uses the mid-point of market observable quoted prices as an input into the fair value model. These observed market prices, combined with other market observed inputs to derive the fair value of the instrument, classifies the commodity derivative as a Level 2 instrument.
+
+The fair value of foreign exchange derivatives uses the mid-point of daily quoted currency spot prices. The valuation model estimates fair value based on these quoted prices along with interest rate yield curves and forward currency rates. Foreign exchange derivatives are classified as Level 2 in the fair value hierarchy since all of these inputs are observable in the market.

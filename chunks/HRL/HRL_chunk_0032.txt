@@ -1,0 +1,27 @@
+[Company: HORMEL FOODS CORP /DE/ | Ticker: HRL | Filing: 10-K]
+
+## Item 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+## Item 1C. CYBERSECURITY
+
+#### Risk Management and Strategy
+As a global organization, the Company’s information systems are subject to various risks, including, but not limited to risks associated with ransomware, system disruption, data theft, unauthorized access to information, and misuse of data. To identify, address, and mitigate these risks, the Company has developed and maintains a cybersecurity program. The Company’s cybersecurity program is informed by the National Institute of Standards and Technology (NIST) Cybersecurity Framework and the Company’s Enterprise Risk Management (ERM) process and relies on internal and external expertise.
+
+Integration with ERM Processes
+
+The Company maintains an ERM program with a governance structure that is designed to identify, assess, prioritize, and mitigate risks across the organization. The ERM Executive Committee, comprised of the Company’s senior leadership team, has the ultimate responsibility for managing the identification of the key risks facing the Company and meets regularly to discuss the Company’s approach to mitigating those risks. Through the ERM process, cybersecurity has been identified as an important risk facing the Company. As a result, the cybersecurity program is an important component of the Company’s ERM processes.
+
+In addition to discussing the cybersecurity program at ERM Executive Committee meetings, members of the ERM Executive Committee participate in the cybersecurity incident response process. This process includes a governance model and procedures for identifying, categorizing, containing, and responding to cybersecurity incidents. As a component of the cybersecurity incident response process, the Company periodically conducts attack simulations and exercises and has used third parties to support this work. The Company also maintains business continuity and disaster recovery plans to prepare for potential technology disruptions and to better position the Company to recover from any cybersecurity incident. The Company’s Disclosure Committee also includes members of the ERM Executive Committee, helping to ensure timely analysis of potential disclosure obligations relating to cybersecurity events.
+
+<div align='center'>13</div>
+
+{13}------------------------------------------------
+
+Cybersecurity Program Components
+
+The Company’s cybersecurity program includes a focus on governance, processes, technology, and people. Components of the program include the following:
+
+• Investments in security technology, such as vulnerability management tools, malicious software protection, email security, and around-the-clock monitoring;
+
+• Regular monitoring and updating of the Company’s IT infrastructure, to respond to the dynamic cybersecurity threat environment;

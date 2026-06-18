@@ -1,0 +1,21 @@
+[Company: MOSAIC CO | Ticker: MOS | Filing: 10-K]
+
+| Type of Lease Asset or Liability 
+ Operating Leases                 |     | December 31,  
+ 2025          
+ (in millions) |       |     | 2024 |       |     | Balance Sheet Classification            |
+|:---------------------------------|:----|:--------------|------:|:----|:-----|------:|:----|:----------------------------------------|
+| Right-of-use assets              |     | $             | 223.6 |     | $    | 220.0 |     | Other assets                            |
+| Lease liabilities:               |     |               |       |     |      |       |     |                                         |
+| Short-term                       |     |               |  59.6 |     |      |  43.9 |     | Accrued liabilities                     |
+| Long-term                        |     |               | 166.0 |     |      | 181.2 |     | Other noncurrent liabilities            |
+| Total                            |     | $             | 225.6 |     | $    | 225.1 |     |                                         |
+| Finance Leases                   |     |               |       |     |      |       |     |                                         |
+| Right-of-use assets:             |     |               |       |     |      |       |     |                                         |
+| Gross assets                     |     | $             | 532.6 |     | $    | 452.0 |     |                                         |
+| Less: accumulated depreciation   |     |               | 249.3 |     |      | 205.3 |     |                                         |
+| Net assets                       |     | $             | 283.3 |     | $    | 246.7 |     | Property, plant and equipment, net      |
+| Lease liabilities:               |     |               |       |     |      |       |     |                                         |
+| Short-term                       |     | $             |  32.1 |     | $    |  30.6 |     | Current maturities of long-term debt    |
+| Long-term                        |     |               | 143.9 |     |      | 114.2 |     | Long-term debt, less current maturities |
+| Total                            |     | $             | 176.0 |     | $    | 144.8 |     |                                         |

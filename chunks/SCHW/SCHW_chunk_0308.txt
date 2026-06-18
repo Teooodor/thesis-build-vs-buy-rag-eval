@@ -1,0 +1,18 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+| December 31, 2025                |     | Gross       
+ Assets/     
+ Liabilities |        |     | Gross Amounts Offset in the Consolidated 
+ Balance Sheets                           
+ Counterparty                             
+ Offsetting                               |   |     | Net Amounts Presented in the Consolidated 
+ Balance Sheets                            
+ Collateral                                |        |     | Gross Amounts Not Offset in the 
+ Consolidated Balance Sheets     |        |     |   |         |     |    |     | Net    
+ Amount |     |
+|:---------------------------------|:----|:------------|-------:|:----|:-----------------------------------------|:--|:----|:------------------------------------------|-------:|:----|:--------------------------------|-------:|:----|:--|--------:|:----|---:|:----|:-------|----:|
+| Assets                           |     |             |        |     |                                          |   |     |                                           |        |     |                                 |        |     |   |         |     |    |     |        |     |
+| Resale agreements                |     | $           | 16,901 |     | $                                        | — |     | $                                         | 16,901 |     | $                               |      — |     | $ | -16,901 |     | -1 |     | $      |   — |
+| Securities borrowed              |     |             |  4,797 |     |                                          | — |     |                                           |  4,797 |     |                                 | -3,069 |     |   |  -1,677 |     |    |     |        |  51 |
+| Interest rate swaps(2)           |     |             |      1 |     |                                          | — |     |                                           |      1 |     |                                 |      — |     |   |       — |     | -3 |     |        |   1 |
+| Total                            |     | $           | 21,699 |     | $                                        | — |     | $                                         | 21,699 |     | $                               | -3,069 |     | $ | -18,578 |     |    |     | $      |  52 |

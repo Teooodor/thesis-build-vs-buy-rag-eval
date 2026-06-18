@@ -1,0 +1,21 @@
+[Company: AUTOMATIC DATA PROCESSING INC | Ticker: ADP | Filing: 10-K]
+
+◦ Testing the mathematical accuracy of the Company’s calculation of the weighted average cost of capital.
+
+◦ Developing a range of independent estimates and compared to the weighted average cost of capital selected by management.
+
+• We evaluated management’s ability to accurately forecast future revenue and operating margin by comparing actual results to management’s historical forecasts. Due to the limited historical data for the next-gen platform, we evaluated the reasonableness of management’s revenue and operating margin forecasts by comparing the forecasts to (1) the historical operating results of the Company’s similar existing platforms, (2) the limited operating results to date of the next-gen platform, (3) internal communications to management and the board of directors, and (4) external communications made by management to analysts and investors.
+
+Client Funds Obligations - Refer to Note 5 to the financial statements
+
+Critical Audit Matter Description
+
+Client funds obligations represent the Company's contractual obligations to remit funds to satisfy clients' payroll, tax and other payee payment obligations and are recorded as a liability at the time that the Company impounds funds from clients (i.e., money movement). The Company has reported client funds obligations as a current liability in the consolidated financial statements totaling $ 31,343.3million as of June 30, 2025. This money movement activity involves significant amounts of client funds being impounded and remitted to third parties and results in a high volume of transactions.
+
+To validate the accuracy and completeness of the client funds obligations reported as of period end, the Company performs complex data extracts in order to reconcile the transactional data to the client funds obligations and funds held for clients balances reported at period end. Given the significant volume of data used in the reconciliation, the complexity of the data extraction, and the reconciliation of the data extracts to the client funds obligations balance reported, auditing the client funds obligations is complex and requires the involvement of data specialists to independently reperform the reconciliation and assist with testing of the completeness and accuracy of client funds obligations reported as of period end, including identifying the manual adjustments identified in management’s reconciliation process.
+
+How the Critical Audit Matter Was Addressed in the Audit
+
+Our audit procedures related to the Company's client funds obligations included the following, among others:
+
+• We tested the effectiveness of general information technology controls over the applications relevant to the money movement reconciliation process.

@@ -1,0 +1,28 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+Performance Stock Units
+
+Performance stock units (“PSUs”) generally vest over a three-yearperiod from the grant date and include both a service and performance component. Beginning in 2025, the Company added a market component to PSUs based on relative total shareholder return (total shareholder return for the Company compared with total shareholder return of a peer group). PSUs are recognized when performance conditions are probable of being achieved. Certain of these PSUs could ultimately vest at up to 250% of the target award depending on the achievement of the performance and market criteria. The Company determines the fair value of PSUs based on the closing price of its common stock on the date of grant. The Company uses the Monte Carlo model to estimate the probability of satisfying the market condition.
+
+<div align='center'>65</div>
+
+{65}------------------------------------------------
+
+Activity for PSUs is as follows:
+
+|                                     |     | Number |         |     | Weighted   
+ Average    
+ Fair Value |        |
+|:------------------------------------|:----|:-------|--------:|:----|:-----------|-------:|
+| Outstanding at December 31, 2024    |     |        | 236,772 |     | $          | 205.74 |
+| Granted                             |     |        | 119,459 |     | $          | 299.58 |
+| Vested                              |     |        | -83,216 |     | $          | 239.48 |
+| Performance adjustment(1)           |     |        |  33,742 |     | $          | 272.27 |
+| Forfeited                           |     |        | -99,907 |     | $          | 226.81 |
+| Outstanding at December 31, 2025(2) |     |        | 206,850 |     | $          | 241.67 |
+
+(1) Represents the adjustment to awards granted in 2022 for the three-yearperformance cycle award period ended 2024, based on the actual performance achievement of 169%. These shares vested in February 2025 .
+
+(2) Based on 200% achievement of the performance metrics, 53thousand shares of Insulet were earned for awards that were granted in 2023 for the performance period ended December 31, 2025. These shares vest in February 2026.
+
+The weighted-average assumptions used in the Monte Carlo model for PSUs granted were:

@@ -1,0 +1,17 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+| Pension Assets                                         |     | Fixed Income |    |     | Equities |   |     | Private Equity |   |     | Total |    |
+|:-------------------------------------------------------|:----|:-------------|---:|:----|:---------|--:|:----|:---------------|:--|:----|:------|---:|
+| Balance as of January 1, 2024                          |     | $            |  9 |     | $        | 1 |     | $              | — |     | $     | 10 |
+| Actual return on plan assets:                          |     |              |    |     |          |   |     |                |   |     |       |    |
+| Relating to assets still held as of the reporting date |     |              | -1 |     |          | — |     |                | — |     |       | -1 |
+| Purchases, sales and settlements:                      |     |              |    |     |          |   |     |                |   |     |       |    |
+| Purchases                                              |     |              |  2 |     |          | — |     |                | — |     |       |  2 |
+| Level 3 transfers in                                   |     |              |  6 |     |          | — |     |                | — |     |       |  6 |
+| Balance as of December 31, 2024                        |     | $            | 16 |     | $        | 1 |     | $              | — |     | $     | 17 |
+
+_
+
+Valuation Techniques Used to Determine Fair Value
+
+The techniques used to fair value the pension and OPEB assets invested in cash equivalents are the same as the valuation techniques used to determine the fair value of financial assets. See Cash Equivalents in Note 15 — Fair Value of Financial Assets and Liabilities for further information. Below outlines the techniques used to fair value the pension and OPEB assets invested in equities, fixed income, derivative instruments, private credit, private equity, real estate, and hedge funds.

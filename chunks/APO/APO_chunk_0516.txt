@@ -1,0 +1,27 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+The following is a summary of the gains (losses) excluded from the assessment of hedge effectiveness that were recognized in OCI :
+
+|                           | (In millions) | Years ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------------------|:--------------|:-------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Foreign currency forwards |               | $                        |   48 |     | $ |  -23 |     | $ |  -45 |
+| Foreign currency swaps    |               |                          |   34 |     |   |  -29 |     |   | -187 |
+
+<div align='center'>188</div>
+
+{188}------------------------------------------------
+
+#### APOLLO GLOBAL MANAGEMENT, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Net Investment Hedges
+
+Athene uses foreign currency forwards to hedge the foreign currency exchange rate risk of its investments in subsidiaries that have a reporting currency other than the U.S. dollar. Hedge effectiveness is assessed based on the changes in forward rates. During the years ended December 31, 2025, 2024 and 2023, these derivatives had losses of $ 15million , gains of $ 3million and losses of $ 4million, respectively. These derivatives are included in foreign currency translation and other adjustments on the consolidated statements of comprehensive income (loss). As of December 31, 2025 and 2024, the cumulative foreign currency translations recorded in AOCI related to these net investment hedges were gains of $ 14million and $ 29million, respectively. During the years ended December 31, 2025, 2024 and 2023, there were no amounts deemed ineffective.
+
+Derivatives Not Designated as Hedges
+
+Equity options
+
+Athene uses equity indexed options to economically hedge indexed annuity products that guarantee the return of principal to the policyholder and credit interest based on a percentage of the gain in a specified market index, including the S&P 500 and other bespoke indices. To hedge against adverse changes in equity indices, Athene enters into contracts to buy equity indexed options. The contracts are net settled in cash based on differentials in the indices at the time of exercise and the strike price.
+
+Futures

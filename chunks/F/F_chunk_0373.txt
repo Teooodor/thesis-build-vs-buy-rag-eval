@@ -1,0 +1,20 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+Property and equipment are depreciated primarily using the straight-line method over the estimated useful life of the asset. Useful lives range from 3years to 40years. The estimated useful lives generally are 14.5years for machinery and equipment, 8years for software, 30years for land improvements, and 40years for buildings. Tooling generally is amortized over the expected life of a product program using a straight-line method.
+
+Net property at December 31 was as follows (in millions):
+
+|                                            |     |   |    2024 |     |   |    2025 |
+|:-------------------------------------------|:----|:--|--------:|:----|:--|--------:|
+| Land                                       |     | $ |     360 |     | $ |     408 |
+| Buildings and land improvements            |     |   |  13,912 |     |   |  15,305 |
+| Machinery, equipment, and other            |     |   |  40,765 |     |   |  41,056 |
+| Software                                   |     |   |   5,694 |     |   |   6,017 |
+| Construction in progress                   |     |   |   6,240 |     |   |   4,094 |
+| Total land, plant and equipment, and other |     |   |  66,971 |     |   |  66,880 |
+| Accumulated depreciation                   |     |   | -33,525 |     |   | -36,305 |
+| Net land, plant and equipment, and other   |     |   |  33,446 |     |   |  30,575 |
+| Tooling, net of amortization               |     |   |   8,482 |     |   |   6,713 |
+| Total                                      |     | $ |  41,928 |     | $ |  37,288 |
+
+Property-related expenses, excluding net investment in operating leases, for the years ended December 31 were as follows (in millions):

@@ -1,0 +1,15 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+| Table 20 - Information on Asset Liability Management Instruments 
+ (dollar amounts in millions)                                     
+ At December 31, 2025                                             
+ Asset conversion swaps                                           
+ Securities (1):                                                  |     | Notional Value |        |     | Weighted-Average Maturity (years) |       |      |     | Fair Value |      |     | Weighted-Average Fixed Rate |      |             |
+|:-----------------------------------------------------------------|:----|:---------------|-------:|:----|:----------------------------------|------:|-----:|:----|:-----------|-----:|:----|:----------------------------|-----:|:------------|
+| Pay Fixed - Receive SOFR                                         |     | $              |  3,987 |     |                                   |  3.92 |      |     | $          |  130 |     |                             | 2.48 | %           |
+| Pay Fixed - Receive SOFR - forward-starting (2)                  |     |                |  1,160 |     |                                   | 12.47 |      |     |            |   44 |     |                             | 3.36 |             |
+| Loans:                                                           |     |                |        |     |                                   |       |      |     |            |      |     |                             |      |             |
+| Receive Fixed - Pay SOFR                                         |     |                | 15,800 |     |                                   |  2.05 |      |     |            |   -2 |     |                             | 3.18 |             |
+| Receive Fixed - Pay SOFR - forward-starting (3)                  |     |                |  2,500 |     |                                   |  4.21 |      |     |            |   -3 |     |                             | 3.30 |             |
+| Liability conversion swaps                                       |     |                |        |     |                                   |       |      |     |            |      |     |                             |      |             |
+| Receive Fixed - Pay SOFR                                         |     |                | 10,599 |     |                                   |  2.97 |      |     |            |  -22 |     |                             | 3.51 |             |

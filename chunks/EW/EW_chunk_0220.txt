@@ -1,0 +1,17 @@
+[Company: Edwards Lifesciences Corp | Ticker: EW | Filing: 10-K]
+
+| 2025                                         |     | Pre-Tax 
+ Amount  |       |     | Tax (Expense) Benefit |      |     | Net of Tax 
+ Amount     |       |
+|:---------------------------------------------|:----|:--------|------:|:----|:----------------------|-----:|:----|:-----------|------:|
+| Prior service credit arising during period   |     | $       |  -0.3 |     | $                     |  1.0 |     | $          |   0.7 |
+| Amortization of prior service credit         |     |         |  -0.8 |     |                       |    — |     |            |  -0.8 |
+| Net prior service cost arising during period |     |         |  -1.1 |     |                       |  1.0 |     |            |  -0.1 |
+| Net actuarial loss arising during period     |     |         |   7.1 |     |                       | -2.1 |     |            |   5.0 |
+| Unrealized pension costs, net                |     | $       |   6.0 |     | $                     | -1.1 |     | $          |   4.9 |
+| 2024                                         |     |         |       |     |                       |      |     |            |       |
+| Prior service credit arising during period   |     | $       |     — |     | $                     | -0.1 |     | $          |  -0.1 |
+| Amortization of prior service credit         |     |         |  -0.8 |     |                       |  0.2 |     |            |  -0.6 |
+| Net prior service cost arising during period |     |         |  -0.8 |     |                       |  0.1 |     |            |  -0.7 |
+| Net actuarial loss arising during period     |     |         |   1.2 |     |                       | -0.4 |     |            |   0.8 |
+| Unrealized pension credits, net              |     | $       |   0.4 |     | $                     | -0.3 |     | $          |   0.1 |

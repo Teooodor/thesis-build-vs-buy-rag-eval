@@ -1,0 +1,19 @@
+[Company: AMEREN CORP | Ticker: AEE | Filing: 10-K]
+
+All gains or losses related to our Level 3 derivative commodity contracts are expected to be recovered or returned through customer rates; therefore, there is no impact to either net income or OCI resulting from changes in the fair value of these instruments.
+
+The following table describes the valuation techniques and significant unobservable inputs utilized for the fair value of our Level 3 power derivative contract assets and liabilities as of December 31, 2025 and 2024:
+
+|      |     | Commodity |     | Fair Value 
+ Assets     |    |     | Liabilities |     |     | Valuation Technique(s) |     | Unobservable Input(a)                                              |     | Range    |     | Weighted Average(b) |
+|:-----|:----|:----------|:----|:-----------|---:|:----|:------------|----:|:----|:-----------------------|:----|:-------------------------------------------------------------------|:----|:---------|:----|--------------------:|
+| 2025 |     | Power(c)  |     | $          | 11 |     | $           | -66 |     | Discounted cash flow   |     | Average forward peak and off-peak pricing – forwards/swaps ($/MWh) |     | 33–72    |     |                  43 |
+|      |     |           |     |            |    |     |             |     |     |                        |     | Nodal basis ($/MWh)                                                |     | -9)–(2   |     |                  -5 |
+| 2024 |     | Power(c)  |     | $          |  6 |     | $           | -53 |     | Discounted cash flow   |     | Average forward peak and off-peak pricing – forwards/swaps ($/MWh) |     | 32–69    |     |                  45 |
+|      |     |           |     |            |    |     |             |     |     |                        |     | Nodal basis ($/MWh)                                                |     | -8) – (2 |     |                  -5 |
+
+(a) Generally, significant increases (decreases) in these inputs in isolation would result in a significantly higher (lower) fair value measurement.
+
+(b) Unobservable inputs were weighted by relative fair value.
+
+(c) Valuations use visible forward prices adjusted for nodal-to-hub basis differentials.

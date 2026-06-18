@@ -1,0 +1,31 @@
+[Company: CrowdStrike Holdings, Inc. | Ticker: CRWD | Filing: 10-K]
+
+We rely on third-party data centers, such as Amazon Web Services, and our own colocation data centers to host and operate our Falcon platform, and any disruption of or interference with our use of these facilities may negatively affect our ability to maintain the performance and reliability of our Falcon platform which could cause our business to suffer.
+
+Our customers depend on the continuous availability of our Falcon platform. We currently host our Falcon platform and serve our customers using a mix of third-party data centers, primarily Amazon Web Services, Inc., or AWS, and our data centers, hosted in colocation facilities. Consequently, we may be subject to service disruptions as well as failures to provide adequate support for reasons that are outside of our direct control. We have experienced, and expect that in the future we may experience interruptions, delays and outages in service and availability from time to time due to a variety of factors, including infrastructure changes, human or software errors, website hosting disruptions and capacity constraints.
+
+The following factors, many of which are beyond our control, can affect the delivery, availability, and the performance of our Falcon platform:
+
+• the development and maintenance of the infrastructure of the internet;
+
+• the performance and availability of third-party providers of cloud infrastructure services, such as AWS, with the necessary speed, data capacity and security for providing reliable internet access and services;
+
+• decisions by the owners and operators of the data centers where our cloud infrastructure is deployed to terminate our contracts, discontinue services to us, shut down operations or facilities, increase prices, change service levels, limit bandwidth, declare bankruptcy or prioritize the traffic of other parties;
+
+• physical or electronic break-ins, acts of war or terrorism, human error or interference (including by disgruntled employees, former employees or contractors) and other catastrophic events;
+
+• cyberattacks, including denial of service attacks, targeted at us, our data centers, or the infrastructure of the internet;
+
+• failure by us to maintain and update our cloud infrastructure to meet our data capacity requirements;
+
+• errors, defects or performance problems in our software, including third-party software incorporated in our software;
+
+• improper deployment or configuration of our solutions;
+
+• the failure of our redundancy systems, in the event of a service disruption at one of our data centers, to provide failover to other data centers in our data center network; and
+
+• the failure of our disaster recovery and business continuity arrangements.
+
+<div align='center'>29</div>
+
+{30}------------------------------------------------

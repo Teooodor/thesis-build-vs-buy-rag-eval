@@ -1,0 +1,12 @@
+[Company: Fortive Corp | Ticker: FTV | Filing: 10-K]
+
+Weighted average assumptions used to determine net periodic pension cost at date of measurement
+
+|                                                                                                                                                                |     | U.S. Pension Plans |     |     |     |      |     |     |     |      |     |     |     | Non-U.S. Pension Plans |     |   |     |      |     |   |     |      |     |   |
+|                                                                                                                                                                |     |               2025 |     |     |     | 2024 |     |     |     | 2023 |     |     |     |                   2025 |     |   |     | 2024 |     |   |     | 2023 |     |   |
+| Discount rate                                                                                                                                                  |     |                    | 5.6 | %   |     |      | 5.1 | %   |     |      | 5.4 | %   |     |                        | 2.5 | % |     |      | 2.7 | % |     |      | 3.5 | % |
+| Expected return on plan assets                                                                                                                                 |     |                    | 5.9 | %   |     |      | 6.5 | %   |     |      | 6.5 | %   |     |                        | 4.0 | % |     |      | 4.1 | % |     |      | 3.8 | % |
+| Rate of compensation increase(a)                                                                                                                               |     |                    |     | N/A |     |      |     | N/A |     |      |     | N/A |     |                        | 2.4 | % |     |      | 2.6 | % |     |      | 2.6 | % |
+| (a)The frozen U.S. pension plans do not use the rate of compensation increase as an input in determining the net periodic pension cost at date of measurement. |     |                    |     |     |     |      |     |     |     |      |     |     |     |                        |     |   |     |      |     |   |     |      |     |   |
+
+The discount rates reflect the market rate on December 31 for high-quality fixed-income investments with maturities corresponding to our benefit obligations and are subject to change each year. Rates appropriate for each plan are determined based on investment grade instruments with maturities approximately equal to the average expected benefit payout under the plan.

@@ -1,0 +1,24 @@
+[Company: ServiceNow, Inc. | Ticker: NOW | Filing: 10-K]
+
+#### 2025 Annual Report11
+{13}------------------------------------------------
+
+# Part I
+
+#### Legal and Contract Operations
+Legal and Contract Operations (“LCO”) products include Contract Management Pro and Legal Service Delivery, which supports contract management and legal request handling, respectively. Contract Management Pro is designed to work across contract types and departments, integrating with other ServiceNow products to connect legal, procurement, sales and related functions. These integrations help standardize processes, enhance visibility, improve collaboration and reduce contract review time. Legal Service Delivery is designed to centralize intake and tracking of legal matters through automated workflows, replacing fragmented email-based processes. LCO products can also automate responses to frequently asked questions and provide dashboards and reporting to help anticipate demand and allocate resources.
+
+Now Assist and AI agents for LCO can detect non-standard contract language, recommend pre-approved clauses from a library of acceptable terms, glean contract termination and renewal data to support timely management of contract deadlines, and generate summaries of requests and matters. These tools are intended to improve accuracy, reduce risk and simplify tracking of legal work.
+
+#### Source-to-Pay Operations
+Source-to-Pay Operations (“SPO”) connects organizations’ existing enterprise resource planning and procurement systems to support purchasing, supplier management, performance monitoring and accounts payable processes. These capabilities allow organizations to manage costs, negotiate terms, and onboard suppliers quickly.
+
+Now Assist and AI agents for SPO allow employees to initiate sourcing and procurement requests through conversational AI interactions, and AI agents can pre-fill request details and confirm whether requests comply with organizational spending policies and other protocols.
+
+#### Workplace Service Delivery
+Workplace Service Delivery, or WSD, provides tools for managing workplace services, facilities and real estate. WSD supports functions such as space planning and maintenance, visitor management and wayfinding. Integration with intelligent building systems enables improved space utilization and cost efficiency while maintaining safe and accessible work environments.
+
+Now Assist and AI agents for WSD provides employees with a conversational AI interface to help them handle everyday tasks such as booking reservations, requesting workplace services or managing guest access, without having to navigate multiple systems.
+
+#### 12
+{14}------------------------------------------------

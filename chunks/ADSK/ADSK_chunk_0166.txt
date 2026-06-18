@@ -1,0 +1,19 @@
+[Company: Autodesk, Inc. | Ticker: ADSK | Filing: 10-K]
+
+Revenue Recognition
+
+Autodesk’s revenue is divided into threecategories: subscription revenue, maintenance revenue, and other revenue. Subscription revenue consists of our term-based product subscriptions, cloud service offerings, and flexible enterprise business agreements (“EBAs”). Maintenance revenue consists of renewal fees for existing agreements. Other revenue consists of revenue from consulting and other products and services. Revenue is recognized when control for these offerings is transferred to our customers, in an amount that reflects the consideration we expect to be entitled to in exchange for products and services.
+
+Autodesk’s contracts with customers may include promises to transfer multiple products and services to a customer. Determining whether the products and services are considered distinct performance obligations that should be accounted for separately or as a single performance obligation may require significant judgment. Judgment is required to determine the level of integration and interdependency between individual components of desktop software applications and cloud functionalities. This determination influences whether the desktop software is considered distinct and accounted for separately as a license performance obligation recognized at the time of delivery, or not distinct and accounted for together with the cloud functionalities as a single subscription performance obligation recognized over time.
+
+For product subscriptions and flexible EBA subscriptions in which the desktop software and related cloud functionalities are highly interrelated, the single performance obligation is recognized ratably over the contract term as the subscription is delivered. For subscriptions involving distinct desktop software licenses, the license performance obligation is satisfied when delivered to our customers. For standalone maintenance subscriptions and cloud subscriptions, the performance obligation is
+
+<div align='center'>71</div>
+
+{71}------------------------------------------------
+
+satisfied ratably over the contract term as those services are delivered. For consulting services and Flex, the performance obligation is satisfied over a period of time as those services are delivered.
+
+When an arrangement includes multiple performance obligations which are concurrently delivered and have the same pattern of transfer to the customer (the services transfer to the customer over the contract period), we account for those performance obligations as a single performance obligation.
+
+For contracts with more than one performance obligation, the transaction price is allocated among the performance obligations in an amount that depicts the relative standalone selling price (“SSP”) of each obligation. We establish SSP for most of our products and services based on observable prices when sold separately in similar circumstances or to similar customers. When products or services are not sold separately, we establish SSP based on other observable inputs.

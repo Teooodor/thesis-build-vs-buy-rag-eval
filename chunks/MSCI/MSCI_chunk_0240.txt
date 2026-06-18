@@ -1,0 +1,22 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+|                                                     | (in thousands) | As of | December 31, 
+         2025 |     |   | December 31, 
+         2024 |
+|:----------------------------------------------------|:---------------|:------|-------------:|:----|:--|-------------:|
+| Deferred tax assets:                                |                |       |              |     |   |              |
+| Employee compensation and benefit plans             |                | $     |       48,305 |     | $ |       37,351 |
+| Tax credit carryforwards                            |                |       |       41,770 |     |   |       28,075 |
+| Capitalized expenses                                |                |       |       30,331 |     |   |       70,920 |
+| Lease liabilities                                   |                |       |       29,881 |     |   |       32,330 |
+| Loss carryforwards                                  |                |       |        8,176 |     |   |        7,059 |
+| Other                                               |                |       |       32,682 |     |   |       11,856 |
+| Gross deferred tax assets                           |                |       |      191,145 |     |   |      187,591 |
+| Less: valuation allowance                           |                |       |       -1,382 |     |   |       -4,880 |
+| Total deferred tax assets                           |                | $     |      189,763 |     | $ |      182,711 |
+| Deferred tax liabilities:                           |                |       |              |     |   |              |
+| Intangible assets                                   |                | $     |     -116,164 |     | $ |     -115,877 |
+| Property, equipment and leasehold improvements, net |                |       |      -44,848 |     |   |      -37,542 |
+| Deferred gain                                       |                |       |      -38,124 |     |   |            — |
+| Right of use assets                                 |                |       |      -23,596 |     |   |      -25,247 |
+| Other                                               |                |       |      -14,074 |     |   |       -5,147 |

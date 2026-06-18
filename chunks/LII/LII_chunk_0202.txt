@@ -1,0 +1,17 @@
+[Company: LENNOX INTERNATIONAL INC | Ticker: LII | Filing: 10-K]
+
+Compensation expense for stock appreciation rights is based on the fair value on the date of grant, estimated using the Black-Scholes-Merton valuation model, and is recognized over the service period. We used historical stock price data to estimate the expected volatility. We determined that the recipients of stock appreciation rights can be combined into one employee group that has similar historical exercise behavior and we used our historical pattern of award exercises to estimate the expected life of the awards for the employee group. The risk-free interest rate was based on the zero-coupon U.S. Treasury yield curve with a maturity equal to the expected life of the awards at the time of grant.
+
+<div align='center'>79</div>
+
+{82}------------------------------------------------
+
+The fair value of the stock appreciation rights granted in 2025 and 2024 were estimated on the date of grant using the following assumptions.
+
+|                          |     | 2025 |       |      |     | 2024 |       |      |
+| Expected dividend yield  |     |      |  0.97 |    % |     |      |  1.23 |    % |
+| Risk-free interest rate  |     |      |  4.28 |    % |     |      |  4.05 |    % |
+| Expected volatility      |     |      | 29.95 |    % |     |      | 34.89 |    % |
+| Expected life (in years) |     |      |       | 4.09 |     |      |       | 4.18 |
+
+A summary of our stock appreciation rights as of December 31, 2025, and changes during the year then ended, is presented below (in thousands, except per share data):

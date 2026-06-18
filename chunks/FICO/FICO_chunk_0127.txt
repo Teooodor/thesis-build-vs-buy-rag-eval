@@ -1,0 +1,12 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+<div align='center'>49</div>
+
+{51}------------------------------------------------
+
+We have interest rate risk with respect to our unsecured revolving line of credit. Interest rates on amounts borrowed under the revolving line of credit are based on (i) an adjusted base rate, which is the greatest of (a) the prime rate, (b) the Federal Funds rate plus 0.5%, and (c) the Daily Simple Secured Overnight Financing Rate (“SOFR”) plus 1%, plus, in each case, an applicable margin, (ii) the Daily Simple SOFR plus an applicable margin (or, if such rate is no longer available, a successor benchmark rate determined in accordance with the terms of the credit agreement), or (iii) term SOFR (without a credit spread adjustment) plus an applicable margin (or, if such rate is no longer available, a successor benchmark rate determined in accordance with the terms of the credit agreement). The applicable margin for base rate borrowings and for SOFR borrowings is determined based on our consolidated leverage ratio. The applicable margin for base rate borrowings ranges from 0% to 0.75% per annum and for SOFR borrowings ranges from 1% to 1.75% per annum. A change in interest rates on this variable rate debt impacts the interest incurred and cash flows, but does not impact the fair value of the instrument. As of September 30, 2025, we had $275.0 million in borrowings outstanding under the revolving line of credit at a weighted-average interest rate of 5.423%.
+
+#### Foreign Currency Forward Contracts
+We maintain a program to manage our foreign exchange rate risk on existing foreign-currency-denominated receivable and cash balances by entering into forward contracts to sell or buy foreign currencies. At period end, foreign-currency-denominated receivable and cash balances held by our various reporting entities are remeasured into their respective functional currencies at current market rates. The change in value from this remeasurement is then reported as a foreign exchange gain or loss for that period in our accompanying consolidated statements of income and comprehensive income and the resulting gain or loss on the forward contract mitigates the foreign exchange rate risk of the associated assets. All of our foreign currency forward contracts have maturity periods of less than three months. Such derivative financial instruments are subject to market risk.
+
+The following tables summarize our outstanding foreign currency forward contracts, by currency, at September 30, 2025 and 2024:

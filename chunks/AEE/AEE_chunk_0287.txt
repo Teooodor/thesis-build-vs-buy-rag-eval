@@ -1,0 +1,25 @@
+[Company: AMEREN CORP | Ticker: AEE | Filing: 10-K]
+
+Variable Interest Entities
+
+Variable Interest Entities that are Consolidated
+
+AMF was formed in 2024, for the purpose of issuing and servicing securitized utility tariff bonds related to costs for the accelerated retirement of the Rush Island Energy Center. Ameren Missouri is the primary beneficiary of this entity because it has the power to direct the activities that most significantly impact the economic performance of the entity, as well as the obligation to absorb losses or the right to receive benefits from the entity. The entity is considered a variable interest entity primarily because its equity capitalization is insufficient to support its operations. The entity’s primary assets and liabilities are comprised of regulatory assets related to the unrecovered net plant balance associated with the retired energy center, among other costs, and long-term debt. Ameren and Ameren Missouri consolidate AMF, which Ameren Missouri wholly owns, and both manages and controls the entity’s operating activities. For additional information on the securitization of the Rush Island Energy Center costs, see Note 2 – Rate and Regulatory Matters. For additional information on the securitized tariff bond issuance, see Note 5 – Long-term Debt and Equity Financings.
+
+The following table presents the carrying values of AMF’s assets and liabilities included on Ameren’s and Ameren Missouri’s consolidated balance sheets as of December 31, 2025 :
+
+<div align='center'>100</div>
+
+{104}------------------------------------------------
+
+Table of Contents
+
+|                                         |     |   | 2025 |     |   | 2024 |
+|:----------------------------------------|:----|:--|-----:|:----|:--|-----:|
+| Unbilled revenue(a)                     |     | $ |    2 |     | $ |    — |
+| Other current assets(a)(b)              |     |   |   21 |     |   |    2 |
+| Noncurrent regulatory assets(a)         |     |   |  443 |     |   |  465 |
+| Current maturities of long term debt(c) |     |   |   23 |     |   |   17 |
+| Interest accrued(c)                     |     |   |    6 |     |   |    1 |
+| Current regulatory liabilities(d)       |     |   |   11 |     |   |    — |
+| Long-term debt, net(c)                  |     |   |  426 |     |   |  448 |

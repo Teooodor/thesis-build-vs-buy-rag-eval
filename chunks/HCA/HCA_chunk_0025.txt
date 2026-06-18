@@ -1,0 +1,11 @@
+[Company: HCA Healthcare, Inc. | Ticker: HCA | Filing: 10-K]
+
+Physician Services
+
+Physician services are reimbursed under the Physician Fee Schedule system, under which CMS has assigned a national relative value unit (“RVU”) to most medical procedures and services that reflects the various resources required by a physician to provide the services, relative to all other services. Each RVU is calculated based on a combination of work required in terms of time and intensity of effort for the service, practice expense (overhead) attributable to the service and malpractice insurance expense attributable to the service. These three elements are each modified by a geographic adjustment factor to account for local practice costs and are then aggregated. While RVUs
+
+<div align='center'>10</div>
+
+{10}------------------------------------------------
+
+for various services may change in a given year, any alterations are required by statute to be virtually budget neutral, such that total payments made under the Physician Fee Schedule may not differ by more than $20 million from what payments would have been if adjustments were not made. CMS annually reviews resource inputs for select services as part of the potentially misvalued code initiative. To determine the payment rate for a particular service, the sum of the geographically adjusted RVUs is multiplied by a conversion factor, which is adjusted annually.

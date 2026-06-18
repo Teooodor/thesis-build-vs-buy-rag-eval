@@ -1,0 +1,24 @@
+[Company: Eaton Corp plc | Ticker: ETN | Filing: 10-K]
+
+The timing of revenue recognition, billings and cash collections results in billed accounts receivable, unbilled receivables (revenue recognized exceeds amount billed to the customer), and deferred revenue (advance payments and billings in excess of revenue recognized). Accounts receivable from customers were $ 4,682million and $ 4,079million at December 31, 2025 and 2024, respectively. Amounts are billed as work progresses in accordance with agreed-upon contractual terms, either at periodic intervals or upon achievement of contractual milestones. These assets and liabilities are reported on the Consolidated Balance Sheets on a contract-by-contract basis at the end of each reporting period. Unbilled receivables were $ 759million and $ 330million at December 31, 2025 and 2024, respectively, and are recorded in Prepaid expenses and other current assets. The increase in unbilled receivables reflects higher revenue recognized and not yet billed from increased business activity in 2025, higher revenue recognized over time in 2025, and unbilled receivables associated with the Fibrebond acquisition.
+
+<div align='center'>41</div>
+
+{43}------------------------------------------------
+
+Changes in the deferred revenue liabilities are as follows:
+
+| (In millions)                              |     | Deferred Revenue |        |
+|:-------------------------------------------|:----|:-----------------|-------:|
+| Balance at January 1, 2024                 |     | $                |    626 |
+| Customer deposits and billings             |     |                  |  2,719 |
+| Revenue recognized in the period           |     |                  | -2,712 |
+| Translation                                |     |                  |    -15 |
+| Balance at December 31, 2024               |     | $                |    618 |
+| Customer deposits and billings             |     |                  |  4,074 |
+| Revenue recognized in the period           |     |                  | -3,854 |
+| Deferred revenue from business acquisition |     |                  |     73 |
+| Translation                                |     |                  |     12 |
+| Balance at December 31, 2025               |     | $                |    923 |
+
+Deferred revenue liabilities of $ 899million and $ 602million as of December 31, 2025 and 2024, respectively, were included in Other current liabilities on the Consolidated Balance Sheets with the remaining balance presented in Other noncurrent liabilities.

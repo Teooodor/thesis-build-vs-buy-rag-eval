@@ -1,0 +1,27 @@
+[Company: Hilton Worldwide Holdings Inc. | Ticker: HLT | Filing: 10-K]
+
+<div align='center'>93</div>
+
+{94}------------------------------------------------
+
+#### Note 16: Earnings Per Share
+The following table presents the calculation of basic and diluted earnings per share ("EPS"):
+
+|                                                |     | Year Ended December 31,                
+ 2025                                   |       |     | 2024 |       |     | 2023 |       |
+|:-----------------------------------------------|:----|:---------------------------------------|------:|:----|:-----|------:|:----|:-----|------:|
+|                                                |     | -in millions, except per share amounts |       |     |      |       |     |      |       |
+| Basic EPS:                                     |     |                                        |       |     |      |       |     |      |       |
+| Numerator:                                     |     |                                        |       |     |      |       |     |      |       |
+| Net income attributable to Hilton stockholders |     | $                                      | 1,457 |     | $    | 1,535 |     | $    | 1,141 |
+| Denominator:                                   |     |                                        |       |     |      |       |     |      |       |
+| Weighted average shares outstanding            |     |                                        |   236 |     |      |   248 |     |      |   262 |
+| Basic EPS                                      |     | $                                      |  6.18 |     | $    |  6.20 |     | $    |  4.36 |
+| Diluted EPS:                                   |     |                                        |       |     |      |       |     |      |       |
+| Numerator:                                     |     |                                        |       |     |      |       |     |      |       |
+| Net income attributable to Hilton stockholders |     | $                                      | 1,457 |     | $    | 1,535 |     | $    | 1,141 |
+| Denominator:                                   |     |                                        |       |     |      |       |     |      |       |
+| Weighted average shares outstanding(1)         |     |                                        |   238 |     |      |   250 |     |      |   264 |
+| Diluted EPS(1)                                 |     | $                                      |  6.12 |     | $    |  6.14 |     | $    |  4.33 |
+
+____________

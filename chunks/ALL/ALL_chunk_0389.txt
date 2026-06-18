@@ -1,0 +1,10 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+|                                                                                                                                      | ($ in millions) |   | December 31, 2025 |     |   | December 31, 2024 |
+|:-------------------------------------------------------------------------------------------------------------------------------------|:----------------|:--|------------------:|:----|:--|------------------:|
+| Gross liability fair value of contracts containing credit-risk-contingent features                                                   |                 | $ |                16 |     | $ |                 1 |
+| Gross asset fair value of contracts containing credit-risk-contingent features and subject to MNAs                                   |                 |   |                -2 |     |   |                -1 |
+| Collateral posted under MNAs for contracts containing credit-risk-contingent features                                                |                 |   |               -14 |     |   |                 — |
+| Maximum amount of additional exposure for contracts with credit-risk-contingent features if all features were triggered concurrently |                 | $ |                 — |     | $ |                 — |
+
+Credit derivatives - selling protection A credit default swap (“CDS”) is a derivative instrument, representing an agreement between two parties to exchange the credit risk of a specified entity (or a group of entities), or an index based on the credit risk of a group of entities (all commonly referred to as the “reference entity” or a portfolio of “reference entities”), in return for a periodic premium. In selling protection, CDS are used to replicate fixed income securities and to complement the cash market when credit exposure to certain issuers is not available or when the derivative alternative is less expensive than the cash market alternative. CDS typically have a five-year term.

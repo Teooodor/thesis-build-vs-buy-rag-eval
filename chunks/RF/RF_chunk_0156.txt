@@ -1,0 +1,31 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+<div align='center'>58</div>
+
+{58}------------------------------------------------
+
+Table of Contents
+
+The following table shows the distribution of those loans with maturities greater than one year between predetermined and variable interest rate loans as of December 31, 2025.
+
+#### Table 10- Loan Distribution by Rate Type
+|                                                    |     | Predetermined 
+ Rate          
+ (In millions) |        |     | Variable 
+ Rate(1)  |        |
+|:---------------------------------------------------|:----|:--------------|-------:|:----|:---------|-------:|
+| Commercial and industrial                          |     | $             | 13,264 |     | $        | 27,403 |
+| Commercial real estate mortgage—owner-occupied     |     |               |  2,542 |     |          |  1,964 |
+| Commercial real estate construction—owner-occupied |     |               |    153 |     |          |    103 |
+| Total commercial                                   |     |               | 15,959 |     |          | 29,470 |
+| Commercial investor real estate mortgage           |     |               |    195 |     |          |  3,365 |
+| Commercial investor real estate construction       |     |               |      5 |     |          |  1,471 |
+| Total investor real estate                         |     |               |    200 |     |          |  4,836 |
+| Residential first mortgage                         |     |               | 15,813 |     |          |  3,939 |
+| Home equity lines                                  |     |               |      — |     |          |  3,065 |
+| Home equity loans                                  |     |               |  2,320 |     |          |      — |
+| Other consumer                                     |     |               |  5,370 |     |          |    233 |
+| Total consumer                                     |     |               | 23,503 |     |          |  7,237 |
+|                                                    |     | $             | 39,662 |     | $        | 41,543 |
+
+_________

@@ -1,0 +1,28 @@
+[Company: FIRSTENERGY CORP | Ticker: FE | Filing: 10-K]
+
+78
+
+{85}------------------------------------------------
+
+The approximate effects on 2026 pension and OPEB net periodic benefit costs and the 2025 benefit obligation from changes in key assumptions are as follows:
+
+<div align='center'>Approximate Effect on 2026 Net Periodic Benefit Costs from Changes in Key Assumptions</div>
+
+| Assumption                     |     | Change             |     | Pension       
+ (In millions) |     |     |     | OPEB |    |     | Total |     |
+|:-------------------------------|:----|:-------------------|:----|:--------------|----:|:----|:----|:-----|---:|:----|:------|----:|
+| Discount rate                  |     | Change by 0.25%(1) |     | $             | 192 |     |     | $    |  7 |     | $     | 199 |
+| Expected return on plan assets |     | Change by 0.25%    |     | $             |  14 |     |     | $    |  2 |     | $     |  16 |
+| Health care trend rate         |     | Change by 1.0%     |     |               |     | N/A |     | $    | 10 |     | $     |  10 |
+
+(1) Assumes a parallel shift in yield curve.
+
+<div align='center'>Approximate Effect on December 31, 2025 Benefit Obligation from Changes in Key Assumptions</div>
+
+| Assumption             |     | Change             |     | Pension       
+ (In millions) |     |     |     | OPEB |    |     | Total |     |
+|:-----------------------|:----|:-------------------|:----|:--------------|----:|:----|:----|:-----|---:|:----|:------|----:|
+| Discount rate          |     | Change by 0.25%(1) |     | $             | 194 |     |     | $    |  8 |     | $     | 202 |
+| Health care trend rate |     | Change by 1.0%     |     |               |     | N/A |     | $    | 10 |     | $     |  10 |
+
+(1) Assumes a parallel shift in yield curve.

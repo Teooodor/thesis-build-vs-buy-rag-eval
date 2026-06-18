@@ -1,0 +1,21 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+<div align='center'>123</div>
+
+{123}------------------------------------------------
+
+#### Income Tax Expense
+|                          |     | Year ended December 31, |     | Favorable (Unfavorable) |      2025 |     |   |      2024 |     |   | $ Change |     |     |
+|:-------------------------|:----|:------------------------|:----|:------------------------|----------:|:----|:--|----------:|:----|:--|---------:|:----|----:|
+| Income before taxes      |     |                         |     | $                       | 1,286,893 |     | $ | 1,275,352 |     | $ |   11,541 |     |  1% |
+| Less: Income tax expense |     |                         |     |                         |   198,535 |     |   |   164,617 |     |   |  -33,918 |     | -21 |
+| Net income               |     |                         |     | $                       | 1,088,358 |     | $ | 1,110,735 |     |   |  -22,377 |     |  -2 |
+
+The increase in income tax expense was primarily attributable to higher pre-tax income allocable to AMC and higher entity level taxes in foreign and local jurisdictions for the year ended December 31, 2025 compared to the prior year .
+
+The allocation of taxable income is also sensitive to any changes in weighted average daily ownership as the income attributed to redeemable and non-controlling interests is generally passed through to partners and not subject to corporate income taxes. The following table summarizes weighted average daily ownership:
+
+|                                 |     | Year ended December 31, |     |     |  2025 |   |     |     |  2024 |   |
+|:--------------------------------|:----|:------------------------|:----|:----|------:|:--|:----|:----|------:|:--|
+| AMC common stockholders         |     |                         |     |     | 66.95 | % |     |     | 63.61 | % |
+| Non-controlling AOG unitholders |     |                         |     |     | 33.05 |   |     |     | 36.39 |   |

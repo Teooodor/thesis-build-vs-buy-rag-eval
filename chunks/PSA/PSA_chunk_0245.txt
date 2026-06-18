@@ -1,0 +1,15 @@
+[Company: Public Storage | Ticker: PSA | Filing: 10-K]
+
+| Accumulated depreciation:                                          |     |                         |             |     |   |             |     |   |            |
+| Beginning balance                                                  |     |                         | -10,426,186 |     |   |  -9,423,974 |     |   | -8,554,155 |
+| Depreciation expense                                               |     |                         |  -1,046,039 |     |   |  -1,002,212 |     |   |   -881,255 |
+| Transfers, dispositions and retirements                            |     |                         |       4,171 |     |   |           — |     |   |     11,436 |
+| Ending balance                                                     |     |                         | -11,468,054 |     |   | -10,426,186 |     |   | -9,423,974 |
+| Construction in process:                                           |     |                         |             |     |   |             |     |   |            |
+| Beginning balance                                                  |     |                         |     308,101 |     |   |     345,453 |     |   |    372,992 |
+| Costs incurred to develop and expand real estate facilities        |     |                         |     302,214 |     |   |     307,650 |     |   |    356,788 |
+| Acquisitions                                                       |     |                         |           — |     |   |           — |     |   |      2,922 |
+| Transfer to Other Assets                                           |     |                         |      -7,026 |     |   |           — |     |   |    -12,666 |
+| Write-off of cancelled projects                                    |     |                         |         -72 |     |   |      -1,634 |     |   |    -11,721 |
+| Developed or expanded facilities opened for operation              |     |                         |    -408,862 |     |   |    -343,368 |     |   |   -362,862 |
+| Ending balance                                                     |     |                         |     194,355 |     |   |     308,101 |     |   |    345,453 |

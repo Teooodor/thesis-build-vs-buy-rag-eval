@@ -1,0 +1,10 @@
+[Company: SYSCO CORP | Ticker: SYY | Filing: 10-K]
+
+|                             |     | Jun. 28, 2025        |     |     |                        |   |     |                         |    |     |            |     |     |                                  |    |     |                                 |     |
+|:----------------------------|:----|:---------------------|----:|:----|:-----------------------|--:|:----|:------------------------|---:|:----|:-----------|----:|:----|:---------------------------------|---:|:----|:--------------------------------|----:|
+|                             |     | Amortized Cost Basis |     |     | Gross Unrealized Gains |   |     | Gross Unrealized Losses |    |     | Fair Value |     |     | Short-Term Marketable Securities |    |     | Long-Term Marketable Securities |     |
+|                             |     | -In millions         |     |     |                        |   |     |                         |    |     |            |     |     |                                  |    |     |                                 |     |
+| Fixed income securities:    |     |                      |     |     |                        |   |     |                         |    |     |            |     |     |                                  |    |     |                                 |     |
+| Corporate bonds             |     | $                    | 104 |     | $                      | 1 |     | $                       | -1 |     | $          | 104 |     | $                                | 15 |     | $                               |  89 |
+| Government bonds            |     |                      |  29 |     |                        | — |     |                         | -1 |     |            |  28 |     |                                  |  — |     |                                 |  28 |
+| Total marketable securities |     | $                    | 133 |     | $                      | 1 |     | $                       | -2 |     | $          | 132 |     | $                                | 15 |     | $                               | 117 |

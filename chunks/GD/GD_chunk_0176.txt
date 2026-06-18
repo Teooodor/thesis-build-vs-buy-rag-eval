@@ -1,0 +1,21 @@
+[Company: GENERAL DYNAMICS CORP | Ticker: GD | Filing: 10-K]
+
+<div align='center'>88</div>
+
+{88}------------------------------------------------
+
+The following is a reconciliation of the change in AOCL for our defined benefit plans:
+
+| Year Ended December 31                     |     | Pension Benefits 
+ 2025             |      |     | 2024 |      |     | Other Post-Retirement Benefits 
+ 2025                           |     |     | 2024 |     |
+|:-------------------------------------------|:----|:-----------------|-----:|:----|:-----|-----:|:----|:-------------------------------|----:|:----|:-----|----:|
+| Net actuarial (gain) loss                  |     | $                | -302 |     | $    |   50 |     | $                              | -22 |     | $    | -27 |
+| Prior service credit                       |     |                  |   -2 |     |      |   -1 |     |                                |   — |     |      |   — |
+| Amortization of:                           |     |                  |      |     |      |      |     |                                |     |     |      |     |
+| Net actuarial (loss) gain from prior years |     |                  | -117 |     |      | -189 |     |                                |  31 |     |      |  31 |
+| Prior service credit (cost)                |     |                  |    6 |     |      |    6 |     |                                |  -1 |     |      |  -2 |
+| Settlement/curtailment/other               |     |                  |   10 |     |      |  -81 |     |                                |  -1 |     |      |   5 |
+| Change in AOCL, pretax                     |     | $                | -405 |     | $    | -215 |     | $                              |   7 |     | $    |   7 |
+
+A pension plan’s funded status is the difference between the plan’s assets and its projected benefit obligation (PBO). The PBO is the present value of future benefits attributed to employee services rendered to date, including assumptions about future compensation levels. On December 31, 2025 and 2024, most of our pension plans had a PBO that exceeded the plans’ assets. Summary information for those plans follows:

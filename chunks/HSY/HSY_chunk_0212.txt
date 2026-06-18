@@ -1,0 +1,16 @@
+[Company: HERSHEY CO | Ticker: HSY | Filing: 10-K]
+
+A summary of activity relating to grants of stock options for the year ended December 31, 2025 is as follows:
+
+| Stock Options                               |     | Shares |          |     | Weighted-Average           
+ Exercise Price (per share) |     |         | Weighted-Average Remaining 
+ Contractual Term           |     | Aggregate Intrinsic Value |        |        |
+| Outstanding at beginning of the period      |     |        |  579,834 |     |                            |     | $106.73 | 2.7 years                  |     |                           |        |        |
+| Granted                                     |     |        |    5,165 |     |                            |     | $164.16 |                            |     |                           |        |        |
+| Exercised                                   |     |        | -213,231 |     |                            |     | $101.60 |                            |     |                           |        |        |
+| Forfeited                                   |     |        |   -1,475 |     |                            |     | $164.16 |                            |     |                           |        |        |
+| Expired                                     |     |        |   -1,733 |     |                            |     |  $99.90 |                            |     |                           |        |        |
+| Outstanding as of December 31, 2025         |     |        |  368,560 |     |                            |     | $110.30 | 2.2 years                  |     | $                         |        | 26,832 |
+| Options exercisable as of December 31, 2025 |     |        |  359,411 |     |                            |     | $108.12 | 2.0 years                  |     | $                         | 26,766 |        |
+
+The weighted-average fair value of options granted was $ 33.91, $ 45.95and $ 57.65per share in 2025, 2024 and 2023, respectively. The fair value was estimated on the date of grant using a Black-Scholes option-pricing model and the following weighted-average assumptions:

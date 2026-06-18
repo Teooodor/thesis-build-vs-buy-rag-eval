@@ -1,0 +1,13 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+Research and Development Costs. R&D costs are expensed as incurred.
+
+Shipping and Handling Costs. Shipping and handling costs are included as a component of cost of sales.
+
+Accounting for Stock-Based Compensation Plans. We account for stock-based awards granted to employees for services based on the fair value of those awards. The fair value of stock-based awards is measured at the grant date and is recognized as expense over the employee’s requisite service period. The fair value for restricted stock units (“RSU”) granted without “dividend equivalent” rights is determined using the closing price of our common stock on the grant date, adjusted to exclude the present value of dividends which are not accrued on the RSUs. The fair value for RSUs granted with “dividend equivalent” rights is determined using the closing price of our common stock on the grant date. The award holder is not entitled to receive payments under dividend equivalent rights unless the associated RSU award vests (i.e., the award holder is entitled to receive credits, payable in cash or shares of common stock, equal to the cash dividends that would have been received on the shares of our common stock underlying the RSUs had the shares been issued and outstanding on the dividend record date, but such dividend equivalents are only paid subject to the recipient satisfying the vesting requirements of the underlying award). Compensation expense for RSUs with performance metrics is calculated based upon expected achievement of the metrics specified in the grant, or when a grant contains a market condition, the grant date fair value using a Monte Carlo simulation. The Monte Carlo simulation incorporates estimates of the potential outcomes of the market condition on the grant date fair value of each award. Additionally, we estimate forfeitures based on historical experience and revise those estimates in
+
+<div align='center'>60</div>
+
+{64}------------------------------------------------
+
+subsequent periods if actual forfeitures differ from the estimated amounts. The fair value for our Employee Stock Purchase Plan (“ESPP”) is determined using a Black-Scholes valuation model for purchase rights. The Black-Scholes option-pricing model requires the input of assumptions, including the option’s expected term and the expected price volatility of the underlying stock. The expected stock price volatility assumption is based on the market-based historical implied volatility from traded options of our common stock.

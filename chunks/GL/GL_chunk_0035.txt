@@ -1,0 +1,17 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+{18}------------------------------------------------
+
+## Item 1B. Unresolved Staff Comments
+As of December 31, 2025, Globe Life had no unresolved SEC staff comments.
+
+## Item 1C. Cybersecurity
+Risk Management and Strategy
+
+We have implemented a comprehensive Enterprise Risk Management (“ERM”) process to identify, assess and manage risks related to our overall organization, including material risks from cybersecurity threats. Our ERM process takes a holistic view of our specific risks and our strategy to anticipate and manage possible risks. Our Executive Vice President, General Counsel and Chief Risk Officer (“CRO”) oversees our ERM program and execution of our risk strategy, including as it relates to cyber risk. The Chief Information Security Officer ("CISO"), who reports to the General Counsel and CRO, leads our cyber risk management and strategy and the Information Security Department.
+
+Our cyber risk management and information security strategy includes elements to identify threats, assess risks, implement protective controls, detect attempts from threat actors to compromise the confidentiality, integrity, and availability of information and information systems, respond to those events and ultimately recover from incidents. We use a threat-based approach to identify and assess cyber risks.This approach includes membership in threat intelligence organizations such as the FS-ISAC (Financial Services Information Sharing and Analysis Center) to identify standard and emerging cyber-threats to financial services organizations and specifically to insurance companies. We also monitor for threats through vendor alerts, manufacturer bulletins, and government advisories.
+
+Identified threats are analyzed using a recognized risk assessment model to consistently assess the likelihood and impact of these threats. We then map these threats to a well-established industry model called MITRE ATT&CK to identify areas of vulnerability. This analysis produces a likelihood score that is used in conjunction with an impact analysis to calculate the preliminary level of risk. The impact analysis includes factors such as disruption to business operations, employee and customer data, legal issues, reputational harm, and regulatory compliance. Based on the preliminary level of risk, we also analyze compensating controls and other factors to arrive at a residual risk level. If appropriate, additional mitigations may be planned based on this risk level.
+
+We manage identified cyber risks by designing and implementing information security policies and controls addressing a wide range of current cyber threats. These policies and associated standards are designed to comply with current applicable legal and regulatory requirements and align with recognized frameworks for cybersecurity risk management. We review and update these policies and controls regularly in order to confirm ongoing alignment with the constantly changing threat landscape and evolving compliance requirements.

@@ -1,0 +1,17 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+The Company utilizes a variety of valuation techniques to measure its assets and liabilities at fair value on a recurring basis, with those utilized for significant assets and liabilities presented below:
+
+Debt Securities Available for Sale
+
+AFS debt securities are classified as Level 1 in the fair value hierarchy if quoted prices in active markets are available and include debt securities issued by the U.S. Treasury. The fair value of a security is estimated under the market or income approach using pricing models if quoted market prices are not available. These securities are classified as Level 2 since they trade in active markets and the inputs to their valuations are observable. The pricing models used to value securities generally commence with market prices, or rates, for similar instruments, with adjustments made based on the characteristics of the instrument being valued. These adjustments reflect assumptions made regarding the sensitivity of each security’s value to changes in interest rates and prepayment speeds. Security classes that are valued using this market approach include mortgage-backed securities, collateralized loan obligations, and other debt securities issued by U.S. GSEs and state and political subdivisions. The pricing models used to value securities under the income approach generally commence with the contractual cash flows of each security, with adjustments made based on forecasted prepayment speeds, default rates, and other market-observable information. The adjusted cash flows are then discounted at a rate derived from observed rates of return for comparable assets or liabilities that are traded in the market. Security classes that are valued using this income approach include residential and commercial collateralized mortgage obligations.
+
+A majority of the Company’s Level 1 and 2 debt securities are priced using an external pricing service. The pricing accuracy of this service is verified on a quarterly basis and involves the use of a secondary external vendor to provide valuations for the Company’s securities portfolio for comparison purposes. Any valuation discrepancies exceeding a certain threshold are researched and, if necessary, corroborated by an independent outside broker.
+
+In certain cases where there is limited activity or less transparency around inputs to the valuation model, securities are classified as Level 3.
+
+| Citizens Financial Group, Inc. | 135 |
+
+{136}------------------------------------------------
+
+Mortgage Servicing Rights

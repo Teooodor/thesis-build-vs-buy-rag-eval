@@ -1,0 +1,21 @@
+[Company: CADENCE DESIGN SYSTEMS INC | Ticker: CDNS | Filing: 10-K]
+
+Our failure to respond quickly to technological developments or customers’ increasing technological requirements and to continue to develop or acquire technological capabilities could make our products uncompetitive and obsolete and impede our ability to address the requirements in technology segments that are expected to contribute to our growth.
+
+Our strategy is designed to increase our business among electronic systems companies, which are developing their own ICs and other electronic subsystems, and to increase our business among semiconductor companies, which are increasing their contribution to the end products into which their ICs and other electronic subsystems are incorporated. Part of this strategy involves addressing the needs across a variety of vertical sectors including consumer, hyperscale computing, mobile, communications, automotive, aerospace and defense, industrial and life sciences, where increased investment is expected by our customers. Each of these sectors require technologies, expertise, and marketing and operations infrastructure that are application-specific. Our inability to develop or acquire application-specific capabilities could impede our ability to expand our business and ultimately affect our future growth. The following trends may impact the sectors we serve:
+
+<div align='center'>25</div>
+
+{27}------------------------------------------------
+
+Table of Contents
+
+• changes in the design and manufacturing of ICs, including migration to advanced-process nodes, present major challenges to the semiconductor industry, particularly in IC design and verification, design automation, design of manufacturing equipment, and the manufacturing process itself. With migration to advanced-process nodes, the industry must adapt to more complex physics and manufacturing challenges. Novel design tools and methodologies must be invented and enhanced quickly to remain competitive in the design of electronics in the smallest nanometer ranges;
+
+• with the availability of seemingly endless gate capacity, there is an increase in design reuse, or the combining of off-the-shelf design IP with custom logic to create ICs or SoCs. The unavailability of a broad range of high-quality design IP (including our own) that can be reliably incorporated into a customer’s design with our software products and services could lead to reduced demand for our products and services;
+
+• adoption of cloud computing technologies with accompanying new engagement models for an increasing number of software categories may impact our business;
+
+• with Moore's Law slowing, the trend towards more on-chip integration and advanced system level 3D package design may change the requirements for the design, multiphysics analysis and verification of complex systems; and
+
+• changing end-user dynamics in our target customer vertical sectors could advance the need from simple ICs to full-system design and analysis capabilities that require increasingly complex computational software-based solutions.

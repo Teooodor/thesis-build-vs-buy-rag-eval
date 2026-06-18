@@ -1,0 +1,15 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                                                                                   |     |   |  2025 |     |   | 2024 |     |   | 2023 |
+|:----------------------------------------------------------------------------------|:----|:--|------:|:----|:--|-----:|:----|:--|-----:|
+| Net income                                                                        |     | $ | 1,181 |     | $ |  888 |     | $ |  740 |
+| Other comprehensive income (loss):                                                |     |   |       |     |   |      |     |   |      |
+| Amounts arising during the period - gains (losses), net of tax (expense) benefit: |     |   |       |     |   |      |     |   |      |
+| Qualifying derivatives, net of tax of ($1), $0, $0                                |     |   |     1 |     |   |    — |     |   |    — |
+| Equity investees' other comprehensive income (loss), net tax of $0, $0, $0        |     |   |    -1 |     |   |    1 |     |   |    1 |
+| Defined benefit plans:                                                            |     |   |       |     |   |      |     |   |      |
+| Net actuarial gain (loss), net of tax of $7, $8, $15                              |     |   |   -20 |     |   |  -22 |     |   |  -41 |
+| Reclassifications to net income - (gains) losses, net of tax expense (benefit):   |     |   |       |     |   |      |     |   |      |
+| Qualifying derivatives, net of tax of ($1), $0, $0                                |     |   |     2 |     |   |    3 |     |   |    3 |
+| Defined benefit plans:                                                            |     |   |       |     |   |      |     |   |      |
+| Prior service costs, net of tax of $0, $0, ($1)                                   |     |   |     1 |     |   |    1 |     |   |    1 |

@@ -1,0 +1,33 @@
+[Company: ILLINOIS TOOL WORKS INC | Ticker: ITW | Filing: 10-K]
+
+<div align='center'>14</div>
+
+{14}------------------------------------------------
+
+Any forward-looking statements made by ITW speak only as of the date on which they are made. ITW is under no obligation to, and expressly disclaims any obligation to, update or alter its forward-looking statements, whether as a result of new information, subsequent events or otherwise, except as required by law.
+
+ITW practices fair disclosure for all interested parties. Investors should be aware that while ITW regularly communicates with securities analysts and other investment professionals, it is against ITW's policy to disclose to them any material non-public information or other confidential commercial information. Investors should not assume that ITW agrees with any statement or report issued by any analyst irrespective of the content of the statement or report.
+
+## ITEM 1B.
+
+## Unresolved Staff Comments
+None.
+
+## ITEM 1C.
+
+## Cybersecurity
+
+#### Risk Management and Strategy
+The Company utilizes information systems to support a variety of business processes and activities in its decentralized operations. These systems may be subject to cyber-based attacks or breaches. For additional information related to the risks associated with cybersecurity threats, refer to the Business and Operational Risks section of Item 1A. Risk Factors.
+
+Cybersecurity risk management is part of the Company's global enterprise risk management program. In order to manage the risks associated with cybersecurity threats, the Company has implemented a risk-based cybersecurity program consisting of processes, technologies, and controls to assess, identify and manage material risks from cybersecurity threats.
+
+A key part of the Company's cybersecurity program is the ITW Cybersecurity Framework, which is based on the National Institute of Standards and Technology's Cybersecurity Framework ("CSF") and is designed to protect the Company's data through rapid identification of and effective response to cybersecurity incidents. The Company's framework includes detailed processes and controls related to backup and recovery, response planning, awareness, vulnerability management and endpoint protection as well as cybersecurity requirements for third-party service providers. The framework is regularly reviewed, assessed, and updated based on input from third party specialists, threat intelligence firms and CSF standard updates.
+
+The ITW Cybersecurity Framework includes a number of activities designed to enhance the Company's resiliency related to cyber-related risks and ensure that the Company's information systems are secure from material cybersecurity threats. These activities include the following, among others:
+
+• Annual cybersecurity training;
+
+• Quarterly phish simulation testing;
+
+• Ongoing response planning and tabletop exercises;

@@ -1,0 +1,16 @@
+[Company: STARBUCKS CORP | Ticker: SBUX | Filing: 10-K]
+
+|                          |     | Net Gains/(Losses) 
+ Included in AOCI   | Sep 28, 
+    2025 |     |   | Sep 29, 
+    2024 |     |   | Oct 1, 
+   2023 |     | Net Gains/(Losses) Expected to be Reclassified from AOCI into Earnings within 12 Months |      |     | Outstanding Contract/Debt Remaining Maturity 
+                                     (Months) |
+|:-------------------------|:----|:-------------------|--------:|:----|:--|--------:|:----|:--|-------:|:----|:----------------------------------------------------------------------------------------|-----:|:----|---------------------------------------------:|
+| Cash Flow Hedges:        |     |                    |         |     |   |         |     |   |        |     |                                                                                         |      |     |                                              |
+| Coffee                   |     | $                  |    23.3 |     | $ |    60.1 |     | $ |  -78.1 |     | $                                                                                       | 20.0 |     |                                            6 |
+| Cross-currency swaps     |     |                    |       — |     |   |     0.5 |     |   |   -0.6 |     |                                                                                         |    — |     |                                            0 |
+| Dairy                    |     |                    |       — |     |   |     2.0 |     |   |   -1.8 |     |                                                                                         |    — |     |                                            0 |
+| Foreign currency - other |     |                    |    19.0 |     |   |    11.5 |     |   |   39.6 |     |                                                                                         | 13.8 |     |                                           34 |
+| Interest rates           |     |                    |    -1.4 |     |   |    -3.6 |     |   |   -6.6 |     |                                                                                         | -3.6 |     |                                            0 |
+| Net Investment Hedges:   |     |                    |         |     |   |         |     |   |        |     |                                                                                         |      |     |                                              |

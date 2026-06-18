@@ -1,0 +1,24 @@
+[Company: Fox Corp | Ticker: FOXA | Filing: 10-K]
+
+<div align='center'>97</div>
+
+{99}------------------------------------------------
+
+### FOX CORPORATION
+
+### NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+| Reconciliation of Revenues to Segment EBITDA   
+ Cable Network Programming                      |     | For the years ended June 30, 
+ 2025                         
+ (in millions)                |        |     | 2024 |        |     | 2023 |        |
+|:-----------------------------------------------|:----|:-----------------------------|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Revenues                                       |     | $                            |  6,930 |     | $    |  5,955 |     | $    |  6,043 |
+| Operating expenses                             |     |                              | -3,275 |     |      | -2,668 |     |      | -2,927 |
+| Selling, general and administrative            |     |                              |   -635 |     |      |   -610 |     |      |   -660 |
+| Amortization of cable distribution investments |     |                              |     10 |     |      |     16 |     |      |     16 |
+| Segment EBITDA                                 |     | $                            |  3,030 |     | $    |  2,693 |     | $    |  2,472 |
+| Television                                     |     |                              |        |     |      |        |     |      |        |
+| Revenues                                       |     | $                            |  9,325 |     | $    |  7,875 |     | $    |  8,710 |
+| Operating expenses                             |     |                              | -7,308 |     |      | -6,372 |     |      | -6,704 |
+| Selling, general and administrative            |     |                              | -1,072 |     |      |   -997 |     |      |   -997 |
+| Segment EBITDA                                 |     | $                            |    945 |     | $    |    506 |     | $    |  1,009 |

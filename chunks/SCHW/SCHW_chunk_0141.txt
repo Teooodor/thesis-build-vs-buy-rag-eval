@@ -1,0 +1,22 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+Economic Value of Equity Simulation
+
+Management also uses EVE simulations to measure interest rate risk. EVE sensitivity measures the long-term impact of interest rate changes on the net present value of assets and liabilities, and includes the impact of derivative instruments. While EVE does not have a direct accounting relationship, the measure aims to capture a theoretical value of assets and liabilities under a variety of interest rate environments. EVE sensitivity is calculated by subjecting the balance sheet to hypothetical instantaneous shifts in
+
+<div align='center'>- 47 -</div>
+
+{49}------------------------------------------------
+
+### THE CHARLES SCHWAB CORPORATION
+<div align='center'>Management’s Discussion and Analysis of Financial Condition and Results of Operations
+
+(Tabular Amounts in Millions, Except Ratios, or as Noted)</div>
+
+the level of interest rates. This analysis is highly dependent upon asset and liability assumptions based on historical and certain expected behaviors. Key assumptions in our EVE calculation include projection of interest rate scenarios with rate floors, prepayment speeds of mortgage-related investments, term structure models of interest rates, behavior of non-maturity client cash held on the balance sheet, and pricing assumptions. We use both proprietary and independent third-party models to simulate EVE sensitivity and related analyses. We develop and maintain client credits and deposits run-off models internally based on historical experience and prevailing client cash realignment behaviors. We rely on third-party models for interest rate term structure modeling, prepayment speed modeling for mortgage-backed securities and mortgage loans, and cash flow projections based on interest income, and contractual maturities.
+
+Schwab’s EVE profile is characterized by a more stable asset duration relative to liabilities in both higher and lower interest rate environments. Currently, the EVE exposure to rates increasing or decreasing in a similar magnitude shows that there is greater exposure to rates decreasing.
+
+Bank Deposit Account Fees Simulation
+
+Consistent with the presentation on the consolidated statement of income, the sensitivity of bank deposit account fee revenue to interest rate changes is assessed separately from the net interest revenue simulation described above. As of December 31, 2025 and 2024, simulated changes in bank deposit account fee revenue from gradual changes in market interest rates relative to prevailing market rates, under the interest rate scenarios described above for net interest revenue, did not have a significant impact on the Company’s total net revenues. Our net interest revenue, EVE, and bank deposit account fee revenue simulations reflect the assumption of non-negative investment yields.

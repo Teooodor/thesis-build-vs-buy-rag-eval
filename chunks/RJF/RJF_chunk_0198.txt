@@ -1,0 +1,10 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+Our daily VaR reached a high of $6 million on one day due to positions held to support our underwriting activities.
+
+We perform daily back-testing procedures for our VaR model, as defined by the Fed’s MRR, whereby we compare each day’s projected VaR to its regulatory-defined daily trading losses, which exclude fees, commissions, reserves, net interest income, and intraday trading. Regulatory-defined daily trading losses are used to evaluate the performance of our VaR model and are not comparable to our actual daily net revenues. Based on these daily “ex ante” versus “ex post” comparisons, we determine whether the number of times that regulatory-defined daily trading losses exceed VaR is consistent with our expectations at a 99% confidence level. During the year ended September 30, 2025, our regulatory-defined daily losses in our trading portfolios exceeded our predicted VaR on three occasions primarily due to heightened market volatility in early April 2025 driven by economic uncertainties surrounding the potential impacts of changes in international trade policy.
+
+Separately, RJF provides additional market risk disclosures to comply with the MRR, including 10-day VaR and 10-day Stressed VaR, which are available on our website at https://www.raymondjames.com/investor-relations/financial-information/filings-and-reports within “Other Reports and Information.”
+
+#### Banking operations
+Our Bank segment maintains an interest-earning asset portfolio that is comprised of cash, SBL, C&I loans, CRE loans, REIT loans, residential mortgage loans, and tax-exempt loans, as well as an available-for-sale securities portfolio. These interest-earning assets are primarily funded by client deposits. Based on the current asset portfolio, our banking operations are subject to interest rate risk. We analyze interest rate risk based on forecasted net interest income, which is the net amount of interest received and interest paid, and the net portfolio valuation, both across a range of interest rate scenarios.

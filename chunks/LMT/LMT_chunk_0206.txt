@@ -1,0 +1,17 @@
+[Company: LOCKHEED MARTIN CORP | Ticker: LMT | Filing: 10-K]
+
+A reconciliation of the U.S. federal statutory income tax expense to actual income tax expense is as follows (in millions):
+
+|                                                           |     | 2024   
+ Amount |       |     | Rate |      |   |     | 2023   
+ Amount |       |     | Rate |      |   |
+|:----------------------------------------------------------|:----|:-------|------:|:----|:-----|-----:|:--|:----|:-------|------:|:----|:-----|-----:|:--|
+| Income tax expense at the U.S. federal statutory tax rate |     | $      | 1,306 |     |      | 21.0 | % |     | $      | 1,701 |     |      | 21.0 | % |
+| Foreign derived intangible income deduction               |     |        |  -210 |     |      | -3.4 |   |     |        |  -185 |     |      | -2.3 |   |
+| Research and development tax credit                       |     |        |  -207 |     |      | -3.3 |   |     |        |  -227 |     |      | -2.8 |   |
+| Tax deductible dividends                                  |     |        |   -69 |     |      | -1.1 |   |     |        |   -69 |     |      | -0.9 |   |
+| Excess tax benefits for stock-based payment awards        |     |        |   -20 |     |      | -0.3 |   |     |        |   -25 |     |      | -0.3 |   |
+| Other, net(a)                                             |     |        |    84 |     |      |  1.3 |   |     |        |   -17 |     |      | -0.2 |   |
+| Income tax expense                                        |     | $      |   884 |     |      | 14.2 | % |     | $      | 1,178 |     |      | 14.5 | % |
+
+(a) Other, net includes foreign income tax expenses for all years.

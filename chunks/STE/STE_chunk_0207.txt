@@ -1,0 +1,11 @@
+[Company: STERIS plc | Ticker: STE | Filing: 10-K]
+
+| Total Deferred Tax Assets            |     |      |  194,023 |     |      |  201,896 |
+| Deferred Tax Liabilities:            |     |      |          |     |      |          |
+| Depreciation and depletion           |     |      |   96,995 |     |      |   92,358 |
+| Operating leases(1)                  |     |      |   36,610 |     |      |   46,657 |
+| Intangibles                          |     |      |  440,988 |     |      |  518,814 |
+| Pension                              |     |      |    3,795 |     |      |    3,889 |
+| Other                                |     |      |    2,563 |     |      |    2,559 |
+| Total Deferred Tax Liabilities       |     |      |  580,951 |     |      |  664,277 |
+| Net Deferred Tax Liabilities         |     | $    | -386,928 |     | $    | -462,381 |

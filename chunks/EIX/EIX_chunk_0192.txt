@@ -1,0 +1,27 @@
+[Company: EDISON INTERNATIONAL | Ticker: EIX | Filing: 10-K]
+
+Nuclear Decommissioning and Asset Retirement Obligations
+
+The fair value of a liability for an ARO is recorded in the period in which it is incurred, including a liability for the fair value of a conditional ARO, if the fair value can be reasonably estimated even though uncertainty exists about the timing and/or method of settlement. When an ARO liability is initially recorded, SCE capitalizes the cost by increasing the carrying amount of the related long-lived asset. For each subsequent period, the liability is increased for accretion expense and the capitalized cost is depreciated over the useful life of the related asset.
+
+SCE has not recorded an ARO for assets that are expected to operate indefinitely or where SCE cannot estimate a settlement date (or range of potential settlement dates). As such, ARO liabilities are not recorded for certain retirement activities, including certain hydroelectric facilities.
+
+<div align='center'>64</div>
+
+{72}------------------------------------------------
+
+Table of C ontents
+
+The following table summarizes the changes in SCE's ARO liability:
+
+|                     | (in millions) | December 31, |  2025 |     |   |  2024 |
+|:--------------------|:--------------|:-------------|------:|:----|:--|------:|
+| Beginning balance   |               | $            | 2,580 |     | $ | 2,666 |
+| Accretion1          |               |              |   145 |     |   |   137 |
+| Revisions           |               |              |    24 |     |   |    -2 |
+| Liabilities settled |               |              |  -166 |     |   |  -221 |
+| Ending balance      |               | $            | 2,583 |     | $ | 2,580 |
+
+1 Accretion is an increase in the liability to account for the time value of money for this present value liability.
+
+AROs related to decommissioning of SCE's nuclear power facilities are based on site-specific studies conducted as part of each NDCTP conducted before the CPUC. ARO are revised when updated site-specific decommissioning cost estimates are available.

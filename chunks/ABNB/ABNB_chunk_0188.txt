@@ -1,0 +1,23 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+The following table summarizes the effect of derivative instruments on the Company’s consolidated balance sheets (in millions):
+
+| Derivatives designated as hedging instruments:     |     | Derivative Assets(1)(2)           
+ Location                          |     | Fair value as of December 31, 
+ 2024                          |    |     | 2025 |    |
+|:---------------------------------------------------|:----|:----------------------------------|:----|:------------------------------|---:|:----|:-----|---:|
+| Foreign exchange contracts (current)               |     | Prepaids and other current assets |     | $                             | 90 |     | $    |  4 |
+| Derivatives not designated as hedging instruments: |     |                                   |     |                               |    |     |      |    |
+| Foreign exchange contracts (current)               |     | Prepaids and other current assets |     | $                             | 23 |     | $    | 16 |
+
+| Derivatives designated as hedging instruments:     |     | Derivative Liabilities(1)(2)                                      
+ Location                                                          |     | Fair value as of December 31, 
+ 2024                          |    |     | 2025 |    |
+|:---------------------------------------------------|:----|:------------------------------------------------------------------|:----|:------------------------------|---:|:----|:-----|---:|
+| Foreign exchange contracts (current)               |     | Accrued expenses, accounts payable, and other current liabilities |     | $                             |  — |     | $    | 61 |
+| Derivatives not designated as hedging instruments: |     |                                                                   |     |                               |    |     |      |    |
+| Foreign exchange contracts (current)               |     | Accrued expenses, accounts payable, and other current liabilities |     | $                             | 20 |     | $    |  7 |
+
+(1) Derivative assets and derivatives liabilities are measured using Level 2 inputs.
+
+(2) The noncurrent derivative assets and liabilities were immaterial.

@@ -1,0 +1,28 @@
+[Company: BERKSHIRE HATHAWAY INC | Ticker: BRK-B | Filing: 10-K]
+
+| Investments in equity securities: |     | Balance at the 
+ beginning      
+ of the year    |        |     | Gains (losses) 
+ included in    
+ earnings       |      |   |     | Dispositions 
+ and          
+ settlements  |        |   |     | Balance at the  
+ end of the year |        |
+|:----------------------------------|:----|:---------------|-------:|:----|:---------------|:-----|:--|:----|:-------------|:-------|:--|:----|:----------------|-------:|
+| 2025                              |     | $              |  9,663 |     | $              | (134 | ) |     | $            | —      |   |     | $               |  9,529 |
+| 2024                              |     |                | 10,468 |     |                | (805 | ) |     |              | —      |   |     |                 |  9,663 |
+| 2023                              |     |                | 12,169 |     |                | (40  | ) |     |              | (1,661 | ) |     |                 | 10,468 |
+
+Quantitative information as ofDecember 31, 2025 for the significant assets measured and carried at fair value on a recurring basis with the use of significant unobservable inputs (Level 3) follows (dollars in millions).
+
+| Investments in equity securities: |     | Fair  
+ Value |       |     | Principal             
+ Valuation             
+ Techniques            |     | Unobservable                               
+ Inputs                                     |     | Weighted 
+ Average  |
+|:----------------------------------|:----|:------|------:|:----|:----------------------|:----|:-------------------------------------------|:----|:---------|
+| Preferred stock                   |     | $     | 8,805 |     | Discounted cash flow  |     | Expected duration                          |     | 4 years  |
+|                                   |     |       |       |     |                       |     | Discount for illiquidity and subordination |     | 325 bps  |
+| Common stock warrants             |     |       |   724 |     | Warrant pricing model |     | Expected duration                          |     | 5 years  |
+|                                   |     |       |       |     |                       |     | Volatility                                 |     | 43%      |

@@ -1,0 +1,11 @@
+[Company: EVERSOURCE ENERGY | Ticker: ES | Filing: 10-K]
+
+Fair Value Measurements of Derivative Instruments
+
+The fair value of derivative contracts utilizes both observable and unobservable inputs. The fair value is modeled using income techniques, such as discounted cash flow valuations adjusted for assumptions related to exit price. Valuations of derivative contracts using a discounted cash flow methodology include assumptions regarding future energy and energy-related prices, the timing and likelihood of scheduled payments, selection of a discount rate, and also reflect non-performance risk, including credit, using the default probability approach based on the counterparty’s credit rating for assets and the Company’s credit rating for liabilities. Valuations also give consideration to premiums or discounts that would be required by a market participant to arrive at an exit price. Future energy prices that are not quoted in an active market are based on available market data with assumptions of future market dynamics and inflation to address the full time period of the contract. Fair value measurements are prepared and reviewed by individuals with expertise in valuation techniques, pricing of energy-related products, and accounting requirements.
+
+For NSTAR Electric’s derivative contract, unobservable inputs for future energy prices using a forward electricity bid price curve are significant to the valuation and are classified as Level 3. As of December 31, 2025, Level 3 unobservable inputs utilized in the valuation of NSTAR Electric’s power purchase agreement include energy prices ranging from $ 24.65per MWh through $ 145.33per MWh, or a weighted average of $ 53.44per MWh, over the contractual period of 2026 through 2046.
+
+For CL&P derivative contracts, observable inputs for energy-related product prices in future years for which quoted prices in an active market exist are significant to the valuation and are classified as Level 2.
+
+The following table presents changes in the Level 3 category of derivative assets and derivative liabilities measured at fair value on a recurring basis. The derivative assets and liabilities are presented on a net basis.

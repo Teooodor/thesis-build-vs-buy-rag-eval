@@ -1,0 +1,23 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+The three lines of defense model is designed to provide a structure for risk management in the first line of defense (“FLOD”), monitoring and guidance by the second line of defense (“SLOD”), and independent audit by the third line of defense (“TLOD”). Our Office of the Chief Information Security Officer oversees the Company’s information, cyber, and technology security. The Enterprise Risk Management Organization provides second line monitoring and guidance. The Technology and Information Security team serves as SLOD and provides independent oversight of our technology and cybersecurity risk mitigation practices and capabilities. As TLOD, Internal Audit independently assesses the effectiveness of our cybersecurity risk management and independently reports the results of audits to our R&C Committee to assist it in its oversight duties.
+
+Our Program includes:
+
+• Risk assessments designed to help identify material cybersecurity risks to our critical systems, information, products, services, and our broader enterprise Information Technology (“IT”) environment;
+
+• Regular testing of our systems to identify and address potential vulnerabilities;
+
+• Integrated planning and preparedness activities supporting business continuity and operational resiliency;
+
+• Security teams principally responsible for managing our (1) annual cybersecurity risk assessment processes, (2) security controls, and (3) response to cybersecurity incidents;
+
+• A cybersecurity incident response plan that includes procedures for responding to cybersecurity incidents;
+
+• 24/7 monitoring and measurement of cybersecurity threats through our PayPal Cyber Defense Center (“CDC”);
+
+• The use of external service providers, where appropriate, to assess, test or otherwise assist with aspects of our security controls;
+
+• An information training and awareness program for our employees, contractors, incident response personnel, and senior management; and
+
+• A third-party risk managementframework designed to monitor and address risks from cybersecurity incidents of service providers, suppliers, and vendors that includes due diligence over the information security and technology control environment of third parties at onboarding and periodically throughout the lifecycle of the relationship. In addition, our standard contractual terms require notification and communication from third parties in the event of a cybersecurity incident. We maintain procedures to respond to, manage and mitigate third-party cybersecurity events and vulnerabilities when identified.

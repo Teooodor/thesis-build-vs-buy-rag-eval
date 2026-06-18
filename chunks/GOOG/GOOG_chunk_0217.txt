@@ -1,0 +1,11 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+| Supplemental information about segment expenses: |     |                         |         |     |   |         |     |   |         |
+| Google Services:                                 |     |                         |         |     |   |         |     |   |         |
+| Employee compensation expenses                   |     | $                       |  46,224 |     | $ |  44,560 |     | $ |  45,124 |
+| Other costs and expenses                         |     |                         | 130,461 |     |   | 139,107 |     |   | 158,193 |
+| Total Google Services costs and expenses         |     | $                       | 176,685 |     | $ | 183,667 |     | $ | 203,317 |
+| Google Cloud:                                    |     |                         |         |     |   |         |     |   |         |
+| Employee compensation expenses                   |     | $                       |  19,054 |     | $ |  20,519 |     | $ |  22,078 |
+| Other costs and expenses                         |     |                         |  12,318 |     |   |  16,598 |     |   |  22,717 |
+| Total Google Cloud costs and expenses            |     | $                       |  31,372 |     | $ |  37,117 |     | $ |  44,795 |

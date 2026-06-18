@@ -1,0 +1,27 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>137</div>
+
+{137}------------------------------------------------
+
+A summary of stock option activity for the year ended December 31, 2025 is as follows (in thousands, except share and per share data):
+
+|                                      |     | Number of Stock Options Outstanding |       |     | Weighted 
+ Average  
+ Exercise 
+ Price    |        |     | Weighted    
+ Average     
+ Remaining   
+ Contractual 
+ Term        
+ (in years)  |     |      |     | Aggregate 
+ Intrinsic 
+ Value     |        |
+|:-------------------------------------|:----|:------------------------------------|------:|:----|:---------|-------:|:----|:------------|:----|-----:|:----|:----------|-------:|
+| Outstanding, beginning of the period |     |                                     | 2,578 |     | $        |  72.17 |     |             |     | 5.11 |     | $         | 67,966 |
+| Granted                              |     |                                     | 1,769 |     |          |  55.66 |     |             |     |      |     |           |        |
+| Exercised                            |     |                                     |  -514 |     |          |  25.83 |     |             |     |      |     |           |        |
+| Forfeited                            |     |                                     |     — |     |          |      — |     |             |     |      |     |           |        |
+| Expired                              |     |                                     |   -76 |     |          | 143.45 |     |             |     |      |     |           |        |
+| Outstanding, end of the period       |     |                                     | 3,757 |     | $        |  69.29 |     |             |     | 6.95 |     | $         | 29,151 |
+| Exercisable, end of the period       |     |                                     | 1,947 |     | $        |  78.37 |     |             |     | 5.27 |     | $         | 15,377 |

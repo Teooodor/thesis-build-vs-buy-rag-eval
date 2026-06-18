@@ -1,0 +1,17 @@
+[Company: WATERS CORP /DE/ | Ticker: WAT | Filing: 10-K]
+
+The following table represents the Company’s assets and liabilities measured at fair value on a recurring basis at December 31, 2024 (in thousands):
+
+| Assets:                                      |     | Total atDecember 31,2024 |        |     | Quoted Pricesin ActiveMarkets forIdenticalAssets(Level 1) |        |     | SignificantOtherObservableInputs(Level 2) |        |     | SignificantUnobservableInputs(Level 3) |   |
+|:---------------------------------------------|:----|:-------------------------|-------:|:----|:----------------------------------------------------------|-------:|:----|:------------------------------------------|-------:|:----|:---------------------------------------|:--|
+| Waters 401(k) Restoration Plan assets        |     | $                        | 30,137 |     | $                                                         | 30,137 |     | $                                         |      — |     | $                                      | — |
+| Foreign currency exchange contracts          |     |                          |    482 |     |                                                           |      — |     |                                           |    482 |     |                                        | — |
+| Interest rate cross-currency swap agreements |     |                          | 26,196 |     |                                                           |      — |     |                                           | 26,196 |     |                                        | — |
+| Interest rate swap cash flow hedge           |     |                          |    503 |     |                                                           |      — |     |                                           |    503 |     |                                        | — |
+| Total                                        |     | $                        | 57,318 |     | $                                                         | 30,137 |     | $                                         | 27,181 |     | $                                      | — |
+| Liabilities:                                 |     |                          |        |     |                                                           |        |     |                                           |        |     |                                        |   |
+| Foreign currency exchange contracts          |     | $                        |    261 |     | $                                                         |      — |     | $                                         |    261 |     | $                                      | — |
+| Interest rate swap cash flow hedge           |     |                          |    641 |     |                                                           |      — |     |                                           |    641 |     |                                        | — |
+| Total                                        |     | $                        |    902 |     | $                                                         |      — |     | $                                         |    902 |     | $                                      | — |
+
+Fair Value of 401(k) Restoration Plan Assets

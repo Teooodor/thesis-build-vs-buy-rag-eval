@@ -1,0 +1,19 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+Intangible Assets
+
+The estimated fair value and weighted average useful life of the Ansys intangible assets were as follows:
+
+|                                    |     | Fair value     
+ (in thousands) |            |     | Useful Lives 
+ (in years)   |     |    |
+|:-----------------------------------|:----|:---------------|-----------:|:----|:-------------|:----|---:|
+| Core/developed technologies(1)     |     | $              |  6,500,000 |     | 6-9          |     |    |
+| Customer relationships(2)          |     |                |  5,100,000 |     |              |     |  9 |
+| Contract rights intangible(3)      |     |                |    440,000 |     |              |     |  2 |
+| Trademarks and trade names(4)      |     |                |    950,000 |     |              |     | 23 |
+| Total identified intangible assets |     | $              | 12,990,000 |     |              |     |    |
+
+(1) Core/developed technology was identified from the products of Ansys and its preliminary fair value was determined using the relief-from-royalty method under the income approach. The relief-from-royalty method applies a royalty rate to projected income to quantify the benefit of owning the intangible asset rather than paying a royalty for use of the asset. The discount rate was determined at the time of measurement based on an analysis of the implied internal rate of return of the transaction, weighted-average cost of capital, and weighted-average return on assets. The economic useful life was determined based on the technology cycle related to each developed technology, as well as the cash-flows over the forecast period.
+
+(2) Customer relationships represent the preliminary fair value of future projected revenue that will be derived from sales of products to existing Ansys customers. The fair value was determined using the multi-period excess earnings method under the income approach, which involves isolating the net earnings attributable to the asset being measured based on present value of the incremental after-tax cash flows (excess earnings) attributable solely to the intangible asset over its remaining useful life. The economic useful life was determined based on historical customer turnover rates and the useful life of developed technology.

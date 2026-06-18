@@ -1,0 +1,15 @@
+[Company: CAMPBELL'S Co | Ticker: CPB | Filing: 10-K]
+
+| (Millions)                                      
+ Losses (gains) on cash-flow hedges:             |     |                         |     | 2025 |    |     | 2024 |    |     | 2023 |     |     | Location of Loss (Gain) Recognized in Earnings |
+|:------------------------------------------------|:----|:------------------------|:----|:-----|---:|:----|:-----|---:|:----|:-----|----:|:----|:-----------------------------------------------|
+| Commodity contracts                             |     |                         |     | $    |  — |     | $    |  — |     | $    |  -3 |     | Cost of products sold                          |
+| Foreign exchange contracts                      |     |                         |     |      | -3 |     |      | -3 |     |      |  -8 |     | Cost of products sold                          |
+| Forward starting interest rate swaps            |     |                         |     |      |  3 |     |      |  2 |     |      |   1 |     | Interest expense                               |
+|                                                 |     | Total before tax        |     |      |  — |     |      | -1 |     |      | -10 |     |                                                |
+|                                                 |     | Tax expense (benefit)   |     |      |  — |     |      |  — |     |      |   2 |     |                                                |
+|                                                 |     | Loss (gain), net of tax |     | $    |  — |     | $    | -1 |     | $    |  -8 |     |                                                |
+| Pension and postretirement benefit adjustments: |     |                         |     |      |    |     |      |    |     |      |     |     |                                                |
+| Prior service credit                            |     |                         |     | $    | -1 |     | $    |  — |     | $    |   — |     | Other expenses / (income)                      |
+|                                                 |     | Tax expense (benefit)   |     |      |  1 |     |      |  — |     |      |   — |     |                                                |
+|                                                 |     | Loss (gain), net of tax |     | $    |  — |     | $    |  — |     | $    |   — |     |                                                |

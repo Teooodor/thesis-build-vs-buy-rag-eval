@@ -1,0 +1,8 @@
+[Company: DOMINOS PIZZA INC | Ticker: DPZ | Filing: 10-K]
+
+| 101.SCH |     | Inline XBRL Taxonomy Extension Schema Document.                                                                                                                                                                       |
+| 101.CAL |     | Inline XBRL Taxonomy Extension Calculation Linkbase Document.                                                                                                                                                         |
+| 101.LAB |     | Inline XBRL Taxonomy Extension Label Linkbase Document.                                                                                                                                                               |
+| 101.PRE |     | Inline XBRL Taxonomy Extension Presentation Linkbase Document.                                                                                                                                                        |
+| 101.DEF |     | Inline XBRL Taxonomy Extension Definition Linkbase Document.                                                                                                                                                          |
+| 104     |     | Cover page Interactive Data File (formatted as Inline XBRL and contained in exhibit 101).                                                                                                                             |

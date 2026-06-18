@@ -1,0 +1,15 @@
+[Company: ServiceNow, Inc. | Ticker: NOW | Filing: 10-K]
+
+A reconciliation of the beginning and ending balance of total unrecognized tax benefits is as follows (in millions):
+
+|                                        |     | Year Ended December 31, 
+ 2025                    |     |     | 2024 |     |   |     |     | 2023 |     |   |     |
+|:---------------------------------------|:----|:------------------------|----:|:----|:-----|:----|:--|----:|:----|:-----|:----|:--|----:|
+| Balance at the beginning of the period |     | $                       | 291 |     |      |     | $ | 221 |     |      |     | $ | 159 |
+| Tax positions taken in prior period:   |     |                         |     |     |      |     |   |     |     |      |     |   |     |
+| Gross increases                        |     |                         |   — |     |      |     |   |   2 |     |      |     |   |   — |
+| Gross decreases                        |     |                         |  -3 |     |      |     |   |  -2 |     |      |     |   |   — |
+| Tax positions taken in current period: |     |                         |     |     |      |     |   |     |     |      |     |   |     |
+| Gross increases                        |     |                         | 116 |     |      |     |   |  73 |     |      |     |   |  63 |
+| Settlements                            |     |                         |   — |     |      |     |   |  -3 |     |      |     |   |  -1 |
+| Balance at the end of the period       |     | $                       | 404 |     |      |     | $ | 291 |     |      |     | $ | 221 |

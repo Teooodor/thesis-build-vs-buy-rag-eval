@@ -1,0 +1,12 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| Cash collateral netting                       |     |                           |  -45,952 |            |   |  -45,634 |             |     |      |  -48,101 |            |   |  -36,803 |             |
+| Total amounts offset                          |     | $                         | -307,127 |            | $ | -306,809 |             |     | $    | -329,013 |            | $ | -317,715 |             |
+| Included in the consolidated balance sheets   |     |                           |          |            |   |          |             |     |      |          |            |   |          |             |
+| Exchange-traded                               |     | $                         |    6,562 |            | $ |   42,402 |             |     | $    |    5,684 |            | $ |   32,690 |             |
+| OTC-cleared                                   |     |                           |      541 |            |   |      455 |             |     |      |      440 |            |   |    1,126 |             |
+| Bilateral OTC                                 |     |                           |   45,850 |            |   |   41,548 |             |     |      |   41,215 |            |   |   41,164 |             |
+| Total                                         |     | $                         |   52,953 |            | $ |   84,405 |             |     | $    |   47,339 |            | $ |   74,980 |             |
+| Not offset in the consolidated balance sheets |     |                           |          |            |   |          |             |     |      |          |            |   |          |             |
+| Cash collateral                               |     | $                         |     -442 |            | $ |   -1,951 |             |     | $    |     -600 |            | $ |   -1,271 |             |
+| Securities collateral                         |     |                           |  -20,965 |            |   |   -8,910 |             |     |      |  -14,938 |            |   |   -8,731 |             |

@@ -1,0 +1,20 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+| 822025 ANNUAL REPORT | NORTHERN TRUST CORPORATION |
+
+{87}------------------------------------------------
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+#### MVE Sensitivity
+MVE is defined as the present value of assets minus the present value of liabilities, net of the value of financial derivatives that are used to manage the interest rate risk of balance sheet items. The MVE looks at the whole balance sheet, which includes AFS debt securities, HTM debt securities, money market accounts, deposits, loans and wholesale borrowings. The potential effect of interest rate changes on MVE is derived from the impact of such changes on projected future cash flows and the present value of these cash flows and is then compared to the established limit. Northern Trust uses current market rates (and the future rates implied by these market rates) as the base case and measures MVE sensitivity under various rate scenarios. Stress testing of interest rates is performed to include such scenarios as immediate parallel shocks to rates, nonparallel (i.e., twist) changes to yield curves that result in their becoming steeper or flatter, and changes to the relationship among the yield curves (i.e., basis risk).
+
+The MVE sensitivity analysis incorporates certain critical assumptions such as interest rates and client behaviors under changing rate environments. These assumptions are based on a combination of historical analysis and future expected pricing behavior. The simulation cannot precisely estimate MVE sensitivity given uncertainty in the assumptions. Many of the assumptions that apply to NII sensitivity also apply to MVE sensitivity simulations, with the following separate key assumptions incorporated into the MVE simulation:
+
+• the present value of nonmaturity deposits are estimated using dynamic decay methodologies or estimated remaining lives, which are based on a combination of Northern Trust’s actual historical runoff patterns and management judgment—some balances are assumed to be core and have longer lives while other balances are assumed to be temporary and have comparatively shorter lives;
+
+• the present values of most noninterest-bearing balances (such as receivables, equipment, and payables) are the same as their carrying values; and
+
+• Monte Carlo simulation is used to generate forward interest rate paths.
+
+The following table shows the estimated impact on MVE of 100 and 200 basis point shocks up and 100 and 200 basis point shocks down from current market implied forward rates at December 31, 2025 and 2024. Each rate movement is assumed to occur gradually over a one-year period.

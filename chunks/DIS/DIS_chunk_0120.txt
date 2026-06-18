@@ -1,0 +1,24 @@
+[Company: Walt Disney Co | Ticker: DIS | Filing: 10-K]
+
+| ($ in millions)                                                    
+ Beginning balances:                                                |     | 2025 |         |     | 2024 |         |
+|:-------------------------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|
+| Production and programming assets                                  |     | $    |  34,409 |     | $    |  36,593 |
+| Programming liabilities                                            |     |      |  -3,692 |     |      |  -3,792 |
+|                                                                    |     |      |  30,717 |     |      |  32,801 |
+| Spending:                                                          |     |      |         |     |      |         |
+| Licensed programming and rights                                    |     |      |  12,887 |     |      |  13,619 |
+| Produced content                                                   |     |      |   9,822 |     |      |   9,816 |
+|                                                                    |     |      |  22,709 |     |      |  23,435 |
+| Amortization:                                                      |     |      |         |     |      |         |
+| Licensed programming and rights                                    |     |      | -12,876 |     |      | -14,027 |
+| Produced content                                                   |     |      | -10,410 |     |      | -10,454 |
+|                                                                    |     |      | -23,286 |     |      | -24,481 |
+| Change in production and programming costs                         |     |      |    -577 |     |      |  -1,046 |
+| Content impairment                                                 |     |      |    -109 |     |      |    -187 |
+| Produced and licensed content reclassified to assets held for sale |     |      |       — |     |      |  -1,084 |
+| Other non-cash activity                                            |     |      |       6 |     |      |     233 |
+| Ending balances:                                                   |     |      |         |     |      |         |
+| Production and programming assets                                  |     |      |  33,390 |     |      |  34,409 |
+| Programming liabilities                                            |     |      |  -3,353 |     |      |  -3,692 |
+|                                                                    |     | $    |  30,037 |     | $    |  30,717 |

@@ -1,0 +1,15 @@
+[Company: INTERNATIONAL BUSINESS MACHINES CORP | Ticker: IBM | Filing: 10-K]
+
+As discussed in greater detail in Item 1A., "Risk Factors," the company faces numerous and evolving cybersecurity threats, including risks originating from the increased use of AI, intentional acts of individual and groups of criminal hackers, hacktivists, state-sponsored organizations, nation states and competitors; from intentional and unintentional acts or omissions of customers, contractors, business partners, vendors, employees and other third parties; and from errors in processes or technologies, as well as the risks associated with the number of customers, contractors, business partners, vendors, employees and other third parties working remotely. While the company continues to monitor for, identify, investigate, respond to and remediate cybersecurity risks, including incidents and vulnerabilities, there have not been any that have had a material adverse effect on the company, though there is no assurance that there will not be cybersecurity risks that will have a material adverse effect in the future.
+
+Governance
+
+Escalation of cyber risk is a core function within IBM's cyber governance so that emerging threats, incidents, and vulnerabilities are promptly communicated, escalated, and remediated at the appropriate leadership level across the enterprise.
+
+IBM’s Enterprise & Technology Security (“E&TS”) organization is responsible for the security of both IBM’s internal systems and external offerings and works across IBM to protect its brand and its clients against cybersecurity risks. E&TS
+
+<div align='center'>10</div>
+
+{12}------------------------------------------------
+
+also addresses cybersecurity risks associated with third party suppliers. For these purposes, E&TS includes a dedicated Chief Information Security Officer (“CISO”) whose team is responsible for leading enterprise-wide information security strategy, policy, standards, architecture, and processes for IBM’s internal systems. The CISO is responsible for enterprise incident response; the Product Security Incident Response Team (“PSIRT”), which focuses on product vulnerabilities potentially affecting the security of offerings sold to customers; and the Business Information Security Officers (“BISO”), which focus on security issues specific to particular business segments.

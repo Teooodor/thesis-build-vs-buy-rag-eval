@@ -1,0 +1,23 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+The provision for income taxes included the following (in millions):
+
+| Current provision:               |     | Years ended December 31, 
+ 2025                     |       |     | 2024 |        |     | 2023 |        |
+|:---------------------------------|:----|:-------------------------|------:|:----|:-----|-------:|:----|:-----|-------:|
+| Federal                          |     | $                        |   959 |     | $    |    965 |     | $    |  1,524 |
+| State                            |     |                          |    35 |     |      |     33 |     |      |     43 |
+| Foreign                          |     |                          |   971 |     |      |    759 |     |      |    786 |
+| Total current provision          |     |                          | 1,965 |     |      |  1,757 |     |      |  2,353 |
+| Deferred benefit:                |     |                          |       |     |      |        |     |      |        |
+| Federal                          |     |                          |  -465 |     |      |   -860 |     |      | -1,124 |
+| State                            |     |                          |     7 |     |      |    -18 |     |      |    -25 |
+| Foreign                          |     |                          |  -242 |     |      |   -360 |     |      |    -66 |
+| Total deferred benefit           |     |                          |  -700 |     |      | -1,238 |     |      | -1,215 |
+| Total provision for income taxes |     | $                        | 1,265 |     | $    |    519 |     | $    |  1,138 |
+
+<div align='center'>F-23</div>
+
+{126}------------------------------------------------
+
+Deferred income taxes reflect the tax effect of temporary differences between the carrying amounts of assets and liabilities for financial reporting purposes and the amounts used for income tax purposes, tax credit carryforwards and the tax effects of NOL carryforwards. As of December 31, 2022, we elected to establish deferred taxes with respect to the U.S. tax on the earnings of our foreign subsidiaries for the reversal of temporary items in future years. Significant components of our deferred tax assets and liabilities were as follows (in millions):

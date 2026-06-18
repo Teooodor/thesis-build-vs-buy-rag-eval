@@ -1,0 +1,29 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+<div align='center'>138</div>
+
+{140}------------------------------------------------
+
+|                                                                     | Change in benefit obligation: | As of December 31, | 2025 |     |   | 2024 |
+|:--------------------------------------------------------------------|:------------------------------|:-------------------|-----:|:----|:--|-----:|
+| Benefit obligation at beginning of year                             |                               | $                  |  116 |     | $ |  129 |
+| Interest cost                                                       |                               |                    |    6 |     |   |    5 |
+| Actuarial (gain)/loss                                               |                               |                    |    — |     |   |   -7 |
+| Employee contributions                                              |                               |                    |    2 |     |   |    2 |
+| Benefits paid                                                       |                               |                    |   -9 |     |   |  -13 |
+| Benefit obligation at the end of year                               |                               | $                  |  115 |     | $ |  116 |
+| Funded status                                                       |                               | $                  | -115 |     | $ | -116 |
+| Amounts recognized in the accompanying consolidated balance sheets: |                               |                    |      |     |   |      |
+| Other current liabilities                                           |                               | $                  |   -9 |     | $ |   -9 |
+| Accrued employee benefits                                           |                               | $                  | -106 |     | $ | -107 |
+
+The following table shows the payments projected for our post-retirement benefit plans (net of expected Medicare subsidy receipts of $ 8million in aggregate over the next ten fiscal years) based on actuarial assumptions (in millions):
+
+| Projected Post-Retirement Benefit by Year: |     | Projected Payment |    |
+|:-------------------------------------------|:----|:------------------|---:|
+| 2026                                       |     | $                 |  9 |
+| 2027                                       |     |                   |  9 |
+| 2028                                       |     |                   |  9 |
+| 2029                                       |     |                   | 10 |
+| 2030                                       |     |                   | 10 |
+| Next 5 years                               |     |                   | 47 |

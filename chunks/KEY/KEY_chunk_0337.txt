@@ -1,0 +1,25 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+<div align='center'>120</div>
+
+{120}------------------------------------------------
+
+Table of contents
+
+| Segment                    |     | Portfolio                                                                                     |     | Key Macroeconomic Variables(a)                                                                                                                     |
+| Commercial                 |     | Commercial and industrial                                                                     |     | BBB corporate bond rate (spread), fixed investment, business bankruptcies, GDP, industrial production, unemployment rate, and Producer Price Index |
+| Commercial real estate     |     | Property & real estate price indices, unemployment rate, business bankruptcies, GDP, and SOFR |     |                                                                                                                                                    |
+| Commercial lease financing |     | BBB corporate bond rate (spread), GDP, and unemployment rate                                  |     |                                                                                                                                                    |
+| Consumer                   |     | Real estate — residential mortgage                                                            |     | GDP, home price index, unemployment rate, 30 year mortgage rate and U.S. household income                                                          |
+| Home equity                |     | Home price index, unemployment rate, and 30 year mortgage rate                                |     |                                                                                                                                                    |
+| Other consumer             |     | Unemployment rate, prime rate and U.S. household income                                       |     |                                                                                                                                                    |
+| Credit cards               |     | Unemployment rate and U.S. household income                                                   |     |                                                                                                                                                    |
+| Discontinued operations    |     | Unemployment rate                                                                             |     |                                                                                                                                                    |
+
+(a) Variables include all transformations and interactions with other risk drivers. Additionally, variables may have varying impacts at different points in the economic cycle.
+
+In addition to macroeconomic drivers, portfolio attributes such as remaining term, outstanding balance, risk ratings, utilization, FICO, LTV, and delinquency also drive ALLL changes. Our ALLL models were designed to capture the correlation between economic and portfolio changes. As such, evaluating shifts in individual portfolio attributes and macroeconomic variables in isolation may not be indicative of past or future performance.
+
+Economic Outlook
+
+As of December 31, 2025, the economy in 2025 has unfolded better than expected and the outlook is for continued, but slowing, expansion in 2026. As growth weakens and inflationary pressures continue, policy uncertainty adds significant economic strain.

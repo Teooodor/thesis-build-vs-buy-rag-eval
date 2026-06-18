@@ -1,0 +1,57 @@
+[Company: Match Group, Inc. | Ticker: MTCH | Filing: 10-K]
+
+a breach experienced by us or a third party, such users would need to be contacted to obtain new credit card
+
+information and process any pending transactions. It is likely that we would not be able to reach all affected
+
+users, and even if we could, some users’ new credit card information may not be obtained and some pending
+
+transactions may not be processed, which could adversely affect our business, financial condition, and results of
+
+operations.
+
+Even if our users are not directly impacted by a given data security breach, they may lose confidence in the
+
+ability of service providers to protect their personal information generally, which could cause them to stop using
+
+their credit cards online or choose alternative payment methods that are less convenient or more costly for us or
+
+otherwise restrict our ability to process payments without significant user effort.
+
+Additionally, if we fail to adequately prevent fraudulent credit card transactions, we may face litigation,
+
+fines, governmental enforcement action, civil liability, diminished public perception of our security measures,
+
+significantly higher credit card-related and remediation costs, or refusal by credit card processors to continue to
+
+process payments on our behalf, any of which could adversely affect our business, financial condition, and
+
+results of operations.
+
+{26}------------------------------------------------
+
+27
+
+Our use of “open source” software could subject our proprietary software to general release, adversely affect
+
+our ability to sell our services and subject us to possible litigation, and third parties may utilize technology that
+
+we developed and made available via open source for improper purposes.
+
+We use open source software in connection with a portion of our operations and services and expect to
+
+continue to use open source software in the future. Under certain circumstances, some open source licenses
+
+require a user of the licensed code to provide the user’s own proprietary source code to third parties upon
+
+request, or prohibit a user from charging a fee to third parties in connection with the use of the user’s
+
+proprietary code. While we try to insulate our proprietary code from the effects of such open source license
+
+provisions, we cannot guarantee that we will be successful, that all open source software is reviewed prior to
+
+use, that our developers have not incorporated open source software into our operations or services, or that
+
+they will not do so in the future. Accordingly, we may face claims from others challenging our use of open source
+
+software, claiming ownership of, or seeking to enforce the license terms applicable to such open source

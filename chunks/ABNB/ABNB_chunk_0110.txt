@@ -1,0 +1,27 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+<div align='center'>37</div>
+
+{39}------------------------------------------------
+
+Adjusted EBITDA Reconciliation
+
+The following is a reconciliation of net income to Adjusted EBITDA (in millions, except percentages):
+
+|                                                                     |     |   |   2024 |   |   |   2025 |   |
+|:--------------------------------------------------------------------|:----|:--|-------:|:--|:--|-------:|:--|
+| Revenue                                                             |     | $ | 11,102 |   | $ | 12,241 |   |
+| Net income                                                          |     | $ |  2,648 |   | $ |  2,511 |   |
+| Adjusted to exclude the following:                                  |     |   |        |   |   |        |   |
+| Provision for income taxes                                          |     |   |    683 |   |   |    626 |   |
+| Other expense, net                                                  |     |   |     40 |   |   |    112 |   |
+| Interest income                                                     |     |   |   -818 |   |   |   -705 |   |
+| Depreciation and amortization                                       |     |   |     65 |   |   |     91 |   |
+| Stock-based compensation expense                                    |     |   |  1,407 |   |   |  1,592 |   |
+| Acquisition-related impacts                                         |     |   |     -7 |   |   |      1 |   |
+| Lodging taxes, host withholding taxes, and transactional taxes, net |     |   |     23 |   |   |     74 |   |
+| Stock-settlement obligations related to IPO                         |     |   |      — |   |   |     -5 |   |
+| Adjusted EBITDA                                                     |     | $ |  4,041 |   | $ |  4,297 |   |
+| Adjusted EBITDA Margin                                              |     |   |     36 | % |   |     35 | % |
+
+The above items are excluded from our Adjusted EBITDA measure because they are non-cash in nature, or because the amount and timing of these items are unpredictable, not driven by core results of operations, and renders comparisons with prior periods and competitors less meaningful.

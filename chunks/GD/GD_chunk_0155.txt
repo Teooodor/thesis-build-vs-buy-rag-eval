@@ -1,0 +1,18 @@
+[Company: GENERAL DYNAMICS CORP | Ticker: GD | Filing: 10-K]
+
+| Financial Assets (Liabilities)       |     | Carrying          
+ Value             
+ December 31, 2025 |        |     | Fair  
+ Value |        |     | Quoted Prices in Active Markets for Identical Assets 
+ (Level 1)                                            |    |     | Significant Other Observable Inputs 
+ (Level 2)                           |        |     | Significant Unobservable Inputs 
+ (Level 3)                       |    |
+|:-------------------------------------|:----|:------------------|-------:|:----|:------|-------:|:----|:-----------------------------------------------------|---:|:----|:------------------------------------|-------:|:----|:--------------------------------|---:|
+| Measured at fair value:              |     |                   |        |     |       |        |     |                                                      |    |     |                                     |        |     |                                 |    |
+| Marketable securities held in trust: |     |                   |        |     |       |        |     |                                                      |    |     |                                     |        |     |                                 |    |
+| Cash and equivalents                 |     | $                 |     19 |     | $     |     19 |     | $                                                    | 17 |     | $                                   |      2 |     | $                               |  — |
+| Available-for-sale debt securities   |     |                   |    140 |     |       |    140 |     |                                                      |  — |     |                                     |    140 |     |                                 |  — |
+| Commingled equity funds              |     |                   |     51 |     |       |     51 |     |                                                      | 51 |     |                                     |      — |     |                                 |  — |
+| Commingled fixed-income funds        |     |                   |      6 |     |       |      6 |     |                                                      |  6 |     |                                     |      — |     |                                 |  — |
+| Other investments                    |     |                   |     53 |     |       |     53 |     |                                                      | 32 |     |                                     |      — |     |                                 | 21 |
+| Cash flow hedge assets               |     |                   |     75 |     |       |     75 |     |                                                      |  — |     |                                     |     75 |     |                                 |  — |

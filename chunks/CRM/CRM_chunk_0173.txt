@@ -1,0 +1,25 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+Unearned Revenue
+
+Unearned revenue represents amounts that have been invoiced in advance of revenue recognition and is recognized as revenue when transfer of control to customers has occurred or services have been provided. The unearned revenue balance does not represent the total contract value of annual or multi-year, noncancellable subscription agreements. The unearned revenue balance is influenced by several factors, including seasonality, the compounding effects of renewals, invoice duration, invoice timing, dollar size and new business linearity within the quarter.
+
+The change in unearned revenue was as follows (in millions):
+
+|                                       |     | Fiscal Year Ended January 31, |     |   |    2026 |     |   |    2025 |
+|:--------------------------------------|:----|:------------------------------|:----|:--|--------:|:----|:--|--------:|
+| Unearned revenue, beginning of period |     |                               |     | $ |  20,743 |     | $ |  19,003 |
+| Billings and other (1)                |     |                               |     |   |  45,099 |     |   |  39,635 |
+| Revenue recognized over time          |     |                               |     |   | -39,041 |     |   | -35,628 |
+| Revenue recognized at a point in time |     |                               |     |   |  -2,484 |     |   |  -2,267 |
+| Unearned revenue, end of period       |     |                               |     | $ |  24,317 |     | $ |  20,743 |
+
+(1) Other includes, for example, the impact of foreign currency translation as well as contributions from contract assets and business combinations, including $ 651million from Informatica as of the acquisition date.
+
+Revenue recognized over time primarily includes Cloud Services subscription and support revenue, which is generally recognized ratably over time, and professional services and other revenue, which is generally recognized ratably or as delivered.
+
+Revenue recognized at a point in time substantially consists of term software licenses.
+
+Approximately 50percent of total revenue recognized in fiscal 2026 was from the unearned revenue balance as of January 31, 2025.
+
+Remaining Performance Obligation

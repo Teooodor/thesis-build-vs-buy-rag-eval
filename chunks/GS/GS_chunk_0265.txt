@@ -1,0 +1,16 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+RWAs. RWAs are calculated in accordance with both the Standardized and Advanced Capital Rules. Credit Risk Credit RWAs are calculated based on measures of exposure, which are then risk weighted under the Standardized and Advanced Capital Rules: • The Standardized Capital Rules apply prescribed risk-weights, which depend largely on the type of counterparty. The exposure measures for derivatives and securities financing transactions are based on specific formulas which take certain factors into consideration. • Under the Advanced Capital Rules, we compute risk-weights for wholesale and retail credit exposures in accordance with the Advanced Internal Ratings-Based approach. The exposure measures for derivatives and securities financing transactions are computed utilizing internal models. • For both Standardized and Advanced credit RWAs, the risk-weights for securitizations and equities are based on specific required formulaic approaches.
+
+| Goldman Sachs 2025 Form 10-K |     | 95 |
+
+{98}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+Market Risk
+
+RWAs for market risk in accordance with the Standardized and Advanced Capital Rules are generally consistent. Market RWAs are calculated based on measures of exposure which include the following:
+
+• Value-at-Risk (VaR) is the potential loss in value of trading assets and liabilities, as well as certain investments, loans, and other financial assets and liabilities accounted for at fair value, due to adverse market movements over a defined time horizon with a specified confidence level.

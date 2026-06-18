@@ -1,0 +1,14 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+Commingled Funds. Fixed income and public equity securities may each be combined into commingled fund investments. Most commingled funds are valued to reflect our interest in the fund based on the reported year-end net asset value (“NAV”).
+
+Derivative Financial Instruments. Exchange-traded derivatives for which market quotations are readily available are valued at the last reported sale price or official closing price as reported by an independent pricing service on the primary market or exchange on which they are traded. Over-the-counter derivatives are not exchange traded and are valued using independent pricing services or industry-standard valuation models such as a discounted cash flow. When discounted cash flow models are used, projected future cash flows are discounted to a present value using market-based expectations for interest rates, foreign exchange rates, commodity prices, and the contractual terms of the derivative instruments. The discount rate used is the relevant benchmark interest rate (e.g., SOFR, SONIA) plus an adjustment for non-performance risk. The adjustment reflects the full credit default swap (“CDS”) spread applied to a net exposure, by counterparty, considering the master netting agreements we have entered into and any posted collateral. We use our counterparty’s CDS spread when we are in a net asset position and our own CDS spread when we are in a net liability position. In cases when market data are not available, we use broker quotes and models (e.g., Black-Scholes) to determine fair value. This includes situations where there is a lack of liquidity for a particular currency or commodity, or when the instrument is longer dated. When broker quotes or models are used to determine fair value, the derivative is categorized within Level 3 of the hierarchy. All other derivatives are categorized within Level 2.
+
+<div align='center'>120</div>
+
+{123}------------------------------------------------
+
+### FORD MOTOR COMPANY AND SUBSIDIARIES
+
+### NOTES TO THE FINANCIAL STATEMENTS
+NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)

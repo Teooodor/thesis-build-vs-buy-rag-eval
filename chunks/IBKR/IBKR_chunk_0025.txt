@@ -1,0 +1,25 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+Our proprietary technology infrastructure enables us to provide our customers with the ability to execute trades at among the lowest execution costs in the industry for comparable services. Customer trades are both automatically captured and reported in real time in our system. Our customers can trade on more than 170 electronic exchanges and market centers in 40 countries around the world. These exchanges and market centers are all partially or fully electronic, meaning that customers can buy or sell a product traded on that exchange via an electronic link from their computer or mobile device through our system to the exchange. We offer our products and services through a global communications network designed to provide secure, reliable and timely access to the most current market information. We provide our customers with a variety of means to connect to our brokerage systems, including cross connects, dedicated point-to-point data circuits, extranets, virtual private networks and the Internet.
+
+Specifically, our customers receive electronic access worldwide via our Trader WorkstationSM(real-time Java-based trading platform), our next-generation IBKR Desktop, our proprietary Application Programming Interface (“API”), our IBKR Mobile app, our Client Portal-based Quick Trade feature or industry standard Financial Information Exchange (“FIX”) connectivity. Customers requiring a professional quality trading application with a sophisticated user interface utilize our Trader WorkstationSM, which is suitable for desktop platforms. Customers interested in developing programmatic trading utilize our API, which supports multiple programming languages. Large institutions with FIX infrastructure prefer to use our FIX solution for seamless integration of their existing order gathering and reporting applications.
+
+While many brokerages rely on employees performing manual procedures to execute many day-to-day functions, we employ proprietary technology to automate, or otherwise facilitate, many of the following functions:
+
+account opening and funding;
+
+smart order routing, resulting in industry-leading execution quality;
+
+seamless trading across all types of securities, futures and currencies around the world from one account;
+
+diverse order types, algorithms and analytical tools offered to customers;
+
+securities lending and short stock availability;
+
+delivery of customer information, such as confirmations, customizable real-time account statements, audit trails and regulatory trade reporting;
+
+compliance;
+
+customer service; and
+
+risk management through automated real-time credit management of all new orders and margin monitoring.

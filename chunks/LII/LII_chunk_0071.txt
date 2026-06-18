@@ -1,0 +1,20 @@
+[Company: LENNOX INTERNATIONAL INC | Ticker: LII | Filing: 10-K]
+
+The three-level fair value hierarchy for disclosure of fair value measurements is defined as follows:
+
+Level 1 - Quoted prices for identical instruments in active markets at the measurement date.
+
+Level 2 - Quoted prices for similar instruments in active markets; quoted prices for identical or similar instruments in markets that are not active; and model-derived valuations in which all significant inputs and significant value drivers are observable in active markets at the measurement date and for the anticipated term of the instrument.
+
+Level 3 - Valuations derived from valuation techniques in which one or more significant inputs or significant value drivers are unobservable inputs that reflect the reporting entity’s own assumptions about the assumptions market participants would use in pricing the asset or liability developed based on the best information available in the circumstances.
+
+Where available, the fair values were based upon quoted prices in active markets. However, if quoted prices were not available, then the fair values were based upon quoted prices for similar assets or liabilities or independently sourced market parameters, such as credit default swap spreads, yield curves, reported trades, broker/dealer quotes, interest rates and benchmark securities. For assets and liabilities without observable market activity, if any, the fair values were based upon discounted cash flow methodologies incorporating assumptions that, in our judgment, reflect the assumptions a marketplace participant would use. Valuation adjustments to reflect either party’s creditworthiness and ability to pay were incorporated into our valuations, where appropriate, as of December 31, 2025 and 2024, the measurement dates. See Note 16 of the Notes to the Consolidated Financial Statements for more information on the assets and liabilities measured at fair value.
+
+<div align='center'>31</div>
+
+{34}------------------------------------------------
+
+#### Market Risk
+Commodity Price Risk
+
+We enter into commodity futures contracts to stabilize prices expected to be paid for raw materials and parts containing high copper and aluminum content. These contracts are for quantities equal to or less than quantities expected to be consumed in future production. Fluctuations in metal commodity prices impact the value of the futures contracts that we hold. When metal commodity prices rise, the fair value of our futures contracts increases. Conversely, when commodity prices fall, the fair value of our futures contracts decreases. Information about our exposure to metal commodity price market risks and a sensitivity analysis related to our metal commodity hedges is presented below (in millions):

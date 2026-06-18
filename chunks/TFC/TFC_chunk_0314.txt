@@ -1,0 +1,15 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| (number of days)          |     | Placed on Nonperforming(1)(2) |     |    |    |     |     |     | Evaluated for Charge-off(2) |     |     |    |     |     |
+| Commercial:               |     |                               |     |    |    |     |     |     |                             |     |     |    |     |     |
+| Commercial and industrial |     |                               |     | 90 | -3 |     |     |     |                             |     |  90 | -3 |     |     |
+| CRE                       |     |                               |     | 90 | -3 |     |     |     |                             |     |  90 | -3 |     |     |
+| Commercial construction   |     |                               |     | 90 | -3 |     |     |     |                             |     |  90 | -3 |     |     |
+| Consumer:                 |     |                               |     |    |    |     |     |     |                             |     |     |    |     |     |
+| Residential mortgage(4)   |     |                               |     | 90 | to |     | 180 |     |                             |     |  90 | to |     | 180 |
+| Home equity(4)            |     |                               |     | 90 | to |     | 120 |     |                             |     |  90 | to |     | 180 |
+| Indirect auto(4)          |     |                               |     | 90 |    |     |     |     |                             |     | 120 |    |     |     |
+| Other consumer(4)         |     |                               |     | 90 | to |     | 120 |     |                             |     |  90 | to |     | 120 |
+| Credit card(5)            |     |                               |     | NA |    |     |     |     |                             |     |  90 | to |     | 180 |
+
+(1) Loans may be returned to performing status when (i) the borrower has resumed paying the full amount of the scheduled contractual interest and principal payments, (ii) management concludes that all principal and interest amounts contractually due (including arrearages) are reasonably assured of repayment, and (iii) there is a sustained period of repayment performance, generally a minimum of six months.

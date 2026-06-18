@@ -1,0 +1,16 @@
+[Company: ALLIANT ENERGY CORP | Ticker: LNT | Filing: 10-K]
+
+| WPL                                                                                                                                                                                  |     | Commodity Contract Derivative |     |     |     |      |     |     |
+|                                                                                                                                                                                      |     | Assets and (Liabilities), net |     |     |     |      |     |     |
+|                                                                                                                                                                                      |     |                          2025 |     |     |     | 2024 |     |     |
+| Beginning balance, January 1                                                                                                                                                         |     |                               |     |  $5 |     |      |     |  $5 |
+| Total net gains included in changes in net assets (realized/unrealized)                                                                                                              |     |                               |     |   6 |     |      |     |   1 |
+| Purchases                                                                                                                                                                            |     |                               |     |  10 |     |      |     |  14 |
+| Sales                                                                                                                                                                                |     |                               |     |  -1 |     |      |     |  -1 |
+| Settlements                                                                                                                                                                          |     |                               |     | -13 |     |      |     | -14 |
+| Ending balance, December 31                                                                                                                                                          |     |                               |     |  $7 |     |      |     |  $5 |
+| The amount of total net gains for the period included in changes in net assets attributable to the change in unrealized gains relating to assets and liabilities held at December 31 |     |                               |     |  $6 |     |      |     |  $1 |
+
+(a) Settlements related to deferred proceeds are due to the change in the carrying amount of receivables sold less the allowance for expected credit losses associated with the receivables sold and cash amounts received from the receivables sold.
+
+Commodity Contracts - The fair value of FTRs and natural gas commodity contracts categorized as Level 3 was recognized as net derivative assets at December 31 as follows (in millions):

@@ -1,0 +1,17 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+| Derivatives in cash flow hedging relationships:         |     | 2025          
+ Notional      
+ Amount(1)     
+ Gain(1)       
+ (In millions) |         |     | Estimated Fair Value 
+ Loss(1)              |       |     | Gain(1) |       |     | 2024     
+ Notional 
+ Amount   
+ Loss(1)  |         |     | Estimated Fair Value |       |     |   |       |
+|:--------------------------------------------------------|:----|:--------------|--------:|:----|:---------------------|------:|:----|:--------|------:|:----|:---------|--------:|:----|:---------------------|------:|:----|:--|------:|
+| Interest rate swaps                                     |     | $             |  39,918 |     | $                    |    80 |     | $       |   196 |     | $        |  36,660 |     | $                    |     — |     | $ |   718 |
+| Interest rate options                                   |     |               |   2,000 |     |                      |     2 |     |         |     1 |     |          |   2,000 |     |                      |     4 |     |   |     6 |
+| Total derivatives in cash flow hedging relationships    |     |               |  41,918 |     |                      |    82 |     |         |   197 |     |          |  38,660 |     |                      |     4 |     |   |   724 |
+| Derivatives in fair value hedging relationships:        |     |               |         |     |                      |       |     |         |       |     |          |         |     |                      |       |     |   |       |
+| Interest rate swaps                                     |     |               |   8,067 |     |                      |    23 |     |         |    73 |     | $        |   5,484 |     | $                    |    26 |     | $ |    95 |

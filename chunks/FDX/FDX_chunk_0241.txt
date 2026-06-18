@@ -1,0 +1,19 @@
+[Company: FEDEX CORP | Ticker: FDX | Filing: 10-K]
+
+| Operating leases:                              |     | 2025 |      |        |     | 2024 |      |        |
+|:-----------------------------------------------|:----|:-----|-----:|-------:|:----|:-----|-----:|-------:|
+| Operating lease right-of-use assets, net       |     | $    |      | 16,453 |     | $    |      | 17,115 |
+| Current portion of operating lease liabilities |     | $    |      |  2,565 |     | $    |      |  2,463 |
+| Operating lease liabilities                    |     |      |      | 14,272 |     |      |      | 15,053 |
+| Total operating lease liabilities              |     | $    |      | 16,837 |     | $    |      | 17,516 |
+| Finance leases:                                |     |      |      |        |     |      |      |        |
+| Net property and equipment                     |     | $    |      |    621 |     | $    |      |    373 |
+| Current portion of long-term debt              |     | $    |      |     59 |     | $    |      |     18 |
+| Long-term debt, less current portion           |     |      |      |    621 |     |      |      |    413 |
+| Total finance lease liabilities                |     | $    |      |    680 |     | $    |      |    431 |
+| Weighted-average remaining lease term:         |     |      |      |        |     |      |      |        |
+| Operating leases                               |     |      |      |    9.7 |     |      |      |    9.5 |
+| Finance leases                                 |     |      |      |   19.6 |     |      |      |   29.8 |
+| Weighted-average discount rate:                |     |      |      |        |     |      |      |        |
+| Operating leases                               |     |      | 3.98 |      % |     |      | 3.79 |      % |
+| Finance leases                                 |     |      | 3.90 |      % |     |      | 3.63 |      % |

@@ -1,0 +1,23 @@
+[Company: CUMMINS INC | Ticker: CMI | Filing: 10-K]
+
+In the U.K. the discount rates are calculated using a corporate bond yield curve. The yield curve is constructed using U.K. corporate bonds from the universe defined above, excluding bonds with actual or implied government backing. A single equivalent discount rate is determined such that the present value of the required cash flow based on this rate equals the present value discounted using the yield curve. The resulting discount rate is reflective of both the current interest rate environment and the plan’s distinct liability characteristics.
+
+The table below sets forth the estimated impact on our 2026 net periodic pension cost relative to a change in the discount rate and a change in the expected rate of return on plan assets.
+
+| In millions                             
+ Discount rate used to value liabilities |     | Impact on Pension Cost Increase/(Decrease) |     |
+|:----------------------------------------|:----|:-------------------------------------------|----:|
+| 0.25 percent increase                   |     | $                                          |  -6 |
+| 0.25 percent decrease                   |     |                                            |   6 |
+| Expected rate of return on assets       |     |                                            |     |
+| 1 percent increase                      |     |                                            | -56 |
+| 1 percent decrease                      |     |                                            |  56 |
+
+The above sensitivities reflect the impact of changing one assumption at a time. A higher discount rate decreases the plan obligations and decreases our net periodic pension cost. A lower discount rate increases the plan obligations and increases our net periodic pension cost. It should be noted that economic factors and conditions often affect multiple assumptions simultaneously and the effects of changes in key assumptions are not necessarily linear. NOTE 10, “PENSIONS AND OTHER POSTRETIREMENT BENEFITS,” to our Consolidated Financial Statements provides a summary of our pension benefit plan activity, the funded status of our plans and the amounts recognized in our Consolidated Financial Statements .
+
+### RECENTLY ADOPTED AND RECENTLY ISSUED ACCOUNTING PRONOUNCEMENTS
+See NOTE 1, “SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES,” to our Consolidated Financial Statements for additional information.
+
+<div align='center'>56</div>
+
+{56}------------------------------------------------

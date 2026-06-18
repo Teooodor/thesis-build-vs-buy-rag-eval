@@ -1,0 +1,19 @@
+[Company: LAS VEGAS SANDS CORP | Ticker: LVS | Filing: 10-K]
+
+| MBS Net Investment Hedge(3)(6) |     | $                 |      4 |     |                 |       |     | $       |      4 |
+|                                |     | December 31, 2024 |        |     |                 |       |     |         |        |
+|                                |     |                   |        |     | Hierarchy Level |       |     |         |        |
+|                                |     | Carrying          
+ Amount(1)         |        |     | Level 1         |       |     | Level 2 |        |
+|                                |     | -in millions      |        |     |                 |       |     |         |        |
+| Assets:                        |     |                   |        |     |                 |       |     |         |        |
+| Cash equivalents               |     |                   |        |     |                 |       |     |         |        |
+| Cash deposits                  |     | $                 |  2,294 |     | $               | 2,294 |     |         |        |
+| Money market funds             |     | $                 |     72 |     | $               |    72 |     |         |        |
+| U.S. Treasury Bills            |     | $                 |    465 |     | $               |   465 |     |         |        |
+| Loan Receivable(2)             |     | $                 |  1,264 |     |                 |       |     | $       |  1,192 |
+| Liabilities:                   |     |                   |        |     |                 |       |     |         |        |
+| Other accrued liabilities:     |     |                   |        |     |                 |       |     |         |        |
+| 2021 SCL Swaps(3)              |     | $                 |      4 |     |                 |       |     | $       |      4 |
+| Debt(3)(4)                     |     | $                 | 13,689 |     |                 |       |     | $       | 13,353 |
+| Other long-term liabilities:   |     |                   |        |     |                 |       |     |         |        |

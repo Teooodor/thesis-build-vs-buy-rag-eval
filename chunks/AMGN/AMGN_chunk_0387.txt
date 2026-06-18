@@ -1,0 +1,16 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+| Notes                  |     | December 31,     
+ 2025             
+ Notional amounts |       |     | Interest rates |     | 2024             
+ Notional amounts |       |     | Interest rates |
+|:-----------------------|:----|:-----------------|------:|:----|:---------------|:----|:-----------------|------:|:----|:---------------|
+| 3.125% 2025 Notes      |     | $                |     — |     | N/A            |     | $                | 1,000 |     | SOFR +2.1%     |
+| 2.60% 2026 Notes       |     |                  | 1,250 |     | SOFR +2.1%     |     |                  | 1,250 |     | SOFR +2.1%     |
+| 2.45% 2030 Notes       |     |                  | 1,000 |     | SOFR +1.3%     |     |                  | 1,000 |     | SOFR +1.3%     |
+| 2.30% 2031 Notes       |     |                  |   500 |     | SOFR +1.1%     |     |                  |   500 |     | SOFR +1.1%     |
+| 5.25% 2033 Notes       |     |                  | 2,400 |     | SOFR +1.8%     |     |                  | 1,400 |     | SOFR +1.8%     |
+| 4.663% 2051 Notes      |     |                  | 1,500 |     | SOFR +4.3%     |     |                  | 1,500 |     | SOFR +4.3%     |
+| Total notional amounts |     | $                | 6,650 |     |                |     | $                | 6,650 |     |                |
+
+N/A = not applicable

@@ -1,0 +1,26 @@
+[Company: TRAVELERS COMPANIES, INC. | Ticker: TRV | Filing: 10-K]
+
+Deferred Tax Asset
+
+The net deferred tax asset comprises the tax effects of temporary differences related to the following assets and liabilities.
+
+| (as of December 31, in millions)             
+ Deferred tax assets                          |     | 2025 |       |     | 2024 |       |
+|:---------------------------------------------|:----|:-----|------:|:----|:-----|------:|
+| Investments                                  |     | $    |    61 |     | $    |   659 |
+| Claims and claim adjustment expense reserves |     |      |   780 |     |      |   708 |
+| Unearned premium reserves                    |     |      |   854 |     |      |   833 |
+| Internally developed software                |     |      |     — |     |      |   303 |
+| Other                                        |     |      |   247 |     |      |   261 |
+| Total gross deferred tax assets              |     |      | 1,942 |     |      | 2,764 |
+| Less: valuation allowance                    |     |      |    47 |     |      |    38 |
+| Adjusted gross deferred tax assets           |     |      | 1,895 |     |      | 2,726 |
+| Deferred tax liabilities                     |     |      |       |     |      |       |
+| Deferred acquisition costs                   |     |      |   691 |     |      |   673 |
+| Intangibles                                  |     |      |    90 |     |      |    87 |
+| Depreciation                                 |     |      |   114 |     |      |   118 |
+| Internally developed software                |     |      |     8 |     |      |     — |
+| Other                                        |     |      |    63 |     |      |    86 |
+| Total gross deferred tax liabilities         |     |      |   966 |     |      |   964 |
+| Less amounts classified as held for sale     |     |      |    42 |     |      |     — |
+| Net deferred tax asset                       |     | $    |   887 |     | $    | 1,762 |

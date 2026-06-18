@@ -1,0 +1,25 @@
+[Company: HUMANA INC | Ticker: HUM | Filing: 10-K]
+
+|                                           |     |   |  2024 |           |     |   |   2023 |           |
+|:------------------------------------------|:----|:--|------:|:----------|:----|:--|-------:|:----------|
+| Weighted-average fair value at grant date |     | $ | 96.42 |           |     | $ | 130.74 |           |
+| Expected option life (years)              |     |   |       | 3.5 years |     |   |        | 3.0 years |
+| Expected volatility                       |     |   |  28.8 | %         |     |   |   31.6 | %         |
+| Risk-free interest rate at grant date     |     |   |   4.3 | %         |     |   |    4.5 | %         |
+| Dividend yield                            |     |   |   0.9 | %         |     |   |    0.7 | %         |
+
+We calculate the expected term for our employee stock options based on historical employee exercise behavior and base the risk-free interest rate on a traded zero-coupon U.S. Treasury bond with a term substantially equal to the option’s expected term.
+
+The volatility used to value employee stock options is based on historical volatility. We calculate historical volatility using a simple-average calculation methodology based on daily price intervals as measured over the expected term of the option.
+
+Activity for our option plans was as follows for the year ended December 31, 2025:
+
+|                                          |     | Shares  Under         
+ Option                
+ (shares in thousands) |     |     | Weighted-Average 
+ Exercise Price   |        |
+|:-----------------------------------------|:----|:----------------------|----:|:----|:-----------------|-------:|
+| Options outstanding at December 31, 2024 |     |                       | 375 |     | $                | 404.61 |
+| Forfeited                                |     |                       | -21 |     |                  | 375.21 |
+| Options outstanding at December 31, 2025 |     |                       | 354 |     | $                | 406.35 |
+| Options exercisable at December 31, 2025 |     |                       | 235 |     | $                | 406.54 |

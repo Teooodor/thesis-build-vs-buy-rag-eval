@@ -1,0 +1,18 @@
+[Company: BROADRIDGE FINANCIAL SOLUTIONS, INC. | Ticker: BR | Filing: 10-K]
+
+| Assets:                               
+ Other current assets:                 |     | Level 1       
+ (in millions) |       |     | Level 2 |      |     | Level 3 |      |     | Total |       |
+|:--------------------------------------|:----|:--------------|------:|:----|:--------|-----:|:----|:--------|-----:|:----|:------|------:|
+| Securities                            |     | $             |   0.8 |     | $       |    — |     | $       |    — |     | $     |   0.8 |
+| Other non-current assets:             |     |               |       |     |         |      |     |         |      |     |       |       |
+| Securities (a)                        |     |               | 170.6 |     |         |    — |     |         |    — |     |       | 170.6 |
+| Derivative asset                      |     |               |     — |     |         | 59.9 |     |         |    — |     |       |  59.9 |
+| Total assets as of June 30, 2024      |     | $             | 171.4 |     | $       | 59.9 |     | $       |    — |     | $     | 231.3 |
+| Liabilities:                          |     |               |       |     |         |      |     |         |      |     |       |       |
+| Contingent consideration obligations  |     | $             |     — |     | $       |    — |     | $       | 14.0 |     | $     |  14.0 |
+| Total liabilities as of June 30, 2024 |     | $             |     — |     | $       |    — |     | $       | 14.0 |     | $     |  14.0 |
+
+_________
+
+(a) Includes investments related to the Company’s Defined Benefit Pension Plans and Executive Retirement and Savings Plan (the “ERSP”).

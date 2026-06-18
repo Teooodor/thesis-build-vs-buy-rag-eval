@@ -1,0 +1,12 @@
+[Company: CORPAY, INC. | Ticker: CPAY | Filing: 10-K]
+
+{50}------------------------------------------------
+
+50
+
+Net Investment Hedges We enter into cross-currency interest rate swaps that are designated as net investment hedges of our investments in foreign- denominated operations. Such contracts effectively convert the U.S. dollar equivalent notional amounts to obligations denominated in the respective foreign currency and partially offset the impact of changes in currency rates on such foreign- denominated net investments. These contracts also create a positive interest differential on the U.S. dollar-denominated portion of the swaps, resulting in interest rate savings on the USD notional. Upon maturity of a net investment hedge, if not rolled over or restructured, the final exchange may require a cash settlement based on the differential in prevailing exchange rates versus the initial rate in the hedge. This could result in a significant cash payment depending on market conditions at the time of settlement. At December 31, 2025 , we had the following cross-currency interest rate swaps designated as net investment hedges of our investments in foreign-denominated operations:
+
+|                       |     | U.S. dollar equivalentnotional (in millions) |     | Fixed Rates |     | Maturity Date |
+| Euro (EUR)            |     |                                         $500 |     | 2.150%      |     | 5/26/2026     |
+| Canadian Dollar (CAD) |     |                                         $800 |     | 1.350%      |     | 1/24/2028     |
+| British Pound (GBP)   |     |                                         $750 |     | 0.317%      |     | 5/8/2028      |

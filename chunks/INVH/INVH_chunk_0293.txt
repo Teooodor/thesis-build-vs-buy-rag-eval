@@ -1,0 +1,14 @@
+[Company: Invitation Homes Inc. | Ticker: INVH | Filing: 10-K]
+
+| Agreement Date     |     | ForwardEffective Date |     | Maturity     
+ Date         |     | Strike 
+ Rate   |     | Index               |     | Notional 
+ Amount   |         |
+|:-------------------|:----|:----------------------|:----|:-------------|:----|:-------|:----|:--------------------|:----|:---------|--------:|
+| September 20, 2024 |     | December 31, 2024     |     | May 31, 2028 |     | 3.13%  |     | One month Term SOFR |     | $        | 200,000 |
+| September 20, 2024 |     | December 31, 2024     |     | May 31, 2028 |     | 3.14%  |     | One month Term SOFR |     |          | 200,000 |
+| September 23, 2024 |     | December 31, 2024     |     | May 31, 2028 |     | 3.13%  |     | One month Term SOFR |     |          | 200,000 |
+| September 24, 2024 |     | December 31, 2024     |     | May 31, 2028 |     | 3.08%  |     | One month Term SOFR |     |          | 200,000 |
+| September 24, 2024 |     | December 31, 2024     |     | May 31, 2028 |     | 3.08%  |     | One month Term SOFR |     |          | 200,000 |
+| September 25, 2024 |     | December 31, 2024     |     | May 31, 2028 |     | 1.93%  |     | One month Term SOFR |     |          | 200,000 |
+| September 25, 2024 |     | December 31, 2024     |     | May 31, 2029 |     | 3.12%  |     | One month Term SOFR |     |          | 200,000 |

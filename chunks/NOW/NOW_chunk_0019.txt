@@ -1,0 +1,33 @@
+[Company: ServiceNow, Inc. | Ticker: NOW | Filing: 10-K]
+
+#### 12
+{14}------------------------------------------------
+
+# Part I
+Our Creator products allow organizations to build and customize workflows at scale. These products provide developers with pre-built templates, low-code resources and modular components that support adaptation to changing processes and business models. Other products, such as Workflow Data Fabric, include capabilities for integrating internal and external data in a single, governed model with metadata management, data cataloging and contextual insights to support AI agents, automation and data-driven decision-making.
+
+#### App Engine
+App Engine enables organizations to create enterprise-class workflows using low-code and no-code development tools, supported by AI. App Engine does not require formal coding experience and is designed for scale, security and rapid deployment. Applications developed using App Engine include those that help:
+
+• streamline product development, including milestone tracking and real-time customer feedback collection;
+
+• automate loyalty programs, personalized marketing campaigns, and customer feedback collection, tailored to the retailer's brand and customer base;
+
+• manage supply chain logistics operations, including inventory control and logistics coordination tailored to supply chain networks; and
+
+• automate licensing, contracting and compliance examinations and financial reviews to reduce process times.
+
+App Engine can also be used with Now Assist and AI agents for Creator to quickly create and scale apps on our Platform. Now Assist for Creator includes various natural language AI capabilities, including text-to-code, text-to-flow, text-to-service catalog and text-to-app. Organizations can select among LLMs to train these tools and align with their requirements, with models vetted for reliability and performance.
+
+#### 2025 Annual Report13
+{15}------------------------------------------------
+
+# Part I
+
+#### Platform Privacy and Security
+Platform Privacy and Security products provide security, privacy and encryption controls to support protection of sensitive data in the cloud and compliance with applicable regulations. These products enable enforcement of data protection policies and rapid incident response.
+
+Now Assist and AI agents for Platform Privacy and Security enhance these capabilities by auto-classifying data, providing real-time insights into user activity and risk and recommending or initiating protective actions through automated workflows.
+
+#### RaptorDB
+RaptorDB is our high-performance database built to manage workloads at scale. RaptorDB processes high volumes of workflow transactions with low latency and consistent throughput, reducing the need for separate data infrastructure supporting more efficient and scalable workflows. Together with Workflow Data Fabric, these products enable AI-ready data at scale, contextual intelligence and scalable automation across the enterprise.

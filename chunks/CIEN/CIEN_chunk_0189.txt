@@ -1,0 +1,28 @@
+[Company: CIENA CORP | Ticker: CIEN | Filing: 10-K]
+
+A reconciliation of the beginning and ending amount of unrecognized tax benefits, excluding interest and penalties, is as follows (in thousands):
+
+<div align='center'>74</div>
+
+{74}------------------------------------------------
+
+|                                                            |     | Amount |         |
+|:-----------------------------------------------------------|:----|:-------|--------:|
+| Unrecognized tax benefits at October 29, 2022              |     | $      |  80,514 |
+| Increase related to positions taken in prior period        |     |        |   9,940 |
+| Reductions related to settlements with taxing authorities  |     |        |    -625 |
+| Increase related to positions taken in current period      |     |        |   4,960 |
+| Reductions related to expiration of statute of limitations |     |        |    -869 |
+| Unrecognized tax benefits at October 28, 2023              |     |        |  93,920 |
+| Increase related to positions taken in prior period        |     |        |  11,482 |
+| Reductions related to settlements with taxing authorities  |     |        |  -4,345 |
+| Increase related to positions taken in current period      |     |        |   4,340 |
+| Reductions related to expiration of statute of limitations |     |        |    -116 |
+| Unrecognized tax benefits at November 2, 2024              |     |        | 105,281 |
+| Increase related to positions taken in prior period        |     |        |   6,771 |
+| Reductions related to settlements with taxing authorities  |     |        |    -234 |
+| Increase related to positions taken in current period      |     |        |   5,463 |
+| Reductions related to expiration of statute of limitations |     |        | -21,596 |
+| Unrecognized tax benefits at November 1, 2025              |     | $      |  95,685 |
+
+If recognized, the entire balance of unrecognized tax benefits would impact the effective tax rate. As statutes of limitation expire, unrecognized tax benefits including interest and penalties related to contingencies may be reversed, resulting in an income tax benefit. Over the next twelve months, Ciena estimates that statutes on approximately $ 27.0million of unrecognized tax benefits may expire, which would result in a net tax benefit.

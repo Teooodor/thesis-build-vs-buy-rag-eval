@@ -1,0 +1,13 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+We encrypt certain data in transit and at rest, but advances in hacking, AI, and machine learning may further challenge our defenses. We and a subset of our third-party service providers have experienced cyberattacks and other security incidents in the past, including distributed denial-of-service type attacks on our IT Systems that have made portions of our platform slow or unavailable for periods of time. Cyberattacks are expected to accelerate on a global basis in both frequency and magnitude as threat actors are becoming increasingly sophisticated in using techniques—including AI—that circumvent controls, evade detection, and remove forensic evidence, which means that we and our third-party providers may be unable to detect, investigate, contain or recover from future attacks or incidents in a timely or effective manner. Despite significant investments in security, we cannot fully mitigate these risks, and such security incidents could disrupt operations and lead to negative publicity, reputational damage, loss of users, increased support costs, regulatory fines, legal claims
+
+<div align='center'>26</div>
+
+{28}------------------------------------------------
+
+(including class actions), and significant financial losses, especially under laws which impose statutory damages per breached record, all of which could materially impact our business, results of operations, and financial condition.
+
+We currently rely on a number of third-party service providers to host and deliver a significant portion of our platform and services, as well as to operate our business, and any interruptions or delays in services from these third parties, such as those resulting from cybersecurity incidents, could impair the delivery of our platform and services, and our business, results of operations, and financial condition could be materially adversely affected.
+
+We rely primarily on Amazon Web Services in the United States and abroad to host and deliver our platform. Third parties also provide services to key aspects of our operations, including Internet connections and networking, messaging, data storage and processing, trust and safety, infrastructure, source code storage and management, and testing and deployment. In addition, we rely on third parties for many aspects of our payments platform, and the vast majority of our community support operations is performed by a limited number of third-party service providers. We also rely on Google Maps and other third-party services for maps and location data that are core to the functionality of our platform, and we integrate applications, content, and data from third parties to deliver our platform and services.

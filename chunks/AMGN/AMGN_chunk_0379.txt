@@ -1,0 +1,23 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+| Fair value measurement as of December 31, 2024, using: |     | Quoted prices in   
+ active markets for 
+ identical assets   
+ (Level 1)          |        |     | Significant other 
+ observable        
+ inputs            
+ (Level 2)         |       |     | Significant  
+ unobservable 
+ inputs       
+ (Level 3)    |     |     | Total |        |
+|:-------------------------------------------------------|:----|:-------------------|-------:|:----|:------------------|------:|:----|:-------------|----:|:----|:------|-------:|
+| Assets:                                                |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| Available-for-sale securities:                         |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| U.S. Treasury bills                                    |     | $                  |      — |     | $                 |   997 |     | $            |   — |     | $     |    997 |
+| Money market mutual funds                              |     |                    | 10,354 |     |                   |     — |     |              |   — |     |       | 10,354 |
+| Other short-term interest-bearing securities           |     |                    |      — |     |                   |   135 |     |              |   — |     |       |    135 |
+| Equity securities                                      |     |                    |  4,188 |     |                   |     — |     |              |   — |     |       |  4,188 |
+| Derivatives:                                           |     |                    |        |     |                   |       |     |              |     |     |       |        |
+| Foreign currency forward contracts                     |     |                    |      — |     |                   |   420 |     |              |   — |     |       |    420 |
+| Total assets                                           |     | $                  | 14,542 |     | $                 | 1,552 |     | $            |   — |     | $     | 16,094 |
+| Liabilities:                                           |     |                    |        |     |                   |       |     |              |     |     |       |        |

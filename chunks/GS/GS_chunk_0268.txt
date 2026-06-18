@@ -1,0 +1,22 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                     
+ As of December 2025               
+ Credit RWAs                       |     |   |         | Standardized |   |         | Advanced |
+|:----------------------------------|:----|:--|--------:|:-------------|:--|--------:|:---------|
+| Derivatives                       |     | $ | 153,827 |              | $ | 111,863 |          |
+| Commitments, guarantees and loans |     |   | 278,715 |              |   | 221,325 |          |
+| Securities financing transactions |     |   | 107,272 |              |   |  29,471 |          |
+| Equity investments                |     |   |  28,112 |              |   |  30,988 |          |
+| Other                             |     |   |  74,893 |              |   | 100,484 |          |
+| Total Credit RWAs                 |     |   | 642,819 |              |   | 494,131 |          |
+| Market RWAs                       |     |   |         |              |   |         |          |
+| Regulatory VaR                    |     |   |  14,716 |              |   |  14,716 |          |
+| Stressed VaR                      |     |   |  43,189 |              |   |  43,189 |          |
+| Incremental risk                  |     |   |   5,117 |              |   |   5,117 |          |
+| Comprehensive risk                |     |   |   2,196 |              |   |   2,196 |          |
+| Specific risk                     |     |   |  19,301 |              |   |  19,301 |          |
+| Total Market RWAs                 |     |   |  84,519 |              |   |  84,519 |          |
+| Total Operational RWAs            |     |   |       – |              |   | 112,820 |          |
+| Total RWAs                        |     | $ | 727,338 |              | $ | 691,470 |          |
+| As of December 2024               |     |   |         |              |   |         |          |

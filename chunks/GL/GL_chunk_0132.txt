@@ -1,0 +1,23 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+| At December 31, 2025          |     |              |     |                        |          |     |        |         |     |            |          |
+|:------------------------------|:----|:-------------|:----|:-----------------------|---------:|:----|:-------|--------:|:----|:-----------|---------:|
+| (Dollar amounts in thousands) |     |              |     |                        |          |     |        |         |     |            |          |
+| Assumptions                   |     | Sensitivity  |     | Future policy benefits |          |     | OCI(1) |         |     | Net Income |          |
+| Mortality                     |     | 1% increase  |     | $                      |   48,504 |     | $      |  -1,337 |     | $          |  -47,167 |
+|                               |     | 1% decrease  |     |                        |  -48,640 |     |        |    -328 |     |            |   48,967 |
+| Morbidity                     |     | 5% increase  |     |                        |   65,040 |     |        |   3,611 |     |            |  -68,651 |
+|                               |     | 5% decrease  |     |                        |  -51,319 |     |        |  -4,846 |     |            |   56,165 |
+| Lapses                        |     | 10% increase |     |                        | -111,575 |     |        |  15,880 |     |            |   95,695 |
+|                               |     | 10% decrease |     |                        |  118,804 |     |        | -17,724 |     |            | -101,080 |
+
+<div align='center'>50</div>
+
+GL 2025 FORM 10-K
+
+{53}------------------------------------------------
+
+#### GLOBE LIFE INC.
+
+### Management's Discussion & Analysis
+(1) Represents the associated impact to OCI from updating the net premium ratio based upon the cash flow assumptions and the remeasurement of the liability for future policy benefits using the current discount rate.

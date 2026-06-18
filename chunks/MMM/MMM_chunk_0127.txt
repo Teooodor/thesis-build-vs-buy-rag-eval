@@ -1,0 +1,17 @@
+[Company: 3M CO | Ticker: MMM | Filing: 10-K]
+
+Major classes of PP&E, along with their original useful lives (as applicable) are as follows:
+
+|                                      | (Millions) |             | Original lives |   | December 31, 2025 |     |   | December 31, 2024 |
+|:-------------------------------------|:-----------|:------------|:---------------|:--|------------------:|:----|:--|------------------:|
+| Land                                 |            |             |                | $ |               202 |     | $ |               200 |
+| Buildings and leasehold improvements |            | 10to40years |                |   |             7,729 |     |   |             7,432 |
+| Machinery and equipment              |            | 3to15years  |                |   |            15,328 |     |   |            14,780 |
+| Construction in progress             |            |             |                |   |               663 |     |   |               994 |
+| Gross property, plant and equipment  |            |             |                |   |            23,922 |     |   |            23,406 |
+| Accumulated depreciation             |            |             |                |   |           -16,821 |     |   |           -16,018 |
+| Property, plant and equipment - net  |            |             |                | $ |             7,101 |     | $ |             7,388 |
+
+Definite lived intangible asset types include customer-related, patent, other technology-based, tradename and other intangible assets acquired from independent parties. These assets are amortized on a systematic and rational basis (generally straight-line) representative of the asset's use. Refer to Note 5 for amortizable lives and additional details on intangible assets. Costs related to internally developed intangible assets, such as patents, are expensed as incurred, within “Research, development and related expenses”. 3M also expenses costs incurred to renew or extend the term of intangible assets.
+
+Fully depreciated PP&E, other than capitalized internally developed software, is retained in PP&E and accumulated depreciation accounts until disposal. Upon disposal, assets and related accumulated depreciation are removed from the accounts, and the net amount, less proceeds from disposal, is charged or credited to operations. Definite-lived intangible assets are removed from their respective gross asset and accumulated amortization accounts when they are no longer in use.

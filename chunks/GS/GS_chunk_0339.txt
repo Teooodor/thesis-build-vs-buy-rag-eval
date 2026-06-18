@@ -1,0 +1,17 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions        
+ As of December 2025  |     |   |          | Investment- 
+ Grade       |   |         | Non-Investment- 
+ Grade / Unrated |   |          | Total |
+|:---------------------|:----|:--|---------:|:------------|:--|--------:|:----------------|:--|---------:|:------|
+| Less than 1 year     |     | $ |   59,208 |             | $ |  12,431 |                 | $ |   71,639 |       |
+| 1 – 5 years          |     |   |   65,530 |             |   |  16,536 |                 |   |   82,066 |       |
+| Greater than 5 years |     |   |  133,259 |             |   |   7,853 |                 |   |  141,112 |       |
+| Gross fair value     |     |   |  257,997 |             |   |  36,820 |                 |   |  294,817 |       |
+| Netting              |     |   | -243,019 |             |   | -26,814 |                 |   | -269,833 |       |
+| Net credit exposure  |     | $ |   14,978 |             | $ |  10,006 |                 | $ |   24,984 |       |
+| As of December 2024  |     |   |          |             |   |         |                 |   |          |       |
+| Less than 1 year     |     | $ |   93,198 |             | $ |   9,224 |                 | $ |  102,422 |       |
+| 1 – 5 years          |     |   |   78,041 |             |   |  14,286 |                 |   |   92,327 |       |
+| Greater than 5 years |     |   |  111,356 |             |   |   6,787 |                 |   |  118,143 |       |

@@ -1,0 +1,25 @@
+[Company: ELI LILLY & Co | Ticker: LLY | Filing: 10-K]
+
+<div align='center'>78</div>
+
+{78}------------------------------------------------
+
+#### Note 14: Income Taxes
+Deferred taxes are recognized for the future tax effects of temporary differences between financial and income tax reporting based on enacted tax laws and rates. Deferred taxes related to global intangible low-taxed income (GILTI) are also recognized for the future tax effects of temporary differences.
+
+We recognize the tax benefit from an uncertain tax position only if it is more likely than not that the tax position, based on its technical merits, will be sustained upon examination by the taxing authority. The tax benefits recognized in the financial statements from such a position are measured based on the largest benefit that has a greater than 50 percent likelihood of being realized upon ultimate resolution.
+
+Following is the composition of income tax expense:
+
+| Current:                   |     | 2025 |        |     | 2024 |        |     | 2023 |        |
+|:---------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Domestic                   |     | $    |  4,639 |     | $    |  3,343 |     | $    |  3,042 |
+| Foreign                    |     |      |  2,159 |     |      |  1,430 |     |      |    613 |
+| Total current tax expense  |     |      |  6,798 |     |      |  4,773 |     |      |  3,655 |
+| Deferred:                  |     |      |        |     |      |        |     |      |        |
+| Domestic                   |     |      | -1,149 |     |      | -2,210 |     |      | -2,375 |
+| Foreign                    |     |      |   -558 |     |      |   -473 |     |      |     34 |
+| Total deferred tax benefit |     |      | -1,707 |     |      | -2,683 |     |      | -2,341 |
+| Income taxes               |     | $    |  5,091 |     | $    |  2,090 |     | $    |  1,314 |
+
+Cash payments of U.S. federal, state, and foreign income taxes, net of refunds, were as follows:

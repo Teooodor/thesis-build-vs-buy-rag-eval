@@ -1,0 +1,13 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+Market Risk Governance
+
+The process of setting our market risk limit is established in accordance with the formal enterprise risk appetite process and policy, which reflects the strategic and enterprise level articulation of opportunities for creating franchise value set to the boundaries of how much market risk to assume. Dealing authorities represent the key control tool in the management of market risk that allows the cascading of the risk appetite throughout the enterprise. A dealing authority sets the operational scope and tolerances within which a business and/or trading desk is permitted to operate, which is reviewed annually at a minimum. Dealing authorities are structured to accommodate client facing trades and hedges needed to manage the risk profile, with responsibility for remaining within established tolerances residing with the business. Key risk indicators, including VaR, open foreign currency positions, and single name risk are monitored daily and reported against tolerances consistent with our risk appetite and business strategy to the appropriate business line management and risk counterparts.
+
+Market Risk Measurement
+
+We use VaR as a statistical measure for estimating the potential exposure of our traded market risk in normal market conditions, with our VaR framework identical for both risk management and regulatory reporting purposes. Risk management VaR is based on a one-day holding period to a 99% confidence level and regulatory VaR is based on a ten-day holding period to the same confidence level. In addition to VaR, non-statistical measurements for measuring risk such as sensitivity analysis, market value, and stress testing are employed.
+
+Our market risk platform and associated market risk and valuation models capture correlation effects across all our “covered positions” and allow for aggregation of market risk across products, risk types, business lines, and legal entities. We measure, monitor, and report market risk for management and regulatory capital purposes.
+
+VaR Overview

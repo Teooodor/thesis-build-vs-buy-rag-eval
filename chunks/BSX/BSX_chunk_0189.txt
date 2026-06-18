@@ -1,0 +1,14 @@
+[Company: BOSTON SCIENTIFIC CORP | Ticker: BSX | Filing: 10-K]
+
+| (in millions)                      
+ Year Ended December 31, 2025       
+ Forward currency contracts         |     | Effect of Hedging Relationships on Accumulated Other Comprehensive Income 
+ Amount Recognized in OCI on Hedges                                        
+ Pre-Tax Gain (Loss)                                                       |      |     | Tax Benefit (Expense) |     |     | Gain (Loss) Net of Tax |      |     | Consolidated Statements of Operations(1) 
+ Location of Amount Reclassified          |     | Amount Reclassified from AOCI into Earnings 
+ Pre-Tax (Gain) Loss                         |      |     | Tax (Benefit) Expense |    |     | (Gain) Loss Net of Tax |      |
+|:-----------------------------------|:----|:--------------------------------------------------------------------------|-----:|:----|:----------------------|----:|:----|:-----------------------|-----:|:----|:-----------------------------------------|:----|:--------------------------------------------|-----:|:----|:----------------------|---:|:----|:-----------------------|-----:|
+| Cash flow hedges                   |     | $                                                                         | -187 |     | $                     |  42 |     | $                      | -145 |     | Cost of products sold                    |     | $                                           |  -81 |     | $                     | 21 |     | $                      |  -60 |
+| Net investment hedges(2)           |     |                                                                           |  -23 |     |                       |   5 |     |                        |  -18 |     | Interest expense                         |     |                                             |  -31 |     |                       |  7 |     |                        |  -24 |
+| Foreign currency-denominated debt  |     |                                                                           |      |     |                       |     |     |                        |      |     |                                          |     |                                             |      |     |                       |    |     |                        |      |
+| Net investment hedges(3)           |     |                                                                           | -123 |     |                       |  28 |     |                        |  -95 |     | Other, net                               |     |                                             |    — |     |                       |  — |     |                        |    — |

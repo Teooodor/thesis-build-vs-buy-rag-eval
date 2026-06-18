@@ -1,0 +1,18 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+PPAs — Number of PPAs with capacity range:
+
+| Utility Subsidiary |     |      |     | 2025 |    |    |            |     |           |      |     | 2024 |    |     |            |     |           |
+|                    |     | PPAs |     |      |    |    | Range (MW) |     |           | PPAs |     |      |    |     | Range (MW) |     |           |
+| NSP System         |     |      |     |      |    | 95 |            |     | 1  — 206  |      |     |      |    | 116 |            |     | 1  — 206  |
+| PSCo               |     |      |     |      | 16 |    |            |     | 23  — 301 |      |     |      | 16 |     |            |     | 23  — 301 |
+| SPS                |     |      |     |      | 15 |    |            |     | 1  — 250  |      |     |      | 16 |     |            |     | 1  — 250  |
+
+PPAs — Contracted wind capacity (MW) for PPAs:
+
+| Utility Subsidiary |     | 2025 |       |     | 2024 |       |
+| NSP System         |     |      | 2,026 |     |      | 2,061 |
+| PSCo               |     |      | 2,996 |     |      | 2,996 |
+| SPS                |     |      | 1,482 |     |      | 1,562 |
+
+Average Cost — Average cost per MWh of wind energy from owned generation and existing PPAs:

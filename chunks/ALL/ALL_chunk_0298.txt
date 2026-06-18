@@ -1,0 +1,15 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Amortized cost, gross unrealized gains (losses) and fair value for fixed income securities 
+ ($ in millions)                                                                            
+ December 31, 2025                                                                          |     | Amortized 
+ cost, net |        |     | Gains |     | Gross unrealized |     |     | Losses |     |   |        |     | Fair  
+ value |        |
+|:-------------------------------------------------------------------------------------------|:----|:----------|-------:|:----|:------|:----|:-----------------|----:|:----|:-------|:----|:--|-------:|:----|:------|-------:|
+| U.S. government and agencies                                                               |     | $         | 18,165 |     |       |     | $                |  43 |     |        |     | $ |    -75 |     | $     | 18,133 |
+| Municipal                                                                                  |     |           |  5,617 |     |       |     |                  |  87 |     |        |     |   |    -61 |     |       |  5,643 |
+| Corporate                                                                                  |     |           | 30,050 |     |       |     |                  | 585 |     |        |     |   |   -234 |     |       | 30,401 |
+| Foreign government                                                                         |     |           |  1,464 |     |       |     |                  |  13 |     |        |     |   |    -17 |     |       |  1,460 |
+| ABS                                                                                        |     |           |  1,348 |     |       |     |                  |   8 |     |        |     |   |     -4 |     |       |  1,352 |
+| MBS                                                                                        |     |           |  2,086 |     |       |     |                  |  41 |     |        |     |   |     -1 |     |       |  2,126 |
+| Total fixed income securities                                                              |     | $         | 58,730 |     |       |     | $                | 777 |     |        |     | $ |   -392 |     | $     | 59,115 |

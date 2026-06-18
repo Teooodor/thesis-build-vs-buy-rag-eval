@@ -1,0 +1,14 @@
+[Company: Warner Bros. Discovery, Inc. | Ticker: WBD | Filing: 10-K]
+
+|                                        |     |                                           |     | December 31, 2025 |     |     |         |     |     |         |   |     |       |     |
+|:---------------------------------------|:----|:------------------------------------------|:----|:------------------|----:|:----|:--------|----:|:----|:--------|:--|:----|:------|----:|
+| Category                               |     | Balance Sheet Location                    |     | Level 1           |     |     | Level 2 |     |     | Level 3 |   |     | Total |     |
+| Assets                                 |     |                                           |     |                   |     |     |         |     |     |         |   |     |       |     |
+| Cash equivalents:                      |     |                                           |     |                   |     |     |         |     |     |         |   |     |       |     |
+| Time deposits                          |     | Cash and cash equivalents                 |     | $                 |   — |     | $       | 107 |     | $       | — |     | $     | 107 |
+| Equity securities:                     |     |                                           |     |                   |     |     |         |     |     |         |   |     |       |     |
+| Money market funds                     |     | Cash and cash equivalents                 |     |                   |  61 |     |         |   — |     |         | — |     |       |  61 |
+| Mutual funds                           |     | Prepaid expenses and other current assets |     |                   |  14 |     |         |   — |     |         | — |     |       |  14 |
+| Company-owned life insurance contracts |     | Prepaid expenses and other current assets |     |                   |   — |     |         |   2 |     |         | — |     |       |   2 |
+| Mutual funds                           |     | Other noncurrent assets                   |     |                   | 205 |     |         |   — |     |         | — |     |       | 205 |
+| Company-owned life insurance contracts |     | Other noncurrent assets                   |     |                   |   — |     |         | 105 |     |         | — |     |       | 105 |

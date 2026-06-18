@@ -1,0 +1,14 @@
+[Company: UNITED PARCEL SERVICE INC | Ticker: UPS | Filing: 10-K]
+
+The fair value of each option grant is estimated using the Black-Scholes option pricing model. The weighted-average assumptions used by year, and the calculated weighted-average fair values of options, are as follows:
+
+|                                                |     | 2025 |       |      |     | 2024 |       |      |     | 2023 |       |      |
+| Expected dividend yield                        |     |      |  5.21 |    % |     |      |  3.96 |    % |     |      |  3.54 |    % |
+| Risk-free interest rate                        |     |      |  4.08 |    % |     |      |  4.25 |    % |     |      |  3.70 |    % |
+| Expected life in years                         |     |      |       | 6.11 |     |      |       | 6.13 |     |      |       | 5.93 |
+| Expected volatility                            |     |      | 30.35 |    % |     |      | 28.94 |    % |     |      | 28.31 |    % |
+| Weighted-average fair value of options granted |     |    $ | 18.72 |      |     |    $ | 34.76 |      |     |    $ | 41.08 |      |
+
+The expected dividend yield is based on recent historical dividend yields for our stock, taking into account changes in dividend policy. The risk-free interest rate is based on the term structure of interest rates at the time of the option grant. The expected life represents an estimate of the period of time options are expected to remain outstanding. In determining this, we have relied upon a combination of the observed exercise behavior of our prior grants with similar characteristics and the contractual term of the grants. Expected volatilities are based on the historical returns on our stock and the implied volatility of our publicly-traded options.
+
+Discounted Employee Stock Purchase Plan

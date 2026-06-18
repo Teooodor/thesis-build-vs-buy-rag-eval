@@ -1,0 +1,19 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+Our cloud storage services are based on the same ONTAP data management software that underpins our on-premises ONTAP storage infrastructure offerings.
+
+Manageability
+
+At the center of our hybrid multi-cloud storage and data service offerings isNetApp BlueXP. BlueXP is a unified control plane that enables customers to manage their entire data landscape through one single, web-based Software-as-a-Service (SaaS)-delivered control point. NetApp BlueXP combines storage and data services via its unified control plane to change how hybrid, multicloud environments are managed, optimized, and controlled. An intuitive interface and powerful automation help decrease resource waste, complexity, and the risk of managing diverse environments. It brings customers operational simplicity in a complex world. Within BlueXP are standard and optional capabilities (services) that allow customers to control their data and operations.
+
+WithBlueXP Copy and Sync, customers can migrate data to the cloud securely and efficiently. Customers can choose where to deploy primary workloads without re-architecting applications or databases.BlueXP Backup and Recoverydelivers seamless and cost-effective backup and restore capabilities for protecting and archiving cloud and on-premises data managed by ONTAP.BlueXPClassificationservice provides data discovery, mapping, and classification driven by AI algorithms with automated controls and reporting for data privacy regulations such as the General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), and more. Lastly,BlueXP Ransomware Protectionprovides AI-driven protection of workloads, with integrated real-time detection and ability to respond quickly to threats and recover in minutes.
+
+Operational services
+
+NetApp Data Infrastructure Insights(formally called“Cloud Insights”) is an infrastructure monitoring tool that gives organizations visibility into their entire infrastructure. It can monitor, troubleshoot, and optimize costs across all resources, including public clouds and private data centers. Working in conjunction with the BlueXP manageability and control plane services, customers can have deep insights into their data operations.
+
+Instaclustrprovides fully managed open-source databases, pipelines, and workflow applications delivered as a service. Instaclustr helps organizations deliver cloud-native applications at scale by operating and supporting the data infrastructure through its SaaS platform for those designing and building around open-source technologies while not wanting to maintain that infrastructure themselves.
+
+Professional and Support Services
+
+NetApp and our certified services partners offer a comprehensive portfolio of assessment, design, implementation, migration, and proactive support services to help customers optimize the performance and efficiency of their on-premises and hybrid multicloud

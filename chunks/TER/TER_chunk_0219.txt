@@ -1,0 +1,17 @@
+[Company: TERADYNE, INC | Ticker: TER | Filing: 10-K]
+
+<div align='center'>77</div>
+
+{79}------------------------------------------------
+
+During 2025, 2024 and 2023, Teradyne granted0.1million of service-based restricted stock unit awards to non-employee directors at a weighted average grant date fair value of $79.78, $121.29, and $90.50, respectively.
+
+During 2025, 2024 and 2023, Teradyne granted0.1million of PBIT PRSUs with a grant date fair value of $130.27, $94.51and $102.91, respectively.
+
+During 2025, 2024 and 2023, Teradyne granted0.1million TSR PRSUs, with a grant date fair value of $116.74, $102.51, and $139.04, respectively.The fair value was estimated using the Monte Carlo simulation model with the following assumptions:
+
+|                                            |     | 2025 |      |   |     | 2024 |      |   |     | 2023 |      |   |
+| Risk-free interest rate                    |     |      |  4.0 | % |     |      |  3.9 | % |     |      |  4.0 | % |
+| Teradyne volatility-historical             |     |      | 42.8 | % |     |      | 42.4 | % |     |      | 49.7 | % |
+| NYSE Composite Index volatility-historical |     |      | 14.4 | % |     |      | 15.6 | % |     |      | 24.1 | % |
+| Dividend yield                             |     |      |  0.4 | % |     |      |  0.5 | % |     |      |  0.4 | % |

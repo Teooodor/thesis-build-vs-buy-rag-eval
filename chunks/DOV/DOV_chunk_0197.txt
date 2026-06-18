@@ -1,0 +1,25 @@
+[Company: DOVER Corp | Ticker: DOV | Filing: 10-K]
+
+The following table is a reconciliation of the beginning and ending balances of the Company's unrecognized tax benefits:
+
+|                                                              |     | Total |        |
+|:-------------------------------------------------------------|:----|:------|-------:|
+| Unrecognized tax benefits at January 1, 2023                 |     | $     | 28,186 |
+| Additions based on tax positions related to the current year |     |       |  1,235 |
+| Additions for tax positions of prior years                   |     |       |  2,223 |
+| Reductions for tax positions of prior years                  |     |       | -3,361 |
+| Cash settlements                                             |     |       | -1,791 |
+| Lapse of statutes                                            |     |       | -3,983 |
+| Unrecognized tax benefits at December 31, 2023               |     |       | 22,509 |
+| Additions based on tax positions related to the current year |     |       | 33,688 |
+| Additions for tax positions of prior years                   |     |       |    507 |
+| Reductions for tax positions of prior years                  |     |       |   -337 |
+| Cash settlements                                             |     |       | -2,307 |
+| Lapse of statutes                                            |     |       | -4,314 |
+| Unrecognized tax benefits at December 31, 2024               |     |       | 49,746 |
+| Additions based on tax positions related to the current year |     |       |  3,783 |
+| Additions for tax positions of prior years                   |     |       |  2,533 |
+| Reductions for tax positions of prior years                  |     |       | -1,122 |
+| Cash settlements                                             |     |       |   -856 |
+| Lapse of statutes                                            |     |       | -3,344 |
+| Unrecognized tax benefits at December 31, 2025               |     | $     | 50,740 |

@@ -1,0 +1,19 @@
+[Company: AKAMAI TECHNOLOGIES INC | Ticker: AKAM | Filing: 10-K]
+
+<div align='center'>80</div>
+
+{80}------------------------------------------------
+
+Maturities of operating lease liabilities as of December 31, 2025 were as follows (in thousands):
+
+|                         |     | Real Estate Arrangements |         |     | Co-location Arrangements |         |     | Data Center Sublease |         |
+|:------------------------|:----|:-------------------------|--------:|:----|:-------------------------|--------:|:----|:---------------------|--------:|
+| 2026                    |     | $                        |  69,605 |     | $                        | 229,288 |     | $                    |  43,580 |
+| 2027                    |     |                          |  67,183 |     |                          | 160,536 |     |                      |  41,793 |
+| 2028                    |     |                          |  61,593 |     |                          | 124,197 |     |                      |  42,838 |
+| 2029                    |     |                          |  59,376 |     |                          | 102,560 |     |                      |  43,909 |
+| 2030                    |     |                          |  58,666 |     |                          |  63,985 |     |                      |  45,007 |
+| Thereafter              |     |                          | 210,526 |     |                          |  98,149 |     |                      | 343,135 |
+| Total lease payments    |     |                          | 526,949 |     |                          | 778,715 |     |                      | 560,262 |
+| Less: imputed interest  |     |                          |  68,683 |     |                          |  81,944 |     |                      | 145,266 |
+| Total lease liabilities |     | $                        | 458,266 |     | $                        | 696,771 |     | $                    | 414,996 |

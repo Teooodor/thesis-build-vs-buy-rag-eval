@@ -1,0 +1,15 @@
+[Company: ROLLINS INC | Ticker: ROL | Filing: 10-K]
+
+<div align='center'>14</div>
+
+{14}------------------------------------------------
+
+Table of Contents
+
+Risks Related to Cybersecurity, Privacy Compliance and Business Disruptions
+
+The Company, our brands, third-party business partners and service providers have been subject to cybersecurity incidents in the past and could be the targets of future attacks that could result in disruption to our business operations, economic and reputational damage, and possible fines, penalties and private litigation. These could include unauthorized access to or unintentional distribution of personal, financial, proprietary, confidential, or other protected data or information the Company is entrusted to keep about its customers, employees, business practices, or third parties; significant operational disruptions that result from a cybersecurity incident; or vulnerabilities through the use of evolving tools such as AI.
+
+Our internal IT systems contain certain personal, financial, health, or other protected and confidential information that is entrusted to us by our customers and employees. Our IT systems also contain our and our brands’ proprietary and other confidential information related to our business, such as business plans, customer lists, pricing, and service development initiatives. From time to time, we integrate new IT systems due to organic growth and acquisitions. In addition, we grant third-party business partners and service providers access to confidential information in order to facilitate business operations and administer employee benefits. Employees, third-party business partners, and service providers can knowingly or unknowingly disseminate such information or serve as an entry point for bad actors to access such information.
+
+The Company has assigned responsibility for Board oversight of cybersecurity risk to the Audit Committee, which monitors the cybersecurity risk management and cyber control functions, including external security audits, and receives periodic updates from the CISO and other experienced senior management, outside legal counsel, and cybersecurity insurance carriers knowledgeable about assessing and managing cyber risks, including, as appropriate, updates on the prevention, detection, mitigation, and remediation of cyber incidents.

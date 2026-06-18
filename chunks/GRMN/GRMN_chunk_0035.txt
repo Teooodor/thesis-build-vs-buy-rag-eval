@@ -1,0 +1,13 @@
+[Company: GARMIN LTD | Ticker: GRMN | Filing: 10-K]
+
+GPS is a satellite-based navigation and positioning system consisting of a constellation of orbiting satellites. The satellites and their ground control and monitoring stations are maintained and operated by the United States Department of Defense. The Department of Defense does not currently charge users for access to the satellite signals. These satellites and their ground support systems are complex electronic systems subject to electronic and mechanical failures and possible sabotage. GPS satellites have a limited lifespan and are subject to damage by the hostile space environment in which they operate. The U.S. Space Force and Missile Systems Center continue to launch new satellites to replace retired and aged satellites.
+
+Despite ongoing efforts to repair, maintain and replace non-operational satellites, if a significant number of satellites were to become inoperable, there could be a substantial delay before they are replaced with new satellites. A reduction in the number of operating satellites may impair the current utility of GPS and the growth of current and additional market opportunities. Furthermore, as GPS satellites and ground control segment facilities are being modernized, software updates can cause problems. We depend on public access to open technical specifications in advance of GPS updates.
+
+GPS is operated by the U.S. Government, which is currently committed to maintenance and improvement of GPS; however, if the policy were to change, and commercial access to GPS was no longer supported by the U.S. Government, or if user fees or other restrictions were imposed, our business, financial condition and results of operations could be materially adversely affected.
+
+Products and services that rely on the Global Navigation Satellite System (GNSS) are vulnerable to external interference, such as jamming and spoofing. Jamming is a deliberate disruption of signals, which prevents a device from determining its location, while spoofing involves transmitting signals that mislead a receiver with a false location. Although jamming and spoofing equipment are typically used in military campaigns, such equipment available commercially can also result in jamming and spoofing. While there are regulations that prohibit the use of jamming and spoofing equipment, if GNSS signals used by our products are disrupted or manipulated it could limit or compromise the location-based features of our products which could materially adversely affect our business, financial condition and results of operations.
+
+<div align='center'>19</div>
+
+{19}------------------------------------------------

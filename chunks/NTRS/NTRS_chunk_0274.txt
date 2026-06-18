@@ -1,0 +1,17 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+#### Foreign Currency Trading Risk Overview
+Foreign currency or foreign exchange trading positions exist when aggregate obligations to purchase and sell a currency other than the U.S. dollar do not offset each other in amount, or offset each other over different time periods. The GFX trading portfolio at Northern Trust is composed of spot, forward, non-deliverable forward, and foreign exchange rate (FX) swap transactions.
+
+#### Interest Rate Derivatives Trading Risk Overview
+IRD positions exist when aggregate interest cash inflows and outflows do not offset each other in amount or offset each other over different time periods. The IRD trading portfolio at Northern Trust is composed mostly of interest rate swaps entered into to meet clients’ interest rate risk management needs, but also including a small number of swaptions, caps, and floors.
+
+#### Other Non-material Trading Activities
+Northern Trust’s broker-dealer subsidiary, NTSI, maintains a legacy portfolio of trading securities and invests excess cash balances in short-term investment vehicles. The portfolio averaged less than $0.1 million for both of the years ended December 31, 2025 and 2024.
+
+#### Trading Book Risk Measurement
+For trading book activities other than NTSI, Northern Trust measures daily the risk of loss associated with all non-U.S. currency positions using a VaR model and applying the historical simulation methodology. This statistical model provides estimates, based on high confidence levels, of the potential loss in value that might be incurred if an adverse shift in interest rates and non-U.S. currency exchange rates were to occur over a small number of days. The model incorporates foreign currency and interest rate volatilities and correlations in price movements among the currencies and interest rates. VaR is computed for each trading desk and for the global portfolio.
+
+VaR measures are computed daily in a vendor software application which reads positions from Northern Trust’s trading systems and foreign currency balances from the general ledger. Data vendors provide foreign exchange rates, interest rates, and volatilities for all currencies. The Risk Management function monitors on a daily basis VaR model inputs and outputs for reasonableness.
+
+Trading Book Risk Monitoring, Reporting and Analysis

@@ -1,0 +1,21 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                            | $ in millions |   |           At 
+ December 31, 
+         2025 |     |   |           At 
+ December 31, 
+         2024 |     |   | Change |
+|:-------------------------------------------|:--------------|:--|-------------:|:----|:--|-------------:|:----|:--|-------:|
+| CET1 capital                               |               |   |              |     |   |              |     |   |        |
+| Common shareholders’ equity                |               | $ |      101,882 |     | $ |       94,761 |     | $ |  7,121 |
+| Regulatory adjustments and deductions:     |               |   |              |     |   |              |     |   |        |
+| Net goodwill                               |               |   |      -16,373 |     |   |      -16,354 |     |   |    -19 |
+| Net intangible assets                      |               |   |       -4,663 |     |   |       -5,003 |     |   |    340 |
+| Impact of CECL transition                  |               |   |            — |     |   |           62 |     |   |    -61 |
+| Other adjustments and deductions1          |               |   |        2,307 |     |   |        1,629 |     |   |    678 |
+| Total CET1                                 
+ capital                                    |               | $ |       83,153 |     | $ |       75,095 |     | $ |  8,058 |
+| Additional Tier 1 capital                  |               |   |              |     |   |              |     |   |        |
+| Preferred stock                            |               | $ |        9,750 |     | $ |        9,750 |     | $ |      — |
+| Noncontrolling interests                   |               |   |          823 |     |   |          807 |     |   |     16 |
+| Additional Tier 1 capital                  |               | $ |       10,573 |     | $ |       10,557 |     | $ |     16 |

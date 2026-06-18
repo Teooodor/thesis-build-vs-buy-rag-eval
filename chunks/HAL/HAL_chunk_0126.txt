@@ -1,0 +1,43 @@
+[Company: HALLIBURTON CO | Ticker: HAL | Filing: 10-K]
+
+shares.
+
+The fair value of ESPP shares was estimated using the Black-Scholes option pricing model. The expected volatility
+
+was a one-year historical volatility of our common stock. The assumptions and resulting fair values were as follows:
+
+|                                                  | Year Ended December 31, 
+                    2025 |  2024 |  2023 |
+|:-------------------------------------------------|------------------------:|------:|------:|
+| Expected volatility                              |                     35% |   30% |   48% |
+| Expected dividend yield                          |                   2.78% | 2.00% | 1.44% |
+| Risk-free interest rate                          |                   4.28% | 5.24% | 5.11% |
+| Weighted average grant-date fair value per share |                   $4.17 | $5.60 | $7.16 |
+
+{71}------------------------------------------------
+
+HAL 2025 FORM 10-K | 70
+
+| Item 8| Notes to Consolidated Financial Statements |
+
+Note 15 . Income per Share
+
+Basic income or loss per share is based on the weighted average number of common shares outstanding during the
+
+period. Diluted income per share includes additional common shares that would have been outstanding if potential common
+
+shares with a dilutive effect had been issued. Antidilutive securities represent potentially dilutive securities which are excluded
+
+from the computation of diluted income or loss per share as their impact was antidilutive.
+
+A reconciliation of the number of shares used for the basic and diluted income per share computations is as follows:
+
+| Millions of shares                                                                | Year Ended December 31, 
+                    2025 | 2024 | 2023 |
+|:----------------------------------------------------------------------------------|------------------------:|-----:|-----:|
+| Basic weighted average common shares outstanding                                  |                     853 |  882 |  899 |
+| Dilutive effect of awards granted under our stock incentive plans                 |                       — |    1 |    3 |
+| Diluted weighted average common shares outstanding                                |                     853 |  883 |  902 |
+| Antidilutive shares:                                                              |                         |      |      |
+| Weighted average options with exercise price greater than the averagemarket price |                       9 |   10 |   12 |
+| Total antidilutive shares                                                         |                       9 |   10 |   12 |

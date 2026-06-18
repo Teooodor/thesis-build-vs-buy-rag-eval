@@ -1,0 +1,20 @@
+[Company: NXP Semiconductors N.V. | Ticker: NXPI | Filing: 10-K]
+
+<div align='center'>110</div>
+
+{113}------------------------------------------------
+
+Performance share units
+
+Market performance conditions
+
+The Company grants PSU awards to certain executives of the Company with a performance measure of Relative Total Shareholder Return (“Relative TSR”). Each PSU, which generally cliff vests on the third anniversary of the date of grant, entitles the grant recipient to receive from 0to 2common shares for each of the target units awarded based on the Relative TSR of the Company's share price as compared to a set of peer companies.
+
+The fair value of the PSUs is calculated using a Monte Carlo valuation model, utilizing assumptions underlying the Black-Scholes methodology:
+
+| PSU grant assumptions      |     |   2025 |     |   2024 |     |   2023 |
+| Expected life (years)      |     |      3 |     |      3 |     |      3 |
+| Risk-free interest rate    |     |  3.47% |     |  4.07% |     |  4.59% |
+| Dividend yield             |     |   1.9% |     |   1.8% |     |   2.2% |
+| NXP share price volatility |     |    39% |     |    39% |     |    39% |
+| Initial TSR                |     | (3.5)% |     | (5.7)% |     | (0.2)% |

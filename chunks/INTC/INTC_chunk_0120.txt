@@ -1,0 +1,13 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+To obtain future supply of certain materials and components, particularly substrates, and third-party foundry manufacturing capacity, we have entered into arrangements with some of our suppliers that involve long-term purchase commitments and/or large prepayments. These arrangements may not be adequate to meet our requirements, or our suppliers may fail to deliver committed volumes on time or at all, or their financial condition may deteriorate. If future customer demand over the horizon of such arrangements falls below our expectations, we could have excess or obsolete inventory, unneeded capacity and increased costs, and our prepayments may not be fully utilized, and in some cases may not be fully recoverable.
+
+| Risk Factors |     | 44 |
+
+{46}------------------------------------------------
+
+We utilize third-party foundries and component suppliers to manufacture or supply a number of our products and components necessary for our products that we manufacture. As part of our strategy, we expect to continue to rely upon third-party foundries. Delays in the development of foundries' future manufacturing processes could delay the introduction of products or components we design for such processes, and insufficient foundry capacity could prevent us from meeting customer demand. We typically have less control over delivery schedules, design and manufacturing co-optimization, yields, quality, product quantities and costs for components and products that are manufactured by third parties.
+
+For certain products, components, services, materials and equipment, we rely on a single or a limited number of suppliers, or upon suppliers in a single location, which can impact the nature, quality, availability and pricing of the products and services available to us. For example, ASML Holding N.V. (ASML) is currently the sole supplier of EUV lithography tools that we are deploying in our Intel 4, Intel 3, Intel 18A and planned future leading-edge manufacturing process nodes. These tools are highly complex to develop and produce, and increasingly costly, and from time to time there are increases in lead times or delays in their development and availability, which could delay the development or ramp of our future process nodes. As a further example, a limited number of third-party foundries offer leading-edge manufacturing processes, and these providers are geographically concentrated in Asia. Some of our most advanced current and future products are or will be either exclusively manufactured by TSMC or reliant upon critical components, including various compute die, manufactured by TSMC.
+
+We are subject to the risks of product defects, errata or other product issues.

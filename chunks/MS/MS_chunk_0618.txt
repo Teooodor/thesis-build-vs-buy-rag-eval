@@ -1,0 +1,20 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Vested and Unvested RSU Activity
+
+| shares in millions, $ per share |     | 2025           
+ Number of RSUs 
+ Unvested2      |     |     | Vested |     |     | Weighted Average 
+ Award Date       
+ Fair Value       
+ Unvested         |        |     | Vested |        |                                        |
+|:--------------------------------|:----|:---------------|----:|:----|:-------|----:|:----|:-----------------|-------:|:----|:-------|-------:|:---------------------------------------|
+| Beginning balance               |     |                |  27 |     |        |  27 |     | $                |  88.64 |     | $      |  92.41 |                                        |
+| Awarded                         |     |                |  14 |     |        |   3 |     |                  | 135.72 |     |        | 136.10 |                                        |
+| Conversions to common stock     |     |                |   — |     |        | -21 |     |                  |      — |     |        |  95.05 |                                        |
+| Forfeited                       |     |                |  -1 |     |        |   — |     |                  | 102.79 |     |        |  94.84 |                                        |
+| Vested                          |     |                | -16 |     |        |  16 |     |                  |  91.43 |     |        |  91.43 |                                        |
+| Ending balance1                 |     |                |  24 |     |        |  25 |     | $                | 112.60 |     | $      |  94.25 |                                        |
+|                                 |     |                |     |     |        |     |     |                  |        |     |        |        | Weighted average award date fair value |
+| RSUs awarded in 2024            |     |                |     |     |        |     |     |                  |        |     | $      |  85.46 |                                        |
+| RSUs awarded in 2023            |     |                |     |     |        |     |     |                  |        |     | $      |  93.55 |                                        |

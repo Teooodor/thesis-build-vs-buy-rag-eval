@@ -1,0 +1,22 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+At November 2, 2025, there was $ of total unrecognized compensation cost from share-based compensation arrangements. This compensation is expected to be recognized over a weighted-average period of approximately years.
+
+StockOptions
+
+| ​                         | ​ |     ​ | ​ |     ​ | ​ |     ​ | ​ |
+| ​                         |   |  2025 |   |  2024 |   |  2023 |   |
+| Risk-free interest rate*  |   | 4.09% |   | 3.96% |   | 2.68% | ​ |
+| Expected dividends        | ​ |  1.4% | ​ |  1.6% | ​ |  1.1% | ​ |
+| Volatility*               | ​ | 26.0% | ​ | 27.0% | ​ | 33.0% | ​ |
+| Expected term (in years)* |   |   5.2 |   |   5.1 |   |   5.1 | ​ |
+
+* Weighted-averages
+
+The risk-free interest rates are based on U.S. Treasury security yields at the time of grant. Expected volatilities are based on implied volatilities from traded call options on our stock. We use historical data to estimate option exercise behavior representing the weighted-average period that options granted are expected to be outstanding.
+
+74
+
+{75}------------------------------------------------
+
+The activity for outstanding stock options at November 2, 2025, and changes during 2025 follow:

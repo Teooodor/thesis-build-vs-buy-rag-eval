@@ -1,0 +1,11 @@
+[Company: MCKESSON CORP | Ticker: MCK | Filing: 10-K]
+
+The following table presents the components of the Company’s receivables as of March 31, 2025 and 2024:
+
+|                   | (In millions) | March 31, |   2025 |     |   |   2024 |
+|:------------------|:--------------|:----------|-------:|:----|:--|-------:|
+| Customer accounts |               | $         | 22,281 |     | $ | 19,439 |
+| Other             |               |           |  3,862 |     |   |  3,104 |
+| Total receivables |               |           | 26,143 |     |   | 22,543 |
+| Allowances        |               |           |   -500 |     |   |   -921 |
+| Receivables, net  |               | $         | 25,643 |     | $ | 21,622 |

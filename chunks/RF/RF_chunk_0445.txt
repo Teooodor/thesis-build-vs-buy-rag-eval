@@ -1,0 +1,16 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+|                                                                                                                      |     | 2024                  
+ Pre-tax AOCI Activity 
+ (In millions)         |        |     | Tax Effect(1) |      |     | Net AOCI Activity |        |
+|:---------------------------------------------------------------------------------------------------------------------|:----|:----------------------|-------:|:----|:--------------|-----:|:----|:------------------|-------:|
+| Total accumulated other comprehensive income (loss), beginning of period                                             |     | $                     | -3,773 |     | $             |  961 |     | $                 | -2,812 |
+| Unrealized losses on securities transferred to held to maturity:                                                     |     |                       |        |     |               |      |     |                   |        |
+| Beginning balance                                                                                                    |     | $                     |     -9 |     | $             |    1 |     | $                 |     -8 |
+| Unrealized gains (losses) on securities transferred from available for sale during the period                        |     |                       |   -754 |     |               |  192 |     |                   |   -562 |
+| Reclassification adjustments for amortization on unrealized losses on securities transferred to held for maturity(2) |     |                       |     19 |     |               |   -5 |     |                   |     14 |
+| Change in AOCI from securities held to maturity activity in the period                                               |     |                       |   -735 |     |               |  187 |     |                   |   -548 |
+| Ending balance                                                                                                       |     | $                     |   -744 |     | $             |  188 |     | $                 |   -556 |
+| Unrealized gains (losses) on securities available for sale:                                                          |     |                       |        |     |               |      |     |                   |        |
+| Beginning balance                                                                                                    |     | $                     | -2,759 |     | $             |  703 |     | $                 | -2,056 |
+| Unrealized (gains) losses on securities transferred to held to maturity during the period                            |     |                       |    754 |     |               | -192 |     |                   |    562 |

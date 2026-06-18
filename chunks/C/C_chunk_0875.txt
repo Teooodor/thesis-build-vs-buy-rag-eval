@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+|                               |     | December 31, 2025               |     |    |                                |   |     |                       |    |
+|:------------------------------|:----|:--------------------------------|----:|:---|:-------------------------------|:--|:----|:----------------------|---:|
+|                               |     |                                 |     |    | Non-agency-sponsored mortgages |   |     |                       |    |
+| In millions of dollars        |     | U.S. agency-sponsored mortgages |     |    | Seniorinterests                |   |     | Subordinatedinterests |    |
+| Discount rate                 |     |                                 |     |    |                                |   |     |                       |    |
+| Adverse change of 10%         |     | $                               | -25 |    | $                              | — |     | $                     |  — |
+| Adverse change of 20%         |     |                                 | -48 |    |                                | — |     |                       | -1 |
+| Constant prepayment rate      |     |                                 |     |    |                                |   |     |                       |    |
+| Adverse change of 10%         |     |                                 | -27 |    |                                | — |     |                       |  — |
+| Adverse change of 20%         |     |                                 | -53 |    |                                | — |     |                       |  — |
+| Anticipated net credit losses |     |                                 |     |    |                                |   |     |                       |    |
+| Adverse change of 10%         |     |                                 |     | NM |                                | — |     |                       |  — |
+| Adverse change of 20%         |     |                                 |     | NM |                                | — |     |                       |  — |

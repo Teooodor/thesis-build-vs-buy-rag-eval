@@ -1,0 +1,14 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+Expected credit losses are estimated using a loan-level model that projects each loan’s behavior over its term based on forecasted voluntary housing turnover, the rates of refinancing, delinquency transition rates, and severity of loss. The model takes into account the current relevant risk indicators, including each loan’s term and structure, current delinquency status, and the estimated refreshed LTV ratio, as well as borrower FICO scores and current key interest rates including U.S. Treasury, SOFR, Prime, and mortgage rates. The more significant variables in the model include delinquency roll rates, housing prices, interest
+
+<div align='center'>- 70 -</div>
+
+{72}------------------------------------------------
+
+### THE CHARLES SCHWAB CORPORATION
+
+### Notes to Consolidated Financial Statements
+<div align='center'>(Tabular Amounts in Millions, Except Per Share Data, Option Price Amounts, Ratios, or as Noted)</div>
+
+rates, and the unemployment rate. Delinquency roll rates (i.e., the rates at which loans transition through delinquency stages and ultimately result in a loss) are estimated from our historical loss experience over a full economic cycle. Loss severity (i.e., loss given default) estimates are based on forecasted net equity associated with each loan and property, as well as loss experience and market trends, both current and forecasted. Housing price trends are derived from historical home price indices and econometric forecasts of future home values. Factors affecting the home price index include housing inventory, unemployment, interest rates, and inflation expectations. Mortgage rates are estimated based on forecasted spread, while the rest of the interest rates used by the model are projected based on the forward rates. The unemployment rate forecast is typically based on the recent consensus of regularly published economic surveys. Linear interpolation is applied to revert to long-term trends after the reasonable and supportable forecast period.

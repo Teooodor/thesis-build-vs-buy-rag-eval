@@ -1,0 +1,20 @@
+[Company: FAIR ISAAC CORP | Ticker: FICO | Filing: 10-K]
+
+Our annual recurring revenue (“ARR”) from FICO ® Platform based products was $263.6 million as of September 30, 2025, representing 35% of our total software ARR. For information about ARR, refer to Part II, Item 7, Management’s Discussion and Analysis of Financial Condition and Results of Operations, Annual Recurring Revenue , in this Annual Report on Form 10-K.
+
+#### Our Offerings
+We sell our software primarily as analytic and decisioning software or pre-configured solutions. Our software offerings are sold both individually and as integrated bundles of multiple products.
+
+Analytic and Decisioning Software
+
+FICO analytic and decisioning software offerings use proprietary and open source microservices and capabilities to enable both business users and data scientists to develop and execute advanced analytics and decision modeling. Our key products in this category include:
+
+• FICO ® Decision Modeler and FICO ® Blaze Advisor ® are our core decision rules modeling tools, which enable users to flexibly author and manage decision rules and strategies. FICO Decision Modeler delivers the functionality of our industry leading FICO Blaze Advisor product, with the added benefit of seamless integration into FICO ® Platform. FICO Blaze Advisor, the predecessor to FICO Decision Modeler, is available as an off-platform product.
+
+• FICO ® Xpress Optimization provides operations research professionals and business analysts with world-class solvers and productivity tools to determine optimal outcomes for a wide range of industry problems. FICO Xpress Optimization includes a powerful modeling and programming language to quickly model and solve even the largest optimization problems. FICO Xpress Optimization runs on FICO ® Platform.
+
+• FICO ® Analytics Workbench is a predictive analytics tool that allows businesses to create and deploy explainable machine learning models for use in decisions that typically require strict governance and compliance, often including regulatory oversight. FICO Analytics Workbench runs on FICO ® Platform.
+
+• FICO ® Data Orchestrator is a data retrieval and mapping solution that can access, gather, and transform data from corporate or public facing information services. FICO Data Orchestrator runs on FICO ® Platform.
+
+• FICO ® DMP Streaming is a real-time and batch data ingestion solution that uniquely delivers in-stream analytics for real-time data insights and complex event processing.

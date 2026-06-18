@@ -1,0 +1,20 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+| Non-current Liabilities                                                         |     |   |                   |     |   |                   |
+| Long-term debt (Note 13)                                                        |     |   |                   |     |   |                   |
+| Automotive                                                                      |     |   |            15,591 |     |   |            13,327 |
+| GM Financial (Note 11)                                                          |     |   |            79,018 |     |   |            76,973 |
+| Postretirement benefits other than pensions (Note 15)                           |     |   |             4,025 |     |   |             3,990 |
+| Pensions (Note 15)                                                              |     |   |             4,988 |     |   |             5,779 |
+| Other liabilities (Note 12)                                                     |     |   |            21,151 |     |   |            17,836 |
+| Total non-current liabilities                                                   |     |   |           124,775 |     |   |           117,906 |
+| Total Liabilities                                                               |     |   |           218,116 |     |   |           214,171 |
+| Commitments, contingencies, and uncertainties (Note 16)                         |     |   |                   |     |   |                   |
+| Equity (Note 20)                                                                |     |   |                   |     |   |                   |
+| Common stock, $0.01par value                                                    |     |   |                 9 |     |   |                10 |
+| Additional paid-in capital                                                      |     |   |            19,928 |     |   |            20,843 |
+| Retained earnings                                                               |     |   |            51,524 |     |   |            53,472 |
+| Accumulated other comprehensive loss                                            |     |   |           -10,343 |     |   |           -11,253 |
+| Total stockholders’ equity                                                      |     |   |            61,119 |     |   |            63,072 |
+| Noncontrolling interests                                                        |     |   |             2,049 |     |   |             2,518 |
+| Total Equity                                                                    |     |   |            63,168 |     |   |            65,590 |

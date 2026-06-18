@@ -1,0 +1,30 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+B. Stock Options
+
+Accounting Policy. The Company awards options to purchase The Cigna Group common stock at the market price of the stock on the grant date. Options vest over periods ranging from one yearto three yearsand expire no later than 10years from grant date. Fair value is estimated using the Black-Scholes option pricing model by applying the assumptions presented below. That fair value is reduced by options expected to be forfeited during the vesting period. The Company estimates forfeitures at the grant date based on our experience and adjusts the expense to reflect actual forfeitures over the vesting period. The fair value of options, net of forfeitures, is recognized in Selling, general and administrative expenses on a straight-line basis over the vesting period.
+
+<div align='center'>93</div>
+
+{96}------------------------------------------------
+
+Black-Scholes option pricing model assumptions and the resulting fair value of options are presented in the following table:
+
+| Dividend yield                         
+ Expected volatility                    
+ Risk-free interest rate                
+ Expected option life                   |     | 2025 |  2.04 
+  31.0 
+   4.4 | 4.9 years |     | % 
+ % 
+ % | 2024 |  1.74 
+  30.0 
+   4.0 | 4.8 years |     | % 
+ % 
+ % | 2023 |  1.58 
+  30.0 
+   3.6 | 4.7 years | % 
+ % 
+ % |
+|:---------------------------------------|:----|:-----|------:|:----------|:----|:--|:-----|------:|:----------|:----|:--|:-----|------:|:----------|:--|
+| Weighted average fair value of options |     | $    | 86.13 |           |     |   | $    | 92.36 |           |     |   | $    | 79.66 |           |   |

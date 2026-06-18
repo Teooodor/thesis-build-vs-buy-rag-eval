@@ -1,0 +1,27 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Year Ended December 31, 2023                    |     |                                                                                                                                         |
+|:------------------------------------------------|:----|:----------------------------------------------------------------------------------------------------------------------------------------|
+| Loan Type                                       |     | Financial Effect                                                                                                                        |
+| Renewals                                        |     |                                                                                                                                         |
+| Commercial and industrial                       |     | Extended the term by 7 months and increased the interest rate by 0.6%                                                                   |
+| CRE                                             |     | Extended the term by 11 months and increased the interest rate by 0.2%                                                                  |
+| Commercial construction                         |     | Extended the term by 21 months and increased the interest rate by 0.3%                                                                  |
+| Term Extensions                                 |     |                                                                                                                                         |
+| Commercial and industrial                       |     | Extended the term by 3 months                                                                                                           |
+| Residential mortgage                            |     | Extended the term by 131 months                                                                                                         |
+| Indirect auto                                   |     | Extended the term by 23 months                                                                                                          |
+| Other consumer                                  |     | Extended the term by 24 months                                                                                                          |
+| Capitalizations                                 |     |                                                                                                                                         |
+| Residential mortgage                            |     | Capitalized a portion of forborne loan and other advanced payments into the outstanding loan balance                                    |
+| Payment Delays                                  |     |                                                                                                                                         |
+| Commercial and industrial                       |     | Provided 183 days of payment deferral                                                                                                   |
+| CRE                                             |     | Provided 232 days of payment deferral                                                                                                   |
+| Residential mortgage                            |     | Provided 209 days of payment deferral                                                                                                   |
+| Home equity                                     |     | Provided 167 days of payment deferral                                                                                                   |
+| Indirect auto                                   |     | Provided 146 days of payment deferral                                                                                                   |
+| Other consumer                                  |     | Provided 154 days of payment deferral                                                                                                   |
+| Combination - Capitalization and Term Extension |     |                                                                                                                                         |
+| Residential mortgage                            |     | Capitalized a portion of forborne loan and other advanced payments into the outstanding loan balance and extended the term by 99 months |
+
+The tables above exclude trial modifications totaling $ 141million, $ 41million, and $ 47million as of December 31, 2025, 2024, and 2023, respectively. Such modifications will be included in the modification activity disclosure if the borrower successfully completes the trial period and the loan modification is finalized.

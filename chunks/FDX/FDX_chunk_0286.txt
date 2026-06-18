@@ -1,0 +1,29 @@
+[Company: FEDEX CORP | Ticker: FDX | Filing: 10-K]
+
+| U.S. Pension Benefits          |     | PBO Exceeds the Fair Value 
+ of Plan Assets             
+ 2025                       |      |     | 2024 |         |
+|:-------------------------------|:----|:---------------------------|-----:|:----|:-----|--------:|
+| Fair value of plan assets      |     | $                          |    — |     | $    |  25,797 |
+| PBO                            |     |                            | -120 |     |      | -26,284 |
+| Net funded status              |     | $                          | -120 |     | $    |    -487 |
+| International Pension Benefits |     |                            |      |     |      |         |
+| Fair value of plan assets      |     | $                          |  268 |     | $    |     239 |
+| PBO                            |     |                            | -784 |     |      |    -728 |
+| Net funded status              |     | $                          | -516 |     | $    |    -489 |
+
+| U.S. Pension Benefits          |     | ABO Exceeds the Fair Value 
+ of Plan Assets             
+ 2025                       |      |     | 2024 |      |
+|:-------------------------------|:----|:---------------------------|-----:|:----|:-----|-----:|
+| ABO(1)                         |     | $                          | -115 |     | $    | -124 |
+| Fair value of plan assets      |     |                            |    — |     |      |    — |
+| PBO                            |     |                            | -120 |     |      | -132 |
+| Net funded status              |     | $                          | -120 |     | $    | -132 |
+| International Pension Benefits |     |                            |      |     |      |      |
+| ABO(1)                         |     | $                          | -627 |     | $    | -575 |
+| Fair value of plan assets      |     |                            |  242 |     |      |  216 |
+| PBO                            |     |                            | -757 |     |      | -703 |
+| Net funded status              |     | $                          | -515 |     | $    | -487 |
+
+(1) ABO not used in determination of funded status.

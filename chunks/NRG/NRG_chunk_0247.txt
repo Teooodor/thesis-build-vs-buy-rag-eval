@@ -1,0 +1,23 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+Although customers pay separately for products and services under Flex Pay, the Company has determined that the sale of products and services are onesingle performance obligation resulting in deferred revenue for the gross amount of products sold. For products financed through the CFP, gross deferred revenues are reduced by (i) any fees the third-party financing provider (“Financing Provider”) is contractually entitled to receive at the time of loan origination, and (ii) the present value of expected future payments due to the Financing Providers . Loans are issued on either an installment or revolving basis with repayment terms ranging from 6to 60months.
+
+For certain Financing Provider loans:
+
+• Vivint Smart Home pays a monthly fee based on either the average daily outstanding balance of the installment loans, or the number of outstanding loans.
+
+• Vivint Smart Home incurs fees at the time of the loan origination and receives proceeds that are net of these fees.
+
+<div align='center'>97</div>
+
+{97}------------------------------------------------
+
+• Vivint Smart Home also shares liability for credit losses.
+
+• Vivint Smart Home is responsible for reimbursing certain Financing Providers for merchant transaction fees and other associated loan fees.
+
+Due to the nature of these provisions, the Company records a derivative liability at its fair value when the Financing Provider originates loans to customers, which reduces the amount of estimated revenue recognized on the provision of the services. The derivative liability is reduced as payments are made by Vivint Smart Home to the Financing Provider. Subsequent changes to the fair value of the derivative liability are realized through other income, net in the consolidated statements of operations. For further discussion, see Note 6, Accounting for Derivative Instruments and Hedging Activities .
+
+Derivative Instruments
+
+The Company accounts for derivative instruments under ASC 815, which requires the Company to record all derivatives on the balance sheet at fair value and changes in fair value in earnings, unless they qualify for the NPNS exception. The Company's primary derivative instruments are power and natural gas purchase or sales contracts, fuels purchase contracts and other energy related commodities used to mitigate variability in earnings due to fluctuation in market prices. In order to mitigate interest rate risk associated with the issuance of the Company's variable rate debt, NRG enters into interest rate swap agreements. In addition, in order to mitigate foreign exchange risk associated with the purchase of USD denominated natural gas for the Company's Canadian business, NRG enters into foreign exchange contract agreements. The Company also utilizes the CFP as part of its derivative activities.

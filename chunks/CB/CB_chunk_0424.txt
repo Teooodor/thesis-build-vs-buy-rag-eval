@@ -1,0 +1,15 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+Our selected paid and reported development patterns provide a benchmark against which the actual emerging loss experience can be monitored. Where possible, development patterns are selected based on historical loss emergence by origin year. For product lines where the historical data is viewed to have low statistical credibility, the selected development patterns also reflect relevant industry benchmarks and/or experience from similar product lines written elsewhere within Chubb. This most commonly occurs for relatively new product lines that have limited historical data or for high severity/low frequency portfolios where our historical experience exhibits considerable volatility and/or lacks credibility. The paid and reported loss development methods convert the selected loss emergence pattern to a set of multiplicative factors which are then applied to actual paid or reported losses to arrive at an estimate of ultimate losses for each period. Due to their multiplicative nature, the paid and reported loss development methods will leverage differences between actual and expected loss emergence. These methods tend to be utilized for more mature origin periods and for those portfolios where the loss emergence has been relatively consistent over time.
+
+The Bornhuetter-Ferguson method is a combination of the expected loss ratio method and the loss development method, where the loss development method is given more weight as the origin year matures. This approach allows a logical transition between the expected loss ratio method which is generally utilized at earlier maturities and the loss development methods which are typically utilized at later maturities. We usually apply this method using reported loss data although paid data may also be used.
+
+F-44
+
+{145}------------------------------------------------
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (continued)
+
+Chubb Limited and Subsidiaries
+
+Short-tail business

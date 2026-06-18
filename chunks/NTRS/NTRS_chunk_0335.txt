@@ -1,0 +1,22 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+(1) Weighted average of expected duration based on scenario probability.
+
+|                                                             |     | DECEMBER 31, 2024 |     |    |                      |     |                     |     |              |     |                                  |
+|:------------------------------------------------------------|:----|:------------------|:----|---:|:---------------------|:----|:--------------------|:----|:-------------|:----|:---------------------------------|
+| FINANCIAL INSTRUMENT                                        |     | FAIR VALUE        |     |    | VALUATION TECHNIQUE  |     | UNOBSERVABLE INPUTS |     | INPUT VALUES |     | WEIGHTED-AVERAGE INPUT VALUES(1) |
+| Swaps Related to Sale of Certain Visa Class B Common Shares |     | $27.2 million     |     |    | Discounted Cash Flow |     | Conversion Rate     |     | 1.54x        |     | 1.54x                            |
+| Visa Class A Appreciation                                   |     | 8.66%             |     |    |                      |     |                     |     | 8.66%        |     |                                  |
+| Expected Duration                                           |     |                   |     | 10 | -                    |     | 32.5 months         |     | 23.5 months  |     |                                  |
+
+(1) Weighted average of expected duration based on scenario probability.
+
+| 1042025 ANNUAL REPORT | NORTHERN TRUST CORPORATION |
+
+{109}------------------------------------------------
+
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+
+The following presents assets and liabilities measured at fair value on a recurring basis as of December 31, 2025 and 2024, segregated by fair value hierarchy level.
+
+TABLE 47: RECURRING BASIS HIERARCHY LEVELING

@@ -1,0 +1,27 @@
+[Company: MCCORMICK & CO INC | Ticker: MKC | Filing: 10-K]
+
+<div align='center'>75</div>
+
+{75}------------------------------------------------
+
+Deferred tax assets and liabilities are comprised of the following as of November 30:
+
+| (millions)                        
+ Deferred tax assets               |     | 2025 |        |     | 2024 |        |
+|:----------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Employee benefit liabilities      |     | $    |   39.4 |     | $    |   48.9 |
+| Other accrued liabilities         |     |      |   37.9 |     |      |   36.0 |
+| Inventory                         |     |      |   17.9 |     |      |   18.3 |
+| Tax loss and credit carryforwards |     |      |   76.4 |     |      |   69.0 |
+| Lease liabilities                 |     |      |   10.9 |     |      |   10.6 |
+| Research expenditures             |     |      |   86.3 |     |      |   64.0 |
+| Other                             |     |      |   27.8 |     |      |   28.0 |
+| Valuation allowance               |     |      |  -41.1 |     |      |  -33.5 |
+|                                   |     |      |  255.5 |     |      |  241.3 |
+| Deferred tax liabilities          |     |      |        |     |      |        |
+| Depreciation                      |     |      |  107.7 |     |      |   96.8 |
+| Intangible assets                 |     |      |  852.1 |     |      |  849.5 |
+| Lease ROU assets                  |     |      |   20.0 |     |      |   16.1 |
+| Other                             |     |      |   12.6 |     |      |   19.7 |
+|                                   |     |      |  992.4 |     |      |  982.1 |
+| Net deferred tax liability        |     | $    | -736.9 |     | $    | -740.8 |

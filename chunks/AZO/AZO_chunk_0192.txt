@@ -1,0 +1,27 @@
+[Company: AUTOZONE INC | Ticker: AZO | Filing: 10-K]
+
+<div align='center'>71</div>
+
+{71}------------------------------------------------
+
+for key assumptions used in determining the fair value of options granted and the related share-based compensation expense:
+
+| ​                                          
+ ​                                          | ​ 
+ ​ |          ​ 
+ Year Ended | ​ |          ​ | ​ |          ​ | ​ |
+|:-------------------------------------------|:--|-----------:|:--|-----------:|:--|-----------:|:--|
+| ​                                          | ​ | August 30, | ​ | August 31, | ​ | August 26, |   |
+| ​                                          | ​ |       2025 | ​ |       2024 | ​ |       2023 | ​ |
+| ​                                          | ​ |          ​ | ​ |          ​ | ​ |          ​ | ​ |
+| Expected price volatility                  | ​ |         26 | % |         29 | % |         29 | % |
+| Risk-free interest rate                    | ​ |        4.0 | % |        4.7 | % |        3.8 | % |
+| Weighted average expected lives (in years) | ​ |        5.5 | ​ |        5.5 | ​ |        5.5 | ​ |
+| Forfeiture rate                            | ​ |          7 | % |          7 | % |         10 | % |
+| Dividend yield                             | ​ |          0 | % |          0 | % |          0 | % |
+
+The following methodologies were applied in developing the assumptions used in determining the fair value of options granted:
+
+Expected price volatility – This is a measure of the amount by which a price has fluctuated or is expected to fluctuate. The Company uses actual historical changes in the market value of its stock to calculate the volatility assumption as it is management’s belief that this is the best indicator of future volatility. The Company calculates daily market value changes from the date of grant over a past period representative of the expected life of the options to determine volatility. An increase in the expected volatility will increase compensation expense.
+
+Risk-free interest rate – This is the U.S. Treasury rate for the week of the grant having a term equal to the expected life of the option. An increase in the risk-free interest rate will increase compensation expense.

@@ -1,0 +1,8 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+| Denominator                                                       |     |                         |           |     |   |           |     |   |         |
+| Shares used to compute basic net income per share                 |     |                         |   612,243 |     |   |   616,993 |     |   | 608,856 |
+| Stock options, restricted stock, and employee stock purchase plan |     |                         |     5,392 |     |   |     7,289 |     |   |   5,168 |
+| Convertible notes                                                 |     |                         |     5,203 |     |   |    12,108 |     |   |       — |
+| Shares used to compute diluted net income per share               |     |                         |   622,838 |     |   |   636,390 |     |   | 614,024 |
+| Diluted net income per share                                      |     | $                       |      2.10 |     | $ |      4.56 |     | $ |    0.02 |

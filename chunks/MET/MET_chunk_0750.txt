@@ -1,0 +1,24 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+<div align='center'>255</div>
+
+{256}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)
+
+#### 13. Fair Value (continued)
+The credit risk of both the counterparty and the Company is considered in determining the estimated fair value for all OTC-bilateral and OTC-cleared derivatives, and any potential credit adjustment is based on the net exposure by the counterparty after taking into account the effects of netting agreements and collateral arrangements. The Company values its OTC-bilateral and OTC-cleared derivatives using standard swap curves which may include a spread to the risk-free rate, depending upon specific collateral arrangements. This credit spread is appropriate for those parties that execute trades at pricing levels consistent with similar collateral arrangements. As the Company and its significant derivative counterparties generally execute trades at such pricing levels and hold sufficient collateral, additional credit risk adjustments are not currently required in the valuation process. The Company’s ability to consistently execute at such pricing levels is, in part, due to the netting agreements and collateral arrangements that are in place with all of its significant derivative counterparties. An evaluation of the requirement to make additional credit risk adjustments is performed by the Company each reporting period.
+
+Freestanding Derivatives
+
+Level 2 Valuation Approaches and Key Inputs:
+
+This level includes all types of derivatives utilized by the Company with the exception of exchange-traded derivatives included within Level 1 and those derivatives with unobservable inputs as described in Level 3.
+
+Level 3 Valuation Approaches and Key Inputs:
+
+These valuation methodologies generally use the same inputs as described in the corresponding sections for Level 2 measurements of derivatives. However, these derivatives result in Level 3 classification because one or more of the significant inputs are not observable in the market or cannot be derived principally from, or corroborated by, observable market data.
+
+Freestanding derivatives are principally valued using the income approach. Valuations of non-option-based derivatives utilize present value techniques, whereas valuations of option-based derivatives utilize option pricing models. Key inputs are as follows:

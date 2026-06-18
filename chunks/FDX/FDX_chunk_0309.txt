@@ -1,0 +1,19 @@
+[Company: FEDEX CORP | Ticker: FDX | Filing: 10-K]
+
+During 2025 and 2024, we entered into certain foreign currency derivatives to hedge our net investments in foreign operations. The following foreign currency derivatives were outstanding as of May 31, 2025 and 2024 (notional amounts in millions):
+
+| Foreign Currency Derivative |     | 2025                  
+ Number of Instruments |     |   |     | Notional Sold |      |     | Notional Purchased |       |     | 2024                  
+ Number of Instruments |     |   |     | Notional Sold |      |     | Notional Purchased |     |
+|:----------------------------|:----|:----------------------|:----|--:|:----|:--------------|-----:|:----|:-------------------|------:|:----|:----------------------|:----|--:|:----|:--------------|-----:|:----|:-------------------|----:|
+| Cross-currency swaps        |     |                       |     | 4 |     | €             | -949 |     | $                  | 1,000 |     |                       |     | 4 |     | €             | -468 |     | $                  | 500 |
+
+The following table presents the fair value of our derivatives, including their classification on the consolidated balance sheet, as of May 31, 2025 and 2024 (in millions):
+
+| Asset Derivatives     |     | Balance Sheet Location     |     | 2025 |     |     | 2024 |    |
+|:----------------------|:----|:---------------------------|:----|:-----|----:|:----|:-----|---:|
+| Cross-currency swaps  |     | Prepaid expenses and other |     | $    |  13 |     | $    |  8 |
+| Liability Derivatives |     |                            |     |      |     |     |      |    |
+| Cross-currency swaps  |     | Other liabilities          |     | $    | 108 |     | $    | 14 |
+
+The estimated fair values were determined using pricing models that rely on market-based inputs such as foreign currency exchange rates and yield curves. The fair value of our derivative financial instruments is classified as Level 2 within the fair value hierarchy.

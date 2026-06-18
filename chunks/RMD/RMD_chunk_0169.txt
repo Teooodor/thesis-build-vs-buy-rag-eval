@@ -1,0 +1,21 @@
+[Company: RESMED INC | Ticker: RMD | Filing: 10-K]
+
+|                          |     | U.S.   
+ Dollar 
+ (USD)  |          |     | Euro  
+ (EUR) |          |     | Canadian 
+ Dollar   
+ (CAD)    |         |     | Chinese 
+ Yuan    
+ (CNY)   |         |
+| AUD Functional:          |     |        |          |     |       |          |     |          |         |     |         |         |
+| Net Assets/(Liabilities) |     |        |  409,575 |     |       | -201,058 |     |          |     -63 |     |         |  37,600 |
+| Foreign Currency Hedges  |     |        | -340,000 |     |       |  188,330 |     |          |       — |     |         | -27,918 |
+| Net Total                |     |        |   69,575 |     |       |  -12,728 |     |          |     -63 |     |         |   9,682 |
+| USD Functional:          |     |        |          |     |       |          |     |          |         |     |         |         |
+| Net Assets/(Liabilities) |     |        |        — |     |       |  333,760 |     |          |  37,442 |     |         |       — |
+| Foreign Currency Hedges  |     |        |        — |     |       | -329,578 |     |          | -36,711 |     |         |       — |
+| Net Total                |     |        |        — |     |       |    4,182 |     |          |     731 |     |         |       — |
+| SGD Functional:          |     |        |          |     |       |          |     |          |         |     |         |         |
+| Net Assets/(Liabilities) |     |        |  473,872 |     |       |  256,438 |     |          |       — |     |         |   2,871 |
+| Foreign Currency Hedges  |     |        | -470,000 |     |       | -241,298 |     |          |       — |     |         |       — |

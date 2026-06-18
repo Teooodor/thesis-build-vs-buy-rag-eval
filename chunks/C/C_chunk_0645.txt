@@ -1,0 +1,29 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+<div align='center'>186</div>
+
+{186}------------------------------------------------
+
+Deferred Income Taxes
+
+Deferred income taxes at December 31 related to the following:
+
+| In millions of dollars                           
+ Deferred tax assets                              |     | 2025 |        |     | 2024 |        |
+|:-------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Credit loss deduction                            |     | $    |  5,755 |     | $    |  5,477 |
+| Deferred compensation and employee benefits      |     |      |  2,491 |     |      |  2,407 |
+| Investment and loan basis differences            |     |      |  4,156 |     |      |  4,463 |
+| Tax credit and net operating loss carry-forwards |     |      | 14,022 |     |      | 15,878 |
+| Fixed assets and leases                          |     |      |  5,191 |     |      |  4,878 |
+| Other deferred tax assets                        |     |      |  8,195 |     |      |  5,993 |
+| Gross deferred tax assets                        |     | $    | 39,810 |     | $    | 39,096 |
+| Valuation allowance                              |     | $    |  4,984 |     | $    |  4,329 |
+| Deferred tax assets after valuation allowance    |     | $    | 34,826 |     | $    | 34,767 |
+| Deferred tax liabilities                         |     |      |        |     |      |        |
+| Intangibles and leases                           |     | $    |  2,278 |     | $    |  2,340 |
+| Non-U.S. withholding taxes                       |     |      |    834 |     |      |    893 |
+| Debt issuances                                   |     |      |    293 |     |      |    308 |
+| Other deferred tax liabilities                   |     |      |  1,890 |     |      |  1,381 |
+| Gross deferred tax liabilities                   |     | $    |  5,295 |     | $    |  4,922 |
+| Net deferred tax assets                          |     | $    | 29,531 |     | $    | 29,845 |

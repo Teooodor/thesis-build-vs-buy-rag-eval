@@ -1,0 +1,13 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+#### Notes to Consolidated Financial Statements
+|                                                |     | At December 31, 2024 |         |     |         |          |     |         |       |     |          |         |     |       |          |
+|:-----------------------------------------------|:----|:---------------------|--------:|:----|:--------|---------:|:----|:--------|------:|:----|:---------|--------:|:----|:------|---------:|
+| $ in millions                                  |     | Level 1              |         |     | Level 2 |          |     | Level 3 |       |     | Netting1 |         |     | Total |          |
+| Liabilities at fair value                      |     |                      |         |     |         |          |     |         |       |     |          |         |     |       |          |
+| Deposits                                       |     | $                    |       — |     | $       |    6,498 |     | $       |     1 |     | $        |       — |     | $     |    6,499 |
+| Trading liabilities:                           |     |                      |         |     |         |          |     |         |       |     |          |         |     |       |          |
+| U.S. Treasury and agency securities            |     |                      |  21,505 |     |         |        3 |     |         |     — |     |          |       — |     |       |   21,508 |
+| Other sovereign government obligations         |     |                      |  20,724 |     |         |    3,712 |     |         |    84 |     |          |       — |     |       |   24,520 |
+| Corporate and other debt                       |     |                      |       — |     |         |    9,032 |     |         |    11 |     |          |       — |     |       |    9,043 |
+| Corporate equities3                            |     |                      |  60,653 |     |         |       95 |     |         |    15 |     |          |       — |     |       |   60,763 |

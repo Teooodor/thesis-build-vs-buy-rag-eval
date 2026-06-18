@@ -1,0 +1,10 @@
+[Company: WELLTOWER INC. | Ticker: WELL | Filing: 10-K]
+
+A change in interest rates will not affect the interest expense associated with our fixed-rate debt. Interest rate changes, however, will affect the fair value of our fixed-rate debt. Changes in the interest rate environment upon maturity of this fixed-rate debt could have an effect on our future cash flows and earnings, depending on whether the debt is replaced with other fixed-rate debt, variable-rate debt or equity or repaid by the sale of assets. To illustrate the impact of changes in the interest rate markets, we performed a sensitivity analysis on our fixed-rate debt instruments after considering the effects of interest rate swaps, whereby we modeled the change in net present values arising from a hypothetical 1% increase in interest rates to determine the instruments’ change in fair value. The following table summarizes the analysis performed as of the dates indicated (in thousands):
+
+|                        |     |                   | December 31, 2025 |     |                      |          |     |                   | December 31, 2024 |     |                      |          |
+|:-----------------------|:----|:------------------|------------------:|:----|:---------------------|---------:|:----|:------------------|------------------:|:----|:---------------------|---------:|
+|                        |     | Principal balance |                   |     | Change in fair value |          |     | Principal balance |                   |     | Change in fair value |          |
+| Senior unsecured notes |     | $                 |        12,700,485 |     | $                    | -575,958 |     | $                 |        12,142,890 |     | $                    | -471,517 |
+| Secured debt           |     |                   |         2,334,830 |     |                      |  -98,414 |     |                   |         2,225,542 |     |                      |  -94,922 |
+| Totals                 |     | $                 |        15,035,315 |     | $                    | -674,372 |     | $                 |        14,368,432 |     | $                    | -566,439 |

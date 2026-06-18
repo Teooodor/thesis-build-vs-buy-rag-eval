@@ -1,0 +1,15 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+We are increasingly building and/or leveraging AI technology in certain products, services, and business operations, and our research and development in this area is ongoing. As with many innovations, AI presents risks, challenges, and potential unintended consequences that could affect our and our customers’ adoption and use of this technology. AI algorithms and training methodologies may be flawed, and AI technologies are complex and rapidly evolving. We face significant competition in the market and from other companies regarding such technologies.
+
+<div align='center'>17</div>
+
+{17}------------------------------------------------
+
+We may be unsuccessful in identifying or resolving ethical and legal issues presented by the use of AI before they arise. AI-related issues, deficiencies and/or failures could result in (i) legal or regulatory action, including to enforce new legislation regulating AI in various jurisdictions where we operate, and the application of existing data protection, privacy, intellectual property, and other laws; (ii) damage to our reputation; (iii) time-consuming and costly litigation, including related to intellectual property; (iv) inability to protect our intellectual property; (v) disclosure of our confidential information or (vi) other material harm to our business. If regulation significantly delays or impedes the adoption of AI, we may not be able to meet our development goals or our sales forecasts.
+
+Increasing competition and industry consolidation could harm our business, operating results, financial condition and cash flows.
+
+Our markets are highly competitive, fragmented, and characterized by rapidly changing technology. We face competition from many companies, including established public companies, newer public companies with a strong focus on flash storage, and new market entrants targeting opportunities in GenAI and application data management for Kubernetes. Some competitors offer a broad range of IT products and services (full-stack vendors), while others offer a more limited set.
+
+Technology trends, such as GenAI, hosted or public cloud storage, software as a service (SaaS), IT as a service, and flash storage are driving significant changes in storage architectures and solution requirements. Cloud service providers offer storage on demand without requiring capital expenditure, which meets rapidly evolving business needs and has altered the competitive landscape. Competitors may develop new technologies, products, or services ahead of us or establish new business models, more flexible purchase models, or disruptive technologies. By extending our offerings in flash, cloud storage, converged infrastructure, and block storage, and GenAI, we are entering new segments and facing competition from both traditional competitors and emerging competitors. The long-term potential and competitiveness of emerging vendors remains uncertain.

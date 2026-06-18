@@ -1,0 +1,14 @@
+[Company: Fortinet, Inc. | Ticker: FTNT | Filing: 10-K]
+
+If the availability of our cloud-based subscription services does not meet our service-level commitments to our customers, our current and future revenue may be negatively impacted.
+
+We typically commit to our customers that our cloud-based subscription services will maintain a minimum service-level of availability. If we are unable to meet these commitments, this could negatively impact our business. We rely on public cloud providers, such as Amazon Web Services, Microsoft Azure and Google Cloud colocation providers, such as Equinix, and our own data centers and PoPs, and any availability interruption in any of these cloud solutions could result in us not meeting our service-level commitments to our customers. In some cases, we may not have a contractual right with our public cloud or colocation providers that compensates us for any losses due to availability interruptions in our cloud-based subscription services. Further, any failure to meet our service-level commitments could damage our reputation and adoption of our cloud-based subscription services, and we could face loss of revenue from reduced future subscriptions and reduced sales and face additional costs associated with any failure to meet service-level agreements. Any service-level failures could adversely affect our business, financial condition and results of operations.
+
+#### Risks Related to our Systems and Technology
+If we do not appropriately manage any future growth, including through the expansion of our real estate facilities, or are unable to improve our systems, processes and controls, our operating results will be negatively affected.
+
+We rely heavily on information technology to help manage critical functions such as order configuration, pricing and quoting, revenue recognition, financial forecasts, inventory and supply chain management and trade compliance reviews. In addition, we have been slow to adopt and implement certain automated functions, which could have a negative impact on our business. For example, our order processing relies on both manual data entry of customer purchase orders received through email and electronic data interchange. Due to the use of manual processes and the fact that we may receive a large volume of our orders in the last few weeks of any given quarter, an interruption in our email service or other systems could result in delayed order fulfillment and decreased billings and revenue for that quarter.
+
+<div align='center'>35</div>
+
+{38}------------------------------------------------

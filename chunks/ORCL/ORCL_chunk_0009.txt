@@ -1,0 +1,27 @@
+[Company: ORACLE CORP | Ticker: ORCL | Filing: 10-K]
+
+We have no obligation to publicly update or revise any forward-looking statements, whether as a result of new information, future events or risks, except to the extent required by applicable securities laws. If we do update one or more forward-looking statements, no inference should be drawn that we will make additional updates with respect to those or other forward-looking statements. New information, future events or risks could cause the forward-looking events we discuss in this Annual Report not to occur. You should not place undue reliance on these forward-looking statements, which reflect our expectations only as of the date of this Annual Report.
+
+<div align='center'>2</div>
+
+{4}------------------------------------------------
+
+PART I
+
+Item 1.Business
+
+Oracle provides products and services that address enterprise information technology (IT) needs. Our products and services include enterprise applications and infrastructure offerings that are delivered worldwide through a variety of flexible and interoperable IT deployment models. These models include on-premise, cloud-based and hybrid deployments. It is an important element of our corporate strategy to provide choice and flexibility to Oracle customers as to when and how they deploy Oracle applications and infrastructure technologies. We believe that offering customers broad, comprehensive, flexible and interoperable deployment models for Oracle applications and infrastructure technologies is important to our growth strategy and better addresses customer needs relative to our competitors, many of whom provide fewer offerings, more restrictive deployment models and less flexibility for customers transitioning to cloud-based IT environments.
+
+Oracle Cloud Applications (OCA) and Oracle Cloud Infrastructure (OCI, collectively with OCA, Oracle Cloud Services) offerings provide comprehensive and integrated applications and infrastructure services, enabling our customers to choose the best option that meets their specific business needs. Oracle Cloud Services integrate IT components in a cloud-based IT environment that Oracle deploys and manages for customers and is accessible by utilizing common web browsers via a broad spectrum of devices. Oracle Cloud Services are designed to be:
+
+rapidly deployable to enable customers shorter time to innovation;
+
+intuitive for casual and experienced users;
+
+easily maintainable to reduce upgrade, integration and testing work;
+
+connectable among differing deployment models to enable interoperability and extensibility to easily move workloads among the Oracle Cloud and other IT environments;
+
+cost-effective by lowering upfront customer investments and implementing usage-based resource consumption costs; and
+
+highly secure, standards-based and reliable.

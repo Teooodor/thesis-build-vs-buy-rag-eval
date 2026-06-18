@@ -1,0 +1,14 @@
+[Company: Extra Space Storage Inc. | Ticker: EXR | Filing: 10-K]
+
+|                                                         |     | For the Year Ended December 31, 
+                            2025 |     |    2024 |     |    2023 |
+|:--------------------------------------------------------|:----|--------------------------------:|:----|--------:|:----|--------:|
+| Intrinsic value                                         |     |                         $41,007 |     | $39,369 |     | $30,256 |
+| Risk-free rate                                          |     |                            4.0% |     |    5.5% |     |    4.6% |
+| Volatility                                              |     |                           30.5% |     |   29.9% |     |   29.3% |
+| Expected term (in years)                                |     |                             2.8 |     |     2.8 |     |     2.8 |
+| Dividend yield                                          |     |                              —% |     |      —% |     |      —% |
+| Unrecognized compensation cost                          |     |                         $20,304 |     | $19,642 |     | $18,798 |
+| Term over which compensation cost recognized (in years) |     |                               3 |     |       3 |     |       3 |
+
+Under the terms of the PSUs, dividends for the entire measurement period are paid in cash when the shares are released, therefore, a dividend yield of zerowas used. The valuation model applied in this calculation utilizes subjective assumptions that could potentially change over time, including the probabilities associated with achieving the FFO Targets (categorized within Level 3 of the fair value hierarchy). Therefore, the amount of unrecognized compensation expense at December 31, 2025 noted above does not necessarily represent the expense that will ultimately be realized by the Company in the statement of operations.

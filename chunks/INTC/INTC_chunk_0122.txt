@@ -1,0 +1,20 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+▪ providing consideration to customers, including reimbursement for certain costs they incur;
+
+▪ defending against litigation and/or paying resulting damages;
+
+▪ paying fines imposed by regulatory agencies; and
+
+#### ▪
+
+#### reputational harm.
+These costs could be large and may increase expenses and lower gross margin, and/or result in delay or loss of revenue. Mitigation techniques designed to address product issues, including software and firmware updates, are not always available on a timely basis—or at all—and do not always operate as intended or effectively resolve such issues for all applications. We and third parties, such as hardware and software vendors, make prioritization decisions about which product issues to address, which can delay, limit or prevent development or deployment of a mitigation and harm our reputation and result in costs. Product defects, errata or other product issues and/or mitigation techniques can result in product failures, adverse performance and power effects, reboots, system instability or unavailability, loss of functionality, data loss or corruption, unpredictable system behavior, decisions by customers and end users to limit or change the applications in which they use our products or product features and other issues. For example, during 2024, some of our customers experienced instability issues when using Intel Core 13 th and 14 th Gen desktop processors, which required us to undertake an investigation and deploy corrective actions. This adversely impacted sales volume during 2024 and may result in higher warranty costs in the future.
+
+Product issues can damage our reputation, negatively affect product demand, delay product releases or deployment, result in legal liability, or make our products less competitive, which could harm our business and financial results. Subsequent events or new information can develop that change our assessment of the impact of a product issue. In addition, our liability insurance coverage has certain exclusions or may not adequately cover liabilities incurred. Our insurance providers may be unable or unwilling to pay a claim, and losses not covered by insurance could be large, which could harm our financial condition.
+
+| Risk Factors |     | 45 |
+
+{47}------------------------------------------------
+
+We face risks related to security vulnerabilities in our products.

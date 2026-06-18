@@ -1,0 +1,16 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+| Gross Fixed Assets:                                 |     | 2025 |         |     | 2024 |        |     | 2023 |        |
+|:----------------------------------------------------|:----|:-----|--------:|:----|:-----|-------:|:----|:-----|-------:|
+| Balance, beginning of period                        |     | $    |  27,909 |     | $    | 26,614 |     | $    | 23,803 |
+| Additions (including acquisitions and improvements) |     |      |   4,989 |     |      |  3,266 |     |      |  3,117 |
+| Disposals                                           |     |      |    -339 |     |      |   -626 |     |      |   -589 |
+| Impairment charges(1)                               |     |      |    -101 |     |      |   -302 |     |      |      — |
+| Foreign currency translation adjustments and others |     |      |   1,299 |     |      | -1,043 |     |      |    283 |
+| Balance, end of year                                |     | $    |  33,757 |     | $    | 27,909 |     | $    | 26,614 |
+| Accumulated Depreciation:                           |     |      |         |     |      |        |     |      |        |
+| Balance, beginning of period                        |     | $    |  -9,639 |     | $    | -9,089 |     | $    | -8,095 |
+| Additions (depreciation expense)                    |     |      |  -1,464 |     |      | -1,413 |     |      | -1,317 |
+| Disposals                                           |     |      |     333 |     |      |    317 |     |      |    413 |
+| Impairment charges(1)                               |     |      |      57 |     |      |    186 |     |      |      — |
+| Foreign currency translation adjustments and others |     |      |    -457 |     |      |    360 |     |      |    -90 |

@@ -1,0 +1,16 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+Trading limits on quantitative risk measures, including VaR, are independently set by Global Markets Risk Management and reviewed on a regular basis so that trading limits remain relevant and within our overall risk appetite for market risks. Trading limits are reviewed in the context of market liquidity, volatility and strategic business priorities. Trading limits are set at both a granular level to allow for extensive coverage of risks as well as at aggregated portfolios to account for correlations among risk factors. All trading limits are approved at least annually. Approved trading limits are stored and tracked in a centralized limits management system. Trading limit excesses are communicated to management for review. Certain quantitative market risk measures and corresponding limits have been identified as critical in the Corporation’s Risk Appetite Statement. These risk appetite limits are reported on a daily basis and are approved at least annually by the ERC and the Board.
+
+In periods of market stress, Global Markets senior leadership communicates daily to discuss losses, key risk positions and any limit excesses. As a result of this process, the businesses may selectively reduce risk.
+
+Table 42 presents the total market-based portfolio VaR, which is the combination of the total trading positions portfolio and the fair value option portfolio. Prior to the first quarter of 2025, the Corporation presented its VaR using a total market-based portfolio VaR, which was primarily a combination of our total covered positions and certain less liquid trading positions. An insignificant amount of banking book positions was included in these portfolios. Beginning in the first quarter of 2025, the VaR amounts for all periods presented in Table 42 and Table 43 exclude those banking book positions and include only the financial instruments used in the Corporation’s market risk management of its trading portfolios.
+
+In addition, Table 42 presents our fair value option portfolio, which includes substantially all of the funded and unfunded exposures for which we elect the fair value option, and their corresponding hedges. Additionally, market risk VaR for trading activities, as presented in Table 42, differs from VaR used for regulatory capital calculations due to the holding period used.
+
+#### Bank of America76
+{78}------------------------------------------------
+
+The holding period for VaR used for regulatory capital calculations is 10 days, while for the market risk VaR presented below, it is one day. Both measures utilize the same process and methodology.
+
+The total market-based portfolio VaR results in Table 42 include market risk to which we are exposed from all business segments’ trading activities, which exclude credit valuation

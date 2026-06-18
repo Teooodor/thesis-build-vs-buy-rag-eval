@@ -1,0 +1,18 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+The fair value of each option award is estimated on the date of grant using the Black-Scholes option valuation model. The model incorporated the following weighted average assumptions:
+
+|                          |     | For the Years Ended December 31, |   |   |     |      |      |      |     |      |      |      |
+|                          |     |                             2025 |   |   |     | 2024 |      |      |     | 2023 |      |      |
+| Expected volatility      |     |                                  | — | % |     |      | 52.1 |    % |     |      | 50.2 |    % |
+| Expected term (in years) |     |                                  |   | — |     |      |      | 6.25 |     |      |      | 6.23 |
+| Risk-free interest rate  |     |                                  | — | % |     |      |  4.3 |    % |     |      |  3.6 |    % |
+| Expected dividends       |     |                                  | — | % |     |      |    — |    % |     |      |    — |    % |
+
+Expected volatility is based on the historical volatility of the Company’s stock price. The expected term represents the period of time that options granted are expected to be outstanding. The risk-free interest rate is based on the U.S. Treasury yield curve for the periods equal to the expected term of the options in effect at the time of grant. The Company has not declared or paid any dividends on its common stock and does not anticipate paying any dividends in the foreseeable future.
+
+There were nostock options granted during the year ended December 31, 2025. The weighted average grant-date fair value of stock options granted during the years ended December 31, 2024 and 2023 was $ 164.47and $ 156.11, respectively. The total intrinsic value of options exercised during the years ended December 31, 2025, 2024 and 2023 was $ 54.5million, $ 113.3million and $ 89.8million, respectively.
+
+<div align='center'>F-35</div>
+
+{86}------------------------------------------------

@@ -1,0 +1,16 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+We use spot rates, forward points, yield curves and discount factors imported from third-party sources to measure the value of our covered positions, and we use such values to mark our covered positions to market on a daily basis. These values are subject to separate validation by us in order to evaluate reasonableness and consistency with market experience. The mark-to-market gain or loss on spot transactions is calculated by applying the spot rate to the foreign currency principal and comparing the resultant base currency amount to the original transaction principal. The mark-to-market gain or loss on a forward foreign exchange contract or forward cash flow contract is determined as the difference between the life-to-date (historical) value of the cash flow and the value of the cash flow at the inception of the transaction. The mark-to-market gain or loss on interest rate swaps is determined by discounting the future cash flows from each leg of the swap transaction.
+
+#### Value-at-Risk and Stressed VaR
+We use a variety of risk measurement tools and methodologies, including VaR, which is an estimate of potential loss for a given period within a stated statistical confidence interval. We use a risk measurement methodology to measure trading-related VaR daily. We have adopted standards for measuring trading-related VaR, and we maintain regulatory capital for market risk associated with our trading activities in conformity with currently applicable bank regulatory market risk requirements.
+
+We utilize an internal VaR model to calculate our regulatory market risk capital requirements. We use a historical simulation model to calculate daily VaR- and stressed VaR-based measures for our covered positions in conformity with regulatory requirements. Our VaR model seeks to capture identified material risk factors associated with our covered positions, including risks arising from market movements such as changes in foreign exchange rates, interest rates and option-implied volatilities.
+
+We have adopted standards and guidelines to value our covered positions which govern our VaR- and stressed VaR-based measures. Our regulatory VaR-based measure is calculated based on historical volatilities of market risk factors during a two-year
+
+State Street Corporation | 96
+
+{96}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION

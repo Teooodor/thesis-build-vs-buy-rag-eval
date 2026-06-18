@@ -1,0 +1,19 @@
+[Company: HALLIBURTON CO | Ticker: HAL | Filing: 10-K]
+
+Item 1(b). Unresolved Staff Comments.
+
+None.
+
+**Item 1(c). Cybersecurity .**
+
+We maintain a cyber risk management program designed to identify, assess, manage, mitigate, and respond to
+
+cybersecurity threats . An analysis of the impact, likelihood, and management preparedness of cybersecurity threats to our strategic priorities is integrated into our enterprise risk management program and enterprise risk assessment process. This provides cross-functional and geographical visibility, as well as executive leadership oversight, to address and mitigate associated risks. We engage our internal information technology (IT) audit group to audit our information security programs, and the results are reported to our executive management and the Audit Committee of our Board of Directors. We also engage third party firms to identify, assess, and manage cybersecurity risks in alignment with cybersecurity standards, including the National Institute of Standards and Technology (NIST) Cyber Security Framework, NIST 800-53, NIST 800-82, and International Electrotechnical Commission 62443. In managing material risks from cybersecurity threats, we require a security and technical architecture review for all new software and applications, and for all changes to the underlying IT infrastructure that manages, processes, stores, or transmits our data or data of our customers, vendors, suppliers, joint ventures, or employees. Any deviations from our policies and standards are assessed by our IT & Information Security Governance processes . Any critical and high-risk levels that are identified are then documented and reported to relevant key stakeholders. Our policies and procedures also address the oversight, identification, and mitigation of cybersecurity risks associated with our use of third-party service providers. Our policy requires that each third-party service provider go through a mandatory IT & Information Security Governance processes review and obtain formal approval from our IT & Information Security Governance groups before it can be used.
+
+We have an Incident Response Plan that defines and documents procedures for assessing, identifying, and managing a
+
+cybersecurity incident. In the event there is a cyber security incident, an Incident Response Team will assess the cybersecurity incident’s impact as the basis for assigning a preliminary severity rating. This team then provides the Chief Information Security Officer (CISO) with a summary and preliminary severity rating and the CISO subsequently notifies the Chief
+
+Information Officer (CIO) as appropriate. The CISO and CIO will assess situational information and business impact to finalize
+
+the severity rating. The CISO is then responsible for communicating incidents to other members of management as appropriate.

@@ -1,0 +1,34 @@
+[Company: Seagate Technology Holdings plc | Ticker: STX | Filing: 10-K]
+
+Disk drives that we manufacture are commonly differentiated by the following key characteristics:
+
+• Input/output operations per second (“IOPS”), commonly expressed in megabytes per second, which is the maximum number of reads and writes to a storage location;
+
+• Storage capacity, commonly expressed in TB, which is the amount of data that can be stored on the disk drive;
+
+• Areal density, which is a measurement of the storage capacity per square inch on the recording surface of a disk (also known as platter);
+
+<div align='center'>6</div>
+
+{6}------------------------------------------------
+
+• Spindle rotation speed, commonly expressed in revolutions per minute (“RPM”), which has an effect on speed of access to data;
+
+• Interface transfer rate, commonly expressed in megabytes per second, which is the rate at which data moves between the disk drive and the computer controller;
+
+• Average seek time, commonly expressed in milliseconds, which is the time needed to position the heads over a selected track on the disk surface;
+
+• Data transfer rate, commonly expressed in megabytes per second, which is the rate at which data is transferred to and from the disk drive;
+
+• Product quality and reliability, commonly expressed in annualized return rates; and
+
+• Energy efficiency, commonly measured by the power output such as energy per TB necessary to operate the disk drive.
+
+The total storage capacity of a disk drive is determined by the size and number of disks it contains as well as the areal density capability of these disks.
+
+We also offer SSDs as part of our storage solutions portfolio. Our portfolio includes devices with SATA, SAS and NVMe interfaces. The SSDs differ from HDDs in that they are without mechanical parts.
+
+SSDs store data on NAND flash memory cells, or metal-oxide semiconductor transistors using a charge on a capacitor to represent a binary digit. SSD technology offers fast access to data and robust performance. SSDs complement hyperscale applications, high-density data centers, cloud environments and web servers. They are also used in mission-critical enterprise applications, consumer, gaming and NAS applications.
+
+#### Manufacturing
+We primarily design and manufacture our own read/write heads and recording media, which are critical technologies for disk drives. This integrated approach enables us to lower costs and to improve the functionality of components so that they work together efficiently.

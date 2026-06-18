@@ -1,0 +1,26 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+{288}------------------------------------------------
+
+Index to Financial Statements
+
+#### COMBINED NOTES TO FINANCIAL STATEMENTS
+At December 31, 2025, the following interest rate derivatives were outstanding:
+
+|                                    |     | Notional     
+ Amount       |       |     | Weighted Average   
+ Interest Rate Paid |     | Interest 
+ Rate     
+ Received |     | Hedge        
+ Maturity     
+ Date         |     | Fair Value        
+ Gain (Loss) at    
+ December 31, 2025 |      |
+|:-----------------------------------|:----|:-------------|------:|:----|:-------------------|:----|:---------|:----|:-------------|:----|:------------------|-----:|
+|                                    |     | -in millions |       |     |                    |     |          |     |              |     | -in millions      |      |
+| Fair Value Hedges of Existing Debt |     |              |       |     |                    |     |          |     |              |     |                   |      |
+| Southern Company parent            |     | $            |   400 |     | 1-day SOFR +0.80%  |     | 1.75%    |     | March 2028   |     | $                 |  -24 |
+| Southern Company parent            |     |              | 1,000 |     | 1-day SOFR +2.48%  |     | 3.70%    |     | April 2030   |     |                   |  -95 |
+| Southern Company parent            |     |              |   565 |     | 1-day SOFR +1.56%  |     | 6.50%    |     | March 2045   |     |                   |   -1 |
+| Southern Company Gas               |     |              |   500 |     | 1-day SOFR +0.49%  |     | 1.75%    |     | January 2031 |     |                   |  -59 |
+| Southern Company                   |     | $            | 2,465 |     |                    |     |          |     |              |     | $                 | -179 |

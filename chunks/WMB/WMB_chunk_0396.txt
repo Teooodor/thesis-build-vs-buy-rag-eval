@@ -1,0 +1,24 @@
+[Company: WILLIAMS COMPANIES, INC. | Ticker: WMB | Filing: 10-K]
+
+Williams experiences significant earnings volatility from the fair value accounting required for the derivatives used to hedge a portion of the economic value of the underlying transportation and storage capacity portfolios as well as upstream-related production. However, the unrealized fair value measurement gains and losses on the derivatives are generally offset by valuation changes in the economic value of the underlying production or transportation and storage capacity contracts, which are not recognized until the underlying transaction occurs.
+
+Volumes
+
+At December 31, 2025, the notional volume of the net long (short) positions for Williams’ commodity derivative contracts were as follows:
+
+|                                 |     | Commodity           |     | Unit of Measure |     | Net Long (Short) Position |     |               |
+| Index Risk                      |     | Natural Gas         |     | MMBtu           |     |                           |     | 1,110,264,783 |
+| Central Hub Risk - Henry Hub    |     | Natural Gas         |     | MMBtu           |     |                           |     |   -10,941,340 |
+| Basis Risk                      |     | Natural Gas         |     | MMBtu           |     |                           |     |   502,600,784 |
+| Central Hub Risk - Mont Belvieu |     | Natural Gas Liquids |     | Barrels         |     |                           |     |      -456,000 |
+| Basis Risk                      |     | Natural Gas Liquids |     | Barrels         |     |                           |     |        50,000 |
+
+<div align='center'>179</div>
+
+{182}------------------------------------------------
+
+Notes (Continued)
+
+Financial Statement Presentation
+
+The fair value of commodity derivatives, which are not designated as hedging instruments for accounting purposes, is reflected as follows:

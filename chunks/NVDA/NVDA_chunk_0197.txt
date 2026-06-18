@@ -1,0 +1,18 @@
+[Company: NVIDIA CORP | Ticker: NVDA | Filing: 10-K]
+
+Revenue by geographic area is based upon the location of the customers’ headquarters. The end customer and shipping location may be different from our customers' headquarters location.
+
+|                                                                   |     | Year Ended   | Jan 25, 2026 |     |   | Jan 26, 2025 |     |   | Jan 28, 2024 |
+|:------------------------------------------------------------------|:----|:-------------|-------------:|:----|:--|-------------:|:----|:--|-------------:|
+| Geographic Revenue based upon Customer Headquarters Location (1): |     | -In millions |              |     |   |              |     |   |              |
+| United States                                                     |     | $            |      149,617 |     | $ |       77,482 |     | $ |       31,533 |
+| Taiwan (2)                                                        |     |              |       42,345 |     |   |       23,600 |     |   |       14,912 |
+| China (including Hong Kong)                                       |     |              |       19,677 |     |   |       25,048 |     |   |       12,330 |
+| Other                                                             |     |              |        4,299 |     |   |        4,367 |     |   |        2,147 |
+| Total revenue                                                     |     | $            |      215,938 |     | $ |      130,497 |     | $ |       60,922 |
+
+(1) In the third quarter of fiscal year 2026, we changed to revenue based upon the location of our customers’ headquarters as we believe it provides a better representation of the geographic profile of our revenue. Prior period information has been recast to reflect this change.
+
+(2) In fiscal year 2026, we estimate 76% of Data Center revenue from Taiwan-headquartered customers was attributed to end customers based in the United States and Europe.
+
+Revenue from sales to customers headquartered outside of the United States accounted for 31%, 41%, and 48% of total revenue for fiscal years 2026, 2025, and 2024, respectively. The increase in revenue to the United States for fiscal years 2026 and 2025 was primarily due to higher U.S.-based Compute & Networking segment demand.

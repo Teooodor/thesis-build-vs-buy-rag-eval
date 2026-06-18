@@ -1,0 +1,16 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+| Deferred Tax Assets and Liabilities of the Consolidated Funds 
+ Deferred tax assets                                           |     | As of December 31, 
+ 2025               |         |     | 2024 |         |
+|:--------------------------------------------------------------|:----|:-------------------|--------:|:----|:-----|--------:|
+| Net operating losses                                          |     | $                  |   9,295 |     | $    |   7,932 |
+| Total gross deferred tax assets                               |     |                    |   9,295 |     |      |   7,932 |
+| Valuation allowance                                           |     |                    |    -279 |     |      |  -1,229 |
+| Total net deferred tax assets                                 |     |                    |   9,016 |     |      |   6,703 |
+| Deferred tax liabilities                                      |     |                    |         |     |      |         |
+| Investments in partnerships                                   |     |                    | -23,984 |     |      | -15,108 |
+| Total deferred tax liabilities                                |     |                    | -23,984 |     |      | -15,108 |
+| Deferred tax liabilities, net                                 |     | $                  | -14,968 |     | $    |  -8,405 |
+
+In assessing the realizability of deferred tax assets, the Company considers whether it is probable that some or all of the deferred tax assets will not be realized. In determining whether the deferred taxes are realizable, the Company considers the period of expiration of the tax asset, historical and projected taxable income, and tax liabilities for the tax jurisdiction in which the tax asset is located. Valuation allowances are provided to reduce the amounts of deferred tax assets to an amount that is more likely than not to be realized based on an assessment of positive and negative evidence, including estimates of future taxable income necessary to realize future deductible amounts.

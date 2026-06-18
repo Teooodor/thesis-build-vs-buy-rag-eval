@@ -1,0 +1,20 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+{119}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+The table below presents our average daily VaR.
+
+| $ in millions          |     | Year Ended December |     |   |     | 2025 |   |     | 2024 |
+|:-----------------------|:----|:--------------------|:----|:--|----:|:-----|:--|----:|:-----|
+| Categories             |     |                     |     |   |     |      |   |     |      |
+| Interest rates         |     |                     |     | $ |  70 |      | $ |  81 |      |
+| Equity prices          |     |                     |     |   |  47 |      |   |  37 |      |
+| Currency rates         |     |                     |     |   |  24 |      |   |  26 |      |
+| Commodity prices       |     |                     |     |   |  17 |      |   |  19 |      |
+| Diversification effect |     |                     |     |   | -68 |      |   | -71 |      |
+| Total                  |     |                     |     | $ |  90 |      | $ |  92 |      |
+
+Our average daily VaR decreased to $90 million for 2025 from $92 million for 2024, due to lower levels of volatility. The total decrease was driven by decreases in the interest rates, currency rates and commodity prices categories, partially offset by an increase in the equity prices category and a decrease in the diversification effect. The table below presents our period-end VaR.

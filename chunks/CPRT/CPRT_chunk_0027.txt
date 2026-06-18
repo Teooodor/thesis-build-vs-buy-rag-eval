@@ -1,0 +1,17 @@
+[Company: COPART INC | Ticker: CPRT | Filing: 10-K]
+
+#### Competition
+We face significant competition from other remarketers of both salvage and non-salvage vehicles. Against these other vehicle remarketers, we face competition for long-term contractual commitments and various supply agreements with sellers, in addition to competition for the acquisition of vehicle storage facilities. We believe our principal competitors include vehicle auction and sales companies and vehicle dismantlers. These national, regional, and local competitors may have established relationships with vehicle sellers and buyers and may have financial resources that are greater than ours. The largest national or regional vehicle auctioneers in the U.S. include RB Global (including its subsidiary Insurance Auto Auctions, Inc.), Carvana, Openlane, Manheim, Inc. and ACV Auctions Inc. The largest national dismantler in the U.S. is LKQ Corporation (“LKQ”). LKQ, in addition to trade groups of dismantlers such as the American Recycling Association, United Recyclers Group LLC and other regional and local dismantlers, may purchase salvage vehicles directly from insurance companies, thereby bypassing vehicle remarketing companies like Copart entirely. In our International markets, our principal competitors are vehicle auction and sales companies, vehicle dismantlers, and privately-held independent remarketers.
+
+#### Management Information Systems
+Our primary management information system runs on a platform called G2, an integrated mesh of proprietary, distributed systems that is based on services architecture and open standards. A portion of the functionality still resides in the legacy system called CAS.
+
+<div align='center'>11</div>
+
+{13}------------------------------------------------
+
+Table of Contents
+
+Employees from various facilities, support centers and offices around the world access the G2 platform to perform various activities like take pictures, receive vehicles, inventory vehicles, process titles, accept payments, etc. Members access the G2 Platform to search for, view, bid and pay for the vehicles. Sellers integrate their systems with Copart’s G2 Platform via B2B Application Programming Interface “APIs”. They also access G2 to assign vehicles, monitor the progression of a vehicle through the lot processing lifecycle, approve charges or bids and make and receive payments.
+
+We have invested in multiple co-located data centers around the world and multiple cloud platforms to create a hybrid infrastructure that provides redundancy and is designed to run continuously, even in the event of an emergency. All our facilities, offices and employees connect to our servers through the internet using publicly available multiple networks, designed to provide redundancy.

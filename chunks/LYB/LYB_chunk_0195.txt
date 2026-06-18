@@ -1,0 +1,20 @@
+[Company: LyondellBasell Industries N.V. | Ticker: LYB | Filing: 10-K]
+
+| Millions of dollars                   |     | Fair Value        
+ December 31, 2025 |     |     | December 31, 2024 |     |     | Balance Sheet Classification              |
+|:--------------------------------------|:----|:------------------|----:|:----|:------------------|----:|:----|:------------------------------------------|
+| Assets—                               |     |                   |     |     |                   |     |     |                                           |
+| Derivatives designated as hedges:     |     |                   |     |     |                   |     |     |                                           |
+| Commodities                           |     | $                 |   — |     | $                 |  14 |     | Prepaid expenses and other current assets |
+| Commodities                           |     |                   |   4 |     |                   |   7 |     | Other assets                              |
+| Foreign currency                      |     |                   |  19 |     |                   | 146 |     | Prepaid expenses and other current assets |
+| Foreign currency                      |     |                   |   — |     |                   |  66 |     | Other assets                              |
+| Interest rates                        |     |                   |  16 |     |                   |  16 |     | Prepaid expenses and other current assets |
+| Derivatives not designated as hedges: |     |                   |     |     |                   |     |     |                                           |
+| Commodities                           |     |                   |   5 |     |                   |  18 |     | Prepaid expenses and other current assets |
+| Commodities                           |     |                   |   — |     |                   |   2 |     | Other assets                              |
+| Foreign currency                      |     |                   |   — |     |                   |  16 |     | Prepaid expenses and other current assets |
+| Total                                 |     | $                 |  44 |     | $                 | 285 |     |                                           |
+| Liabilities—                          |     |                   |     |     |                   |     |     |                                           |
+| Derivatives designated as hedges:     |     |                   |     |     |                   |     |     |                                           |
+| Commodities                           |     | $                 |  33 |     | $                 |  14 |     | Accrued and other current liabilities     |

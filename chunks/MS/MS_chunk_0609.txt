@@ -1,0 +1,9 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| OCI Activity              |     |                              |   -324 |     |                |    561 |     |                   |   -3 |     |     |   -572 |     |                  | -75 |     |       |   -413 |
+| Reclassified to Earnings: |     |                              |        |     |                |        |     |                   |      |     |     |        |     |                  |     |     |       |        |
+| Pre-tax Reclass           |     |                              |      — |     |                |    -52 |     |                   |   20 |     |     |     27 |     |                  |  32 |     |       |     27 |
+| Tax effect                |     |                              |      — |     |                |     12 |     |                   |   -5 |     |     |     -6 |     |                  |  -8 |     |       |     -7 |
+| Reclass. After-tax        |     |                              |      — |     |                |    -40 |     |                   |   15 |     |     |     21 |     |                  |  24 |     |       |     20 |
+| Net OCI Activity          |     |                              |   -324 |     |                |    521 |     |                   |   12 |     |     |   -551 |     |                  | -51 |     |       |   -393 |
+| Ending Balance            |     | $                            | -1,477 |     | $              | -2,573 |     | $                 | -583 |     | $   | -2,146 |     | $                | -35 |     | $     | -6,814 |

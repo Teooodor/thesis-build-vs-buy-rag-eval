@@ -1,0 +1,15 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+| Shares Sold      |     | Initial Forward 
+ Price Per Share |     | To be Settled On or 
+ Before              |     |     Forward Price 
+ Per Share Settled |     | Shares Issued to 
+           Settle |     | Settlement Date  |
+| Sold during 2024 |     |                 |     |                     |     |                   |     |                  |     |                  |
+| 1,000,000        |     |        $86.5645 |     | December 31, 2025   |     |          $86.8151 |     |        1,000,000 |     | December 3, 2025 |
+| 1,000,000        |     |        $87.9658 |     | December 31, 2025   |     |          $88.1348 |     |        1,000,000 |     | December 3, 2025 |
+| 143,920          |     |        $83.3293 |     | December 31, 2025   |     |          $83.0276 |     |          143,920 |     | December 3, 2025 |
+| Sold during 2025 |     |                 |     |                     |     |                   |     |                  |     |                  |
+| 292,694          |     |        $83.3293 |     | December 31, 2025   |     |          $83.0276 |     |          292,694 |     | December 3, 2025 |
+| 563,386          |     |        $87.9027 |     | December 31, 2025   |     |          $88.0621 |     |          563,386 |     | December 3, 2025 |
+| 1,000,000        |     |        $88.7502 |     | June 30, 2026       |     |          $88.8612 |     |        1,000,000 |     | December 3, 2025 |

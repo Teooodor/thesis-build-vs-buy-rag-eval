@@ -1,0 +1,17 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+| Overview and Our Strategy |     | 3 |
+
+{5}------------------------------------------------
+
+Our Priorities
+
+| Transforming Our Culture |
+
+We are undertaking an enterprise-wide cultural transformation aimed at reestablishing engineering excellence, developing a customer-centric mindset, prioritizing decisive action and disciplined execution and restoring strong financial management. In 2025, we simplified our organizational structure, reduced management layers and empowered technical teams to accelerate decision-making and innovation. These changes are intended to increase transparency and accountability, improve operational efficiency, reduce barriers to collaboration and product development and lower expenses.
+
+We also implemented a disciplined financial approach to support our strategic priorities. We are better aligning capital investments with business objectives and customer demand signals, and we continued to monetize non-core assets. These actions are designed to shift us toward a more agile and focused operating model, improve resource allocation and support long-term value creation for customers, partners and stockholders. While our cultural transformation is ongoing, we believe these changes represent foundational steps to position us for sustained performance and competitiveness.
+
+| Revitalizing the x86 Ecosystem |
+
+Our x86 architecture and related CPU offerings have served as a foundational computing platform for over four decades, supporting a broad range of client and data center applications and enabling a heterogeneous environment from which a deep and extensive software ecosystem has developed. The widespread adoption of our x86 architecture and related CPU offerings and established software ecosystem continues to provide interoperability and performance across diverse workloads. We remain focused on adapting and advancing our x86 product portfolio to meet evolving market needs, including those driven by inference AI, agentic AI and physical AI. In 2025, we introduced new x86 solutions tailored to client and data center platforms, including our next generation client CPU code named Panther Lake, which is designed to combine improved power efficiency and performance to support next-generation AI-enabled workloads at the edge. We also announced a strategic partnership with NVIDIA to co-develop custom client and data center products combining our x86 CPU technologies with NVIDIA's AI and accelerated computing capabilities. The collaboration is intended to jointly develop multiple generations of products for hyperscale, enterprise and consumer markets based on the x86 architecture.

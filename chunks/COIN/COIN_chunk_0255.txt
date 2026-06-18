@@ -1,0 +1,16 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+### Notes to Consolidated Financial Statements
+|                                                    |     | Year Ended December 31, 2023 |          |     |            |          |     |             |          |
+|:---------------------------------------------------|:----|:-----------------------------|---------:|:----|:-----------|---------:|:----|:------------|---------:|
+|                                                    |     | Previously Reported          |          |     | Adjustment |          |     | As Adjusted |          |
+| Gains on crypto assets held, net (pre ASU 2023-08) |     | $                            | -145,594 |     | $          |   27,944 |     | $           | -117,650 |
+| Changes in operating assets and liabilities        |     |                              |  326,206 |     |            | -277,554 |     |             |   48,652 |
+| Loans originated                                   |     |                              | -586,691 |     |            | -336,645 |     |             | -923,336 |
+| Proceeds from repayment of loans                   |     |                              |  513,698 |     |            |  133,750 |     |             |  647,448 |
+| Assets pledged as collateral                       |     |                              |  -27,899 |     |            | -131,936 |     |             | -159,835 |
+| Return of assets pledged as collateral             |     |                              |   68,338 |     |            |  127,690 |     |             |  196,028 |
+| Purchase of investments                            |     |                              |  -11,822 |     |            |   -7,013 |     |             |  -18,835 |
+| Dispositions of investments                        |     |                              |    3,430 |     |            |      113 |     |             |    3,543 |
+| Purchase of crypto assets held (pre ASU 2023-08)   |     |                              | -277,367 |     |            |   -2,501 |     |             | -279,868 |
+| Sale of crypto assets held (pre ASU 2023-08)       |     |                              |  461,325 |     |            |    4,974 |     |             |  466,299 |

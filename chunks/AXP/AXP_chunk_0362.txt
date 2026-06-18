@@ -1,0 +1,23 @@
+[Company: AMERICAN EXPRESS CO | Ticker: AXP | Filing: 10-K]
+
+Within Level 3 of the fair value hierarchy are our holdings of debt securities issued by Community Development Financial Institutions. We take the carrying value for these investment securities to be a reasonable proxy for their fair value unless we determine, based on our internal credit model, that there are indicators that the contractual cash flows will not be received in full.
+
+Derivative Financial Instruments
+
+The fair value of our Level 2 derivative financial instruments is estimated by using third-party pricing models, where the inputs to those models are readily observable from active markets. The pricing models used are consistently applied and reflect the contractual terms of the derivatives as described below. We reaffirm our understanding of the valuation techniques at least annually and validate the valuation output on a quarterly basis.
+
+The fair value of our interest rate swaps is determined based on a discounted cash flow method using the following significant inputs: the contractual terms of the swap such as the notional amount, fixed coupon rate, floating coupon rate and tenor, as well as discount rates consistent with the underlying economic factors of the currency in which the cash flows are denominated.
+
+The fair value of foreign exchange forward contracts is determined based on a discounted cash flow method using the following significant inputs: the contractual terms of the forward contracts such as the notional amount, maturity dates and contract rate, as well as relevant foreign currency forward curves, and discount rates consistent with the underlying economic factors of the currency in which the cash flows are denominated.
+
+Our Level 3 derivative financial instrument represents an embedded derivative in the form of C Ordinary Shares of GBT JerseyCo Limited. The fair valuation is performed by an independent third party using a Monte Carlo Simulation technique that models a range of probable future stock prices using the following significant inputs: term of the earnout, initial stock price, annual expected volatility of the common stock over the expected term, annual risk-neutral rate of return over the contractual term and dividend yield, which is further reviewed by management.
+
+Credit valuation adjustments are necessary when the market parameters, such as a benchmark curve, used to value derivatives are not indicative of our credit quality or that of our counterparties. We consider the counterparty credit risk by applying an observable forecasted default rate to the current exposure. Refer to Note 13 for additional information on derivative financial instruments.
+
+<div align='center'>135</div>
+
+{138}------------------------------------------------
+
+Table of Contents
+
+FINANCIAL ASSETS AND FINANCIAL LIABILITIES CARRIED AT OTHER THAN FAIR VALUE

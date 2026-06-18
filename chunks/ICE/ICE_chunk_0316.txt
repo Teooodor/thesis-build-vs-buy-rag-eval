@@ -1,0 +1,17 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+The amounts that Members are required to maintain are determined by proprietary risk models established by each ICE Clearing House and reviewed by the relevant regulators, independent model validators, risk committees and the boards of directors of the respective ICE Clearing House. The amounts required may fluctuate over time. Each of the ICE Clearing Houses is a separate legal entity and is not subject to the liabilities of the others, or the obligations of Members of the other ICE Clearing Houses.
+
+Should a particular Member fail to deposit its original margin or fail to make a variation margin payment, when and as required, the relevant ICE Clearing House may liquidate or hedge the defaulting Member's open positions and use their original margin and guaranty fund deposits to pay any amount owed. In the event that the defaulting Member's deposits are not sufficient to pay the amount owed in full, the ICE Clearing Houses will first use their respective contributions to the guaranty fund, often referred to as Skin In The Game, or SITG, to pay any remaining amount owed. In the event that the SITG is not sufficient, the ICE Clearing Houses may utilize the respective guaranty fund deposits and default insurance or collect limited additional funds from their respective non-defaulting Members on a pro-rata basis to pay any remaining amount owed.
+
+As of December 31, 2025 and 2024, the ICE Clearing Houses had received or had been pledged $ 170.1billion and $ 173.1billion, respectively, in cash and non-cash collateral in original margin and guaranty fund deposits to cover price movements of underlying contracts for both periods.
+
+Guaranty Funds and ICE Contribution
+
+As described above, mechanisms have been created, called guaranty funds, to provide partial protection in the event of a Member default. With the exception of ICE NGX, each of the ICE Clearing Houses requires that each Member make deposits into a guaranty fund.
+
+In addition, we have contributed our own capital that could be used if a defaulting Member’s original margin and guaranty fund deposits are insufficient. Such amounts are recorded as long-term restricted cash and cash equivalents and long-term restricted investments in our balance sheets and are as follows (in millions):
+
+<div align='center'>129</div>
+
+{131}------------------------------------------------

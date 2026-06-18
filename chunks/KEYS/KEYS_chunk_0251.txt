@@ -1,0 +1,23 @@
+[Company: Keysight Technologies, Inc. | Ticker: KEYS | Filing: 10-K]
+
+Assumptions used to calculate the net periodic benefit cost (benefit) were as follows:
+
+|                                                            |     | Year Ended October 31, 
+                   2025 |     |       2024 |
+|:-----------------------------------------------------------|:----|-----------------------:|:----|-----------:|
+| U.S. Defined Benefit Plans:                                |     |                        |     |            |
+| Discount rate                                              |     |                  5.50% |     |      6.50% |
+| Average increase in compensation levels                    |     |                  3.50% |     |      3.50% |
+| Expected long-term return on assets                        |     |                  7.50% |     |      8.00% |
+| Non-U.S. Defined Benefit Plans:                            |     |                        |     |            |
+| Discount rate                                              |     |             2.30-5.07% |     | 2.50-5.35% |
+| Average increase in compensation levels                    |     |             2.50-3.00% |     | 2.50-3.00% |
+| Expected long-term return on assets                        |     |             4.64-7.00% |     | 4.73-7.00% |
+| U.S. Post-Retirement Benefits Plan:                        |     |                        |     |            |
+| Discount rate                                              |     |                  5.50% |     |      6.50% |
+| Expected long-term return on assets                        |     |                  7.75% |     |      8.00% |
+| Current medical cost trend rate                            |     |                  6.00% |     |      6.50% |
+| Ultimate medical cost trend rate                           |     |                  4.75% |     |      4.75% |
+| Medical cost trend rate decreases to ultimate rate in year |     |                   2029 |     |       2029 |
+
+Assumptions used to calculate the benefit obligation as of October 31, 2025 and 2024 were as follows:

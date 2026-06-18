@@ -1,0 +1,17 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+See Note 15 — Derivative Financial Instruments for additional information on derivatives.
+
+The following table presents the significant inputs to the forward curve used to value these positions:
+
+|                                           | Type of trade |   | Fair Value as of December 31, 2025 |     |   | Fair Value as of December 31, 2024 |     |                      | Valuation Technique |                       | Unobservable Input |               | 2025 Range & Arithmetic Average |       |     |             | 2024 Range & Arithmetic Average |       |
+|:------------------------------------------|:--------------|:--|-----------------------------------:|:----|:--|-----------------------------------:|:----|:---------------------|:--------------------|:----------------------|:-------------------|:--------------|:--------------------------------|------:|:----|:------------|:--------------------------------|------:|
+| Level 3 Derivatives—Economic hedges(a)(b) |               | $ |                               -232 |     | $ |                               -137 |     | Discounted Cash Flow |                     | Forward power price   |                    | $1.89- $154   |                                 |   $52 |     | $2.57- $140 |                                 |   $49 |
+|                                           |               |   |                                    |     |   |                                    |     |                      |                     | Forward gas price     |                    | $(0.46) - $15 |                                 | $3.52 |     | $2.09- $15  |                                 | $3.68 |
+|                                           |               |   |                                    |     |   |                                    |     | Option Model         |                     | Volatility percentage |                    | 14% -197%     |                                 |   59% |     | 23% -141%   |                                 |   57% |
+
+__________
+
+(a) The valuation techniques, unobservable inputs, ranges, and arithmetic averages are the same for the asset and liability positions.
+
+(b) The fair values do not include cash collateral posted (received) on Level 3 positions of $ 372million and $ 136million as of December 31, 2025 and 2024, respectively.

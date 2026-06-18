@@ -1,0 +1,25 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+The fair value of TBA contracts is estimated using observable prices of similar loan pools that transact in the marketplace, as well as sector curves and benchmarking techniques. Therefore, TBA contracts are classified as Level 2 in the fair value hierarchy given the observable market inputs.
+
+Other contracts consist primarily of interest rate lock commitments, which are valued utilizing loan closing rate assumptions that are internally generated. These assumptions are considered a significant unobservable input and, therefore, interest rate lock commitments are classified as Level 3 in the fair value hierarchy.
+
+Equity Securities, at fair value
+
+The fair value of money market mutual fund investments is determined based on unadjusted quoted market prices and is considered a Level 1 fair value measurement.
+
+Short-Term Investments
+
+Short-term investments include corporate bonds and U.S. Treasury securities managed by the Company’s trading desks. U.S. Treasury securities are classified as Level 1 in the fair value hierarchy as quoted prices in active markets are readily available. The fair value of corporate bonds is estimated using a combination of direct market quotes for a particular bond, or a comparable bond if recent market data is not available, and a discounted cash flow model that incorporates certain credit attributes of the bond issuer. External pricing services are utilized to corroborate the fair value of corporate bonds, which may result in an adjustment to the underlying bond’s valuation if price differences exceed certain thresholds. Corporate bonds are classified as Level 2 in the fair value hierarchy given the observable market inputs utilized to value these instruments. Short-term investments are included in Interest-bearing deposits in banks in the Consolidated Balance Sheets.
+
+| Citizens Financial Group, Inc. | 136 |
+
+{137}------------------------------------------------
+
+Short-Term Borrowed Funds
+
+Short-term borrowed funds include short positions in corporate bonds and equity securities held by the Company’s trading desks. Equity securities are classified as Level 1 in the fair value hierarchy as quoted prices in active markets are readily available. Corporate bonds are classified as Level 2 in the fair value hierarchy. See “Short-term investments” above for more information regarding the valuation techniques utilized to value corporate bonds.
+
+Other Liabilities
+
+Other liabilities include short positions in commercial LHFS managed by the Company’s commercial secondary loan desk and are classified as Level 2 in the fair value hierarchy. See “Commercial Loans Held for Sale” above for more information regarding the valuation techniques utilized to value commercial LHFS.

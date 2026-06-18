@@ -1,0 +1,17 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+Dealer Loans. Ford Credit uses a weighted-average remaining maturity method to estimate the lifetime expected credit loss reserve for dealer loans. The loss model is based on industrywide commercial real estate credit losses, adjusted to factor in the historical credit losses for the dealer loans portfolio. The expected credit loss is calculated under different macroeconomic scenarios that are weighted to provide the total lifetime expected credit loss.
+
+After establishing the collective and specific allowance for credit losses, if management believes the allowance does not reflect all losses inherent in the portfolio due to changes in recent economic trends and conditions, or other relevant forward-looking economic factors, an adjustment is made based on management judgment.
+
+An analysis of the allowance for credit losses related to finance receivables for the years ended December 31 was as follows (in millions):
+
+| Allowance for credit losses |     | 2024     
+ Consumer |      |     | Non-Consumer |    |     | Total |      |
+|:----------------------------|:----|:---------|-----:|:----|:-------------|---:|:----|:------|-----:|
+| Beginning balance           |     | $        |  879 |     | $            |  3 |     | $     |  882 |
+| Charge-offs                 |     |          | -568 |     |              | -7 |     |       | -575 |
+| Recoveries                  |     |          |  160 |     |              |  3 |     |       |  163 |
+| Provision for credit losses |     |          |  412 |     |              |  5 |     |       |  417 |
+| Other (a)                   |     |          |  -23 |     |              |  — |     |       |  -23 |
+| Ending balance              |     | $        |  860 |     | $            |  4 |     | $     |  864 |

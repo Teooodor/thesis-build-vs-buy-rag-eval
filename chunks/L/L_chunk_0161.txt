@@ -1,0 +1,15 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+Various methods are used to project ultimate losses for both long-tail and short-tail exposures.
+
+The paid development method estimates ultimate losses by reviewing paid loss patterns and applying them to accident or policy years with further expected changes in paid losses. Selection of the paid loss pattern may require consideration of several factors including the impact of economic, social and medical inflation on claim costs, the rate at which claims professionals make claim payments and close claims, the impact of judicial decisions, the impact of underwriting changes, the impact of large claim payments and other factors. Claim cost inflation itself may require evaluation of changes in the cost of repairing or replacing property, changes in the cost of medical care, changes in the cost of wage replacement, judicial decisions, legislative changes and other factors. Because this method assumes that losses are paid at a consistent rate, changes in any of these factors can affect the results. Since the method does not rely on case reserves, it is not directly influenced by changes in their adequacy.
+
+For many reserve groups, paid loss data for recent periods may be too immature or erratic for accurate predictions. This situation often exists for long-tail exposures. In addition, changes in the factors described above may result in inconsistent
+
+| 68 |
+
+{68}------------------------------------------------
+
+payment patterns. Finally, estimating the paid loss pattern subsequent to the most mature point available in the data analyzed often involves considerable uncertainty for long-tail products such as workers’ compensation.
+
+The incurred development method is similar to the paid development method, but it uses case incurred losses instead of paid losses. Since the method uses more data (case reserves in addition to paid losses) than the paid development method, the incurred development patterns may be less variable than paid patterns. However, selection of the incurred loss pattern typically requires analysis of all of the same factors described above. In addition, the inclusion of case reserves can lead to distortions if changes in case reserving practices have taken place, and the use of case incurred losses may not eliminate the issues associated with estimating the incurred loss pattern subsequent to the most mature point available.

@@ -1,0 +1,14 @@
+[Company: GoDaddy Inc. | Ticker: GDDY | Filing: 10-K]
+
+|                                                                                   |     | Year Ended December 31, |     |   |    2025 |     |   |    2024 |     |   |    2023 |
+|:----------------------------------------------------------------------------------|:----|:------------------------|:----|:--|--------:|:----|:--|--------:|:----|:--|--------:|
+| Numerator:                                                                        |     |                         |     |   |         |     |   |         |     |   |         |
+| Net income                                                                        |     |                         |     | $ |   875.0 |     | $ |   936.9 |     | $ | 1,375.6 |
+| Less: net income attributable to non-controlling interests                        |     |                         |     |   |       — |     |   |       — |     |   |     0.8 |
+| Net income attributable to GoDaddy Inc.                                           |     |                         |     | $ |   875.0 |     | $ |   936.9 |     | $ | 1,374.8 |
+| Denominator:                                                                      |     |                         |     |   |         |     |   |         |     |   |         |
+| Weighted-average shares of Class A common stock outstanding—basic                 |     |                         |     |   | 138,100 |     |   | 141,250 |     |   | 148,296 |
+| Effect of dilutive securities:                                                    |     |                         |     |   |         |     |   |         |     |   |         |
+| Class B common stock                                                              |     |                         |     |   |       — |     |   |       — |     |   |     290 |
+| Stock options                                                                     |     |                         |     |   |     326 |     |   |     466 |     |   |     460 |
+| RSUs, PSUs and ESPP shares                                                        |     |                         |     |   |   2,195 |     |   |   3,571 |     |   |   2,406 |

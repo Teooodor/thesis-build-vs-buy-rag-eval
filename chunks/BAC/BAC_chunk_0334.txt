@@ -1,0 +1,10 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+#### Backtesting
+The accuracy of the VaR methodology is evaluated by backtesting, which compares the daily VaR results, utilizing a one-day holding period, against a comparable subset of trading revenue. A backtesting excess occurs when a trading loss exceeds the VaR for the corresponding day. These excesses are evaluated to understand the positions and market moves that produced the trading loss with a goal to help confirm that the VaR methodology accurately represents those losses. We expect the frequency of trading losses in excess of VaR to be in line with the confidence level of the VaR statistic being tested. For example, with a 99 percent confidence level, we expect one trading loss in excess of VaR every 100 days or between two to three trading losses in excess of VaR over the course of a year. The number of backtesting excesses observed can differ from the statistically expected number of excesses if the current level of market volatility is materially different than the level of market volatility that existed during the three years of historical data used in the VaR calculation.
+
+The trading revenue used for backtesting is defined by regulatory agencies in order to most closely align with the VaR component of the regulatory capital calculation. This revenue differs from total trading-related revenue in that it excludes revenue from trading activities that either do not generate market risk or for which the market risk cannot be included in VaR. Some examples of the types of revenue excluded for backtesting are fees, commissions, reserves, net interest income and intra-day trading revenues.
+
+We conduct daily backtesting on the VaR results used for regulatory capital calculations as well as at the level of key legal entities. These results are reported to senior management, who regularly review and evaluate the results of these tests.
+
+During 2025, there were no days where this subset of trading revenue had losses that exceeded our total covered portfolio VaR, utilizing a one-day holding period.

@@ -1,0 +1,24 @@
+[Company: Archer-Daniels-Midland Co | Ticker: ADM | Filing: 10-K]
+
+|                                                               |     | Pension Benefits | December 31 
+        2025 |     |   | December 31 
+        2024 |
+|:--------------------------------------------------------------|:----|:-----------------|------------:|:----|:--|------------:|
+| Change in defined benefit obligations:                        |     |                  |             |     |   |             |
+| Benefit obligation, beginning                                 |     | $                |       1,673 |     | $ |       1,765 |
+| Service cost                                                  |     |                  |          48 |     |   |          46 |
+| Interest cost                                                 |     |                  |          82 |     |   |          79 |
+| Actuarial (gain)                                              |     |                  |         -25 |     |   |        -111 |
+| Employee contributions                                        |     |                  |           4 |     |   |           4 |
+| Benefits paid                                                 |     |                  |         -70 |     |   |         -62 |
+| Plan amendments                                               |     |                  |           — |     |   |           6 |
+| Foreign currency effects and Other                            |     |                  |          44 |     |   |         -54 |
+| Benefit obligation, ending                                    |     | $                |       1,756 |     | $ |       1,673 |
+| Change in defined plan assets                                 |     |                  |             |     |   |             |
+| Fair value of plan assets, beginning                          |     | $                |       1,351 |     | $ |       1,415 |
+| Actual return on plan assets                                  |     |                  |         105 |     |   |           7 |
+| Employer contributions                                        |     |                  |          69 |     |   |          26 |
+| Employee contributions                                        |     |                  |           4 |     |   |           4 |
+| Benefits paid                                                 |     |                  |         -70 |     |   |         -62 |
+| Foreign currency effects and Other                            |     |                  |          16 |     |   |         -39 |
+| Fair value of plan assets, ending                             |     | $                |       1,475 |     | $ |       1,351 |

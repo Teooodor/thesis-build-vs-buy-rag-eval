@@ -1,0 +1,18 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+The following amounts were recorded in Statement 3 related to cumulative basis adjustments for fair value hedges:
+
+| (Millions of dollars)              |     | Years ended December 31,                 
+ Carrying Value of the Hedged Liabilities |  2025 |     |   |  2024 |     | Cumulative Amount of Fair Value Hedging Adjustment Included in the Carrying Value of the Hedged Liabilities | 2025 |     |   | 2024 |
+|:-----------------------------------|:----|:-----------------------------------------|------:|:----|:--|------:|:----|:------------------------------------------------------------------------------------------------------------|-----:|:----|:--|-----:|
+| Long-term debt due within one year |     | $                                        |   602 |     | $ |   483 |     | $                                                                                                           |    3 |     | $ |  -16 |
+| Long-term debt due after one year  |     |                                          | 5,513 |     |   | 5,327 |     |                                                                                                             |  -37 |     |   | -170 |
+| Total                              |     | $                                        | 6,115 |     | $ | 5,810 |     | $                                                                                                           |  -34 |     | $ | -186 |
+
+We enter into International Swaps and Derivatives Association (ISDA) master netting agreements within MP&E and Financial Products that permit the net settlement of amounts owed under their respective derivative contracts. Under these master netting agreements, net settlement generally permits the company or the counterparty to determine the net amount payable for contracts due on the same date and in the same currency for similar types of derivative transactions. The master netting agreements may also provide for net settlement of all outstanding contracts with a counterparty in the case of an event of default or a termination event. Our exposure to credit loss in the event of nonperformance by the counterparties is limited to only those gains that we have recorded, but for which we have not yet received cash payment.
+
+Collateral is typically not required of the counterparties or of our company under the master netting agreements. As of December 31, 2025 and 2024, no cash collateral was received or pledged under the master netting agreements.
+
+<div align='center'>75</div>
+
+{78}------------------------------------------------

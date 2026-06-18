@@ -1,0 +1,19 @@
+[Company: MOODYS CORP /DE/ | Ticker: MCO | Filing: 10-K]
+
+|                                                          |     | Derivative and Non-derivative Instruments 
+ Consolidated Balance Sheet Location       |     | December 31, 2025 |       |     | December 31, 2024 |       |
+|:---------------------------------------------------------|:----|:------------------------------------------|:----|:------------------|------:|:----|:------------------|------:|
+| Assets:                                                  |     |                                           |     |                   |       |     |                   |       |
+| Derivatives designated as accounting hedges:             |     |                                           |     |                   |       |     |                   |       |
+| Cross currency swaps designated as net investment hedges |     | Other assets                              |     | $                 |     — |     | $                 |    58 |
+| Total derivatives designated as accounting hedges        |     |                                           |     |                   |     — |     |                   |    58 |
+| Derivatives not designated as accounting hedges:         |     |                                           |     |                   |       |     |                   |       |
+| FX forwards on certain assets and liabilities            |     | Other current assets                      |     |                   |     9 |     |                   |     — |
+| Total assets                                             |     |                                           |     | $                 |     9 |     | $                 |    58 |
+| Liabilities:                                             |     |                                           |     |                   |       |     |                   |       |
+| Derivatives designated as accounting hedges:             |     |                                           |     |                   |       |     |                   |       |
+| Interest rate swaps designated as fair value hedges      |     | Accounts payable and accrued liabilities  |     | $                 |     — |     | $                 |     3 |
+| Cross currency swaps designated as net investment hedges |     | Other liabilities                         |     |                   |   456 |     |                   |    26 |
+| Interest rate swaps designated as fair value hedges      |     | Other liabilities                         |     |                   |    84 |     |                   |   166 |
+| Total derivatives designated as accounting hedges        |     |                                           |     |                   |   540 |     |                   |   195 |
+| Non-derivatives designated as accounting hedges:         |     |                                           |     |                   |       |     |                   |       |

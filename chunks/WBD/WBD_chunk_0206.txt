@@ -1,0 +1,22 @@
+[Company: Warner Bros. Discovery, Inc. | Ticker: WBD | Filing: 10-K]
+
+The fair value of stock options that have time-based vesting requirements is estimated using the Black-Scholes option-pricing model, and the fair value of stock options that have a market condition is estimated using a Monte Carlo simulation. Because the Black-Scholes option-pricing model and the Monte Carlo simulation require the use of subjective assumptions, changes in these assumptions can materially affect the fair value of awards. For stock options valued using the Black-Scholes option-pricing model, the simplified method is utilized to calculate the expected term, since the Company does not have sufficient historical exercise data to provide a reasonable basis upon which to estimate the expected term. The simplified method considers the period from the date of grant through the mid-point between the vesting date and the end of the contractual term of the award. For stock options valued using the Monte Carlo simulation, the expected term represents the time period covered by the market condition. Expected volatility is based on a combination of implied volatilities from traded options on WBD common stock and historical realized volatility of WBD and peer group common stock. The dividend yield is assumed to be zerobecause the Company has no history of paying cash dividends and no present intention to pay dividends. The risk-free interest rate is based on U.S. Treasury zero-coupon issues with a remaining term equal to the expected term of the award.
+
+ESPP
+
+The ESPP enables eligible employees to purchase shares of WBD common stock through payroll deductions or other permitted means. The Company recognizes the fair value of the discount associated with shares purchased under the ESPP as share-based compensation expense.
+
+<div align='center'>80</div>
+
+{80}------------------------------------------------
+
+#### WARNER BROS. DISCOVERY, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Advertising Costs
+
+Advertising costs are expensed as incurred and are presented in selling, general and administrative expenses.Third-party advertising costs were $ 2,104million, $ 2,152million and $ 2,428million for years ended December 31, 2025, 2024 and 2023, respectively.
+
+Collaborative Arrangements
+
+The Company’s collaborative arrangements primarily relate to arrangements entered into with third parties to jointly finance and distribute certain theatrical and television productions, arrangements entered into with third parties to bundle streaming services, and an arrangement entered into with CBS Broadcasting, Inc. (“CBS”) surrounding the NCAA.

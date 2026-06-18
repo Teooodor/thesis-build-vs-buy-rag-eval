@@ -1,0 +1,18 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+For the 12 months ended December 31, 2025, the Firm posted backtesting gains on 174 of the 259 days, and observed 12 VaR backtesting exceptions, of which four were in the three months ended December 31, 2025. Firmwide backtesting loss days can differ from the loss days for which Fixed Income Markets and Equity Markets posted losses, as disclosed in CIB Markets revenue, as the population of positions which comprise each metric are different and due to the exclusion of certain components of total net revenue in backtesting gains and losses as described above.
+
+The following chart presents the distribution of Firmwide daily backtesting gains and losses for the trailing 12 months and three months ended December 31, 2025. The daily backtesting losses are displayed as a percentage of the corresponding daily Risk Management VaR. The count of days with backtesting losses are shown in aggregate, in fifty percentage point intervals. Backtesting exceptions are displayed within the intervals that are greater than one hundred percent. The results in the chart below differ from the results of backtesting disclosed in the Market Risk section of the Firm’ s B asel III Pillar 3 Regulatory Capital Disclosures reports, which are based on Regulatory VaR applied to the Firm’s covered positions.
+
+<div align='center'>Distribution of Daily Backtesting Gains and Losses</div>
+
+| 138 |     | JPMorgan Chase & Co./2025 Form 10-K |
+
+{140}------------------------------------------------
+
+#### Other risk measures
+
+#### Stress testing
+Along with VaR, stress testing is an important tool used to assess risk. While VaR reflects the risk of loss due to adverse changes in markets using recent historical market behavior, stress testing reflects the risk of loss from hypothetical changes in the value of market risk sensitive positions applied simultaneously. Stress testing measures the Firm’s vulnerability to losses under a range of stressed but possible economic and market scenarios. The results are used to understand the exposures responsible for those potential losses and are measured against limits.
+
+The Firm’s stress framework covers market risk sensitive positions in the LOBs and Corporate. The framework is used to calculate multiple magnitudes of potential stress for both market rallies and market sell-offs, assuming significant changes in market factors such as credit spreads, equity prices, interest rates, currency rates and commodity prices, and combines them in multiple ways to capture an array of hypothetical economic and market scenarios.

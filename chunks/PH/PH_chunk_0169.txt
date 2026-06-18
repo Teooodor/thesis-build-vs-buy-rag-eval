@@ -1,0 +1,21 @@
+[Company: Parker-Hannifin Corp | Ticker: PH | Filing: 10-K]
+
+In connection with the acquisition of Meggitt, the Company entered into deal-contingent forward contracts during October 2021 to mitigate the risk of appreciation in the GBP-denominated purchase price. The deal-contingent forward contracts had an aggregate notional amount of £ 6.4billion, and were settled in September 2022 in connection with the acquisition of Meggitt. In June 2022, we amended the agreement to include a credit support annex obligating Parker to post $ 250million of cash collateral. In July 2022, the Company received the $ 250million cash collateral previously posted. Cash flows associated with the cash collateral are recorded in cash flow from investing activities on the Consolidated Statement of Cash Flows.
+
+Financial Statement Impact
+
+Derivative financial instruments are recognized on the Consolidated Balance Sheet as either assets or liabilities and are measured at fair value. The location and fair value of derivative financial instruments reported on the Consolidated Balance Sheet are as follows:
+
+<div align='center'>61</div>
+
+{62}------------------------------------------------
+
+| Net investment hedges               |     |                   |     | Balance Sheet Caption          |     |   |    | 2025 |     |   |    | 2024 |
+|:------------------------------------|:----|:------------------|:----|:-------------------------------|:----|:--|---:|:-----|:----|:--|---:|:-----|
+| Cross-currency swap contracts       |     |                   |     | Other assets                   |     | $ |  4 |      |     | $ | 16 |      |
+| Cross-currency swap contracts       |     | Other liabilities |     |                                |     |   | 26 |      |     |   |  — |      |
+| Non-designated derivative contracts |     |                   |     |                                |     |   |    |      |     |   |    |      |
+| Forward exchange contracts          |     |                   |     | Non-trade and notes receivable |     |   |  3 |      |     |   |  8 |      |
+| Forward exchange contracts          |     |                   |     | Other accrued liabilities      |     |   | 38 |      |     |   |  — |      |
+
+The cross-currency swap and forward exchange contracts are reflected on a gross basis in the Consolidated Balance Sheet. The Company has not entered into any master netting arrangements.

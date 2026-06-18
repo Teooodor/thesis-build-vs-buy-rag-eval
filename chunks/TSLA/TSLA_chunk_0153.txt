@@ -1,0 +1,27 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+<div align='center'>64</div>
+
+{67}------------------------------------------------
+
+Digital Assets
+
+We account for all digital assets held as crypto assets, a subset of indefinite-lived intangible assets in accordance with ASC 350-60, Intangibles - Goodwill and Other - Crypto Assets . We have ownership of and control over our digital assets and we may use third-party custodial services to secure it. The digital assets are initially recorded at cost and are subsequently remeasured on the consolidated balance sheets at fair value.
+
+We determine and record the fair value of our digital assets in accordance with ASC 820, Fair Value Measurement (“ASC 820”), based on quoted prices on the active exchange(s) that we have determined is the principal market for such assets (Level I inputs). We determine the cost basis of our digital assets using the specific identification of each unit received. Realized and unrealized gains and losses are recorded to Other (expense) income, net in our consolidated statement of operations.
+
+See Note 3, Digital Assets , for further information regarding digital assets.
+
+Energy generation and storage systems, net
+
+We are the lessor of energy generation and storage systems, which are stated at cost less accumulated depreciation. Depreciation of energy generation and storage systems is calculated using the straight-line method over the estimated useful lives of 15to 35years.The gross cost of energy generation and storage systems as of December 31, 2025 and 2024 was $ 6.66billion and $ 6.79billion, respectively. Energy generation and storage systems on the consolidated balance sheets are presented net of accumulated depreciation of $ 2.06billion and $ 1.86billion as of December 31, 2025 and 2024, respectively.
+
+Property, Plant and Equipment, Net
+
+Property, plant and equipment, net, including leasehold improvements, are recognized at cost less accumulated depreciation. Depreciation is generally computed using the straight-line method over the estimated useful lives of the respective assets, as follows:
+
+| Machinery, equipment, vehicles and office furniture |     | 3to15years  |
+| Tooling                                             |     | 4to7years   |
+| Building and building improvements                  |     | 15to30years |
+| Computer equipment and software                     |     | 3to6years   |
+| AI infrastructure                                   |     | 5to30years  |

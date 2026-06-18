@@ -1,0 +1,15 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+State Street Corporation | 98
+
+{98}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION
+
+### AND RESULTS OF OPERATIONS
+Our model validation process also evaluates the integrity of our VaR models through the use of regular outcome analysis. This outcome analysis includes back-testing, which compares the VaR model’s predictions to actual outcomes using out-of-sample information. Consistent with regulatory guidance, the back-testing compared a “clean” P&L, defined above, with the one-day VaR produced by the model. The back-testing was performed for a time period not used for model development. The number of occurrences where “clean” trading-book P&L exceeded the one-day VaR was within our expected VaR tolerance level.
+
+#### Market Risk Reporting
+Our ERM market risk management group is responsible for market risk monitoring and reporting. We use a variety of systems and controlled market feeds from third-party services to compile data for several daily, weekly and monthly management reports.
+
+The following tables present VaR and stressed VaR associated with our trading activities for covered positions held during the years ended December 31, 2025 and 2024, respectively, as measured by our VaR methodology. Diversification effect in the tables below represents the difference between total VaR and the sum of the VaRs for each trading activity. This effect arises because the risks present in our trading activities are not perfectly correlated.

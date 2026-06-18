@@ -1,0 +1,16 @@
+[Company: 3M CO | Ticker: MMM | Filing: 10-K]
+
+For the primary annual stock option grant, the weighted average fair value at the date of grant was calculated using the Black-Scholes option-pricing model and the assumptions that follow.
+
+|                          |     |   |   2025 |    |     |   |  2024 |    |     |   |   2023 |    |
+|:-------------------------|:----|:--|-------:|---:|:----|:--|------:|---:|:----|:--|-------:|---:|
+| Exercise price           |     | $ | 148.87 |    |     | $ | 97.15 |    |     | $ | 116.90 |    |
+| Risk-free interest rate  |     |   |    4.5 |  % |     |   |   4.4 |  % |     |   |    3.8 |  % |
+| Dividend yield           |     |   |    3.9 |  % |     |   |   3.8 |  % |     |   |    3.3 |  % |
+| Expected volatility      |     |   |   26.1 |  % |     |   |  24.6 |  % |     |   |   22.8 |  % |
+| Expected life (months)   |     |   |        | 91 |     |   |       | 95 |     |   |        | 84 |
+| Black-Scholes fair value |     | $ |  33.04 |    |     | $ | 20.53 |    |     | $ |  22.22 |    |
+
+Expected volatility is a statistical measure of the amount by which a stock price is expected to fluctuate during a period. Expected volatility is based upon three volatilities of 3M stock: the median of the term of the expected life rolling volatility; the median of the most recent term of the expected life volatility; and the implied volatility on the grant date. The expected term assumption is based on the weighted average of historical grants.
+
+Restricted Stock Units: The following table summarizes restricted stock unit activity:

@@ -1,0 +1,18 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+Derivative instruments and hedging activities
+
+The Company utilizes derivative instruments as part of its interest rate risk management. The Company records all derivatives on the balance sheet at fair value. Accounting for the changes in the fair values of derivatives depends on whether we qualify for and elect to apply hedge accounting and the type of hedging accounting relationship applied. Hedge accounting generally matches the timing of gain or loss recognition on the derivatives with the recognition of the changes in the fair values or cash flows attributable to the risk being hedged . Economic hedges do not qualify for hedge accounting or the Company elects not to apply hedge accounting.
+
+To qualify for hedge accounting, among other requirements, a derivative must be highly effective at reducing exposure to the hedged risk. The assessment of effectiveness is done for each hedging relationship at inception and on an ongoing basis. Depending on certain criteria, these assessments of effectiveness may be qualitative or quantitative. Schwab applies the “shortcut method” of hedge accounting for a portion of its fair value hedges, which assumes perfect effectiveness. Alternatively, when quantitative effectiveness assessments are required, the Company uses regression analysis. The assessment of effectiveness may exclude changes in fair value of the derivative associated with time value.
+
+<div align='center'>- 73 -</div>
+
+{75}------------------------------------------------
+
+### THE CHARLES SCHWAB CORPORATION
+
+### Notes to Consolidated Financial Statements
+<div align='center'>(Tabular Amounts in Millions, Except Per Share Data, Option Price Amounts, Ratios, or as Noted)</div>
+
+For the Company’s fair value hedges of interest rate risk, the gain or loss on the derivatives and the changes in fair values of the hedged assets and liabilities attributable to benchmark interest rates (basis adjustments) are both recorded in interest revenue or interest expense on the consolidated statements of income. If the hedging relationship is terminated, any remaining basis adjustment is included in the carrying amount of the hedged asset or liability and amortized to interest revenue or interest expense over its remaining life as a yield adjustment. The Company does not amortize basis adjustments prior to termination of the hedging relationship.

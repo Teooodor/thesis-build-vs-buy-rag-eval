@@ -1,0 +1,17 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| TABLE 25: CREDIT RATINGS     |     | As of December 31, 2025 |     |                           |     |        |
+|:-----------------------------|:----|:------------------------|:----|:--------------------------|:----|:-------|
+|                              |     | Standard & Poor’s       |     | Moody’s Investors Service |     | Fitch  |
+| State Street:                |     |                         |     |                           |     |        |
+| Senior debt                  |     | A                       |     | Aa3                       |     | AA-    |
+| Subordinated debt            |     | A-                      |     | A2                        |     | A      |
+| Junior subordinated debt     |     | BBB                     |     | A3                        |     | NR     |
+| Preferred stock              |     | BBB                     |     | Baa1                      |     | BBB+   |
+| Outlook                      |     | Stable                  |     | Stable                    |     | Stable |
+| State Street Bank:           |     |                         |     |                           |     |        |
+| Short-term deposits          |     | A-1+                    |     | P-1                       |     | F1+    |
+| Long-term deposits           |     | AA-                     |     | Aa1                       |     | AA+    |
+| Senior debt/Long-term issuer |     | AA-                     |     | Aa2                       |     | AA     |
+| Subordinated debt            |     | A                       |     | Aa3                       |     | NR     |
+| Outlook                      |     | Stable                  |     | Stable                    |     | Stable |

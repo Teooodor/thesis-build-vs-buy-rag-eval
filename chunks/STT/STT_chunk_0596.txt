@@ -1,0 +1,20 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| ACRONYMS       |     |                                                                   |     |               |     |                                                                    |
+| ABS            |     | Asset-backed securities                                           |     | HQLA(1)       |     | High-quality liquid assets                                         |
+| AFS            |     | Available-for-sale                                                |     | HRC           |     | Human Resources Committee                                          |
+| AML            |     | Anti-money laundering                                             |     | HTM           |     | Held-to-maturity                                                   |
+| AOCI           |     | Accumulated other comprehensive income (loss)                     |     | IDI           |     | Insured Depository Institution                                     |
+| ASU            |     | Accounting Standards Update                                       |     | LCR(1)        |     | Liquidity coverage ratio                                           |
+| AUC/A          |     | Assets under custody and/or administration                        |     | LDA model     |     | Loss distribution approach model                                   |
+| AUM            |     | Assets under management                                           |     | LIBOR         |     | London Interbank Offered Rate                                      |
+| BCCC           |     | Business Conduct and Compliance Committee                         |     | LTD           |     | Long-term debt                                                     |
+| bps            |     | Basis points                                                      |     | MBS           |     | Mortgage-backed securities                                         |
+| CAP            |     | Capital adequacy process                                          |     | MRC           |     | Model Risk Committee                                               |
+| CCB            |     | Capital conservation buffer                                       |     | MRM           |     | Model Risk Management                                              |
+| CECL           |     | Current Expected Credit Loss                                      |     | MVG           |     | Model Validation Group                                             |
+| CET1(1)        |     | Common equity tier 1                                              |     | NII           |     | Net interest income                                                |
+| CFTC           |     | Commodity Futures Trading Commission                              |     | NIM           |     | Net interest margin                                                |
+| CLO            |     | Collateralized loan obligation                                    |     | NOL           |     | Net Operating Loss                                                 |
+| CMBS           |     | Commercial mortgage-backed securities                             |     | NSFR(1)       |     | Net stable funding ratio                                           |
+| CMRC           |     | Credit and Market Risk Committee                                  |     | OCC           |     | Office of the Comptroller of the Currency                          |

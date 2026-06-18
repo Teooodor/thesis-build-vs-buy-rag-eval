@@ -1,0 +1,13 @@
+[Company: Palo Alto Networks Inc | Ticker: PANW | Filing: 10-K]
+
+|                                 |     | Year Ended July 31, |   | 2025 |     |                  |   | 2024 |     |                 |   | 2023 |
+|:--------------------------------|:----|:--------------------|:--|:-----|:----|:-----------------|:--|:-----|:----|:----------------|:--|:-----|
+| Volatility                      |     | 43.5% -47.6%        |   |      |     | 40.8% -43.4%     |   |      |     | 38.3% -44.8%    |   |      |
+| Expected term (in years)        |     | 1.0-2.9             |   |      |     | 0.9-2.9          |   |      |     | 1.0-5.0         |   |      |
+| Dividend yield                  |     |                     | — | %    |     |                  | — | %    |     |                 | — | %    |
+| Risk-free interest rate         |     | 3.7% -4.5%          |   |      |     | 4.4% -5.3%       |   |      |     | 3.2% -4.1%      |   |      |
+| Grant-date fair value per share |     | $264.51- $305.83    |   |      |     | $173.46- $310.61 |   |      |     | $45.89- $140.21 |   |      |
+
+The expected volatility is based on the historical volatility of our common stock. The expected term is based on the length of each tranche’s performance period from the grant date. The dividend yield assumption is based on our current expectations about our anticipated dividend policy. The risk-free interest rate is based on the implied yield available on U.S. Treasury zero-coupon issues with maturities that approximate the expected term.
+
+The fair value of PSOs was estimated on the grant date using a Monte Carlo simulation model, which predicts settlement of the PSOs midway between the vesting term and the contractual term. NoPSOs were granted during the years ended July 31, 2025, 2024, and 2023.

@@ -1,0 +1,15 @@
+[Company: UNITED PARCEL SERVICE INC | Ticker: UPS | Filing: 10-K]
+
+| Unrealized Loss on Foreign Currency Translation:       |     | Amount Reclassified from AOCI 
+ 2025                          |      |     | 2024 |      |     | 2023 |      |     | Affected Line Item in the Income Statement |
+|:-------------------------------------------------------|:----|:------------------------------|-----:|:----|:-----|-----:|:----|:-----|-----:|:----|:-------------------------------------------|
+| Realized loss on business wind-down                    |     | $                             |    — |     | $    |    — |     | $    |   -8 |     | Other expenses                             |
+| Income tax expense                                     |     |                               |    — |     |      |    — |     |      |    — |     | Income tax expense                         |
+| Impact on net income                                   |     | $                             |    — |     | $    |    — |     | $    |   -8 |     | Net income                                 |
+| Unrealized Loss on Marketable Securities:              |     |                               |      |     |      |      |     |      |      |     |                                            |
+| Realized loss on sale of securities                    |     | $                             |    — |     | $    |    — |     | $    |   -3 |     | Investment income (expense) and other      |
+| Income tax benefit                                     |     |                               |    — |     |      |    — |     |      |    1 |     | Income tax expense                         |
+| Impact on net income                                   |     | $                             |    — |     | $    |    — |     | $    |   -2 |     | Net income                                 |
+| Unrealized Gain on Cash Flow Hedges:                   |     |                               |      |     |      |      |     |      |      |     |                                            |
+| Interest rate contracts                                |     | $                             |   -6 |     | $    |   -5 |     | $    |  -10 |     | Interest expense                           |
+| Foreign currency exchange contracts                    |     |                               |   26 |     |      |  176 |     |      |  213 |     | Revenue                                    |

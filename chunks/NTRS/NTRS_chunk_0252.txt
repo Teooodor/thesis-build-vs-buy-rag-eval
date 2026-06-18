@@ -1,0 +1,19 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+(1) The commercial and institutional industry sector information is presented on the basis of the North American Industry Classification System (NAICS).
+
+As part of Northern Trust’s credit processes, the Credit Risk Management function oversees a range of portfolio reviews that focus on significant and/or weaker-rated credits. This approach allows management to take remedial action in an effort to deal with potential problems. An integral part of the Credit Risk Management function is a formal review of past due and potential problem loans to determine which credits, if any, need to be placed on nonaccrual status or charged off. Northern Trust maintains a loan portfolio “watch list” for adversely classified credit exposures that includes all nonaccrual credits as well as other loans with elevated risk of default. Independent from the Credit Risk Management function, Credit Review undertakes both on-site and off-site file reviews that evaluate the effectiveness of management’s implementation of Credit Risk Management’s requirements.
+
+#### Counterparty Credit Risk
+Counterparty credit risk for Northern Trust primarily arises from a variety of funding, treasury, trading and custody-related activities, including trading OTC foreign exchange and interest rate derivatives, indemnified securities lending transactions, and sponsored repurchase and reverse repurchase transactions. Credit exposure to counterparties is managed by use of a framework for setting limits by product type and exposure tenor.
+
+| 742025 ANNUAL REPORT | NORTHERN TRUST CORPORATION |
+
+{79}------------------------------------------------
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+To calculate exposure, Northern Trust treats repurchase agreements, reverse repurchase agreements, indemnified securities lending, and sponsored repurchase and reverse repurchase transactions as repo-style transactions. Foreign exchange exposures and interest rate derivatives are treated as OTC derivatives. The exposure at default measurement methodology for each eligible type of counterparty credit exposure, including the use of netting and collateral as risk mitigants, is determined based on regulatory requirements.
+
+#### Credit Risk Mitigation
+Northern Trust considers cash flow to be the primary source of repayment for client-related credit exposures. However, Northern Trust employs several different types of credit risk mitigants to manage its overall credit risk in the event cash flow is not sufficient to repay a credit exposure. Northern Trust broadly groups its risk mitigation techniques into the following three primary categories.

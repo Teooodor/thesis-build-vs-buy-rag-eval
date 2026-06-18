@@ -1,0 +1,17 @@
+[Company: DEXCOM INC | Ticker: DXCM | Filing: 10-K]
+
+#### Receiver and Transmitter Technology
+Our current CGM systems wirelessly transmit information from the transmitter to our receiver or to a compatible mobile device. We have developed technology for reliable transmission and reception and have consistently demonstrated a high rate of successful transmissions from transmitter to receiver or compatible mobile device in our clinical trials. Our receiver or the mobile device, via our apps, then displays both real-time and trended glucose values, and provides alerts and alarms. We have used our extensive database of continuous glucose data to create and refine software, algorithms and other technology for the display of data to customers.
+
+#### Compatible Mobile Devices
+With our G7 and G7 15 Day systems, the functionalities of our proprietary receiver can be obtained through the use of a compatible mobile device, such as an iOS or Android device, and our mobile applications, depending on the patient’s geographic location. A receiver may be required as the primary display device or a backup to the mobile device in some jurisdictions, including the United States.
+
+#### Dexcom Real-Time API
+In July 2021, we received FDA marketing clearance for an iCGM system incorporating our Real-Time Application Programming Interfaces (API), which is an added software component that expands connectivity and interoperability of the Dexcom CGM digital ecosystem, enabling communication of iCGM data to client software intended to receive data through the cloud. Dexcom Real-Time API enables authorized third-party software developers to integrate real-time CGM data into their digital health apps and devices for specific and permitted use cases including non-medical device application, medical device data analysis, iCGM secondary display alarm, active patient monitoring, and treatment decisions. Real-Time API is not permitted for use in environments not currently cleared for the Dexcom CGM System (e.g., hospital inpatient care), and is not intended to be used by automated insulin delivery systems.
+
+<div align='center'>12</div>
+
+{12}------------------------------------------------
+
+#### Products in Development
+We have gained our technology expertise by developing implants designed to withstand the rigors of functioning within the human body for extended periods of time, and designed to address other considerations such as device sealing, miniaturization, durability and sensor geometry.

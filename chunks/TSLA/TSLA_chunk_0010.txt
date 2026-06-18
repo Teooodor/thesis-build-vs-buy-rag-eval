@@ -1,0 +1,18 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+#### Vehicle Control and Infotainment Software
+The performance and safety systems of our vehicles and their battery packs utilize sophisticated control software. Control systems in our vehicles optimize performance, customize vehicle behavior, manage charging and control all infotainment functions. We develop almost all of this software, including most of the user interfaces, internally and update our vehicles’ software regularly through over-the-air updates, and work to actively improve our software security with every release.
+
+#### Battery and Powertrain
+Our core vehicle technology competencies include powertrain engineering and manufacturing and our ability to design vehicles that utilize the unique advantages of an electric powertrain. We have designed our proprietary powertrain systems to be adaptable, efficient, reliable and cost-effective while withstanding the rigors of an automotive environment. We offer dual motor powertrain vehicles, which use two electric motors to maximize traction and performance in an all-wheel drive configuration, as well as vehicle powertrain technology featuring three electric motors for further increased performance in certain versions of Model S and Model X, Cybertruck and the Tesla Semi.
+
+We maintain extensive testing and R&D capabilities for battery cells, packs and systems, and have built an expansive body of knowledge on lithium-ion cell chemistry types and performance characteristics. In order to enable a greater supply of cells for our products with higher energy density at lower costs, we have developed a new proprietary lithium-ion battery cell and improved manufacturing processes.
+
+<div align='center'>3</div>
+
+{6}------------------------------------------------
+
+#### Energy Generation and Storage
+
+#### Energy Storage Products
+We leverage many of the component-level technologies from our vehicles in our energy storage products. By taking a modular approach to the design of battery systems, we can optimize manufacturing capacity of our energy storage products. Additionally, our expertise in power electronics enables our battery systems to interconnect with electricity grids while providing fast-acting systems for power injection and absorption. We have also developed software to remotely control and dispatch our energy storage systems. Further leveraging our capabilities in AI, every Tesla energy storage product is capable of being enhanced through firmware updates and optimized by our software platforms, particularly Powerhub (for distributed energy resources, including Powerwall-enabled virtual power plants) and Autobidder (for Megapack batteries).

@@ -1,0 +1,14 @@
+[Company: MOODYS CORP /DE/ | Ticker: MCO | Filing: 10-K]
+
+The following table summarizes the notional amounts of the Company’s outstanding foreign exchange forwards:
+
+|                                      |     |      | December 31, 2025 |     |     |     |       |     |      | December 31, 2024 |     |     |     |       |
+|:-------------------------------------|:----|:-----|------------------:|:----|:----|:----|------:|:----|:-----|------------------:|:----|:----|:----|------:|
+| Notional amount of currency pair(1): |     | Sell |                   |     | Buy |     |       |     | Sell |                   |     | Buy |     |       |
+| Contracts to sell USD for GBP        |     | $    |               693 |     | £   |     |   522 |     | $    |               604 |     | £   |     |   470 |
+| Contracts to sell USD for JPY        |     | $    |                17 |     | ¥   |     | 2,700 |     | $    |                29 |     | ¥   |     | 4,000 |
+| Contracts to sell USD for CAD        |     | $    |                39 |     | C$  |     |    53 |     | $    |                35 |     | C$  |     |    50 |
+| Contracts to sell USD for SGD        |     | $    |                39 |     | S$  |     |    50 |     | $    |                45 |     | S$  |     |    59 |
+| Contracts to sell USD for EUR        |     | $    |               107 |     | €   |     |    91 |     | $    |                 — |     | €   |     |     — |
+| Contracts to sell USD for INR        |     | $    |                26 |     | ₹   |     | 2,400 |     | $    |                23 |     | ₹   |     | 1,900 |
+| Contracts to sell EUR for USD        |     | €    |                21 |     | $   |     |    25 |     | €    |                12 |     | $   |     |    12 |

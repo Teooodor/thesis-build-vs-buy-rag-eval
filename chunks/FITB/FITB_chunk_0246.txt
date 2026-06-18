@@ -1,0 +1,13 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+93 Fifth Third Bancorp
+
+{77}------------------------------------------------
+
+<div align='center'>MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS</div>
+
+Another important deposit modeling assumption is the amount by which interest-bearing deposit rates will increase or decrease when market interest rates increase or decrease. This deposit repricing sensitivity is known as the beta, and it represents the expected amount by which the Bancorp’s interest-bearing deposit rates will change for a given change in short-term market rates. The Bancorp utilizes dynamic deposit beta models to adjust assumed repricing sensitivity depending on market rate levels. The dynamic beta models were developed utilizing the Bancorp’s performance during prior interest rate cycles. Using the dynamic beta models, the Bancorp’s NII sensitivity modeling assumes weighted-average rising-rate interest-bearing deposit betas at the end of the ramped parallel scenarios of approximately 70%-75% for both a 100 bps and 200 bps increase in rates. In the event of continued rate cuts, this approach assumes a weighted-average falling-rate interest-bearing deposit beta at the end of the ramped parallel scenarios of approximately 60%-65% for both a 100 bps and 200 bps decrease in rates. In falling rate scenarios, deposit rate floors are utilized to ensure modeled deposit rates will not become negative. NII simulation modeling assumes no lag between the timing of changes in market rates and the timing of deposit repricing despite such timing lags having occurred in prior rate cycles. Future actual performance will be dependent on market conditions, the level of competition for deposits and the magnitude of interest rate changes. The Bancorp provides sensitivity analysis in Tables 55 and 56 for key assumptions related to its deposit modeling, including beta and demand deposit balance performance.
+
+The Bancorp continually evaluates the sensitivity of its interest rate risk measures to these important deposit modeling assumptions. The Bancorp also regularly monitors the sensitivity of other important modeling assumptions, such as loan and security prepayments and early withdrawals on fixed-rate customer liabilities.
+
+The following table shows the Bancorp’s estimated NII sensitivity profile and policy limits as of December 31:

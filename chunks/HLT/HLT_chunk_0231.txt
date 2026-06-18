@@ -1,0 +1,26 @@
+[Company: Hilton Worldwide Holdings Inc. | Ticker: HLT | Filing: 10-K]
+
+The weighted average grant date fair value per share of the option grants for each year was determined using the Black-Scholes-Merton option-pricing model with the following weighted-average assumptions:
+
+|                             |     | Year Ended December 31, |  2025 |     |     |     |  2024 |     |     |     |  2023 |     |
+|:----------------------------|:----|:------------------------|------:|----:|:----|:----|------:|----:|:----|:----|------:|----:|
+| Expected volatility(1)      |     |                         | 28.75 |   % |     |     | 27.94 |   % |     |     | 30.16 |   % |
+| Dividend yield(2)           |     |                         |  0.24 |   % |     |     |  0.33 |   % |     |     |  0.43 |   % |
+| Risk-free rate(3)           |     |                         |  4.18 |   % |     |     |  4.17 |   % |     |     |  4.00 |   % |
+| Expected term (in years)(4) |     |                         |       | 6.0 |     |     |       | 6.0 |     |     |       | 6.0 |
+
+____________
+
+(1) Estimated using a blended approach of historical and implied volatility. Historical volatility is based on the historical movement of Hilton's stock price for a period that corresponds to the expected terms of the options at the date of each grant.
+
+(2) Estimated based on the expected quarterly dividend and the three-month average stock price at the date of each grant.
+
+(3) Based on the yield of a U.S. Department of Treasury instrument with a similar expected term of the options at the date of each grant.
+
+(4) Estimated using the midpoint of the vesting periods and the contractual terms of the options as we do not have sufficient historical share option exercise data to estimate the terms of our option grants.
+
+<div align='center'>92</div>
+
+{93}------------------------------------------------
+
+The following table summarizes the activity of our options during the year ended December 31, 2025:

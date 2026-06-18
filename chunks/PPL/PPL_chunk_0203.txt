@@ -1,0 +1,21 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Assets                                                                             
+ Current Assets                                                                     |     | 2025 |        |     | 2024 |        |
+|:-----------------------------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Cash and cash equivalents                                                          |     | $    |  1,071 |     | $    |    306 |
+| Accounts receivable (less reserve: 2025, $133; 2024, $147)                         |     |      |        |     |      |        |
+| Customer                                                                           |     |      |  1,108 |     |      |    961 |
+| Other                                                                              |     |      |    117 |     |      |     76 |
+| Unbilled revenues (less reserve: 2025, $6; 2024, $6)                               |     |      |    558 |     |      |    485 |
+| Fuel, materials and supplies                                                       |     |      |    551 |     |      |    511 |
+| Prepayments                                                                        |     |      |    106 |     |      |    136 |
+| Regulatory assets                                                                  |     |      |    308 |     |      |    320 |
+| Other current assets                                                               |     |      |    112 |     |      |     85 |
+| Total Current Assets                                                               |     |      |  3,931 |     |      |  2,880 |
+| Property, Plant and Equipment                                                      |     |      |        |     |      |        |
+| Regulated utility plant                                                            |     |      | 42,953 |     |      | 40,391 |
+| Less: accumulated depreciation - regulated utility plant                           |     |      | 10,303 |     |      |  9,682 |
+| Regulated utility plant, net                                                       |     |      | 32,650 |     |      | 30,709 |
+| Non-regulated property, plant and equipment                                        |     |      |     71 |     |      |     79 |
+| Less: accumulated depreciation - non-regulated property, plant and equipment       |     |      |     26 |     |      |     29 |

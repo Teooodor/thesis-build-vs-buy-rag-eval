@@ -1,0 +1,22 @@
+[Company: ORACLE CORP | Ticker: ORCL | Filing: 10-K]
+
+4. PROPERTY, PLANT AND EQUIPMENT
+
+Property, plant and equipment, net consisted of the following:
+
+|                                            | (Dollars in millions) | Estimated    | Useful Life | May 31, |    2025 |   |     |   |    2024 |   |
+|:-------------------------------------------|:----------------------|:-------------|:------------|:--------|--------:|:--|:----|:--|--------:|:--|
+| Computer, network, machinery and equipment |                       | 1-6 years(2) |             | $       |  30,345 |   |     | $ |  20,989 |   |
+| Buildings and improvements                 |                       | 1-40 years   |             |         |  10,881 |   |     |   |   6,493 |   |
+| Furniture, fixtures and other              |                       | 5-15 years   |             |         |     466 |   |     |   |     463 |   |
+| Land                                       |                       | —            |             |         |   1,352 |   |     |   |   1,239 |   |
+| Construction in progress(1)                |                       | —            |             |         |  16,510 |   |     |   |   5,634 |   |
+| Total property, plant and equipment        |                       | 1-40 years   |             |         |  59,554 |   |     |   |  34,818 |   |
+| Accumulated depreciation                   |                       |              |             |         | (16,032 | ) |     |   | (13,282 | ) |
+| Total property, plant and equipment, net   |                       |              |             | $       |  43,522 |   |     | $ |  21,536 |   |
+
+(1) Amounts primarily consist of computer equipment to be built and deployed at our data centers.
+
+(2) During the first quarter of fiscal 2025, we completed an assessment of the useful lives of our servers and networking equipment and increased the estimate of the useful lives from five years to six years , effective at the beginning of fiscal 2025.
+
+5. INTANGIBLE ASSETS AND GOODWILL

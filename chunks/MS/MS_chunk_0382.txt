@@ -1,0 +1,19 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                     | $ in millions, except inputs | Balance / Range (Average1) | At December 31, 2025 |     |                          | At December 31, 2024 |
+|:------------------------------------|:-----------------------------|:---------------------------|---------------------:|:----|:-------------------------|---------------------:|
+| Borrowings                          |                              | $                          |                  608 |     | $                        |                  947 |
+| Option model:                       |                              |                            |                      |     |                          |                      |
+| Equity volatility                   |                              | 5% to102% (44%)            |                      |     | 7% to71% (21%)           |                      |
+| Equity volatility skew              |                              | -3% to1% (-1%)             |                      |     | -2% to0% (0%)            |                      |
+| Equity correlation                  |                              | 20% to100% (84%)           |                      |     | 53% to64% (58%)          |                      |
+| Equity - FX correlation             |                              | -70% to30% (-19%)          |                      |     | -52% to24% (-12%)        |                      |
+| Credit default swap model:          |                              |                            |                      |     |                          |                      |
+| Credit spread                       |                              | 325to325bps (325bps)       |                      |     | 247to433bps (340bps)     |                      |
+| Discounted cash flow:               |                              |                            |                      |     |                          |                      |
+| Loss given default                  |                              | 40% to40% (40% /40%)       |                      |     | 54% to84% (62% /54%)     |                      |
+| Nonrecurring Fair Value Measurement |                              |                            |                      |     |                          |                      |
+| Loans                               |                              | $                          |                1,319 |     | $                        |                4,518 |
+| Corporate loan model:               |                              |                            |                      |     |                          |                      |
+| Credit spread                       |                              | 87to967bps (272bps)        |                      |     | 109to1,469bps (1,007bps) |                      |
+| Comparable pricing:                 |                              |                            |                      |     |                          |                      |

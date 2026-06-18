@@ -1,0 +1,10 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+| 97          |     | Globe Life Inc. Clawback Policy                                                                                                                                       |     | 10-K |     | February 26, 2024 |
+| 101.INS     |     | XBRL Instance Document- the instance document does not appear in the Interactive Data file because the XBRL tags are embedded within the Inline XBRL document.        |     | 10-K |     | February 25, 2026 |
+| 101.SCH     |     | Inline XBRL Taxonomy Extension Schema Document.                                                                                                                       |     | 10-K |     | February 25, 2026 |
+| 101.CAL     |     | Inline XBRL Taxonomy Extension Calculation Linkbase Document.                                                                                                         |     | 10-K |     | February 25, 2026 |
+| 101.LAB     |     | Inline XBRL Taxonomy Extension Label Linkbase Document.                                                                                                               |     | 10-K |     | February 25, 2026 |
+| 101.PRE     |     | Inline XBRL Taxonomy Extension Presentation Linkbase Document.                                                                                                        |     | 10-K |     | February 25, 2026 |
+| 101.DEF     |     | Inline XBRL Taxonomy Extension Definition Linkbase Document.                                                                                                          |     | 10-K |     | February 25, 2026 |
+| 104         |     | Cover Page Interactive Data File (formatted as inline XBRL with applicable taxonomy extension information contained in Exhibits 101).                                 |     | 10-K |     | February 25, 2026 |

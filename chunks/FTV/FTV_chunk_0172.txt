@@ -1,0 +1,10 @@
+[Company: Fortive Corp | Ticker: FTV | Filing: 10-K]
+
+|                                                |     | U.S. Pension Benefits | 2025 |     |   | 2024 |     |   | 2023 |     | Non-U.S. Pension Benefits | 2025 |     |   | 2024 |     |   | 2023 |
+|:-----------------------------------------------|:----|:----------------------|-----:|:----|:--|-----:|:----|:--|-----:|:----|:--------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Service cost                                   |     | $                     |    — |     | $ |    — |     | $ |    — |     | $                         |  3.0 |     | $ |  2.4 |     | $ |  2.3 |
+| Interest cost                                  |     |                       |  1.6 |     |   |  1.6 |     |   |  1.6 |     |                           |  2.9 |     |   |  3.1 |     |   |  3.5 |
+| Expected return on plan assets                 |     |                       | -1.4 |     |   | -1.7 |     |   | -1.4 |     |                           | -4.1 |     |   | -3.6 |     |   | -3.3 |
+| Amortization of net loss                       |     |                       |    — |     |   |    — |     |   |    — |     |                           |  0.7 |     |   |  0.7 |     |   |  0.4 |
+| Amortization of prior service cost             |     |                       |    — |     |   |    — |     |   |    — |     |                           |    — |     |   |    — |     |   |  0.1 |
+| Net curtailment and settlement loss recognized |     |                       |    — |     |   |    — |     |   |    — |     |                           | -0.1 |     |   | -0.9 |     |   | -0.1 |

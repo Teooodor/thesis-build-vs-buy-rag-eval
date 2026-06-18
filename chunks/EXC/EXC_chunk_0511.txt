@@ -1,0 +1,14 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+Note 6 — Property, Plant, and Equipment
+
+The following table presents the average service life for each asset category in number of years:
+
+|                                          |     | Average Service Life (years) |     |       |     |      |     |       |     |       |     |       |     |       |     |       |
+| Asset Category                           |     | Exelon                       |     | ComEd |     | PECO |     | BGE   |     | PHI   |     | Pepco |     | DPL   |     | ACE   |
+| Electric - transmission and distribution |     | 5-80                         |     | 5-80  |     | 5-70 |     | 5-80  |     | 5-75  |     | 5-75  |     | 5-75  |     | 5-75  |
+| Gas - transportation and distribution    |     | 5-80                         |     | N/A   |     | 5-80 |     | 5-80  |     | 5-75  |     | N/A   |     | 5-75  |     | N/A   |
+| Common - electric and gas                |     | 4-75                         |     | N/A   |     | 5-53 |     | 4-45  |     | 5-75  |     | N/A   |     | 5-75  |     | N/A   |
+| Other property, plant, and equipment     |     | 4-61                         |     | 28-50 |     |   50 |     | 20-50 |     | 10-43 |     | 10-33 |     | 10-43 |     | 10-43 |
+
+The following table presents the annual depreciation rates for each asset category.

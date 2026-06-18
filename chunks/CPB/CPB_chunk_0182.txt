@@ -1,0 +1,27 @@
+[Company: CAMPBELL'S Co | Ticker: CPB | Filing: 10-K]
+
+<div align='center'>65</div>
+
+{65}------------------------------------------------
+
+Deferred tax liabilities and assets are comprised of the following:
+
+|                                                 | (Millions) |   |  2025 |     |   |  2024 |
+|:------------------------------------------------|:-----------|:--|------:|:----|:--|------:|
+| Depreciation                                    |            | $ |   353 |     | $ |   353 |
+| Amortization                                    |            |   | 1,197 |     |   | 1,260 |
+| Operating lease ROU assets                      |            |   |    81 |     |   |    86 |
+| Pension                                         |            |   |    30 |     |   |    34 |
+| Other                                           |            |   |    12 |     |   |    10 |
+| Deferred tax liabilities                        |            |   | 1,673 |     |   | 1,743 |
+| Benefits and compensation                       |            |   |    98 |     |   |   113 |
+| Pension benefits                                |            |   |    23 |     |   |    24 |
+| Tax loss carryforwards                          |            |   |     5 |     |   |     7 |
+| Capital loss carryforwards                      |            |   |    18 |     |   |    24 |
+| Operating lease liabilities                     |            |   |    88 |     |   |    91 |
+| Capitalized research and development            |            |   |    44 |     |   |    34 |
+| Other                                           |            |   |    69 |     |   |    55 |
+| Gross deferred tax assets                       |            |   |   345 |     |   |   348 |
+| Deferred tax asset valuation allowance          |            |   |   -23 |     |   |   -29 |
+| Deferred tax assets, net of valuation allowance |            |   |   322 |     |   |   319 |
+| Net deferred tax liability                      |            | $ | 1,351 |     | $ | 1,424 |

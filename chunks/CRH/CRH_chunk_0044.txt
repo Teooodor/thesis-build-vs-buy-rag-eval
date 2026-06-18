@@ -1,0 +1,21 @@
+[Company: CRH PUBLIC LTD CO | Ticker: CRH | Filing: 10-K]
+
+## Item 1B. Unresolved Staff Comments
+None.
+
+| 18 |
+
+{18}------------------------------------------------
+
+CRH FORM 10-K
+
+## Item 1C. Cybersecurity
+
+### Cybersecurity Risk Management and Strategy
+CRH leverages its Enterprise Risk Management (ERM) framework, which accords with internationally recognized standards, to identify, assess, respond, monitor, manage, and report material cybersecurity risks facing the Company.CRH manages cybersecurity risk at multiple levels within the Company. Given CRH’s wide geographic spread, the frequency and possible scale of acquisition activity, the diversity of the types of IT systems operated by CRH companies, and the decentralized nature of its operations, CRH implements an amalgam of centralized and decentralized processes for IT management. Under this model, Company-level management and the management of CRH’s operating companies and business units share responsibility for cybersecurity management and collaborate on assessing, identifying, and managing material risks.
+
+CRH’s operating companies and business units use a variety of tools and processes to identify and manage material cybersecurity risks. CRH utilizes multiple monitoring tools and practices to identify and detect unusual activities and/or potential cybersecurity incidents, including potential system breaches, and to verify the effectiveness of protective measures. CRH’s operating companies and business units implement various risk mitigation strategies, including continuously strengthening security measures, improving incident response plans through post-incident evaluations and assessments, investing in security technologies, providing regular and focused employee training, and transferring risk through cybersecurity insurance.
+
+At the Enterprise-level, CRH conducts a semi-annual bottom-up risk assessment focused on CRH’s operating companies and business units, including cybersecurity-related risks, which evaluates the impact and likelihood of the identified cyber risks and the effectiveness of existing security measures, policies, and procedures. CRH also requires that each operating company completes a self-assessment regarding its cyber controls and risk, including user awareness training, email security protection, multi-factor authentication, system patch management, identity management, network segregation, antivirus and web protections, asset inventory, privileged access management, logging, monitoring, and incident response capabilities.
+
+As described further below under “Cybersecurity Governance”, CRH’s Board and senior management receive regular briefings on cybersecurity risks facing CRH and are closely involved in identifying cybersecurity risks, developing CRH’s plan for managing such risks, and continuously refining CRH’s cyber defenses in response to the information gathered through the above-mentioned risk assessments.

@@ -1,0 +1,13 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+There are numerous and evolving cybersecurity and privacy risks, including criminal hacking (eCrime), state-sponsored intrusions, industrial espionage, hacktivism, insider threats, inadvertent disclosure, ransomware attacks, social-engineering, exploitation of unpatched or unmanaged vulnerabilities, cyber-attacks to the Company’s service providers, suppliers or vendors, technological vulnerabilities, or destruction or other misuse of data that could harm the Company, operations or our competitive position. In some cases, these types of attacks have been successful. Increasing use of AI in techniques employed by threat actors will continue to increase the risk of successful attacks, while also providing opportunities for improved attack detection and prevention capabilities. Our information systems and data have been specifically targeted by various threat actors, including nation-state affiliated threat actors, and we expect that our information systems and data will continue to be targeted in the future. Cybersecurity incidents or other security breaches have in the past and could in the future result in: (1) unauthorized access to, or loss or unauthorized use, alteration, or disclosure of, personal, sensitive and/or proprietary data; (2) litigation, indemnity obligations, government investigations and proceedings, regulatory fines and penalties, and other possible liabilities; (3) revenue loss; (4) negative publicity and damage to our reputation; and (5) disruptions to our internal and external operations.
+
+These outcomes could damage our reputation, harm our business, and lead to significant liabilities. Additionally, a cybersecurity incident or loss of personal information has in the past and could in the future result in remediation costs, disruption of internal operations, increased cybersecurity protection costs, significant fines, and/or lost revenues.
+
+Our clients and their customers use our platforms to transmit and store sensitive data. We do not generally have the ability to review the information or content they upload and store, nor do we control the substance of this information or content. If our employees, clients, partners, or their respective customers use our platforms for the transmission or storage of sensitive information, or our supply-chain cybersecurity is compromised and our security measures are breached as a result of third-party action, employee
+
+<div align='center'>23</div>
+
+{23}------------------------------------------------
+
+error, malfeasance, stolen or fraudulently obtained log-in credentials or otherwise, our reputation could be damaged, our business may be harmed and we could incur significant liabilities.

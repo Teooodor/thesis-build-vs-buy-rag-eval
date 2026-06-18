@@ -1,0 +1,17 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+Table 23: 90+ Day Delinquent Loans Accruing Interest
+
+|                       |     |        | December 31, 2025 |     |         |      |   |     |        | December 31, 2024 |     |         |      |   |
+|:----------------------|:----|:-------|------------------:|:----|:--------|-----:|:--|:----|:-------|------------------:|:----|:--------|-----:|:--|
+| (Dollars in millions) |     | Amount |                   |     | Rate(1) |      |   |     | Amount |                   |     | Rate(1) |      |   |
+| Loan segment:         |     |        |                   |     |         |      |   |     |        |                   |     |         |      |   |
+| Credit card           |     | $      |             5,352 |     |         | 1.91 | % |     | $      |             3,711 |     |         | 2.28 | % |
+| Commercial banking    |     |        |                 — |     |         |    — |   |     |        |                96 |     |         | 0.11 |   |
+| Total                 |     | $      |             5,352 |     |         | 1.18 |   |     | $      |             3,807 |     |         | 1.16 |   |
+| Geographic region:    |     |        |                   |     |         |      |   |     |        |                   |     |         |      |   |
+| Domestic              |     | $      |             5,195 |     |         | 1.16 | % |     | $      |             3,673 |     |         | 1.14 | % |
+| International         |     |        |               157 |     |         | 2.05 |   |     |        |               134 |     |         | 1.95 |   |
+| Total                 |     | $      |             5,352 |     |         | 1.18 |   |     | $      |             3,807 |     |         | 1.16 |   |
+
+__________

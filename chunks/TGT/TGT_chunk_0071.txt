@@ -1,0 +1,27 @@
+[Company: TARGET CORP | Ticker: TGT | Filing: 10-K]
+
+Note: Amounts may not foot due to rounding.
+
+(a) Rates are calculated by dividing the applicable amount by Net Sales.
+
+(b) Note 7 provides additional information.
+
+(c) Note 6 provides additional information.
+
+#### TARGET CORPORATION2025 Form 10-K33
+{34}------------------------------------------------
+
+| MANAGEMENT'S DISCUSSION AND ANALYSIS          |     |                               |
+| RECONCILIATION OF NON-GAAP FINANCIAL MEASURES |     | Index to Financial Statements |
+
+We have also disclosed after-tax ROIC, which is a ratio based on GAAP information, with the exception of the add-back of operating lease interest to operating income. We believe this metric is useful in assessing the effectiveness of our capital allocation over time. Other companies may calculate ROIC differently, limiting the usefulness of the measure for comparisons with other companies.
+
+| After-Tax Return on Invested Capital 
+ (dollars in millions)                | Numerator | Trailing Twelve Months | January 31, 2026 |     |   | February 1, 2025 |
+|:-------------------------------------|:----------|:-----------------------|-----------------:|:----|:--|-----------------:|
+| Operating income                     |           | $                      |            5,117 |     | $ |            5,566 |
+| + Net other income                   |           |                        |               95 |     |   |              106 |
+| EBIT                                 |           |                        |            5,212 |     |   |            5,672 |
+| + Operating lease interest(a)        |           |                        |              172 |     |   |              159 |
+| - Income taxes(b)                    |           |                        |            1,199 |     |   |            1,297 |
+| Net operating profit after taxes     |           | $                      |            4,185 |     | $ |            4,534 |

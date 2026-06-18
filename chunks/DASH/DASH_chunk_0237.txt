@@ -1,0 +1,11 @@
+[Company: DoorDash, Inc. | Ticker: DASH | Filing: 10-K]
+
+| U.S. government agency securities |     |                   |    33 |     |            | — |     |   |  — |     |           |    33 |
+| U.S. Treasury securities          |     |                   |   611 |     |            | 1 |     |   |  — |     |           |   612 |
+| Mutual funds                      |     |                   |    53 |     |            | — |     |   |  — |     |           |    53 |
+| Long-term investments             |     |                   |       |     |            |   |     |   |    |     |           |       |
+| Commercial paper                  |     |                   |     2 |     |            | — |     |   |  — |     |           |     2 |
+| Corporate bonds                   |     |                   |   420 |     |            | 1 |     |   | -1 |     |           |   420 |
+| U.S. government agency securities |     |                   |    74 |     |            | — |     |   |  — |     |           |    74 |
+| U.S. Treasury securities          |     |                   |   340 |     |            | — |     |   | -1 |     |           |   339 |
+| Total                             |     | $                 | 4,448 |     | $          | 3 |     | $ | -2 |     | $         | 4,449 |

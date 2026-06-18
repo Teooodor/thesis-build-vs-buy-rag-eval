@@ -1,0 +1,12 @@
+[Company: CBRE GROUP, INC. | Ticker: CBRE | Filing: 10-K]
+
+anytime    |     | 1-month Chicago Mercantile Exchange (CME) term SOFR plus1.35%,   
+ with a SOFR floor of0.25%                                        |     |          |             1,200 |     |          |   221 |     |          |               650 |     |          |   1 |
+| TD Bank, N.A. (TD Bank)(3)                                                                                                 |     | 7/15/2026  |     | daily floating SOFR plus1.25%,                                   
+ with a SOFR adjustment of0.10%                                   |     |          |               600 |     |          |   131 |     |          |               900 |     |          | 103 |
+| Bank of America, N.A. (BofA)(4)                                                                                            |     | 5/20/2026  |     | daily floating SOFR plus1.25%,                                   
+ with a SOFR adjustment of0.10%                                   |     |          |               350 |     |          |   335 |     |          |               350 |     |          | 142 |
+| BofA(4)                                                                                                                    |     | 5/20/2026  |     | daily floating SOFR plus1.25%,                                   
+ with a SOFR adjustment of0.10%                                   |     |          |               250 |     |          |     — |     |          |               250 |     |          |   — |
+| Scotia Bank(5)                                                                                                             |     | 12/4/2026  |     | daily floating SOFR plus a spread not to exceed1.30%             |     |          |             1,000 |     |          |   118 |     |          |                 — |     |          |   — |
+|                                                                                                                            |     |            |     |                                                                  |     | $        |             4,750 |     | $        | 1,609 |     | $        |             3,500 |     | $        | 552 |

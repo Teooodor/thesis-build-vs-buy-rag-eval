@@ -1,0 +1,6 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| -100 bps shift in short-end rates(1)      |     |                    | -67 |     |                      | -202 |     |       | -269 |     |                    |  13 |     |                      | -233 |     |       | -220 |
+| Flatter yield curve:                      |     |                    |     |     |                      |      |     |       |      |     |                    |     |     |                      |      |     |       |      |
+| +100 bps shift in short-end rates(1)      |     |                    |  67 |     |                      |  220 |     |       |  287 |     |                    |  -9 |     |                      |  270 |     |       |  261 |
+| -100 bps shift in long-end rates(1)       |     |                    | -23 |     |                      |  -16 |     |       |  -39 |     |                    | -29 |     |                      |  -22 |     |       |  -51 |

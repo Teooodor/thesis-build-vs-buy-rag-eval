@@ -1,0 +1,17 @@
+[Company: Synchrony Financial | Ticker: SYF | Filing: 10-K]
+
+#### NOTE 13. EARNINGS PER SHARE
+Basic earnings per share is computed by dividing earnings available to common stockholders by the weighted average number of common shares outstanding for the period. Diluted earnings per common share reflects the assumed conversion of all dilutive securities, which are calculated using the treasury stock method.
+
+The following table presents the calculation of basic and diluted earnings per common share:
+
+|                                                      | ($ in millions, except per share data) | Years ended December 31, |  2025 |     |   |  2024 |     |   |  2023 |
+|:-----------------------------------------------------|:---------------------------------------|:-------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Net earnings                                         |                                        | $                        | 3,552 |     | $ | 3,499 |     | $ | 2,238 |
+| Preferred stock dividends                            |                                        |                          |   -83 |     |   |   -72 |     |   |   -42 |
+| Net earnings available to common stockholders        |                                        | $                        | 3,469 |     | $ | 3,427 |     | $ | 2,196 |
+| Weighted average common shares outstanding, basic    |                                        |                          | 369.9 |     |   | 396.5 |     |   | 421.2 |
+| Effect of dilutive securities                        |                                        |                          |   4.0 |     |   |   4.1 |     |   |   2.3 |
+| Weighted average common shares outstanding, dilutive |                                        |                          | 373.9 |     |   | 400.6 |     |   | 423.5 |
+| Earnings per basic common share                      |                                        | $                        |  9.38 |     | $ |  8.64 |     | $ |  5.21 |
+| Earnings per diluted common share                    |                                        | $                        |  9.28 |     | $ |  8.55 |     | $ |  5.19 |

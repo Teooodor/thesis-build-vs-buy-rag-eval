@@ -1,0 +1,23 @@
+[Company: Kraft Heinz Co | Ticker: KHC | Filing: 10-K]
+
+Our cybersecurity risk management program includes:
+
+• Penetration testing of the Kraft Heinz environment, and annual review of program maturity based on National Institute of Standards and Technology (“NIST”);
+
+• Due diligence reviews of third-party service providers’ information security programs;
+
+• Regular phishing, social engineering, and cybersecurity awareness training for employees with Company emails and access to connected devices;
+
+• Annual tabletop exercises to educate and train our personnel on response capabilities and inform adjustments to our controls and response;
+
+• Regular consultation with external advisors and specialists regarding opportunities and enhancements to strengthen our cybersecurity practices and policies;
+
+• Ongoing cybersecurity event monitoring, management, and testing of incident response procedures; and
+
+• Ongoing enhancements to cybersecurity capabilities based on evolving threats.
+
+We have adopted an incident response plan that applies in the event of a cybersecurity threat or incident to provide a standardized framework for responding to such cybersecurity incidents. The plan sets out a coordinated approach to investigating, containing, documenting, and mitigating incidents, including reporting findings and keeping senior management, the Board, and other key stakeholders informed and involved as appropriate. The plan is aligned to NIST guidance. It also adheres to standards of practice and includes the involvement of any personnel who may detect incidents, respond to incidents, resolve incidents, and manage communications and responsibilities with authorities about those incidents. The plan applies to all Company personnel (including third-party contractors, vendors, and partners) that perform functions or services requiring access to secure Company information, and to all devices and network services that are owned or managed by the Company.
+
+We also employ systems and processes designed to oversee, identify, and reduce the potential impact of a cybersecurity incident at a third-party service provider. We maintain a third-party cyber risk management process to review and monitor potentially material third-party service providers’ security controls. Third-party service providers are required to provide independent attestation reports of their control environment, which are reviewed to validate that the controls meet Company security requirements. In the absence of such reports, third-party service providers are required to complete a detailed questionnaire describing their controls and provide relevant documentation. As part of the third-party risk management process, we request and review annual penetration test reports for the third-party service providers designed to assess whether all high and medium risk findings are addressed. The control environments for third-party service providers are reviewed annually based on risk.
+
+Our cybersecurity risk mitigation strategy includes the use of cybersecurity insurance that provides protection against certain potential losses arising from certain cybersecurity incidents.

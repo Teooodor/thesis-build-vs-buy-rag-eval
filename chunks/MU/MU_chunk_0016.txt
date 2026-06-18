@@ -1,0 +1,15 @@
+[Company: MICRON TECHNOLOGY INC | Ticker: MU | Filing: 10-K]
+
+In 2024, we began volume production of our 8-high 24GB HBM3E with increased bandwidth and superior power efficiency enabled by our advanced 1β process node. In the fourth quarter of 2025, HBM3E 12-high represented the majority of our HBM shipments. This enhanced version of HBM delivers faster data rates, improved thermal response, and a higher monolithic die density within the same package footprint as previous generations. In 2025, we delivered samples of HBM4 36GB 12-high to multiple key customers to power next-generation AI platforms.
+
+As modern servers pack more processing cores into central processing units (“CPUs”), the memory bandwidth per CPU core has been decreasing. Our DDR5 alleviates this bottleneck by providing higher bandwidth than previous generations, enabling improved performance and scaling. In 2024, we qualified and began shipping our 128GB DDR5 server module, built on a monolithic 32GB DRAM die and powered by our 1ß node. This innovative product provides an industry alternative to existing 3D TSV-based solutions to address the rigorous speed and capacity demands of memory-intensive generative AI applications. In 2025, we began volume production of LPDDR5 in a small outline compression attached memory module (“SOCAMM”) form factor to enable easier server manufacturability and serviceability and to help drive broader LPDDR adoption in the server market.
+
+#### 9 |2025 10-K
+{9}------------------------------------------------
+
+Total reported CMBU revenue was $13.52 billion in 2025, $3.79 billion in 2024, and $1.87 billion in 2023. CMBU sales to the data center market in 2025 consisted primarily of our HBM, DDR5 and DDR4, LPDDR5, and GDDR6 products.
+
+#### Core Data Center Business Unit (“CDBU”)
+CDBU is focused on memory solutions for mid-tier cloud, enterprise, and OEM data center customers and storage solutions for all data center customers, including data center SSDs and NAND components.
+
+Data Center DRAM : CDBU sales to OEM data center customers are driven by server and storage demand to support mid-tier cloud and enterprise customers, and our sales consisted primarily of DDR5 and DDR4.

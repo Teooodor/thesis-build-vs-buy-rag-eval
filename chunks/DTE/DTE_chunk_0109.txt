@@ -1,0 +1,20 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+{53}------------------------------------------------
+
+#### Table of Contents
+The table below shows the maturity of DTE Energy's MTM positions. The positions from 2029 and beyond principally represent longer tenor gas structured transactions:
+
+| Source of Fair Value              |     | 2026          
+ (In millions) |    |     | 2027 |     |     | 2028 |    |     | 2029 and Beyond |    |     | Total Fair Value |     |
+|:----------------------------------|:----|:--------------|---:|:----|:-----|----:|:----|:-----|---:|:----|:----------------|---:|:----|:-----------------|----:|
+| Level 1                           |     | $             | 10 |     | $    |  10 |     | $    | -6 |     | $               | -1 |     | $                |  13 |
+| Level 2                           |     |               | 25 |     |      |  38 |     |      | 10 |     |                 |  5 |     |                  |  78 |
+| Level 3                           |     |               | 34 |     |      | -29 |     |      | -3 |     |                 | 17 |     |                  |  19 |
+| MTM before collateral adjustments |     | $             | 69 |     | $    |  19 |     | $    |  1 |     | $               | 21 |     |                  | 110 |
+| Collateral adjustments            |     |               |    |     |      |     |     |      |    |     |                 |    |     |                  | -30 |
+| MTM at December 31, 2025          |     |               |    |     |      |     |     |      |    |     |                 |    |     | $                |  80 |
+
+## Item 7A.
+
+## Quantitative and Qualitative Disclosures About Market Risk

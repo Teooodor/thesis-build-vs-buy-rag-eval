@@ -1,0 +1,13 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| December 31, 2025                                                            
+ (Dollars in millions)                                                        
+ Derivative assets:                                                           |     | Gross Amount |        |     | Amount Offset |        |     | Net Amount in Consolidated Balance Sheets |        |     | Held/Pledged Financial Instruments(1) |    |     | Net Amount |        |
+|:-----------------------------------------------------------------------------|:----|:-------------|-------:|:----|:--------------|-------:|:----|:------------------------------------------|-------:|:----|:--------------------------------------|---:|:----|:-----------|-------:|
+| Derivatives subject to master netting arrangement or similar arrangement     |     | $            |  1,836 |     | $             | -1,157 |     | $                                         |    679 |     | $                                     |  — |     | $          |    679 |
+| Derivatives not subject to master netting arrangement or similar arrangement |     |              |    129 |     |               |      — |     |                                           |    129 |     |                                       |  — |     |            |    129 |
+| Exchange traded derivatives                                                  |     |              |  1,157 |     |               |   -622 |     |                                           |    535 |     |                                       |  — |     |            |    535 |
+| Total derivative assets                                                      |     | $            |  3,122 |     | $             | -1,779 |     | $                                         |  1,343 |     | $                                     |  — |     | $          |  1,343 |
+| Derivative liabilities:                                                      |     |              |        |     |               |        |     |                                           |        |     |                                       |    |     |            |        |
+| Derivatives subject to master netting arrangement or similar arrangement     |     | $            | -3,171 |     | $             |  2,196 |     | $                                         |   -975 |     | $                                     | 77 |     | $          |   -898 |
+| Derivatives not subject to master netting arrangement or similar arrangement |     |              |   -821 |     |               |      — |     |                                           |   -821 |     |                                       |  — |     |            |   -821 |

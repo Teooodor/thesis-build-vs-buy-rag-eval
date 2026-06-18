@@ -1,0 +1,34 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+|                                   |     |                        As of December 31, 2025 |     |                                             |
+|:----------------------------------|:----|-----------------------------------------------:|:----|--------------------------------------------:|
+| ($ in thousands)                  |     | Embedded Derivativeon Funds WithheldReceivable |     | Embedded Derivativeon Funds WithheldPayable |
+| Balance                           |     |                                        $78,858 |     |                                $(2,275,854) |
+| Hypothetical Change:              |     |                                                |     |                                             |
+| +50 bps Interest Rates            |     |                                         -3,602 |     |                                  -1,327,612 |
+| -50 bps Interest Rates            |     |                                          8,729 |     |                                   1,403,934 |
+| +50 bps Investment Credit Spreads |     |                                        -43,570 |     |                                  -1,377,343 |
+| -50 bps Investment Credit Spreads |     |                                         43,570 |     |                                   1,453,665 |
+
+Note: Hypothetical changes to the funds withheld receivable and payable embedded derivative balances do not reflect the impact of related hedges or trading assets which back the funds withheld at interest. Recently Issued Accounting Pronouncements For a full discussion of recently issued accounting pronouncements, see Note 2 "Summary of Significant Accounting Policies" in our financial statements included in this report.
+
+{144}------------------------------------------------
+
+145
+
+## ITEM 7A. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Our exposure to market risks for KKR's asset management and strategic holdings businesses, on a GAAP basis, primarily
+
+relates to movements in one or more of the fair value of investments, including the effect that those movements have on our
+
+management fees, carried interest, and net gains from investment activities. Our exposure to market risks in our insurance
+
+segment, on a GAAP basis, primarily relates to the impact of movements in such market risks on our insurance segment’s
+
+assets, liabilities, and hedge program.
+
+The fair value of investments may fluctuate in response to changes in the values of investments, foreign currency
+
+exchange rates, and interest rates. Additionally, interest rate movements can adversely impact the amount of interest income
+
+we receive on credit instruments bearing variable rates and could also impact the amount of interest that we pay on debt

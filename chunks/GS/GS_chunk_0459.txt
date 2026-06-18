@@ -1,0 +1,16 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                      
+ As of December 2025                
+ Assets                             
+ Government and agency obligations: |     |   |          | Level 1 |   |         | Level 2 |   |       | Level 3 |   |          | Total |
+|:-----------------------------------|:----|:--|---------:|:--------|:--|--------:|:--------|:--|------:|:--------|:--|---------:|:------|
+| U.S.                               |     | $ |  158,405 |         | $ |  73,208 |         | $ |     – |         | $ |  231,613 |       |
+| Non-U.S.                           |     |   |   67,538 |         |   |  36,349 |         |   |    11 |         |   |  103,898 |       |
+| Loans and securities backed by:    |     |   |          |         |   |         |         |   |       |         |   |          |       |
+| Commercial real estate             |     |   |        – |         |   |   1,659 |         |   |    63 |         |   |    1,722 |       |
+| Residential real estate            |     |   |        – |         |   |  12,684 |         |   |    92 |         |   |   12,776 |       |
+| Corporate debt instruments         |     |   |      213 |         |   |  50,521 |         |   |   484 |         |   |   51,218 |       |
+| State and municipal obligations    |     |   |        – |         |   |     377 |         |   |     2 |         |   |      379 |       |
+| Other debt obligations             |     |   |    1,526 |         |   |   3,534 |         |   |    90 |         |   |    5,150 |       |
+| Equity securities                  |     |   |  189,231 |         |   |   1,593 |         |   |   162 |         |   |  190,986 |       |

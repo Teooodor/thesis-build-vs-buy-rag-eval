@@ -1,0 +1,26 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+Cash received as collateral is reported as an asset with a corresponding liability for the return of the collateral. Cash pledged as collateral is recorded as a reduction to cash, and a corresponding receivable is recognized for the return of the cash collateral.
+
+The Company generally can repledge or resell collateral obtained from counterparties, although the Company does not typically exercise such rights. Securities received as collateral are not recognized unless the Company were to exercise its right to sell that collateral or exercise remedies on that collateral upon a counterparty default. Securities that the Company has pledged as collateral continue to be carried as investment assets in the consolidated balance sheets.
+
+The Company does not offset amounts recognized for derivative instruments and amounts recognized for the right to reclaim or the obligation to return cash collateral arising from derivative instruments executed with the same counterparty under a master netting arrangement.
+
+For additional information on the Company's derivative instruments, see Note 4. For additional information on the Company's valuation methodology for derivatives, see Note 5.
+
+Deferred Policy Acquisition Costs: The Company incurs significant costs in connection with acquiring new and renewal insurance business. Costs that are related directly to the successful acquisition of new or the renewal of existing insurance contracts are capitalized as DAC. DAC primarily includes the excess of current-year commissions over ultimate renewal-year commissions and certain direct and incremental policy issue, underwriting and sales expenses directly related to successful policy acquisition.
+
+DAC is amortized on a grouped-contract basis over the expected term of the related contracts, using a constant-level basis, as follows:
+
+<div align='center'>96</div>
+
+{98}------------------------------------------------
+
+Item 8. Financial Statements and Supplementary Data
+
+| Policy Type                    |     | Constant-level Basis        |
+| Life Products (U.S.)           |     | Face Amount                 |
+| Health Products (U.S.)         |     | Number of Policies in Force |
+| Health & Life Products (Japan) |     | Units in Force              |
+
+Face amount is the stated dollar amount that the policy’s beneficiaries receive upon the death of the insured. For life and health products issued in Japan, the constant-level basis used is units in force, which is a proxy for the face amount and insurance in force, respectively.

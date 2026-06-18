@@ -1,0 +1,14 @@
+[Company: Aon plc | Ticker: AON | Filing: 10-K]
+
+Goodwill and Intangible Assets
+
+Goodwill represents the excess of purchase price over the fair value of the net assets acquired in the acquisition of a business. Goodwill is allocated to applicable reporting units. Upon disposition of a business entity, goodwill is allocated to the disposed entity based on the relative fair value of that entity compared to the fair value of the reporting unit in which it was included. Goodwill is not amortized, but instead is tested for impairment at least annually. The goodwill impairment test is performed at the reporting unit level. The Company may initially perform a qualitative analysis to determine if it is more likely than not that the goodwill balance is impaired. If a qualitative assessment is not performed or if a determination is made that it is not more likely than not that the value of the reporting unit exceeds its carrying amount, then the Company will perform a quantitative analysis. If the fair value of a reporting unit is determined to be greater than the carrying value of the reporting unit, goodwill is deemed not to be impaired and no further testing is necessary. If the fair value of a reporting unit is less than the carrying value, a goodwill impairment loss is recognized for the amount that the carrying amount of a reporting unit, including goodwill, exceeds its fair value limited to the total amount of the goodwill allocated to the reporting unit. Any resulting difference will be a charge to Amortization and impairment of intangible assets in the Consolidated Statements of Income in the period in which the determination is made. Fair value is determined using a combination of present value techniques and market prices of comparable businesses.
+
+We classify our intangible assets acquired as either customer-related and contract based, technology and other intangible assets, and tradenames. Amortization basis and estimated useful lives by intangible asset type are generally as follows:
+
+| Intangible Asset Description        |     | Amortization Basis                 |     | Estimated Useful Life |
+| Customer-related and contract-based |     | In line with underlying cash flows |     | 7to23years            |
+| Tradenames                          |     | Straight-line                      |     | 1to10.5years          |
+| Technology and other intangibles    |     | Straight-line                      |     | 5to7years             |
+
+Derivatives

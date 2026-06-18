@@ -1,0 +1,27 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+Descriptions of the regulatory assets and liabilities included in the tables above are summarized below, including their recovery and amortization periods.
+
+| Line Item                       |     | Description                                                                                                                                                                                 |     | End Date of Remaining Recovery/Refund Period |     | Return                                                         |
+| AMI programs - deployment costs |     | Represents installation and ongoing incremental costs of new smart meters, including implementation costs at Pepco and DPL of dynamic pricing for energy usage resulting from smart meters. |     |                                   BGE - 2026 
+                                 Pepco - 2029 
+                                   DPL - 2030 
+                                   ACE - 2045 |     | BGE, Pepco, DPL - Yes                                          
+ ACE - Yes, on incremental costs of new smart meters            |
+| AMI programs - legacy meters    |     | Represents early retirement costs of legacy meters.                                                                                                                                         |     |                                 ComEd - 2028 
+                                   BGE - 2026 
+                                 Pepco - 2029 
+                                   DPL - 2030 
+                                   ACE - 2045 |     | ComEd, Pepco (District of Columbia), DPL (Delaware), ACE - Yes 
+ BGE, Pepco (Maryland), DPL (Maryland) - No                     |
+| Asset retirement obligations    |     | Represents future legally required removal costs associated with existing AROs.                                                                                                             |     |         Over the life of the related assets. |     | Yes, once the removal activities have been performed           |
+| Carbon mitigation credit        |     | Represents CMC procurement costs and credits as well as reasonable costs ComEd has incurred to implement and comply with the CMC procurement process.                                       |     |                                         2026 |     | No                                                             |
+
+<div align='center'>176</div>
+
+{182}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, except per share data unless otherwise noted)</div>
+
+Note 2 — Regulatory Matters

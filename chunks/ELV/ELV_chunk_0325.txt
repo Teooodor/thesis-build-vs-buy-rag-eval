@@ -1,0 +1,22 @@
+[Company: Elevance Health, Inc. | Ticker: ELV | Filing: 10-K]
+
+The effect of reinsurance on benefit expense for the years ended December 31, 2025, 2024 and 2023 is as follows:
+
+|                     |     |   |    2025 |     |   |    2024 |     |   |    2023 |
+|:--------------------|:----|:--|--------:|:----|:--|--------:|:----|:--|--------:|
+| Direct              |     | $ | 143,820 |     | $ | 123,602 |     | $ | 119,409 |
+| Assumed             |     |   |   4,475 |     |   |   4,021 |     |   |   4,984 |
+| Ceded               |     |   |     -72 |     |   |     -56 |     |   |     -63 |
+| Net benefit expense |     | $ | 148,223 |     | $ | 127,567 |     | $ | 124,330 |
+
+#### 18. Leases
+We lease office space and certain computer and related equipment using noncancelable operating leases. Our leases have remaining lease terms of 1year to 11years.
+
+The information related to our leases is as follows:
+
+|                               |     | Balance Sheet Location       |     | December 31, 2025 |     |     |   |     | December 31, 2024 |
+|:------------------------------|:----|:-----------------------------|:----|:------------------|----:|:----|:--|----:|:------------------|
+| Operating Leases              |     |                              |     |                   |     |     |   |     |                   |
+| ROU assets                    |     | Other noncurrent assets      |     | $                 | 452 |     | $ | 567 |                   |
+| Lease liabilities, current    |     | Other current liabilities    |     |                   | 131 |     |   | 153 |                   |
+| Lease liabilities, noncurrent |     | Other noncurrent liabilities |     | $                 | 529 |     | $ | 658 |                   |

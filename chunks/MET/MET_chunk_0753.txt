@@ -1,0 +1,34 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+__________________
+
+(1) Option-based only.
+
+(2) Extrapolation beyond the observable limits of the curve(s).
+
+Embedded Derivatives
+
+Embedded derivatives principally include equity-indexed annuity contracts and investment risk within funds withheld related to certain reinsurance agreements. Embedded derivatives are recorded at estimated fair value with changes in estimated fair value reported in net income.
+
+<div align='center'>256</div>
+
+{257}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)
+
+#### 13. Fair Value (continued)
+The estimated fair value of the embedded derivatives within funds withheld related to certain ceded reinsurance is determined based on the change in estimated fair value of the underlying assets held by the Company in a reference portfolio backing the funds withheld liability. The estimated fair value of the underlying assets is determined as described in “— Investments — Securities, Short-term Investments and Other Investments.” The estimated fair value of these embedded derivatives is included, along with their funds withheld hosts, in other liabilities on the consolidated balance sheets with changes in estimated fair value recorded in net derivative gains (losses). Changes in the credit spreads on the underlying assets, interest rates and market volatility may result in significant fluctuations in the estimated fair value of these embedded derivatives that could materially affect net income.
+
+The estimated fair value of the embedded equity indexed derivatives, based on the present value of future equity returns to the policyholder using actuarial and present value assumptions including expectations concerning policyholder behavior, is calculated by the Company’s actuarial department. The calculation is based on in-force business and uses standard capital market techniques, such as Black-Scholes, to calculate the value of the portion of the embedded derivative for which the terms are set. The portion of the embedded derivative covering the period beyond where terms are set is calculated as the present value of amounts expected to be spent to provide equity indexed returns in those periods. The valuation of these embedded derivatives also includes the establishment of a risk margin, as well as changes in nonperformance risk.
+
+Notes Issued by CFEs
+
+The estimated fair value of these notes are based on the estimated fair value of the corresponding securities which collateralize the notes. Since the notes are valued based on referenced collateral, they are classified as Level 3.
+
+MRBs
+
+See Note 6 for information on the Company’s valuation approaches and key inputs for MRBs.
+
+Transfers between Levels

@@ -1,0 +1,11 @@
+[Company: AES CORP | Ticker: AES | Filing: 10-K]
+
+| Business                     |     |     |     | Location       |     | Fuel           |     |     | Gross MW |       |     | AES Equity Interest |     |   |     | Expected Date of Commercial Operations |     |                   |
+| Keydet                       |     |     |     | US-VA          |     | Solar          |     |     |          |    62 |     |                     |  75 | % |     |                                        |     | 1H 2026           |
+| West Camp                    |     |     |     | US-AZ          |     | Wind           |     |     |          |    80 |     |                     |  75 | % |     |                                        |     | 1H 2026           |
+| Halifax                      |     |     |     | US-NC          |     | Solar          |     |     |          |    80 |     |                     |  75 | % |     |                                        |     | 1H 2026           |
+| Jobos                        |     |     |     | US-PR          |     | Solar          |     |     |          |    80 |     |                     |  70 | % |     |                                        |     | 1H 2026           |
+|                              |     |     |     | Energy Storage |     |                | 110 |     |          |       |     |                     |     |   |     |                                        |     |                   |
+| Salinas                      |     |     |     | US-PR          |     | Solar          |     |     |          |   120 |     |                     |  70 | % |     |                                        |     | 1H 2026           |
+| Energy Storage               |     | 175 |     |                |     |                |     |     |          |       |     |                     |     |   |     |                                        |     |                   |
+| Arenales                     |     |     |     | Chile          |     | Energy Storage |     |     |          |   300 |     |                     | 100 | % |     |                                        |     | 1H 2026           |

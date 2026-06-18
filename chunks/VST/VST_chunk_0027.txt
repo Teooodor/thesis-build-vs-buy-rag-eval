@@ -1,0 +1,15 @@
+[Company: Vistra Corp. | Ticker: VST | Filing: 10-K]
+
+Our generation operations by segment are represented in the following table:
+
+| Segment |     | Net Capacity (MW) |        |     | % of Net Capacity |     | ISO/RTO                      |
+| Texas   |     |                   | 19,858 |     | 46%               |     | ERCOT                        |
+| East    |     |                   | 22,254 |     | 51%               |     | PJM, ISO-NE, MISO, and NYISO |
+| West    |     |                   |  1,529 |     | 3%                |     | CAISO                        |
+| Total   |     |                   | 43,641 |     | 100%              |     |                              |
+
+Wholesale Operations — Our wholesale commodity risk management group is responsible for dispatching our generation fleet in response to market needs after implementing portfolio optimization strategies, thus linking and integrating the generation fleet production with our retail customer and wholesale sales opportunities. Market demand, also known as load, faced by electric power systems, such as those we operate in, varies from moment to moment as a result of changes in business and residential demand, which is often driven by weather. Unlike most other commodities, the production and consumption of electricity must remain balanced on an instantaneous basis. There is a certain baseline demand for electricity across an electric power system that occurs throughout the day, which is typically satisfied by baseload generation units with low variable operating costs. Baseload generation units can also increase output to satisfy certain incremental demand and reduce output when demand is unusually low. Intermediate/load-following generation units, which can more efficiently change their output to satisfy increases in demand, typically satisfy a large proportion of changes in intraday load as they respond to daily increases in demand or unexpected changes in supply created by reduced generation from renewable resources or other generator outages. Peak daily loads may be satisfied by peaking units. Peaking units are typically the most expensive to operate, but they can quickly start up and shut down to meet brief peaks in demand. In general, baseload units, intermediate/load following units, and peaking units are dispatched into the ISO/RTO grid in order from lowest to highest variable cost. Price formation is typically based on the highest variable cost unit that clears the market to satisfy system demand at a given point in time.
+
+<div align='center'>2</div>
+
+{10}------------------------------------------------

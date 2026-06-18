@@ -1,0 +1,26 @@
+[Company: HP INC | Ticker: HPQ | Filing: 10-K]
+
+<div align='center'>40</div>
+
+{40}------------------------------------------------
+
+Key working capital metrics
+
+Management utilizes current cash conversion cycle information to manage our working capital level. The table below presents the cash conversion cycle:
+
+|                                                           |     | As of October 31 |      |     |      |      |     |      |      |
+|                                                           |     |             2025 |      |     | 2024 |      |     | 2023 |      |
+| Days of sales outstanding in accounts receivable (“DSO”)  |     |                  |   35 |     |      |   33 |     |      |   28 |
+| Days of supply in inventory (“DOS”)                       |     |                  |   66 |     |      |   63 |     |      |   57 |
+| Days of purchases outstanding in accounts payable (“DPO”) |     |                  | -139 |     |      | -138 |     |      | -117 |
+| Cash conversion cycle                                     |     |                  |  -38 |     |      |  -42 |     |      |  -32 |
+
+October 31, 2025 as compared to October 31, 2024
+
+The cash conversion cycle is the sum of days of DSO and DOS less DPO. Items which may cause the cash conversion cycle in a particular period to differ from historical trends include, but are not limited to, changes in business mix, changes in payment terms, timing and extent of receivables factoring, seasonal trends and the timing of revenue recognition and inventory purchases within the period.
+
+DSO measures the average number of days our receivables are outstanding. DSO is calculated by dividing ending accounts receivable, net of allowance for credit losses, by a 90-day average of net revenue. The increase in DSO was primarily due to lower factoring.
+
+DOS measures the average number of days from procurement to sale of our product. DOS is calculated by dividing ending inventory by a 90-day average of cost of goods sold. The increase in DOS was primarily due to higher Personal Systems volume driven by Windows-based PC operating system refresh demand, tariff mitigation and supply chain resiliency actions.
+
+DPO measures the average number of days our accounts payable balances are outstanding. DPO is calculated by dividing ending accounts payable by a 90-day average of cost of goods sold. The increase in DPO was primarily due to higher purchasing volumes.

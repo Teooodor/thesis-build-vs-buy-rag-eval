@@ -1,0 +1,22 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+|     |     | 2025 vs. 
+ Normal   |      |   |     | 2024 vs. 
+ Normal   |       |   |     | 2025 vs. 2024 |       |   |
+| HDD |     |          | -6.2 | % |     |          | -15.4 | % |     |               |   8.7 | % |
+| CDD |     |          | -4.9 |   |     |          |  28.1 |   |     |               | -23.5 |   |
+| THI |     |          | 11.2 |   |     |          | -11.2 |   |     |               |  26.8 |   |
+
+Weather — Estimated impact of temperature variations on EPS compared with normal weather conditions:
+
+|                              |     | 2025 vs. Normal |        |     | 2024 vs. Normal |        |     | 2025 vs. 2024 |        |
+|:-----------------------------|:----|:----------------|-------:|:----|:----------------|-------:|:----|:--------------|-------:|
+| Retail electric              |     | $               | -0.015 |     | $               | -0.008 |     | $             | -0.007 |
+| Decoupling and sales true-up |     |                 |      — |     |                 |  0.047 |     |               | -0.047 |
+| Electric total               |     | $               | -0.015 |     | $               |  0.039 |     | $             | -0.054 |
+| Firm natural gas             |     |                 | -0.033 |     |                 | -0.070 |     |               |  0.037 |
+| Decoupling                   |     |                 |  0.005 |     |                 |  0.027 |     |               | -0.022 |
+| Gas total                    |     | $               | -0.028 |     | $               | -0.043 |     | $             |  0.015 |
+| Total                        |     | $               | -0.043 |     | $               | -0.004 |     | $             | -0.039 |
+
+Sales — Sales growth (decline) for actual and weather-normalized sales:

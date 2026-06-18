@@ -1,0 +1,10 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+| Name of Facility             |     | Power Market |     | Plant Type |     | Primary Fuel |     | Location |     |                  |     | Rated MW Capacity(a) |        |     | Net MW Capacity(b) |        |     | % Owned |       |       |
+| Texas                        |     |              |     |            |     |              |     |          |     |                  |     |                      |        |     |                    |        |     |         |       |       |
+| Cedar Bayou                  |     | ERCOT        |     | Fossil     |     | Natural Gas  |     | TX       |     |                  |     |                      |  1,495 |     |                    |  1,495 |     |         | 100.0 |       |
+| Cedar Bayou 4                |     | ERCOT        |     | Fossil     |     | Natural Gas  |     | TX       |     |                  |     |                      |    504 |     |                    |    252 |     |         |  50.0 |       |
+| Chamon                       |     | ERCOT        |     | Fossil     |     | Natural Gas  |     | TX       |     |                  |     |                      |     92 |     |                    |     92 |     |         | 100.0 |       |
+| Greens Bayou                 |     | ERCOT        |     | Fossil     |     | Natural Gas  |     | TX       |     |                  |     |                      |    327 |     |                    |    327 |     |         | 100.0 |       |
+| Limestone                    |     | ERCOT        |     | Fossil     |     | Coal         |     | TX       |     |                  |     |                      |  1,688 |     |                    |  1,688 |     |         | 100.0 |       |
+| Port Comfort                 |     | ERCOT        |     | Fossil     |     | Natural Gas  |     | TX       |     |                  |     |                      |     84 |     |                    |     84 |     |         | 100.0 |       |

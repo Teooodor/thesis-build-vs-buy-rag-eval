@@ -1,0 +1,20 @@
+[Company: Air Products & Chemicals, Inc. | Ticker: APD | Filing: 10-K]
+
+As part of the Company’s information security training program, all employees participate in various cybersecurity awareness activities, including an annual Information Security Awareness training module and monthly simulated email phishing events.
+
+In addition to our internal resources, we leverage third-partyservice partners to expand the capabilities of our cybersecurity program. This may include testing the program’s protection measures as well as services for incident detection, investigation, and recovery. We also leverage third-partyservice providers to conduct tabletop exercises and perform assessments against cybersecurity frameworks. In fiscal year 2025, Air Products conducted a comprehensive internal audit of its cybersecurity program to evaluate the effectiveness of controls across enterprise information technology, operational technology, and pipeline environments.
+
+Our suppliers and third-party service providers are subject to cybersecurity obligations. Prior to engagement, we assess the cybersecurity posture of third-party service providers who store, process, or transmit Air Products' information. In many cases, our agreements include requirements for suppliers and other service providers to notify us if they suffer a cybersecurity incident that may affect us.
+
+The Company maintains policies and procedures for preventive controls for enterprise applications including, but not limited to, access controls and change management. In addition, we maintain relevant business continuity and disaster recovery plans as part of our overall cybersecurity risk management strategy.
+
+For a discussion of risks related to potential cybersecurity incidents, please refer to Item 1A, Risk Factors - Risks Related to Our Business - Risks related to the approval, execution, and operation of our projects, particularly with respect to our largest projects, may adversely affect our operations or results of operations , of this Annual Report on Form 10-K.
+
+22
+
+{22}------------------------------------------------
+
+#### Cybersecurity Governance
+Our Board of Directors recognizes the importance of cybersecurity and has oversight responsibility for cybersecurity risks. The Board of Directors receives updates on our cybersecurity program at least quarterly from our Chief Information Officer ("CIO") and Chief Information Security Officer ("CISO").In addition, the Board’s Audit and Finance Committee, which is composed entirely of independent directors, receives quarterly reports regarding our ERM program and top risks, including those relating to cybersecurity.
+
+Our CIO is a member of the Company’s senior executive leadership team and is responsible for the administration of the cybersecurity risk management program. Prior to joining the company in 2020, our CIO spent 24 years in the aerospace and defense industry and held multiple senior leadership roles within digital technology, leading large global organizations in all aspects of digital technology, including cybersecurity risk management.

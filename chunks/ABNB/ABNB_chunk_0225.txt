@@ -1,0 +1,17 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+#### Note 15. Net Income per Share
+The following table sets forth the computation of basic and diluted net income per share attributable to common stockholders for the years indicated (in millions, except per share amounts):
+
+|                                                                                                                    |     | Year Ended December 31, |  2023 |     |   |  2024 |     |   |  2025 |
+|:-------------------------------------------------------------------------------------------------------------------|:----|:------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Net income                                                                                                         |     | $                       | 4,792 |     | $ | 2,648 |     | $ | 2,511 |
+| Add: convertible notes interest expense, net of tax                                                                |     |                         |     3 |     |   |     4 |     |   |     3 |
+| Net income - diluted                                                                                               |     | $                       | 4,795 |     | $ | 2,652 |     | $ | 2,514 |
+| Weighted-average shares in computing net income per share attributable to Class A and Class B common stockholders: |     |                         |       |     |   |       |     |   |       |
+| Basic                                                                                                              |     |                         |   637 |     |   |   632 |     |   |   613 |
+| Effect of dilutive securities                                                                                      |     |                         |    25 |     |   |    13 |     |   |    10 |
+| Diluted                                                                                                            |     |                         |   662 |     |   |   645 |     |   |   623 |
+| Net income per share attributable to Class A and Class B common stockholders:                                      |     |                         |       |     |   |       |     |   |       |
+| Basic                                                                                                              |     | $                       |  7.52 |     | $ |  4.19 |     | $ |  4.10 |
+| Diluted                                                                                                            |     | $                       |  7.24 |     | $ |  4.11 |     | $ |  4.03 |

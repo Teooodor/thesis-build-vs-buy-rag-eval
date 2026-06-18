@@ -1,0 +1,19 @@
+[Company: STERIS plc | Ticker: STE | Filing: 10-K]
+
+The components of the provision for income taxes related to income from continuing operations consisted of the following:
+
+| Years Ended March 31,            |     | 2025 |         |     | 2024 |         |     | 2023 |          |
+|:---------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|---------:|
+| Current:                         |     |      |         |     |      |         |     |      |          |
+| United States federal            |     | $    | 145,178 |     | $    | 133,498 |     | $    |  128,793 |
+| United States state and local    |     |      |  32,359 |     |      |  26,230 |     |      |   31,073 |
+| Ireland                          |     |      |  12,885 |     |      |   7,639 |     |      |    8,837 |
+| Other locations                  |     |      |  51,280 |     |      |  51,283 |     |      |   59,422 |
+|                                  |     |      | 241,702 |     |      | 218,650 |     |      |  228,125 |
+| Deferred:                        |     |      |         |     |      |         |     |      |          |
+| United States federal            |     |      | -43,096 |     |      | -43,484 |     |      |  -39,030 |
+| United States state and local    |     |      |  -5,036 |     |      | -11,222 |     |      |  -43,843 |
+| Ireland                          |     |      |    -588 |     |      |    -923 |     |      |     -864 |
+| Other locations                  |     |      |  -8,332 |     |      | -13,491 |     |      |  -20,319 |
+|                                  |     |      | -57,052 |     |      | -69,120 |     |      | -104,056 |
+| Total Provision for Income Taxes |     | $    | 184,650 |     | $    | 149,530 |     | $    |  124,069 |

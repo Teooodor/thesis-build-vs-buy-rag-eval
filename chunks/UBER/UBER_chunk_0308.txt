@@ -1,0 +1,22 @@
+[Company: Uber Technologies, Inc | Ticker: UBER | Filing: 10-K]
+
+| Deferred tax assets                                   |     | As of December 31, 
+ 2024               |        |     | 2025 |        |
+|:------------------------------------------------------|:----|:-------------------|-------:|:----|:-----|-------:|
+| Net operating loss carryforwards                      |     | $                  |  4,319 |     | $    |  3,177 |
+| Research and development credits                      |     |                    |  1,539 |     |      |  1,641 |
+| Stock-based compensation                              |     |                    |     71 |     |      |    122 |
+| Accruals and reserves                                 |     |                    |    730 |     |      |  1,297 |
+| Accrued legal                                         |     |                    |    221 |     |      |    234 |
+| Fixed assets and intangible assets(1)                 |     |                    |  3,226 |     |      |  2,938 |
+| Lease liability                                       |     |                    |    391 |     |      |    367 |
+| Interest limitation carryforwards                     |     |                    |    760 |     |      |    657 |
+| Capitalized research expenses(1)                      |     |                    |  1,591 |     |      |  2,175 |
+| Other                                                 |     |                    |    381 |     |      |    307 |
+| Total deferred tax assets                             |     |                    | 13,229 |     |      | 12,915 |
+| Less: Valuation allowance                             |     |                    | -6,267 |     |      | -1,312 |
+| Total deferred tax assets, net of valuation allowance |     |                    |  6,962 |     |      | 11,603 |
+| Deferred tax liabilities                              |     |                    |        |     |      |        |
+| Investments                                           |     |                    |    515 |     |      |    418 |
+| Right-of-use assets                                   |     |                    |    270 |     |      |    253 |
+| Other                                                 |     |                    |     14 |     |      |      9 |

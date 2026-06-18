@@ -1,0 +1,12 @@
+[Company: MICRON TECHNOLOGY INC | Ticker: MU | Filing: 10-K]
+
+Data Center DRAM : CDBU sales to OEM data center customers are driven by server and storage demand to support mid-tier cloud and enterprise customers, and our sales consisted primarily of DDR5 and DDR4.
+
+Data Center SSDs and NAND : The rapid proliferation of AI, cloud computing, and big data are fueling demand for high-performance and high-capacity storage in data centers. In 2025, we qualified and began shipping our 9550 series SSD to meet the growing demands of AI, high-performance computing, and many other workloads. This fully integrated solution enables improved performance, power efficiency, and security features for data center operators. In 2025, we also qualified and began shipping our 6550 ION SSD, which delivers lower power while providing better performance and better data center footprint efficiency with more density per rack for data centers. Both products utilized Micron’s G8 NAND and internally designed and vertically integrated engineering capability consisting of a controller, firmware, NAND, and DRAM. We also strengthened our portfolio with our first G9-based data center products, including our PCIe Gen6 SSDs.
+
+Total reported CDBU revenue was $7.23 billion in 2025, $4.98 billion in 2024, and $2.12 billion in 2023. CDBU sales to the data center SSD market in 2025 consisted primarily of our 5400, 6500 ION, 7450, 7500, and 9550 series SSDs. CDBU sales also included sales of our DDR5 and DRR4 and component NAND sales of QLC and TLC.
+
+#### Mobile and Client Business Unit (“MCBU”)
+MCBU is focused on memory and storage solutions for the mobile and client segments. Additionally, MCBU sales include our Crucial-branded SSDs and DRAM sold to the consumer market and component DRAM and NAND sales of TLC and QLC.
+
+Mobile : Consists of memory and storage products sold into the smartphone and other mobile-device markets, including discrete NAND, DRAM, and managed NAND products. MCBU offers a portfolio of MCPs and managed NAND, including products which combine e.MMC/UFS solutions with LPDDR, along with a suite of unique firmware features designed for next-generation smartphones and to accelerate AI applications in the mobile market.

@@ -1,0 +1,23 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                                                  |     | Year Ended December 31, 2025 |         |     |      |   |
+|:-------------------------------------------------|:----|:-----------------------------|--------:|:----|-----:|:--|
+| Tax at federal statutory rate                    |     | $                            | 357,813 |     | 21.2 | % |
+| State and local taxes, net of federal benefit(i) |     |                              |  72,230 |     |  4.3 |   |
+| Foreign tax effects                              |     |                              |         |     |      |   |
+| Ireland                                          |     |                              |         |     |      |   |
+| Change in valuation allowance                    |     |                              | -55,904 |     | -3.3 |   |
+| Other                                            |     |                              |   4,958 |     |  0.3 |   |
+| Other foreign jurisdictions                      |     |                              |  27,402 |     |  1.6 |   |
+| Effect of cross border tax laws                  |     |                              |         |     |      |   |
+| Subpart F inclusion                              |     |                              |  21,872 |     |  1.3 |   |
+| Other                                            |     |                              |   3,819 |     |  0.2 |   |
+| Tax credits                                      |     |                              |         |     |      |   |
+| Research and development credits                 |     |                              | -55,885 |     | -3.3 |   |
+| Changes in valuation allowance                   |     |                              |  -2,160 |     | -0.1 |   |
+| Non-taxable or non-deductible items              |     |                              |         |     |      |   |
+| Share-based compensation                         |     |                              |  13,371 |     |  0.8 |   |
+| Other                                            |     |                              |  18,975 |     |  1.1 |   |
+| Changes in unrecognized tax benefits             |     |                              | -13,605 |     | -0.8 |   |
+| Other                                            |     |                              |  -7,185 |     | -0.5 |   |
+| Total                                            |     | $                            | 385,701 |     | 22.8 | % |

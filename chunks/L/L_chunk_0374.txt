@@ -1,0 +1,15 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+| Balance, December 31                                       |     | $    |  3,363 |     | $    |  3,425 |     | $    |  3,710 |
+| Present value of future benefits & expenses                |     |      |        |     |      |        |     |      |        |
+| Balance, January 1                                         |     | $    | 16,583 |     | $    | 17,669 |     | $    | 17,471 |
+| Effect of changes in discount rate                         |     |      |    440 |     |      |   -578 |     |      |   -125 |
+| Balance, January 1, at original locked in discount rate    |     |      | 17,023 |     |      | 17,091 |     |      | 17,346 |
+| Effect of changes in cash flow assumptions (a)             |     |      |    121 |     |      |    126 |     |      |     36 |
+| Effect of actual variances from expected experience (a)    |     |      |     87 |     |      |     69 |     |      |    -46 |
+| Adjusted balance, January 1                                |     |      | 17,231 |     |      | 17,286 |     |      | 17,336 |
+| Interest accrual                                           |     |      |    918 |     |      |    924 |     |      |    962 |
+| Benefit & expense payments                                 |     |      | -1,165 |     |      | -1,187 |     |      | -1,207 |
+| Balance, end of period at original locked in discount rate |     |      | 16,984 |     |      | 17,023 |     |      | 17,091 |
+| Effect of changes in discount rate                         |     |      |   -173 |     |      |   -440 |     |      |    578 |
+| Balance, December 31                                       |     | $    | 16,811 |     | $    | 16,583 |     | $    | 17,669 |

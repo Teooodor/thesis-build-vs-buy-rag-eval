@@ -1,0 +1,21 @@
+[Company: TYLER TECHNOLOGIES INC | Ticker: TYL | Filing: 10-K]
+
+(16) EARNINGS PER SHARE
+
+The following table details the reconciliation of basic earnings per share to diluted earnings per share:
+
+| Numerator for basic and diluted earnings per share:                           |     | Years Ended December 31, 
+ 2025                     |         |     | 2024 |         |     | 2023 |         |
+|:------------------------------------------------------------------------------|:----|:-------------------------|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Net income                                                                    |     | $                        | 315,603 |     | $    | 263,026 |     | $    | 165,919 |
+| Denominator:                                                                  |     |                          |         |     |      |         |     |      |         |
+| Weighted-average basic common shares outstanding                              |     |                          |  43,095 |     |      |  42,611 |     |      |  42,024 |
+| Assumed conversion of dilutive securities:                                    |     |                          |         |     |      |         |     |      |         |
+| Stock awards                                                                  |     |                          |     590 |     |      |     793 |     |      |     745 |
+| Convertible Senior Notes                                                      |     |                          |     127 |     |      |      93 |     |      |       — |
+| Denominator for diluted earnings per share - Adjusted weighted-average shares |     |                          |  43,812 |     |      |  43,497 |     |      |  42,769 |
+| Earnings per common share:                                                    |     |                          |         |     |      |         |     |      |         |
+| Basic                                                                         |     | $                        |    7.32 |     | $    |    6.17 |     | $    |    3.95 |
+| Diluted                                                                       |     | $                        |    7.20 |     | $    |    6.05 |     | $    |    3.88 |
+
+Stock awards representing the right to purchase common stock of approximately 66,000shares in 2025, 67,000shares in 2024, and 343,000shares in 2023, were not included in the computation of diluted earnings per share because their inclusion would have had an antidilutive effect.

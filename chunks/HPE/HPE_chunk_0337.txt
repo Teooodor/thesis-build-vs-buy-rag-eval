@@ -1,0 +1,19 @@
+[Company: Hewlett Packard Enterprise Co | Ticker: HPE | Filing: 10-K]
+
+The following table presents amounts included in the Consolidated Statements of Earnings related to lessor activity:
+
+|                                                                    |     | Location         |     | For the fiscal years ended October 31, 
+ 2025                                   
+ In millions                            |       |     | 2024 |       |     | 2023 |       |
+|:-------------------------------------------------------------------|:----|:-----------------|:----|:---------------------------------------|------:|:----|:-----|------:|:----|:-----|------:|
+| Interest income from sales-type leases and direct financing leases |     | Financing income |     | $                                      |   767 |     | $    |   668 |     | $    |   547 |
+| Lease income from operating leases                                 |     | Services         |     |                                        | 2,156 |     |      | 2,344 |     |      | 2,407 |
+| Total lease income                                                 |     |                  |     | $                                      | 2,923 |     | $    | 3,012 |     | $    | 2,954 |
+
+Variable Interest Entities
+
+The Company has issued asset-backed debt securities under a fixed-term securitization program to private investors. The asset-backed debt securities are collateralized by the U.S. fixed-term financing receivables and leased equipment in the offering, which is held by a Special Purpose Entity (“SPE”). The SPE meets the definition of a Variable Interest Entity (“VIE”) and is consolidated, along with the associated debt, into the Consolidated Financial Statements as the Company is the primary beneficiary of the VIE. The SPE is a bankruptcy-remote legal entity with separate assets and liabilities. The purpose of the SPE is to facilitate the funding of customer receivables and leased equipment in the capital markets.
+
+The Company's risk of loss related to securitized receivables and leased equipment is limited to the amount by which the Company's right to receive collections for assets securitized exceeds the amount required to pay interest, principal, and fees and expenses related to the asset-backed securities.
+
+The following table presents the assets and liabilities held by the consolidated VIE as of October 31, 2025 and 2024, which are included in the Consolidated Balance Sheets. The assets in the table below include those that can be used to settle the obligations of the VIE. Additionally, general creditors do not have recourse to the assets of the VIE.

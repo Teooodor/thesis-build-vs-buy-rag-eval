@@ -1,0 +1,19 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+For derivatives associated with VIEs where the Company is the primary beneficiary, the Company is not the direct counterparty to the swap contracts. Nevertheless, the Company has full transparency into the contracts to properly value the swaps for reporting purposes. For these derivatives, the Company utilizes valuation models developed by independent valuation analytics providers. The models are market standard discounted cash flow models and all associated processes and controls are executed by Company personnel. These models take into consideration any unique characteristics of the derivatives in determining the appropriate valuation methodology to estimate expected cash flows. The fair values of these swaps are based on observable market inputs and are classified as Level 2 within the fair value hierarchy.
+
+For forward bond purchase commitments with VIEs, the fair value of the derivative is based on the difference in the fixed purchase price and the current market value of the related bond prior to the settlement date. Since the bond is typically a public bond with readily available pricing, the derivatives associated with the forward purchase commitment are classified as Level 2 within the fair value hierarchy.
+
+Commercial mortgage and other loans
+
+Commercial mortgage and other loans include TREs, CMLs, MMLs and other loans. The Company's loan receivables do not have readily determinable market prices and generally lack market liquidity. Fair values for loan receivables are determined based on the present value of expected future cash flows discounted at the applicable U.S. Treasury or floating-rate benchmark yield plus an appropriate spread that considers other risk factors, such as credit and liquidity risk. The spreads are a significant component of the pricing inputs and are generally considered unobservable. Therefore, these investments are classified as Level 3 within the fair value hierarchy.
+
+Other investments
+
+Other investments includes short-term investments that are measured at fair value where amortized cost approximates fair value.
+
+Other policyholders' funds
+
+The largest component of the other policyholders' funds liability is the Company's annuity line of business in Aflac Japan. The Company's annuities have fixed benefits and premiums. For this product, the Company estimates the fair value to be equal to the cash surrender value. This is analogous to the value paid to policyholders on the valuation date if they were to surrender their policy. The Company periodically checks the cash value against discounted cash flow projections for reasonableness. The Company considers its inputs for this valuation to be unobservable and have accordingly classified this valuation as Level 3.
+
+Notes payable

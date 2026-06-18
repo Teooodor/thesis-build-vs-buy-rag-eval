@@ -1,0 +1,21 @@
+[Company: SYSCO CORP | Ticker: SYY | Filing: 10-K]
+
+<div align='center'>99</div>
+
+{101}------------------------------------------------
+
+#### 16. EARNINGS PER SHARE
+The following table sets forth the computation of basic and diluted earnings per share:
+
+| Numerator:                                  |     | 2025                                               
+ (In millions, except for share and per share data) |             |     | 2024 |             |     | 2023 |             |
+|:--------------------------------------------|:----|:---------------------------------------------------|------------:|:----|:-----|------------:|:----|:-----|------------:|
+| Net earnings                                |     | $                                                  |       1,828 |     | $    |       1,955 |     | $    |       1,770 |
+| Denominator:                                |     |                                                    |             |     |      |             |     |      |             |
+| Weighted-average basic shares outstanding   |     |                                                    | 488,144,333 |     |      | 501,238,422 |     |      | 507,362,913 |
+| Dilutive effect of share-based awards       |     |                                                    |   1,681,315 |     |      |   1,857,664 |     |      |   2,356,843 |
+| Weighted-average diluted shares outstanding |     |                                                    | 489,825,648 |     |      | 503,096,086 |     |      | 509,719,756 |
+| Basic earnings per share                    |     | $                                                  |        3.74 |     | $    |        3.90 |     | $    |        3.49 |
+| Diluted earnings per share                  |     | $                                                  |        3.73 |     | $    |        3.89 |     | $    |        3.47 |
+
+The number of securities that were not included in the diluted earnings per share calculation because the effect would have been anti-dilutive was approximately 4,176,838, 4,611,724and 2,373,000for fiscal 2025, 2024 and 2023, respectively.

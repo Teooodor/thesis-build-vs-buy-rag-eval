@@ -1,0 +1,24 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+<div align='center'>100</div>
+
+{100}------------------------------------------------
+
+| (In thousands)                                  |     |                               |     | December 31, 2025 |            |
+|:------------------------------------------------|:----|:------------------------------|:----|:------------------|-----------:|
+| Loss reserve discount:                          |     |                               |     |                   |            |
+|                                                 |     | Other liability               |     | $                 |          — |
+|                                                 |     | Workers' compensation         |     |                   |     -9,263 |
+|                                                 |     | Professional liability        |     |                   |          — |
+|                                                 |     | Auto                          |     |                   |          — |
+|                                                 |     | Short-tail lines              |     |                   |          — |
+|                                                 |     | Other                         |     |                   |          — |
+|                                                 |     | Insurance                     |     |                   |     -9,263 |
+|                                                 |     | Casualty                      |     |                   |    -64,732 |
+|                                                 |     | Monoline excess               |     |                   |   -346,407 |
+|                                                 |     | Property                      |     |                   |          — |
+|                                                 |     | Reinsurance & Monoline Excess |     |                   |   -411,139 |
+| Total loss reserve discount                     |     |                               |     | $                 |   -420,402 |
+| Total gross reserves for loss and loss expenses |     |                               |     | $                 | 22,207,773 |
+
+The following is supplementary information regarding average historical claims duration as of December 31, 2025:

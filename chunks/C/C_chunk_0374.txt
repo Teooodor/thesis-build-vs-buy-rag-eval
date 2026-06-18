@@ -1,0 +1,6 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Specific risk-only component(3)                                                                                 |                        | $ |                -4 |     | $ |           -2 |     | $ |                11 |     | $ |           -3 |
+| Total trading VaR—general market risk factors only (excluding credit portfolios)                                |                        | $ |               125 |     | $ |          121 |     | $ |               115 |     | $ |          128 |
+| Incremental impact of the credit portfolio(4)                                                                   |                        | $ |                 2 |     | $ |            7 |     | $ |                 4 |     | $ |            8 |
+| Total trading and credit portfolio VaR                                                                          |                        | $ |               123 |     | $ |          126 |     | $ |               130 |     | $ |          133 |

@@ -1,0 +1,22 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+| (in millions)                                  
+ Change in plan assets:                         |     | 2025 |       |     | 2024 |       |
+|:-----------------------------------------------|:----|:-----|------:|:----|:-----|------:|
+| Fair value of plan assets at beginning of year |     | $    | 2,471 |     | $    | 2,499 |
+| Actual return on plan assets                   |     |      |   200 |     |      |    74 |
+| Company contributions                          |     |      |     7 |     |      |     5 |
+| Plan participant contribution                  |     |      |    91 |     |      |    84 |
+| Benefits and expenses paid                     |     |      |  -196 |     |      |  -191 |
+| Fair value of plan assets at end of year       |     | $    | 2,573 |     | $    | 2,471 |
+| Change in benefit obligation:                  |     |      |       |     |      |       |
+| Benefit obligation at beginning of year        |     | $    | 1,279 |     | $    | 1,377 |
+| Service cost for benefits earned               |     |      |    38 |     |      |    41 |
+| Interest cost                                  |     |      |    73 |     |      |    71 |
+| Actuarial loss (gain)(1)                       |     |      |   125 |     |      |  -123 |
+| Benefits and expenses paid                     |     |      |  -182 |     |      |  -174 |
+| Federal subsidy on benefits paid               |     |      |     4 |     |      |     3 |
+| Plan participant contributions                 |     |      |    91 |     |      |    84 |
+| Benefit obligation at end of year              |     | $    | 1,428 |     | $    | 1,279 |
+| Funded Status:(2)                              |     |      |       |     |      |       |
+| Noncurrent asset                               |     | $    | 1,144 |     | $    | 1,192 |

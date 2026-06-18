@@ -1,0 +1,23 @@
+[Company: WATERS CORP /DE/ | Ticker: WAT | Filing: 10-K]
+
+| Location                |     | Function (2) |               |     | Owned/Leased |
+| Golden, CO              |     |              | M, R, S, D, A |     | Owned        |
+| New Castle, DE          |     |              | M, R, S, D, A |     | Owned        |
+| Franklin, MA            |     |              | D             |     | Leased       |
+| Milford, MA             |     |              | M, R, S, A    |     | Owned        |
+| Taunton, MA             |     |              | M, R          |     | Owned        |
+| Cambridge, MA           |     |              | R, S          |     | Leased       |
+| Eden Prairie, MN        |     |              | M, R, S, D, A |     | Leased       |
+| Lindon, UT              |     |              | M, R, S, D, A |     | Leased       |
+| Santa Barbara, CA       |     |              | M, R, S, D, A |     | Leased       |
+| Beijing, China          |     |              | S, A          |     | Leased       |
+| Shanghai, China         |     |              | R, S, A       |     | Leased       |
+| Birmingham, England     |     |              | M, A          |     | Owned        |
+| Wilmslow, England       |     |              | M, R, S, D, A |     | Owned        |
+| St. Quentin, France     |     |              | S, A          |     | Leased       |
+| Hüllhorst, Germany      |     |              | M, R, S, D, A |     | Owned        |
+| Wexford, Ireland        |     |              | M, R, D, A    |     | Owned        |
+| Bangalore, India        |     |              | R, S, D, A    |     | Owned/Leased |
+| Etten-Leur, Netherlands |     |              | S, D, A       |     | Leased       |
+| Brasov, Romania         |     |              | R, A          |     | Leased       |
+| Singapore               |     |              | R, S, D, A    |     | Leased       |

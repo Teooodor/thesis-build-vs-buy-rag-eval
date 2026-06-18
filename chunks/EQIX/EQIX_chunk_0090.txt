@@ -1,0 +1,34 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+<div align='center'>42</div>
+
+{42}------------------------------------------------
+
+| Asia-Pacific |     |           |     |              |
+| Metro        |     | Leased(1) |     | Owned(1) (2) |
+| Adelaide     |     |           |     | ●            |
+| Brisbane     |     |           |     | ●            |
+| Canberra     |     |           |     | ●            |
+| Chennai      |     |           |     | ●            |
+| Hong Kong    |     | ●         |     |              |
+| Jakarta      |     | ●         |     |              |
+| Johor        |     |           |     | ●            |
+| Kuala Lumpur |     | ●         |     |              |
+| Manila       |     | ●         |     |              |
+| Melbourne    |     |           |     | ●            |
+| Mumbai       |     | ●         |     | ●            |
+| Osaka        |     | ●         |     | ●            |
+| Perth        |     |           |     | ●            |
+| Seoul        |     | ●         |     | ●            |
+| Shanghai     |     | ●         |     | ●            |
+| Singapore    |     | ●         |     | ●            |
+| Sydney       |     | ●         |     | ●            |
+| Tokyo        |     | ●         |     | ●            |
+
+(1) " ● " denotes locations with one or more data centers.
+
+(2) Owned sites include IBX data centers and xScale data centers subject to long-term ground leases.
+
+The following table presents an overview of our portfolio of IBX data centers as of December 31, 2025:
+
+|              |     |

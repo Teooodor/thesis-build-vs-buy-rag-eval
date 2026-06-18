@@ -1,0 +1,9 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+Our exposure to credit risk with customers, Liquidity Providers, and other counterparties could result in losses.
+
+<div align='center'>67</div>
+
+{69}------------------------------------------------
+
+We extend margin credit and leverage to customers, which are collateralized by customer assets. By permitting customers to engage in margin transactions, we are subject to risks inherent in extending credit. Rapid changes in market conditions or in the trading price of individual securities may cause the value of collateral to fluctuate, potentially resulting in the value of the collateral held by us falling below the amount of a customer’s indebtedness. We also lend and borrow securities in connection with our broker-dealer business. In accordance with regulatory guidelines, we hold cash as collateral when we lend securities, and likewise, we collateralize our borrowings of securities by depositing cash with lenders. Sharp changes in market values of substantial amounts of securities in a short period of time and the failure by parties to the lending or borrowing transactions to honor their commitments could result in substantial losses. Such changes could also adversely impact our capital because our clearing operations require a commitment of our capital and, despite safeguards implemented by our software, involve risks of losses due to the potential failure of our customers to perform their obligations under these transactions and margin loans.

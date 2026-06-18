@@ -1,0 +1,9 @@
+[Company: ILLINOIS TOOL WORKS INC | Ticker: ITW | Filing: 10-K]
+
+|                               |     |       2025 |     |       2024 |     |       2023 |
+| Risk-free interest rate       |     | 4.30-4.67% |     | 4.22-4.90% |     | 3.92-4.86% |
+| Weighted-average volatility   |     |      21.0% |     |      20.0% |     |      22.0% |
+| Dividend yield                |     |      2.25% |     |      2.21% |     |      2.13% |
+| Expected years until exercise |     |    8.3-9.3 |     |    8.3-9.5 |     |    8.6-9.2 |
+
+Lattice-based option valuation models, such as the binomial option pricing model, incorporate ranges of assumptions for inputs. The risk-free rate of interest for periods within the contractual life of the option is based on a zero-coupon U.S. government instrument over the contractual term of the equity instrument. Expected volatility is based on implied volatility from traded options on the Company's stock and historical volatility of the Company's stock. The Company uses historical data to estimate option exercise timing and employee termination rates within the valuation model. The weighted-average dividend yield is based on historical information. The expected term of options granted is derived from the output of the option valuation model and represents the period of time that options granted are expected to be outstanding. The ranges presented result from separate groups of employees assumed to exhibit different exercise behavior.

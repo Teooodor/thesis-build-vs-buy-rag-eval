@@ -1,0 +1,21 @@
+[Company: NIKE, Inc. | Ticker: NKE | Filing: 10-K]
+
+The provision for income taxes is as follows:
+
+|                          | (Dollars in millions) | YEAR ENDED MAY 31, | 2025 |     |   |  2024 |     |   |  2023 |
+|:-------------------------|:----------------------|:-------------------|-----:|:----|:--|------:|:----|:--|------:|
+| Current:                 |                       |                    |      |     |   |       |     |   |       |
+| United States            |                       |                    |      |     |   |       |     |   |       |
+| Federal                  |                       | $                  |  358 |     | $ |   782 |     | $ |   430 |
+| State                    |                       |                    |  121 |     |   |   201 |     |   |   184 |
+| Foreign                  |                       |                    |  475 |     |   |   514 |     |   |   634 |
+| Total Current            |                       |                    |  954 |     |   | 1,497 |     |   | 1,248 |
+| Deferred:                |                       |                    |      |     |   |       |     |   |       |
+| United States            |                       |                    |      |     |   |       |     |   |       |
+| Federal                  |                       |                    | -135 |     |   |  -422 |     |   |  -162 |
+| State                    |                       |                    |  -12 |     |   |   -61 |     |   |   -25 |
+| Foreign                  |                       |                    | -141 |     |   |   -14 |     |   |    70 |
+| Total Deferred           |                       |                    | -288 |     |   |  -497 |     |   |  -117 |
+| TOTAL INCOME TAX EXPENSE |                       | $                  |  666 |     | $ | 1,000 |     | $ | 1,131 |
+
+A reconciliation from the U.S. statutory federal income tax rate to the effective income tax rate is as follows:

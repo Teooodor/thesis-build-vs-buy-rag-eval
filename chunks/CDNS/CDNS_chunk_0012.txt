@@ -1,0 +1,14 @@
+[Company: CADENCE DESIGN SYSTEMS INC | Ticker: CDNS | Filing: 10-K]
+
+<div align='center'>3</div>
+
+{5}------------------------------------------------
+
+Table of Contents
+
+#### Semiconductor IP
+Our Semiconductor IP portfolio features strategic, mission-critical design architectures that customers integrate into their differentiated design blocks, system-on-chip (“SoC”) subsystems, and chiplets. These IP solutions are embedded in silicon chips deployed across high-volume markets, including automotive, hyperscale, mobile computing, and consumer products such as mobile phones and AI chips. Our offerings include controllers and physical interfaces widely used in computing, networking, and embedded systems. The portfolio spans PCI Express, Universal Accelerator Link, Compute Express Link, multiple memory interfaces such as High Bandwidth Memory and Graphics Double Data Rate, and other industry standards. Additionally, our Tensilica® configurable digital signal processors (“DSPs”) provide vertically targeted subsystems for AI, audio/voice, baseband, and vision/imaging applications. Our design IP portfolio also includes high-speed serializer/deserializer (“SerDes”), peripheral component interconnect (“PCI”), USB, and other standard protocols. Complementing these offerings, our Verification IP (“VIP”) portfolio enables system-level validation and integrates seamlessly with our Xcelium™ simulator and Palladium® Enterprise Emulation solutions.
+
+In fiscal 2025, we expanded our design IP portfolio with the acquisition of the Arm Artisan foundation IP business, adding standard cell libraries, memory compilers, and general-purpose I/Os (“GPIOs”) optimized for advanced process nodes at leading foundries. This acquisition complements our existing protocol and interface IP, memory interface IP, and SerDes IP at advanced nodes, enhancing our ability to address SoC design challenges across markets such as automotive, data center, mobile, internet of things (“IoT”), and consumer electronics. These solutions reinforce our commitment to improving customers’ time to market while optimizing cost, power, and performance.
+
+Also in fiscal 2025, we strengthened our embedded security capabilities with the acquisition of Secure-IC, a leader in embedded security IP, solutions, and evaluation tools. By combining Secure-IC’s expertise in cybersecurity with Cadence’s decades of experience in IP and subsystem design, we are able to deliver comprehensive system solutions that accelerate customers’ time to market and are designed to meet stringent security and regulatory requirements. These solutions address critical challenges in key markets, including automotive, data center, aerospace and defense, mobile, IoT, and consumer electronics.

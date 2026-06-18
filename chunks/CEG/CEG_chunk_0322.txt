@@ -1,0 +1,13 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+| December 31, 2025                         |     | Economic Hedges |         |     | Collateral(a) |       |     | Netting(a) |         |     | Total |       |
+|:------------------------------------------|:----|:----------------|--------:|:----|:--------------|------:|:----|:-----------|--------:|:----|:------|------:|
+| Derivative assets (current)               |     | $               |   7,349 |     | $             |   375 |     | $          |  -6,791 |     | $     |   933 |
+| Derivative assets (noncurrent)            |     |                 |   5,030 |     |               |   272 |     |            |  -4,853 |     |       |   449 |
+| Total derivative assets                   |     |                 |  12,379 |     |               |   647 |     |            | -11,644 |     |       | 1,382 |
+| Derivative liabilities (current)          |     |                 |  -7,642 |     |               |   386 |     |            |   6,791 |     |       |  -465 |
+| Derivative liabilities (noncurrent)       |     |                 |  -5,585 |     |               |   319 |     |            |   4,853 |     |       |  -413 |
+| Total derivative liabilities              |     |                 | -13,227 |     |               |   705 |     |            |  11,644 |     |       |  -878 |
+| Total derivative net assets (liabilities) |     | $               |    -848 |     | $             | 1,352 |     | $          |       — |     | $     |   504 |
+| December 31, 2024                         |     |                 |         |     |               |       |     |            |         |     |       |       |
+| Derivative assets (current)               |     | $               |   5,518 |     | $             |   152 |     | $          |  -4,860 |     | $     |   810 |

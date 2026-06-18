@@ -1,0 +1,17 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions        
+ As of December 2025  
+ Loan Type            |     |   |   | Level 1 |   |       | Level 2 |   |     | Level 3 |   |       | Total |
+|:---------------------|:----|:--|:--|:--------|:--|------:|:--------|:--|----:|:--------|:--|------:|:------|
+| Corporate            |     | $ | – |         | $ |    36 |         | $ | 290 |         | $ |   326 |       |
+| Real estate:         |     |   |   |         |   |       |         |   |     |         |   |       |       |
+| Commercial           |     |   | – |         |   |   356 |         |   |  64 |         |   |   420 |       |
+| Residential          |     |   | – |         |   | 3,222 |         |   |  35 |         |   | 3,257 |       |
+| Other collateralized |     |   | – |         |   |   717 |         |   | 138 |         |   |   855 |       |
+| Other                |     |   | – |         |   |    28 |         |   |  19 |         |   |    47 |       |
+| Total                |     | $ | – |         | $ | 4,359 |         | $ | 546 |         | $ | 4,905 |       |
+| As of December 2024  |     |   |   |         |   |       |         |   |     |         |   |       |       |
+| Loan Type            |     |   |   |         |   |       |         |   |     |         |   |       |       |
+| Corporate            |     | $ | – |         | $ |    64 |         | $ | 403 |         | $ |   467 |       |
+| Real estate:         |     |   |   |         |   |       |         |   |     |         |   |       |       |

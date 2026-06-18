@@ -1,0 +1,18 @@
+[Company: MICRON TECHNOLOGY INC | Ticker: MU | Filing: 10-K]
+
+Double Data Rate (“DDR”) : DDR memory transfers data twice per clock cycle resulting in improved speeds, power efficiency, and storage density. DDR5 is the fifth generation of this technology and offers the critical improvements in bandwidth and power efficiency necessary to meet the growing needs of high-performance computing, AI, and data-intensive applications.
+
+Low-Power DRAM (“LPDDR”) : Engineered for mobile devices and applications requiring low power consumption. LPDDR products generally operate at a lower voltage than standard DRAM products and are beneficial to any power conscious application. The benefits of LPDDR memory are being realized by many market segments, including mobile, PC, automotive, and data center.
+
+Graphics DRAM (“GDDR”) : High-performance memory solution designed for graphics cards, gaming consoles, and high-performance computing applications. GDDR memory is optimized for high-bandwidth workloads encountered by graphics processing units, offering faster data rates and efficient data processing capabilities.
+
+Total reported DRAM revenue was $28.58 billion in 2025, $17.60 billion in 2024, and $10.98 billion in 2023.
+
+NAND: NAND products are non-volatile, re-writeable semiconductor storage devices that provide high-capacity, low-cost storage with a variety of performance characteristics. NAND is used in SSDs for the data center, client PC, consumer, and automotive markets, and in removable storage markets. Managed NAND is used in smartphones and other mobile devices, and in the consumer, automotive, and embedded markets. Low-density NAND is ideal for applications like automotive, surveillance, machine-to-machine, automation, printer, and home networking.
+
+In 2024, we began volume production of Micron G9 NAND, representative of the industry's ninth-generation 3D NAND node. The majority of our NAND bit production in 2025 was on leading-edge Micron G8 and G9 NAND nodes. Our NAND Flash includes triple-level cell (“TLC”) and quad-level cell (“QLC”), each with varying levels of storage density, performance, and endurance.
+
+#### 8
+{8}------------------------------------------------
+
+Solid State Drives (“SSDs”) : SSD storage products incorporate NAND, a controller, and firmware to offer significant performance and features over hard disk drives, including smaller form factors, faster read and write speeds, higher reliability, and lower power consumption needed to address the growing demands of data-centric workloads, ever-increasing expectations of client users, and the stringent requirements of automotive and industrial applications.

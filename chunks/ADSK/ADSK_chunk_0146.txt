@@ -1,0 +1,15 @@
+[Company: Autodesk, Inc. | Ticker: ADSK | Filing: 10-K]
+
+Our option and foreign exchange forward contracts outstanding as of the respective period-ends are summarized in U.S. dollar equivalents as follows (in millions):
+
+|                    |     |                 | January 31, 2026 |     |            |     |     |                 | January 31, 2025 |     |            |     |
+|:-------------------|:----|:----------------|-----------------:|:----|:-----------|----:|:----|:----------------|-----------------:|:----|:-----------|----:|
+|                    |     | Notional Amount |                  |     | Fair Value |     |     | Notional Amount |                  |     | Fair Value |     |
+| Forward Contracts: |     |                 |                  |     |            |     |     |                 |                  |     |            |     |
+| Purchased          |     | $               |            1,743 |     | $          |  18 |     | $               |            1,152 |     | $          | -20 |
+| Sold               |     |                 |            2,166 |     |            | -20 |     |                 |            1,894 |     |            |   8 |
+| Option Contracts:  |     |                 |                  |     |            |     |     |                 |                  |     |            |     |
+| Purchased          |     |                 |            1,597 |     |            |  12 |     |                 |            1,269 |     |            |  24 |
+| Sold               |     |                 |            1,698 |     |            | -13 |     |                 |            1,349 |     |            |  -5 |
+
+We use foreign currency contracts to reduce the exchange rate impact on the net revenue and operating expenses of certain anticipated transactions. A sensitivity analysis performed on our hedging portfolio as of January 31, 2026, indicated that a hypothetical 10% appreciation of the U.S. dollar from its value at January 31, 2026 and 2025, would increase the fair value of our foreign currency contracts by $159 million and $209 million, respectively. A hypothetical 10% depreciation of the dollar from its value at January 31, 2026 and 2025, would decrease the fair value of our foreign currency contracts by $158 million and $116 million, respectively.

@@ -1,0 +1,25 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+xPU and AI Accelerators
+
+We believe the future of computing lies in complex systems utilizing a diverse mix of scalar, vector, matrix and spatial architectures deployed in CPUs, GPUs, NPUs, IPUs and accelerators, which we refer to generally as xPUs, supported by a scalable software stack and integrated through advanced packaging technologies. This approach is designed to address AI, analytics and high-performance workloads. In support of this approach, we are developing processors that incorporate multiple computing architectures, moving toward heterogeneous computing where x86 CPUs operate alongside specialized AI engines to support performance for inference, training and emerging agentic AI models.
+
+Key Products
+
+We derived most of our consolidated revenue in 2025, 2024 and 2023 from our CCG and DCAI product offerings.
+
+CCG
+
+The key product offerings of our CCG operating segment are as follows:
+
+▪ Client CPUs. Our client CPUs are offered in a broad range of configurations to appeal to different consumer applications and price points. They are generally offered to customers in the form of a system-on-chip, or SoC, with the primary CPU compute chip combined with a controller and memory hub and GPU, NPU, IPU or other accelerator chips enabling additional capabilities. They are currently grouped broadly into two product families:
+
+▪ Intel Core. Our Intel Core brands have been staples of the PC industry for nearly two decades. These products are designed to serve a broad cross-section of the customer and computing needs in the client market, including laptops, desktops and edge devices, at entry-level to mid-level price points. These products are manufactured on our Intel 7 process technology and represented almost half of our CCG product sales by revenue in 2025, with their percentage contribution expected to decrease significantly in 2026 as sales of Intel Core Ultra processors increase.
+
+| MD&A |     | 8 |
+
+{10}------------------------------------------------
+
+▪ Intel Core Ultra. Our Intel Core Ultra family is designed for higher performance to serve a wide variety of both PC and edge applications across consumer and commercial segments at higher-level price points.
+
+▪ Series 1. The Intel Core Ultra Series 1 products, manufactured using our Intel 4 process, introduced the first AI PCs to the market in 2023.

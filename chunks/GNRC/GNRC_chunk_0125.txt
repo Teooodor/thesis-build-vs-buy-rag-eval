@@ -1,0 +1,21 @@
+[Company: GENERAC HOLDINGS INC. | Ticker: GNRC | Filing: 10-K]
+
+| ● | We tested the design, implementation, and operating effectiveness of the controls within the relevant revenue business processes, including controls over revenue recognition and operating results. |
+
+| ● | For a sample of revenue transactions, we performed detail transaction testing by agreeing the amounts recorded to source documents and determined that revenue was recognized appropriately. |
+
+| ● | For the revenue populations subject to detail transaction testing, we tested the completeness of revenue by making selections from reciprocal populations and determined whether the transaction was recorded as a sale in the general ledger. |
+
+| ● | For revenue transactions not subject to detail transaction testing we evaluated recorded activity based on analytical procedures using regression analyses to develop an expectation of the revenue balance at the product class level. |
+
+Goodwill - Refer to Notes 2 and 9 to the Consolidated Financial Statements
+
+Critical Audit Matter Description
+
+The Company’s evaluation of goodwill for impairment involves the comparison of the fair value of each reporting unit to its carrying value. The Company’s estimate for each reporting unit is based on the present value of estimated future cash flows attributable to the respective reporting unit. This requires management to make significant estimates and assumptions related to discounts rates and forecasts of future revenues and operating margins.⁠ Changes in the assumptions could have a significant impact on the fair value, the amount of any goodwill impairment charge, or both. The goodwill balance of the Clean Energy Reporting Unit (“Clean Energy”) as of December 31, 2025, was $79.0 million. The fair value of Clean Energy exceeded its carrying value by approximately 20% as of the October 31, 2025 measurement date and, therefore, no impairment was recognized. The Company plans to introduce new products for Clean Energy whose forecasted revenues contribute significantly to the fair value of Clean Energy and for which there is limited historical data.⁠
+
+Given the significant judgments made by management to estimate the fair value of Clean Energy, performing audit procedures to evaluate the reasonableness of management’s estimates and assumptions related to the selection of the discount rate and forecasts of future revenue and operating margin of Clean Energy, specifically for the new products for which there is limited historical data, required a high degree of auditor judgment and an increased extent of effort, including the need to involve our fair value specialists.
+
+How the Critical Audit Matter Was Addressed in the Audit
+
+Our audit procedures related to the discount rate and forecasts of revenue and operating margin used by management to estimate the fair value of Clean Energy included the following, among others:

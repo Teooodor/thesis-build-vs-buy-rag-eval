@@ -1,0 +1,18 @@
+[Company: ASSURANT, INC. | Ticker: AIZ | Filing: 10-K]
+
+{99}------------------------------------------------
+
+The cost or amortized cost and fair value of available-for-sale fixed maturity securities in an unrealized loss position as of December 31, 2025, by contractual maturity, is shown below:
+
+|                                        |     | December 31, 2025                        |         |     |            |         |
+|:---------------------------------------|:----|:-----------------------------------------|--------:|:----|:-----------|--------:|
+|                                        |     | Cost or Amortized Cost, Net of Allowance |         |     | Fair Value |         |
+| Due in one year or less                |     | $                                        |    45.3 |     | $          |    44.9 |
+| Due after one year through five years  |     |                                          |   306.5 |     |            |   292.6 |
+| Due after five years through ten years |     |                                          |   691.6 |     |            |   663.3 |
+| Due after ten years                    |     |                                          |   796.5 |     |            |   670.4 |
+| Total                                  |     |                                          | 1,839.9 |     |            | 1,671.2 |
+| Asset-backed                           |     |                                          |   445.9 |     |            |   436.8 |
+| Commercial mortgage-backed             |     |                                          |   186.4 |     |            |   167.1 |
+| Residential mortgage-backed            |     |                                          |   290.5 |     |            |   255.1 |
+| Total                                  |     | $                                        | 2,762.7 |     | $          | 2,530.2 |

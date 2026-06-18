@@ -1,0 +1,19 @@
+[Company: SHERWIN WILLIAMS CO | Ticker: SHW | Filing: 10-K]
+
+<div align='center'>81</div>
+
+{83}------------------------------------------------
+
+Excess tax benefits from share-based payments are recognized as an income tax benefit in the Statements of Consolidated Income when options are exercised and RSUs vest. For the years ended December 31, 2025, 2024 and 2023, the Company’s excess tax benefit from options exercised and RSUs vested reduced the income tax provision by $ 50.1million, $ 73.0million and $ 35.7million, respectively.
+
+Options
+
+The fair value of the Company’s options was estimated at the date of grant using a Black-Scholes-Merton option-pricing model with the following weighted-average assumptions for all options granted:
+
+|                                  |     | 2025 |      |            |     | 2024 |      |            |     | 2023 |      |            |
+| Risk-free interest rate          |     |      | 3.65 | %          |     |      | 3.93 | %          |     |      | 4.57 | %          |
+| Expected life of options         |     |      |      | 5.02 years |     |      |      | 5.02 years |     |      |      | 5.02 years |
+| Expected dividend yield of stock |     |      |  .83 | %          |     |      |  .83 | %          |     |      |  .94 | %          |
+| Expected volatility of stock     |     |      | 25.9 | %          |     |      | 27.5 | %          |     |      | 29.3 | %          |
+
+The risk-free interest rate is based upon the U.S. Treasury yield curve at the time of grant. The expected life of options was calculated using a scenario analysis model. Historical data was used to aggregate the holding period from actual exercises, post-vesting cancellations and hypothetical assumed exercises on all outstanding options. The expected dividend yield of stock is the Company’s best estimate of the expected future dividend yield. Expected volatility of stock was calculated using historical and implied volatilities.

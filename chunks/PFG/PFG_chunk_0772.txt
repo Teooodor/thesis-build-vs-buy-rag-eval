@@ -1,0 +1,17 @@
+[Company: PRINCIPAL FINANCIAL GROUP INC | Ticker: PFG | Filing: 10-K]
+
+| (1) | Represents market comparable interest rate or an index adjusted rate used as the base rate in the discounted cash flow analysis prior to any illiquidity or other adjustments, where applicable. |
+
+| (2) | Represents the range of rate curves used in the valuation analysis that we have determined market participants would use when pricing the instrument. Derived from interpolation between various observable swap rates. |
+
+| (3) | This input is based on an appropriate industry mortality table and a range does not provide a meaningful presentation. |
+
+| (4) | Includes bifurcated embedded derivatives that are reported at net asset (liability) fair value within the same line item in the consolidated statements of financial position in which the host contract is reported. |
+
+Market comparable discount rates are used as the base rate in the discounted cash flows used to determine the fair value of certain assets. The use of a higher or lower discount rate would have caused the fair value of the assets to significantly decrease or increase, respectively. Additionally, we may adjust the base discount rate or the modeled price by applying an illiquidity premium given the highly structured nature of certain assets. The use of a higher or lower illiquidity premium would have caused significant decreases or increases, respectively, in the fair value of the asset.
+
+Embedded derivatives within our investment and universal life contracts liability can be in either an asset or liability position, depending on certain inputs at the reporting date. Increases to an asset or decreases to a liability are described as increases to fair value. The use of a higher or lower market volatility would have caused significant decreases or increases, respectively, in the fair value of embedded derivatives in investment and universal life contracts. Long duration interest rates are used as the mean return when projecting the growth in the value of associated account value and impact the discount rate used in the discounted future cash flows valuation. The use of higher or lower risk-free rates would have caused the fair value of the embedded derivative to significantly increase or decrease, respectively. The use of a higher or lower rate for our own credit risks, which impact the rates used to discount future cash flows, would have significantly increased or decreased, respectively, the fair value of the embedded derivative. The use of a lower or higher mortality rate assumption would have caused the fair value of the embedded derivative to decrease or increase, respectively. The use of a lower or higher overall lapse rate assumption would have caused the fair value of the embedded derivative to decrease or increase, respectively.
+
+211
+
+{211}------------------------------------------------

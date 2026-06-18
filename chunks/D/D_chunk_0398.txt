@@ -1,0 +1,12 @@
+[Company: DOMINION ENERGY, INC | Ticker: D | Filing: 10-K]
+
+| Assets                           
+ Physical and financial forwards: |     | Valuation Techniques |     | Unobservable Input     |    |     | Dominion Energy       
+ Fair Value (millions) |     |     | Range  |     | Weighted-average(1) |     | Virginia Power        
+ Fair Value (millions) |     |     | Range   |     | Weighted-average(1) |
+|:---------------------------------|:----|:---------------------|:----|:-----------------------|---:|:----|:----------------------|----:|:----|:-------|:----|--------------------:|:----|:----------------------|----:|:----|:--------|:----|--------------------:|
+| Electricity                      |     | Discounted cash flow |     | Market price (per MWh) | -3 |     | $                     | 224 |     | 29-111 |     |                  54 |     |                       |     |     |         |     |                     |
+| FTRs                             |     | Discounted cash flow |     | Market price (per MWh) | -3 |     |                       | 156 |     | (3)-19 |     |                   9 |     | $                     | 156 |     | (3)-19  |     |                   9 |
+| Natural gas(2)                   |     | Discounted cash flow |     | Market price (per Dth) | -3 |     |                       |  48 |     | (2)-8  |     |                  -1 |     |                       |  48 |     | (2)-8   |     |                  -1 |
+| Physical options:                |     |                      |     |                        |    |     |                       |     |     |        |     |                     |     |                       |     |     |         |     |                     |
+| Natural gas(2)                   |     | Option model         |     | Market price (per Dth) | -3 |     |                       | 214 |     | 2-9    |     |                   4 |     |                       |   4 |     | 3-8     |     |                   6 |

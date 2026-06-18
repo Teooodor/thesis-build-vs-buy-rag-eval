@@ -1,0 +1,13 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+|                        |     | Pension |    |   |     |         |    |   |     | Postretirement |    |   |     |         |    |   |
+|                        |     | Minimum |    |   |     | Maximum |    |   |     | Minimum        |    |   |     | Maximum |    |   |
+| Asset Category         |     |         |    |   |     |         |    |   |     |                |    |   |     |         |    |   |
+| U.S. Equities          |     |         |  0 | % |     |         |  3 | % |     |                | 11 | % |     |         | 32 | % |
+| International Equities |     |         |  0 | % |     |         |  8 | % |     |                |  4 | % |     |         | 22 | % |
+| Fixed Maturities       |     |         | 51 | % |     |         | 70 | % |     |                |  5 | % |     |         | 72 | % |
+| Short-term Investments |     |         |  0 | % |     |         | 11 | % |     |                |  0 | % |     |         | 26 | % |
+| Real Estate            |     |         |  3 | % |     |         | 16 | % |     |                |  0 | % |     |         |  0 | % |
+| Other                  |     |         |  8 | % |     |         | 40 | % |     |                |  0 | % |     |         |  0 | % |
+
+To implement the investment strategy, plan assets are invested in funds that primarily invest in securities that correspond to one of the asset categories under the investment guidelines. However, at any point in time, some of the assets in a fund may be of a different nature than the specified asset category.

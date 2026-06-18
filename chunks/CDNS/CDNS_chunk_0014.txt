@@ -1,0 +1,15 @@
+[Company: CADENCE DESIGN SYSTEMS INC | Ticker: CDNS | Filing: 10-K]
+
+The speed and proximity of signals on silicon, through packages to boards, and through connectors and cables, exposes these communications to various kinds of interference, generates heat, and emits electromagnetic radiation. Careful analysis is required for these systems to work as designed under a wide range of operating conditions, standards, and regulations. The complexity of these devices and signal transmissions requires analysis and simulation throughout the product lifecycle to meet these objectives. Our Clarity ™ 3D Solver for electromagnetic and power electronics analysis and simulation, as well as our Celsius ™ Thermal Solver, provide the foundation for multiphysics analysis technology, with complete electrical-thermal co-simulation for electronic systems from ICs to physical enclosures.
+
+Our Fidelity™ CFD Software expands our ability to meet the growing design challenges of electronic and systems companies. Fidelity CFD is a physics-based analysis solution for mechanical design and complements the electronic system analysis portfolio. Our comprehensive suite of CFD solutions enables our customers to extend their multiphysics analysis workflows to address simulation and analysis challenges for applications such as aerodynamics, hydrodynamics, propulsion, turbomachinery, heat transfer, and combustion. Optimality™ Intelligent System Explorer is the industry’s first generative AI-driven multiphysics optimization solution. It delivers additional productivity, automation, and improved system-level power, performance and area and quality of results throughout the entire analysis flow.
+
+<div align='center'>4</div>
+
+{6}------------------------------------------------
+
+Table of Contents
+
+Our Cadence Reality Digital Twin platform brings physics-based design and analysis to the data center sector for performance-aware design and operational planning. Data center professionals can future-proof designs and assess operational decisions with this digital twin and empower designers, owners, and operators to address the need for reliability, capacity, and energy efficiency.
+
+Our Millennium™ Multiphysics Enterprise Platform is an industry-first turnkey AI-enabled digital twin and is designed to overcome traditional CFD speed/accuracy and compute resource limitations with a combination of GPU resident CFD solvers such as Fidelity LES for large eddy simulations (“LES”) and scalable high-performance hardware. In May 2025, we announced the M2000 supercomputer. The M2000 is a specialized, AI-accelerated platform co-developed with NVIDIA to dramatically speed up complex simulations in fields like semiconductor design, aerospace and defense, and drug discovery.

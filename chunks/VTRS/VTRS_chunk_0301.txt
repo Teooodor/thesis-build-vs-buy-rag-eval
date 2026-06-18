@@ -1,0 +1,18 @@
+[Company: Viatris Inc | Ticker: VTRS | Filing: 10-K]
+
+| (In millions)                |     | Current Portion(1) |       |     | Long-Term Portion(2) |        |     | Total Contingent Consideration |        |
+|:-----------------------------|:----|:-------------------|------:|:----|:---------------------|-------:|:----|:-------------------------------|-------:|
+| Balance at December 31, 2023 |     | $                  |  76.1 |     | $                    |  139.0 |     | $                              |  215.1 |
+| Payments                     |     |                    | -97.0 |     |                      |      — |     |                                |  -97.0 |
+| Acquisition                  |     |                    |     — |     |                      |  345.0 |     |                                |  345.0 |
+| Reclassifications            |     |                    |  80.4 |     |                      |  -80.4 |     |                                |      — |
+| Accretion                    |     |                    |     — |     |                      |   38.2 |     |                                |   38.2 |
+| Fair value loss(3)           |     |                    |     — |     |                      |   54.8 |     |                                |   54.8 |
+| Balance at December 31, 2024 |     | $                  |  59.5 |     | $                    |  496.6 |     | $                              |  556.1 |
+| Payments                     |     |                    | -37.6 |     |                      |      — |     |                                |  -37.6 |
+| Reclassifications            |     |                    |   8.4 |     |                      |   -8.4 |     |                                |      — |
+| Accretion                    |     |                    |     — |     |                      |    4.5 |     |                                |    4.5 |
+| Fair value gain(3)           |     |                    |  -1.8 |     |                      | -149.6 |     |                                | -151.4 |
+| Balance at December 31, 2025 |     | $                  |  28.5 |     | $                    |  343.1 |     | $                              |  371.6 |
+
+____________

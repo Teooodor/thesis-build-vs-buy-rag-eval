@@ -1,0 +1,17 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+The capital intensity of leading-edge semiconductor manufacturing has increased significantly in recent years, particularly with advanced nodes utilizing EUV lithography, limiting competition to only a few manufacturers with sufficient scale. Historically, improvements in performance, power efficiency and cost-effectiveness were achieved primarily through transistor scaling to increase density. While scaling continues at advanced nodes, manufacturers now complement it with innovations such as advanced packaging, chiplet architectures and new transistor designs to deliver additional performance and efficiency gains. We believe we are one of three companies (the others being TSMC and Samsung) investing in 2nm lithography and next-generation transistor architectures to deliver continued improvements in performance and efficiency for semiconductor logic chips. Leading-edge foundries seek to amortize these investments over extended periods, initially seeking to maximize volume and pricing on leading-edge designs that benefit from the most performant transistors and later prioritizing ease of design and cost optimization as technologies mature. We intend to address these trends through continued investment in our leading-edge process technologies, packaging innovation and ecosystem partnerships to enable next-generation compute solutions.
+
+Competition
+
+Intel Foundry competitors include semiconductor foundries that deliver wafers and packaging technologies from fabrication plants located primarily in Asia. Our primary competitor in leading-edge semiconductor process technology is TSMC, which holds a leading position in manufacturing at scale for the most advanced nodes. We also compete directly with Samsung in this market. Other Intel Foundry competitors include GlobalFoundries, UMC and SMIC, which primarily focus on mature process technologies.
+
+| Our Business |     | 7 |
+
+{9}------------------------------------------------
+
+All Other
+
+Our "all other" category includes the results of operations from non-reportable segments, start-up businesses that support our initiatives, and historical results of operations from divested businesses. A summary of the largest businesses within this category for 2025, 2024 and 2023 includes:
+
+▪ Mobileye, a publicly-traded company and a global leader in driving assistance and self-driving solutions with a product portfolio designed to encompass the entire stack required for assisted and autonomous driving, including compute platforms, computer vision and machine learning-based perception, mapping and localization, driving policy and active sensors in development. As of December 27, 2025, we continued to consolidate Mobileye and held equity interests representing an 80% ownership interest in Mobileye;

@@ -1,0 +1,14 @@
+[Company: ABBOTT LABORATORIES | Ticker: ABT | Filing: 10-K]
+
+| (in millions)                                                        
+ Interest rate swaps designated as fair value hedges:                 |     | Fair Value — Assets 
+ 2025                |     |     | 2024 |     |     | Balance Sheet Caption                  |     | Fair Value — Liabilities 
+ 2025                     |     |     | 2024 |     |     | Balance Sheet Caption                                       |
+|:---------------------------------------------------------------------|:----|:--------------------|----:|:----|:-----|----:|:----|:---------------------------------------|:----|:-------------------------|----:|:----|:-----|----:|:----|:------------------------------------------------------------|
+| Non-current                                                          |     | $                   |   — |     | $    |   — |     | Deferred income taxes and other assets |     | $                        |   — |     | $    |  51 |     | Post-employment obligations and other long-term liabilities |
+| Current                                                              |     |                     |   — |     |      |   1 |     | Prepaid expenses and other receivables |     |                          |  19 |     |      |   — |     | Other accrued liabilities                                   |
+| Foreign currency forward exchange contracts:                         |     |                     |     |     |      |     |     |                                        |     |                          |     |     |      |     |     |                                                             |
+| Hedging instruments                                                  |     |                     |  57 |     |      | 243 |     | Prepaid expenses and other receivables |     |                          | 231 |     |      |  19 |     | Other accrued liabilities                                   |
+| Others not designated as hedges                                      |     |                     |  51 |     |      | 147 |     | Prepaid expenses and other receivables |     |                          |  66 |     |      | 112 |     | Other accrued liabilities                                   |
+| Debt designated as a hedge of net investment in a foreign subsidiary |     |                     |   — |     |      |   — |     | n/a                                    |     |                          | 589 |     |      | 583 |     | Long-term debt                                              |
+|                                                                      |     | $                   | 108 |     | $    | 391 |     |                                        |     | $                        | 905 |     | $    | 765 |     |                                                             |

@@ -1,0 +1,15 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+|                         |     | Q1 2026 (a) |      |     | Q2 2026 |      |     | Q3 2026 |      |     | Q4 2026 |      |     | Q1 2027 |      |
+| Hedged Volume (MMDth)   |     |             |  228 |     |         |  127 |     |         |  125 |     |         |  108 |     |         |    9 |
+| Hedged Volume (MMDth/d) |     |             |  2.5 |     |         |  1.4 |     |         |  1.4 |     |         |  1.2 |     |         |  0.1 |
+| Calls – Short           |     |             |      |     |         |      |     |         |      |     |         |      |     |         |      |
+| Volume (MMDth)          |     |             |  228 |     |         |  127 |     |         |  125 |     |         |  108 |     |         |    9 |
+| Avg. Strike ($/Dth)     |     | $           | 6.29 |     | $       | 4.94 |     | $       | 4.94 |     | $       | 5.13 |     | $       | 4.25 |
+| Puts – Long             |     |             |      |     |         |      |     |         |      |     |         |      |     |         |      |
+| Volume (MMDth)          |     |             |  228 |     |         |  127 |     |         |  125 |     |         |  108 |     |         |    9 |
+| Avg. Strike ($/Dth)     |     | $           | 4.25 |     | $       | 3.50 |     | $       | 3.50 |     | $       | 3.72 |     | $       | 3.30 |
+
+(a) January 1 through March 31.
+
+We have also entered into derivative instruments to hedge basis. We may use other contractual agreements to implement our commodity hedging strategy from time to time.

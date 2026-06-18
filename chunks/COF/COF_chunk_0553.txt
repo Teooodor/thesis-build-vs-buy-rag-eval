@@ -1,0 +1,20 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+• Bilateral Counterparties : We enter into master netting agreements and collateral agreements with bilateral derivative counterparties, where applicable, to mitigate the risk of default. These bilateral agreements typically provide the right to offset exposure with the same counterparty and require the party in a net liability position to post collateral. Agreements with certain bilateral counterparties require both parties to maintain collateral in the event the fair values of uncleared derivatives exceed established exposure thresholds. Certain of these bilateral agreements include provisions requiring that our debt maintain a credit rating of investment grade or above by each of the major credit rating agencies. In the event of a downgrade of our debt credit rating below investment grade, some of our counterparties would have the right to terminate their derivative contract and close out existing positions.
+
+| 208 |     | Capital One Financial Corporation (COF) |
+
+{209}------------------------------------------------
+
+### CAPITAL ONE FINANCIAL CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Credit Risk Valuation Adjustments
+
+We record counterparty credit valuation adjustments (“CVAs”) on our derivative assets to reflect the credit quality of our counterparties. We consider collateral and legally enforceable master netting agreements that mitigate our credit exposure to each counterparty in determining CVAs, which may be adjusted due to changes in the fair values of the derivative contracts, collateral, and creditworthiness of the counterparty. We also record debit valuation adjustments (“DVAs”) to adjust the fair values of our derivative liabilities to reflect the impact of our own credit quality.
+
+Balance Sheet Presentation
+
+The following table summarizes the notional amounts and fair values of our derivative instruments as of December 31, 2025 and 2024, which are segregated by derivatives that are designated as accounting hedges and those that are not, and are further segregated by type of contract within those two categories. The total derivative assets and liabilities are adjusted on an aggregate basis to take into consideration the effects of legally enforceable master netting agreements and any associated cash collateral received or pledged. Derivative assets and liabilities associated with continuing operations are included in other assets and other liabilities, respectively, on our consolidated balance sheets, and their related gains or losses are included in operating activities as changes in other assets and other liabilities in the consolidated statements of cash flows.
+
+Table 10.1: Derivative Assets and Liabilities at Fair Value

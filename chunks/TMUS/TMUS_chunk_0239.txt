@@ -1,0 +1,11 @@
+[Company: T-Mobile US, Inc. | Ticker: TMUS | Filing: 10-K]
+
+|                                                 | (in millions) |   | Level within the Fair Value Hierarchy |            |     |                 | December 31, 2025 |     |            |        |     |   | December 31, 2024 |     |   |        |
+|:------------------------------------------------|:--------------|--:|:--------------------------------------|:-----------|:----|:----------------|------------------:|:----|:-----------|-------:|:----|:--|------------------:|:----|:--|-------:|
+| Carrying Amount                                 |               |   |                                       | Fair Value |     | Carrying Amount |                   |     | Fair Value |        |     |   |                   |     |   |        |
+| Liabilities:                                    |               |   |                                       |            |     |                 |                   |     |            |        |     |   |                   |     |   |        |
+| Senior Notes to third parties                   |               | 1 |                                       |            |     | $               |            74,575 |     | $          | 70,517 |     | $ |            71,783 |     | $ | 65,631 |
+| Senior Notes to third parties (EUR-denominated) |               | 2 |                                       |            |     |                 |             5,551 |     |            |  5,460 |     |   |             2,058 |     |   |  2,125 |
+| Senior Notes to affiliates                      |               | 2 |                                       |            |     |                 |             1,498 |     |            |  1,500 |     |   |             1,497 |     |   |  1,491 |
+| Senior Secured Notes to third parties           |               | 1 |                                       |            |     |                 |               844 |     |            |    835 |     |   |             1,361 |     |   |  1,330 |
+| ABS Notes to third parties                      |               | 2 |                                       |            |     |                 |             1,995 |     |            |  2,017 |     |   |             1,566 |     |   |  1,570 |

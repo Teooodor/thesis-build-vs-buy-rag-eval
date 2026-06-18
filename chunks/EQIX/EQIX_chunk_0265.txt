@@ -1,0 +1,20 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+Offsetting Derivative Assets and Liabilities
+
+We enter into master netting agreements with our counterparties for transactions other than embedded derivatives to mitigate credit risk exposure to any single counterparty. Master netting agreements allow for individual derivative contracts with a single counterparty to offset in the event of default. For presentation in our consolidated balance sheets, we do not offset fair value amounts recognized for derivative instruments or the accrued interest related to cross-currency interest rate swaps under master netting arrangements. The following table presents information related to these offsetting arrangements, inclusive of accrued interest (in millions):
+
+| December 31, 2025      |     | Gross Amounts |     |     | Gross Amounts Offset in the Balance Sheet |   |     | Net Amounts |     |     | Gross Amounts Not Offset in the Balance Sheet |     |     | Net |     |
+|:-----------------------|:----|:--------------|----:|:----|:------------------------------------------|:--|:----|:------------|----:|:----|:----------------------------------------------|----:|:----|:----|----:|
+| Derivative assets      |     | $             | 267 |     | $                                         | — |     | $           | 267 |     | $                                             | -80 |     | $   | 187 |
+| Derivative liabilities |     |               | 241 |     |                                           | — |     |             | 241 |     |                                               | -80 |     |     | 161 |
+| December 31, 2024      |     |               |     |     |                                           |   |     |             |     |     |                                               |     |     |     |     |
+| Derivative assets      |     | $             | 605 |     | $                                         | — |     | $           | 605 |     | $                                             | -75 |     | $   | 530 |
+| Derivative liabilities |     |               |  79 |     |                                           | — |     |             |  79 |     |                                               | -75 |     |     |   4 |
+
+#### 8. Fair Value Measurements
+We perform fair value measurements in accordance with ASC 820, Fair Value Measurement, which establishes three levels of inputs that we use to measure fair value:
+
+• Level 1: quoted prices in active markets for identical assets or liabilities.
+
+<div align='center'>F-33</div>

@@ -1,0 +1,13 @@
+[Company: Paycom Software, Inc. | Ticker: PAYC | Filing: 10-K]
+
+Stock-Based Compensation Awards
+
+Historically, our stock-based compensation programs have included restricted stock awards and restricted stock unit (“RSU”) awards. We issue stock-based compensation awards with three different types of vesting requirements including awards that vest solely based on condition of service, awards that vest based on achieving certain performance metrics such as revenue or adjusted EBITDA targets, and awards that vest based on achieving certain market conditions such as relative total stockholder return or volume weighted average price targets.
+
+We measure the fair value of awards that vest solely based on condition of service, such as our time-based shares of restricted stock and time-based RSUs, and the fair value of awards that vest based on achieving certain performance metrics, by using the closing market price on the date of grant.
+
+We measure the fair value of awards that vest based on achieving certain market conditions, such as relative total stockholder return or volume weighted average price targets, by using a Monte Carlo simulation model. Stock-based compensation cost is recognized only for those awards expected to meet the requisite service and performance vesting conditions. Stock-based compensation cost is recognized on a straight-line basis over the requisite or derived service period of the award, which is generally the vesting period of the award, with forfeitures recognized as incurred.
+
+<div align='center'>50</div>
+
+{50}------------------------------------------------

@@ -1,0 +1,17 @@
+[Company: DAVITA INC. | Ticker: DVA | Filing: 10-K]
+
+### U.S. dialysis results of operations
+Treatment volume:
+
+|                                             |     | Year ended December 31, |       2025 |   |     |     |       2024 |   |     | Annual change |   Amount |     |     | Percent |   |
+|:--------------------------------------------|:----|:------------------------|-----------:|:--|:----|:----|-----------:|:--|:----|:--------------|---------:|:----|:----|--------:|:--|
+| Dialysis treatments                         |     |                         | 28,733,980 |   |     |     | 29,046,346 |   |     |               | -312,366 |     |     |    -1.1 | % |
+| Average treatments per day                  |     |                         |     91,802 |   |     |     |     92,534 |   |     |               |     -732 |     |     |    -0.8 | % |
+| Treatment days                              |     |                         |      313.0 |   |     |     |      313.9 |   |     |               |     -0.9 |     |     |    -0.3 | % |
+| Average treatments per normalized day       |     |                         |     91,743 |   |     |     |     92,563 |   |     |               |     -820 |     |     |    -0.9 | % |
+| Number of normalized treatment days(1)      |     |                         |      313.2 |   |     |     |      313.8 |   |     |               |     -0.6 |     |     |    -0.2 | % |
+| Normalized non-acquired treatment growth(2) |     |                         |       -0.8 | % |     |     |          — | % |     |               |          |     |     |    -0.8 | % |
+
+<div align='center'>Certain columns or rows may not sum or recalculate due to the presentation of rounded numbers</div>
+
+(1) Normalized treatment days reflect treatment days adjusted to normalize for the mix of days of the week in a given period.

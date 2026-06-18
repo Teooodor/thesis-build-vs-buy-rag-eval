@@ -1,0 +1,18 @@
+[Company: PTC INC. | Ticker: PTC | Filing: 10-K]
+
+| Capital loss carryforward                      |     |               |    4,517 |   |     |      |    3,875 |   |
+| Other                                          |     |               |    5,608 |   |     |      |    3,528 |   |
+| Gross deferred tax assets                      |     |               |  503,739 |   |     |      |  484,447 |   |
+| Valuation allowance                            |     |               |   (8,529 | ) |     |      |  (21,755 | ) |
+| Total deferred tax assets                      |     |               |  495,210 |   |     |      |  462,692 |   |
+| Deferred tax liabilities:                      |     |               |          |   |     |      |          |   |
+| Acquired intangible assets not deductible      |     |               | (246,107 | ) |     |      | (257,731 | ) |
+| Lease assets                                   |     |               |  (29,298 | ) |     |      |  (34,160 | ) |
+| Pension prepayments                            |     |               |   (4,279 | ) |     |      |   (3,283 | ) |
+| Deferred revenue                               |     |               |  (10,212 | ) |     |      |   (1,243 | ) |
+| Depreciation                                   |     |               |   (3,277 | ) |     |      |   (4,683 | ) |
+| Deferred income                                |     |               |  (14,518 | ) |     |      |  (11,636 | ) |
+| Prepaid commissions                            |     |               |  (14,479 | ) |     |      |  (13,738 | ) |
+| Other                                          |     |               |   (9,120 | ) |     |      |   (9,030 | ) |
+| Total deferred tax liabilities                 |     |               | (331,290 | ) |     |      | (335,504 | ) |
+| Net deferred tax assets                        |     | $             |  163,920 |   |     | $    |  127,188 |   |

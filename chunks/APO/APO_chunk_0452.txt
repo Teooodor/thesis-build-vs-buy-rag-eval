@@ -1,0 +1,16 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+Embedded Derivatives
+
+Athene issues and reinsures products, primarily indexed annuity products, or purchases investments that contain embedded derivatives. If it determines the embedded derivative has economic characteristics that are not clearly and closely related to the economic characteristics of the host contract, and a separate instrument with the same terms would qualify as a derivative instrument, the embedded derivative is bifurcated from the host contract and accounted for separately, unless the fair value option is elected on the host contract. Under the fair value option, bifurcation of the embedded derivative is not necessary as the
+
+<div align='center'>170</div>
+
+{170}------------------------------------------------
+
+#### APOLLO GLOBAL MANAGEMENT, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+entire contract is carried at fair value with all related gains and losses recognized in investment related gains (losses) on the consolidated statements of operations. Embedded derivatives are carried on the consolidated statements of financial condition at fair value in the same line item as the host contract.
+
+Fixed indexed annuity, index-linked variable annuity and indexed universal life insurance contracts allow the policyholder to elect a fixed interest rate return or an equity market component for which interest credited is based on the performance of certain equity market indices. The equity market option is an embedded derivative. The benefit reserve is equal to the sum of the fair value of the embedded derivative and the host (or guaranteed) component of the contracts. The fair value of the embedded derivatives represents the present value of cash flows attributable to the indexed strategies. The embedded derivative cash flows are based on assumptions for future policy growth, which include assumptions for expected index credits on the next policy anniversary date, future equity option costs, volatility, interest rates and policyholder behavior assumptions, including lapses and the use of benefit riders. The embedded derivative cash flows are discounted using a rate that reflects Athene’s own credit rating. The host contract is established at contract inception as the initial account value less the initial fair value of the embedded derivative and accreted over the policy’s life. Contracts acquired through a business combination which contain an embedded derivative are re-bifurcated as of the acquisition date. Changes in the fair value of embedded derivatives associated with indexed annuities, index-linked variable annuities and indexed universal life insurance contracts are included in interest sensitive contract benefits on the consolidated statements of operations.

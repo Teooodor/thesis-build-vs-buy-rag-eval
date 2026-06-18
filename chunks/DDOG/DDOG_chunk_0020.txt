@@ -1,0 +1,17 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+• Error Tracking. Error Tracking reduces noise by intelligently grouping errors into issues across frontend and backend applications. By providing rich debug context, down to lines of code, Error Tracking helps users identify root problems, accelerating incident resolution.
+
+• Network Monitoring. Cloud Network Monitoring enables the analysis and visualization of the flow of network traffic in on-premise, cloud-based or hybrid environments, helping customers determine when the network is the root cause of an issue. Network Device Monitoring seamlessly consolidates monitoring and troubleshooting of network hardware, such as routers, firewalls, switches, load balancers, and other network devices.
+
+• Incident Response. Incident Response unifies monitoring, paging, and incident management into one seamless workflow. By integrating real-time observability data into the incident response plan, it enables smarter, faster decision making and saves critical remediation time.
+
+• Workflow Automation and App Builder. Workflow Automation enables customers to easily automate and orchestrate processes across their tech stacks, with hundreds of out-of-the-box actions and dozens of customizable blueprints. App Builder provides a low-code solution to rapidly develop and integrate secure customized applications to accelerate remediation at scale.
+
+• Event Management. Event Management uses AI and machine learning technologies to intelligently aggregate and consolidate alerts into one consistent view to help centralized operations teams discover and resolve issues faster. Event Management helps teams paint a complete picture of incidents and their underlying causes by reducing noise and enriching events with observability context.
+
+• Bits AI SRE. Bits AI SRE is an always-on, AI-enabled SRE agent built to handle complex troubleshooting. Powered by Datadog's vast dataset and developed against thousands of real-world incidents, Bits AI SRE pinpoints root causes quickly, helping teams confidently restore services faster.
+
+• Cloud Cost Management. Cloud Cost Management provides granular visibility into costs across cloud resources, automatically surfacing changes in cloud costs and visualizing cost data alongside metrics, traces, logs, and other data, and making it easy to find and fix cost inefficiencies.
+
+• Cloud Security. Cloud Security uses agentless technology to scan customers' infrastructure to identify vulnerabilities, misconfigurations, identity risks, and compliance violations. Tightly integrated in the Datadog unified platform, Cloud Security allows users to detect, prioritize, and fix security issues faster and more effectively improve their organization's security posture.

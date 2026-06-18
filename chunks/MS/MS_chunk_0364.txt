@@ -1,0 +1,18 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| $ in millions                          
+ Corporate and other debt               |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:---------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Beginning balance                      |     | $    | 1,258 |     | $    | 1,983 |     | $    | 2,096 |
+| Realized and unrealized gains (losses) |     |      |   -50 |     |      |   -72 |     |      |   145 |
+| Purchases and originations             |     |      |   750 |     |      |   602 |     |      |   623 |
+| Sales                                  |     |      |  -444 |     |      |  -631 |     |      |  -664 |
+| Settlements                            |     |      |     — |     |      |   -84 |     |      |   -33 |
+| Net transfers                          |     |      |  -100 |     |      |  -540 |     |      |  -184 |
+| Ending balance                         |     | $    | 1,414 |     | $    | 1,258 |     | $    | 1,983 |
+| Unrealized gains (losses)              |     | $    |    33 |     | $    |    55 |     | $    |   -10 |
+| Corporate equities                     |     |      |       |     |      |       |     |      |       |
+| Beginning balance                      |     | $    |   154 |     | $    |   199 |     | $    |   116 |
+| Realized and unrealized gains (losses) |     |      |   -16 |     |      |  -119 |     |      |    12 |
+| Purchases                              |     |      |   130 |     |      |    40 |     |      |    85 |
+| Sales                                  |     |      |  -125 |     |      |   -16 |     |      |   -41 |

@@ -1,0 +1,16 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+The following tables present the gross amounts of liabilities associated with repurchase agreements and securities lending agreements by class of underlying collateral:
+
+|                                             |     | As of December 31, 2025 |         |     |                               |        |     |       |         |
+|:--------------------------------------------|:----|:------------------------|--------:|:----|:------------------------------|-------:|:----|:------|--------:|
+| In millions of dollars                      |     | Repurchase agreements   |         |     | Securities lending agreements |        |     | Total |         |
+| U.S. Treasury and federal agency securities |     | $                       | 349,012 |     | $                             |     28 |     | $     | 349,040 |
+| State and municipal securities              |     |                         |     240 |     |                               |     56 |     |       |     296 |
+| Foreign government securities               |     |                         | 208,189 |     |                               |    226 |     |       | 208,415 |
+| Corporate bonds                             |     |                         |  24,161 |     |                               |    163 |     |       |  24,324 |
+| Equity securities                           |     |                         |  26,779 |     |                               | 46,792 |     |       |  73,571 |
+| Mortgage-backed securities                  |     |                         | 100,191 |     |                               |     21 |     |       | 100,212 |
+| Asset-backed securities                     |     |                         |   6,203 |     |                               |     73 |     |       |   6,276 |
+| Other                                       |     |                         |   1,648 |     |                               |  1,448 |     |       |   3,096 |
+| Total                                       |     | $                       | 716,423 |     | $                             | 48,807 |     | $     | 765,230 |

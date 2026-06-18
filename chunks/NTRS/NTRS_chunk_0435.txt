@@ -1,0 +1,10 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+(1) The allowance for Obligations of States and Political Subdivisions is related to (non pre-refunded) municipal securities that do not fall under Northern Trust’s zero-loss assumption.
+
+| (In Millions)                  |     | 2023 |      | CORPORATE DEBT |   |      | NON-U.S. GOVERNMENT |   |      | SUB-SOVEREIGN, SUPRANATIONAL, AND NON-U.S. AGENCY BONDS | OBLIGATIONS OF STATES AND POLITICAL SUBDIVISIONS(1) |      |     |   |     | COVERED BONDS |   |      | OTHER |   |      | TOTAL |
+|:-------------------------------|:----|:-----|-----:|:---------------|:--|-----:|:--------------------|:--|-----:|:--------------------------------------------------------|:----------------------------------------------------|-----:|:----|:--|----:|:--------------|:--|-----:|:------|:--|-----:|:------|
+| Balance at Beginning of Period |     | $    |  1.9 |                | $ |  3.6 |                     | $ |  4.0 |                                                         | $                                                   |  1.5 |     | $ | 0.1 |               | $ |  4.9 |       | $ | 16.0 |       |
+| Charge-Offs                    |     |      |    — |                |   |    — |                     |   |    — |                                                         |                                                     |    — |     |   |   — |               |   | -1.2 |       |   | -1.2 |       |
+| Provision for Credit Losses    |     |      | -1.0 |                |   | -0.1 |                     |   | -1.8 |                                                         |                                                     | -0.3 |     |   |   — |               |   |  1.1 |       |   | -2.1 |       |
+| Balance at End of Period       |     | $    |  0.9 |                | $ |  3.5 |                     | $ |  2.2 |                                                         | $                                                   |  1.2 |     | $ | 0.1 |               | $ |  4.8 |       | $ | 12.7 |       |

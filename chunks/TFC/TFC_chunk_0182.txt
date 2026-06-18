@@ -1,0 +1,14 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Table 14: Loan Maturities  
+ December 31, 2025          
+ (Dollars in millions)      |     | 1 Year or Less |        |     | 1 to 5 Years |         |     | 5 to 15 Years |        |     | After 15 Years |        |     | Total |         |
+|:---------------------------|:----|:---------------|-------:|:----|:-------------|--------:|:----|:--------------|-------:|:----|:---------------|-------:|:----|:------|--------:|
+| Fixed rate:                |     |                |        |     |              |         |     |               |        |     |                |        |     |       |         |
+| Commercial:                |     |                |        |     |              |         |     |               |        |     |                |        |     |       |         |
+| Commercial and industrial  |     | $              | 10,558 |     | $            |  13,331 |     | $             |  9,153 |     | $              |  2,146 |     | $     |  35,188 |
+| CRE                        |     |                |    556 |     |              |   1,646 |     |               |    188 |     |                |      7 |     |       |   2,397 |
+| Commercial construction    |     |                |     13 |     |              |      34 |     |               |     21 |     |                |     34 |     |       |     102 |
+| Total commercial           |     |                | 11,127 |     |              |  15,011 |     |               |  9,362 |     |                |  2,187 |     |       |  37,687 |
+| Consumer:                  |     |                |        |     |              |         |     |               |        |     |                |        |     |       |         |
+| Residential mortgage       |     |                |  1,527 |     |              |   6,204 |     |               | 17,327 |     |                | 22,924 |     |       |  47,982 |

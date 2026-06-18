@@ -1,0 +1,19 @@
+[Company: LAM RESEARCH CORP | Ticker: LRCX | Filing: 10-K]
+
+The technology, data, intellectual property and other sensitive information we seek to protect are subject to loss, release, misappropriation or misuse, and the information systems containing or transmitting such technology, data, intellectual property and other sensitive information are subject to disruption, breach or failure, in each case as a result of various possible causes, any of which could have a material adverse effect on our business or operations. Such causes may include mistakes or unauthorized actions by our employees or contractors, phishing schemes and other third-party attacks, and degradation or loss of service or access to data due to viruses, malware, denial of service attacks, destructive or inadequate code, power failures, or physical damage to computers, hard drives, communication lines, or networking equipment, in each case with respect to us or the third-party product and service providers upon which we rely. Such causes may also include the use of techniques that change frequently or may be disguised or difficult to detect, or designed to remain dormant until a triggering event, or that may continue undetected for an extended period of time. In addition, to the extent AI capabilities improve and are increasingly adopted, they may be used to identify vulnerabilities and to implement increasingly sophisticated cybersecurity attacks. Further, the use of AI by us, our customers, suppliers, and third-party providers, among others, may also introduce unique vulnerabilities whose existence or exploitation could have a material adverse effect on our business or operations.
+
+We experience cybersecurity and other threats and incidents in the course of our operations. Although past threats and incidents have not resulted in a material adverse effect, we may incur material losses related to cybersecurity and other threats or incidents in the future. Cybersecurity or other incidents could have a material adverse effect on our business. Such adverse effects might include:
+
+• loss of (or inability to access, e.g. through ransomware) confidential and/or sensitive information stored on these critical information systems or transmitted to or from those systems;
+
+• the disruption of the proper function of our products, services and/or operations;
+
+• the failure of our or our customers’ manufacturing processes;
+
+• errors in the output of our work or our customers’ work;
+
+• the loss or public exposure of the personal or other confidential information of our employees, customers or other parties;
+
+• the public release of customer financial and business plans, customer orders and operational results;
+
+• exposure to claims from our employees or third parties who are adversely impacted by such incidents;

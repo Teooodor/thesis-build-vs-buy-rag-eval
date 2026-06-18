@@ -1,0 +1,25 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+The components of the provision for (benefit from) income taxes were as follows:
+
+|                                                 | (in millions) | Year Ended December 31, | 2023 |     |   | 2024 |     |   | 2025 |
+|:------------------------------------------------|:--------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Current:                                        |               |                         |      |     |   |      |     |   |      |
+| Federal                                         |               | $                       |    5 |     | $ |   16 |     | $ |   22 |
+| State                                           |               |                         |    3 |     |   |    6 |     |   |   18 |
+| Foreign                                         |               |                         |    — |     |   |    — |     |   |    4 |
+| Total current tax expense (benefit)             |               |                         |    8 |     |   |   22 |     |   |   44 |
+| Deferred:                                       |               |                         |      |     |   |      |     |   |      |
+| Federal                                         |               |                         |    — |     |   | -333 |     |   |  173 |
+| State                                           |               |                         |    — |     |   |  -36 |     |   |   20 |
+| Foreign                                         |               |                         |    — |     |   |    — |     |   |  -12 |
+| Total deferred tax expense (benefit)            |               |                         |    — |     |   | -369 |     |   |  181 |
+| Total provision for (benefit from) income taxes |               | $                       |    8 |     | $ | -347 |     | $ |  225 |
+
+The table below provides the updated requirements of ASU 2023-09 for 2025. See Note 2 - Recent Accounting Pronouncements for additional details on the adoption of ASU 2023-09.
+
+<div align='center'>165</div>
+
+{167}------------------------------------------------
+
+The reconciliation of statutory federal income tax rate and our effective income tax rate was as follows (in millions, except for percentages):

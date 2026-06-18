@@ -1,0 +1,15 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+Our customer interfaces include color coding on the account screen and pop-up warning messages to notify customers that they are approaching their margin limits. This feature allows customers to take action, such as entering margin reducing trades, to avoid having their positions liquidated under our automated liquidation algorithm. These tools and real-time margining aid our customers in understanding their trading risk at any moment of the day and help us maintain low commissions.
+
+We actively manage our global currency exposure on a continuous basis by maintaining our equity in a basket of currencies we call the GLOBAL. We define the GLOBAL as consisting of fractions of a U.S. dollar, Euro, Japanese yen, British pound, Swiss franc, Chinese renminbi, Indian rupee, Canadian dollar, Australian dollar and Hong Kong dollar. The currencies comprising the GLOBAL and their relative proportions can change over time. Additional information regarding our currency diversification strategy is set forth in “Quantitative and Qualitative Disclosures about Market Risk” in Part II, Item 7A of this Annual Report on Form 10-K.
+
+With respect to our remaining market making activities, we employ certain hedging and risk management techniques to protect us from a severe market dislocation. Our automated system evaluates and monitors the risks inherent in our portfolio, assimilates market data and reevaluates the outstanding quotes in our portfolio many times per second. Our model automatically rebalances our positions throughout each trading day to manage risk exposures. Under risk management policies implemented and monitored primarily through our computer systems, reports to management, including risk profiles, profit and loss analysis and trading performance, are prepared on real-time and periodical bases. Although our remaining market making activities are completely automated, the trading process and risk exposures are monitored by a team of individuals who, in real-time, observe various risk parameters of our consolidated positions.
+
+<div align='center'>12</div>
+
+{14}------------------------------------------------
+
+Operational Risk and Controls
+
+We manage the operational risk inherent in our business and limit potential exposure to operational incidents by maintaining robust and comprehensive controls. Our control environment is designed to ensure that services and controls are resilient during periods of operational stress (e.g., extreme market volatility) and business disruptions. These controls are periodically assessed for both design appropriateness and operating effectiveness by our Enterprise Risk Management and Internal Audit functions. In addition, an Independent Service Auditor annually examines our brokerage operations system and the suitability of the design and operating effectiveness of the related controls (System and Organizational Controls 1 Report).

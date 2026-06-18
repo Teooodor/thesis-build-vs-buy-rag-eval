@@ -1,0 +1,15 @@
+[Company: FACTSET RESEARCH SYSTEMS INC | Ticker: FDS | Filing: 10-K]
+
+Transition to new technologies, applications and processes could expose us to unanticipated disruptions or impacts
+
+The technology landscape is constantly evolving. To remain competitive, we must invest, adapt and migrate to new technologies, applications and processes, including the evolving use of AI technology and agentic AI (see " Our use of AI technologies may not be successful and may present business, compliance, and reputational risks " below for further discussion). Use of more advanced technologies and infrastructure is critical to the development of our products and services, the scaling of our business for future growth, and the accurate maintenance of our data and operations. The implementation of new technologies and infrastructure, such as migration to new cloud-based systems and increased utilization of AI internally and in our products and services, is complex and can involve substantial expenditures, as well as, risks inherent in the conversion to any new system, including potential loss of information and disruption to operations.
+
+Use of open source software could introduce security vulnerabilities, impose unanticipated restrictions on our ability to commercialize our products and services, and subject us to increased costs
+
+We use open source code in our software development and incorporate it into our products and internal systems. The use of open source code may entail greater risks than the use of third-party commercial software. Open source licensors generally do not provide warranties or other contractual protections regarding infringement claims or the quality or security of the code. Some open source licenses provide that if we combine our proprietary applications with the open source software in a certain manner, we could be required to release the source code of our proprietary applications to the public. This would allow our competitors to create similar products with less development effort and time and ultimately put us at a competitive disadvantage. We have implemented procedures to control the use of open source code so as to mitigate this risk; however, the terms of many open source licenses are also ambiguous and have not been interpreted by U.S. or other courts. Therefore, there
+
+<div align='center'>15</div>
+
+{15}------------------------------------------------
+
+is a risk that our internal procedures controlling the use of open source code could fail, or that the licenses could be construed in a manner that imposes unanticipated conditions or restrictions on us. If any of this were to occur, we could be required to seek alternative third-party licenses at increased costs or reduced scope, to re-engineer products or systems, or potentially to discontinue the licensing of certain products. Any remedial actions could divert resources away from our development efforts, be time intensive and have a significant cost.

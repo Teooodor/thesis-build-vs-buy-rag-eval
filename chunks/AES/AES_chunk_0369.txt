@@ -1,0 +1,16 @@
+[Company: AES CORP | Ticker: AES | Filing: 10-K]
+
+The following table summarizes the significant unobservable inputs used for the Level 3 derivative assets (liabilities) as of December 31, 2025 (in millions, except range amounts):
+
+| Type of Derivative 
+ Commodity:         |     | Fair Value |     |     | Unobservable Input                                         |     | Amount or Range          
+ (Average)                |
+|:-------------------|:----|:-----------|----:|:----|:-----------------------------------------------------------|:----|:-------------------------|
+| CAISO energy swap  |     | $          | -38 |     | Forward CAISO energy prices per MWh from 2032 through 2038 |     | $11.63to $163.83($78.30) |
+| MISO energy swap   |     |            |  -4 |     | Forward MISO energy prices per MWh from 2032 through 2040  |     | $23.83to $75.68($47.08)  |
+| Other              |     |            |   2 |     |                                                            |     |                          |
+| Total              |     | $          | -40 |     |                                                            |     |                          |
+
+For the CAISO and MISO energy swaps, increases (decreases) in the estimates above would decrease (increase) the value of the derivative.
+
+Nonrecurring Measurements — The Company measures fair value using the applicable fair value measurement guidance. Impairment expense, shown as pre-tax loss below, is measured by comparing the fair value at the evaluation date to the then-latest available carrying amount and is included in Asset impairment expense or Other non-operating expense on the Consolidated Statements of Operations, as applicable. The following table summarizes our major categories of asset groups measured at fair value on a nonrecurring basis and their level within the fair value hierarchy (in millions):

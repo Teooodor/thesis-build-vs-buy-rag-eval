@@ -1,0 +1,17 @@
+[Company: Apple Inc. | Ticker: AAPL | Filing: 10-K]
+
+|                                                                              |     | Years ended | September 27, 
+          2025 |     |   | September 28, 
+          2024 |     |   | September 30, 
+          2023 |
+|:-----------------------------------------------------------------------------|:----|:------------|--------------:|:----|:--|--------------:|:----|:--|--------------:|
+| Net income                                                                   |     | $           |       112,010 |     | $ |        93,736 |     | $ |        96,995 |
+| Other comprehensive income/(loss):                                           |     |             |               |     |   |               |     |   |               |
+| Change in foreign currency translation, net of tax                           |     |             |          -267 |     |   |           395 |     |   |          -765 |
+| Change in unrealized gains/losses on derivative instruments, net of tax:     |     |             |               |     |   |               |     |   |               |
+| Change in fair value of derivative instruments                               |     |             |           849 |     |   |          -832 |     |   |           323 |
+| Adjustment for net (gains)/losses realized and included in net income        |     |             |          -212 |     |   |        -1,337 |     |   |        -1,717 |
+| Total change in unrealized gains/losses on derivative instruments            |     |             |           637 |     |   |        -2,169 |     |   |        -1,394 |
+| Change in unrealized gains/losses on marketable debt securities, net of tax: |     |             |               |     |   |               |     |   |               |
+| Change in fair value of marketable debt securities                           |     |             |           817 |     |   |         5,850 |     |   |         1,563 |
+| Adjustment for net (gains)/losses realized and included in net income        |     |             |           414 |     |   |           204 |     |   |           253 |

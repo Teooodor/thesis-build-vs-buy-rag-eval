@@ -1,0 +1,23 @@
+[Company: VERIZON COMMUNICATIONS INC | Ticker: VZ | Filing: 10-K]
+
+| (dollars in millions)                        |     | Percentage point 
+           change |   |      | Increase/(Decrease) at December 31, 2025 |
+|:---------------------------------------------|:----|-----------------:|:--|-----:|:-----------------------------------------|
+| Pension plans discount rate                  |     |            +0.50 | $ | -426 |                                          |
+|                                              |     |            -0.50 |   |  470 |                                          |
+| Rate of return on pension plan assets        |     |            +1.00 |   |  -67 |                                          |
+|                                              |     |            -1.00 |   |   67 |                                          |
+| Postretirement plans discount rate           |     |            +0.50 |   | -442 |                                          |
+|                                              |     |            -0.50 |   |  476 |                                          |
+| Rate of return on postretirement plan assets |     |            +1.00 |   |   -5 |                                          |
+|                                              |     |            -1.00 |   |    5 |                                          |
+
+In addition to our liability hedging assets, we also employ an interest rate hedging strategy to further minimize the impact of discount rate changes on the funded ratio of the pension plan. While the target hedge ratio varies depending on the funded status of the plan and the level of interest rates, the target hedge ratio was 80% at December 31, 2025, limiting volatility.
+
+<div align='center'>44</div>
+
+{44}------------------------------------------------
+
+The annual measurement date for both our pension and other postretirement benefits is December 31. We use the full yield curve approach to estimate the interest cost component of net periodic benefit cost for pension and other postretirement benefits. The full yield curve approach refines our estimate of interest cost by applying the individual spot rates from a yield curve composed of the rates of return on several hundred high-quality fixed income corporate bonds available at the measurement date. These individual spot rates align with the timing of each future cash outflow for benefit payments and therefore provide a more precise estimate of interest cost.
+
+See Note 11 to the consolidated financial statements for additional information.

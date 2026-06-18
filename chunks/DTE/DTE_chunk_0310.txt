@@ -1,0 +1,14 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+| Company      |     | Month     |     | Type                              |     | Interest Rate |     | Maturity Date |     | Amount        
+ (In millions) |       |
+|:-------------|:----|:----------|:----|:----------------------------------|:----|:--------------|:----|--------------:|:----|:--------------|------:|
+| DTE Energy   |     | February  |     | Senior Notes(a)                   |     | 5.20%         |     |          2030 |     | $             | 1,100 |
+| DTE Electric |     | May       |     | Mortgage Bonds(b)                 |     | 5.25%         |     |          2035 |     |               |   500 |
+| DTE Electric |     | May       |     | Mortgage Bonds(b)                 |     | 5.85%         |     |          2055 |     |               |   500 |
+| DTE Electric |     | May       |     | Mortgage Bonds(b)                 |     | 4.25%         |     |          2027 |     |               |   300 |
+| DTE Energy   |     | September |     | Senior Notes(a)                   |     | 4.88%         |     |          2028 |     |               |   250 |
+| DTE Energy   |     | September |     | Senior Notes(a)                   |     | 5.05%         |     |          2035 |     |               |   550 |
+| DTE Energy   |     | September |     | Junior Subordinated Debentures(a) |     | 6.25%         |     |          2085 |     |               |   600 |
+| DTE Gas      |     | September |     | Mortgage Bonds(b)                 |     | 4.71%         |     |          2031 |     |               |    50 |
+| DTE Gas      |     | September |     | Mortgage Bonds(b)                 |     | 5.36%         |     |          2037 |     |               |    75 |

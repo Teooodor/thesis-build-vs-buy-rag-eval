@@ -1,0 +1,17 @@
+[Company: ELECTRONIC ARTS INC. | Ticker: EA | Filing: 10-K]
+
+<div align='center'>16</div>
+
+{17}------------------------------------------------
+
+#### Item 1B:
+
+#### Unresolved Staff Comments
+None.
+
+#### Item 1C:
+
+#### Cybersecurity
+In the ordinary course of our business, we collect, use, store, and digitally transmit confidential and personal information. The secure maintenance of this information and our information technology systems is important to our operations, business strategy, and maintaining the trust of our players, employees, and partners. To this end, we have implemented policies, practices and programs designed to assess, identify, and manage risks from potential unauthorized occurrences on or through our information technology systems that may result in adverse effects on the confidentiality, integrity, and availability of these systems and the data residing therein. These processes are managed and monitored by dedicated information technology security teams, which are led by our Chief Information Security Officer. They include mechanisms, controls, technologies, systems, and other processes designed to maintain a stable information technology environment and protect against unauthorized access, use, destruction, modification or disclosure of confidential and personal information, and other information security incidents affecting our operations or the availability of our products and services. For example, we invest in tools to detect suspicious activity in accounts, give players the ability to use two-factor authentication and work to prevent the creation of mass user accounts.
+
+We also regularly test our defenses through penetration and vulnerability testing. We implement controls and procedures designed to mitigate risk with third-party vendors and business partners who have access to confidential and personal information, including by conducting a formalized security risk assessment. Security risks identified in security risk assessments are remediated, and/or formally documented, and in some cases the business relationship may be ended or not pursued.Our employees and certain contractors are required to complete mandatory annual security training. These trainings raise awareness of security practices and educate employees to protect information assets and infrastructure. We consult with outside advisors and experts when appropriate to assist in assessing, identifying and managing cybersecurity risks, including providing an independent analysis of our preparedness, assessing and managing the current risk environment and assisting us in preparing for future threats and trends.

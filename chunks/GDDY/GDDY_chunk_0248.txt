@@ -1,0 +1,13 @@
+[Company: GoDaddy Inc. | Ticker: GDDY | Filing: 10-K]
+
+<div align='center'>105</div>
+
+{105}------------------------------------------------
+
+Interest Rate Swaps
+
+In April 2017, we entered into a five-yearpay-fixed rate, receive-floating rate interest rate swap arrangement to effectively convert a portion of the variable-rate borrowings under the previously issued term loans maturing in 2024, which were refinanced with the 2029 Term Loans, to a fixed rate of 5.44%. In 2022, we entered into a transaction to extend the maturity of the swaps to August 31, 2027. We and the existing counterparties executed cancellation agreements to terminate all rights, obligations and liabilities associated with the original swaps. On the modification date, the existing cash flow hedging relationships were de-designated and new hedging relationships incorporating the terms of the new interest rate swaps (the 2022 Interest Rate Swaps) were designated. The SOFR-based 2022 Interest Rate Swaps, which had an amortizing notional amount of $ 1,262.5million at inception, serve to convert a portion of the variable-rate borrowings under the 2029 Term Loans to a fixed rate of 4.81%.
+
+In August 2020, in conjunction with the issuance of the 2027 Term Loans, we entered into seven-yearpay-fixed rate, receive-floating rate interest rate swaps to effectively convert the variable one-month LIBOR interest rate on the 2027 Term Loans borrowings to a fixed rate of 0.705%. These interest rate swaps, which mature on August 10, 2027, had an aggregate notional amount of $ 750.0million at inception. In May 2023, in conjunction with a concurrent Credit Facility amendment, we terminated these swaps and entered into new SOFR-based interest rate swaps with a fixed rate of 0.672%. This modification impacted no critical terms other than the reference rate change from LIBOR to SOFR and thus had no impact on our hedging relationships or financial statements.
+
+The objective of these arrangements, which are designated as cash flow hedges and recognized as assets or liabilities at fair value, is to manage the variability of cash flows in the interest payments related to the portion of the variable-rate debt designated as being hedged. The unrealized gains and losses on the swaps are included in AOCI and will be recognized in earnings within or against interest expense when the hedged interest payments are accrued each month.

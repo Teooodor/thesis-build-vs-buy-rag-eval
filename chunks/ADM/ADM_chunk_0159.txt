@@ -1,0 +1,22 @@
+[Company: Archer-Daniels-Midland Co | Ticker: ADM | Filing: 10-K]
+
+|                                  |     | Weighted Average % of Total Price 
+ December 31, 2025                 |     |             |     | December 31, 2024 |     |             |
+|:---------------------------------|:----|:----------------------------------|:----|:------------|:----|:------------------|:----|:------------|
+| Component Type                   |     | Assets                            |     | Liabilities |     | Assets            |     | Liabilities |
+| Inventories and Related Payables |     |                                   |     |             |     |                   |     |             |
+| Basis                            |     | 21.1%                             |     | 9.0%        |     | 24.9%             |     | 31.3%       |
+| Transportation cost              |     | 22.4%                             |     | —%          |     | 10.8%             |     | —%          |
+| Commodity Derivative Contracts   |     |                                   |     |             |     |                   |     |             |
+| Basis                            |     | 23.3%                             |     | 23.6%       |     | 21.8%             |     | 23.4%       |
+| Transportation cost              |     | 25.7%                             |     | —%          |     | 10.8%             |     | 10.8%       |
+
+In certain of the Company’s principal markets, the Company relies on price quotes from third parties to value its inventories and physical commodity purchase and sale contracts. These price quotes are generally not further adjusted by the Company in determining the applicable market price. In some cases, availability of third-party quotes is limited to only one or two independent sources. In these situations, absent other corroborating evidence, the Company considers these price quotes as 100% unobservable and, therefore, the fair value of these items is reported in Level 3.
+
+Note 5. Derivative Instruments & Hedging Activities
+
+Derivatives Not Designated as Hedging Instruments
+
+The majority of the Company’s derivative instruments have not been designated as hedging instruments.
+
+The Company uses exchange-traded and OTC commodity instruments to manage its net position of merchandisable agricultural product inventories and forward cash purchase and sales contracts to reduce price risk caused by market fluctuations in agricultural commodities and foreign currencies.

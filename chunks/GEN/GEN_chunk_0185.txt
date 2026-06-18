@@ -1,0 +1,28 @@
+[Company: Gen Digital Inc. | Ticker: GEN | Filing: 10-K]
+
+The principal components of deferred tax assets and liabilities are as follows:
+
+<div align='center'>69</div>
+
+{69}------------------------------------------------
+
+|                                                          | (In millions) |   | March 28, 2025 |     |   | March 29, 2024 |
+|:---------------------------------------------------------|:--------------|:--|---------------:|:----|:--|---------------:|
+| Deferred tax assets:                                     |               |   |                |     |   |                |
+| Tax credit carryforwards                                 |               | $ |             17 |     | $ |             27 |
+| Net operating loss carryforwards of acquired companies   |               |   |             51 |     |   |             60 |
+| Interest                                                 |               |   |             71 |     |   |             63 |
+| Other accruals and reserves not currently tax deductible |               |   |            358 |     |   |            332 |
+| Goodwill                                                 |               |   |            463 |     |   |            517 |
+| Capitalized research and experimental expenditures       |               |   |            112 |     |   |             82 |
+| Loss on investments not currently tax deductible         |               |   |             74 |     |   |             60 |
+| Other                                                    |               |   |             61 |     |   |             77 |
+| Gross deferred tax assets                                |               |   |          1,207 |     |   |          1,218 |
+| Valuation allowance                                      |               |   |           -107 |     |   |            -93 |
+| Deferred tax assets, net of valuation allowance          |               |   |          1,100 |     |   |          1,125 |
+| Deferred tax liabilities:                                |               |   |                |     |   |                |
+| Intangible assets                                        |               |   |            -91 |     |   |           -127 |
+| Unremitted earnings of foreign subsidiaries              |               |   |             -4 |     |   |            -14 |
+| Other                                                    |               |   |             -9 |     |   |             -9 |
+| Deferred tax liabilities                                 |               |   |           -104 |     |   |           -150 |
+| Net deferred tax assets (liabilities)                    |               | $ |            996 |     | $ |            975 |

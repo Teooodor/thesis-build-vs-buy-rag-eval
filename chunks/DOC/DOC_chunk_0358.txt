@@ -1,0 +1,12 @@
+[Company: HEALTHPEAK PROPERTIES, INC. | Ticker: DOC | Filing: 10-K]
+
+| Date Entered(1)                      
+ 2025                                 
+ Interest rate swap assets:           |     | Maturity Date |     | Hedge Designation 
+ 2024              |     | Notional Amount |         |     | Pay Rate |     | Receive Rate                       |     | Fair Value(2) 
+ December 31,  |        |     |   |        |
+|:-------------------------------------|:----|:--------------|:----|:------------------|:----|:----------------|--------:|:----|:---------|:----|:-----------------------------------|:----|:--------------|-------:|:----|:--|-------:|
+| April 2022                           |     | May 2026      |     | Cash flow         |     | $               |  51,100 |     | 4.99 %   |     | USD-SOFR w/ -5 Day Lookback +2.50% |     | $             |    193 |     | $ |  1,050 |
+| April 2022                           |     | May 2026      |     | Cash flow         |     |                 |  91,000 |     | 4.54 %   |     | USD-SOFR w/ -5 Day Lookback +2.05% |     |               |    344 |     |   |  1,870 |
+| August 2022                          |     | February 2027 |     | Cash flow         |     |                 | 250,000 |     | 2.60 %   |     | 1 mo. USD-SOFR CME Term            |     |               |  2,109 |     |   |  7,224 |
+| August 2022                          |     | August 2027   |     | Cash flow         |     |                 | 250,000 |     | 2.54 %   |     | 1 mo. USD-SOFR CME Term            |     |               |  2,980 |     |   |  9,122 |

@@ -1,0 +1,25 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+The following table summarizes information related to RSUs, including PBRSUs (in millions, except for fair value):
+
+|                                  |     | Number of 
+ Shares    |    |   |     | Weighted-  
+ Average    
+ Grant Date 
+ Fair Value |        |
+|:---------------------------------|:----|:----------|---:|:--|:----|:-----------|-------:|
+| Outstanding as of April 29, 2022 |     |           | 10 |   |     | $          |  64.09 |
+| Granted                          |     |           |  8 |   |     | $          |  59.87 |
+| Vested                           |     |           | (4 | ) |     | $          |  62.85 |
+| Forfeited                        |     |           | (2 | ) |     | $          |  61.99 |
+| Outstanding as of April 28, 2023 |     |           | 12 |   |     | $          |  62.08 |
+| Granted                          |     |           |  5 |   |     | $          |  76.46 |
+| Vested                           |     |           | (5 | ) |     | $          |  59.32 |
+| Forfeited                        |     |           | (1 | ) |     | $          |  65.17 |
+| Outstanding as of April 26, 2024 |     |           | 11 |   |     | $          |  68.87 |
+| Granted                          |     |           |  4 |   |     | $          | 123.45 |
+| Vested                           |     |           | (5 | ) |     | $          |  72.07 |
+| Forfeited                        |     |           | (2 | ) |     | $          |  78.21 |
+| Outstanding as of April 25, 2025 |     |           |  8 |   |     | $          |  91.30 |
+
+We primarily use the net share settlement approach upon vesting, where a portion of the shares are withheld as settlement of employee withholding taxes, which decreases the shares issued to the employee by a corresponding value.The number and value of the shares netted for employee taxes are summarized in the table below (in millions):

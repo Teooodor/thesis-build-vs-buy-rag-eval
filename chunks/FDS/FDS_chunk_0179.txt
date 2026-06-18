@@ -1,0 +1,14 @@
+[Company: FACTSET RESEARCH SYSTEMS INC | Ticker: FDS | Filing: 10-K]
+
+| (in thousands)                                   |     | Issuance Date |     | Contractual Maturity Date |     | August 31, 2025 |           |     | August 31, 2024 |           |
+|:-------------------------------------------------|:----|:--------------|:----|:--------------------------|:----|:----------------|----------:|:----|:----------------|----------:|
+| Current debt                                     |     |               |     |                           |     |                 |           |     |                 |           |
+| 2022 Term Facility(1)                            |     | 3/1/2022      |     | 3/1/2025                  |     | $               |         — |     | $               |   125,000 |
+| Unamortized debt issuance costs                  |     |               |     |                           |     |                 |         — |     |                 |      -158 |
+| Total Current debt                               |     |               |     |                           |     | $               |         — |     | $               |   124,842 |
+| Long-term debt                                   |     |               |     |                           |     |                 |           |     |                 |           |
+| 2022 Revolving Facility(2)                       |     | 3/1/2022      |     | 3/1/2027                  |     | $               |         — |     | $               |   250,000 |
+| 2025 Term Facility                               |     | 4/8/2025      |     | 4/8/2028                  |     |                 |   375,000 |     |                 |         — |
+| 2027 Notes                                       |     | 3/1/2022      |     | 3/1/2027                  |     |                 |   500,000 |     |                 |   500,000 |
+| 2032 Notes                                       |     | 3/1/2022      |     | 3/1/2032                  |     |                 |   500,000 |     |                 |   500,000 |
+| Unamortized discounts and debt issuance costs(3) |     |               |     |                           |     |                 |    -6,740 |     |                 |    -8,869 |

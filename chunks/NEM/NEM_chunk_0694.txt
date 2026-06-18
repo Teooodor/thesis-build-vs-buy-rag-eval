@@ -1,0 +1,17 @@
+[Company: NEWMONT Corp /DE/ | Ticker: NEM | Filing: 10-K]
+
+| Description                     |     | At December 31, 2024 |     |     | Valuation technique |     | Significant input    |     | Range, point estimate or average |     | Weighted Average Discount Rate |
+|:--------------------------------|:----|:---------------------|----:|:----|:--------------------|:----|:---------------------|:----|:---------------------------------|:----|:-------------------------------|
+| Assets held for sale(2)         |     | $                    | 672 |     | Income approach     |     | Various(2)           |     | Various(2)                       |     | 9.75%                          |
+| Derivative assets               |     |                      |     |     |                     |     |                      |     |                                  |     |                                |
+| Hedging instruments(3)          |     | $                    |  94 |     | Income approach     |     | Forward power prices |     | A$43- A$321                      |     | 6.75%                          |
+| Contingent consideration assets |     | $                    |  47 |     | Income approach     |     | Discount rate        |     | 6.37% -16.38%                    |     | 10.67%                         |
+| Derivative liabilities(3)       |     | $                    |   5 |     | Income approach     |     | Discount rate        |     | 5.22% -5.95%                     |     | 5.66%                          |
+
+____________________________
+
+(1) Refer to Note 7 for information on the assumptions and inputs specific to the non-recurring fair value measurement performed in connection with recoverability and impairment tests incurred for certain long-lived assets.
+
+(2) Significant inputs at December 31, 2024 included: (i) cash flow estimates, (ii) a long-term gold price of $ 1,900, (iii) current estimates of resources and exploration potential, and (iv) a reporting unit specific discount rate of 9.75%.
+
+(3) Hedging instruments consists of the net position of the Cadia PPA which is comprised of $ 1is in a liability position and the non-current portion of $ 95is in an asset position. The current liability portion is included in Derivative liabilities within the fair value hierarchy table and the non-current asset portion is included in Derivative assets within the fair value hierarchy table.

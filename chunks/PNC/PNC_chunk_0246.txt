@@ -1,0 +1,24 @@
+[Company: PNC FINANCIAL SERVICES GROUP, INC. | Ticker: PNC | Filing: 10-K]
+
+uses an improved functional form for capturing rate sensitivity and also takes into account more recent deposit behavioral data.
+
+As a result of the introduction of the new deposit model, PNC’s estimated balance sheet duration decreased, becoming more neutral.
+
+The model change results in our estimated EVE having more symmetrical exposure to +200 bps and -200 bps shocks, as compared to
+
+the prior model which resulted in our balance sheet facing greater exposure to a +200 bps rate shock and minimal exposure to a -200
+
+bps rate shock.
+
+### Market Risk Management – Customer-Related Trading Risk
+We engage in fixed income securities, derivatives and foreign exchange transactions to support our customers’ investing and hedging activities. These transactions, related hedges and the credit and funding valuation adjustment related to our customer derivatives portfolio are marked-to-market daily and reported as customer-related trading activities. We do not engage in proprietary trading of these products.
+
+We use VaR as the primary means to measure and monitor market risk in customer-related trading activities. VaR is used to estimate the probability of portfolio losses based on the statistical analysis of historical market risk factors. A diversified VaR reflects empirical correlations across different asset classes. We calculate a diversified VaR at a 95% confidence interval and the results for 2025 and 2024 were within our acceptable limits.
+
+To help ensure the integrity of the models used to calculate VaR for each portfolio and enterprise-wide, we use a process known as backtesting. The backtesting process consists of comparing actual observations of gains or losses against the VaR levels that were calculated at the close of the prior day. Our VaR measure assumes that exposures remain constant and that recent market variability is a good predictor of future variability. Actual observations include customer-related revenue and intraday hedging, which helps to reduce losses and can reduce the number of instances actual losses exceed the prior day VaR measure. There were no instances during
+
+70 The PNC Financial Services Group, Inc. – 2025 Form 10-K
+
+{76}------------------------------------------------
+
+2025 and 2024 under our diversified VaR measure where actual losses exceeded the prior-day VaR measure. Our portfolio and enterprise-wide VaR models utilize a historical approach with a 500-day look-back period.

@@ -1,0 +1,25 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+<div align='center'>36</div>
+
+{38}------------------------------------------------
+
+| Non-GAAP Measure                      |     | Definition                                                                                                                                                                                             |     | Purpose of Non-GAAP Measure                                                                                                                                                                                                  |
+| Adjusted EBITDA &                     
+ Adjusted EBITDA Margin                |     | Adjusted EBITDA: Net income adjusted for:                                                                                                                                                              
+ •provision for income taxes;                                                                                                                                                                           
+ •other expense, net;                                                                                                                                                                                   
+ •interest income;                                                                                                                                                                                      
+ •depreciation and amortization;                                                                                                                                                                        
+ •stock-based compensation expense;                                                                                                                                                                     
+ •acquisition-related impacts consisting of gains (losses) recognized on changes in the fair value of contingent consideration arrangements;                                                            
+ •settlements and reserves for lodging, withholding, transactional and other non-income taxes where significant uncertainty exists as to how these taxes apply to users of our platform and Airbnb; and 
+ •stock-settlement obligations, which represent employer and related taxes related to our Initial Public Offering (“IPO”).                                                                              
+ Adjusted EBITDA Margin: Adjusted EBITDA divided by revenue.                                                                                                                                            |     | •Enhances comparability on a consistent basis and provides investors with useful insight into the underlying trends of the business.                                                                                         
+ •Used by management to make operating decisions such as evaluating performance, performing strategic planning, and budgeting.                                                                                                |
+| FCF & FCF Margin                      |     | FCF:Net cash provided by operating activities less purchases of property and equipment.                                                                                                                
+ FCF Margin: FCF divided by revenue.                                                                                                                                                                    |     | •Indicator of liquidity that provides information to our management and investors about the amount of cash generated from operations, after purchases of property and equipment, that can be used for strategic initiatives. |
+| Constant currency revenue growth rate |     | The change in the current period revenue over the prior comparable period where current period foreign currency revenue is translated using the exchange rates of the comparative period.              |     | •Enhances comparability and provides investors with useful insight into the operational changes in revenue.                                                                                                                  
+ •Used by management for financial and operational decision-making and as a means to evaluate performance by excluding the effects of foreign currency volatility which is not indicative of our core operating results.      |
+
+The following table summarizes our non-GAAP financial measures, along with the most directly comparable U.S. GAAP measures, for each period presented below (in millions, except percentages):

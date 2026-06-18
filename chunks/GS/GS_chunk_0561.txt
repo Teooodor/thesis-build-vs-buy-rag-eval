@@ -1,0 +1,27 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+The table below presents the carrying value of investments, deposits and unsecured borrowings that are designated in an interest rate hedging relationship and the related cumulative hedging adjustment (increase/(decrease)) from current and prior hedging relationships included in such carrying values.
+
+| $ in millions                   
+ As of December 2025             
+ Assets                          |     |   |         | Carrying 
+ Value    |   |         | Cumulative 
+ Hedging    
+ Adjustment |
+|:--------------------------------|:----|:--|--------:|:---------|:--|--------:|:-----------|
+| Investments                     |     | $ |  42,449 |          | $ |     244 |            |
+| Liabilities                     |     |   |         |          |   |         |            |
+| Deposits                        |     | $ |     762 |          | $ |     -17 |            |
+| Unsecured short-term borrowings |     | $ |   4,694 |          | $ |     -25 |            |
+| Unsecured long-term borrowings  |     | $ | 143,082 |          | $ |  -7,340 |            |
+| As of December 2024             |     |   |         |          |   |         |            |
+| Assets                          |     |   |         |          |   |         |            |
+| Investments                     |     | $ |  34,755 |          | $ |    -279 |            |
+| Liabilities                     |     |   |         |          |   |         |            |
+| Deposits                        |     | $ |   1,840 |          | $ |     -52 |            |
+| Unsecured short-term borrowings |     | $ |  14,720 |          | $ |    -113 |            |
+| Unsecured long-term borrowings  |     | $ | 130,161 |          | $ | -10,757 |            |
+
+In the table above:
+
+• Cumulative hedging adjustment included $( 4.61) billion as of December 2025 and $( 5.81) billion as of December 2024 of hedging adjustments from prior hedging relationships that were de-designated and substantially all were related to unsecured long-term borrowings.

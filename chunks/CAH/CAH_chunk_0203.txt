@@ -1,0 +1,14 @@
+[Company: CARDINAL HEALTH INC | Ticker: CAH | Filing: 10-K]
+
+| (in millions)         
+ Assets:               |     | 2024    
+ Level 1 |       |     | Level 2 |     |     | Level 3 |   |     | Total |       |
+|:----------------------|:----|:--------|------:|:----|:--------|----:|:----|:--------|:--|:----|:------|------:|
+| Cash equivalents      |     | $       | 1,442 |     | $       |   — |     | $       | — |     | $     | 1,442 |
+| Other investments (1) |     |         |   108 |     |         |   — |     |         | — |     |       |   108 |
+| Liabilities:          |     |         |       |     |         |     |     |         |   |     |       |       |
+| Forward contracts (2) |     |         |     — |     |         | -87 |     |         | — |     |       |   -87 |
+
+(1) The other investments balance includes investments in mutual funds, which offset fluctuations in deferred compensation liabilities. These mutual funds invest in the equity securities of companies with both large and small market capitalization and high-quality fixed income debt securities. The fair value of these investments is determined using quoted market prices.
+
+(2) The fair value of interest rate swaps, foreign currency contracts, and net investment hedges is determined based on the present value of expected future cash flows considering the risks involved, including non-performance

@@ -1,0 +1,20 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| December 2025 Form 10-K |     | 138 |
+
+{138}------------------------------------------------
+
+#### Notes to Consolidated Financial Statements
+Internal Revenue Code (“U.S. Qualified Plan”). The U.S. Qualified Plan has ceased future benefit accruals. The Firm also operates the Morgan Stanley Supplemental Executive Retirement and Excess Plan (“SEREP”). This is a non-contributory defined benefit plan that is not qualified under Section 401(a) of the Internal Revenue Code and has ceased accrual of future benefits. Certain of the Firm’s non-U.S. subsidiaries also have defined benefit pension plans covering their eligible current and former employees. The Firm’s pension plans generally provide pension benefits that are based on each employee’s years of credited service and on compensation levels specified in the plans.
+
+Rollforward of Pre-tax AOCI
+
+|                                               | $ in millions | Pension Plans | 2025 |     |   | 2024 |     |   | 2023 |
+|:----------------------------------------------|:--------------|:--------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Beginning balance                             |               | $             | -812 |     | $ | -821 |     | $ | -716 |
+| Net gain (loss)                               |               |               |   10 |     |   |  -12 |     |   | -100 |
+| Amortization of prior service cost            |               |               |    1 |     |   |    1 |     |   |    1 |
+| Amortization of net (gains) losses            |               |               |   21 |     |   |   21 |     |   |   -9 |
+| Plan settlements, curtailments and amendments |               |               |    1 |     |   |   -1 |     |   |    3 |
+| Changes recognized in OCI                     |               |               |   33 |     |   |    9 |     |   | -105 |
+| Ending balance                                |               | $             | -779 |     | $ | -812 |     | $ | -821 |

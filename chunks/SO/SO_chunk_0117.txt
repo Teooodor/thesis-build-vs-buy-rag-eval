@@ -1,0 +1,20 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+| Fuel Cell                                         |     |                               |     |            |                |    |
+| Red Lion and Brookside                            |     | New Castle and Newark, DE     |     |     27,500 |                | -g |
+| Total Southern Power Generating Capacity          |     |                               |     | 12,647,880 |                |    |
+| SEGCO                                             |     |                               |     |            |                |    |
+| Gaston Units 1 through 4 (Natural Gas-Steam)      |     | Wilsonville, AL               |     |  1,000,000 |                |    |
+| Gaston (Natural Gas-Combustion Turbine)           |     | Wilsonville, AL               |     |     19,680 |                |    |
+| Total SEGCO Generating Capacity                   |     |                               |     |  1,019,680 |                | -h |
+| Southern Company System                           |     |                               |     |            |                |    |
+| Natural Gas                                       |     |                               |     | 23,360,146 |                |    |
+| Coal                                              |     |                               |     |  9,023,212 |                |    |
+| Nuclear                                           |     |                               |     |  4,786,706 |                |    |
+| Solar                                             |     |                               |     |  2,933,006 |                |    |
+| Hydro                                             |     |                               |     |  2,794,491 |                |    |
+| Wind                                              |     |                               |     |  2,534,580 |                |    |
+| Cogeneration                                      |     |                               |     |    611,938 |                |    |
+| Battery Energy Storage                            |     |                               |     |    225,000 |                |    |
+| Fuel Cell                                         |     |                               |     |     27,500 |                |    |
+| Total Southern Company System Generating Capacity |     |                               |     | 46,296,579 |                |    |

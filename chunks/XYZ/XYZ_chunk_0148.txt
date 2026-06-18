@@ -1,0 +1,18 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                                          |     | Year Ended December 31, |      2025 |     |   |      2024 |     |   |      2023 |
+|:-----------------------------------------|:----|:------------------------|----------:|:----|:--|----------:|:----|:--|----------:|
+| Gross Payment Volume (GPV) (in millions) |     | $                       |   259,631 |     | $ |   240,812 |     | $ |   227,699 |
+| Adjusted Operating Income (in thousands) |     | $                       | 2,083,813 |     | $ | 1,608,790 |     | $ |   351,351 |
+| Adjusted EBITDA (in thousands)           |     | $                       | 3,466,568 |     | $ | 3,029,031 |     | $ | 1,792,420 |
+| Adjusted Net Income Per Share:           |     |                         |           |     |   |           |     |   |           |
+| Basic                                    |     | $                       |      2.41 |     | $ |      2.01 |     | $ |      0.43 |
+| Diluted                                  |     | $                       |      2.37 |     | $ |      1.95 |     | $ |      0.42 |
+
+#### Change in Non-GAAP Financial Measures
+Beginning in fiscal 2025, we revised our definition of Adjusted Net Income Per Share ("Adjusted EPS") to include share-based compensation. We believe this change provides a more comprehensive view of our operating performance and also aligns with our non-GAAP measure of Adjusted Operating Income. Prior period amounts have been recast to reflect the updated presentation.
+
+#### Gross Payment Volume
+GPV includes Square GPV and Cash App GPV. Square GPV is defined as the total dollar amount of all card and bank payments processed by sellers using Square, net of refunds. Cash App GPV is comprised of Cash App activity related to peer-to-peer transactions received by business accounts, and peer-to-peer payments sent from a credit card. GPV does not include transactions related to our BNPL products.
+
+Adjusted EBITDA, Adjusted EPS, and Adjusted Operating Income

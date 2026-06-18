@@ -1,0 +1,29 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+• Level 1 — Quoted prices for identical instruments in active markets.
+
+• Level 2 — Quoted prices for similar instruments in active markets; quoted prices for identical or similar instruments in markets that are not active; and model-derived valuations whose inputs are observable or whose significant value drivers are observable.
+
+• Level 3 — Significant inputs to the valuation model are unobservable. See Note 13 , “ Financial Instruments and Fair Value Measurements ” for further information.
+
+RECURRING FAIR VALUE MEASUREMENTS.
+
+For financial assets and liabilities measured at fair value on a recurring basis, primarily money market funds, investment securities, derivatives, and contingent consideration, fair value is the price we would receive to sell an asset or pay to transfer a liability in an orderly transaction with a market participant at the measurement date. In the absence of active markets for the identical assets or liabilities, such measurements involve developing assumptions based on market observable data and, in the absence of such data, internal information that is consistent with what market participants would use in a hypothetical transaction that occurs at the measurement date.
+
+Money Market Funds
+
+Money market funds are valued using pricing information from the fund managers, quoted on a daily basis, and are considered Level 2 inputs.
+
+Investment Securities
+
+Publicly traded equity securities are valued using Level 1 quoted price inputs. Non-publicly traded equity securities for which the fair value option was elected are classified within Level 3 and are valued using unobservable inputs, primarily by discounting expected future cash flows.
+
+Derivatives
+
+The majority of our derivatives are valued using model-derived offers received from financial institutions for similar over-the-counter instruments without an active market or internal models. The models maximize observable inputs including interest rates and both forward and spot prices for currencies. As of December 31, 2025 and 2024, foreign currency contracts, interest rate contracts, embedded derivatives, and equity-linked total return swaps were valued using Level 2 inputs.
+
+<div align='center'>67</div>
+
+{67}------------------------------------------------
+
+Contingent Consideration

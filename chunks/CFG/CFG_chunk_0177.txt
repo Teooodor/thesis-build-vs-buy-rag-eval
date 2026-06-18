@@ -1,0 +1,20 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+| Table 25: Capital Composition Under the U.S. Basel III Capital Framework |     |              |         |     |      |         |
+|                                                                          |     | December 31, |         |     |      |         |
+| (dollars in millions)                                                    |     |         2025 |         |     | 2024 |         |
+| Total common stockholders’ equity                                        |     |              | $24,206 |     |      | $22,141 |
+| Adjustments:                                                             |     |              |         |     |      |         |
+| Modified CECL transitional amount                                        |     |              |       — |     |      |      96 |
+| Net unrealized (gains)/losses recorded in AOCI, net of tax:              |     |              |         |     |      |         |
+| Debt securities                                                          |     |              |   1,603 |     |      |   2,369 |
+| Derivatives                                                              |     |              |     118 |     |      |     925 |
+| Unamortized net periodic benefit costs                                   |     |              |     249 |     |      |     301 |
+| Deductions:                                                              |     |              |         |     |      |         |
+| Goodwill, net of deferred tax liability                                  |     |              |  -7,763 |     |      |  -7,768 |
+| Other intangible assets, net of deferred tax liability                   |     |              |    -104 |     |      |    -128 |
+| Deferred tax assets that arise from tax loss and credit carryforwards    |     |              |     -69 |     |      |     -36 |
+| Total CET1 capital                                                       |     |              |  18,240 |     |      |  17,900 |
+| Qualifying preferred stock                                               |     |              |   2,111 |     |      |   2,113 |
+| Total Tier 1 capital                                                     |     |              |  20,351 |     |      |  20,013 |
+| Qualifying subordinated debt(1)                                          |     |              |   1,239 |     |      |   1,232 |

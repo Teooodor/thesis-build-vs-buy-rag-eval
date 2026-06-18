@@ -1,0 +1,29 @@
+[Company: ELI LILLY & Co | Ticker: LLY | Filing: 10-K]
+
+The following table summarizes long-lived assets by geographical area:
+
+| Long-lived assets(1): |     | 2025 |        |     | 2024 |        |
+|:----------------------|:----|:-----|-------:|:----|:-----|-------:|
+| U.S. and Puerto Rico  |     | $    | 18,764 |     | $    | 13,402 |
+| Ireland               |     |      |  4,321 |     |      |  3,205 |
+| Rest of world         |     |      |  3,516 |     |      |  2,159 |
+| Long-lived assets     |     | $    | 26,601 |     | $    | 18,765 |
+
+(1) Long-lived assets consist of property and equipment, net, operating lease assets, and unamortized computer software costs.
+
+<div align='center'>75</div>
+
+{75}------------------------------------------------
+
+#### Note 10: Leases
+We primarily have leases for corporate offices, research and development facilities, vehicles, and equipment. Information related to operating leases as of December 31 was as follows:
+
+|                                                 |     | 2025 |     |         | 2024 |     |         | Balance Sheet Classification |
+|:------------------------------------------------|:----|:-----|----:|--------:|:-----|----:|--------:|:-----------------------------|
+| Operating lease right-of-use assets             |     | $    |     |   1,260 | $    |     |   1,050 | Other noncurrent assets      |
+| Operating lease liabilities, current portion    |     |      |     |     222 |      |     |     176 | Other current liabilities    |
+| Operating lease liabilities, noncurrent portion |     |      |     |   1,140 |      |     |     971 | Other noncurrent liabilities |
+| Weighted-average remaining lease term           |     |      |     | 8 years |      |     | 9 years |                              |
+| Weighted-average discount rate                  |     |      | 4.7 |       % |      | 4.6 |       % |                              |
+
+We determine the lease term by assuming the exercise of any renewal and/or early-termination options that are reasonably assured. We generally use our incremental borrowing rate in determining the present value of lease payments.

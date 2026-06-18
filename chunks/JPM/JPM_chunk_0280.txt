@@ -1,0 +1,16 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+Supplementary leverage ratio The following table presents the components of the Firm’s SLR.
+
+| Three months ended                      
+ (in millions, except ratio)             |     |   |           | December 31, 
+ 2025         |   |           | December 31, 
+ 2024         |
+|:----------------------------------------|:----|:--|----------:|:-------------|:--|----------:|:-------------|
+| Tier 1 capital                          |     | $ |   307,630 |              | $ |   294,881 |              |
+| Total average assets                    |     |   | 4,529,418 |              |   | 4,125,167 |              |
+| Less: Regulatory capital adjustments(a) |     |   |    57,024 |              |   |    54,668 |              |
+| Total adjusted average assets(b)        |     |   | 4,472,394 |              |   | 4,070,499 |              |
+| Add: Off-balance sheet exposures(c)     |     |   |   829,607 |              |   |   767,069 |              |
+| Total leverage exposure                 |     | $ | 5,302,001 |              | $ | 4,837,568 |              |
+| SLR                                     |     |   |       5.8 | %            |   |       6.1 | %            |

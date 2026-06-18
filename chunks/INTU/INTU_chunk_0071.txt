@@ -1,0 +1,21 @@
+[Company: INTUIT INC. | Ticker: INTU | Filing: 10-K]
+
+Our information security program includes:
+
+• Having designated information security personnel, led by our Chief Information Security and Fraud Prevention Officer (CISO), who has decades of relevant experience and also serves as Chief Information Officer. The CISO is supported primarily by our Cybersecurity, Compliance, Risk, and Fraud Team (CyberCRAFT), which consists of approximately 500 professionals as of July 31, 2025. In addition to bringing their current expertise to their roles, CyberCRAFT professionals have the ability to participate in our specialized training and development programs to further enhance their cybersecurity skill sets and cross-train on related capabilities. The CISO works closely with the Company’s internal legal team to oversee compliance with legal, regulatory and contractual security requirements;
+
+• Risk assessments designed to help identify and prioritize significant cybersecurity risks. Our process for identifying and assessing material risks from cybersecurity threats includes incorporation of an internally developed threat catalog and our tracking of trends for areas such as vulnerability management, our leverage of technical standards and guidance, input from our participation and collaboration with law enforcement and government initiatives, and our internal and vendor-supported threat intelligence initiatives. The cybersecurity risk assessment operates alongside our broader overall enterprise-wide risk assessment and management process, and key cybersecurity risks are presented to the Audit and Risk Committee in a manner that helps frame cybersecurity risks as part of a broader risk context;
+
+• Regular testing and assessments of our systems and controls to evaluate the information security program maturity and effectiveness using cybersecurity frameworks (such as ISO 27001, PCI DSS, and SOC 2) and to identify and address potential vulnerabilities—and as appropriate, we adjust our policies, standards, and processes based on testing and assessment results;
+
+• A vulnerability management program to determine the in-scope systems, patch systems based on criticality, and disclose potential vulnerabilities;
+
+• A cybersecurity incident response plan and scenario-specific playbooks for responding to various types of cybersecurity incidents;
+
+• Business continuity and disaster recovery plans to support more effective response and recovery efforts in the event of a significant cybersecurity incident or disruption;
+
+• The use of external service providers and consultants to assess or monitor the environment or otherwise assist with aspects of our cybersecurity controls;
+
+• Commercially available and customized security technologies and security and business controls to limit access to and use of such sensitive data;
+
+• A security awareness and training program for our employees and contractors, with role-based training for certain personnel and positions; and

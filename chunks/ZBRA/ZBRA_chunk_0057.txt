@@ -1,0 +1,15 @@
+[Company: ZEBRA TECHNOLOGIES CORP | Ticker: ZBRA | Filing: 10-K]
+
+The Chief Information Security Officer (“CISO”) reports to the CSO and oversees the Company’s Security Operations Center (“SOC”). The CISO establishes and oversees the execution of prioritized cybersecurity mitigation plans for the Company. Zebra’s current CISO was appointed to the role in 2018 and has held multiple leadership roles overseeing IT functions since joining the Company in 2004, including driving efforts within the cybersecurity function.
+
+Cybersecurity Risk Management
+
+The underlying controls of our cybersecurity risk management program are based on recognized industry practices and standards for cybersecurity and information technology, including the National Institute of Standards and Technology Cybersecurity Framework. Our approach to cybersecurity risk management includes the following key elements:
+
+• Defense and On-going Monitoring – Our SOC is responsible for the on-going monitoring and analysis of cybersecurity threats to the Company. The SOC evaluates cybersecurity incidents according to the Company’s cyber incident response plan, appropriate cybersecurity incident playbook, and crisis communications cybersecurity incident plan. The Company also utilizes endpoint detection and response services as well as data forensic investigation services for additional capability and timely assistance with potential cybersecurity incidents.
+
+• Technical Safeguards – The Company utilizes various tactics for cybersecurity threat protection. We periodically perform vulnerability assessments, remediate vulnerabilities, review logs and access, perform system maintenance, manage network perimeter protection, and implement and manage disaster recovery testing. Further, Zebra relies on its information security management system supported by a comprehensive set of policies that directly align with ISO 27001 and are supported by System and Organization Controls 2 (SOC2) reports and external ISO 27001 certification for certain parts of our business.
+
+• Education and Awareness – To foster employee awareness of cybersecurity threats, we provide periodic educational sessions to our employees, including annual training on general cybersecurity concepts and targeted educational opportunities that include real-life simulation and “tabletop exercises.” We also regularly conduct privacy and security summits that involve training and information sessions conducted by employees and by third parties.
+
+• Third-Party Risk Management (“TPRM”) – Our TPRM function focuses on mitigating cybersecurity risk posed by third parties, with an emphasis on vendors who have access to sensitive data or are integrated with critical business systems. This function performs initial TPRM assessments as part of the vendor selection process and regularly reassesses vendors based on vendor type and risk factors.

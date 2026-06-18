@@ -1,0 +1,27 @@
+[Company: BROADRIDGE FINANCIAL SOLUTIONS, INC. | Ticker: BR | Filing: 10-K]
+
+Any slowdown or failure of our computer or communications systems could impact our ability to provide services to our clients and support our internal operations and could subject us to liability for losses suffered by our clients or their customers.
+
+Our services depend on our ability to store, retrieve, process, and manage significant databases, and to receive and process transactions and investor communications through a variety of electronic systems. Our systems, those of our data center and cloud services providers, or any other systems with which our systems interact could slow down significantly or fail for a variety of reasons, including:
+
+• malware or undetected errors in internal software programs or computer systems;
+
+• direct or indirect hacking or denial of service cybersecurity attacks;
+
+• inability to rapidly monitor all system activity;
+
+• inability to effectively resolve any errors in internal software programs or computer systems once they are detected;
+
+• failure to maintain adequate operational systems and infrastructure or comply with internal policies and procedures;
+
+• heavy stress placed on systems during peak times or due to high volumes or volatility; or
+
+• power or telecommunications failure, fire, flood, pandemic or any other natural disaster or catastrophe.
+
+<div align='center'>20</div>
+
+{21}------------------------------------------------
+
+While we monitor system loads and performance and implement system upgrades to handle predicted increases in trading volume and volatility, we may not be able to predict future volume increases or volatility accurately or that our systems and those of our data center services and cloud services providers will be able to accommodate these volume increases or volatility without failure or degradation. In addition, we may not be able to prevent cybersecurity attacks on our systems.
+
+Moreover, because we have outsourced our data center operations and use third-party cloud services providers for storage of certain data, the operation, performance and security functions of the data center and the cloud system involve factors beyond our control, and we cannot guarantee that our third-party providers will be able to provide their services at a satisfactory level. Any significant degradation or failure of our or our third-party providers’ computer systems, communications systems or any other systems in the performance of our services could cause our clients or their customers to suffer delays in their receipt of our services. These delays could cause substantial losses for our clients or their customers, and we could be liable to parties who are financially harmed by those failures. In addition, such failures could cause us to lose revenues, lose clients or damage our reputation.

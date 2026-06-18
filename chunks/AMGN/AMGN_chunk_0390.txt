@@ -1,0 +1,19 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+{149}------------------------------------------------
+
+Impact of hedging transactions
+
+The following tables summarize the amounts recorded in income and expense line items and the effects thereon from fair value and cash flow hedging, including discontinued hedging relationships (in millions):
+
+|                                                                                                              |     | Year ended December 31, 2025 |        |     |                   |       |     |                       |        |
+|:-------------------------------------------------------------------------------------------------------------|:----|:-----------------------------|-------:|:----|:------------------|------:|:----|:----------------------|-------:|
+|                                                                                                              |     | Product sales                |        |     | Other income, net |       |     | Interest expense, net |        |
+| Total amounts recorded in income and (expense) line items presented in the Consolidated Statements of Income |     | $                            | 35,148 |     | $                 | 2,651 |     | $                     | -2,755 |
+| The effects of cash flow and fair value hedging:                                                             |     |                              |        |     |                   |       |     |                       |        |
+| Gains on cash flow hedging relationships reclassified out of AOCI:                                           |     |                              |        |     |                   |       |     |                       |        |
+| Foreign currency forward contracts                                                                           |     | $                            |     10 |     | $                 |     — |     | $                     |      — |
+| Cross-currency swap contracts                                                                                |     | $                            |      — |     | $                 |   221 |     | $                     |      — |
+| (Losses) gains on fair value hedging relationships—interest rate swap agreements:                            |     |                              |        |     |                   |       |     |                       |        |
+| Hedged items(1)                                                                                              |     | $                            |      — |     | $                 |     — |     | $                     |   -182 |
+| Derivatives designated as hedging instruments                                                                |     | $                            |      — |     | $                 |     — |     | $                     |    238 |

@@ -1,0 +1,18 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+#### AIG | 2025 Form 10-K125
+{126}------------------------------------------------
+
+TABLE OF CONTENTS
+
+ITEM 8 | Notes to Consolidated Financial Statements | 11. Derivatives and Hedge Accounting
+
+11. Derivatives and Hedge Accounting
+
+We use derivatives and other financial instruments as part of our financial risk management programs and as part of our investment operations. Interest rate derivatives (such as interest rate swaps) are used to manage interest rate risk associated with embedded derivatives contained in insurance contract liabilities, fixed maturity securities, outstanding medium- and long-term notes as well as other interest rate-sensitive assets and liabilities. Foreign exchange derivatives (principally foreign exchange forwards and swaps) are used to economically mitigate risk associated with non-U.S. dollar denominated debt, net capital exposures, foreign currency transactions, and foreign denominated investments. Equity derivatives are used to economically mitigate financial risk associated with embedded derivatives. We use credit derivatives to manage our credit exposures. The derivatives are effective economic hedges of the exposures that they are meant to offset. In addition to hedging activities, we also enter into derivative contracts with respect to investment operations, which may include, among other things, CDSs, total return swaps and purchases of investments with embedded derivatives, such as equity-linked notes and convertible bonds.
+
+Interest rate, currency, equity swaps, credit contracts, swaptions, options and forward transactions are accounted for as derivatives, recorded on a trade-date basis and carried at fair value. Unrealized gains and losses are reflected in income, when appropriate. Aggregate asset or liability positions are netted on the Consolidated Balance Sheets only to the extent permitted by qualifying master netting arrangements in place with each respective counterparty. Cash collateral posted with counterparties in conjunction with transactions supported by qualifying master netting arrangements is reported as a reduction of the corresponding net derivative liability, while cash collateral received in conjunction with transactions supported by qualifying master netting arrangements is reported as a reduction of the corresponding net derivative asset.
+
+Derivatives, with the exception of embedded derivatives, are reported at fair value in the Consolidated Balance Sheets in Other assets and Other liabilities. Embedded derivatives are generally presented with the host contract in the Consolidated Balance Sheets. A bifurcated embedded derivative is measured at fair value and accounted for in the same manner as a free standing derivative contract. The corresponding host contract is accounted for according to the accounting guidance applicable for that instrument.
+
+For additional information on embedded derivatives, see Note 5.

@@ -1,0 +1,36 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Table 30: Interest Sensitivity Simulation Analysis |     |     | Dec 31, 2025 |   |     |     | Dec 31, 2024 |   |
+|:---------------------------------------------------|:----|:----|-------------:|:--|:----|:----|-------------:|:--|
+| Up 200bps gradual change in interest rates         |     |     |         -0.9 | % |     |     |          1.1 | % |
+| Up 50bps instantaneous change in interest rates    |     |     |         -0.1 |   |     |     |          0.6 |   |
+| Down 50bps instantaneous change in interest rates  |     |     |         -0.2 |   |     |     |         -0.8 |   |
+| Down 200bps gradual change in interest rates       |     |     |         -0.3 |   |     |     |         -2.1 |   |
+
+Truist performs and monitors sensitivity tests of key assumptions used in NII risk including:
+
+• Asset prepayment speeds
+
+• New loan volume pricing spreads
+
+• Interest-bearing deposit betas
+
+• Non-interest-bearing demand deposit balance runoff, replaced by market funding
+
+EVE measures changes in the economic value of Truist’s current balance sheet and off-balance sheet hedges under alternate rate scenarios relative to starting economic value. Truist uses EVE as a longer-term measure of interest rate risk. Truist performs and monitors sensitivity tests of key assumptions used in EVE including:
+
+• Asset prepayment speeds
+
+• Mortgage spreads (mortgage loan and security valuations)
+
+• Interest-bearing deposit beta
+
+• Deposit runoff / decay
+
+Key assumption tests are generally performed by increasing and decreasing the assumption, whether static or dynamically modeled, relative to their respective starting values and then measuring the resulting impact to NII and EVE under baseline and alternate rate scenarios.
+
+The identification and testing of key assumptions are influenced by market conditions and management’s views on key risks. The results of key assumption sensitivity tests are reported to the ALCO and the BRC at least quarterly. Key assumptions and their associated sensitivity tests are reviewed with the ALCO and the BRC at least annually.
+
+Truist Financial Corporation 77
+
+{80}------------------------------------------------

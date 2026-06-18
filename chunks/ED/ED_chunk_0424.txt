@@ -1,0 +1,17 @@
+[Company: CONSOLIDATED EDISON INC | Ticker: ED | Filing: 10-K]
+
+#### Note L – Income Tax
+The components of income tax are as follows:
+
+|                                        |     | Con Edison |     |       |     |       |     |      |     | CECONY |     |       |     |       |     |        |
+| (Millions of Dollars)                  |     |            |     |  2025 |     |  2024 |     | 2023 |     |        |     |  2025 |     |  2024 |     |   2023 |
+| State                                  |     |            |     |       |     |       |     |      |     |        |     |       |     |       |     |        |
+| Current                                |     |            |     | $(49) |     | $(81) |     | $179 |     |        |     | $(40) |     | $(87) |     | $(102) |
+| Deferred                               |     |            |     |   182 |     |   223 |     |    6 |     |        |     |   159 |     |   219 |     |    246 |
+| Federal                                |     |            |     |       |     |       |     |      |     |        |     |       |     |       |     |        |
+| Current                                |     |            |     |    33 |     |   -17 |     |  176 |     |        |     |   149 |     |   -63 |     |    -95 |
+| Deferred                               |     |            |     |   414 |     |   198 |     |  237 |     |        |     |   278 |     |   246 |     |    311 |
+| Amortization of investment tax credits |     |            |     |    -6 |     |    -5 |     | -111 |     |        |     |    -2 |     |    -1 |     |     -2 |
+| Total income tax expense               |     |            |     |  $574 |     |  $318 |     | $487 |     |        |     |  $544 |     |  $314 |     |   $358 |
+
+Reconciliation of the difference between income tax expense and the amount computed by applying the prevailing statutory income tax rate to income before income taxes is as follows:

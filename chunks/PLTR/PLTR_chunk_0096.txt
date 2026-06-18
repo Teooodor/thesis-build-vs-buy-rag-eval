@@ -1,0 +1,9 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+<div align='center'>37</div>
+
+{37}------------------------------------------------
+
+using our platforms, it may be difficult to identify the sources of these problems, and we may receive blame for a security, access control, or other compliance breach that was the result of the failure of one of the other elements in a customer’s or another vendor’s IT, security, or compliance infrastructure. The occurrence of software or errors in data, whether or not caused by our platforms, could delay or reduce market acceptance of our platforms and have an adverse effect on our business and financial performance, and any necessary revisions may cause us to incur significant expenses. The occurrence of any such problems could harm our business, financial condition, and results of operations. If an actual or perceived breach of information correctness, auditability, integrity, or availability occurs in one of our customers’ systems, regardless of whether the breach is attributable to our platforms, the market perception of the effectiveness of our platforms could be harmed. Alleviating any of these problems could require additional significant expenditures of our capital and other resources and could cause interruptions, delays, or cessation of our product licensing, which could cause us to lose existing or potential customers and could adversely affect our business, financial condition, results of operations, and growth prospects.
+
+We rely on the availability of licenses to third-party technology that may be difficult to replace or that may cause errors or delay implementation of our platforms and services should we not be able to continue or obtain a commercially reasonable license to such technology.

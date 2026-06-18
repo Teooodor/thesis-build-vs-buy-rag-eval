@@ -1,0 +1,18 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+<div align='center'>90</div>
+
+{90}------------------------------------------------
+
+|                           |     | June 30, 2024 |     |     |         |     |     |         |     |     |       |       |
+|:--------------------------|:----|:--------------|----:|:----|:--------|----:|:----|:--------|----:|:----|:------|------:|
+| ($ in millions)           |     | Level 1       |     |     | Level 2 |     |     | Level 3 |     |     | Total |       |
+| Equity securities         |     | $             | 100 |     | $       |  29 |     | $       |   — |     | $     |   129 |
+| Debt securities           |     |               | 104 |     |         | 251 |     |         |   — |     |       |   355 |
+| Real estate               |     |               |   7 |     |         | 100 |     |         |   — |     |       |   107 |
+| Insurance contracts       |     |               |   — |     |         |   — |     |         | 258 |     |       |   258 |
+| Cash and cash equivalents |     |               | 140 |     |         |  11 |     |         |   — |     |       |   151 |
+| Other                     |     |               |   5 |     |         |  20 |     |         |   8 |     |       |    33 |
+| Total                     |     | $             | 356 |     | $       | 411 |     | $       | 266 |     | $     | 1,033 |
+
+Equity securities: Valued primarily at the closing prices reported in the active market in which the individual securities are traded (Level 1); or based on significant observable inputs such as fund values provided by the independent fund administrators (Level 2).

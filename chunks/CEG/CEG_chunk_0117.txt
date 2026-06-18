@@ -1,0 +1,33 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+<div align='center'>55</div>
+
+{59}------------------------------------------------
+
+The following table illustrates the impact that changes in the CARFR, when combined with changes in projected amounts and expected timing of cash flows, can have on the valuation of our AROs:
+
+| Change in the CARFR applied to the annual ARO update 
+ 2024 CARFR rather than the 2025 CARFR                |     | Increase (Decrease) to AROs as of December 31, 2025 |  100 |
+|:-----------------------------------------------------|:----|:----------------------------------------------------|-----:|
+| 2025 CARFR increased by 50 basis points              |     |                                                     | -100 |
+| 2025 CARFR decreased by 50 basis points              |     |                                                     |  125 |
+
+ARO Sensitivities. Changes in the assumptions underlying an ARO could materially affect the decommissioning obligation. The impact of a change in any one of these assumptions to an ARO is highly dependent on how the other assumptions may correspondingly change.
+
+The following table illustrates the effects of changing certain ARO assumptions while holding all other assumptions constant:
+
+| Change in ARO Assumption                                                                                           |     | Increase (Decrease) to AROs as of December 31, 2025 |       |
+|:-------------------------------------------------------------------------------------------------------------------|:----|:----------------------------------------------------|------:|
+| Cost escalation studies                                                                                            |     |                                                     |       |
+| Uniform increase in escalation rates of 50 basis points                                                            |     | $                                                   | 2,175 |
+| Probabilistic cash flow models                                                                                     |     |                                                     |       |
+| Increase the estimated costs to decommission the nuclear plants by 10%                                             |     |                                                     |   750 |
+| Increase the likelihood of the DECON scenario by 10% and decrease the likelihood of the SAFSTOR scenario by 10%(a) |     |                                                     |   100 |
+| Shorten each unit's probability-weighted operating life assumption by 10%(b)                                       |     |                                                     |   250 |
+| Extend the estimated date for DOE acceptance of SNF to 2045                                                        |     |                                                     |   -75 |
+
+__________
+
+(a) Excludes any sites in which management has committed to a specific decommissioning approach.
+
+(b) Excludes Zion as the ARO is associated with its SNF storage facility.

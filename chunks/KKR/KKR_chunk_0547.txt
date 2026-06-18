@@ -1,0 +1,15 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+| As of December 31, 2024                           | Carrying Value |     | Fair Value Hierarchy 
+              Level I |     |    Level II |     |   Level III |     |   Fair Value |
+|:--------------------------------------------------|---------------:|:----|---------------------:|:----|------------:|:----|------------:|:----|-------------:|
+| ($ in thousands)                                  |                |     |                      |     |             |     |             |     |              |
+| Financial Assets:                                 |                |     |                      |     |             |     |             |     |              |
+| Insurance                                         |                |     |                      |     |             |     |             |     |              |
+| Mortgage and Other Loan Receivables               |    $51,139,968 |     |                   $— |     |          $— |     | $49,542,913 |     |  $49,542,913 |
+| Policy Loans                                      |      1,622,958 |     |                    — |     |           — |     |   1,557,776 |     |    1,557,776 |
+| FHLB Common Stock and OtherInvestments            |        166,919 |     |                    — |     |           — |     |     166,919 |     |      166,919 |
+| Funds Withheld Receivables at Interest            |      2,411,971 |     |                    — |     |   2,411,971 |     |           — |     |    2,411,971 |
+| Cash and Cash Equivalents                         |      6,343,445 |     |            6,343,445 |     |           — |     |           — |     |    6,343,445 |
+| Restricted Cash and Cash Equivalents              |        350,512 |     |              350,512 |     |           — |     |           — |     |      350,512 |
+| Total Financial Assets                            |    $62,035,773 |     |           $6,693,957 |     |  $2,411,971 |     | $51,267,608 |     |  $60,373,536 |

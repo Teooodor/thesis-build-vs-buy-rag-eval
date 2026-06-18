@@ -1,0 +1,24 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Condensed Balance Sheet                         
+ (Dollars in millions)                           
+ Assets                                          |     | December 31 
+ 2025        |         |     | 2024 |         |
+|:------------------------------------------------|:----|:------------|--------:|:----|:-----|--------:|
+| Cash held at bank subsidiaries                  |     | $           |   7,686 |     | $    |   4,613 |
+| Securities                                      |     |             |     703 |     |      |     660 |
+| Receivables from subsidiaries:                  |     |             |         |     |      |         |
+| Bank holding companies and related subsidiaries |     |             | 254,525 |     |      | 231,931 |
+| Banks and related subsidiaries                  |     |             |      59 |     |      |     146 |
+| Nonbank companies and related subsidiaries      |     |             |     441 |     |      |     985 |
+| Investments in subsidiaries:                    |     |             |         |     |      |         |
+| Bank holding companies and related subsidiaries |     |             | 310,216 |     |      | 309,361 |
+| Nonbank companies and related subsidiaries      |     |             |   3,907 |     |      |   3,783 |
+| Other assets                                    |     |             |   6,246 |     |      |   6,658 |
+| Total assets                                    |     | $           | 583,783 |     | $    | 558,137 |
+| Liabilities and shareholders’ equity            |     |             |         |     |      |         |
+| Accrued expenses and other liabilities          |     | $           |  16,498 |     | $    |  16,360 |
+| Payables to subsidiaries:                       |     |             |         |     |      |         |
+| Banks and related subsidiaries                  |     |             |     214 |     |      |     114 |
+| Bank holding companies and related subsidiaries |     |             |     388 |     |      |      14 |
+| Nonbank companies and related subsidiaries      |     |             |  29,324 |     |      |  21,011 |

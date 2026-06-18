@@ -1,0 +1,16 @@
+[Company: APA Corp | Ticker: APA | Filing: 10-K]
+
+### STATEMENT OF CONSOLIDATED CASH FLOWS
+|                                                                                   |     | For the Year Ended December 31, |   2025 |     |   |   2024 |     |   |   2023 |
+|:----------------------------------------------------------------------------------|:----|:--------------------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+|                                                                                   |     | -In millions                    |        |     |   |        |     |   |        |
+| CASH FLOWS FROM OPERATING ACTIVITIES:                                             |     |                                 |        |     |   |        |     |   |        |
+| Net income including noncontrolling interests                                     |     | $                               |  1,692 |     | $ |  1,118 |     | $ |  3,207 |
+| Adjustments to reconcile net income to net cash provided by operating activities: |     |                                 |        |     |   |        |     |   |        |
+| Unrealized derivative instrument (gains) losses, net                              |     |                                 |     77 |     |   |      8 |     |   |    -51 |
+| Gain on divestitures, net                                                         |     |                                 |   -301 |     |   |   -289 |     |   |     -8 |
+| Exploratory dry hole expense and unproved leasehold impairments                   |     |                                 |     69 |     |   |    236 |     |   |    114 |
+| Depreciation, depletion, and amortization                                         |     |                                 |  2,304 |     |   |  2,266 |     |   |  1,540 |
+| Asset retirement obligation accretion                                             |     |                                 |    158 |     |   |    148 |     |   |    116 |
+| Impairments                                                                       |     |                                 |     44 |     |   |  1,129 |     |   |     61 |
+| Provision for (benefit from) deferred income taxes                                |     |                                 |    360 |     |   |   -736 |     |   | -1,662 |

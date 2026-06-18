@@ -1,0 +1,14 @@
+[Company: AKAMAI TECHNOLOGIES INC | Ticker: AKAM | Filing: 10-K]
+
+{20}------------------------------------------------
+
+and suitability of data sets are all potential issues that could adversely affect our business, reputation, or financial results.
+
+#### Legal and Regulatory Risks
+Evolving privacy regulations could negatively impact our profitability and business operations.
+
+The nature and breadth of laws and regulations, or expanded interpretation of these laws and regulations, that relate to privacy on the internet and international data transfer restrictions may increase in the future. Accordingly, we are unable to assess the possible effect of compliance with future requirements or whether our compliance efforts will materially impact our business, results of operations or financial condition, as well as increase expenses or create other disadvantages to our business.
+
+Privacy laws are rapidly proliferating, changing and evolving globally. Governments, private citizens and privacy advocates with class action attorneys are increasingly scrutinizing how companies collect, process, use, store, share and transmit personal data. Numerous laws and industry self-regulatory codes have been enacted, and additional and revised laws are being considered that may affect how we use data generated from our network as well as our ability to reach current and prospective customers, understand how our solutions are being used and respond to customer requests allowed under the laws. In the U.S., more than a dozen states now have comprehensive privacy laws, adding complexity, variation in requirements, restrictions, and potential legal risk requiring additional investment of resources in compliance programs. Any perception that our business practices, our data collection activities or how our solutions operate represent an invasion of privacy or improper practice, whether or not consistent with current regulations and industry practices, may subject us to public criticism or boycotts, class action lawsuits, reputational harm, or actions by regulators, or claims by industry groups or other third parties, all of which could disrupt our business and expose us to liability.
+
+Engineering efforts to build new capabilities to facilitate compliance with increasing international data transfer restrictions and new and changing privacy laws and related customer demands could require us to take on substantial expenses and divert engineering resources from other projects. We might experience reduced demand for our offerings if we are unable to engineer products that meet our legal duties or help our customers meet their obligations under applicable data regulations, or if the changes we implement to comply with such laws and regulations make our offerings less attractive.

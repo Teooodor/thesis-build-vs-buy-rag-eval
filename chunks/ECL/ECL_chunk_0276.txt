@@ -1,0 +1,19 @@
+[Company: ECOLAB INC. | Ticker: ECL | Filing: 10-K]
+
+| ​                                                 | ​     |    ​ |      ​ | ​     | ​     |    ​ |      ​ | ​     | ​ |    ​ |      ​ | ​     |
+| ​                                                 | ​ ​ ​ | 2025 |        |       | ​ ​ ​ | 2024 |        |       | ​ | 2023 |        |       |
+| Weighted-average grant-date fair value of options | ​     |    ​ |      ​ | ​     | ​     |    ​ |      ​ | ​     | ​ |    ​ |      ​ | ​     |
+| granted at market prices                          | ​     |    ​ | $70.35 | ​     | ​     |    ​ | $66.80 | ​     | ​ |    ​ | $50.26 | ​     |
+| Assumptions                                       | ​     |    ​ |      ​ | ​     | ​     |    ​ |      ​ | ​     | ​ |    ​ |      ​ | ​     |
+| Risk-free rate of return                          | ​     |    ​ |    3.7 | %     | ​     |    ​ |    4.1 | %     | ​ |      |    4.1 | %     |
+| Expected life                                     |       |      |      6 | years | ​     |      |      6 | years | ​ |      |      6 | years |
+| Expected volatility                               | ​     |    ​ |   22.7 | %     | ​     |    ​ |   22.6 | %     | ​ |      |   22.4 | %     |
+| Expected dividend yield                           | ​     |    ​ |    1.1 | %     | ​     |    ​ |    1.0 | %     | ​ |      |    1.2 | %     |
+
+The risk-free rate of return is determined based on a yield curve of U.S. treasury rates fromtoand a period commensurate with the expected life of the options granted. Expected volatility is established based on historical volatility of the Company’s stock price. The expected dividend yield is determined based on the Company’s annual dividend amount as a percentage of the average stock price at the time of the grant.
+
+76
+
+{76}------------------------------------------------
+
+PBRSUs, RSUs and RSAs

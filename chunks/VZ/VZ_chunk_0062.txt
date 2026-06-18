@@ -1,0 +1,19 @@
+[Company: VERIZON COMMUNICATIONS INC | Ticker: VZ | Filing: 10-K]
+
+<div align='center'>27</div>
+
+{27}------------------------------------------------
+
+by subtracting the FWA broadband disconnects, net of certain adjustments, from the FWA broadband new connections in the period.
+
+Wireline broadband connections, net additions are the total number of additional wireline broadband connections, less the number of wireline broadband disconnects in the period. Wireline broadband connections, net additions in each period presented are calculated by subtracting the wireline broadband disconnects, net of certain adjustments, from the wireline broadband new connections in the period.
+
+Wireless churn is the rate at which service to retail, retail postpaid, or retail postpaid phone connections is terminated on average in the period. The churn rate in each period presented is calculated by dividing retail disconnects, retail postpaid disconnects, or retail postpaid phone disconnects by the average retail connections, average retail postpaid connections, or average retail postpaid phone connections, respectively, in the period.
+
+Wireless retail postpaid ARPA is the calculated average retail postpaid service revenue per account (ARPA) from retail postpaid accounts in the period. Wireless retail postpaid service revenue does not include recurring device payment plan billings related to the Verizon device payment program, plan billings related to device warranty and insurance or regulatory fees. Wireless retail postpaid ARPA in each period presented is calculated by dividing retail postpaid service revenue by the average retail postpaid accounts in the period.
+
+Wireless retail postpaid accounts are wireless retail customers that are directly served and managed under the Verizon brand and use its services as of the end of the period. Accounts include unlimited plans, shared data plans and corporate accounts, as well as legacy single connection plans and multi-connection family plans. A single account may include monthly wireless services for a variety of connected devices. Wireless retail postpaid accounts are calculated by adding retail postpaid new accounts to the prior period retail postpaid accounts.
+
+Wireless retail postpaid connections per account is the calculated average number of retail postpaid connections per retail postpaid account as of the end of the period. Wireless retail postpaid connections per account is calculated by dividing the total number of retail postpaid connections by the number of retail postpaid accounts as of the end of the period.
+
+Segment operating income margin reflects the profitability of the segment as a percentage of revenue. Segment operating income margin is calculated by dividing total segment operating income by total segment operating revenues.

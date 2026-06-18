@@ -1,0 +1,8 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+<div align='center'>10</div>
+
+{10}------------------------------------------------
+
+#### DATA PRIVACY LAWS.
+Due to our extensive global footprint and handling of personal data as both a data controller (on our own behalf) and data processor (on behalf of third parties, primarily customers), we are also subject to an extensive collection of global laws and regulations protecting the privacy, security, and integrity of the personal data, sensitive personal data, and patient health information that we create, receive, use, and maintain as a business. Our cloud, AI, edge computing, and software solutions must comply with stringent regulations, including certification requirements, in many of the countries in which our customers are located, particularly in relation to obtaining, using, storing, and transferring personal data, and such compliance is required before we can launch our offerings in the applicable countries. Additionally, our use of AI to support business operations carries inherent risks related to data privacy, IP, and security, such as intended, unintended, or inadvertent transmission of proprietary, confidential, or sensitive information.

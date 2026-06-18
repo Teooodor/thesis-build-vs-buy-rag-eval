@@ -1,0 +1,14 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+We use a payout simulation model to estimate the grant date fair value of performance units. The weighted-average assumptions used in the payout simulation model and the resulting weighted-average grant date fair values of performance units granted were as follows:
+
+|                                                 |     | Years ended December 31, |   2025 |   |     |   |   2024 |   |     |   |   2023 |   |
+|:------------------------------------------------|:----|:-------------------------|-------:|:--|:----|:--|-------:|:--|:----|:--|-------:|:--|
+| Closing price of our common stock on grant date |     | $                        | 270.44 |   |     | $ | 300.30 |   |     | $ | 235.97 |   |
+| Volatility                                      |     |                          |   24.2 | % |     |   |   22.1 | % |     |   |   21.6 | % |
+| Risk-free interest rate                         |     |                          |    3.7 | % |     |   |    4.6 | % |     |   |    3.7 | % |
+| Fair value of units granted                     |     | $                        | 290.24 |   |     | $ | 321.61 |   |     | $ | 252.49 |   |
+
+The payout simulation model assumes correlations of returns of the stock prices of our common stock and the common stocks of the comparator groups of companies and stock price volatilities of the comparator groups of companies to simulate stockholder returns over the performance periods and their resulting impact on the payout percentages based on the contractual terms of the performance units.
+
+As of December 31, 2025 and 2024, 1.2million and 1.4million performance units were outstanding, respectively, with weighted-average grant date fair values per unit of $ 278.62and $ 263.86per unit, respectively. During the year ended December 31, 2025, 0.3million performance units with a weighted-average grant date fair value per unit of $ 290.24were granted, and 0.1million performance units with a weighted-average grant date fair value per unit of $ 278.87were forfeited.

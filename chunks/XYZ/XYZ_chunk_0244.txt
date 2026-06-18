@@ -1,0 +1,11 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                             |     | December 31, 2024   |         |     |                         |      |     |                        |       |     |                         |      |     |            |         |     |                         |      |
+|:----------------------------|:----|:--------------------|--------:|:----|:------------------------|-----:|:----|:-----------------------|------:|:----|:------------------------|-----:|:----|:-----------|--------:|:----|:------------------------|-----:|
+|                             |     | Less than 12 months |         |     |                         |      |     | Greater than 12 months |       |     |                         |      |     | Total      |         |     |                         |      |
+|                             |     | Fair Value          |         |     | Gross Unrealized Losses |      |     | Fair Value             |       |     | Gross Unrealized Losses |      |     | Fair Value |         |     | Gross Unrealized Losses |      |
+| Short-term debt securities: |     |                     |         |     |                         |      |     |                        |       |     |                         |      |     |            |         |     |                         |      |
+| U.S. agency securities      |     | $                   |  18,954 |     | $                       |   -1 |     | $                      |     — |     | $                       |    — |     | $          |  18,954 |     | $                       |   -1 |
+| Corporate bonds             |     |                     |  50,905 |     |                         |  -93 |     |                        | 1,995 |     |                         |   -3 |     |            |  52,900 |     |                         |  -96 |
+| U.S. government securities  |     |                     |       — |     |                         |    — |     |                        | 3,994 |     |                         |   -4 |     |            |   3,994 |     |                         |   -4 |
+| Total                       |     | $                   |  69,859 |     | $                       |  -94 |     | $                      | 5,989 |     | $                       |   -7 |     | $          |  75,848 |     | $                       | -101 |

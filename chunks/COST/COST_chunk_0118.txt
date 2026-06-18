@@ -1,0 +1,26 @@
+[Company: COSTCO WHOLESALE CORP /NEW | Ticker: COST | Filing: 10-K]
+
+<div align='center'>57</div>
+
+{57}------------------------------------------------
+
+The components of the deferred tax assets (liabilities) are as follows:
+
+| Deferred tax assets:                |     | 2025 |        |     | 2024 |        |
+|:------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Equity compensation                 |     | $    |    100 |     | $    |     96 |
+| Deferred income/membership fees     |     |      |    369 |     |      |    313 |
+| Foreign tax credit carry forward    |     |      |    390 |     |      |    315 |
+| Operating lease liabilities         |     |      |    699 |     |      |    678 |
+| Accrued liabilities and reserves    |     |      |    917 |     |      |    873 |
+| Total deferred tax assets           |     |      |  2,475 |     |      |  2,275 |
+| Valuation allowance                 |     |      |   -554 |     |      |   -494 |
+| Total net deferred tax assets       |     |      |  1,921 |     |      |  1,781 |
+| Deferred tax liabilities:           |     |      |        |     |      |        |
+| Property and equipment              |     |      |   -944 |     |      |   -948 |
+| Merchandise inventories             |     |      |   -305 |     |      |   -296 |
+| Operating lease right-of-use assets |     |      |   -670 |     |      |   -652 |
+| Foreign branch deferreds            |     |      |   -103 |     |      |   -105 |
+| Other                               |     |      |    -31 |     |      |     -1 |
+| Total deferred tax liabilities      |     |      | -2,053 |     |      | -2,002 |
+| Net deferred tax liabilities        |     | $    |   -132 |     | $    |   -221 |

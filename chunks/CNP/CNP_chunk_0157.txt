@@ -1,0 +1,18 @@
+[Company: CENTERPOINT ENERGY INC | Ticker: CNP | Filing: 10-K]
+
+| Generation Source             |     | Unit No. |     | Location                |     | Date in Service |     | Capacity 
+ (MW)     |       |
+| Coal                          |     |          |     |                         |     |                 |     |          |       |
+| F.B. Culley (1)               |     |        2 |     | Warrick County, Indiana |     |            1966 |     |          |    90 |
+| F.B. Culley                   |     |        3 |     | Warrick County, Indiana |     |            1973 |     |          |   270 |
+| Total Coal Capacity           |     |          |     |                         |     |                 |     |          |   360 |
+| Gas                           |     |          |     |                         |     |                 |     |          |       |
+| Brown (2)                     |     |        3 |     | Posey County, Indiana   |     |            1991 |     |          |    80 |
+| Brown                         |     |        4 |     | Posey County, Indiana   |     |            2002 |     |          |    80 |
+| Brown                         |     |        5 |     | Posey County, Indiana   |     |            2025 |     |          |   230 |
+| Brown                         |     |        6 |     | Posey County, Indiana   |     |            2025 |     |          |   230 |
+| Renewable Landfill Gas        |     |          |     | Pike County, Indiana    |     |            2009 |     |          |     3 |
+| Total Gas Capacity            |     |          |     |                         |     |                 |     |          |   623 |
+| Solar                         |     |          |     |                         |     |                 |     |          |       |
+| Oak Hill                      |     |          |     | Evansville, Indiana     |     |            2018 |     |          |     2 |
+| Volkman                       |     |          |     | Evansville, Indiana     |     |            2018 |     |          |     2 |

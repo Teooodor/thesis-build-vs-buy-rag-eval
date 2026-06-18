@@ -1,0 +1,18 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>138</div>
+
+{138}------------------------------------------------
+
+Share-Based Compensation
+
+The fair values of stock options granted were estimated using the following weighted-average assumptions:
+
+|                         |     | Year Ended December 31, |  2025 |      |     |     |  2024 |      |     |     |  2023 |      |
+|:------------------------|:----|:------------------------|------:|-----:|:----|:----|------:|-----:|:----|:----|------:|-----:|
+| Dividend yield          |     |                         |     — |    % |     |     |     — |    % |     |     |     — |    % |
+| Risk-free interest rate |     |                         |  3.98 |    % |     |     |  4.65 |    % |     |     |  3.48 |    % |
+| Expected volatility     |     |                         | 57.91 |    % |     |     | 62.92 |    % |     |     | 62.32 |    % |
+| Expected term (years)   |     |                         |       | 4.62 |     |     |       | 6.02 |     |     |       | 6.02 |
+
+The following table summarizes the effects of share-based compensation on the consolidated statements of operations (in thousands):

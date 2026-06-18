@@ -1,0 +1,12 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| Corporate and other debt               |     |                      |       — |     |         |   30,394 |     |         | 1,258 |     |          |       — |     |       |   31,652 |
+| Corporate equities3,5                  |     |                      | 102,874 |     |         |      606 |     |         |   154 |     |          |       — |     |       |  103,634 |
+| Derivative and other contracts:        |     |                      |         |     |         |          |     |         |       |     |          |         |     |       |          |
+| Interest rate                          |     |                      |   4,154 |     |         |  124,309 |     |         |   343 |     |          |       — |     |       |  128,806 |
+| Credit                                 |     |                      |       — |     |         |    8,783 |     |         |   367 |     |          |       — |     |       |    9,150 |
+| Foreign exchange                       |     |                      |      65 |     |         |  108,037 |     |         |   620 |     |          |       — |     |       |  108,722 |
+| Equity                                 |     |                      |   2,704 |     |         |   72,532 |     |         |   446 |     |          |       — |     |       |   75,682 |
+| Commodity and other                    |     |                      |   1,366 |     |         |   12,370 |     |         | 2,195 |     |          |       — |     |       |   15,931 |
+| Netting1                               |     |                      |  -6,471 |     |         | -251,771 |     |         |  -645 |     |          | -40,835 |     |       | -299,722 |
+| Total derivative and other contracts   |     |                      |   1,818 |     |         |   74,260 |     |         | 3,326 |     |          | -40,835 |     |       |   38,569 |

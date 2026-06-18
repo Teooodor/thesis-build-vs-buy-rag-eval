@@ -1,0 +1,17 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+Pension and OPEB plan assets include U.S. and international equity securities, fixed income securities, and alternative investments such as real assets, private equity, private credit, and hedge funds.
+
+Expected Rate of Return on Plan Assets. To determine the EROA, we consider forecasted future long-term capital market performance, weighted by our target asset class allocations. We calculate the expected return on pension and OPEB plan assets by multiplying the EROA by the MRV of plan assets at the beginning of the year,
+
+<div align='center'>59</div>
+
+{63}------------------------------------------------
+
+considering anticipated contributions and benefit payments to be made during the year. The MRV for pension and OPEB plan assets is based on either fair value or a calculated value that systematically and rationally recognizes changes in fair value over multiple years. For the majority of pension plan assets, we use a calculated value that adjusts for 20% of the difference between fair value and expected MRV, resulting in less volatile expected asset returns to be recognized as a component of pension cost from year to year. For OPEB plan assets and certain pension plan assets, we use fair value to calculate the MRV.
+
+Discount Rate. Discount rates are determined by developing a spot rate curve based on the yield to maturity of high-quality corporate bonds with similar maturities to the pension and OPEB obligations. These spot rates discount the estimated future benefit distribution amounts for the pension and OPEB plans. The discount rate is the single level rate that matches the spot rate curve. We utilize an analytical tool developed by our actuaries to determine these rates.
+
+Mortality. The mortality assumption includes a base table for the current expectation of life expectancy of the population adjusted by an improvement scale that attempts to anticipate future improvements in life expectancy. Upon remeasurement as of December 31, 2024 and 2025, we utilized the mortality tables and projection scales released by the SOA.
+
+Sensitivity to Changes in Key Assumptions. The following table illustrates the effects of changing certain of the actuarial assumptions reflected above and as discussed in Note 14 — Retirement Benefits of the Combined Notes to Consolidated Financial Statements, while holding all other assumptions constant:

@@ -1,0 +1,21 @@
+[Company: Merck & Co., Inc. | Ticker: MRK | Filing: 10-K]
+
+|                                                         |     | 2025   
+ Amount |        |     | Tax Rate |       |   |
+|:--------------------------------------------------------|:----|:-------|-------:|:----|:---------|------:|:--|
+| U.S. statutory rate applied to income before taxes      |     | $      |  4,424 |     |          |  21.0 | % |
+| Differential arising from:                              |     |        |        |     |          |       |   |
+| State and local income taxes, net of federal benefit(1) |     |        |     12 |     |          |   0.1 |   |
+| Foreign tax effects:                                    |     |        |        |     |          |       |   |
+| Switzerland                                             |     |        |        |     |          |       |   |
+| Tax rate differential between Switzerland and the U.S.  |     |        | -1,428 |     |          |  -6.8 |   |
+| Withholding taxes                                       |     |        |    284 |     |          |   1.3 |   |
+| Other(2)                                                |     |        |     59 |     |          |   0.3 |   |
+| Netherlands                                             |     |        |        |     |          |       |   |
+| Tax rate differential between Netherlands and the U.S.  |     |        |    409 |     |          |   1.9 |   |
+| Innovation box                                          |     |        | -1,042 |     |          |  -4.9 |   |
+| Other                                                   |     |        |    -66 |     |          |  -0.3 |   |
+| Other foreign jurisdictions                             |     |        |    308 |     |          |   1.5 |   |
+| Effect of cross-border tax laws:                        |     |        |        |     |          |       |   |
+| Net controlled foreign corporation tested income        |     |        |  3,759 |     |          |  17.8 |   |
+| Foreign-derived deduction-eligible income               |     |        |    -31 |     |          |  -0.1 |   |

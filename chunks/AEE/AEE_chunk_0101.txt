@@ -1,0 +1,20 @@
+[Company: AMEREN CORP | Ticker: AEE | Filing: 10-K]
+
+| Primary Fuel Source   |     | Energy Center     |     | Location                              |     | Net Megawatt Capability(a) |       |
+| Ameren Missouri:      |     |                   |     |                                       |     |                            |       |
+| Coal                  |     | Labadie(b)        |     | Franklin County, Missouri             |     |                            | 2,372 |
+|                       |     | Sioux(c)          |     | St. Charles County, Missouri          |     |                            |   972 |
+| Total coal            |     |                   |     |                                       |     |                            | 3,344 |
+| Nuclear               |     | Callaway(d)       |     | Callaway County, Missouri             |     |                            | 1,194 |
+| Hydroelectric         |     | Osage(d)          |     | Lakeside, Missouri                    |     |                            |   235 |
+|                       |     | Keokuk            |     | Keokuk, Iowa                          |     |                            |   148 |
+| Total hydroelectric   |     |                   |     |                                       |     |                            |   383 |
+| Pumped-storage        |     | Taum Sauk(d)      |     | Reynolds County, Missouri             |     |                            |   440 |
+| Wind                  |     | High Prairie      |     | Adair and Schuyler Counties, Missouri |     |                            |   400 |
+|                       |     | Atchison          |     | Atchison County, Missouri             |     |                            |   299 |
+| Total wind            |     |                   |     |                                       |     |                            |   699 |
+| Solar                 |     | Split Rail(e)     |     | Warren County, Missouri               |     |                            |   300 |
+|                       |     | Huck Finn(f)      |     | Audrain and Ralls Counties, Missouri  |     |                            |   200 |
+|                       |     | Boomtown          |     | White County, Illinois                |     |                            |   153 |
+|                       |     | Cass County       |     | Cass County, Illinois                 |     |                            |   150 |
+|                       |     | Vandalia(f)       |     | Audrain County, Missouri              |     |                            |    50 |

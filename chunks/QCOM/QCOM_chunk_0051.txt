@@ -1,0 +1,22 @@
+[Company: QUALCOMM INC/DE | Ticker: QCOM | Filing: 10-K]
+
+<div align='center'>19</div>
+
+{18}------------------------------------------------
+
+### RISKS RELATED TO SUPPLY AND MANUFACTURING
+We depend on a limited number of third-party suppliers for the procurement, manufacture, assembly and testing of our products manufactured in a fabless production model. If we fail to execute supply strategies that provide supply assurance, technology leadership and reasonable margins, our business and results of operations may be harmed. We are also subject to order and shipment uncertainties that could negatively impact our results of operations.
+
+We primarily utilize a fabless production model, which means that we do not own or operate foundries for the production of silicon wafers from which our integrated circuit products are made. Other than the facilities we own that manufacture certain of our RFFE modules and RF (radio frequency) filter products, we rely on third-party suppliers to perform the manufacturing and assembly, and most of the testing, of our integrated circuits. Our suppliers are also responsible for the procurement of most of the raw materials used in the production of our integrated circuits. There are a limited number of such third-party suppliers, and even fewer who are capable of manufacturing at the leading process technology nodes, or who are willing to operate at older process technology nodes necessary for certain of our products. The semiconductor manufacturing foundries that supply our products are primarily located in Asia, as are the primary warehouses where we store finished goods for fulfillment of customer orders.
+
+The following issues related to our third-party suppliers could have an adverse effect on our ability to meet customer demand and negatively impact our revenues, business operations, profitability and cash flows:
+
+• our suppliers’ failure or inability to react to shifts in product demand, including situations where demand for integrated circuits exceeds suppliers’ capacity to meet that demand;
+
+• a failure or inability by our suppliers to procure raw materials or allocate adequate raw materials for our products, or an increase in prices for raw materials or components;
+
+• an inability to procure or utilize raw materials, components or products from our suppliers due to government prohibitions or restrictions on transactions with certain countries and/or companies, and alternative suppliers, raw material sources or raw materials are not available or not available in acceptable time frames or upon acceptable terms;
+
+• a failure by our suppliers to allocate adequate manufacturing, assembly or test capacity for our products;
+
+• our suppliers’ failure or inability to develop or maintain, or a delay in developing or building out, manufacturing capacity for leading process technologies, including transitions to smaller geometry process technologies;

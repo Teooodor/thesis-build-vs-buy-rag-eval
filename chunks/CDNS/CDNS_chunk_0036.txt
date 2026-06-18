@@ -1,0 +1,13 @@
+[Company: CADENCE DESIGN SYSTEMS INC | Ticker: CDNS | Filing: 10-K]
+
+The increasing complexity of designs of semiconductors and electronic systems and customers’ concerns about managing costs have previously led to, and in the future could lead to, a decrease in design starts and design activity in general. For example, in response to this increasing complexity, some customers have chosen to focus on one discrete phase of the design process or opt for less advanced, but less risky, manufacturing processes that may not require the most advanced EDA products. If growth in the semiconductor and electronics systems industries slows or stalls, then demand for our products and services could decrease and our business, financial condition and results of operations could be adversely affected. Additionally, as the EDA industry has matured, stronger competition has emerged from companies better able to compete as sole source vendors. This increased competition could cause our revenue growth rate to decline and exert downward pressure on our operating margins, which would have an adverse effect on our business, financial condition and results of operations.
+
+<div align='center'>14</div>
+
+{16}------------------------------------------------
+
+Table of Contents
+
+Furthermore, the semiconductor and electronics systems industries have become increasingly complex and interconnected ecosystems. Many of our customers outsource the manufacturing of their semiconductor designs to foundries. Our customers also frequently incorporate third-party IP, whether provided by us or other vendors, into their designs to improve the efficiency of their design process. We work closely with major foundries to help ensure that our products are compatible with their manufacturing processes. Similarly, we work closely with other major providers of semiconductor IP, particularly microprocessor IP, to optimize our EDA products for use with their IP designs and to help ensure that their IP and our own IP products work effectively together, as we may each provide for the design of separate components on the same chip. If we fail to optimize our products for use with major foundries’ manufacturing processes or major IP providers’ products, or if our access to such foundry processes or third-party IP products is hampered, then our products and services may become less desirable to our customers, resulting in an adverse effect on our business, financial condition and results of operations.
+
+Uncertainty in the global economy and instability within international relations, including changes in governmental policies relating to technology, may negatively affect our business and reduce our bookings levels and revenue.

@@ -1,0 +1,23 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Consumer                                          |     | 2024 |         |     | 2025 |         |
+|:--------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|
+| Retail installment contracts, gross               |     | $    |  79,459 |     | $    |  80,467 |
+| Finance leases, gross                             |     |      |   8,357 |     |      |   9,274 |
+| Retail financing, gross                           |     |      |  87,816 |     |      |  89,741 |
+| Unearned interest supplements                     |     |      |  -4,598 |     |      |  -4,486 |
+| Consumer finance receivables                      |     |      |  83,218 |     |      |  85,255 |
+| Non-Consumer                                      |     |      |         |     |      |         |
+| Dealer financing                                  |     |      |  29,282 |     |      |  26,235 |
+| Non-Consumer finance receivables                  |     |      |  29,282 |     |      |  26,235 |
+| Total recorded investment                         |     | $    | 112,500 |     | $    | 111,490 |
+| Recorded investment in finance receivables        |     | $    | 112,500 |     | $    | 111,490 |
+| Allowance for credit losses                       |     |      |    -864 |     |      |    -911 |
+| Total finance receivables, net                    |     | $    | 111,636 |     | $    | 110,579 |
+| Current portion                                   |     | $    |  51,850 |     | $    |  49,130 |
+| Non-current portion                               |     |      |  59,786 |     |      |  61,449 |
+| Total finance receivables, net                    |     | $    | 111,636 |     | $    | 110,579 |
+| Net finance receivables subject to fair value (a) |     | $    | 103,755 |     | $    | 101,822 |
+| Fair value (b)                                    |     |      | 103,231 |     |      | 102,499 |
+
+__________

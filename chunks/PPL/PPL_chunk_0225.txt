@@ -1,0 +1,23 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Liabilities and Equity                                  
+ Current Liabilities                                     |     | 2025 |        |     | 2024 |        |
+|:--------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Accounts payable                                        |     | $    |    690 |     | $    |    565 |
+| Accounts payable to affiliates                          |     |      |     54 |     |      |     44 |
+| Taxes                                                   |     |      |     47 |     |      |      2 |
+| Interest                                                |     |      |     66 |     |      |     55 |
+| Customer deposits                                       |     |      |     92 |     |      |     25 |
+| Regulatory liabilities                                  |     |      |    103 |     |      |     57 |
+| Other current liabilities                               |     |      |     58 |     |      |     58 |
+| Total Current Liabilities                               |     |      |  1,110 |     |      |    806 |
+| Long-term Debt                                          |     |      |  5,707 |     |      |  5,214 |
+| Deferred Credits and Other Noncurrent Liabilities       |     |      |        |     |      |        |
+| Deferred income taxes                                   |     |      |  1,781 |     |      |  1,726 |
+| Regulatory liabilities                                  |     |      |    828 |     |      |    839 |
+| Other deferred credits and noncurrent liabilities       |     |      |    122 |     |      |    160 |
+| Total Deferred Credits and Other Noncurrent Liabilities |     |      |  2,731 |     |      |  2,725 |
+| Commitments and Contingent Liabilities (Notes 7 and 12) |     |      |        |     |      |        |
+| Equity                                                  |     |      |        |     |      |        |
+| Common stock -nopar value (a)                           |     |      |    364 |     |      |    364 |
+| Additional paid-in capital                              |     |      |  5,038 |     |      |  4,668 |

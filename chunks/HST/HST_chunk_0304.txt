@@ -1,0 +1,25 @@
+[Company: HOST HOTELS & RESORTS, INC. | Ticker: HST | Filing: 10-K]
+
+|                                   |     | NAREIT Lodging & Resorts Index 
+ 2025 Grant Awards              |       |       |     | 2024 Grant Awards |       |       |
+|:----------------------------------|:----|:-------------------------------|------:|------:|:----|:------------------|------:|------:|
+| Grant date stock price            |     | $                              | 16.37 |       |     | $                 | 19.23 |       |
+| Volatility                        |     |                                |  30.7 |     % |     |                   |  33.2 |     % |
+| Beta                              |     |                                |       | 0.872 |     |                   |       | 0.845 |
+| Risk-free rate - three year award |     |                                |  4.19 |     % |     |                   |  4.16 |     % |
+
+In making these assumptions, we base the expected volatility on the historical volatility over three years using daily stock price observations. The beta is calculated by comparing the risk of our stock to the risk of the applicable peer group index, using three years of daily price data. We base the risk-free rate on the Treasury bond yields corresponding to the length of each performance period as reported by the Federal Reserve.
+
+The payout schedule for the TSR awards is as follows, with linear interpolation for points between the 30 th and 75 th percentiles:
+
+| TSR Percentile Ranking      |     | Payout (% of Maximum) |     |   |
+| At or above 75th percentile |     |                       | 100 | % |
+| 50th percentile             |     |                       |  50 | % |
+| 30th percentile             |     |                       |  25 | % |
+| Below 30th percentile       |     |                       |   — | % |
+
+<div align='center'>111</div>
+
+{115}------------------------------------------------
+
+<div align='center'>HOST HOTELS & RESORTS, INC., HOST HOTELS & RESORTS, L.P., AND SUBSIDIARIES</div>

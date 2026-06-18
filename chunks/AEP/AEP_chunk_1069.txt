@@ -1,0 +1,18 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| REVENUES                                                                      |     | Years Ended December 31, 
+ 2025                     |             |     | 2024 |             |     | 2023 |             |
+|:------------------------------------------------------------------------------|:----|:-------------------------|------------:|:----|:-----|------------:|:----|:-----|------------:|
+| Revenues                                                                      |     | $                        |           7 |     | $    |           6 |     | $    |           5 |
+| TOTAL REVENUES                                                                |     |                          |           7 |     |      |           6 |     |      |           5 |
+| EXPENSES                                                                      |     |                          |             |     |      |             |     |      |             |
+| Other Operation                                                               |     |                          |          35 |     |      |          66 |     |      |          17 |
+| Depreciation and Amortization                                                 |     |                          |           1 |     |      |           1 |     |      |           1 |
+| Amortization of KPCo Basis Difference                                         |     |                          |         -21 |     |      |         -21 |     |      |         -17 |
+| TOTAL EXPENSES                                                                |     |                          |          15 |     |      |          46 |     |      |           1 |
+| OPERATING INCOME (LOSS)                                                       |     |                          |          -8 |     |      |         -40 |     |      |           4 |
+| Other Income (Expense):                                                       |     |                          |             |     |      |             |     |      |             |
+| Interest Income                                                               |     |                          |         102 |     |      |         108 |     |      |         181 |
+| Interest Expense                                                              |     |                          |        -548 |     |      |        -532 |     |      |        -526 |
+| LOSS BEFORE INCOME TAX EXPENSE (BENEFIT)  AND EQUITY EARNINGS                 |     |                          |        -454 |     |      |        -464 |     |      |        -341 |
+| Income Tax Expense (Benefit)                                                  |     |                          |        -126 |     |      |        -151 |     |      |         -81 |

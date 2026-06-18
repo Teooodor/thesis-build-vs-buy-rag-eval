@@ -1,0 +1,11 @@
+[Company: DANAHER CORP /DE/ | Ticker: DHR | Filing: 10-K]
+
+<div align='center'>98</div>
+
+{101}------------------------------------------------
+
+The Company accounts for stock-based compensation by measuring the cost of employee services received in exchange for all equity awards granted based on the fair value of the award as of the grant date. The Company recognizes the compensation expense over the requisite service period (which is generally the vesting period but may be shorter than the vesting period if the employee becomes retirement eligible before the end of the vesting period). The fair value for RSU awards was calculated using the closing price of the Company’s common stock on the date of grant, adjusted for the fact that RSUs do not accrue dividends. The fair value of the PSU awards was calculated using a Monte Carlo pricing model. The fair value of the options granted was calculated using a Black-Scholes Merton option pricing model (“Black-Scholes”).
+
+In connection with the Veralto Separation and in accordance with the employee matters agreement Danaher and Veralto have entered into, stock-based compensation awards have been converted into awards of the company that employs the employee post-separation. The Company has made certain adjustments to the exercise price and the number of shares underlying the stock-based compensation awards held by its employees, with the intention of preserving the intrinsic value of the awards immediately prior to the Veralto Separation. The adjustment to the Company’s stock-based compensation awards as a result of the Veralto Separation did not have a significant impact to the Company’s stock compensation expense. Veralto has responsibility for the awards that were converted into Veralto awards.
+
+The following summarizes the assumptions used in the Black-Scholes model to value options granted during the years ended December 31:

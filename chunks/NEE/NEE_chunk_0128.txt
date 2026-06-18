@@ -1,0 +1,14 @@
+[Company: NEXTERA ENERGY INC | Ticker: NEE | Filing: 10-K]
+
+<div align='center'>50</div>
+
+{50}------------------------------------------------
+
+#### Table of Contents
+Assumptions and Accounting Approach
+
+Derivative instruments, when required to be marked to market, are recorded on the balance sheet at fair value using a combination of market and income approaches. Fair values for some of the longer-term contracts where liquid markets are not available are derived through the use of industry-standard valuation techniques, such as internally developed models which estimate the fair value of a contract by calculating the present value of the difference between the contract price and the forward prices. Forward prices represent the price at which a buyer or seller could contract today to purchase or sell a commodity at a future date. The near-term forward market for electricity is generally liquid and therefore the prices in the early years of the forward curves reflect observable market quotes. However, in the later years, the market is much less liquid and forward price curves must be developed using factors including the forward prices for the commodities used as fuel to generate electricity, the expected system heat rate (which measures the efficiency of power plants in converting fuel to electricity) in the region where the purchase or sale takes place, and a fundamental forecast of expected spot prices based on modeled supply and demand in the region. NEE estimates the fair value of interest rate and foreign currency derivatives using an income approach based on a discounted cash flows valuation technique utilizing the net amount of estimated future cash inflows and outflows related to the derivative agreements. The assumptions in these models are critical since any changes therein could have a significant impact on the fair value of the derivative.
+
+At FPL, substantially all changes in the fair value of energy derivative transactions are deferred as a regulatory asset or liability until the contracts are settled, and, upon settlement, any gains or losses are passed through the fuel clause . See Note 3.
+
+In NEE’s non-rate regulated operations, predominantly NextEra Energy Resources, essentially all changes in the derivatives’ fair value for power purchases and sales, fuel sales and trading activities are recognized on a net basis in operating revenues and the equity method investees’ related activity is recognized in equity in losses of equity method investees in NEE’s consolidated statements of income.

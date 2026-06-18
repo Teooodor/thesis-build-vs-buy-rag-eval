@@ -1,0 +1,16 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| Foreign exchange volatility skew               |                              | 6% to10% (8% /8%)          |                      |     |                         |                      | N/M |
+| Contingency probability                        |                              | 80% to95% (95% /95%)       |                      |     | 90% to95% (91% /95%)    |                      |     |
+| Equity2                                        |                              | $                          |               -1,433 |     | $                       |               -1,148 |     |
+| Option model:                                  |                              |                            |                      |     |                         |                      |     |
+| Equity volatility                              |                              | 1% to133% (27%)            |                      |     | 7% to98% (20%)          |                      |     |
+| Equity volatility skew                         |                              | -11% to3% (-1%)            |                      |     | -2% to0% (-1%)          |                      |     |
+| Equity correlation                             |                              | 0% to100% (57%)            |                      |     | 20% to94% (58%)         |                      |     |
+| FX correlation                                 |                              | -90% to90% (-30%)          |                      |     | -68% to60% (-36%)       |                      |     |
+| IR correlation                                 |                              | (5)% to16%15%              |                      |     |                         |                      | N/M |
+| Commodity and other                            |                              | $                          |                  920 |     | $                       |                1,308 |     |
+| Option model:                                  |                              |                            |                      |     |                         |                      |     |
+| Forward power price                            |                              | $5to $141($59) per MWh     |                      |     | $0to $185($48) per MWh  |                      |     |
+| Commodity volatility                           |                              | 6% to137% (29%)            |                      |     | 0% to165% (37%)         |                      |     |
+| Cross-commodity correlation                    |                              | 54% to99% (98%)            |                      |     | 54% to100% (94%)        |                      |     |

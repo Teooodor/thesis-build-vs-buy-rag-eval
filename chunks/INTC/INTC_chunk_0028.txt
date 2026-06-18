@@ -1,0 +1,17 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+Disaggregated Architecture and Supply Chain
+
+We have adopted a disaggregated design architecture for most of our newer and higher-end products, including all of our current Intel Core Ultra products and server CPUs, as well as a number of our future products, in which a number of chips, or tiles, are integrated into a single product using advanced packaging technologies. This approach provides flexibility in design where each tile can be manufactured utilizing the most appropriate semiconductor manufacturing process technology based on performance, cost and other considerations. It also allows for the use of smaller tiles, which increases yield in the manufacturing process, and more flexibility in the mixing of tiles to provide a wider range of products tailored to customer needs. This approach, however, introduces new areas of complexity in design and manufacturability, particularly in the deployment of advanced packaging technologies, and increases costs as compared to the monolithic architectures using a single primary tile. In addition, a disaggregated approach often requires advanced substrates and other materials that can create additional manufacturing challenges when supply is constrained, as is the situation currently.
+
+Our product offerings are predominantly manufactured in our own facilities, located in the U.S. and internationally, using our proprietary process technologies. In recent years, however, we have also strategically utilized third-party foundry manufacturing capacity, including at one of our key foundry competitors, TSMC, for various tiles or an entire product where advantageous for cost, performance, schedule or other considerations. This approach provides flexibility and scale, including in recent years the ability to offer products at the most performant end of the spectrum where comparable internal process technologies were not yet available. We expect to continue to use TSMC and other third-party foundry suppliers for various key tiles in a number of current and future products.
+
+| Our Business |     | 10 |
+
+{12}------------------------------------------------
+
+| Foundry |
+
+We manufacture the majority of our CCG and DCAI semiconductor products internally and market semiconductor manufacturing offerings to external customers through our Intel Foundry business, which is comprised of our technology development, manufacturing and foundry services groups. We are one of only a few companies in the world with the process technology and manufacturing capabilities required to produce leading-edge semiconductor logic chips, and we are the only company that conducts both leading-edge logic semiconductor process technology R&D and manufacturing in the U.S.
+
+The manufacture of semiconductor products has two primary steps:

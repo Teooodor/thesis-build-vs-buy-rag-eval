@@ -1,0 +1,13 @@
+[Company: Howmet Aerospace Inc. | Ticker: HWM | Filing: 10-K]
+
+Stock-based compensation expense is based on the grant date fair value of the applicable equity grant. For RSUs, the fair value is equivalent to the closing market price of Howmet’s common stock on the date of grant. PRSUs with a market condition including a TSR component are valued using a Monte Carlo model. A Monte Carlo simulation uses assumptions of stock price behavior to estimate the probability of satisfying market conditions and the resulting fair value of the award. The volatility was estimated using Howmet’s historical volatility, and the risk-free interest rate was based on a yield curve of interest rates at the time of the grant based on the remaining performance period.
+
+The fair value of PRSUs was estimated at the date of grant using the closing stock price for the performance component and the Monte Carlo model for the market component with the assumptions below:
+
+| For the year ended December 31,        |     | 2025 |        |   |     | 2024 |       |   |     | 2023 |       |   |
+|:---------------------------------------|:----|:-----|-------:|:--|:----|:-----|------:|:--|:----|:-----|------:|:--|
+| Weighted average grant date fair value |     | $    | 154.72 |   |     | $    | 72.65 |   |     | $    | 47.59 |   |
+| Volatility                             |     |      |   29.7 | % |     |      |  27.7 | % |     |      |  39.0 | % |
+| Risk-free interest rate                |     |      |    4.2 | % |     |      |   4.4 | % |     |      |   4.4 | % |
+
+The activity for RSUs, PRSUs, and options during 2025 was as follows (options and awards in millions in the tables below):

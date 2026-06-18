@@ -1,0 +1,20 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+In addition, statements that “we believe” and similar statements reflect our beliefs and opinions on the relevant subject. These statements are based upon information available to us as of the date of this Annual Report on Form 10-K, and while we believe such information forms a reasonable basis for such statements, such information may be limited or incomplete, and our statements should not be read to indicate that we have conducted an exhaustive inquiry into, or review of, all potentially available relevant information. These statements are inherently uncertain and investors are cautioned not to unduly rely upon these statements.
+
+# PART I
+
+## ITEM 1. BUSINESS
+
+### Overview
+We build software that empowers organizations to effectively integrate their data, decisions, and operations at scale.
+
+We were founded in 2003 and started building software for the intelligence community in the United States to assist in counterterrorism investigations and operations. We later began working with commercial enterprises, who often faced fundamentally similar challenges in working with data.
+
+We have built four principal software platforms, Palantir Gotham (“Gotham”), Palantir Foundry (“Foundry”), Palantir Apollo (“Apollo”), and our Artificial Intelligence Platform (“AIP”). Foundry is our foundational data operations platform, which provides the core capabilities for data management, logic authoring, systemic mapping development through Palantir Ontology (“Ontology”), analytics, and workflow development. AIP is our generative artificial intelligence (“AI”) platform, which provides secure connectivity to third-party-provided large language models (“LLMs”), a development toolchain for building AI-powered agents and automations, an array of AI-enabled end user applications, a broad evaluations framework for governing AI workflows in production, and more. Apollo is our continuous delivery platform, enabling the orchestration of upgrades of services and assets every day to manage the underlying infrastructure that hosts our other platforms. Gotham
+
+<div align='center'>4</div>
+
+{4}------------------------------------------------
+
+integrates with our other platforms, as well as our broader defense offerings, to power a wide array of missions across allied defense and intelligence operations.

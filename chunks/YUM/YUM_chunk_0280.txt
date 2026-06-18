@@ -1,0 +1,13 @@
+[Company: YUM BRANDS INC | Ticker: YUM | Filing: 10-K]
+
+|                                                    |     | Gross Amount |       |     | Deferred Tax Asset |     |     | Valuation Allowance |      |     | Expiration |     |           |
+|:---------------------------------------------------|:----|:-------------|------:|:----|:-------------------|----:|:----|:--------------------|-----:|:----|:-----------|:----|----------:|
+| Federal net operating losses - Indefinite          |     | $            |    42 |     | $                  |   9 |     | $                   |    — |     |            |     |      None |
+| Foreign net operating losses                       |     |              |   306 |     |                    |  46 |     |                     |   -4 |     |            |     | 2026-2045 |
+| Foreign net operating losses - Indefinite          |     |              |   367 |     |                    |  81 |     |                     |  -16 |     |            |     |      None |
+| State net operating losses                         |     |              | 1,171 |     |                    |  50 |     |                     |  -35 |     |            |     | 2026-2045 |
+| Foreign capital loss carryforward - Indefinite     |     |              |   277 |     |                    |  69 |     |                     |  -69 |     |            |     |      None |
+| Foreign tax credits (US Tax Return)                |     |              |    13 |     |                    |  13 |     |                     |  -17 |     |            |     | 2026-2045 |
+| Foreign country tax credits                        |     |              |    35 |     |                    |  35 |     |                     |  -13 |     |            |     |      2031 |
+| Foreign deduction carryforward - Indefinite        |     |              |     2 |     |                    |   — |     |                     |    — |     |            |     |      None |
+| State interest deduction carryforward - Indefinite |     |              |   893 |     |                    |  41 |     |                     |  -40 |     |            |     |      None |

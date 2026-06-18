@@ -1,0 +1,14 @@
+[Company: GENERAL ELECTRIC CO | Ticker: GE | Filing: 10-K]
+
+NOTE 17. SHARE-BASED COMPENSATION. We grant stock options, restricted stock units and performance share units to employees under the 2022 Long-Term Incentive Plan. Grants made under all plans must be approved by the Management Development and Compensation Committee of GE Aerospace’s Board of Directors, which is composed entirely of independent directors. We record compensation expense for awards expected to vest over the vesting period. We estimate forfeitures based on experience and adjust expense to reflect actual forfeitures. When options are exercised, restricted stock units vest and performance share awards are earned, we issue shares from treasury stock.
+
+Stock options provide employees the opportunity to purchase GE Aerospace shares in the future at the market price of our stock on the date the award is granted (the strike price). The options become exercisable over the vesting period, typically three years, and expire 10years from the grant date if not exercised. Restricted stock units (RSUs) represent the right to receive, upon vesting and lapse of restrictions, one share of GE Aerospace common stock for each unit granted. Performance stock units (PSUs) represent the right to receive, upon vesting and achievement of applicable performance or market conditions, shares of GE Aerospace common stock. We value stock options using a Black-Scholes option pricing model, RSUs using market price on grant date, and PSUs and performance shares using market price on grant date and a Monte Carlo simulation as needed based on performance metrics.
+
+#### 642025 FORM 10-K
+{64}------------------------------------------------
+
+| WEIGHTED AVERAGE GRANT DATE FAIR VALUE |     |   |        | 2025 |   |        | 2024 |   |       | 2023 |
+|:---------------------------------------|:----|:--|-------:|:-----|:--|-------:|:-----|:--|------:|:-----|
+| Stock options                          |     | $ |  79.55 |      | $ |  65.16 |      | $ | 36.10 |      |
+| RSUs                                   |     |   | 212.45 |      |   | 160.70 |      |   |  89.6 |      |
+| PSUs                                   |     |   | 221.46 |      |   | 150.05 |      |   | 89.44 |      |

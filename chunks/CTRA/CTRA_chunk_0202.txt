@@ -1,0 +1,31 @@
+[Company: Coterra Energy Inc. | Ticker: CTRA | Filing: 10-K]
+
+<div align='center'>79</div>
+
+{79}------------------------------------------------
+
+#### 6. Fair Value Measurements
+Financial Assets and Liabilities
+
+The following fair value hierarchy table presents information about the Company’s financial assets and liabilities measured at fair value on a recurring basis:
+
+|                            | (In millions) |   |   Quoted Prices in 
+ Active Markets for 
+   Identical Assets 
+          (Level 1) |     |   | Significant Other 
+ Observable Inputs 
+         (Level 2) |     |   |  Significant 
+ Unobservable 
+       Inputs 
+    (Level 3) |     |   |   Balance at 
+ December 31, 
+         2025 |
+|:---------------------------|:--------------|:--|-------------------:|:----|:--|------------------:|:----|:--|-------------:|:----|:--|-------------:|
+| Assets                     |               |   |                    |     |   |                   |     |   |              |     |   |              |
+| Deferred compensation plan |               | $ |                 21 |     | $ |                 — |     | $ |            — |     | $ |           21 |
+| Derivative instruments     |               |   |                  — |     |   |                32 |     |   |          210 |     |   |          242 |
+| Total assets               |               | $ |                 21 |     | $ |                32 |     | $ |          210 |     | $ |          263 |
+| Liabilities                |               |   |                    |     |   |                   |     |   |              |     |   |              |
+| Deferred compensation plan |               | $ |                 21 |     | $ |                 — |     | $ |            — |     | $ |           21 |
+| Derivative instruments     |               |   |                  — |     |   |                 — |     |   |            6 |     |   |            6 |
+| Total liabilities          |               | $ |                 21 |     | $ |                 — |     | $ |            6 |     | $ |           27 |

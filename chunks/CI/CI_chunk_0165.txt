@@ -1,0 +1,17 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+| (In millions)                                                                                 
+ Cash Flows from Operating Activities                                                          |     | For the Years Ended December 31, 
+ 2025                             |        |     | 2024 |        |     | 2023 |        |
+|:----------------------------------------------------------------------------------------------|:----|:---------------------------------|-------:|:----|:-----|-------:|:----|:-----|-------:|
+| Net income                                                                                    |     | $                                |  6,288 |     | $    |  3,778 |     | $    |  5,372 |
+| Adjustments to reconcile net income to net cash provided by operating activities:             |     |                                  |        |     |      |        |     |      |        |
+| Depreciation and amortization                                                                 |     |                                  |  2,775 |     |      |  2,775 |     |      |  3,035 |
+| Investment losses, net                                                                        |     |                                  |     24 |     |      |  2,737 |     |      |     78 |
+| Deferred income tax expense (benefit)                                                         |     |                                  |    326 |     |      |    -95 |     |      | -1,659 |
+| Net (gain) loss on sale of businesses                                                         |     |                                  |    -13 |     |      |    -24 |     |      |  1,499 |
+| Net changes in assets and liabilities, net of non-operating effects:                          |     |                                  |        |     |      |        |     |      |        |
+| Accounts receivable, net                                                                      |     |                                  | -4,630 |     |      | -7,369 |     |      | -1,663 |
+| Inventories                                                                                   |     |                                  |   -646 |     |      | -1,032 |     |      |   -868 |
+| Reinsurance recoverable and Other assets                                                      |     |                                  |   -897 |     |      |   -485 |     |      |   -539 |
+| Insurance liabilities                                                                         |     |                                  |  1,247 |     |      |   -591 |     |      |    584 |

@@ -1,0 +1,31 @@
+[Company: NXP Semiconductors N.V. | Ticker: NXPI | Filing: 10-K]
+
+Note 21 - Fair Value of Financial Assets and Liabilities
+
+The following table summarizes the estimated fair value of our financial instruments, which are measured at fair value on a recurring basis:
+
+|                                    |     |     | Fair value 
+  hierarchy |     | Estimated fair value | December 31, 2025 |     |     | December 31, 2024 |
+|:-----------------------------------|:----|:----|-----------:|:----|:---------------------|------------------:|:----|:----|------------------:|
+| Assets:                            |     |     |            |     |                      |                   |     |     |                   |
+| Money market funds                 |     |     |          1 |     |                      |             1,757 |     |     |             2,398 |
+| Marketable equity securities       |     |     |          1 |     |                      |                 1 |     |     |                 2 |
+| Derivative instruments-assets      |     |     |          2 |     |                      |                 9 |     |     |                 2 |
+| Liabilities:                       |     |     |            |     |                      |                   |     |     |                   |
+| Derivative instruments-liabilities |     |     |          2 |     |                      |               -11 |     |     |               -10 |
+
+The following methods and assumptions were used to estimate the fair value of financial instruments:
+
+Assets and liabilities measured at fair value on a recurring basis
+
+Money market funds (as part of our cash and cash equivalents) and marketable equity securities (as part of other non-current assets) have fair value measurements which are all based on quoted prices in active markets for identical assets or liabilities. For derivatives (as part of other current assets or accrued liabilities), the fair value is based upon significant other observable inputs depending on the nature of the derivative.
+
+<div align='center'>113</div>
+
+{116}------------------------------------------------
+
+Assets and liabilities recorded at fair value on a non-recurring basis
+
+We measure and record our non-marketable equity securities, equity method investments and non-financial assets, such as intangible assets and property, plant and equipment, at fair value when an impairment charge is required.
+
+Assets and liabilities not recorded at fair value on a recurring basis

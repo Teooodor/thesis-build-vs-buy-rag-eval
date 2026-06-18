@@ -1,0 +1,25 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+|                                                 |     |   | December 31, 
+         2025 |     |   | December 31, 
+         2024 |
+|:------------------------------------------------|:----|:--|-------------:|:----|:--|-------------:|
+| Assets                                          |     |   |              |     |   |              |
+| Current assets                                  |     |   |              |     |   |              |
+| Cash and cash equivalents                       |     | $ |          109 |     | $ |           49 |
+| Accounts receivable, net                        |     |   |           11 |     |   |           18 |
+| Prepaid expenses and other current assets       |     |   |          198 |     |   |          276 |
+| Total current assets                            |     |   |          318 |     |   |          343 |
+| Operating lease vehicles, net                   |     |   |          456 |     |   |          392 |
+| Energy generation and storage systems, net      |     |   |        2,177 |     |   |        2,310 |
+| Other non-current assets                        |     |   |          183 |     |   |          183 |
+| Total assets                                    |     | $ |        3,134 |     | $ |        3,228 |
+| Liabilities                                     |     |   |              |     |   |              |
+| Current liabilities                             |     |   |              |     |   |              |
+| Accrued liabilities and other                   |     | $ |           49 |     | $ |           32 |
+| Deferred revenue                                |     |   |            6 |     |   |            6 |
+| Current portion of debt and finance leases      |     |   |        1,364 |     |   |        2,114 |
+| Total current liabilities                       |     |   |        1,419 |     |   |        2,152 |
+| Deferred revenue, net of current portion        |     |   |           60 |     |   |           71 |
+| Debt and finance leases, net of current portion |     |   |        1,679 |     |   |        1,834 |
+| Total liabilities                               |     | $ |        3,158 |     | $ |        4,057 |

@@ -1,0 +1,13 @@
+[Company: COPART INC | Ticker: CPRT | Filing: 10-K]
+
+Our business is exposed to risks associated with online commerce security and credit card fraud.
+
+Consumer concerns over the security of transactions conducted on the internet or the privacy of users may inhibit the growth of the internet and online commerce. To securely transmit confidential information such as customer credit card numbers, we rely on encryption and authentication technology. Unanticipated events or developments could result in a compromise or breach of the systems we use to protect customer transaction data. Furthermore, our servers may also be vulnerable to viruses transmitted via the internet and other points of access. While we proactively check for intrusions into our infrastructure, a new or undetected virus could cause a service disruption.
+
+We maintain an information security program and our processing systems incorporate multiple levels of protection in order to address or otherwise mitigate these risks. Despite these mitigation efforts, there can be no assurance that we will be immune to these risks and not suffer losses in the future. Under current credit card practices, we may be held liable for fraudulent credit card transactions and other payment disputes with customers. As such, we have implemented certain anti-fraud measures, including credit card verification procedures. However, a failure to adequately prevent fraudulent credit card transactions could adversely affect our consolidated financial position and results of operations.
+
+Our security measures may also be breached due to employee error, malfeasance, insufficiency, or defective design. Additionally, outside parties may attempt to fraudulently induce employees, users, or customers to disclose sensitive information in order to gain access to our data or our users’ or customers’ data. Any such breach or unauthorized access could result in significant legal and financial exposure, damage to our reputation, and a loss of confidence in the security of our products and services that could have an adverse effect on our consolidated financial position and results of operations.
+
+Implementation of our online auction model in new markets may not result in the same synergies and benefits that we achieved when we implemented the model in the U.S., Canada, and the U.K.
+
+We believe that the implementation of our proprietary auction technologies across our operations had a favorable impact on our results of operations by increasing the size and geographic scope of our buyer base, increasing the average selling price for vehicles sold through our sales, and lowering expenses associated with vehicle sales.

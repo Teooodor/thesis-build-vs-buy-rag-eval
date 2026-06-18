@@ -1,0 +1,25 @@
+[Company: PNC FINANCIAL SERVICES GROUP, INC. | Ticker: PNC | Filing: 10-K]
+
+from the current level. For interest rate risk modeling, PNC uses dynamic beta models to adjust assumed repricing sensitivity
+
+depending on market rate levels as well as other factors. The dynamic beta assumptions reflect historical experience as well as future
+
+The PNC Financial Services Group, Inc. – 2025 Form 10-K 69
+
+{75}------------------------------------------------
+
+expectations, and are periodically updated to reflect the current view of future expectations. Actual deposit rates paid may differ from
+
+modeled projections due to variables such as competition for deposits and customer behavior.
+
+Asset Prepayments: PNC includes prepayment assumptions for both loan and investment portfolios. Mortgage and home equity portfolios utilize an industry standard model to drive estimated prepayments that increase in lower rate environments. Commercial and other consumer loan portfolios assume static constant prepayment rates that are consistent across rate scenarios, as those portfolios historically do not exhibit significantly different prepayment behaviors based upon the level of market rates.
+
+Impact of Derivatives : As part of our risk management strategy, PNC uses interest rate derivatives, some of which are forward starting, to hedge floating rate commercial loans. PNC had $60.0 billion in active and forward starting receive fix / pay float swaps as of December 31, 2025, with a weighted average duration of 2.3 years and an average fixed rate of 3.66%. PNC utilizes receive fix / pay float swaps to hedge fixed rate debt, as well as pay fix / receive float swaps to hedge the investment securities portfolio. See Note 15 Financial Derivatives for additional information on how we use derivatives to hedge these financial instruments.
+
+Compared to December 31, 2024, there have been no material changes to our NII sensitivity assumptions, including data sources
+
+that drive assumptions setting.
+
+The following table includes EVE sensitivity results as of December 31, 2025 and 2024:
+
+Table 34: Economic Value of Equity Sensitivity Analysis

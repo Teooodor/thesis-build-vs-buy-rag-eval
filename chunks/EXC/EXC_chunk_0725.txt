@@ -1,0 +1,12 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+{249}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, except per share data unless otherwise noted)</div>
+
+Note 15 — Fair Value of Financial Assets and Liabilities
+
+valued using the cash surrender value of the policies, net of loans against those policies, which is provided by a third-party. Certain life insurance policies, which consist primarily of mutual funds that are priced based on observable market data, have been categorized as Level 2 because the life insurance policies can be liquidated at the reporting date for the value of the underlying assets. Life insurance policies that are valued using unobservable inputs have been categorized as Level 3, where the fair value is determined based on the cash surrender value of the policy, which contains unobservable inputs and assumptions. Because Exelon relies on its third-party insurance provider to develop the inputs without adjustment for the valuations of its Level 3 investments, quantitative information about significant unobservable inputs used in valuing these investments is not reasonably available to Exelon. Therefore, Exelon has not disclosed such inputs.
+
+Interest Rate Derivatives (Exelon). Exelon may utilize fixed-to-floating or floating-to-fixed interest rate swaps as a means to manage interest rate risk and to lock in interest levels in anticipation of future financings. These interest rate derivatives are typically designated as cash flow hedges. Exelon determines the current fair value by calculating the net present value of expected payments and receipts under the swap agreement, based on and discounted by the market's expectation of future interest rates. Additional inputs to the net present value calculation may include the contract terms, counterparty credit risk and other market parameters. As these inputs are based on observable data and valuations of similar instruments, the interest rate swaps are categorized as Level 2 in the fair value hierarchy. See Note 13 — Derivative Financial Instruments for additional information on mark-to-market derivatives.

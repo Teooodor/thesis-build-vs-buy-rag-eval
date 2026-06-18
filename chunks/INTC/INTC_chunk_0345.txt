@@ -1,0 +1,24 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+| Item Number |     | Item                                                                                                          |     |                       |
+| Part I      |     |                                                                                                               |     |                       |
+| Item 1.     |     | Business:                                                                                                     |     |                       |
+|             |     | General development of business                                                                               |     | Pages3-5,18           |
+|             |     | Description of business                                                                                       |     | Pages3-24,33,52,72-75 |
+|             |     | Available information                                                                                         |     | Page2                 |
+| Item 1A.    |     | Risk Factors                                                                                                  |     | Pages37-51            |
+| Item 1B.    |     | Unresolved Staff Comments                                                                                     |     | None                  |
+| Item 1C.    |     | Cybersecurity                                                                                                 |     | Page54                |
+| Item 2.     |     | Properties                                                                                                    |     | Pages11,32            |
+| Item 3.     |     | Legal Proceedings                                                                                             |     | Pages102-105          |
+| Item 4.     |     | Mine Safety Disclosures                                                                                       |     | None                  |
+| Part II     |     |                                                                                                               |     |                       |
+| Item 5.     |     | Market for Registrant's Common Equity, Related Stockholder Matters, and Issuer Purchases of Equity Securities |     | Pages53               |
+| Item 6.     |     | [Reserved]                                                                                                    |     |                       |
+| Item 7.     |     | Management's Discussion and Analysis of Financial Condition and Results of Operations:                        |     |                       |
+|             |     | Liquidity and capital resources                                                                               |     | Pages29-32            |
+|             |     | Results of operations                                                                                         |     | Pages18-29            |
+|             |     | Critical accounting estimates                                                                                 |     | Pages34-36,65-72      |
+| Item 7A.    |     | Quantitative and Qualitative Disclosures About Market Risk                                                    |     | Pages33               |
+| Item 8.     |     | Financial Statements and Supplementary Data                                                                   |     | Pages56-108           |
+| Item 9.     |     | Changes in and Disagreements with Accountants on Accounting and Financial Disclosure                          |     | None                  |

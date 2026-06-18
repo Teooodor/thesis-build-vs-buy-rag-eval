@@ -1,0 +1,33 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+__________________
+
+nm - not meaningful
+
+(1) Includes various other crypto asset balances, none of which individually represented more than 5% of the fair value of total Crypto assets held for operations.
+
+<div align='center'>139</div>
+
+{140}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+7. ACCOUNTS RECEIVABLE, NET
+
+Accounts receivable, net consisted of the following (in thousands):
+
+|                                       |     | December 31, |    2025 |     |   |    2024 |
+|:--------------------------------------|:----|:-------------|--------:|:----|:--|--------:|
+| Stablecoin revenue receivable         |     | $            | 122,936 |     | $ |  85,983 |
+| Customer accounts receivable          |     |              |  54,143 |     |   |  40,776 |
+| Other accounts receivable             |     |              | 133,202 |     |   | 167,921 |
+| Gross accounts receivable             |     |              | 310,281 |     |   | 294,680 |
+| Less: allowance for doubtful accounts |     |              |  -3,162 |     |   | -29,429 |
+| Total accounts receivable, net        |     | $            | 307,119 |     | $ | 265,251 |
+
+As of December 31, 2025 and 2024, the Company had two and one counterparties, respectively, each of whom accounted for more than 10% of the Company’s Accounts receivable, net.
+
+8. CRYPTO ASSETS HELD FOR INVESTMENT
+
+The following table summarizes Crypto assets held for investment (in thousands, except units):

@@ -1,0 +1,17 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+<div align='center'>6</div>
+
+{6}------------------------------------------------
+
+• Private Cages are typically designed and built to order for a single customer, with space assigned based on purchased power allocations and planned cabinet quantity. A cage typically includes steel mesh walls with a locking door, interconnection provision such as a demarcation rack with patch panels, and cabling systems such as a ladder rack and fiber raceway. Available security accessories include dedicated cameras, biometric hand scanners and more.
+
+• Secure Cabinets are steel-framed cabinets sized to industry standards and typically configured to order, with lockable, fully ventilated doors. Secure cabinets provide a private, secure, smaller-footprint alternative to a Private Cage. Each cabinet includes an integrated, interconnection-ready demarcation panel and power circuitry sufficient to support planned utilization requirements. Secure cabinets are typically housed in a shared, secured cage within the data center facility.
+
+• Secure Cabinet Express are ready for service secure cabinets that are preconfigured to fit Equinix recommendations and most modern IT deployment requirements, providing a simplified and globally consistent colocation module for cabinet-sized deployments.
+
+Equinix offers a variety of enabling solutions that support a customer's need to implement, operate and maintain its colocated deployments. These solutions include both on-consumption and subscription services that may generate MRR as well as non-recurring revenue ("NRR").
+
+• Equinix Smart View ® is a fully integrated monitoring software that provides customers visibility into the operating data relevant to their specific Equinix footprint as if they were in-house. The software provides online access to real-time environmental and operating data through the Equinix Customer Portal or via either REST (application programming interfaces ("APIs") that provide customers the ability to retrieve information about their assets from every IBX location) or streaming API integrations. With real-time alerts and configurable reporting, Equinix SmartView allows customers to maintain their IBX operations and plan for future growth.
+
+• Equinix Smart Hands ® provides around-the-clock, on-site operational support service for remote management, installation and troubleshooting of customer data center equipment. Using Equinix IBX data center technicians, Smart Hands allows customers to manage their data center operations from anywhere in the world.

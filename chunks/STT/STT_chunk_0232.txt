@@ -1,0 +1,27 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+State Street Corporation | 83
+
+{83}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION
+
+### AND RESULTS OF OPERATIONS
+counterparties when conducting any business with them or approving any credit limits.
+
+This due diligence process generally includes the assignment of an internal credit rating, which is determined by the use of internally developed and validated methodologies, scorecards and a 15-grade rating scale. This risk-rating process incorporates the use of risk-rating tools in conjunction with management judgment; qualitative and quantitative inputs are captured in a replicable manner and, following a formal review and approval process, an internal credit rating based on our rating scale is assigned. We generally rate our counterparties individually, although some counterparties defined by us as low-risk are rated on a pooled basis. Credit ratings are reviewed and approved by the Credit Risk group or its delegates. We evaluate and rate the credit risk of our counterparties on an ongoing basis. To facilitate comparability across the portfolio, counterparties within a given sector are rated using a risk-rating tool developed for that sector.
+
+Our risk-rating models are subject to periodic internal review and validation. The overall risk rating methodology is reviewed and approved by the CC on an annual basis.
+
+#### Risk Parameter Estimates
+Our internal risk-rating system promotes a clear and consistent approach to determining appropriate credit risk classifications for our credit counterparties and exposures. This allows us to track the changes in risk associated with these counterparties and exposures over time. This capability enhances our ability to calculate both risk exposures and capital, and enables better strategic decision-making across the organization.
+
+More specifically, our internal risk rating system is used for the following purposes:
+
+• The assessment of the creditworthiness of new counterparties and, in conjunction with our risk appetite statement, the development of appropriate credit limits for our products and services, including loans, foreign exchange, securities finance, placements and repurchase agreements;
+
+• The automation of limit approvals for certain low-risk counterparties, as defined in our credit risk guidelines and based on the counterparty’s PD;
+
+• The development of approval authority matrices based on PD; riskier counterparties with higher PDs require higher levels of approval for a comparable PD and limit size compared to less risky counterparties with lower PDs;
+
+• The analysis of risk concentration trends using historical PD and exposure-at-default (EAD), data;

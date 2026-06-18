@@ -1,0 +1,17 @@
+[Company: Verisk Analytics, Inc. | Ticker: VRSK | Filing: 10-K]
+
+Sources of Our Data
+
+The data we use to perform our analytics and power our solutions is sourced through seven different kinds of data arrangements. First, we gather data from our customers within agreements that also permit our customers to use the solutions created from their data. Those agreements remain in effect unless the data contributor chooses to opt out. It is rare that contributors elect not to continue providing us with all or a substantial portion of their data. Second, we have agreements with data contributors in which we specify the particular uses of their data and provide their required levels of privacy, protection of data, and where necessary, de-identification of data. The agreements represent no cost to us, generally feature a specified period of time for the data contributions, and require renewal. Third, we “mine” data found inside the transactions supported by our solutions; as an example, we use the claims settlement data generated inside our repair cost estimating solution to improve the cost factors used in our models. Again, those arrangements represent no cost to us, and we obtain the consent of our customers to make use of their data in this way. Fourth, we source data, generally, at no cost from public sources, including federal, state, and local governments. Fifth, we gather data about the physical characteristics of commercial properties through the direct observation of our field staff members, who also perform property surveys at the request of, and facilitated by, property insurers. Sixth, we collect data, or license or purchase from third parties, on geographic and spatially referenced information relating to residential and commercial structures by using the latest remote sensing and machine learning technologies. Lastly, we purchase data from data aggregators under contracts that reflect prevailing market pricing for the data elements purchased, including county tax assessor records, descriptions of hazards such as flood plains, and professional licenses. We are the owners of the derivative solutions we create using the data we collect.
+
+<div align='center'>11</div>
+
+{11}------------------------------------------------
+
+Information Technology
+
+Technology
+
+Our information technology systems and adoption of cloud computing are fundamental to our success. They are used for the storage, processing, access, and delivery of the data that forms the foundation of our business and the development and delivery of the solutions we provide to our customers. We generally own, or have secured ongoing rights to use for the purposes of our business, all the customer-facing applications that are material to our operations. We support and implement a mix of technologies and focus on implementing the most efficient technology for any given business requirement or task.
+
+Data Centers

@@ -1,0 +1,14 @@
+[Company: REALTY INCOME CORP | Ticker: O | Filing: 10-K]
+
+|                                                                                  | Derivatives in Cash Flow Hedging Relationships | Years ended December 31, |     |   |    2025 |     |   |   2024 |     |   |    2023 |
+|:---------------------------------------------------------------------------------|:-----------------------------------------------|:-------------------------|:----|:--|--------:|:----|:--|-------:|:----|:--|--------:|
+| Interest rate swaps                                                              |                                                |                          |     | $ | -15,627 |     | $ | -5,575 |     | $ | -11,171 |
+| Foreign currency forwards                                                        |                                                |                          |     |   | -17,973 |     |   |  6,546 |     | $ | -13,349 |
+| Interest rate swaptions                                                          |                                                |                          |     |   |  -1,955 |     |   |  1,471 |     | $ |   1,858 |
+| Total derivatives in cash flow hedging relationships                             |                                                |                          |     | $ | -35,555 |     | $ |  2,442 |     | $ | -22,662 |
+| Derivatives in Fair Value Hedging Relationships                                  |                                                |                          |     |   |         |     |   |        |     |   |         |
+| Cross-currency swaps - Fair Value                                                |                                                |                          |     | $ |  10,404 |     | $ | -5,224 |     | $ | -14,602 |
+| Total derivatives in fair value hedging relationships                            |                                                |                          |     | $ |  10,404 |     | $ | -5,224 |     | $ | -14,602 |
+| Total unrealized loss on derivatives, net                                        |                                                |                          |     | $ | -25,151 |     | $ | -2,782 |     | $ | -37,264 |
+| Derivatives and Non-derivatives in Net Investment Hedging Relationships          |                                                |                          |     |   |         |     |   |        |     |   |         |
+| Cross-currency swaps - Net Investment                                            |                                                |                          |     | $ | -30,390 |     | $ | 13,569 |     | $ |  -4,272 |

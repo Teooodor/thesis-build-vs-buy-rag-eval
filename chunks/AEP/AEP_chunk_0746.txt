@@ -1,0 +1,19 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+(a) Represents realized and unrealized gains and losses subject to regulatory accounting treatment recorded as either current or noncurrent on the balance sheets.
+
+<div align='center'>268</div>
+
+{280}------------------------------------------------
+
+Certain qualifying derivative instruments have been designated as normal purchase or normal sale contracts, as provided in the accounting guidance for “Derivatives and Hedging.” Derivative contracts that have been designated as normal purchases or normal sales under that accounting guidance are not subject to MTM accounting treatment and are recognized on the statements of income on an accrual basis.
+
+The accounting for the changes in the fair value of a derivative instrument depends on whether it qualifies for and has been designated as part of a hedging relationship and further, on the type of hedging relationship. Depending on the exposure, management designates a hedging instrument as a fair value hedge or a cash flow hedge.
+
+For contracts that have not been designated as part of a hedging relationship, the accounting for changes in fair value depends on whether the derivative instrument is held for trading purposes. Unrealized and realized gains and losses on derivative instruments held for trading purposes are included in revenues on a net basis on the statements of income. Unrealized and realized gains and losses on derivative instruments not held for trading purposes are included in revenues or expenses on the statements of income depending on the relevant facts and circumstances. Certain derivatives that economically hedge future commodity risk are recorded in the same line item on the statements of income as that of the associated risk being hedged. However, unrealized and some realized gains and losses in regulated jurisdictions for both trading and non-trading derivative instruments are recorded as regulatory assets (for losses) or regulatory liabilities (for gains) in accordance with the accounting guidance for “Regulated Operations.”
+
+Accounting for Fair Value Hedging Strategies (Applies to AEP)
+
+For fair value hedges (i.e. hedging the exposure to changes in the fair value of an asset, liability or an identified portion thereof attributable to a particular risk), the gain or loss on the derivative instrument as well as the offsetting gain or loss on the hedged item associated with the hedged risk impacts net income during the period of change.
+
+AEP records realized and unrealized gains or losses on interest rate swaps that are designated and qualify for fair value hedge accounting treatment and any offsetting changes in the fair value of the debt being hedged in Interest Expense on the statements of income.

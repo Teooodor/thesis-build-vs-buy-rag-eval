@@ -1,0 +1,19 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+Rules regarding data privacy worldwide are continuously evolving and developing, increasing in complexity and, as a result, interpretation and implementation standards and enforcement practices are likely to remain uncertain for the foreseeable future. New laws, amendments to or reinterpretations of existing laws, regulations, standards, and other obligations, if applicable, might require us to incur additional costs and change how we use, collect, store, transfer or otherwise process certain types of personal data, to implement new processes to comply with those applicable laws and our customers’ exercise of their rights thereunder. Failure to comply with applicable data privacy laws and regulations, even if no customer's personal data is compromised, could result in significant fines or a significant increase in costs.
+
+A material failure by us or our third-party service providers to comply with our privacy policies or applicable data privacy laws, regulations, industry standards, or rules could have significant consequences. Any security compromise resulting in theft, unauthorized access, acquisition, use, disclosure, or misappropriation of personal data could also have significant consequences. Such events could result in fines, criminal penalties, monetary damages, regulatory enforcement actions, litigation, and reputational harm, which could adversely affect our business, financial condition, and results of operations.
+
+<div align='center'>30</div>
+
+{32}------------------------------------------------
+
+<div align='center'>Risks Related to our Cryptocurrency Offering</div>
+
+We rely on third-party Cryptocurrency Service Providers (“CSPs”) to provide our customers the ability to access cryptocurrency trading and custody services.
+
+We have entered into agreements with third-party CSPs, which provide (i) cryptocurrency exchange platforms and services whereby investors can buy and sell certain cryptocurrencies and (ii) custody services for certain cryptocurrencies (collectively, the “Exchange Services”), enabling some of our customers to trade and custody cryptocurrencies, including Bitcoin (BTC), Ethereum (ETH), Solana (SOL), Ripple (XRP), Dogecoin (DOGE) and several other cryptocurrencies3, (collectively, "Cryptocurrency Assets") via CSPs. A disruption in our partnership with a CSP or in the Exchange Services provided by a CSP could have adverse effects on our customers’ confidence in our cryptocurrency offering through CSPs and on our business.
+
+A data breach at a CSPs may result in irreversible losses, which would adversely affect our customers and our business.
+
+The CSPs are responsible for securing the customers’ Cryptocurrency Assets and protecting them from loss or theft.

@@ -1,0 +1,16 @@
+[Company: CBRE GROUP, INC. | Ticker: CBRE | Filing: 10-K]
+
+|                                                  |     | Derivative Assets    
+ Balance Sheet        
+ Line Item            |     | December 31, 2025 |     | Fair Value |    |     | December 31, 2024 |     |   |    |     | Derivative Liabilities    
+ Balance Sheet             
+ Line Item                 
+ December 31, 2025         |     | Fair Value        
+ December 31, 2024 |     |     |   |   |
+|:-------------------------------------------------|:----|:---------------------|:----|:------------------|:----|:-----------|---:|:----|:------------------|:----|:--|---:|:----|:--------------------------|:----|:------------------|----:|:----|:--|:--|
+| Derivatives designated as hedging instruments(1) |     |                      |     |                   |     |            |    |     |                   |     |   |    |     |                           |     |                   |     |     |   |   |
+| Fair Value Hedge                                 |     | Other current assets |     |                   |     | $          |  2 |     |                   |     | $ |  8 |     | Other current liabilities |     | $                 |   1 |     | $ | — |
+| Fair Value Hedge                                 |     | Other assets         |     |                   |     |            |  — |     |                   |     |   | 12 |     | Other liabilities         |     |                   |  51 |     |   | — |
+| Subtotal                                         |     |                      |     |                   |     |            |  2 |     |                   |     |   | 20 |     |                           |     |                   |  52 |     |   | — |
+| Net Investment Hedge                             |     | Other current assets |     |                   |     |            | 50 |     |                   |     |   | 18 |     | Other current liabilities |     |                   |   — |     |   | — |
+| Net Investment Hedge                             |     | Other assets         |     |                   |     |            | 11 |     |                   |     |   |  5 |     | Other liabilities         |     |                   | 240 |     |   | — |

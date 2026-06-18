@@ -1,0 +1,12 @@
+[Company: Dell Technologies Inc. | Ticker: DELL | Filing: 10-K]
+
+|                                                    |     | January 30, 2026     |      |     |                          |    |     |                           |      |     |                               |     |     |                  |      |
+|:---------------------------------------------------|:----|:---------------------|-----:|:----|:-------------------------|---:|:----|:--------------------------|-----:|:----|:------------------------------|----:|:----|:-----------------|-----:|
+|                                                    |     | Other Current Assets |      |     | Other Non-Current Assets |    |     | Other Current Liabilities |      |     | Other Non-Current Liabilities |     |     | Total Fair Value |      |
+|                                                    |     | -in millions         |      |     |                          |    |     |                           |      |     |                               |     |     |                  |      |
+| Derivatives designated as hedging instruments:     |     |                      |      |     |                          |    |     |                           |      |     |                               |     |     |                  |      |
+| Foreign exchange contracts in an asset position    |     | $                    |   26 |     | $                        |  — |     | $                         |   13 |     | $                             |   — |     | $                |   39 |
+| Foreign exchange contracts in a liability position |     |                      |  -54 |     |                          |  — |     |                           |  -59 |     |                               |   — |     |                  | -113 |
+| Net asset (liability)                              |     |                      |  -28 |     |                          |  — |     |                           |  -46 |     |                               |   — |     |                  |  -74 |
+| Derivatives not designated as hedging instruments: |     |                      |      |     |                          |    |     |                           |      |     |                               |     |     |                  |      |
+| Foreign exchange contracts in an asset position    |     |                      |  291 |     |                          |  1 |     |                           |  119 |     |                               |   — |     |                  |  411 |

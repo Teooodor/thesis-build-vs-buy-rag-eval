@@ -1,0 +1,23 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+The treaty limits cause the net amount at risk to increase at a declining rate as equity markets fall.
+
+88
+
+{90}------------------------------------------------
+
+c) Reinsurance covering both the GMDB and GLB risks on the same underlying policyholders
+
+| (in millions of U.S. dollars)      |     | Equity Shock | +20 | % |     |   |     | Flat |     |   | -20 | % |     |   | -40 | % |     |   | -60 | % |     |   | -80 | % |
+|:-----------------------------------|:----|:-------------|----:|:--|:----|:--|----:|:-----|:----|:--|----:|:--|:----|:--|----:|:--|:----|:--|----:|:--|:----|:--|----:|:--|
+| GMDB net amount at risk            |     | $            |  31 |   |     | $ |  36 |      |     | $ |  44 |   |     | $ |  53 |   |     | $ |  61 |   |     | $ |  66 |   |
+| GLB net amount at risk             |     |              | 253 |   |     |   | 308 |      |     |   | 386 |   |     |   | 486 |   |     |   | 588 |   |     |   | 630 |   |
+| Claims at 100% immediate mortality |     |              |  23 |   |     |   |  22 |      |     |   |  22 |   |     |   |  22 |   |     |   |  22 |   |     |   |  22 |   |
+
+The treaty limits cause the GMDB and GLB net amount at risk to increase at a declining rate as equity markets fall.
+
+## ITEM 8. Financial Statements and Supplementary Data
+The financial statements and supplementary data are included in this Form 10-K commencing on page F-1.
+
+## ITEM 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+None.

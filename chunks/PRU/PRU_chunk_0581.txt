@@ -1,0 +1,13 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+|                                                  |     |   |        |     |                      |     | Equity volatility curve |     |                            15% |     |     25% |     |         |     | Decrease |
+|:-------------------------------------------------|:----|:--|-------:|:----|:---------------------|:----|:------------------------|:----|-------------------------------:|:----|--------:|:----|--------:|:----|:---------|
+| Equity securities                                |     | $ |    214 |     | Discounted           
+ cash flow(5)         |     | Discount rate(5)        |     |                            40% |     |     40% |     |         |     | Decrease |
+|                                                  |     |   |        |     | Market comparables   |     | EBITDA multiple(4)      |     |                           7.0X |     |    7.0X |     |    7.0X |     | Increase |
+|                                                  |     |   |        |     | Net Asset Value      |     | Share price             |     |                             $3 |     |  $1,809 |     |    $778 |     | Increase |
+| Commercial mortgage and other loans              |     | $ |    263 |     | Discounted           
+ cash flow            |     | Spread                  |     |                          2.15% |     |   3.10% |     |   2.63% |     | Decrease |
+| Reinsurance recoverables and deposit receivables |     | $ |    367 |     | Discounted cash flow |     | Lapse rate(8)           |     |                             1% |     |     50% |     |         |     | Increase |
+|                                                  |     |   |        |     |                      |     | Spread over SOFR(9)     |     |                          0.38% |     |   1.61% |     |         |     | Increase |
+|                                                  |     |   |        |     |                      |     | Option Budget(13)       |     |                             0% |     |      6% |     |         |     | Decrease |

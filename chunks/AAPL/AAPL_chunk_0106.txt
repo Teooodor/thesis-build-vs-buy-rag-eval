@@ -1,0 +1,16 @@
+[Company: Apple Inc. | Ticker: AAPL | Filing: 10-K]
+
+|                                      |     |   |   2025 |   |     |   |   2024 |   |     |   |   2023 |   |
+|:-------------------------------------|:----|:--|-------:|:--|:----|:--|-------:|:--|:----|:--|-------:|:--|
+| Computed expected tax                |     | $ | 27,873 |   |     | $ | 25,932 |   |     | $ | 23,885 |   |
+| Earnings of foreign subsidiaries     |     |   | -8,120 |   |     |   | -5,311 |   |     |   | -5,744 |   |
+| Change in valuation allowance        |     |   |  2,091 |   |     |   |      — |   |     |   |      — |   |
+| Research and development credit, net |     |   | -1,049 |   |     |   | -1,397 |   |     |   | -1,212 |   |
+| Impact of the State Aid Decision     |     |   |   -486 |   |     |   | 10,246 |   |     |   |      — |   |
+| Other                                |     |   |    410 |   |     |   |    279 |   |     |   |   -188 |   |
+| Provision for income taxes           |     | $ | 20,719 |   |     | $ | 29,749 |   |     | $ | 16,741 |   |
+| Effective tax rate                   |     |   |   15.6 | % |     |   |   24.1 | % |     |   |   14.7 | % |
+
+Deferred Tax Assets and Liabilities
+
+As of September 27, 2025 and September 28, 2024, the significant components of the Company’s deferred tax assets and liabilities were as follows (in millions):

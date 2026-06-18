@@ -1,0 +1,15 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                    
+ As of December 2025              
+ Assets                           |     |   |      | Level 1 |   |          | Level 2 |   |        | Level 3 |   |          | Total |
+|:---------------------------------|:----|:--|-----:|:--------|:--|---------:|:--------|:--|-------:|:--------|:--|---------:|:------|
+| Interest rates                   |     | $ |    6 |         | $ |  161,089 |         | $ |    618 |         | $ |  161,713 |       |
+| Credit                           |     |   |    – |         |   |   11,305 |         |   |  2,470 |         |   |   13,775 |       |
+| Currencies                       |     |   |    – |         |   |   79,714 |         |   |     80 |         |   |   79,794 |       |
+| Commodities                      |     |   |    – |         |   |   16,151 |         |   |    949 |         |   |   17,100 |       |
+| Equities                         |     |   |    5 |         |   |   86,643 |         |   |  1,050 |         |   |   87,698 |       |
+| Gross fair value                 |     |   |   11 |         |   |  354,902 |         |   |  5,167 |         |   |  360,080 |       |
+| Counterparty netting in levels   |     |   |    – |         |   | -259,670 |         |   |   -884 |         |   | -260,554 |       |
+| Subtotal                         |     | $ |   11 |         | $ |   95,232 |         | $ |  4,283 |         | $ |   99,526 |       |
+| Cross-level counterparty netting |     |   |      |         |   |          |         |   |        |         |   |     -621 |       |

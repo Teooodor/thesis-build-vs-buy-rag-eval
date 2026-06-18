@@ -1,0 +1,14 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+| Key Assumptions in the Black-Scholes Valuation for Stock Options |     | For the years ended December 31 |      |     |      |      |     |      |      |     |
+|                                                                  |     |                            2025 |      |     | 2024 |      |     | 2023 |      |     |
+| Risk-free rate                                                   |     |                                 |  4.0 |   % |      |  4.1 |   % |      |  3.6 |   % |
+| Dividend yield                                                   |     |                                 | 0.16 |   % |      | 0.13 |   % |      | 0.01 |   % |
+| Expected volatility                                              |     |                                 | 26.7 |   % |      | 26.2 |   % |      | 26.2 |   % |
+| Expected term (in years)                                         |     |                                 |      | 6.2 |      |      | 6.2 |      |      | 6.2 |
+
+For awards granted in 2023, 2024, and 2025, the expected volatility was derived from a peer group’s blended historical and implied volatility as GE HealthCare does not have sufficient historical volatility based on the expected term of the underlying options. The expected term of the stock options was determined using the simplified method. The risk-free interest rate was determined using the implied yield currently available for zero-coupon U.S. government issues with a remaining term approximating the expected life of the options. The dividend yield assumption is based on the expected annualized dividend payment at the date of grant.
+
+<div align='center'>96</div>
+
+{96}------------------------------------------------

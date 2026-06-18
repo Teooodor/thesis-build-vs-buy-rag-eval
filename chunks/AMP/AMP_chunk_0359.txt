@@ -1,0 +1,14 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+|                                      |     | December 31, 2024 |     |     |         |   |     |         |    |     |       |       |     |    |
+|:-------------------------------------|:----|:------------------|----:|:----|:--------|--:|:----|:--------|---:|:----|:------|------:|:----|---:|
+| Asset Category                       |     | Level 1           |     |     | Level 2 |   |     | Level 3 |    |     | Total |       |     |    |
+|                                      |     | -in millions      |     |     |         |   |     |         |    |     |       |       |     |    |
+| Equity securities:                   |     |                   |     |     |         |   |     |         |    |     |       |       |     |    |
+| U.S. small cap stocks                |     | $                 |  46 |     | $       | 6 |     | $       |  — |     | $     |    52 |     |    |
+| Registered investment companies      |     |                   |  69 |     |         | — |     |         |  — |     |       |    69 |     |    |
+| Insurance contracts                  |     |                   |   — |     |         | — |     |         | 21 |     |       |    21 |     |    |
+| Cash equivalents at NAV              |     |                   |     |     |         |   |     |         |    |     |       |     7 |     | -1 |
+| Collective investment funds at NAV   |     |                   |     |     |         |   |     |         |    |     |       | 1,057 |     | -1 |
+| Real estate investment trusts at NAV |     |                   |     |     |         |   |     |         |    |     |       |    20 |     | -1 |
+| Hedge funds at NAV                   |     |                   |     |     |         |   |     |         |    |     |       |    27 |     | -1 |

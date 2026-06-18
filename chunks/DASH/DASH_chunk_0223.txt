@@ -1,0 +1,29 @@
+[Company: DoorDash, Inc. | Ticker: DASH | Filing: 10-K]
+
+The following table summarizes the preliminary fair value of the assets acquired and liabilities assumed as of the acquisition date (in millions):
+
+|                             |     | June 13, 2025 |       |
+|:----------------------------|:----|:--------------|------:|
+| Current assets              |     | $             |    28 |
+| Intangible assets           |     |               |   365 |
+| Goodwill                    |     |               |   886 |
+| Other non-current assets    |     |               |     2 |
+| Current liabilities         |     |               |  -106 |
+| Deferred tax liability, net |     |               |   -23 |
+| Total                       |     | $             | 1,152 |
+
+The following table sets forth the components of intangible assets acquired (in millions) and their estimated useful lives as of the date of acquisition (in years):
+
+|                                  |     | Estimated Useful Life |     | June 13, 2025 |     |
+|:---------------------------------|:----|----------------------:|:----|:--------------|----:|
+| Existing technology              |     |                     6 |     | $             | 139 |
+| Strategic customer relationships |     |                    14 |     |               | 165 |
+| Other customer relationships     |     |                     7 |     |               |  55 |
+| Trade name                       |     |                     4 |     |               |   6 |
+| Total acquired intangible assets |     |                       |     | $             | 365 |
+
+<div align='center'>94</div>
+
+{94}------------------------------------------------
+
+Existing technology represents the online and mobile SevenRooms platform for reservations, table management, and guest engagement. The customer relationships represent the fair value of the underlying relationships with its customers, including strategic customers such as global hotel chains and casino resorts, and small and mid-size businesses. The estimated fair values of the developed technology and trade name were determined using the relief-from-royalty method of the income approach. The estimated fair values of the customer relationships were determined using the multi-period excess earnings method of the income approach. The Company expects to amortize the fair value of these intangible assets on a straight-line basis over their respective estimated useful lives.

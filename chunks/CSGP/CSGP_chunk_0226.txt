@@ -1,0 +1,16 @@
+[Company: COSTAR GROUP, INC. | Ticker: CSGP | Filing: 10-K]
+
+|                                                | Balance |                                       | Balance Sheet Location | Year Ended December 31, | 2025 |     |     |   | 2024 |     |
+|:-----------------------------------------------|:--------|:--------------------------------------|:-----------------------|:------------------------|-----:|----:|:----|:--|-----:|----:|
+| Operating lease liabilities                    |         |                                       |                        | $                       |  161 |     |     | $ |  139 |     |
+| Less: imputed interest                         |         |                                       |                        |                         |   21 |     |     |   |   18 |     |
+| Present value of lease liabilities             |         |                                       |                        |                         |  140 |     |     |   |  121 |     |
+| Less: current portion of lease liabilities     |         | Lease liabilities                     |                        |                         |   23 |     |     |   |   27 |     |
+| Long-term lease liabilities                    |         | Lease and other long-term liabilities |                        | $                       |  117 |     |     | $ |   94 |     |
+| Weighted-average remaining lease term in years |         |                                       |                        |                         |      | 5.3 |     |   |      | 5.6 |
+| Weighted-average discount rate                 |         |                                       |                        |                         |  4.7 |   % |     |   |  4.4 |   % |
+| ROU Assets                                     |         | Lease right-of-use assets             |                        | $                       |  123 |     |     | $ |  103 |     |
+| Finance lease liabilities                      |         |                                       |                        | $                       |   12 |     |     | $ |   17 |     |
+| Less: imputed interest                         |         |                                       |                        |                         |    1 |     |     |   |    2 |     |
+| Present value of lease liabilities             |         |                                       |                        |                         |   11 |     |     |   |   15 |     |
+| Less: current portion of lease liabilities     |         | Lease liabilities                     |                        |                         |    5 |     |     |   |    5 |     |

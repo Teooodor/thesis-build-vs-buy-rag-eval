@@ -1,0 +1,23 @@
+[Company: T-Mobile US, Inc. | Ticker: TMUS | Filing: 10-K]
+
+Sales of Service Accounts Receivable
+
+Overview of the Transaction
+
+In 2014, we entered into an arrangement to sell certain service accounts receivable on a revolving basis (the “Service Receivable Sale Arrangement”). The maximum funding commitment of the Service Receivable Sale Arrangement is $ 950million, and the facility expires in February 2026. As of both December 31, 2025 and 2024, the Service Receivable Sale Arrangement provided funding of $ 775million. Sales of receivables occur daily and are settled on a monthly basis. The receivables consist of service charges currently due from customers and are short-term in nature.
+
+In connection with the Service Receivable Sale Arrangement, we formed a wholly owned subsidiary, which qualifies as a bankruptcy remote entity, to sell service accounts receivable (the “Service BRE”).
+
+Pursuant to the amended Service Receivable Sale Arrangement, selected receivables are transferred to the Service BRE. The Service BRE then sells the receivables to a non-consolidated and unaffiliated third-party entity over which we do not exercise any level of control and which does not qualify as a VIE.
+
+Variable Interest Entity
+
+We determined that the Service BRE is a VIE, as its equity investment at risk lacks the obligation to absorb a certain portion of expected losses. We have a variable interest in the Service BRE and have determined that we are the primary beneficiary based on our ability to direct the activities that most significantly impact the Service BRE’s economic performance. Those activities include selecting which receivables are transferred into the Service BRE and sold in the Service Receivable Sale Arrangement and funding the Service BRE. Additionally, our equity interest in the Service BRE obligates us to absorb losses and gives us the right to receive benefits from the Service BRE that could potentially be significant to the Service BRE. Accordingly, we include the balances and results of operations of the Service BRE in our consolidated financial statements.
+
+The following table summarizes the carrying amounts and classification of liabilities included on our Consolidated Balance Sheets with respect to the Service BRE:
+
+|                           | (in millions) |   | December 31, 
+         2025 |     |   | December 31, 
+         2024 |
+|:--------------------------|:--------------|:--|-------------:|:----|:--|-------------:|
+| Other current liabilities |               | $ |          306 |     | $ |          328 |

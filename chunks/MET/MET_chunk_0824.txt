@@ -1,0 +1,21 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+The Company determines dividend yield based on historical dividend distributions compared to the price of the underlying Shares as of the valuation date and held constant over the life of the Stock Option.
+
+The Company’s binomial lattice model incorporates the term of the Stock Options, expected exercise behavior and a post-vesting termination rate, or the rate at which vested options are exercised or expire prematurely due to termination of employment. From these factors, the model derives an expected life of the Stock Option. The model’s exercise behavior is a multiple that reflects the ratio of stock price at the time of exercise over the exercise price of the Stock Option at the time the model expects holders to exercise. The model derives the exercise multiple from actual exercise activity. The model determines the post-vesting termination rate from actual exercise experience and expiration activity under the incentive plans.
+
+The following table presents the weighted average assumptions used to estimate the fair value of the unexercised Stock Options using the binomial lattice model. The Company ceased granting Stock Options for periods after 2024.
+
+|                                                          |     | Years Ended December 31, |     |              |
+|                                                          |     |                     2024 |     |         2023 |
+| Dividend yield                                           |     |                    3.01% |     |        2.79% |
+| Risk-free rate of return                                 |     |             5.03% -4.22% |     | 5.02% -3.47% |
+| Expected volatility                                      |     |                   26.36% |     |       25.73% |
+| Exercise multiple                                        |     |                     1.45 |     |         1.45 |
+| Post-vesting termination rate                            |     |                    3.33% |     |        3.47% |
+| Contractual term (years)                                 |     |                       10 |     |           10 |
+| Expected life (years)                                    |     |                        6 |     |            6 |
+| Weighted average exercise price of stock options granted |     |                   $69.16 |     |       $71.73 |
+| Weighted average fair value of stock options granted     |     |                   $17.13 |     |       $17.56 |
+
+The following table presents a summary of Stock Option exercise activity:

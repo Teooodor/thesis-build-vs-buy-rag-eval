@@ -1,0 +1,10 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| Average assets                                                 |                       |   |           336,795 |   |     |   |           323,086 |   |
+| Less: adjustments for deductions from tier 1 capital and other |                       |   |            -8,761 |   |     |   |            -8,332 |   |
+| Adjusted average assets for tier 1 leverage ratio              |                       |   |           328,034 |   |     |   |           314,754 |   |
+| Additional SLR exposure                                        |                       |   |            43,346 |   |     |   |            40,299 |   |
+| Adjustments for deductions of qualifying central bank deposits |                       |   |           -91,545 |   |     |   |           -87,496 |   |
+| Total assets for SLR                                           |                       | $ |           279,835 |   |     | $ |           267,557 |   |
+| Tier 1 leverage ratio(1)                                       |                       |   |               6.1 | % |     |   |               6.1 | % |
+| Supplementary leverage ratio                                   |                       |   |               7.2 |   |     |   |               7.2 |   |

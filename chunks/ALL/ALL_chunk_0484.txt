@@ -1,0 +1,25 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Components of the deferred income tax assets and liabilities 
+ ($ in millions)                                              
+ Deferred tax assets                                          |     | As of December 31, 
+ 2025               |        |     | 2024 |        |
+|:-------------------------------------------------------------|:----|:-------------------|-------:|:----|:-----|-------:|
+| Unearned premium reserves                                    |     | $                  |  1,046 |     | $    |    978 |
+| Discount on loss reserves                                    |     |                    |    312 |     |      |    292 |
+| Net operating loss carryover                                 |     |                    |    222 |     |      |    232 |
+| Accrued compensation                                         |     |                    |    142 |     |      |    131 |
+| Research & development capitalization                        |     |                    |    116 |     |      |    317 |
+| Other postretirement benefits                                |     |                    |      6 |     |      |      7 |
+| Pension                                                      |     |                    |      1 |     |      |      8 |
+| Unrealized net capital losses                                |     |                    |      — |     |      |    209 |
+| Other                                                        |     |                    |    145 |     |      |    185 |
+| Total deferred tax assets before valuation allowance         |     |                    |  1,990 |     |      |  2,359 |
+| Valuation allowance                                          |     |                    |    -68 |     |      |    -69 |
+| Total deferred tax assets after valuation allowance          |     |                    |  1,922 |     |      |  2,290 |
+| Deferred tax liabilities                                     |     |                    |        |     |      |        |
+| DAC                                                          |     |                    | -1,272 |     |      | -1,173 |
+| Investments                                                  |     |                    |   -439 |     |      |   -479 |
+| Depreciable assets                                           |     |                    |   -103 |     |      |   -123 |
+| Unrealized net capital gains                                 |     |                    |    -85 |     |      |      — |
+| Intangible assets                                            |     |                    |    -44 |     |      |    -66 |

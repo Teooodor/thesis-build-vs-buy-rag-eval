@@ -1,0 +1,13 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Loans by Interest Rate Type
+
+|                                    |     | At December 31, 2025 |        |     |                             |         |     | At December 31, 2024 |        |     |                             |         |
+|:-----------------------------------|:----|:---------------------|-------:|:----|:----------------------------|--------:|:----|:---------------------|-------:|:----|:----------------------------|--------:|
+| $ in millions                      |     | Fixed Rate           |        |     | Floating or Adjustable Rate |         |     | Fixed Rate           |        |     | Floating or Adjustable Rate |         |
+| Corporate                          |     | $                    |      1 |     | $                           |  14,478 |     | $                    |      — |     | $                           |  16,071 |
+| Secured lending facilities         |     |                      |    525 |     |                             |  70,440 |     |                      |      — |     |                             |  51,349 |
+| Commercial real estate             |     |                      |    327 |     |                             |   8,032 |     |                      |      — |     |                             |   9,041 |
+| Residential real estate            |     |                      | 32,377 |     |                             |  40,031 |     |                      | 31,014 |     |                             |  35,724 |
+| Securities-based lending and Other |     |                      | 27,681 |     |                             |  85,334 |     |                      | 25,478 |     |                             |  70,542 |
+| Total loans, before ACL            |     | $                    | 60,911 |     | $                           | 218,315 |     | $                    | 56,492 |     | $                           | 182,727 |

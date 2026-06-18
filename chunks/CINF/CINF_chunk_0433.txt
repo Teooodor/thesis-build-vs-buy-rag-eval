@@ -1,0 +1,29 @@
+[Company: CINCINNATI FINANCIAL CORP | Ticker: CINF | Filing: 10-K]
+
+Benefit obligation activity using an actuarial measurement date for our qualified pension plan and SERP at December 31 follows:
+
+| (Dollars in millions)                     
+ Change in projected benefit obligation:   |     | At December 31, 
+ 2025            |     |     | 2024 |     |
+|:------------------------------------------|:----|:----------------|----:|:----|:-----|----:|
+| Benefit obligation, January 1             |     | $               | 258 |     | $    | 263 |
+| Service cost                              |     |                 |   5 |     |      |   6 |
+| Interest cost                             |     |                 |  14 |     |      |  13 |
+| Actuarial loss (gain)                     |     |                 |   7 |     |      |  -9 |
+| Benefits paid                             |     |                 | -21 |     |      | -15 |
+| Projected benefit obligation, December 31 |     | $               | 263 |     | $    | 258 |
+| Change in plan assets:                    |     |                 |     |     |      |     |
+| Fair value of plan assets, January 1      |     | $               | 358 |     | $    | 317 |
+| Actual return on plan assets              |     |                 |  43 |     |      |  56 |
+| Benefits paid                             |     |                 | -21 |     |      | -15 |
+| Fair value of plan assets, December 31    |     | $               | 380 |     | $    | 358 |
+| Funded status, December 31                |     | $               | 117 |     | $    | 100 |
+| Accumulated benefit obligation            |     | $               | 252 |     | $    | 243 |
+
+Our funded status for 2025 compared to 2024 improved primarily due to a positive return on plan assets, offset by increases in the actuarial loss resulting from the difference between actual and expected experience and increases in discount rates.
+
+<div align='center'>Cincinnati Financial Corporation - 2025 10-K - Page 164</div>
+
+{164}------------------------------------------------
+
+A reconciliation follows of the funded status for our qualified plan and SERP at the end of the measurement period to the amounts recognized in the consolidated balance sheets at December 31:

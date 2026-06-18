@@ -1,0 +1,19 @@
+[Company: Otis Worldwide Corp | Ticker: OTIS | Filing: 10-K]
+
+| (dollars in millions)                    |     | 2024          
+ New Equipment |       |     | Service |       |     | Total |        |
+|:-----------------------------------------|:----|:--------------|------:|:----|:--------|------:|:----|:------|-------:|
+| Net sales                                |     | $             | 5,367 |     | $       | 8,894 |     | $     | 14,261 |
+| Costs and expenses:                      |     |               |       |     |         |       |     |       |        |
+| Cost of sales                            |     |               | 4,443 |     |         | 5,533 |     |       |  9,976 |
+| Selling, general and administrative      |     |               |   490 |     |         | 1,144 |     |       |  1,634 |
+| Other including research and development |     |               |   105 |     |         |    32 |     |       |    137 |
+| Total segment operating profit           |     | $             |   329 |     | $       | 2,185 |     |       |  2,514 |
+| Corporate and Unallocated:               |     |               |       |     |         |       |     |       |        |
+| General corporate expenses and other     |     |               |       |     |         |       |     |       |    158 |
+| UpLift restructuring                     |     |               |       |     |         |       |     |       |     31 |
+| Other restructuring                      |     |               |       |     |         |       |     |       |     40 |
+| UpLift transformation costs              |     |               |       |     |         |       |     |       |     65 |
+| Separation-related adjustments           |     |               |       |     |         |       |     |       |    177 |
+| Litigation-related settlement costs      |     |               |       |     |         |       |     |       |     18 |
+| Held for sale impairment                 |     |               |       |     |         |       |     |       |     18 |

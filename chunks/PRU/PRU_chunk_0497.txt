@@ -1,0 +1,26 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+__________
+
+(1) These assets are reported on the Company's Consolidated Statements of Financial Position.
+
+The following table sets forth the carrying amount of the associated liabilities supported by the pledged collateral, as of the dates indicated:
+
+|                                                       |     | December 31,  
+ 2025          
+ (in millions) |        |     | 2024 |        |
+|:------------------------------------------------------|:----|:--------------|-------:|:----|:-----|-------:|
+| Securities sold under agreements to repurchase        |     | $             |  9,598 |     | $    |  6,796 |
+| Cash collateral for loaned securities                 |     |               |  8,700 |     |      |  9,621 |
+| Policyholders’ account balances(1)                    |     |               |  2,501 |     |      |  2,501 |
+| Separate account liabilities                          |     |               |    284 |     |      |    454 |
+| Short-term debt                                       |     |               |      0 |     |      |      1 |
+| Long-term debt                                        |     |               |    184 |     |      |     99 |
+| Other liabilities(2)                                  |     |               |  6,215 |     |      |  4,762 |
+| Total liabilities supported by the pledged collateral |     | $             | 27,482 |     | $    | 24,234 |
+
+__________
+
+(1) Includes funding agreements issued to the Federal Home Loan Bank of New York.
+
+(2) Primarily includes liabilities associated with derivative counterparties.

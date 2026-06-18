@@ -1,0 +1,22 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+#### Defined Benefits
+
+#### (All Registrants)
+Certain of the Registrants and/or their subsidiaries sponsor or participate in certain qualified funded and non-qualified unfunded defined benefit pension plans and both funded and unfunded other postretirement benefit plans. See Notes 1, 7 and 10 to the Financial Statements for additional information about the plans and the accounting for defined benefits.
+
+A summary of plan sponsors by Registrant and whether a Registrant or its subsidiaries sponsor (S) or participate in and receives allocations (P) from those plans is shown in the table below.
+
+| Plan Sponsor |     | PPL |     | PPL Electric |     | LG&E |     | KU |
+| PPL Services |     | S   |     | P            |     |      |     |    |
+| LKE          |     |     |     |              |     | P    |     | P  |
+
+<div align='center'>61</div>
+
+{75}------------------------------------------------
+
+Management makes certain assumptions regarding the valuation of benefit obligations and the performance of plan assets. As such, annual net periodic defined benefit costs are recorded in current earnings or regulatory assets and liabilities based on estimated results. Any differences between actual and estimated results are recorded in AOCI or, in the case of PPL Electric, LG&E and KU, regulatory assets and liabilities for amounts that are expected to be recovered through regulated customer rates. These amounts in AOCI or regulatory assets and liabilities are amortized to income over future periods. The significant assumptions are:
+
+• Discount Rate - In selecting the discount rates for defined benefit plans, the plan sponsors start with a cash flow analysis of the expected benefit payment stream for their plans. The plan-specific cash flows are matched against the coupons and expected maturity values of Aa-rated non-callable (or callable with make-whole provisions) bonds that could be purchased for a hypothetical settlement portfolio. The plan sponsors then use the single discount rate derived from matching the discounted benefit payment stream to the market value of the selected bond portfolio.
+
+• Expected Return on Plan Assets - The expected long-term rates of return for pension and other postretirement benefits are based on management's projections using a best-estimate of expected returns, volatilities and correlations for each asset class. Each plan's specific current and expected asset allocations are also considered in developing a reasonable return assumption.

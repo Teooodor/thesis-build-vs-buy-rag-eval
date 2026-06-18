@@ -1,0 +1,31 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+__________________
+
+nm - not meaningful
+
+(1) Fiat and payment stablecoin collateral held are recognized within Cash and cash equivalents in the Consolidated Balance Sheets. Cost basis and units are not required disclosure and are therefore labeled N/A.
+
+(2) Includes various other crypto asset balances, none of which individually represented more than 5% of the fair value of total Crypto assets held as collateral.
+
+The following table provides a reconciliation of Crypto assets held as collateral (in thousands):
+
+|                     |     | Year Ended December 31, |       2025 |     |   |       2024 |
+|:--------------------|:----|:------------------------|-----------:|:----|:--|-----------:|
+| Beginning balance   |     | $                       |    767,484 |     | $ |    354,008 |
+| Collateral received |     |                         |  3,117,616 |     |   |  3,030,311 |
+| Collateral returned |     |                         | -2,755,431 |     |   | -2,759,660 |
+| Gains               |     |                         |      1,338 |     |   |    175,480 |
+| Losses              |     |                         |   -308,180 |     |   |    -32,655 |
+| Ending balance      |     | $                       |    822,827 |     | $ |    767,484 |
+
+No cumulative realized gains or losses occurred during the period presented as no Crypto assets held as collateral were sold or rehypothecated.
+
+<div align='center'>137</div>
+
+{138}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+The following table summarizes collateral pledged by customers in financing arrangements with the Company, which the Company has not recognized as collateral nor as an obligation to return the collateral (in thousands):

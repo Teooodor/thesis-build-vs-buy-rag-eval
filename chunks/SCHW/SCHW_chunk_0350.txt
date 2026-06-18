@@ -1,0 +1,22 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+| December 31,                                                                 |     | 2025 |        |     | 2024 |        |
+|:-----------------------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Deferred tax assets:                                                         |     |      |        |     |      |        |
+| Net unrealized loss on available for sale securities                         |     | $    |  3,429 |     | $    |  4,635 |
+| Employee compensation, severance, and benefits                               |     |      |    268 |     |      |    265 |
+| Operating lease liabilities                                                  |     |      |    222 |     |      |    200 |
+| Section 174 capitalization associated with internal-use software development |     |      |     59 |     |      |    458 |
+| Net operating loss carryforwards                                             |     |      |     21 |     |      |     13 |
+| Other                                                                        |     |      |    195 |     |      |    222 |
+| Total deferred tax assets                                                    |     |      |  4,194 |     |      |  5,793 |
+| Valuation allowance                                                          |     |      |    -27 |     |      |    -20 |
+| Deferred tax assets — net of valuation allowance                             |     |      |  4,167 |     |      |  5,773 |
+| Deferred tax liabilities:                                                    |     |      |        |     |      |        |
+| Amortization of acquired intangible assets                                   |     |      | -1,657 |     |      | -1,710 |
+| Operating lease ROU assets                                                   |     |      |   -175 |     |      |   -146 |
+| Capitalized internal-use software development costs                          |     |      |   -141 |     |      |   -167 |
+| Capitalized contract costs                                                   |     |      |   -138 |     |      |   -116 |
+| Other                                                                        |     |      |    -87 |     |      |   -107 |
+| Total deferred tax liabilities                                               |     |      | -2,198 |     |      | -2,246 |
+| Deferred tax assets (liabilities) — net(1)                                   |     | $    |  1,969 |     | $    |  3,527 |

@@ -1,0 +1,14 @@
+[Company: PACCAR INC | Ticker: PCAR | Filing: 10-K]
+
+| Balance at January 1, 2024            |     | DERIVATIVE 
+ CONTRACTS  |  (11.0 | ) |     | MARKETABLE 
+ DEBT       
+ SECURITIES | (13.9 | ) |     | PENSION 
+ PLANS   | (110.3 | ) |     | FOREIGN     
+ CURRENCY    
+ TRANSLATION | (558.7   | ) |     | TOTAL | (693.9   | ) |
+|:--------------------------------------|:----|:-----------|-------:|:--|:----|:-----------|------:|:--|:----|:--------|-------:|:--|:----|:------------|:---------|:--|:----|:------|:---------|:--|
+| Recorded into AOCI                    |     |            |  204.2 |   |     |            |  15.5 |   |     |         |  173.1 |   |     |             | (656.1   | ) |     |       | (263.3   | ) |
+| Reclassified out of AOCI              |     |            | (160.7 | ) |     |            |  (2.3 | ) |     |         |    6.9 |   |     |             |          |   |     |       | (156.1   | ) |
+| Net other comprehensive income (loss) |     |            |   43.5 |   |     |            |  13.2 |   |     |         |  180.0 |   |     |             | (656.1   | ) |     |       | (419.4   | ) |
+| Balance at December 31, 2024          |     | $          |   32.5 |   |     | $          |   (.7 | ) |     | $       |   69.7 |   |     | $           | (1,214.8 | ) |     | $     | (1,113.3 | ) |

@@ -1,0 +1,14 @@
+[Company: WELLTOWER INC. | Ticker: WELL | Filing: 10-K]
+
+Grant-date fair value was measured for multiple potential outcomes using a Monte Carlo simulation model. The model incorporates assumptions related to expected volatility, risk-free interest rates, dividend yield, correlations among Welltower’s stock and relevant indices, expected share issuances, transfer restrictions, and discounts for lack of marketability and liquidity risk. Separate grant-date fair values were estimated for multiple potential outcomes, including scenarios reflecting continued employment and extended transfer restrictions. Compensation cost recognized on the grant date reflects the award’s fair value assuming subsequent service provided by the grantee is insufficient to earn the relief of redemption and transferability restrictions prior to the Extended Redemption Date. Incremental compensation cost is recognized over the ten-yearperiod during which the related service conditions affecting restrictions on redemption and transferability and market-condition removal are satisfied. During the year ended December 31, 2025, we recognized $ 1,408,672,000in stock compensation expense related to the LTIP Units granted under the Ten Year Program. As of December 31, 2025, there was $ 269,510,000of total unrecognized compensation expense related to the LTIP Units granted under the Ten Year Program that is expected to be recognized through 2035 over a weighted average period of four years.
+
+The following table summarizes key assumptions and estimated grant-date award values used in the Monte Carlo valuation of LTIP Units granted under the Ten Year Program:
+
+|                                                   |     | Executive       |     | Key Employee     |
+| Dividend yield                                    |     | 2.50%           |     | 2.50%            |
+| Estimated volatility over the life of the plan(1) |     | 24.10% -31.00%  |     | 24.50% -31.50%   |
+| Risk free rate                                    |     | 3.45% -4.54%    |     | 3.61% -4.78%     |
+| Discount for lack of marketability                |     | 12.50% -27.00%  |     | 12.50% -27.50%   |
+| Estimated grant date award value                  |     | $98.98- $175.21 |     | $134.57- $200.35 |
+
+(1) Estimated volatility over the life of the plan is using 50% historical volatility and 50% implied volatility.

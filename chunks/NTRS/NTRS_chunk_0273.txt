@@ -1,0 +1,21 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+#### Trading Market Risk
+Within Market Risk, trading risk primarily originates from the provision of foreign exchange, interest rate derivatives, and securities brokerage services to clients; additional exposure also derives from Treasury foreign exchange activities. Securities holdings are restricted, resulting in trading risks that are de minimis. From a regulatory capital perspective, trading risk further encompasses foreign currency balances associated with business operations.
+
+#### Trading Book Composition and Risk Drivers
+Northern Trust’s trading book is composed of positions arising from activity in five business areas: Global Foreign Exchange (GFX), Treasury foreign exchange (TFX); Interest rate derivative (IRD) trades; Northern Trust Securities Inc. (NTSI) inventory; and foreign currency balances (FCBs) accrued on the balance sheet.
+
+| 2025 ANNUAL REPORT | NORTHERN TRUST CORPORATION83 |
+
+{88}------------------------------------------------
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+GFX desks execute foreign exchange transactions for client accommodation purposes and mitigate most of the exposure via offsetting trades. In addition, Northern Trust’s Treasury department executes foreign exchange transactions (TFX) to manage balance sheet flows. Starting in the fourth quarter of 2025, TFX risk measures are computed separately from those of GFX. For both GFX and TFX, the risk system applies FX and interest rate (IR) drivers to produce VaR for regulatory capital.
+
+Northern Trust’s Treasury Department also executes IRD trades for client accommodation purposes and mitigates the exposure via offsetting trades. The risk system applies IR and volatility drivers to produce VaR and Stress VaR for regulatory capital.
+
+FCBs arise not from executing trades but rather in the course of regular business operations, from non-U.S.-dollar-denominated revenues and expenses accruing onto the Corporation’s balance sheet. The risk system applies FX drivers to produce VaR for regulatory capital.
+
+NTSI, a brokerage subsidiary of the Corporation, executes fixed-income securities trades directly for client accounts. A small inventory of securities remains held in inventory overnight. This portfolio exposure is de minimis, and VaR calculations are not required. The valuation of the securities serves as the basis for calculating regulatory capital.

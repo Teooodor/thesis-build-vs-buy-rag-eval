@@ -1,0 +1,21 @@
+[Company: IDEXX LABORATORIES INC /DE | Ticker: IDXX | Filing: 10-K]
+
+<div align='center'>F-47</div>
+
+{111}------------------------------------------------
+
+| (in thousands)                                                                                              |     |                              |     | Hedging Liabilities | December 31, 2025 |     |   | December 31, 2024 |
+|:------------------------------------------------------------------------------------------------------------|:----|:-----------------------------|:----|:--------------------|------------------:|:----|:--|------------------:|
+| Derivatives and non-derivatives designated as hedging instruments                                           |     | Balance Sheet Classification |     |                     |                   |     |   |                   |
+| Foreign currency exchange contracts                                                                         |     | Accrued liabilities          |     | $                   |             6,661 |     | $ |                 — |
+| Cross currency swaps                                                                                        |     | Other long-term liabilities  |     |                     |            13,270 |     |   |                33 |
+| Interest rate swap contract                                                                                 |     | Other long-term liabilities  |     |                     |               446 |     |   |                 — |
+| Total derivative instruments presented as cash flow hedges on the balance sheet                             |     |                              |     |                     |            20,377 |     |   |                33 |
+| Non-derivative foreign currency denominated debt designated as net investment hedge on the balance sheet(1) |     | Long-term debt               |     |                     |                 — |     |   |            92,803 |
+| Total hedging instruments presented on the balance sheet                                                    |     |                              |     |                     |            20,377 |     |   |            92,836 |
+| Gross amounts subject to master netting arrangements not offset on the balance sheet                        |     |                              |     |                     |            -1,941 |     |   |                 — |
+| Net amount                                                                                                  |     |                              |     | $                   |            18,436 |     | $ |            92,836 |
+
+(1) Amounts represent reported carrying amounts of our foreign currency denominated debt. Refer to “Note 18. Fair Value Measurements” for information regarding the fair value of our long-term debt.
+
+#### NOTE 20.

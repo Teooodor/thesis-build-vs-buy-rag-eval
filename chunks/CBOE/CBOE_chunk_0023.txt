@@ -1,0 +1,20 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+• options strategy benchmark indices, such as the Cboe BuyWrite, PutWrite, and Collar indices based on the S&P 500 and Russell 2000 and BuyWrite indices based on other broad-based market indices.
+
+In addition to any transaction fee revenue generated from trading of products based on these indices on Cboe exchanges, we distribute these indices through the Cboe Global Indices Feed (“CGIF”) data subscription service and a third-party cloud-native data platform and, together with index providers with whom we have strategic relationships, we license proprietary indices for third parties to use to create third-party indices and products. Accordingly, we generate revenue from proprietary indices by distributing them for reference purposes, using them as the basis for proprietary products and licensing them for use for third-party indices and products.
+
+<div align='center'>10</div>
+
+{10}------------------------------------------------
+
+#### Cboe Data Vantage
+The Cboe Data Vantage business provides an offering of market data and information solutions products across multiple asset classes and geographic regions that are designed to suit our customers’ diverse needs. The Cboe Data Vantage business consists of three product groups:
+
+• Market Data and Access Services. Data products include real-time depth of book quotation information, auction and complex option information, top of book quotes and trades, last sale information, and consolidated equity feeds. Our market data offerings include proprietary data derived from our derivatives and cash and spot markets as well as data relating to Cboe’s proprietary products, such as VIX futures. In addition to market data, access services include all access and capacity products including connectivity, terminal and other equipment rights, maintenance services, trading floor space, permits for the opportunity to trade, and telecommunications services.
+
+• Cboe Global Indices. Services include index creation, calculation, licensing, and data dissemination (including indicative net asset values). See above for additional information regarding our proprietary indices.
+
+• Risk and Market Analytics. Services include analytics and historical data with a focus on data and market analytics, front-end platforms, including Cboe Silexx, LiveVol Pro, FT Options and Trade Alert, and connectivity services, including FIX Order Routing, Trade Drop Copy Network, CAT reporting, and broker connectivity.
+
+We provide data services to market participants globally through a number of distribution channels including direct, via our vendor partners and Cboe Global Cloud, which is our global cloud data distribution service.

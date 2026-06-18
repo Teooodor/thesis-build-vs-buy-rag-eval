@@ -1,0 +1,24 @@
+[Company: Eaton Corp plc | Ticker: ETN | Filing: 10-K]
+
+|                                  | (In millions) | Income (loss) before income taxes |  2025 |     |   |  2024 |     |   |  2023 |
+|:---------------------------------|:--------------|:----------------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Ireland                          |               | $                                 |   188 |     | $ |   183 |     | $ |    -3 |
+| Foreign                          |               |                                   | 4,744 |     |   | 4,383 |     |   | 3,830 |
+| Total income before income taxes |               | $                                 | 4,932 |     | $ | 4,566 |     | $ | 3,827 |
+
+| (In millions)                               
+ Current                                     |     | Income tax expense (benefit) 
+ 2025                         |     |     | 2024 |      |     | 2023 |      |
+|:--------------------------------------------|:----|:-----------------------------|----:|:----|:-----|-----:|:----|:-----|-----:|
+| Ireland                                     |     | $                            |  85 |     | $    |  128 |     | $    |   42 |
+| Foreign                                     |     |                              | 711 |     |      |  794 |     |      |  744 |
+| Total current income tax expense            |     |                              | 796 |     |      |  922 |     |      |  786 |
+| Deferred                                    |     |                              |     |     |      |      |     |      |      |
+| Ireland                                     |     |                              |  -3 |     |      |  -16 |     |      |    1 |
+| Foreign                                     |     |                              |  48 |     |      | -138 |     |      | -183 |
+| Total deferred income tax expense (benefit) |     |                              |  45 |     |      | -154 |     |      | -182 |
+| Total income tax expense                    |     | $                            | 841 |     | $    |  768 |     | $    |  604 |
+
+<div align='center'>58</div>
+
+{60}------------------------------------------------

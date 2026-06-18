@@ -1,0 +1,20 @@
+[Company: TEXAS INSTRUMENTS INC | Ticker: TXN | Filing: 10-K]
+
+Our Consolidated Statements of Comprehensive Income include items that have been recognized within net income in 2025, 2024 and 2023. The table below details where these transactions are recorded in our Consolidated Statements of Income.
+
+| Net actuarial losses of defined benefit plans:          |     | For Years Ended December 31, 
+ 2025                         |    |     | 2024 |    |     | 2023 |    |     | Impact to Related Statement of Income Lines       |
+|:--------------------------------------------------------|:----|:-----------------------------|---:|:----|:-----|---:|:----|:-----|---:|:----|:--------------------------------------------------|
+| Recognized net actuarial loss and settlement losses (a) |     | $                            | 18 |     | $    | 13 |     | $    | 20 |     | Decrease to OI&E                                  |
+| Tax effect                                              |     |                              | -4 |     |      | -3 |     |      | -5 |     | Decrease to provision for income taxes            |
+| Recognized within net income, net of taxes              |     | $                            | 14 |     | $    | 10 |     | $    | 15 |     | Decrease to net income                            |
+| Prior service cost (credit) of defined benefit plans:   |     |                              |    |     |      |    |     |      |    |     |                                                   |
+| Amortization of prior service cost (credit) (a)         |     | $                            |  1 |     | $    |  1 |     | $    |  1 |     | Decrease (increase) to OI&E                       |
+| Tax effect                                              |     |                              |  — |     |      |  — |     |      |  — |     | (Decrease) increase to provision for income taxes |
+| Recognized within net income, net of taxes              |     | $                            |  1 |     | $    |  1 |     | $    |  1 |     | Decrease (increase) to net income                 |
+
+(a) Detailed in Note 7
+
+12. Subsequent event
+
+Acquisition of Silicon Labs

@@ -1,0 +1,20 @@
+[Company: Fortive Corp | Ticker: FTV | Filing: 10-K]
+
+| Deferred Tax Assets:                   |     | 2025 |        |     | 2024 |        |
+|:---------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Operating lease liabilities            |     | $    |   23.8 |     | $    |   22.5 |
+| Inventories                            |     |      |    8.0 |     |      |    6.9 |
+| Pension benefits                       |     |      |   21.6 |     |      |   19.4 |
+| Stock-based compensation expense       |     |      |   31.8 |     |      |   31.2 |
+| Capitalized expenses                   |     |      |  114.7 |     |      |  138.5 |
+| Tax credit and loss carryforwards      |     |      |  383.4 |     |      |  388.7 |
+| Accruals, prepayments, and other       |     |      |   99.7 |     |      |    1.4 |
+| Valuation allowances                   |     |      | -267.9 |     |      | -270.9 |
+| Total deferred tax assets              |     | $    |  415.1 |     | $    |  337.7 |
+| Deferred Tax Liabilities:              |     |      |        |     |      |        |
+| Property, plant and equipment          |     | $    |  -18.0 |     | $    |  -17.2 |
+| Operating lease right-of-use assets    |     |      |  -22.3 |     |      |  -20.6 |
+| Insurance, including self-insurance    |     |      | -122.3 |     |      | -126.6 |
+| Goodwill, other intangibles, and other |     |      | -589.6 |     |      | -613.4 |
+| Total deferred tax liabilities         |     |      | -752.2 |     |      | -777.8 |
+| Net deferred tax liability             |     | $    | -337.1 |     | $    | -440.1 |

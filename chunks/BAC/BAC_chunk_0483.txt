@@ -1,0 +1,20 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Additional Collateral Required to be Posted and Derivative Liabilities Subject to Unilateral Termination Upon Downgrade 
+ at December 31, 2025                                                                                                    |     |             |     |     |             |       |
+|:------------------------------------------------------------------------------------------------------------------------|:----|:------------|----:|:----|:------------|------:|
+| (Dollars in millions)                                                                                                   |     | One         
+ Incremental 
+ Notch       |     |     | Second      
+ Incremental 
+ Notch       |       |
+| Additional collateral required to be posted upon downgrade                                                              |     |             |     |     |             |       |
+| Bank of America Corporation                                                                                             |     | $           | 146 |     | $           | 1,057 |
+| Bank of America, N.A. and subsidiaries(1)                                                                               |     |             |  66 |     |             |   911 |
+| Derivative liabilities subject to unilateral termination upon downgrade                                                 |     |             |     |     |             |       |
+| Derivative liabilities                                                                                                  |     | $           |  14 |     | $           |   131 |
+| Collateral posted                                                                                                       |     |             |   3 |     |             |   104 |
+
+(1) Included in Bank of America Corporation collateral requirements in this table.
+
+Valuation Adjustments on Derivatives The Corporation records credit risk valuation adjustments on derivatives in order to properly reflect the credit quality of the counterparties and its own credit quality. The Corporation calculates valuation adjustments on derivatives based on a modeled expected exposure that incorporates current market risk factors. The exposure also takes into consideration credit mitigants such as enforceable master netting agreements and collateral. CDS spread data is used to estimate the default probabilities and severities that are applied to the exposures. Where no observable credit default data is available for counterparties, the Corporation uses proxies and other market data to estimate default probabilities and severity.

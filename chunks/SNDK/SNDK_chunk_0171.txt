@@ -1,0 +1,15 @@
+[Company: Sandisk Corp | Ticker: SNDK | Filing: 10-K]
+
+|                                                               |     | June 28, 2024 |    |     |         |     |     |         |   |     |       |     |
+|:--------------------------------------------------------------|:----|:--------------|---:|:----|:--------|----:|:----|:--------|:--|:----|:------|----:|
+|                                                               |     | Level 1       |    |     | Level 2 |     |     | Level 3 |   |     | Total |     |
+|                                                               |     | -in millions  |    |     |         |     |     |         |   |     |       |     |
+| Assets:                                                       |     |               |    |     |         |     |     |         |   |     |       |     |
+| Cash equivalents - Money market funds                         |     | $             | 28 |     | $       |   — |     | $       | — |     | $     |  28 |
+| Foreign exchange contracts (included in Other current assets) |     |               |  — |     |         |   7 |     |         | — |     |       |   7 |
+| Total assets at fair value                                    |     | $             | 28 |     | $       |   7 |     | $       | — |     | $     |  35 |
+| Liabilities:                                                  |     |               |    |     |         |     |     |         |   |     |       |     |
+| Foreign exchange contracts (included in Accrued expenses)     |     | $             |  — |     | $       | 179 |     | $       | — |     | $     | 179 |
+| Total liabilities at fair value                               |     | $             |  — |     | $       | 179 |     | $       | — |     | $     | 179 |
+
+Money Market Funds . The Company’s money market funds are funds invested in U.S. Treasury and U.S. Government agency securities. Money market funds are valued based on quoted market prices.

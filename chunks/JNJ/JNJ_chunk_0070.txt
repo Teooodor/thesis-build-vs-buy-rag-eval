@@ -1,0 +1,17 @@
+[Company: JOHNSON & JOHNSON | Ticker: JNJ | Filing: 10-K]
+
+| Product Name                              
+ (Chemical Name)                           |     | Indication                                                                                |     | US       
+ Approval |     | EU       
+ Approval |     | US     
+ Filing |     | EU     
+ Filing |
+| AKEEGA (niraparib/abiraterone)            |     | Treatment of patients with M1 Metastatic Castration-Sensitive Prostate Cancer (AMPLITUDE) |     | •        |     |          |     |        |     | •      |
+| CAPLYTA (lumateperone)                    |     | Adjunctive treatment for Major Depressive Disorder                                        |     | •        |     |          |     |        |     |        |
+| DARZALEX (daratumumab)                    |     | Treatment for frontline multiple myeloma transplant ineligible (CEPHEUS)                  |     |          |     | •        |     | •      |     |        |
+| DARZALEX (daratumumab)                    |     | Treatment as subcutaneous monotherapy for high-risk smoldering multiple myeloma (AQUILA)  |     | •        |     | •        |     |        |     |        |
+| ICOTYDE (icotrokinra)                     |     | Treatment for Psoriasis (ICONIC)                                                          |     |          |     |          |     | •      |     | •      |
+| INLEXZO (gemcitabine intravesical system) |     | Treatment for non muscle invasive bladder cancer (SunRISe-1)                              |     | •        |     |          |     |        |     |        |
+| IMAAVY (nipocalimab)                      |     | Treatment for Generalized Myasthenia Gravis (Vivacity MG3)                                |     | •        |     | •        |     |        |     |        |
+| IMAAVY (nipocalimab)                      |     | Treatment for Generalized Myasthenia Gravis Pediatrics (VIBRANCE MG)                      |     | •        |     |          |     |        |     |        |
+| IMBRUVICA (ibrutinib)                     |     | Treatment for frontline MCL (Triangle)                                                    |     |          |     | •        |     |        |     |        |

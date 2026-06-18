@@ -1,0 +1,3 @@
+[Company: GENERAL ELECTRIC CO | Ticker: GE | Filing: 10-K]
+
+Key assumptions used in the Black-Scholes valuation for stock options include: risk free rates of 4.1%, 4.6%, and 4.2%, dividend yields of 0.7%, 0.7%, and 0.4%, expected volatility of 36%, 36%, and 36%, expected lives of 6.1years, 6.1years, and 6.8years, and strike prices of $ 202.16, $ 160.51, and $ 88.15for 2025, 2024 and 2023, respectively.

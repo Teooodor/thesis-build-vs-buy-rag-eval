@@ -1,0 +1,26 @@
+[Company: Johnson Controls International plc | Ticker: JCI | Filing: 10-K]
+
+The Company selectively hedges anticipated transactions that are subject to commodity price risk, primarily using commodity hedge contracts, to minimize overall price risk associated with the Company's purchases of copper and aluminum in cases where commodity price risk cannot be naturally offset or hedged through supply base fixed price contracts. Commodity risks are systematically managed pursuant to policy guidelines. The maturities of the commodity hedge contracts coincide with the expected purchase of the commodities.
+
+Under ASC 815, "Derivatives and Hedging," cash flow hedge gains or losses due to changes in fair value are initially recorded as a component of accumulated other comprehensive income ("AOCI") and are subsequently reclassified into earnings when the hedged transactions occur and affect earnings. These contracts were highly effective in hedging the variability in future cash flows attributable to changes in currency exchange rates and commodity prices during the years ended September 30, 2025 and 2024.
+
+The Company had the following outstanding contracts to hedge forecasted commodity purchases (in metric tons):
+
+|           |     | Volume Outstanding as of September 30, |       |     |      |       |
+| Commodity |     |                                   2025 |       |     | 2024 |       |
+| Copper    |     |                                        | 1,950 |     |      | 2,676 |
+| Aluminum  |     |                                        |   703 |     |      | 2,450 |
+
+The Company may enter into forward-starting interest rate swaps in conjunction with anticipated note issuances to manage exposure to interest rate changes. The forward-starting interest swaps are terminated when the anticipated notes are issued.
+
+<div align='center'>77</div>
+
+{77}------------------------------------------------
+
+During fiscal 2024, the Company terminated $ 600million of forward-starting interest rate swaps related to an anticipated note issuance that was no longer highly likely to occur. Accumulated amounts previously recorded in AOCI were not material and were recognized as net financing charges in the consolidated statements of income when the swaps were terminated.
+
+Net Investment Hedges
+
+The Company may enter into cross-currency interest rate swaps and foreign currency denominated debt obligations to selectively hedge portions of its net investment in non-U.S. subsidiaries. The currency effects of the cross-currency interest rate swaps and debt obligations are reflected in the AOCI account within shareholders’equity attributable to Johnson Controls ordinary shareholders where they offset gains and losses recorded on the Company’s net investments globally.
+
+The following table summarizes net investment hedges (in billions):

@@ -1,0 +1,8 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+|                     |     | December 31, 2024 |     |     |                        |      |     |                      |     |                                 |     |       |        |     |   |     |   |       |        |     |                  |       |        |
+|:--------------------|:----|:------------------|----:|:----|:-----------------------|-----:|:----|:---------------------|:----|:--------------------------------|:----|:------|-------:|:----|:--|:----|:--|------:|:-------|:----|:-----------------|------:|:-------|
+| Commodity Contracts |     | Derivative Assets |     |     | Derivative Liabilities |      |     | Valuation Techniques |     | Unobservable Input              |     | Range |        |     |   |     |   |       |        |     | Weighted Average |       |        |
+|                     |     | -In millions      |     |     |                        |      |     |                      |     |                                 |     |       |        |     |   |     |   |       |        |     |                  |       |        |
+| Natural Gas         |     | $                 | 105 |     | $                      | -123 |     | Discounted Cash Flow |     | Forward basis price (per MMBtu) |     | $     |  -1.24 |     | — |     | $ |  9.96 | /MMBtu |     | $                | -0.05 | /MMBtu |
+| Electricity         |     | $                 |  51 |     | $                      |  -27 |     | Discounted Cash Flow |     | Forward basis price (per MWh)   |     | $     | -16.34 |     | — |     | $ | 17.28 | /MWh   |     | $                | -2.74 | /MWh   |

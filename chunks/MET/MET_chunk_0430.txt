@@ -1,0 +1,13 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Effect of changes in discount rate assumptions                         |     |                          |     33 |          |     |      |    -93 |          |     |      |    121 |          |
+| Balance at December 31, at current discount rate at balance sheet date |     | $                        |  5,548 |          |     | $    |  5,475 |          |     | $    |  5,687 |          |
+| Present Value of Expected FPBs                                         |     |                          |        |          |     |      |        |          |     |      |        |          |
+| Balance at January 1, at current discount rate at balance sheet date   |     | $                        | 20,012 |          |     | $    | 20,927 |          |     | $    | 19,619 |          |
+| Balance at January 1, at original discount rate                        |     | $                        | 21,024 |          |     | $    | 20,494 |          |     | $    | 20,165 |          |
+| Effect of changes in cash flow assumptions                             |     |                          |     66 |          |     |      |    205 |          |     |      |   -190 |          |
+| Effect of actual variances from expected experience                    |     |                          |    213 |          |     |      |     84 |          |     |      |    223 |          |
+| Adjusted balance                                                       |     |                          | 21,303 |          |     |      | 20,783 |          |     |      | 20,198 |          |
+| Interest accrual                                                       |     |                          |  1,115 |          |     |      |  1,089 |          |     |      |  1,070 |          |
+| Benefit payments                                                       |     |                          |   -928 |          |     |      |   -848 |          |     |      |   -774 |          |
+| Balance at December 31, at original discount rate                      |     |                          | 21,490 |          |     |      | 21,024 |          |     |      | 20,494 |          |

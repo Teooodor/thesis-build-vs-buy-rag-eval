@@ -1,0 +1,35 @@
+[Company: DOMINION ENERGY, INC | Ticker: D | Filing: 10-K]
+
+The inputs and assumptions used in measuring fair value include the following:
+
+|                        |     | Derivative Contracts |     |               |     |                                |     |             |
+| Inputs and assumptions |     | Commodity            |     | Interest Rate |     | Foreign Currency Exchange Rate |     | Investments |
+| Forward commodity      
+ prices                 |     | X                    |     |               |     |                                |     |             |
+| Transaction prices     |     | X                    |     |               |     |                                |     |             |
+| Price volatility       |     | X                    |     |               |     |                                |     |             |
+| Price correlation      |     | X                    |     |               |     |                                |     |             |
+| Volumes                |     | X                    |     |               |     |                                |     |             |
+| Commodity location     |     | X                    |     |               |     |                                |     |             |
+| Interest rate curves   |     |                      |     | X             |     |                                |     |             |
+| Foreign currency       
+ forward exchange       
+ rates                  |     |                      |     |               |     | X                              |     |             |
+| Quoted securities      
+ prices and indices     |     |                      |     |               |     |                                |     | X           |
+| Securities trading     
+ information            
+ including volume       
+ and restrictions       |     |                      |     |               |     |                                |     | X           |
+| Maturity               |     |                      |     |               |     |                                |     | X           |
+| Interest rates         |     | X                    |     |               |     | X                              |     | X           |
+| Credit quality of      
+ counterparties         
+ and the Companies      |     | X                    |     | X             |     | X                              |     | X           |
+| Credit enhancements    |     | X                    |     | X             |     |                                |     |             |
+| Notional value         |     |                      |     | X             |     | X                              |     |             |
+| Time value             |     | X                    |     | X             |     | X                              |     |             |
+
+Levels
+
+The Companies also utilize the following fair value hierarchy, which prioritizes the inputs to valuation techniques used to measure fair value into three broad levels:

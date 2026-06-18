@@ -1,0 +1,20 @@
+[Company: HERSHEY CO | Ticker: HSY | Filing: 10-K]
+
+| For the years ended December 31,             |     | 2025 |         |   |     | 2024 |         |   |     | 2023 |         |   |
+|:---------------------------------------------|:----|:-----|--------:|:--|:----|:-----|--------:|:--|:----|:-----|--------:|:--|
+| Units granted                                |     |      | 665,478 |   |     |      | 392,046 |   |     |      | 341,374 |   |
+| Weighted-average fair value at date of grant |     | $    |  169.55 |   |     | $    |  194.43 |   |     | $    |  241.41 |   |
+| Monte Carlo simulation assumptions:          |     |      |         |   |     |      |         |   |     |      |         |   |
+| Estimated values                             |     | $    |  110.81 |   |     | $    |   84.13 |   |     | $    |  118.90 |   |
+| Dividend yields                              |     |      |     3.2 | % |     |      |     2.8 | % |     |      |     1.7 | % |
+| Expected volatility                          |     |      |    22.2 | % |     |      |    18.5 | % |     |      |    19.2 | % |
+
+• “Estimated values” means the fair value for the market-based total shareholder return component of each PSU at the date of grant using a Monte Carlo simulation model;
+
+• “Dividend yields” means the sum of dividends declared for the four most recently quarterly periods, divided by the average price of our Common Stock for the comparable periods;
+
+• “Expected volatility” means the historical volatility of our Common Stock over the expected term of each grant.
+
+The fair value of shares vested totaled $ 58,635, $ 96,946and $ 106,243in 2025, 2024 and 2023, respectively.
+
+Deferred PSUs, deferred RSUs, and deferred stock units representing directors’ fees totaled 241,384units as of December 31, 2025. Each unit is equivalent to oneshare of the Company’s Common Stock.

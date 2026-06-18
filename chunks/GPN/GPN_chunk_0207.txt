@@ -1,0 +1,18 @@
+[Company: GLOBAL PAYMENTS INC | Ticker: GPN | Filing: 10-K]
+
+|                                           |     | Balance Sheet Location                   |     | December 31, 2025 |         |     | December 31, 2024 |         |
+|:------------------------------------------|:----|:-----------------------------------------|:----|:------------------|--------:|:----|:------------------|--------:|
+|                                           |     |                                          |     | -in thousands     |         |     |                   |         |
+| Assets:                                   |     |                                          |     |                   |         |     |                   |         |
+| Operating lease right-of-use assets:      |     |                                          |     |                   |         |     |                   |         |
+| Real estate                               |     | Other noncurrent assets                  |     | $                 | 250,323 |     | $                 | 247,386 |
+| Other                                     |     | Other noncurrent assets                  |     |                   |      32 |     |                   |     116 |
+| Total operating lease right-of-use-assets |     |                                          |     | $                 | 250,355 |     | $                 | 247,502 |
+| Finance lease right-of-use assets:        |     |                                          |     |                   |         |     |                   |         |
+| Computer equipment                        |     | Property and equipment, net              |     | $                 |     259 |     | $                 |     244 |
+| Other equipment                           |     | Property and equipment, net              |     |                   |  90,174 |     |                   |  52,365 |
+|                                           |     |                                          |     |                   |  90,433 |     |                   |  52,609 |
+| Less accumulated depreciation:            |     |                                          |     |                   |         |     |                   |         |
+| Computer equipment                        |     | Property and equipment, net              |     |                   |    -212 |     |                   |     -87 |
+| Other equipment                           |     | Property and equipment, net              |     |                   | -53,847 |     |                   | -39,021 |
+| Total accumulated depreciation            |     |                                          |     |                   | -54,059 |     |                   | -39,108 |

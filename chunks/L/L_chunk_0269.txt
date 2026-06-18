@@ -1,0 +1,14 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+| December 31, 2025                                 |     | Level 1 |       |     | Level 2 |        |     | Level 3 |       |     | Total |        |
+|:--------------------------------------------------|:----|:--------|------:|:----|:--------|-------:|:----|:--------|------:|:----|:------|-------:|
+| (In millions)                                     |     |         |       |     |         |        |     |         |       |     |       |        |
+| Fixed maturity securities:                        |     |         |       |     |         |        |     |         |       |     |       |        |
+| Corporate bonds and other                         |     | $       |   238 |     | $       | 24,529 |     | $       | 1,483 |     | $     | 26,250 |
+| States, municipalities and political subdivisions |     |         |       |     |         |  8,386 |     |         |    45 |     |       |  8,431 |
+| Asset-backed                                      |     |         |       |     |         |  7,672 |     |         |   998 |     |       |  8,670 |
+| Fixed maturities available-for-sale               |     |         |   238 |     |         | 40,587 |     |         | 2,526 |     |       | 43,351 |
+| Fixed maturities trading                          |     |         |   603 |     |         |     30 |     |         |       |     |       |    633 |
+| Total fixed maturities                            |     | $       |   841 |     | $       | 40,617 |     | $       | 2,526 |     | $     | 43,984 |
+| Equity securities                                 |     | $       |   762 |     | $       |    497 |     | $       |    33 |     | $     |  1,292 |
+| Short-term and other                              |     |         | 5,820 |     |         |     51 |     |         |       |     |       |  5,871 |

@@ -1,0 +1,11 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| Liabilities                                               |     |         |         |   |         |           |   |         |        |   |           |           |     |            |          |     |         |           |
+| Deposits                                                  |     | $       |       — |   | $       |     3,983 |   | $       |    239 |   | $         |     4,222 |     | $          |        — |     | $       |     4,222 |
+| Securities loaned and sold under agreements to repurchase |     |         |       — |   |         |   426,084 |   |         |    952 |   |           |   427,036 |     |            | -227,614 |     |         |   199,422 |
+| Trading account liabilities                               |     |         |         |   |         |           |   |         |        |   |           |           |     |            |          |     |         |           |
+| Securities sold, not yet purchased                        |     |         |  89,352 |   |         |    15,177 |   |         |     45 |   |           |   104,574 |     |            |        — |     |         |   104,574 |
+| Other trading liabilities                                 |     |         |       — |   |         |        10 |   |         |      — |   |           |        10 |     |            |        — |     |         |        10 |
+| Total trading account liabilities                         |     | $       |  89,352 |   | $       |    15,187 |   | $       |     45 |   | $         |   104,584 |     | $          |        — |     | $       |   104,584 |
+| Trading derivatives                                       |     |         |         |   |         |           |   |         |        |   |           |           |     |            |          |     |         |           |
+| Interest rate contracts                                   |     | $       |       5 |   | $       |   215,562 |   | $       |  1,805 |   | $         |   217,372 |     |            |          |     |         |           |

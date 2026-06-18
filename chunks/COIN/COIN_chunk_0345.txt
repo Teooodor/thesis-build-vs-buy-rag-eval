@@ -1,0 +1,21 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+| Deferred tax assets                                   |     | December 31, 
+ 2025         |           |     | 2024 |           |
+|:------------------------------------------------------|:----|:-------------|----------:|:----|:-----|----------:|
+| Obligation to return crypto assets held as collateral |     | $            |   154,998 |     | $    |   163,452 |
+| Accruals and reserves                                 |     |              |    36,745 |     |      |    27,262 |
+| Net operating loss carryforward                       |     |              |    68,444 |     |      |    53,107 |
+| Lease liability                                       |     |              |    46,217 |     |      |    22,645 |
+| Tax credit carryforward                               |     |              |   150,837 |     |      |   240,977 |
+| Stock-based compensation                              |     |              |    33,109 |     |      |    30,663 |
+| Intangibles                                           |     |              |         — |     |      |    48,641 |
+| Capitalized expenses                                  |     |              |   653,138 |     |      |   951,665 |
+| Gross deferred tax assets                             |     |              | 1,143,488 |     |      | 1,538,412 |
+| Less: valuation allowance                             |     |              |  -135,361 |     |      |  -124,202 |
+| Total deferred tax assets                             |     |              | 1,008,127 |     |      | 1,414,210 |
+| Deferred tax liabilities                              |     |              |           |     |      |           |
+| Crypto assets held as collateral                      |     |              |  -154,998 |     |      |  -163,452 |
+| State taxes                                           |     |              |   -24,623 |     |      |   -40,141 |
+| Depreciation and amortization                         |     |              |   -13,836 |     |      |   -33,370 |
+| Intangibles                                           |     |              |   -82,931 |     |      |         — |

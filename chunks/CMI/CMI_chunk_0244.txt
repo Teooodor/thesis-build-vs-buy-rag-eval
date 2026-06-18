@@ -1,0 +1,26 @@
+[Company: CUMMINS INC | Ticker: CMI | Filing: 10-K]
+
+<div align='center'>88</div>
+
+{88}------------------------------------------------
+
+Supplemental balance sheet information related to leases:
+
+| In millions                                                                                                                        
+ Assets                                                                                                                             |     | December 31, 
+ 2025         |     |     | 2024 |     |     | Balance Sheet Location               |
+|:-----------------------------------------------------------------------------------------------------------------------------------|:----|:-------------|----:|:----|:-----|----:|:----|:-------------------------------------|
+| Operating lease assets                                                                                                             |     | $            | 537 |     | $    | 532 |     | Other assets                         |
+| Finance lease assets(1)                                                                                                            |     |              | 126 |     |      | 121 |     | Property, plant and equipment, net   |
+| Total lease assets                                                                                                                 |     | $            | 663 |     | $    | 653 |     |                                      |
+| Liabilities                                                                                                                        |     |              |     |     |      |     |     |                                      |
+| Current                                                                                                                            |     |              |     |     |      |     |     |                                      |
+| Operating lease liabilities                                                                                                        |     | $            | 138 |     | $    | 130 |     | Other accrued expenses               |
+| Finance lease liabilities                                                                                                          |     |              |  25 |     |      |  20 |     | Current maturities of long-term debt |
+| Long-term                                                                                                                          |     |              |     |     |      |     |     |                                      |
+| Operating lease liabilities                                                                                                        |     |              | 424 |     |      | 409 |     | Other liabilities                    |
+| Finance lease liabilities                                                                                                          |     |              | 111 |     |      | 105 |     | Long-term debt                       |
+| Total lease liabilities                                                                                                            |     | $            | 698 |     | $    | 664 |     |                                      |
+| (1)Finance lease assets were recorded net of accumulated amortization of $100million and $80million at December 31, 2025 and 2024. |     |              |     |     |      |     |     |                                      |
+
+Supplemental cash flow and other information related to leases:

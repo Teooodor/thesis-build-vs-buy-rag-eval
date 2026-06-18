@@ -1,0 +1,23 @@
+[Company: AMERICAN EXPRESS CO | Ticker: AXP | Filing: 10-K]
+
+(a) Refer to Note 4 for the fair values of investment securities and to Note 13 for the fair values of derivative assets and liabilities, on a further disaggregated basis.
+
+(b) Level 3 fair value reflects an embedded derivative. Management reviews and applies judgment to the valuation of the embedded derivative that is performed by an independent third party using a Monte Carlo simulation that models a range of probable future stock prices based on implied volatility in a risk neutral framework. Refer to Note 13 for additional information about this embedded derivative.
+
+<div align='center'>134</div>
+
+{137}------------------------------------------------
+
+Table of Contents
+
+VALUATION TECHNIQUES USED IN THE FAIR VALUE MEASUREMENT OF FINANCIAL ASSETS AND FINANCIAL LIABILITIES CARRIED AT FAIR VALUE
+
+For the financial assets and liabilities measured at fair value on a recurring basis (categorized in the valuation hierarchy table above), we apply the following valuation techniques:
+
+Investment Securities
+
+When available, quoted prices of identical investment securities in active markets are used to estimate fair value. Such investment securities are classified within Level 1 of the fair value hierarchy.
+
+When quoted prices of identical investment securities in active markets are not available, the fair values for our investment securities are obtained primarily from pricing services engaged by us, and we receive one price for each security. The fair values provided by the pricing services are estimated using pricing models, where the inputs to those models are based on observable market inputs or recent trades of similar securities. Such investment securities are classified within Level 2 of the fair value hierarchy. The inputs to the valuation techniques applied by the pricing services vary depending on the type of security being priced but are typically benchmark yields, benchmark security prices, credit spreads, prepayment speeds, reported trades and broker-dealer quotes, all with reasonable levels of transparency. The pricing services did not apply any adjustments to the pricing models used. In addition, we did not apply any adjustments to prices received from the pricing services.
+
+We reaffirm our understanding of the valuation techniques used by our pricing services at least annually. In addition, we corroborate the prices provided by our pricing services by comparing them to alternative pricing sources. In instances where price discrepancies are identified between different pricing sources, we evaluate such discrepancies to ensure that the prices used for our valuation represent the fair value of the underlying investment securities. Refer to Note 4 for additional information on investment securities.

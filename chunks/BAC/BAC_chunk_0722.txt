@@ -1,0 +1,19 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Income Taxes Paid          
+ (Dollars in millions)      
+ Taxes paid by jurisdiction |     | 2025 |       |              |     | 2024 |       |              |     | 2023 |       |
+|:---------------------------|:----|:-----|------:|:-------------|:----|:-----|------:|:-------------|:----|:-----|------:|
+| U.S. federal               |     | $    | 1,050 |              |     | $    | 1,143 |              |     | $    |   775 |
+| U.S. state and local       |     |      |       |              |     |      |       |              |     |      |       |
+| California(1)              |     |      |       | not required |     |      |       | not required |     |      |   230 |
+| Other                      |     |      |   651 |              |     |      |   569 |              |     |      |   525 |
+| Total U.S. state and local |     |      |   651 |              |     |      |   569 |              |     |      |   755 |
+| Non-U.S.                   |     |      |       |              |     |      |       |              |     |      |       |
+| United Kingdom             |     |      |   433 |              |     |      |   578 |              |     |      |   519 |
+| India                      |     |      |   272 |              |     |      |   292 |              |     |      |   266 |
+| Other                      |     |      | 1,524 |              |     |      | 1,240 |              |     |      | 1,090 |
+| Total Non-U.S.             |     |      | 2,229 |              |     |      | 2,110 |              |     |      | 1,875 |
+| Total income taxes paid    |     | $    | 3,930 |              |     | $    | 3,822 |              |     | $    | 3,405 |
+
+(1) Amounts are not required as the total for the periods presented is less than five percent of the total income taxes paid.

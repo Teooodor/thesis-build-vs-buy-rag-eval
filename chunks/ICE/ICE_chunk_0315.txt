@@ -1,0 +1,15 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+Our clearing houses are responsible for providing clearing services to each of our futures exchanges, and in some cases to third-party execution venues, and are as follows, referred to herein collectively as "the ICE Clearing Houses":
+
+| Clearing House        |     | Products Cleared                                                                                               |     | Exchange where Executed                                                   |     | Location        |
+| ICE Clear Europe      |     | Energy, agricultural, interest rates and equity index futures and options contracts                            |     | ICE Futures Europe, ICE Futures U.S., ICE Endex and ICE Futures Abu Dhabi |     | U.K.            |
+| ICE Clear U.S.        |     | Agricultural, metals, foreign exchange, or FX, interest rate and equity index futures and/or options contracts |     | ICE Futures U.S.                                                          |     | U.S.            |
+| ICE Clear Credit      |     | OTC North American, European, Asian-Pacific and Emerging Market CDS instruments                                |     | ICE Swap Trade and other unaffiliated third-party venues                  |     | U.S.            |
+| ICE Clear Netherlands |     | Equity, equity indices and interest rate derivatives                                                           |     | ICE Endex and ICE Futures Europe                                          |     | The Netherlands |
+| ICE Clear Singapore   |     | Energy, metals and financial futures products                                                                  |     | ICE Futures Singapore                                                     |     | Singapore       |
+| ICE NGX               |     | Physical North American natural gas, environmental commodities and physical and financial electricity          |     | ICE NGX                                                                   |     | Canada          |
+
+Original and Variation Margin
+
+Each of the ICE Clearing Houses generally requires all Members to deposit collateral in cash or certain pledged assets. The collateral deposits are known as “original margin.” In addition, the ICE Clearing Houses may make intraday original margin calls in circumstances where market conditions require additional protection. The daily profits and losses to and from the ICE Clearing Houses due to the marking-to-market of open contracts is known as “variation margin.” The ICE Clearing Houses mark all outstanding contracts to market, and, with the exception of ICE NGX’s physical natural gas, physical environmental and physical power products discussed separately below, pay and collect variation margin at least once daily.

@@ -1,0 +1,22 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+| 140 |     | JPMorgan Chase & Co./2025 Form 10-K |
+
+{142}------------------------------------------------
+
+The Firm’s sensitivities are presented in the table below.
+
+| December 31,                       
+ (in billions)                      
+ Parallel shift:                    |     | 2025(a) |      |     | 2024(a) |      |
+|:-----------------------------------|:----|:--------|-----:|:----|:--------|-----:|
+| +100 bps shift in rates            |     | $       |  2.1 |     | $       |  2.3 |
+| -100 bps shift in rates            |     |         | -2.4 |     |         | -2.5 |
+| +200 bps shift in rates            |     |         |  3.7 |     |         |  4.6 |
+| -200 bps shift in rates            |     |         | -6.0 |     |         | -4.9 |
+| Steeper yield curve:               |     |         |      |     |         |      |
+| +100 bps shift in long-term rates  |     |         |  1.4 |     |         |  1.0 |
+| -100 bps shift in short-term rates |     |         | -1.0 |     |         | -1.4 |
+| Flatter yield curve:               |     |         |      |     |         |      |
+| +100 bps shift in short-term rates |     |         |  0.7 |     |         |  1.2 |
+| -100 bps shift in long-term rates  |     |         | -1.4 |     |         | -1.1 |

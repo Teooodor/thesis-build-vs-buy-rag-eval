@@ -1,0 +1,10 @@
+[Company: NORTHROP GRUMMAN CORP /DE/ | Ticker: NOC | Filing: 10-K]
+
+Discount Rate – The discount rate represents the interest rate we use to determine the present value of future cash flows currently expected to be required to settle our pension and OPB obligations. The discount rate is generally based on the yield of high-quality corporate fixed-income investments. At the end of each year, we determine the discount rate using a theoretical bond portfolio model of bonds rated AA or better to match the notional cash outflows related to projected benefit payments for each of our significant benefit plans. Taking into consideration the factors noted above, our weighted-average composite pension discount rate was 5.58 percent at December 31, 2025 and 5.73 percent at December 31, 2024.
+
+The effects of a hypothetical change in the discount rate may be nonlinear and asymmetrical for future years as the discount rate changes. Holding all other assumptions constant, an increase or decrease of 25 basis points in the December 31, 2025 discount rate assumption would have the following estimated effects on 2025 pension and OPB obligations, which would be reflected in the 2025 MTM (benefit) expense, and 2026 expected pension and OPB expense:
+
+| $ in millions                                             |     | 25 Basis Point Decrease in Rate |     |     | 25 Basis Point Increase in Rate |      |
+|:----------------------------------------------------------|:----|:--------------------------------|----:|:----|:--------------------------------|-----:|
+| 2025 pension and OPB obligation and MTM expense (benefit) |     | $                               | 796 |     | $                               | -761 |
+| 2026 pension and OPB (benefit) expense                    |     |                                 | -22 |     |                                 |   21 |

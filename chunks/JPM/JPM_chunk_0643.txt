@@ -1,0 +1,13 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+| Futures and forwards              |     |                     |    196 |      |     |   |    206 |      |
+| Written options                   |     |                     |  1,118 |      |     |   |    914 |      |
+| Purchased options                 |     |                     |    971 |      |     |   |    788 |      |
+| Total equity contracts            |     |                     |  3,432 |      |     |   |  2,758 |      |
+| Commodity contracts               |     |                     |        |      |     |   |        |      |
+| Swaps                             |     |                     |    189 |      |     |   |    148 |      |
+| Spot, futures and forwards        |     |                     |    270 |      |     |   |    191 |      |
+| Written options                   |     |                     |    119 |      |     |   |    137 |      |
+| Purchased options                 |     |                     |    120 |      |     |   |    125 |      |
+| Total commodity contracts         |     |                     |    698 |      |     |   |    601 |      |
+| Total derivative notional amounts |     | $                   | 50,642 |      |     | $ | 47,723 |      |

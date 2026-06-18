@@ -1,0 +1,28 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+For each Registrant except AEPTCo, if the two methodologies used to estimate unbilled revenue are statistically different, a limiter adjustment is made to bring the primary computation within one standard deviation of the secondary computation.
+
+Additionally, significant fluctuations in energy demand for the unbilled period, weather, line losses or changes in the composition of customer classes could impact the estimate of unbilled revenue.
+
+#### Accounting for Derivative Instruments
+Nature of Estimates Required
+
+Management considers fair value techniques, valuation adjustments related to credit and liquidity and judgments related to the probability of forecasted transactions occurring within the specified time period to be critical accounting estimates. These estimates are considered significant because they are highly susceptible to change from period to period and are dependent on many subjective factors.
+
+Assumptions and Approach Used
+
+The Registrants measure the fair values of derivative instruments and hedge instruments accounted for using MTM accounting based primarily on exchange prices and broker quotes. If a quoted market price is not available, the fair value is estimated based on the best market information available including valuation models that estimate future energy prices based on existing market and broker quotes and other assumptions. Fair value estimates, based upon the best market information available, involve uncertainties and matters of significant judgment. These uncertainties include forward market price assumptions.
+
+The Registrants reduce fair values by estimated valuation adjustments for items such as discounting, liquidity and credit quality. Liquidity adjustments are calculated by utilizing bid/ask spreads to estimate the potential fair value impact of liquidating open positions over a reasonable period of time. Credit adjustments on risk management contracts are calculated using estimated default probabilities and recovery rates relative to the counterparties or counterparties with similar credit profiles and contractual netting agreements.
+
+<div align='center'>82</div>
+
+{94}------------------------------------------------
+
+With respect to hedge accounting, management assesses hedge effectiveness and evaluates a forecasted transaction’s probability of occurrence within the specified time period as provided in the original hedge documentation.
+
+Effect if Different Assumptions Used
+
+There is inherent risk in valuation modeling given the complexity and volatility of energy markets. Therefore, it is possible that results in future periods may be materially different as contracts settle.
+
+The probability that hedged forecasted transactions will not occur by the end of the specified time period could change operating results by requiring amounts currently classified in Accumulated Other Comprehensive Income (Loss) to be classified into Operating Income.

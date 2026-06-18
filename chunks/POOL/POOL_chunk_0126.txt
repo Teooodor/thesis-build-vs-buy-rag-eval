@@ -1,0 +1,24 @@
+[Company: POOL CORP | Ticker: POOL | Filing: 10-K]
+
+• quoted prices for similar assets or liabilities in active markets;
+
+• quoted prices for identical or similar assets or liabilities in inactive markets;
+
+• inputs other than quoted prices that are observable for the asset or liability; or
+
+• inputs that are derived principally from or corroborated by observable market data by correlation or other means.
+
+Level 3 Inputs to the valuation methodology are unobservable and significant to the fair value measurement.
+
+The table below presents our assets and liabilities measured and recorded at fair value on a recurring basis (in thousands):
+
+| Assets                                  |     | Input Level |     | Classification                            |     | Fair Value at December 31, 
+ 2025                       |        |     | 2024 |        |
+|:----------------------------------------|:----|:------------|:----|:------------------------------------------|:----|:---------------------------|-------:|:----|:-----|-------:|
+| Unrealized gains on interest rate swaps |     | Level 2     |     | Prepaid expenses and other current assets |     | $                          |      — |     | $    |    734 |
+| Unrealized gains on interest rate swaps |     | Level 2     |     | Other assets                              |     |                            |  9,115 |     |      | 19,876 |
+| Deferred compensation plan asset        |     | Level 1     |     | Other assets                              |     |                            | 19,682 |     |      | 18,018 |
+| Liabilities                             |     |             |     |                                           |     |                            |        |     |      |        |
+| Deferred compensation plan liability    |     | Level 1     |     | Other long-term liabilities               |     | $                          | 19,682 |     | $    | 18,018 |
+
+We use significant other observable market data or assumptions (Level 2 inputs) in determining the fair value of our interest rate swap contracts that we believe market participants would use in pricing similar assets or liabilities, including assumptions about counterparty risk. Our fair value estimates reflect an income approach based on the terms of the interest rate swap contracts and inputs corroborated by observable market data including interest rate curves.

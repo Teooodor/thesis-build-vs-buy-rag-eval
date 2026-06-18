@@ -1,0 +1,19 @@
+[Company: T-Mobile US, Inc. | Ticker: TMUS | Filing: 10-K]
+
+Cash flows associated with qualifying hedge derivative instruments are presented in the same category on our Consolidated Statements of Cash Flows as the item being hedged. For fair value hedges, other than foreign currency hedges, the change in the fair value of the derivative instruments is recognized in earnings through the same income statement line item as the change in the fair value of the hedged item. For cash flow hedges, as well as fair value foreign currency hedges, the change in the fair value of the derivative instruments is reported in Accumulated other comprehensive loss and recognized in earnings when the hedged item is recognized in earnings, again, through the same income statement line item.
+
+<div align='center'>91</div>
+
+{91}------------------------------------------------
+
+Index for Notes to the Consolidated Financial Statements
+
+We record derivatives on our Consolidated Balance Sheets at fair value that is derived primarily from observable market data, including exchange rates, interest rates and forward curves. These market inputs are utilized in the discounted cash flow calculation considering the instrument's term, notional amount, discount rate and credit risk. Significant inputs to derivative valuations are generally observable in active markets and, as such, are classified as Level 2 in the fair value hierarchy.
+
+Cross-Currency Swaps
+
+We enter into cross-currency swaps to offset changes in the value of our payments on foreign-denominated debt in USD and to mitigate the impact of foreign currency transaction gains and losses.
+
+We have entered into cross-currency swap agreements, with the same notional amounts as our EUR-denominated debt issuances, to effectively convert € 4.8billion to USD borrowings, with the same maturities as our EUR-denominated debt issuances. The swaps qualify and have been designated as fair value hedges of our EUR-denominated debt, mitigating our exposure to foreign currency transaction gains and losses.
+
+Accordingly, all changes in the fair value of the swaps will be initially recorded through Accumulated other comprehensive loss on our Consolidated Balance Sheets and reclassified to earnings in an amount that exactly offsets the periodic transaction gain or loss on remeasuring the debt, such that there will be no earnings volatility due to changes in foreign-currency exchange rates. Transaction gains or losses on remeasuring the EUR-denominated debt, as well as the offsetting swap amounts, are recorded within Other (expense) income, net on our Consolidated Statements of Comprehensive Income.

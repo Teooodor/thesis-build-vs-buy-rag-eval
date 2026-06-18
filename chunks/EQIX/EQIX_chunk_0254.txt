@@ -1,0 +1,16 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+Foreign Currency Forward Contracts: We use foreign currency forward contracts, designated as net investment hedges, to hedge against the effect of foreign exchange rate fluctuations on our net investment in our foreign subsidiaries. We use the spot method to assess hedge effectiveness and recognize fair value changes from spot rates in other comprehensive income (loss). We exclude forward points from the assessment of hedge effectiveness and amortize the initial value of the excluded component through interest expense. The difference between fair value changes from the excluded component and the amount amortized is recognized in other comprehensive income (loss).
+
+Embedded Derivatives: Certain of our customer agreements that are priced in currencies different from the functional or local currencies of the parties involved are deemed to have foreign currency forward contracts embedded in them. These embedded derivatives are separated from their host contracts and carried on our balance sheet at their fair value. The majority of these embedded derivatives arise as a result of our foreign subsidiaries pricing their customer contracts in U.S. dollars. We use these forward contracts embedded within our customer agreements to hedge against the effect of foreign exchange rate fluctuations on our net investment in our foreign subsidiaries. As of December 31, 2025 and 2024, the total remaining contract value of such customer agreements outstanding under this hedging program was $ 230million and $ 213million, respectively.
+
+Cross-currency Interest Rate Swaps: We also use cross-currency interest rate swaps, designated as net investment hedges, which effectively convert a portion of our U.S. dollar-denominated fixed-rate debt to foreign currency-denominated fixed-rate debt, to hedge the currency exposure associated with our net investment in our foreign subsidiaries. We use the spot method to assess hedge effectiveness and recognize fair value changes from spot rates in other comprehensive income (loss). We exclude time value and cross currency basis spread from the assessment of hedge effectiveness and recognize the excluded component in interest expense through the swap accrual process. The difference between fair value changes of the excluded component and the amount amortized is recognized in other comprehensive income (loss).
+
+<div align='center'>F-30</div>
+
+{111}------------------------------------------------
+
+#### EQUINIX, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS - (Continued)
+Cash Flow Hedges

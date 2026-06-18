@@ -1,0 +1,13 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+<div align='center'>112</div>
+
+{114}------------------------------------------------
+
+When individual loans no longer have the credit risk characteristics of the commercial mortgage or agricultural property loan pools, they are removed from the pools and are evaluated individually for an allowance. The allowance is determined based on the outstanding loan balance less the present value of expected future cash flows discounted at the loan’s effective interest rate or the fair value of the collateral if the loan is collateral dependent.
+
+For residential mortgage loans, the CECL calculation pools together loans that share similar risk characteristics. The estimated lifetime loss of the pool is calculated from the risk profiles of the loans, including borrower credit score, loan-to-value ratio, property type, and several key attributes of the loan and property including: loan type, loan age, loan performance history, and current performing or nonperforming status. Estimated lifetime loss rates are calculated by weighting projected losses in multiple economic scenarios based on the Company’s view of the current stage of the economic cycle and future economic conditions. The scenario losses are calibrated to industry historical experience of defaults, loss severities, and prepayment rates in multiple economic cycles, reflective of similar loan characteristics. When individual loans become nonperforming, the allowance is determined based on annual expected loss rates for nonperforming loans or the fair value of the collateral if the loan is collateral dependent. The Company defines nonperforming residential mortgage loans as those that are 90 days or more past due and/or in nonaccrual status.
+
+The CECL allowance for other collateralized and uncollateralized loans carried at amortized cost is determined based on probability of default and loss given default assumptions by sector, credit quality and average lives of the loans.
+
+The following table sets forth the balance of and change in allowance for credit losses for our commercial mortgage and other loans portfolio, as of the dates indicated:

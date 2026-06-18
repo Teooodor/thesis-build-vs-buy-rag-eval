@@ -1,0 +1,15 @@
+[Company: SEMPRA | Ticker: SRE | Filing: 10-K]
+
+The fair value of the Support Agreement, net of related guarantee fees, is based on a discounted cash flow model using a probability of default and survival methodology. Our estimate of fair value considers inputs such as third-party default rates, credit ratings, recovery rates, and risk-adjusted discount rates, which may be readily observable, market corroborated or generally unobservable inputs. Because CFIN’s credit rating and related default and survival rates are unobservable inputs that are significant to the valuation, the Support Agreement, net of related guarantee fees, is classified as Level 3. We assigned CFIN an internally developed credit rating of A2 and A3 at December 31, 2025 and 2024, respectively, and relied on default rate data published by Moody’s to assign a probability of default. A hypothetical change in the credit rating up or down one notch would not result in a significant change in the fair value of the Support Agreement.
+
+Commodity contracts not subject to rate recovery. The table below sets forth a reconciliation of the change in the fair value of natural gas derivatives classified as Level 3 in the fair value hierarchy.
+
+| LEVEL 3 RECONCILIATION                                                                
+ (Dollars in millions)                                                                 |     | 2025 |     |
+|:--------------------------------------------------------------------------------------|:----|:-----|----:|
+| Balance at January 1                                                                  |     | $    |   — |
+| Transfer from Level 2 to Level 3                                                      |     |      | -55 |
+| Balance at December 31                                                                |     | $    | -55 |
+| Change in unrealized gains (losses) relating to instruments still held at December 31 |     | $    |   — |
+
+At the end of the reporting period, we refined how we determine the fair value of certain natural gas derivatives to include significant unobservable inputs. Because these inputs are not based on observable market data, the instruments no longer meet the criteria for Level 2 classification. As a result, we transferred their fair value measurement from Level 2 to Level 3 in the fair value hierarchy. Realized and unrealized gains and losses associated with commodity contracts not subject to rate recovery are recorded in Revenues: Energy-Related Businesses or Energy-Related Businesses Cost of Sales on the Sempra Consolidated Statement of Operations.

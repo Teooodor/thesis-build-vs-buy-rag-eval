@@ -1,0 +1,9 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+In evaluating pension-related assumptions for the remeasurement of the U.S. pension plans as of December 31, 2025, and for determining 2026 pension expense, the following were considered:
+
+• Discount Rate: Northern Trust estimates the discount rate for its U.S. pension plans by applying the plan specific projected cash flows for future benefit payments for each plan to the Aon AA Above Median yield curve as of the measurement date. This yield curve is composed of individual zero-coupon interest rates for 198 different time periods over a 99-year time horizon. Zero-coupon rates utilized by the yield curve are mathematically derived from observable market yields for AA-rated corporate bonds. This yield curve model referenced by Northern Trust in establishing the discount rate resulted in a rate of 5.53% and 5.22% at December 31, 2025 for the U.S. Qualified and U.S. Non-Qualified Plans, respectively.
+
+• Compensation Level: Based on a review of actual and anticipated salary experience, the compensation scale assumption has been updated to be based on a graded schedule from 9.50% to 2.50% that averages 5.76%.
+
+• Rate of Return on Plan Assets: The expected return on plan assets is based on an estimate of the long-term (30 years) rate of return on plan assets, which is determined using a building block approach that considers the current asset mix and estimates of return by asset class based on historical experience, giving proper consideration to diversification and rebalancing. Current market factors such as inflation and interest rates are also evaluated before long-term capital market assumptions are determined. Peer data and historical returns are reviewed to check for reasonability and appropriateness. As a result of these analyses, Northern Trust’s rate of return assumption for the U.S. Qualified Plan continues to be 7.25%.

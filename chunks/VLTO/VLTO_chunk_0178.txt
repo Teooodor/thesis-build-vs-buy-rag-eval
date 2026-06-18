@@ -1,0 +1,24 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+| ($ in millions)                                
+ Change in pension benefit obligation:          |     | 2025 |      |     | 2024 |      |
+|:-----------------------------------------------|:----|:-----|-----:|:----|:-----|-----:|
+| Benefit obligation at beginning of year        |     | $    | -162 |     | $    | -171 |
+| Service cost                                   |     |      |   -5 |     |      |   -5 |
+| Interest cost                                  |     |      |   -3 |     |      |   -4 |
+| Participant contributions                      |     |      |   -2 |     |      |   -2 |
+| Plan settlements and curtailments              |     |      |    1 |     |      |    9 |
+| Benefits and other expenses paid               |     |      |    5 |     |      |    5 |
+| Actuarial (loss) gain                          |     |      |    1 |     |      |   -4 |
+| Foreign exchange rate impact and other         |     |      |  -22 |     |      |   10 |
+| Benefit obligation at end of year              |     |      | -187 |     |      | -162 |
+| Change in plan assets:                         |     |      |      |     |      |      |
+| Fair value of plan assets at beginning of year |     |      |  127 |     |      |  135 |
+| Actual return on plan assets                   |     |      |    5 |     |      |    3 |
+| Employer contributions                         |     |      |    5 |     |      |    6 |
+| Participant contributions                      |     |      |    2 |     |      |    2 |
+| Settlements                                    |     |      |   -1 |     |      |   -7 |
+| Benefits and other expenses paid               |     |      |   -5 |     |      |   -5 |
+| Foreign exchange rate impact                   |     |      |   18 |     |      |   -7 |
+| Fair value of plan assets at end of year       |     |      |  151 |     |      |  127 |
+| Funded status                                  |     | $    |  -36 |     | $    |  -35 |

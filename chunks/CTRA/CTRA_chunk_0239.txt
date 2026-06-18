@@ -1,0 +1,17 @@
+[Company: Coterra Energy Inc. | Ticker: CTRA | Filing: 10-K]
+
+The following is a calculation of basic and diluted net earnings per common share under the two-class method:
+
+|                                                          | (In millions except per share amounts) | Year Ended December 31, |  2025 |     |   |  2024 |     |     |   |  2023 |     |
+|:---------------------------------------------------------|:---------------------------------------|:------------------------|------:|:----|:--|------:|----:|:----|:--|------:|----:|
+| Income (Numerator)                                       |                                        |                         |       |     |   |       |     |     |   |       |     |
+| Net income                                               |                                        | $                       | 1,717 |     | $ | 1,121 |     |     | $ | 1,625 |     |
+| Less: dividends attributable to participating securities |                                        |                         |    -1 |     |   |    -1 |     |     |   |    -5 |     |
+| Net income available to common stockholders              |                                        | $                       | 1,716 |     | $ | 1,120 |     |     | $ | 1,620 |     |
+| Shares (Denominator)                                     |                                        |                         |       |     |   |       |     |     |   |       |     |
+| Weighted average shares - Basic                          |                                        |                         |   761 |     |   |       | 742 |     |   |       | 756 |
+| Dilution effect of stock awards at end of period         |                                        |                         |     3 |     |   |       |   3 |     |   |       |   4 |
+| Weighted average shares - Diluted                        |                                        |                         |   764 |     |   |       | 745 |     |   |       | 760 |
+| Earnings per share:                                      |                                        |                         |       |     |   |       |     |     |   |       |     |
+| Basic                                                    |                                        | $                       |  2.25 |     | $ |  1.51 |     |     | $ |  2.14 |     |
+| Diluted                                                  |                                        | $                       |  2.24 |     | $ |  1.50 |     |     | $ |  2.13 |     |

@@ -1,0 +1,22 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+| (in millions)                                                                                    
+ Assets                                                                                           |     | December 31,        
+ 2024                
+ Securities borrowed |        |     | 2025 |         |
+|:-------------------------------------------------------------------------------------------------|:----|:--------------------|-------:|:----|:-----|--------:|
+| Gross amount of cash collateral provided to users for securities borrowing transactions          |     | $                   |  3,236 |     | $    |   2,408 |
+| Gross amount offset on the consolidated balance sheets                                           |     |                     |      — |     |      |       — |
+| Amounts of assets presented on the consolidated balance sheets                                   |     |                     |  3,236 |     |      |   2,408 |
+| Gross amount not offset on the consolidated balance sheets:                                      |     |                     |        |     |      |         |
+| Cash collateral provided to users and third parties for securities borrowing transactions        |     |                     |  3,236 |     |      |   2,408 |
+| Fair value of securities borrowed from users and third parties                                   |     |                     | -3,118 |     |      |  -2,346 |
+| Net amount                                                                                       |     | $                   |    118 |     | $    |      62 |
+| Liabilities                                                                                      |     | Securities loaned   |        |     |      |         |
+| Gross amount of cash collateral received from counterparties for securities lending transactions |     | $                   |  7,463 |     | $    |  11,626 |
+| Gross amount offset on the consolidated balance sheets                                           |     |                     |      — |     |      |       — |
+| Amounts of liabilities presented on the consolidated balance sheets                              |     |                     |  7,463 |     |      |  11,626 |
+| Gross amount not offset on the consolidated balance sheets:                                      |     |                     |        |     |      |         |
+| Cash collateral received from counterparties for securities lending transactions                 |     |                     |  7,463 |     |      |  11,626 |
+| Fair value of securities pledged to counterparties                                               |     |                     | -6,887 |     |      | -10,902 |
+| Net amount                                                                                       |     | $                   |    576 |     | $    |     724 |

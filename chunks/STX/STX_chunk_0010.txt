@@ -1,0 +1,22 @@
+[Company: Seagate Technology Holdings plc | Ticker: STX | Filing: 10-K]
+
+# PART I
+
+## ITEM 1.
+
+## BUSINESS
+We are a leading provider of data storage technology and infrastructure solutions that enable enterprises and end users to confidently store and unlock the value of their data. Our principal products are hard disk drives, commonly referred to as disk drives, hard drives or HDDs. In addition to HDDs, we produce a broad range of data storage products including solid state drives (“SSDs”) and storage subsystems and offer storage solutions such as a scalable edge-to-cloud mass data platform that includes data transfer shuttles and a storage-as-a-service cloud.
+
+HDDs are devices that store digitally encoded data on rapidly rotating disks with magnetic surfaces. HDDs continue to be the primary medium of mass data storage due to their performance attributes, reliability, high capacities, superior quality and cost effectiveness. Complementing HDD storage architectures, SSDs use NAND flash memory integrated circuit assemblies to store data.
+
+<div align='center'>3</div>
+
+{3}------------------------------------------------
+
+Our HDD products are designed for mass capacity storage in the cloud and at the edge as well as legacy market applications. Mass capacity storage involves well-established use cases, such as hyperscale data centers and private and public clouds as well as quickly emerging use cases such as machine learning (“ML”) and artificial intelligence (“AI”). Legacy markets are those that we continue to sell to but we do not plan to invest in significantly. Our HDD and SSD product portfolio includes Serial Advanced Technology Attachment (“SATA”), Serial Attached SCSI (“SAS”) and Non-Volatile Memory Express (“NVMe”) based designs to support a wide variety of mass capacity and legacy applications.
+
+Our systems portfolio includes storage subsystems for enterprises, cloud service providers (“CSPs”), scale-out storage servers and original equipment manufacturers (“OEMs”). Engineered for modularity, mobility, capacity and performance, these solutions are built with our enterprise HDDs and SSDs, enabling customers to integrate powerful, scalable storage within existing environments or create new ecosystems from the ground up in a secure, cost-effective manner.
+
+Our Lyve portfolio provides a simple, cost-efficient and secure way to manage massive volumes of data across the distributed enterprise. The Lyve platform includes a shuttle solution that enables enterprises to transfer massive amounts of data from endpoints to the core cloud and a storage-as-a-service cloud offering that provides frictionless mass capacity storage at the metro edge.
+
+### Industry Overview

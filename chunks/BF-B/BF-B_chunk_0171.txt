@@ -1,0 +1,14 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+For the portion of the PBRSUs based on adjusted operating income performance, we calculate the grant-date fair value using the closing market price on the underlying stock at the date of grant, discounted for dividends that are not paid on the PBRSUs during the first year of the performance period.
+
+For the portion of the PBRSUs based on TSR, we calculate the grant-date fair value using a Monte Carlo simulation model. The following table shows the assumptions used in the Monte Carlo simulation model to value the awards granted during each of the last three fiscal years.
+
+|                                                       |     | 2023 |      |     |     | 2024 |      |     |     | 2025 |      |     |
+| Valuation assumptions:                                |     |      |      |     |     |      |      |     |     |      |      |     |
+| Risk-free interest rate                               |     |      |  2.8 |   % |     |      |  4.6 |   % |     |      |  4.3 |   % |
+| Expected volatility                                   |     |      | 29.8 |   % |     |      | 22.2 |   % |     |      | 24.6 |   % |
+| Expected dividend yield                               |     |      |  1.0 |   % |     |      |  1.2 |   % |     |      |  1.9 |   % |
+| Remaining performance period (years) as of grant date |     |      |      | 2.8 |     |      |      | 2.8 |     |      |      | 2.8 |
+
+RSUs. Beginning in fiscal 2024, we grant time-based restricted stock units (RSUs) to certain non-executive employees. Each RSU represents the right to receive one share of Class B common stock. The RSUs vest in three equal amounts at the end of each of the subsequent three fiscal years. Outstanding RSUs are credited with dividend-equivalent RSUs when dividends are paid on our common stock. The grant-date fair value of an RSU is the closing market price of the underlying stock on the grant date. The following table presents information about RSUs outstanding as of April 30, 2025, and for the year then ended.

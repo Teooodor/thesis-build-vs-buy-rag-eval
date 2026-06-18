@@ -1,0 +1,19 @@
+[Company: Zoetis Inc. | Ticker: ZTS | Filing: 10-K]
+
+Incident Response Procedure
+
+We have a 24/7 managed Security Operations Center (SOC) for escalation of any critical events, including cybersecurity incidents. In the event of an incident, we use an Incident Response procedure leveraging NIST Standard 800-61 standards that we have customized for Zoetis. Additionally, we have in place disaster recovery and business continuity practices designed to provide for continuous business operations for our customers in the event of a cybersecurity incident. While we maintain cybersecurity insurance coverage, the costs related to cybersecurity threats or disruptions may not be fully insured.
+
+Third Party Onboarding
+
+We depend on third parties and applications on virtualized (cloud) infrastructure to operate and support our information systems and have a third-party risk management program and assessment process for onboarding third parties.
+
+Management’s Role in Risk Oversight
+
+Our information security team includes our Executive Vice President, Chief Digital & Technology Officer and our Chief Information Security Officer. Our Executive Vice President, Chief Digital & Technology Officer has over 20 years of information technology experience. Prior to Zoetis, he was the VP, Information Technology at Biogen, overseeing all aspects of Infrastructure, IT Operations, and Enterprise Architecture globally and held various corporate leadership roles at Eli Lilly and Company, including Head of IT Infrastructure and Enabling Functions. He holds a bachelor's degree in information systems and a master of business administration degree. Our Chief Information Security Officer, has over 20 years of experience in Information Security, with a specialized focus on Life Sciences and expertise in aligning cybersecurity strategies with enterprise objectives. He holds a bachelor's degree in electronic commerce and a master's degree in information systems.
+
+We have established a cybersecurity governance program with clear roles for the executive management team as well as oversight by the Board of Directors and the Audit Committee. The Zoetis information security team provides regular cyber threat intelligence briefings to management and provides updates to our senior executives on the status of the Company’s security measures and our efforts to identify and mitigate risks from cybersecurity threats. The Zoetis information security team also works closely with the Zoetis Legal team, including the Chief Compliance Officer, to further enhance incident response procedures.For example, we have a corporate crisis management plan in place to govern our response to corporate crises, which could include cyber incidents, and we conduct periodic simulated programs to ensure readiness. This plan also includes a standard
+
+<div align='center'>29 |</div>
+
+{31}------------------------------------------------

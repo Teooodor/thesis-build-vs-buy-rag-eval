@@ -1,0 +1,25 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+|                             |     | December 31, |      2025 |     |   |      2024 |
+|:----------------------------|:----|:-------------|----------:|:----|:--|----------:|
+| Gross Financing Derivatives |     | $            | 1,155,009 |     | $ | 1,067,594 |
+| Net Financing Positions     |     | $            |         — |     | $ |         — |
+
+The following table presents the impact of changes in fair value of the derivatives noted above when considered gross and net of the naturally offsetting non-derivative positions in our Consolidated Statements of Operations (in thousands):
+
+|                                                  |     | Year Ended December 31, |    2025 |     |   |     2024 |
+|:-------------------------------------------------|:----|:------------------------|--------:|:----|:--|---------:|
+| Gains (losses) on Gross Financing Derivatives(1) |     | $                       | 328,436 |     | $ | -114,521 |
+| Gains (losses) on Net Financing Positions(2)     |     | $                       |       — |     | $ |        — |
+
+__________________
+
+(1) Gains and losses on derivatives are recorded in our Consolidated Statements of Operations in the locations shown in Note 12. Derivatives of the Notes to our Consolidated Financial Statements included in Part II, Item 8 of this Annual Report on Form 10-K.
+
+(2) Net gains and losses, after considering the associated naturally offsetting non-derivative positions, are recorded in Transaction expense in the Consolidated Statements of Operations.
+
+As of December 31, 2025 and 2024, a hypothetical 50% increase or decrease in the fair value of these derivative positions, after considering the associated naturally offsetting positions, would not have a material impact on our Consolidated Financial Statements. This hypothetical 50% is calculated as discussed above under Crypto Assets , as the fair value of these derivatives is also derived primarily from the volatility of Bitcoin and Ethereum over a similar period.
+
+<div align='center'>109</div>
+
+{110}------------------------------------------------

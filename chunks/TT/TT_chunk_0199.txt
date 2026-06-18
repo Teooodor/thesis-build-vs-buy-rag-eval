@@ -1,0 +1,33 @@
+[Company: Trane Technologies plc | Ticker: TT | Filing: 10-K]
+
+The following table includes lease costs and related cash flow information for the years ended December 31:
+
+|                                                                              | In millions |   |  2025 |     |   |  2024 |
+|:-----------------------------------------------------------------------------|:------------|:--|------:|:----|:--|------:|
+| Operating lease expense                                                      |             | $ | 244.1 |     | $ | 197.8 |
+| Variable lease expense                                                       |             |   |  39.1 |     |   |  35.6 |
+| Cash paid for amounts included in the measurement of lease liabilities:      |             |   |       |     |   |       |
+| Operating cash flows from operating leases                                   |             |   | 241.1 |     |   | 195.4 |
+| Right-of-use assets obtained in exchange for new operating lease liabilities |             |   | 404.6 |     |   | 244.9 |
+
+Operating lease expense is recognized on a straight-line basis over the lease term. In addition, the Company has certain leases that contain variable lease payments which are based on an index, a rate referenced in the lease or on the actual usage of the leased asset. These payments are not included in the right-of-use asset or lease liability and are expensed as incurred as variable lease expense.
+
+<div align='center'>F-18</div>
+
+{82}------------------------------------------------
+
+Maturities of lease obligations were as follows:
+
+| In millions                        |     | December 31, 
+ 2025         |        |
+|:-----------------------------------|:----|:-------------|-------:|
+| Operating leases:                  |     |              |        |
+| 2026                               |     | $            |  259.8 |
+| 2027                               |     |              |  213.2 |
+| 2028                               |     |              |  166.7 |
+| 2029                               |     |              |  123.3 |
+| 2030                               |     |              |   69.2 |
+| After 2030                         |     |              |  118.0 |
+| Total lease payments               |     | $            |  950.2 |
+| Less: Interest                     |     |              | -125.5 |
+| Present value of lease liabilities |     | $            |  824.7 |

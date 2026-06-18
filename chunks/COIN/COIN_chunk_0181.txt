@@ -1,0 +1,10 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+#### Trading Volume
+We define Trading Volume as the total U.S. dollar equivalent value of spot matched trades transacted between a buyer and seller through our platform, plus half of the value of trades that we routed off our platform for fulfillment, during the period of measurement. Trading Volume does not include volume from other trading products, such as derivatives, equities, or event contracts, but may in the future as those become more material. Trading Volume represents the product of the quantity of assets transacted and the trade price at the time the transaction was executed. As trading activity directly impacts transaction revenue, we believe this measure is a reflection of liquidity on our order books, trading health, and the underlying growth of the onchain economy. Institutions incur lower fees per transaction than consumers and, as a result, the impact of changes in consumer Trading Volume on transaction revenue is more pronounced than the impact of changes in institutional Trading Volume. Within consumer, Advanced traders incur lower fees per transaction than Simple traders, and therefore a shift in the mix of trading between these consumers impacts transaction revenue.
+
+Generally, Trading Volume is primarily influenced by overall market dynamics, namely the price of crypto assets, crypto asset volatility, and macroeconomic conditions, and by our share of total crypto market spot trading volume. In periods of high crypto asset prices and crypto asset volatility, we have generally experienced correspondingly high levels of Trading Volume. In recent quarters, we have also seen market events, product announcements, paid incentives, and competition as influential factors. Trading activity generally directly impacts transaction revenue. However, during periods when new products or markets are being introduced or entered, associated trading volume may not directly impact revenue within the same period, or may impact it indirectly.
+
+<div align='center'>91</div>
+
+{92}------------------------------------------------

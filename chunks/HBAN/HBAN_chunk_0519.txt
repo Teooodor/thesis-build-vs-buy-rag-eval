@@ -1,0 +1,19 @@
+[Company: HUNTINGTON BANCSHARES INC /MD/ | Ticker: HBAN | Filing: 10-K]
+
+|                      | (dollar amounts in millions) |   | At December 31, 2025 |     |   | At December 31, 2024 |
+|:---------------------|:-----------------------------|:--|---------------------:|:----|:--|---------------------:|
+| Assets               |                              |   |                      |     |   |                      |
+| Net loans and leases |                              | $ |                  669 |     | $ |                1,122 |
+| Other assets         |                              |   |                  431 |     |   |                  264 |
+| Total assets         |                              | $ |                1,100 |     | $ |                1,386 |
+| Liabilities          |                              |   |                      |     |   |                      |
+| Long-term borrowings |                              | $ |                  600 |     | $ |                1,023 |
+| Other liabilities    |                              |   |                  152 |     |   |                  109 |
+| Total liabilities    |                              | $ |                  752 |     | $ |                1,132 |
+
+#### 166Huntington Bancshares Incorporated
+{166}------------------------------------------------
+
+Huntington previously completed a securitization transaction by transferring automobile loans to a SPE which was deemed to be a VIE, with the SPE in turn issuing asset-backed notes. The primary purpose of the VIE in the securitization transaction was to issue asset-backed securities with varying levels of credit subordination and payment priority. Huntington retained notes and residual interest in the VIE and, therefore, has an obligation to absorb losses and a right to receive benefits that could potentially be significant to the VIE. In addition, Huntington retained servicing rights for the underlying loans and, therefore, holds the power to direct the activities of the VIE that most significantly impact the economic performance of the VIE. The assets of the VIE are restricted to the settlement of the asset-backed securities and other obligations of the VIE. Third-party holders of the asset-backed notes do not have recourse to the general assets of Huntington.
+
+The economic performance of the VIE is most significantly impacted by the performance of the underlying loans. The VIE is exposed to credit and prepayment risk, which are managed through credit enhancements in the form of reserve accounts, over-collateralization, excess interest on the loans, and the subordination of certain classes of asset-backed securities.

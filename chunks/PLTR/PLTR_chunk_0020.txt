@@ -1,0 +1,20 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+• Our platforms serve as the central analytics system of a major law enforcement agency in northern Europe. Scandinavia has long been at the forefront of data protection, and our software facilitates effective implementation of its rigorous privacy policies.
+
+• A financial institution required strong cryptographic guarantees of access control and selective revelation for sensitive client information on a need-to-know basis. Palantir Foundry’s integrated obfuscation tool for cryptographic processes provided both IT and data governance teams with the necessary functionality and security assurances to establish privacy and governance safeguards in operational workflows carried out by non-technical users. This service, in conjunction with system-wide advanced encryption at both storage and network levels, helps to ensure continuous security guarantees for data throughout the full data use and management lifecycle.
+
+• A customer in Europe needed to adhere to rigorous purpose specification and proportionality requirements during sensitive analytical workflows. We worked with the customer to implement technical measures requiring analysts to provide reviewable justifications for access. Those controls were further supported by auditing capabilities to ensure that data processing satisfied legitimate purposes under the relevant regulations.
+
+• A European telecommunications company needed to process personal data for a customer support workflow, while complying with the necessity and proportionality requirements of the European General Data Protection Regulation (“GDPR”). The client leveraged Palantir’s minimization tool to obfuscate sensitive data in workflows, while allowing cell-level access by operational users based on demonstrated need.
+
+• Our platforms provide capabilities for managing AI use cases to enable our public and private sector customers to better align their AI practices with governance requirements under the EU AI Act and other applicable regulations.
+
+#### Our Team
+We employ a team of engineers, lawyers, philosophers, and social scientists to ensure that our company remains a leader in the field when it comes to privacy practices and software development.
+
+<div align='center'>9</div>
+
+{9}------------------------------------------------
+
+The Privacy and Civil Liberties Engineering team is responsible for ensuring a culture of responsibility around the development and use of our technology by leading the development of privacy-enhancing technologies, publishing research, consulting with policymakers, helping our customers implement data governance best practices, and facilitating company-wide dialogue on ethical issues. The team is supported by the Palantir Council of Advisors on Privacy and Civil Liberties, a group of independent experts in privacy law, policy, and ethics who help us to understand and address the implications of our work.

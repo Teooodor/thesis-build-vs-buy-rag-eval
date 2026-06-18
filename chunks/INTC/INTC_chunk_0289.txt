@@ -1,0 +1,22 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+|                                                                    | Years Ended (In Millions) |   | Dec 27, 2025 |     |   | Dec 28, 2024 |
+|:-------------------------------------------------------------------|:--------------------------|:--|-------------:|:----|:--|-------------:|
+| Changes in projected benefit obligation for pension benefit plans: |                           |   |              |     |   |              |
+| Beginning projected benefit obligation                             |                           | $ |        2,646 |     | $ |        2,825 |
+| Service cost                                                       |                           |   |           35 |     |   |           33 |
+| Interest cost                                                      |                           |   |          124 |     |   |          122 |
+| Actuarial (gain) loss                                              |                           |   |         -137 |     |   |          -40 |
+| Currency exchange rate changes                                     |                           |   |          249 |     |   |         -107 |
+| Plan curtailments                                                  |                           |   |          -12 |     |   |           -4 |
+| Plan settlements                                                   |                           |   |         -182 |     |   |         -143 |
+| Other                                                              |                           |   |          -66 |     |   |          -40 |
+| Ending projected benefit obligation1                               |                           |   |        2,657 |     |   |        2,646 |
+| Changes in fair value of plan assets for pension benefit plans:    |                           |   |              |     |   |              |
+| Beginning fair value of plan assets                                |                           |   |        2,142 |     |   |        2,212 |
+| Actual return on plan assets                                       |                           |   |           34 |     |   |          121 |
+| Currency exchange rate changes                                     |                           |   |          178 |     |   |          -74 |
+| Plan settlements                                                   |                           |   |         -182 |     |   |         -143 |
+| Other                                                              |                           |   |           26 |     |   |           26 |
+| Ending fair value of plan assets2                                  |                           |   |        2,198 |     |   |        2,142 |
+| Net unfunded status of pension benefit plans                       |                           | $ |          459 |     | $ |          504 |

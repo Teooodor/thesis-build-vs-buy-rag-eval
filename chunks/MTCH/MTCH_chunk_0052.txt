@@ -1,0 +1,51 @@
+[Company: Match Group, Inc. | Ticker: MTCH | Filing: 10-K]
+
+they will not do so in the future. Accordingly, we may face claims from others challenging our use of open source
+
+software, claiming ownership of, or seeking to enforce the license terms applicable to such open source
+
+software, including by demanding release of the open source software, derivative works or our proprietary
+
+source code that was developed or distributed with such software. Such claims could also require us to purchase
+
+a commercial license or require us to devote additional research and development resources to change our
+
+software, any of which would have a negative effect on our business and results of operations. In addition, if the
+
+license terms for the open source code change, we may be forced to re-engineer our software or incur additional
+
+costs. Additionally, the terms of many open source licenses to which we are subject have not been interpreted
+
+by U.S. or foreign courts. There is a risk that open source software licenses could be construed in a manner that
+
+imposes unanticipated conditions or restrictions on our ability to conduct our operations or market or provide
+
+our services.
+
+In addition, we increasingly rely on open source and other publicly available datasets in developing,
+
+training and improving AI and machine learning models, including large language models. To the extent such
+
+datasets are not properly licensed, contain content subject to intellectual property or other legal restrictions, or
+
+are otherwise used in a manner inconsistent with applicable license terms or laws, the resulting models and
+
+related outputs could be subject to claims of infringement, misappropriation or other violations and could
+
+require us to modify, retrain or discontinue use of affected models, limit the functionality of our products, obtain
+
+costly licenses, or result in litigation, regulatory inquiries, reputational harm or other adverse consequences.
+
+We also develop technology that we make available via open source to third parties that can use this
+
+technology for use in their own products and services. We may not have insight into, or control over, the
+
+practices of third parties who may utilize such technologies. As such, we cannot guarantee that third parties will
+
+not use such technologies for improper purposes, including through the dissemination of illegal, inaccurate,
+
+defamatory or harmful content, intellectual property infringement or misappropriation, furthering bias or
+
+discrimination, cybersecurity attacks, data privacy violations, other activities that threaten people’s safety or
+
+well-being on- or offline, or to develop competing technologies. Such improper use by any third party could

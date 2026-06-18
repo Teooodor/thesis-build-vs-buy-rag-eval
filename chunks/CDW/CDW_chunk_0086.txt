@@ -1,0 +1,20 @@
+[Company: CDW Corp | Ticker: CDW | Filing: 10-K]
+
+(1) Includes items such as depreciation and amortization, deferred income taxes, provision for credit losses, and equity-based compensation expense.
+
+Net cash provided by operating activities decreased $72 million in 2025 compared to 2024. This decrease was primarily attributable to Accounts receivable, partially offset by Accounts payable-trade. The decrease from Accounts receivable and the increase from Accounts payable-trade was primarily due to higher sales activity in 2025 and timing of collections and payments.
+
+<div align='center'>35</div>
+
+{36}------------------------------------------------
+
+In order to manage our working capital and operating cash needs, we monitor our cash conversion cycle, defined as days of sales outstanding (DSO) in accounts receivable plus days of supply in inventory (DIO) minus days of purchases outstanding (DPO) in accounts payable, based on a rolling three-month average. Netted down revenue results in an increase to both DSO and DPO as the corresponding receivables and payables reflect the gross amounts due from customers and due to vendors while the corresponding sales and cost of sales are reflected on a net basis within Net sales. Additionally, as customers continue to shift to multi-year software purchases, unbilled receivables and DSO are expected to continue to increase. This customer shift in purchasing is also expected to increase accounts payable and DPO, as the timing of vendor payments aligns with customer collections. Components of our cash conversion cycle are as follows:
+
+|                                        |     | December 31, |     |     |      |     |
+| (in days)                              |     |         2025 |     |     | 2024 |     |
+| Days of sales outstanding (DSO)(1)     |     |              |  95 |     |      |  84 |
+| Days of supply in inventory (DIO)(2)   |     |              |  11 |     |      |  13 |
+| Days of purchases outstanding (DPO)(3) |     |              | -90 |     |      | -79 |
+| Cash conversion cycle                  |     |              |  16 |     |      |  18 |
+
+(1) Represents the rolling three-month average of the balance of the current portion of Accounts receivable, net at the end of the period, divided by average daily Net sales for the same three-month period. Also incorporates components of other miscellaneous receivables.

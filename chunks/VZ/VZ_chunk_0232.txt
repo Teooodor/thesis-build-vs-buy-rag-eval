@@ -1,0 +1,16 @@
+[Company: VERIZON COMMUNICATIONS INC | Ticker: VZ | Filing: 10-K]
+
+The following table displays the amounts recorded in Long-term debt in our consolidated balance sheets related to cumulative basis adjustments for our interest rate swaps designated as fair value hedges. The cumulative amounts exclude cumulative basis adjustments related to foreign exchange risk.
+
+| At December 31,                                                                                               |     |   |        | 2025 |     |   |        | (dollars in millions) 
+ 2024                  |
+|:--------------------------------------------------------------------------------------------------------------|:----|:--|-------:|:-----|:----|:--|-------:|:----------------------|
+| Carrying amount of hedged liabilities                                                                         |     | $ | 18,815 |      |     | $ | 18,863 |                       |
+| Cumulative amount of fair value hedging adjustment included in the carrying amount of the hedged liabilities  |     |   | -4,841 |      |     |   | -5,192 |                       |
+| Cumulative amount of fair value hedging adjustment remaining for which hedge accounting has been discontinued |     |   |    214 |      |     |   |    281 |                       |
+
+Interest Rate Swaps
+
+We enter into interest rate swaps to achieve a targeted mix of fixed and variable rate debt. We principally receive fixed rates and pay variable rates, resulting in a net increase or decrease to Interest expense. These swaps are designated as fair value hedges and hedge against interest rate risk exposure of designated debt issuances. We record the interest rate swaps at fair value in our consolidated balance sheets as assets and liabilities. Changes in the fair value of the interest rate swaps are recorded to Interest expense, which are primarily offset by changes in the fair value of the hedged debt due to changes in interest rates.
+
+Cross Currency Swaps

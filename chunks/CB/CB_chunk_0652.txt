@@ -1,0 +1,19 @@
+[Company: Chubb Ltd | Ticker: CB | Filing: 10-K]
+
+Stock options
+
+Both incentive and non-qualified stock options are principally granted at an option price per share equal to the grant date fair value of Chubb's Common Shares. Stock options are generally granted with a 3-year vesting period and a 10-year term. Stock options vest in equal annual installments over the respective vesting period, which is also the requisite service period.
+
+Chubb's 2025 share-based compensation expense includes a portion of the cost related to the 2022 through 2025 stock option grants. Stock option fair value was estimated on the grant date using the Black-Scholes option-pricing model that uses the weighted-average assumptions noted below:
+
+|                         |     |      | 2025      |     |      | 2024      |     |      | Year Ended December 31 
+ 2023                   |
+|:------------------------|:----|-----:|:----------|:----|-----:|:----------|:----|-----:|:-----------------------|
+| Dividend yield          |     |  1.3 | %         |     |  1.4 | %         |     |  1.7 | %                      |
+| Expected volatility     |     | 23.0 | %         |     | 22.0 | %         |     | 23.0 | %                      |
+| Risk-free interest rate |     |  4.0 | %         |     |  4.3 | %         |     |  4.1 | %                      |
+| Expected life           |     |      | 5.6 years |     |      | 5.7 years |     |      | 5.7 years              |
+
+The risk-free interest rate is based on the U.S. Treasury yield curve in effect at the time of grant. The expected life (estimated period of time from grant to exercise date) is estimated using the historical exercise behavior of employees. The expected volatility is calculated as a blend of (a) historical volatility based on daily closing prices over a period equal to the expected life assumption and (b) implied volatility derived from Chubb's publicly traded options.
+
+The following table presents a roll-forward of Chubb's stock options:

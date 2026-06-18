@@ -1,0 +1,13 @@
+[Company: Public Storage | Ticker: PSA | Filing: 10-K]
+
+#### December 31, 2025
+|                                                                                                                              |     | 2025 |     |        |     | 2024 |     |        |     | 2023 |     |        |
+|:-----------------------------------------------------------------------------------------------------------------------------|:----|:-----|:----|-------:|:----|:-----|:----|-------:|:----|:-----|:----|-------:|
+| Aggregate exercise date intrinsic value of options and AO LTIP units exercised or converted during the year (in 000's)       |     | $    |     | 15,091 |     | $    |     | 85,833 |     | $    |     | 35,662 |
+| Average assumptions used in valuing options and AO LTIP units with the Black-Scholes method:                                 |     |      |     |        |     |      |     |        |     |      |     |        |
+| Expected life of options in years, based upon historical experience                                                          |     |      |     |      6 |     |      |     |      6 |     |      |     |      6 |
+| Risk-free interest rate                                                                                                      |     |      |     |   4.1% |     |      |     |   4.2% |     |      |     |   3.5% |
+| Expected volatility, based upon historical volatility                                                                        |     |      |     |  25.1% |     |      |     |  24.4% |     |      |     |  24.4% |
+| Expected dividend yield                                                                                                      |     |      |     |   3.9% |     |      |     |   4.3% |     |      |     |   4.2% |
+| Average assumptions used in valuing options and AO LTIP units with market conditions with the Monte-Carlo simulation method: |     |      |     |        |     |      |     |        |     |      |     |        |
+| Expected life of options in years, based upon historical experience                                                          |     |      |     |      7 |     |      |     |      7 |     |      |     |      7 |

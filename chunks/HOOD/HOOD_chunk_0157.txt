@@ -1,0 +1,11 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+As we expand our cryptocurrency product and service offerings, the risks associated with failing to safeguard and manage cryptocurrencies we hold on behalf of our customers increase. Our success and the success of our offerings require significant public confidence in our ability to properly manage customers’ balances and handle large transaction volumes and amounts of customer funds. Any failure by us to maintain the necessary controls or to manage the cryptocurrencies we hold on behalf of our customers and funds appropriately and in compliance with applicable regulatory requirements could result in reputational harm, significant financial losses, lead customers to discontinue or reduce their use of our services, and result in significant penalties and fines and additional restrictions.
+
+We hold all settled cryptocurrencies in custody on behalf of customers in two types of wallets: (i) hot wallets, which are managed online, and (ii) cold wallets, which are managed entirely offline and require physical access controls. With the exception of Bitstamp (discussed below), Robinhood does not utilize third-party custodians for settled cryptocurrencies, but does integrate proprietary technology from a third-party industry-standard vendor into the systems Robinhood uses to support the custody, transfer and
+
+<div align='center'>71</div>
+
+{73}------------------------------------------------
+
+settlement operations of its wallets. As noted, Bitstamp does use third party custodians. Failures, problems or issues at these third party custodians could subject Bitstamp to various forms of risk and may have a significant impact on Bitstamp’s business and reputation, which, in turn, could harm Robinhood’s business and reputation more broadly.

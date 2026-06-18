@@ -1,0 +1,20 @@
+[Company: MICRON TECHNOLOGY INC | Ticker: MU | Filing: 10-K]
+
+#### Note 17. Derivative Instruments
+| Assets(2)                                                   
+ As of August 28, 2025                                       |     | Notional or Contractual Amount 
+ Liabilities(3)                 |       |     | Fair Value(1)of |    |     |   |      |
+|:------------------------------------------------------------|:----|:-------------------------------|------:|:----|:----------------|---:|:----|:--|-----:|
+| Derivative instruments with hedge accounting designation    |     |                                |       |     |                 |    |     |   |      |
+| Cash flow currency hedges                                   |     | $                              | 3,271 |     | $               | 41 |     | $ |  -64 |
+| Cash flow commodity hedges                                  |     |                                |   393 |     |                 | 19 |     |   |  -20 |
+| Fair value currency hedges                                  |     |                                | 3,049 |     |                 |  1 |     |   |  -10 |
+| Derivative instruments without hedge accounting designation |     |                                |       |     |                 |    |     |   |      |
+| Non-designated currency hedges                              |     |                                | 3,477 |     |                 |  3 |     |   |  -18 |
+|                                                             |     |                                |       |     | $               | 64 |     | $ | -112 |
+| As of August 29, 2024                                       |     |                                |       |     |                 |    |     |   |      |
+| Derivative instruments with hedge accounting designation    |     |                                |       |     |                 |    |     |   |      |
+| Cash flow currency hedges                                   |     | $                              | 3,724 |     | $               | 57 |     | $ |  -71 |
+| Cash flow commodity hedges                                  |     |                                |   471 |     |                 | 20 |     |   |   -7 |
+| Fair value currency hedges                                  |     |                                | 2,511 |     |                 |  — |     |   |  -41 |
+| Fair value interest rate hedges                             |     |                                |   900 |     |                 |  — |     |   |  -60 |

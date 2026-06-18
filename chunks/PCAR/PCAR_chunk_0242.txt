@@ -1,0 +1,14 @@
+[Company: PACCAR INC | Ticker: PCAR | Filing: 10-K]
+
+| Total marketable securities                        |     | $       | 292.0 |     | $       | 2,486.8 |     | $     | 2,778.8 |
+| Derivatives                                        |     |         |       |     |         |         |     |       |         |
+| Cross currency swaps                               |     |         |       |     | $       |   121.3 |     | $     |   121.3 |
+| Interest-rate swaps                                |     |         |       |     |         |    10.9 |     |       |    10.9 |
+| Foreign-exchange contracts                         |     |         |       |     |         |    74.8 |     |       |    74.8 |
+| Total derivative assets                            |     |         |       |     | $       |   207.0 |     | $     |   207.0 |
+| Liabilities:                                       |     |         |       |     |         |         |     |       |         |
+| Derivatives                                        |     |         |       |     |         |         |     |       |         |
+| Cross currency swaps                               |     |         |       |     | $       |    28.7 |     | $     |    28.7 |
+| Interest-rate swaps                                |     |         |       |     |         |    12.4 |     |       |    12.4 |
+| Foreign-exchange contracts                         |     |         |       |     |         |     5.6 |     |       |     5.6 |
+| Total derivative liabilities                       |     |         |       |     | $       |    46.7 |     | $     |    46.7 |

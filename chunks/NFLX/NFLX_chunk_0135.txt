@@ -1,0 +1,30 @@
+[Company: NETFLIX INC | Ticker: NFLX | Filing: 10-K]
+
+|                                          |     | As of December 31,                                  
+ 2025                                                
+ (in thousands, except lease term and discount rate) |           |           |     | 2024 |           |           |
+|:-----------------------------------------|:----|:----------------------------------------------------|----------:|:----------|:----|:-----|----------:|:----------|
+| Operating lease right-of-use assets, net |     | $                                                   | 2,207,161 |           |     | $    | 2,102,310 |           |
+| Current operating lease liabilities      |     | $                                                   |   460,475 |           |     | $    |   428,482 |           |
+| Non-current operating lease liabilities  |     |                                                     | 2,052,526 |           |     |      | 1,983,688 |           |
+| Total operating lease liabilities        |     | $                                                   | 2,513,001 |           |     | $    | 2,412,170 |           |
+| Weighted-average remaining lease term    |     |                                                     |           | 7.0 years |     |      |           | 6.9 years |
+| Weighted-average discount rate           |     |                                                     |       3.8 | %         |     |      |       3.5 | %         |
+
+Maturities of operating lease liabilities as of December 31, 2025 were as follows (in thousands):
+
+<div align='center'>52</div>
+
+{54}------------------------------------------------
+
+| Due in 12 month period ended December 31, 
+ 2026                                      |     |                                   |   |   555,684 |
+|:------------------------------------------|:----|:----------------------------------|:--|----------:|
+| 2027                                      |     |                                   |   |   481,542 |
+| 2028                                      |     |                                   |   |   422,982 |
+| 2029                                      |     |                                   |   |   351,107 |
+| 2030                                      |     |                                   |   |   292,154 |
+| Thereafter                                |     |                                   |   |   782,470 |
+|                                           |     |                                   |   | 2,885,939 |
+| Less imputed interest                     |     |                                   |   |  -372,938 |
+|                                           |     | Total operating lease liabilities | $ | 2,513,001 |

@@ -1,0 +1,17 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+Data and assumptions used in the fair value calculation, as well as the valuation’s sensitivity to rate fluctuations, related to residential MSRs (excluding related derivative instruments) as of December 31 are as follows:
+
+|                                                  |     | 2025                  
+ (Dollars in millions) |        |     |     | 2024 |        |     |
+|:-------------------------------------------------|:----|:----------------------|-------:|----:|:----|:-----|-------:|----:|
+| Unpaid principal balance                         |     | $                     | 64,631 |     |     | $    | 67,546 |     |
+| Weighted-average CPR (%)                         |     |                       |    7.5 |   % |     |      |    8.0 |   % |
+| Estimated impact on fair value of a 10% increase |     | $                     |    -36 |     |     | $    |    -37 |     |
+| Estimated impact on fair value of a 20% increase |     | $                     |    -70 |     |     | $    |    -78 |     |
+| Option-adjusted spread (basis points)            |     |                       |    496 |     |     |      |    505 |     |
+| Estimated impact on fair value of a 10% increase |     | $                     |    -22 |     |     | $    |    -22 |     |
+| Estimated impact on fair value of a 20% increase |     | $                     |    -44 |     |     | $    |    -45 |     |
+| Weighted-average coupon interest rate            |     |                       |    3.9 |   % |     |      |    3.8 |   % |
+| Weighted-average remaining maturity (months)     |     |                       |        | 289 |     |      |        | 296 |
+| Weighted-average servicing fee (basis points)    |     |                       |   27.6 |     |     |      |   27.3 |     |

@@ -1,0 +1,26 @@
+[Company: Live Nation Entertainment, Inc. | Ticker: LYV | Filing: 10-K]
+
+◦ Supporting mergers and acquisitions activities, including integration of newly acquired businesses;
+
+◦ Performing security architecture reviews in existing enterprise systems and in those of newly acquired organizations;
+
+◦ Procuring and arranging for the implementation of both protective and detective controls across our business;
+
+◦ Monitoring and ensuring Payment Card Industry Data Security Standard (PCI-DSS) compliance where required across the enterprise; and
+
+◦ Monitor for cybersecurity vulnerabilities and defects, including through penetration testing assessments.
+
+• Technical Safeguards: We have implemented technical safeguards that are designed to protect our information systems from cybersecurity threats, including firewalls, intrusion prevention and detection systems, endpoint detection and response, and access controls, which are evaluated and improved through vulnerability assessments and cybersecurity threat intelligence, as well as external audits and certifications. The Cyber Security department also manages security log information, and carries out vulnerability and application scanning to support the identification of cyber risks.
+
+• Incident Response and Recovery Planning: We maintain comprehensive incident response, business continuity, and disaster recovery plans designed to guide our response to cybersecurity incidents. We also conduct regular tabletop exercises to test these plans and ensure personnel are familiar with their roles in a response scenario.
+
+• Third-Party Risk Management (TPRM): We maintain a comprehensive, risk-based approach to identifying and overseeing material cybersecurity threats presented by third parties, including vendors, service providers, and other external users of our systems, as well as the systems of third parties that could adversely impact our business in the event of a material cybersecurity incident affecting those third-party systems, including any outside auditors or consultants who advise on our cybersecurity systems.
+
+• Education and Awareness: We provide regular, mandatory training for all levels of employees regarding cybersecurity threats to equip our employees with effective tools to address cybersecurity threats, and to communicate our evolving cybersecurity policies, standards, processes, and practices.
+
+<div align='center'>26</div>
+
+{29}------------------------------------------------
+
+#### Governance
+The Board, in coordination with our Executive Steering Committee and the Audit Committee, oversees our cybersecurity program, including the management of cybersecurity threats. The Executive Steering Committee receives regular presentations and reports on developments in the cybersecurity space, including risk management practices, recent developments, evolving standards, vulnerability assessments, third-party and independent reviews, the threat environment, technological trends and cybersecurity.

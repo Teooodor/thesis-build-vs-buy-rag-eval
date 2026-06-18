@@ -1,0 +1,15 @@
+[Company: TRAVELERS COMPANIES, INC. | Ticker: TRV | Filing: 10-K]
+
+| (for the year ended December 31,)                                  |     | 2025 |       |         |     | 2024 |       |         |     | 2023           |       |         |
+|:-------------------------------------------------------------------|:----|:-----|------:|--------:|:----|:-----|------:|--------:|:----|:---------------|------:|--------:|
+| Assumptions used in estimating fair value of options on grant date |     |      |       |         |     |      |       |         |     |                |       |         |
+| Expected term of stock options                                     |     |      |       | 6 years |     |      |       | 6 years |     |                |       | 6 years |
+| Expected volatility of Company’s stock                             |     |      | 26.22 |       % |     |      | 25.80 |       % |     | 25.63% -25.99% |       |         |
+| Weighted average volatility                                        |     |      | 26.22 |       % |     |      | 25.80 |       % |     |                | 25.63 |       % |
+| Expected annual dividend per share                                 |     |      |       |   $4.20 |     |      |       |   $4.00 |     |                |       |   $3.72 |
+| Risk-free rate                                                     |     |      |  4.39 |       % |     |      |  3.99 |       % |     | 3.63% -3.89%   |       |         |
+| Additional information                                             |     |      |       |         |     |      |       |         |     |                |       |         |
+| Weighted average grant-date fair value of                          
+ options granted (per share)                                        |     | $    | 68.92 |         |     | $    | 56.45 |         |     | $              | 47.77 |         |
+| Total intrinsic value of options exercised                         
+ during the year (in millions)                                      |     | $    |   186 |         |     | $    |   205 |         |     | $              |    58 |         |

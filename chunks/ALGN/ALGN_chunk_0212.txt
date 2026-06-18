@@ -1,0 +1,21 @@
+[Company: ALIGN TECHNOLOGY INC | Ticker: ALGN | Filing: 10-K]
+
+The total fair value of MSUs vested as of their respective vesting dates during 2025, 2024 and 2023 was $ 5.7million, $ 10.1million and $ 7.8million, respectively. As of December 31, 2025, we expect to recognize $ 44.9million of total unamortized compensation costs, net of estimated forfeitures, related to MSUs over a weighted average period of 1.3years.
+
+<div align='center'>86</div>
+
+{86}------------------------------------------------
+
+The fair value of MSUs is estimated at the grant date using a Monte Carlo simulation that includes factors for market conditions. The weighted average assumptions used in the Monte Carlo simulation were as follows:
+
+|                                                     |     | Year Ended December 31, |   2025 |     |     |   |   2024 |     |     |   |   2023 |     |
+|:----------------------------------------------------|:----|:------------------------|-------:|----:|:----|:--|-------:|----:|:----|:--|-------:|----:|
+| Expected term (in years)                            |     |                         |        | 3.0 |     |   |        | 3.0 |     |   |        | 3.0 |
+| Expected volatility                                 |     |                         |   51.5 |   % |     |   |   52.0 |   % |     |   |   59.1 |   % |
+| Risk-free interest rate                             |     |                         |    4.2 |   % |     |   |    4.3 |   % |     |   |    4.3 |   % |
+| Expected dividends                                  |     |                         |      — |     |     |   |      — |     |     |   |      — |     |
+| Weighted average fair value per share at grant date |     | $                       | 362.98 |     |     | $ | 617.79 |     |     | $ | 629.53 |     |
+
+Restricted Stock Units with Performance Conditions (“PSUs”)
+
+Our PSUs typically include a service and performance condition. We recognize share-based compensation expense for PSUs if it is probable that the performance condition will be achieved.

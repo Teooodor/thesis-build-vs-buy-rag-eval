@@ -1,0 +1,19 @@
+[Company: SEMPRA | Ticker: SRE | Filing: 10-K]
+
+CRRs are recorded at fair value based almost entirely on the most current auction prices published by the California ISO, an objective source. Annual auction prices are published once a year, typically in the middle of November, and are the basis for valuing CRRs settling in the following year. For the CRRs settling from January 1 to December 31, the auction price inputs, at a given location, were in the following ranges for the years indicated below:
+
+| CONGESTION REVENUE RIGHTS AUCTION PRICE INPUTS 
+ Settlement year                                |     |   | Price per MWh |       |     |    |     |   |     |       |     |   |     | Median price per MWh |       |
+|:-----------------------------------------------|:----|:--|:--------------|------:|:----|:---|:----|:--|:----|------:|:----|:--|:----|:---------------------|------:|
+| 2026                                           |     | $ |               | -0.31 |     | to |     | $ |     | 13.76 |     | $ |     |                      |  4.05 |
+| 2025                                           |     |   |               | -7.38 |     | to |     |   |     | 15.54 |     |   |     |                      |  0.01 |
+| 2024                                           |     |   |               | -3.69 |     | to |     |   |     |  9.55 |     |   |     |                      | -0.44 |
+
+#### 2025 Form 10-K | F-115
+{255}------------------------------------------------
+
+Tab le of Cont ents
+
+The impact associated with discounting is not significant. Because these auction prices are a less observable input, these instruments are classified as Level 3. The fair value of these instruments is derived from auction price differences between two locations. Positive values between two locations represent expected future reductions in congestion costs, whereas negative values between two locations represent expected future charges. Valuation of our CRRs is sensitive to a change in auction price. If auction prices at one location increase (decrease) relative to another location, this could result in a significantly higher (lower) fair value measurement. We summarize CRR volumes in Note 10.
+
+Other Sempra

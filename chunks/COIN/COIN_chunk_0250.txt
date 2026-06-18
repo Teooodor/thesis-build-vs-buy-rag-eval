@@ -1,0 +1,11 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+The Company believes the reclassification of USDC to Cash and cash equivalents is preferable because it better reflects its economic substance and the manner in which it is utilized by the Company. USDC is readily convertible to known amounts of cash, allowing for near-instant, one-to-one redemption of USDC for U.S. dollars. Furthermore, the underlying reserves backing USDC, comprising cash in segregated accounts titled for benefit of USDC holders and a government money market fund that holds cash, short-duration U.S. Treasuries, and overnight U.S. Treasury repurchase agreements, exhibit the risk and liquidity characteristics of cash equivalents as defined in ASC 230, Statement of Cash Flows.
+
+The Company further believes the application of our accounting policies for crypto lending, borrowing, and collateral to USDC lending, borrowing, and collateral is preferable as it aligns the accounting with our other crypto collateralized arrangements and financing activities and better reflects the risks and transfer of economic benefits of the related transactions.
+
+This change in accounting principle has been applied retrospectively to all periods presented, including in the Consolidated Balance Sheets and Statements of Cash Flows. This reclassification had no effect on previously reported total assets, total liabilities, equity, net income, or earnings per share for any period presented.
+
+The following tables show the changes in presentation in the Consolidated Balance Sheets and Statements of Cash Flows upon the Company’s change in accounting principle (in thousands):
+
+Consolidated Balance Sheets Extract

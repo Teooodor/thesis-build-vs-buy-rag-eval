@@ -1,0 +1,12 @@
+[Company: Ares Management Corp | Ticker: ARES | Filing: 10-K]
+
+| Derivatives:                                    |     |         |   |     |          |            |     |           |           |     |                             |           |     |       |            |
+| Foreign currency forward contracts              |     |         | — |     |          |      4,889 |     |           |         — |     |                             |         — |     |       |      4,889 |
+| Total derivative assets, at fair value          |     |         | — |     |          |      4,889 |     |           |         — |     |                             |         — |     |       |      4,889 |
+| Total assets, at fair value                     |     | $       | — |     | $        |  5,421,755 |     | $         | 3,636,964 |     | $                           | 3,791,056 |     | $     | 12,849,775 |
+| Liabilities, at fair value                      |     |         |   |     |          |            |     |           |           |     |                             |           |     |       |            |
+| Loan obligations of CLOs                        |     | $       | — |     | $        | -7,359,072 |     | $         |         — |     | $                           |         — |     | $     | -7,359,072 |
+| Derivatives:                                    |     |         |   |     |          |            |     |           |           |     |                             |           |     |       |            |
+| Foreign currency forward contracts              |     |         | — |     |          |     -4,842 |     |           |         — |     |                             |         — |     |       |     -4,842 |
+| Asset swaps                                     |     |         | — |     |          |          — |     |           |      -114 |     |                             |         — |     |       |       -114 |
+| Total derivative liabilities, at fair value     |     |         | — |     |          |     -4,842 |     |           |      -114 |     |                             |         — |     |       |     -4,956 |

@@ -1,0 +1,13 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+| Facility Name    |     | Location   |     | Commodity Handled                                 |     | Interest |     |   |     | Gross Storage Capacity (MBbl) |       |     | Gross Rack Capacity (MB/D) |    |     |
+| Paola            |     | Kansas     |     | Refined Petroleum Products                        |     |          | 100 | % |     |                               |   978 |     |                            |    | N/A |
+| Pasadena         |     | Texas      |     | Refined Petroleum Products, NGL                   |     |          | 100 |   |     |                               | 3,558 |     |                            | 70 |     |
+| Pecan Grove      |     | Louisiana  |     | Lubricant Base Stocks, Refined Petroleum Products |     |          | 100 |   |     |                               |   177 |     |                            |    | N/A |
+| Ponca City       |     | Oklahoma   |     | Refined Petroleum Products                        |     |          | 100 |   |     |                               |    63 |     |                            | 22 |     |
+| Ponca City Crude |     | Oklahoma   |     | Crude Oil                                         |     |          | 100 |   |     |                               | 1,229 |     |                            |    | N/A |
+| Portland         |     | Oregon     |     | Refined Petroleum Products                        |     |          | 100 |   |     |                               |   650 |     |                            | 38 |     |
+| Renton           |     | Washington |     | Refined Petroleum Products                        |     |          | 100 |   |     |                               |   243 |     |                            | 19 |     |
+| Richmond         |     | California |     | Refined Petroleum Products                        |     |          | 100 |   |     |                               |   343 |     |                            | 30 |     |
+| Rock Springs     |     | Wyoming    |     | Refined Petroleum Products                        |     |          | 100 |   |     |                               |   132 |     |                            |  8 |     |
+| Sacramento       |     | California |     | Refined Petroleum Products                        |     |          | 100 |   |     |                               |   146 |     |                            | 12 |     |

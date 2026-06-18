@@ -1,0 +1,13 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+|                                                          |     | Number of Shares |            |           |     | Weighted-Average Exercise Price |       |     | Weighted- Average Remaining Life |     |      |     | Total Intrinsic Value 
+ (in millions)         |     |
+|:---------------------------------------------------------|:----|:-----------------|-----------:|----------:|:----|:--------------------------------|------:|:----|:---------------------------------|:----|-----:|:----|:----------------------|----:|
+| Balance at December 31, 2024                             |     |                  |            | 7,843,554 |     | $                               |  4.49 |     |                                  |     |  2.8 |     | $                     | 257 |
+| Granted during the period                                |     |                  |          — |           |     |                                 |     — |     |                                  |     |      |     |                       |     |
+| Exercised during the period                              |     |                  | -4,206,007 |           |     |                                 |  3.71 |     |                                  |     |      |     |                       |     |
+| Expired during the period                                |     |                  |   -538,191 |           |     |                                 |  0.18 |     |                                  |     |      |     |                       |     |
+| Forfeited during the period                              |     |                  |    -65,377 |           |     |                                 | 14.15 |     |                                  |     |      |     |                       |     |
+| Balance at December 31, 2025                             |     |                  |  3,033,979 |           |     | $                               |  6.12 |     |                                  |     | 2.29 |     | $                     | 325 |
+| Options vested and expected to vest at December 31, 2025 |     |                  |            | 3,033,979 |     | $                               |  6.12 |     |                                  |     | 2.29 |     | $                     | 325 |
+| Options exercisable at December 31, 2025                 |     |                  |            | 2,945,987 |     | $                               |  5.88 |     |                                  |     | 2.27 |     | $                     | 316 |

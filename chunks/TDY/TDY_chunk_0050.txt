@@ -1,0 +1,21 @@
+[Company: TELEDYNE TECHNOLOGIES INC | Ticker: TDY | Filing: 10-K]
+
+<div align='center'>19</div>
+
+{21}------------------------------------------------
+
+| Item 1B.    Unresolved Staff Comments |
+
+None.
+
+| Item 1C.    Cybersecurity |
+
+We face multiple cybersecurity threats, including ransomware, advanced persistent threats from state-affiliated groups, insider threats, business e-mail compromise fraud attempts including variants using other messaging systems, and partner compromises. We have experienced cyber-attacks in the past and may experience cybersecurity incidents going forward. Our customers, development partners and suppliers face similar cybersecurity threats. While prior incidents have not materially affected our business, results of operations or financial condition, there is no guarantee that a future cyber-incident would not affect our business strategy, results of operations or financial condition.See Item 1A. “ Risk Factors” for more information on our cybersecurity risks.
+
+Risk Management and Strategy
+
+Our cybersecurity risk management strategy prioritizes risk identification, quantification, communication and mitigation, and this strategy is aligned with our overall Enterprise Risk Management strategy.Our strategy focuses on the deterrence, early detection, interception, and interruption of potential cyber-attacks early, before loss or damage occurs.
+
+We strive to routinely monitor, evaluate, prioritize and mitigate vulnerabilities, in order to deter attacks. Our policies and processes are compliant with applicable control frameworks provided by the U.S. National Institute of Standards and Technology (“NIST”), the Cybersecurity Maturity Model Certification (“CMMC”) and other applicable standards. Where appropriate, we obtain certifications including ISO27001, and Cyber Essentials Plus.
+
+Our employees are required to take cybersecurity-related training which promotes awareness of how to detect and respond to cybersecurity threats. Additional training may be provided following near-miss events or when otherwise indicated. In certain circumstances, we require certain development partners and suppliers to conduct similar training programs, to reduce the risk of partner compromise or third-party risk exposure arising. Teledyne subscribes to third-partycyber-risk reporting services for use in third-party cyber-risk management. Teledyne provides training for its procurement, contracts and staff on the use of these reports to help identify and manage cyber threat exposure associated with suppliers, contractors and other business partners.We utilize benchmarking against peers in the industry to validate our defense posture, and we conduct internal and external assessments to evaluate our controls around information technology, operating technology and product and service information security.

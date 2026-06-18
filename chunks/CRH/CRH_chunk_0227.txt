@@ -1,0 +1,24 @@
+[Company: CRH PUBLIC LTD CO | Ticker: CRH | Filing: 10-K]
+
+Performance Share Units
+
+PSUs provide an employee with the right to receive shares of the Company’s stock, subject to fulfillment of certain market, performance and service conditions over a vesting period. The number of shares authorized under the EIP during the year ended December 31, 2025 did not exceed 10% of the issued share capital at that time. The performance conditions are as follows for the 2025 PSUs: 25% is subject to a Total Shareholder Return (TSR) performance measured against a tailored peer group; 25% is subject to a RONA target; with the remaining 50% subject to a cumulative cash flow target. Performance for the awards is assessed over a three-yearperiod. Vesting outcomes for PSUs range from 0% to 200% of the target award based on performance.
+
+The details of the awards granted under the EIP for the year ended December 31, 2025 were:
+
+|                                  |     |        Number of shares |     |        | Weighted average grant date fair value |
+|                                  |     | Shares in whole numbers |     |        | Amounts in $                           |
+| Outstanding at beginning of year |     |                       – |     |      – |                                        |
+| Granted                          |     |                 938,259 |     | 103.13 |                                        |
+| Forfeited                        |     |                  -8,554 |     | 108.03 |                                        |
+| Outstanding at end of year       |     |                 929,705 |     | 103.30 |                                        |
+
+The fair value of (i) the portion of awards subject to a cash flow performance target; and (ii) the portion of awards subject to a RONA target; was calculated as the Company’s closing share price at the date the award was granted.
+
+The fair value assigned to the portion of awards subject to a TSR performance metric was calculated using the Monte Carlo simulation model, at the grant date, taking account of peer group TSR, volatilities and correlations together with the following assumptions:
+
+|                             |     |       | 2025 |
+| Risk-free interest rate (%) |     |  3.93 |      |
+| Expected volatility (%)     |     | 29.99 |      |
+
+The expected volatility was determined using a historical sample of the Company’s daily share prices over a period equal to the expected term .

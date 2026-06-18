@@ -1,0 +1,24 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+| (Dollars in Millions)                                 
+ Actuarial Present Value of Benefit Obligation         |     | Pension Benefits 
+ Plan Year        
+ 2025             |       |     | Plan Year 
+ 2024      |       |
+|:------------------------------------------------------|:----|:-----------------|------:|:----|:----------|------:|
+| Accumulated Benefit Obligation                        |     | $                | 2,133 |     | $         | 2,115 |
+| Projected Benefit Obligation                          |     |                  | 2,213 |     |           | 2,192 |
+| Change in Projected Benefit Obligation:               |     |                  |       |     |           |       |
+| Projected Benefit Obligation atBeginning of Plan Year |     | $                | 2,192 |     | $         | 2,343 |
+| Service Cost(a)                                       |     |                  |    24 |     |           |    27 |
+| Interest Cost                                         |     |                  |   109 |     |           |   106 |
+| Actuarial Loss (Gain)                                 |     |                  |    64 |     |           |  -107 |
+| Benefits Paid                                         |     |                  |  -176 |     |           |  -177 |
+| Benefit Obligation at End of Plan Year                |     | $                | 2,213 |     | $         | 2,192 |
+| Change in Plan Assets:                                |     |                  |       |     |           |       |
+| Fair Value of Plan Assets at Beginning of Plan Year   |     | $                | 2,409 |     | $         | 2,465 |
+| Actual Return on Plan Assets                          |     |                  |   223 |     |           |   104 |
+| Non-qualified Employer Contributions                  |     |                  |    18 |     |           |    17 |
+| Benefits Paid                                         |     |                  |  -176 |     |           |  -177 |
+| Fair Value of Plan Assets at End of Plan Year         |     | $                | 2,474 |     | $         | 2,409 |
+| Funded Status at End of Plan Year                     |     | $                |   261 |     | $         |   217 |

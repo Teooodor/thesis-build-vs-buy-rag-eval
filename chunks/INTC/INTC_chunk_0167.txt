@@ -1,0 +1,15 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+|                                                                                          | Years Ended (In Millions) |   | Dec 27, 2025 |     |   | Dec 28, 2024 |     |   | Dec 30, 2023 |
+|:-----------------------------------------------------------------------------------------|:--------------------------|:--|-------------:|:----|:--|-------------:|:----|:--|-------------:|
+| Cash and cash equivalents, beginning of period                                           |                           | $ |        8,249 |     | $ |        7,079 |     | $ |       11,144 |
+| Cash flows provided by (used for) operating activities:                                  |                           |   |              |     |   |              |     |   |              |
+| Net income (loss)                                                                        |                           |   |           26 |     |   |      -19,233 |     |   |        1,675 |
+| Adjustments to reconcile net income (loss) to net cash provided by operating activities: |                           |   |              |     |   |              |     |   |              |
+| Depreciation                                                                             |                           |   |       10,757 |     |   |        9,951 |     |   |        7,847 |
+| Share-based compensation                                                                 |                           |   |        2,434 |     |   |        3,410 |     |   |        3,229 |
+| Restructuring and other charges                                                          |                           |   |          476 |     |   |        3,491 |     |   |         -424 |
+| Amortization of intangibles                                                              |                           |   |          949 |     |   |        1,428 |     |   |        1,755 |
+| (Gains) losses on equity investments, net                                                |                           |   |         -514 |     |   |         -246 |     |   |          -42 |
+| Mark-to-market (gains) losses on Escrowed Shares                                         |                           |   |        1,796 |     |   |            — |     |   |            — |
+| (Gains) losses on divestitures                                                           |                           |   |       -5,323 |     |   |            — |     |   |            — |

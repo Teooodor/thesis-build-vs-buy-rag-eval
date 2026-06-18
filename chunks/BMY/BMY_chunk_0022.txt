@@ -1,0 +1,8 @@
+[Company: BRISTOL MYERS SQUIBB CO | Ticker: BMY | Filing: 10-K]
+
+| Reblozyl(luspatercept-aamt)(k)                      |     |                                      2031 |     |  2030 |     |  2034 |
+| Revlimid(lenalidomide)(l)                           |     |                                        ^^ |     |    ^^ |     |    ^^ |
+| Sotyktu(deucravacitinib)(m)                         |     |                                      2033 |     |  2033 |     |  2037 |
+| Sprycel(dasatinib)(n)                               |     |                                        ^^ |     |    ^^ |     |    ^^ |
+| Yervoy(ipilimumab)(o)                               |     |                                        ^^ |     |  2026 |     |    ^^ |
+| Zeposia(ozanimod)(p)                                |     |                                      2033 |     |  2034 |     |  2034 |

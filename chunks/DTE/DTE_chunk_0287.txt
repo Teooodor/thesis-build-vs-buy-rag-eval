@@ -1,0 +1,15 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+<div align='center'>111</div>
+
+{114}------------------------------------------------
+
+#### DTE Energy Company — DTE Electric Company
+<div align='center'>Combined Notes to Consolidated Financial Statements — (Continued)</div>
+
+### NOTE 13 — FINANCIAL AND OTHER DERIVATIVE INSTRUMENTS
+The Registrants recognize all derivatives at their fair value as Derivative assets or liabilities on their respective Consolidated Statements of Financial Position unless they qualify for certain scope exceptions, including the normal purchases and normal sales exception. Further, derivatives that qualify and are designated for hedge accounting are classified as either hedges of a forecasted transaction or the variability of cash flows to be received or paid related to a recognized asset or liability (cash flow hedge); or as hedges of the fair value of a recognized asset or liability or of an unrecognized firm commitment (fair value hedge). For cash flow hedges, the derivative gain or loss is deferred in Accumulated other comprehensive income (loss) and later reclassified into earnings when the underlying transaction occurs. For fair value hedges, changes in fair values for the derivative and hedged item are recognized in earnings each period. For derivatives that do not qualify or are not designated for hedge accounting, changes in fair value are recognized in earnings each period.
+
+The Registrants' primary market risk exposure is associated with commodity prices, credit, and interest rates. The Registrants have risk management policies to monitor and manage market risks. The Registrants use derivative instruments to manage some of the exposure. DTE Energy uses derivative instruments for trading purposes in its Energy Trading segment. Contracts classified as derivative instruments include electricity, natural gas, oil, certain environmental contracts, forwards, futures, options, swaps, and foreign currency exchange contracts. Items not classified as derivatives include natural gas and environmental inventory, pipeline transportation contracts, some environmental contracts, and natural gas storage assets.
+
+DTE Electric — DTE Electric generates, purchases, distributes, and sells electricity. DTE Electric uses forward contracts to manage changes in the price of electricity and fuel. Substantially all of these contracts meet the normal purchases and normal sales exception and are therefore accounted for under the accrual method. Other derivative contracts are MTM and recoverable through the PSCR mechanism when settled. This results in the deferral of unrealized gains and losses as Regulatory assets or liabilities until realized.

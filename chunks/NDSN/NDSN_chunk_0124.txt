@@ -1,0 +1,15 @@
+[Company: NORDSON CORP | Ticker: NDSN | Filing: 10-K]
+
+| Change in benefit obligation:                   |     | United States 
+ 2025          |         |     | 2024 |         |     | International 
+ 2025          |         |     | 2024 |         |
+|:------------------------------------------------|:----|:--------------|--------:|:----|:-----|--------:|:----|:--------------|--------:|:----|:-----|--------:|
+| Benefit obligation at beginning of year         |     | $             | 368,348 |     | $    | 319,186 |     | $             |  69,363 |     | $    |  62,813 |
+| Service cost                                    |     |               |  10,123 |     |      |  10,043 |     |               |     604 |     |      |     942 |
+| Interest cost                                   |     |               |  18,766 |     |      |  18,975 |     |               |   2,526 |     |      |   2,766 |
+| Participant contributions                       |     |               |       — |     |      |       — |     |               |      70 |     |      |      82 |
+| Settlements                                     |     |               |       — |     |      |  -1,659 |     |               |       — |     |      |    -805 |
+| Foreign currency exchange rate change           |     |               |       — |     |      |       — |     |               |   2,820 |     |      |   2,320 |
+| Actuarial (gain) loss                           |     |               | -10,835 |     |      |  30,709 |     |               | -13,798 |     |      |   4,086 |
+| Benefits paid                                   |     |               | -10,836 |     |      |  -8,906 |     |               |  -2,641 |     |      |  -2,841 |
+| Benefit obligation at end of year               |     | $             | 375,566 |     | $    | 368,348 |     | $             |  58,944 |     | $    |  69,363 |

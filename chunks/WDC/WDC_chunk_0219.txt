@@ -1,0 +1,15 @@
+[Company: WESTERN DIGITAL CORP | Ticker: WDC | Filing: 10-K]
+
+| Net income (loss) from discontinued operations, net of taxes, attributable to common shareholders |     |                                      |   242 |     |      |   -33 |     |      |   -782 |
+| Net income (loss) attributable to common shareholders - diluted                                   |     | $                                    | 1,841 |     | $    |  -852 |     | $    | -1,708 |
+| Weighted average shares:                                                                          |     |                                      |       |     |      |       |     |      |        |
+| Basic                                                                                             |     |                                      |   347 |     |      |   326 |     |      |    318 |
+| RSUs, PSUs, ESPP, and the convertible notes                                                       |     |                                      |    12 |     |      |     — |     |      |      — |
+| Diluted                                                                                           |     |                                      |   359 |     |      |   326 |     |      |    318 |
+| Net income (loss) per common share:                                                               |     |                                      |       |     |      |       |     |      |        |
+| Continuing operations - basic                                                                     |     | $                                    |  4.61 |     | $    | -2.51 |     | $    |  -2.91 |
+| Discontinued operations - basic                                                                   |     |                                      |  0.70 |     |      | -0.10 |     |      |  -2.46 |
+| Net income (loss) per common share - basic                                                        |     |                                      |  5.31 |     |      | -2.61 |     |      |  -5.37 |
+| Continuing operations - diluted                                                                   |     |                                      |  4.45 |     |      | -2.51 |     |      |  -2.91 |
+| Discontinued operations - diluted                                                                 |     |                                      |  0.67 |     |      | -0.10 |     |      |  -2.46 |
+| Net income (loss) per common share - diluted                                                      |     |                                      |  5.12 |     |      | -2.61 |     |      |  -5.37 |

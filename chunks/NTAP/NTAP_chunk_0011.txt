@@ -1,0 +1,19 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+Product, Solutions and Services Portfolio
+
+<div align='center'>6</div>
+
+{6}------------------------------------------------
+
+Our operations are organized into two segments: Hybrid Cloud and Public Cloud.
+
+Hybrid Cloud
+
+Hybrid Cloudprovides a unified data storage portfolio of storage management and infrastructure solutions that helps customers modernize their data centers. By leveraging on-premises, private cloud and public cloud capabilities, we enable customers to modernize applications with a single solution that supports file, block, and object storage. We deliver a versatile data infrastructure solution suitable for all environments and workloads, including the strategic enterprise AI market. Our Hybrid Cloud portfolio accommodates both structured and unstructured data with unified storage optimized for flash, disk, and cloud storage, capable of handling data-intensive workloads and applications. Hybrid Cloud includes software, hardware, and related support, along with professional and other services.
+
+Data management software
+
+NetApp ONTAPsoftware is our foundational technology that underpins NetApp’s critical storage solutions in the on-premises data center and in private and public clouds. ONTAP includes various data management and protection features and capabilities, including automatic ransomware protection against cyber-attacks, built-in data transport features, and storage efficiency capabilities. ONTAP provides the flexibility to design and deploy a storage environment across the broadest range of architectures – from on-premises to hybrid, private, and public clouds. It can be used in NAS, SAN, object, and container environments, as well as software-defined storage (SDS) situations.
+
+Data integrity, security, and business continuity are at the heart of any company’s data center. With the extensive software tools and utilities delivered inONTAP One, our all-in-one software license, customers can realize their business continuity goals with time, costs, and personnel savings. WithNetApp Snapshot, customers can create and manage point-in-time file system copies with no performance impact and minimal storage consumption. This is important for continuous data protection of information in read-only, static, and immutable form.NetApp SnapCenter Backup Managementsoftwareis designed to deliver high-performance backup and recovery for database and application workloads hosted on ONTAP storage.NetApp SnapMirror Data Replicationsoftware can replicate data at high speeds across environments. SnapMirror delivers robust data management capabilities for virtualization, protecting critical data while providing the flexibility to move data between locations and storage tiers, including cloud service providers.NetApp SnapLock Data Compliancesoftware delivers high-performance disk-based data permanence for HDD and SSD deployments.

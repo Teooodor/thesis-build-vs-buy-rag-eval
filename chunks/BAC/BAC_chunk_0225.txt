@@ -1,0 +1,23 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Table 17                               
+ (Dollars in millions)                  |     | Long-term Debt |     | December 31, 2025 |         |
+|:---------------------------------------|:----|:---------------|:----|:------------------|--------:|
+| Bank of America Corporation            |     |                |     |                   |         |
+| Senior notes                           |     |                |     | $                 | 187,569 |
+| Senior structured notes                |     |                |     |                   |  20,369 |
+| Subordinated notes                     |     |                |     |                   |  25,428 |
+| Junior subordinated notes              |     |                |     |                   |     750 |
+| Total Bank of America Corporation(1)   |     |                |     |                   | 234,116 |
+| Bank of America, N.A.                  |     |                |     |                   |         |
+| Senior notes(1)                        |     |                |     |                   |  16,872 |
+| Subordinated notes(1)                  |     |                |     |                   |   1,403 |
+| Advances from Federal Home Loan Banks  |     |                |     |                   |   4,175 |
+| Securitizations and other bank VIEs(2) |     |                |     |                   |   6,442 |
+| Other                                  |     |                |     |                   |     600 |
+| Total Bank of America, N.A.            |     |                |     |                   |  29,492 |
+| Other debt                             |     |                |     |                   |         |
+| Structured liabilities                 |     |                |     |                   |  53,803 |
+| Nonbank VIEs(2)                        |     |                |     |                   |     405 |
+| Total other debt                       |     |                |     |                   |  54,208 |
+| Total                                  |     |                |     | $                 | 317,816 |

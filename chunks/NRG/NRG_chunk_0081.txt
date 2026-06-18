@@ -1,0 +1,17 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+<div align='center'>30</div>
+
+{30}------------------------------------------------
+
+The Company’s use of, or failure to effectively adopt, AI systems in its operations, services and products poses operational, competitive, cybersecurity, legal and compliance risks that could adversely affect the Company.
+
+The Company has used and expects to expand the use of AI technologies, including GenAI, in its operations. services and products. Because GenAI is an emerging technology, deficient AI development, governance, or deployment practices by NRG or third-party vendors and service providers could result in unintended consequences, and the intended benefits may fail to materialize. Due to its non-deterministic nature, GenAI technologies can create inaccurate, offensive, incomplete, or misleading outputs; reflect or exacerbate biases and discriminatory outcomes; or operate outside intended parameters due to model drift, deficient training data, and incorrect prompting.
+
+The Company’s usage of third-party AI models, platforms, or cloud services introduces additional risks, including performance failures, service outages, and insufficient indemnities. The Company may also face claims that training data or model outputs infringe intellectual property rights or misappropriate trade secrets, and AI use may increase the risk of inadvertent disclosure or improper processing of confidential, personal, or commercially sensitive information.
+
+Conversely, any failure by the Company to effectively and timely develop and implement AI technologies, or to attract and retain AI talent, could impair the Company’s ability to compete, particularly if competitors incorporate AI more quickly or more successfully to lower costs, improve customer experience, and accelerate innovation.
+
+The regulatory landscape surrounding AI, including GenAI, is evolving, and the use of such technologies may become subject to regulation under new laws or new applications of existing laws. If the Company’s use of the recommendations, content, or analyses that AI applications produce is, or is alleged to be, deficient or inaccurate, or involve breaches of licenses, tort claims, violations of privacy, consumer protection, or other laws, NRG could be subjected to legal liability, brand or reputational harm and operational interruptions that ultimately have a material adverse effect on NRG’s results of operations. Compliance with applicable AI laws and regulations may also require the Company to incur significant costs to modify and maintain its business practices.
+
+Competition may have a material adverse effect on NRG's results of operations, cash flows and the market value of its assets.

@@ -1,0 +1,21 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+• Observability Pipelines. Observability Pipelines enables IT and security teams to cost-effectively collect, transform, and route logs, metrics, and traces from any source to any destination at scale.
+
+• Synthetics. Synthetics provides user-experience monitoring of applications and API endpoints via simulated AI-powered user requests to proactively track application performance and ensure uptime.
+
+• Real User Monitoring (RUM). RUM provides analysis and visualization of the performance of web browser and mobile applications as experienced by actual users.
+
+• Product Analytics. Product Analytics provides engineering leaders, product owners, and product managers a complete picture of product, user, and performance data across applications, helping users to take action to improve business outcomes related to higher monthly active users, conversions, or average order value.
+
+• Continuous Profiler . Continuous Profiler measures code level performance in any environment through an always-on, and low overhead solution. This allows customers to quickly identify and optimize the slowest and most resource-consuming parts in application code in order to improve mean time to resolution, reduce application latency, and lower cloud costs.
+
+• Database Monitoring. Database Monitoring allows customers to view query metrics and explain plans from all of their databases in a single place. With Database Monitoring, they can quickly pinpoint costly and slow queries and drill into precise execution details to address bottlenecks. Additionally, query, host, and application metric correlation makes it easy to identify and understand the impact of resource constraints on database performance.
+
+• Data Observability. Data Observability brings production-level observability to the data engineering space, and consists of Data Streams Monitoring (DSM) and Data Jobs Monitoring (DJM). DSM enables customers to easily track and improve the performance of event-driven applications. DJM helps data platform teams and data engineers detect, remediate, and optimize problematic Spark and Databricks jobs.
+
+<div align='center'>9</div>
+
+{10}------------------------------------------------
+
+• LLM Observability. LLM, or Large Language Model, Observability provides end-to-end tracing of LLM chains with visibility into input-output, errors, token usage, and latency at each step. LLM Observability seamlessly correlates LLM traces with APM and utilizes cluster visualization to identify drifts, enabling users to swiftly resolve issues and scale AI applications in production, while improving accuracy and reducing privacy risks.

@@ -1,0 +1,21 @@
+[Company: Walmart Inc. | Ticker: WMT | Filing: 10-K]
+
+| (Amounts in millions)                                  
+ CALCULATION OF RETURN ON ASSETS                        
+ Numerator                                              |     | Fiscal Years Ended January 31, 
+ 2026                           |         |   |     | 2025 |         |   |
+|:-------------------------------------------------------|:----|:-------------------------------|--------:|:--|:----|:-----|--------:|:--|
+| Consolidated net income                                |     | $                              |  22,270 |   |     | $    |  20,157 |   |
+| Denominator                                            |     |                                |         |   |     |      |         |   |
+| Average total assets(1)                                |     | $                              | 272,746 |   |     | $    | 256,611 |   |
+| Return on assets (ROA)                                 |     |                                |     8.2 | % |     |      |     7.9 | % |
+| CALCULATION OF RETURN ON INVESTMENT                    |     |                                |         |   |     |      |         |   |
+| Numerator                                              |     |                                |         |   |     |      |         |   |
+| Operating income                                       |     | $                              |  29,825 |   |     | $    |  29,348 |   |
+| + Interest income                                      |     |                                |     368 |   |     |      |     483 |   |
+| + Depreciation and amortization                        |     |                                |  14,203 |   |     |      |  12,973 |   |
+| + Rent                                                 |     |                                |   2,434 |   |     |      |   2,347 |   |
+| = ROI operating income                                 |     | $                              |  46,830 |   |     | $    |  45,151 |   |
+| Denominator                                            |     |                                |         |   |     |      |         |   |
+| Average total assets(1)                                |     | $                              | 272,746 |   |     | $    | 256,611 |   |
+| + Average accumulated depreciation and amortization(1) |     |                                | 129,117 |   |     |      | 121,624 |   |

@@ -1,0 +1,11 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+|                               |     |                      |     |                 | December 31, 2025 |     |            |         |     |                 | December 31, 2024 |     |            |         |
+|:------------------------------|:----|:---------------------|:----|:----------------|------------------:|:----|:-----------|--------:|:----|:----------------|------------------:|:----|:-----------|--------:|
+| (Dollars in millions)         |     | Fair Value Hierarchy |     | Carrying Amount |                   |     | Fair Value |         |     | Carrying Amount |                   |     | Fair Value |         |
+| Financial assets:             |     |                      |     |                 |                   |     |            |         |     |                 |                   |     |            |         |
+| HTM securities                |     | Level 2              |     | $               |            47,186 |     | $          |  39,130 |     | $               |            50,640 |     | $          |  40,286 |
+| Loans and leases, net of ALLL |     | Level 3              |     |                 |           323,554 |     |            | 320,018 |     |                 |           301,513 |     |            | 294,190 |
+| Financial liabilities:        |     |                      |     |                 |                   |     |            |         |     |                 |                   |     |            |         |
+| Time deposits                 |     | Level 2              |     |                 |            37,793 |     |            |  37,723 |     |                 |            36,532 |     |            |  36,377 |
+| Long-term debt                |     | Level 2              |     |                 |            41,963 |     |            |  42,451 |     |                 |            34,956 |     |            |  34,917 |

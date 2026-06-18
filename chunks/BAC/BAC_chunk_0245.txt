@@ -1,0 +1,18 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+n/a = not applicable
+
+Table 21 presents net charge-offs and related ratios for consumer loans and leases.
+
+| Table 21                 | (Dollars in millions) | Consumer Net Charge-offs and Related Ratios |     | Net Charge-offs(1) |  2025 |     |   |  2024 |     | Net Charge-off Ratios(1) |  2025 |   |     |     |  2024 |   |
+|:-------------------------|:----------------------|:--------------------------------------------|:----|:-------------------|------:|:----|:--|------:|:----|:-------------------------|------:|:--|:----|:----|------:|:--|
+| Residential mortgage     |                       |                                             |     | $                  |    -1 |     | $ |     — |     |                          |     — | % |     |     |     — | % |
+| Home equity              |                       |                                             |     |                    |   -41 |     |   |   -41 |     |                          | -0.16 |   |     |     | -0.16 |   |
+| Credit card              |                       |                                             |     |                    | 3,717 |     |   | 3,745 |     |                          |  3.68 |   |     |     |  3.75 |   |
+| Direct/Indirect consumer |                       |                                             |     |                    |   235 |     |   |   239 |     |                          |  0.21 |   |     |     |  0.23 |   |
+| Other consumer           |                       |                                             |     |                    |   238 |     |   |   295 |     | n/m                      |       |   |     | n/m |       |   |
+| Total                    |                       |                                             |     | $                  | 4,148 |     | $ | 4,238 |     |                          |  0.88 |   |     |     |  0.93 |   |
+
+(1) Negative numbers represent net recoveries. Net charge-off ratios are calculated as net charge-offs divided by average outstanding loans and leases, excluding loans accounted for under the fair value option.
+
+n/m = not meaningful

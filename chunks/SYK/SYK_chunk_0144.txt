@@ -1,0 +1,38 @@
+[Company: STRYKER CORP | Ticker: SYK | Filing: 10-K]
+
+INCOME (AOCI)
+
+|                       | PensionPlans | Hedges | FinancialStatementTranslation |  Total |
+| 2023                  |        $(28) |    $39 |                        $(427) | $(416) |
+| OCI                   |           43 |     26 |                           236 |    305 |
+| Income taxes          |          -11 |     -7 |                          -110 |   -128 |
+| Reclassifications to: |              |        |                               |        |
+| Cost of sales         |            — |    -31 |                             — |    -31 |
+| Interest expense      |            — |     -4 |                             — |     -4 |
+| Other income          |            — |      — |                           -35 |    -35 |
+| Income taxes          |            — |      8 |                             8 |     16 |
+| Net OCI               |          $32 |   $(8) |                           $99 |   $123 |
+| 2024                  |           $4 |    $31 |                        $(328) | $(293) |
+| OCI                   |           93 |     37 |                          -562 |   -432 |
+| Income taxes          |          -27 |     -4 |                           125 |     94 |
+| Reclassifications to: |              |        |                               |        |
+| Cost of sales         |            — |    -25 |                             — |    -25 |
+| Interest expense      |            — |     -3 |                               |     -3 |
+| Other income          |            — |      — |                           -44 |    -44 |
+| Income taxes          |            — |      6 |                            10 |     16 |
+| Net OCI               |          $66 |    $11 |                        $(471) | $(394) |
+| 2025                  |          $70 |    $42 |                        $(799) | $(687) |
+
+NOTE 6 - ACQUISITIONS
+
+We acquire stock in companies and various assets that continue
+
+to support our capital deployment and product development
+
+strategies. Cash paid for acquisitions, net of cash acquired was
+
+$ 4,960 and $ 1,628 in 2025 and 2024 .
+
+In February 2025 we completed the acquisition of Inari for $ 80
+
+per share, or an aggregate purchase price of $ 4,810 , net of cash

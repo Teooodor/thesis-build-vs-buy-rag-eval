@@ -1,0 +1,22 @@
+[Company: Dell Technologies Inc. | Ticker: DELL | Filing: 10-K]
+
+In connection with DFS operations in Europe, forward contracts are used to hedge financing receivables denominated in foreign currencies other than Euro. These contracts are not designated for hedge accounting and most expire within three yearsor less.
+
+Interest Rate Risk
+
+The Company uses interest rate swaps to hedge the variability in cash flows related to the interest rate payments on structured financing debt. The interest rate swaps economically convert the variable rate on the structured financing debt to a fixed interest rate to match the underlying fixed rate being received on fixed-term customer leases and loans. These contracts are not designated for hedge accounting and most expire within four yearsor less.
+
+Interest rate swaps are utilized to manage the interest rate risk, at a portfolio level, associated with DFS operations in Europe. The interest rate swaps economically convert the fixed rate on financing receivables to a one-month or three-month Euribor floating rate in order to match the floating rate nature of the banks’ funding pool. The Company also uses interest rate swaps to manage the cash flows related to interest payments on Dell Bank senior unsecured eurobonds. The interest rate swaps economically convert the fixed rate on the eurobonds to a floating rate to match the underlying lease repayments profile. These contracts are not designated for hedge accounting and most expire within five yearsor less. See Note 5 of the Notes to the Consolidated Financial Statements for more information about the senior unsecured eurobonds.
+
+The Company utilizes cross-currency amortizing swaps to hedge the currency and interest rate risk exposure associated with the European securitization program. The cross-currency swaps combine a Euro-based interest rate swap with a British Pound or U.S. Dollar foreign exchange forward contract in which the Company pays a fixed or floating British Pound or U.S. Dollar amount and receives a fixed or floating amount in Euros linked to the one-month Euribor rate. The notional value of the swaps amortizes in line with the expected cash flows and runoff of the securitized assets. The swaps are not designated for hedge accounting and expire within five years or less.
+
+<div align='center'>102</div>
+
+{102}------------------------------------------------
+
+#### DELL TECHNOLOGIES INC.
+
+### NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS (continued)
+Derivative Instruments
+
+The following table presents the notional amounts of outstanding derivative instruments as of the dates indicated:

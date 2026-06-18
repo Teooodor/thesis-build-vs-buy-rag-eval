@@ -1,0 +1,28 @@
+[Company: EOG RESOURCES INC | Ticker: EOG | Filing: 10-K]
+
+| Natural Gas Financial Price Swap Contracts 
+ Period                                     |     | Settlement Index |     | Contracts Sold        
+ Volume                
+ (MMBtud in thousands) |       |     | Weighted Average Price 
+ ($/MMBtu)              |      |
+|:-------------------------------------------|:----|:-----------------|:----|:----------------------|------:|:----|:-----------------------|-----:|
+| February - July 2025 (closed)              |     | NYMEX Henry Hub  |     |                       |   725 |     | $                      | 3.07 |
+| August - December 2025 (closed)            |     | NYMEX Henry Hub  |     |                       | 1,225 |     |                        | 3.32 |
+| January 2026 (closed)                      |     | NYMEX Henry Hub  |     |                       |   460 |     |                        | 3.78 |
+| February - June 2026                       |     | NYMEX Henry Hub  |     |                       |   460 |     |                        | 3.78 |
+| July - December 2026                       |     | NYMEX Henry Hub  |     |                       |   450 |     |                        | 3.79 |
+
+| Natural Gas Basis Swap Contracts 
+ Period                           |     | Settlement Index                                           |     | Contracts Sold        
+ Volume                
+ (MMBtud in thousands) |    |     | Weighted Average Price 
+ Differential           
+ ($/MMBtu)              |      |
+|:---------------------------------|:----|:-----------------------------------------------------------|:----|:----------------------|---:|:----|:-----------------------|-----:|
+| January - December 2025 (closed) |     | NYMEX Henry Hub Houston Ship Channel (HSC) Differential(1) |     |                       | 10 |     | $                      | 0.00 |
+
+(1) This settlement index is used to fix the differential between pricing at the Houston Ship Channel and NYMEX Henry Hub prices.
+
+<div align='center'>F-31</div>
+
+{93}------------------------------------------------

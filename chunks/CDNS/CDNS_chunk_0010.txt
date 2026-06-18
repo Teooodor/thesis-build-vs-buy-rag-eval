@@ -1,0 +1,16 @@
+[Company: CADENCE DESIGN SYSTEMS INC | Ticker: CDNS | Filing: 10-K]
+
+#### Core EDA
+Our Core EDA products and solutions are essential in the design and verification of semiconductor chips, including analog, digital, mixed-signal, memory, radio-frequency (“RF”), and silicon photonics, and are widely used across multiple industries including automotive, aerospace and defense, consumer electronics, data centers, industrial, medical, and mobile. We work closely with leading semiconductor ecosystem partners to develop foundry process design kits (“PDKs”) to ensure our core EDA products and solutions meet manufacturing sign-off requirements. To address increasing design and manufacturing complexity, we integrate machine learning, generative AI and native cloud scalability in our solutions, enhancing design quality and engineering productivity.
+
+Custom IC Design and Simulation
+
+Virtuoso is our flagship platform used by engineers to design and verify analog, custom, RF, mixed-signal IC, memory, and photonics devices. It is considered the industry standard for custom and analog IC design, enabling high-performance, low-power, and differentiated silicon development. Its integrated simulation and analysis capabilities ensure circuit functionality, performance, and reliability under varying conditions, while comprehensive physical verification and signoff flows, including design rule checking (“DRC”) and layout-versus-schematic (“LVS”) verification, ensure manufacturing compliance.
+
+Digital IC Design and Signoff
+
+The Innovus™ platform is used by engineers to design and verify large digital ICs. Innovus is critical for customers to optimize their designs to achieve the best PPA. Its integrated physical verification and signoff capabilities, including DRC, LVS, static timing analysis (“STA”), and power analysis are necessary to ensure correct circuit functionality, while optimizing for PPA.
+
+Functional Verification
+
+Functional verification is a critical part of the design process, ensuring a chip's functional description matches its physical implementation. This process is repeated throughout the design cycle to identify potential issues early, reducing the risk of costly errors post-manufacturing. We offer two software solutions for functional verification: the Jasper Formal Verification Platform and the Xcelium™ Parallel Logic Simulation Platform. These tools help engineers align functional and physical views of a design, ensuring it passes all functional tests. Additionally, our Verisium™ generative AI solution enhances productivity, automation, and quality across the entire verification flow.

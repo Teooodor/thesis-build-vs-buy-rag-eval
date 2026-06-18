@@ -1,0 +1,15 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+|                                    |     | As of December 31, 2025 |     |            |
+|:-----------------------------------|:----|------------------------:|:----|-----------:|
+| ($ in thousands)                   |     |        Payout Annuities |     |      Other |
+| Balance                            |     |             $12,403,341 |     | $1,866,615 |
+| Hypothetical Change:               |     |                         |     |            |
+| +50 bps Interest Rates             |     |                -218,356 |     |   -435,230 |
+| -50 bps Interest Rates             |     |                 234,370 |     |    469,003 |
+| +50 bps Credit Spreads             |     |                -166,860 |     |   -317,644 |
+| -50 bps Credit Spreads             |     |                 172,941 |     |    330,598 |
+| 95% of Expected Mortality(1)       |     |                  77,428 |     |     45,734 |
+| 105% of Expected Mortality(1)      |     |                 -73,528 |     |    -43,528 |
+| 90% of Expected Surrenders/Lapses  |     |                       — |     |     -9,715 |
+| 110% of Expected Surrenders/Lapses |     |                       — |     |      8,744 |

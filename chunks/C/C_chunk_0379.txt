@@ -1,0 +1,21 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+{110}------------------------------------------------
+
+The following graph presents the daily buy-and-hold profit and loss associated with Citi’s covered positions compared to Citi’s one-day Regulatory VaR during 2025.
+
+During 2025, no back-testing exceptions were observed at the Citigroup level.
+
+The difference between the 67.6% of days with buy-and-hold gains for Regulatory VaR back-testing and the 98.9% of days with trading, net interest and other revenue associated with Citi’s trading businesses, presented in the histogram of daily trading-related revenue, reflects, among other things, that a significant portion of Citi’s trading-related revenue is not generated from daily price movements on these positions and exposures, as well as differences in the portfolio composition of Regulatory VaR and Risk Management VaR.
+
+| Regulatory Trading VaR and Associated Buy-and-Hold Profit and Loss(1)—12 Months Ended December 31, 2025 |
+| In millions of dollars                                                                                  |
+
+(1) Buy-and-hold profit and loss, as defined by the banking regulators under Basel III, represents the daily mark-to-market revenue movement attributable to the trading position from the close of the previous business day. Buy-and-hold profit and loss excludes realized trading revenue and net interest intra-day trading profit and loss on new and terminated trades, as well as changes in reserves. Therefore, it is not comparable to the trading-related revenue presented in the chart of daily trading-related revenue above.
+
+<div align='center'>111</div>
+
+{111}------------------------------------------------
+
+#### Stress Testing
+Citi uses a comprehensive Enterprise Stress Testing framework in its risk management, capital adequacy assessment and strategic planning processes to assess the potential impact of various adverse economic and financial market events on the Company’s financial condition. The results of these tests are a critical input for evaluating Citi’s risk profile and capital adequacy, and for informing the Company’s risk appetite and strategic business decisions.

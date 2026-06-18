@@ -1,0 +1,16 @@
+[Company: Otis Worldwide Corp | Ticker: OTIS | Filing: 10-K]
+
+* Weighted-average grant price per share
+
+** Weighted-average contractual remaining term in years
+
+In 2025, the Company made a change to the equity awards mix granted annually to the executive population as part of their overall compensation program. Specifically, the Company eliminated annual grants of stock appreciation rights and stock option awards and replaced them with additional mix of restricted stock units and performance share units. As a result of this change, the Company was no longer required to perform valuation modeling using the Binomial Lattice model in 2025. For prior years, the fair value of each option award was estimated on the date of grant using the Binomial Lattice model. The following table indicates the assumptions used in estimating fair values for stock appreciated rights and stock options granted in 2024 and 2023. Lattice-based option models incorporate ranges of assumptions for inputs; those ranges are as follows:
+
+|                             |     | 2025 |     |         2024 |     |         2023 |
+| Expected volatility         |     |  N/A |     | 26.1% -26.8% |     | 27.8% -28.1% |
+| Weighted-average volatility |     |  N/A |     |        26.8% |     |        27.9% |
+| Expected term (in years)    |     |  N/A |     |          5.3 |     |          6.2 |
+| Expected dividend yield     |     |  N/A |     |         1.6% |     |         1.5% |
+| Risk-free rate              |     |  N/A |     |   3.6% -3.7% |     |   3.4% -4.7% |
+
+For 2024 and 2023, the expected volatility for Otis was calculated using a blend of Otis and peer-group stock volatility. The estimate for equity award exercise and employee termination behavior within the valuation model incorporates Otis employee data from prior to the Separation. The expected term represents an estimate of the period of time equity awards are expected to remain outstanding. The risk-free rate is based on the term structure of interest rates at the time of equity award grant.

@@ -1,0 +1,13 @@
+[Company: BROWN & BROWN, INC. | Ticker: BRO | Filing: 10-K]
+
+The enhancement and development of technology systems may enhance cybersecurity risks and operational and technological risks, as any latency, disruption or failure in such technological tools could result in errors in analyses and compromise the integrity, security or privacy of generated content. Additionally, the process of integrating technology systems of businesses we acquire is complex and exposes us to additional risk. We may not adequately identify weaknesses in the information systems or information handling, privacy and security policies and protocols of targets, which could expose us to unexpected liabilities or make our own systems and data more vulnerable to cybersecurity incidents. For further discussion of risks relating to these technology systems, please see “A cybersecurity attack, or any other interruption in information technology and/or data security that may impact our operations or the operations of third parties that support us, could adversely affect our business, financial condition and reputation”above.
+
+Additionally, we use AI and robotic processing automation (“RPA”) in our business. We are using enterprise-managed AI tools to enhance productivity and operational efficiency, and we are actively exploring use-cases. We have internal policies and controls governing the development, procurement, deployment, and use of AI and RPA by our employees designed to align with globally recognized AI principles, maintain trust with customers and protect us from cybersecurity threats, breaches of data privacy and intellectual property, errors and omissions liability and regulatory enforcement risk; however, our employees could violate these policies and they or external threat actors could circumvent our controls and expose us to such risks.
+
+Additionally, AI and RPA heavily rely on the collection and analysis of extensive data sets and interaction between systems. Due to the impracticality of incorporating all relevant data into the models or algorithms used by AI and RPA it is inevitable that data sets within these models will contain inaccuracies and errors, and potential biases. This could potentially render such models inadequate or flawed, negatively impacting the effectiveness of the technology or our services. We are exposed to the risks associated with these inaccuracies, errors and biases,
+
+<div align='center'>16</div>
+
+{16}------------------------------------------------
+
+along with the adverse impacts that such flawed models could have on our business and operations. Furthermore, governance and ethical issues relating to the use of AI or RPA may also result in reputational harm, liability and/or financial losses.

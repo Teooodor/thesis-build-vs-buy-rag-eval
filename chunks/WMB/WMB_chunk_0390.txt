@@ -1,0 +1,29 @@
+[Company: WILLIAMS COMPANIES, INC. | Ticker: WMB | Filing: 10-K]
+
+Commodity derivatives
+
+Williams’ commodity derivatives include exchange-traded contracts and OTC contracts, which consist of physical forwards, futures, and swaps that are measured at fair value on a recurring basis. Williams also has other derivatives related to asset management agreements and other contracts that require physical delivery. Derivatives classified as Level 1 are valued using New York Mercantile Exchange (NYMEX) futures prices. Derivatives classified as Level 2 are valued using basis transactions that represent the cost to transport natural gas from a NYMEX delivery point to the contract delivery point. These transactions are based on quotes obtained either through electronic trading platforms or directly from brokers. Derivatives classified as Level 3 are valued using a combination of observable and unobservable inputs. See Note 17 – Commodity Derivatives for additional information.
+
+<div align='center'>176</div>
+
+{179}------------------------------------------------
+
+Notes (Continued)
+
+The following table presents a reconciliation of changes in fair value of the net commodity derivatives classified as Level 3 in the fair value hierarchy.
+
+|                                                                       |     | Year Ended December 31, | 2025 |     |   | 2024 |
+|:----------------------------------------------------------------------|:----|:------------------------|-----:|:----|:--|-----:|
+|                                                                       |     | -Millions               |      |     |   |      |
+| Balance at beginning of period                                        |     | $                       |   48 |     | $ |   53 |
+| Gains (losses) included in Williams’ Consolidated Statement of Income |     |                         |   50 |     |   |   -5 |
+| Purchases, issuances, and settlements                                 |     |                         |  -31 |     |   |   -1 |
+| Transfers into Level 3                                                |     |                         |  -78 |     |   |    1 |
+| Transfers out of Level 3                                              |     |                         |   -4 |     |   |    — |
+| Balance at end of period                                              |     | $                       |  -15 |     | $ |   48 |
+
+The derivatives classified within Level 3, including those transferred in during 2025, primarily reflect long-term energy commodity contracts valued based on pricing inputs that include internally-developed estimates for prices beyond observable periods, which are considered significant unobservable inputs to the valuation.
+
+Additional Fair Value Disclosures
+
+Guarantees

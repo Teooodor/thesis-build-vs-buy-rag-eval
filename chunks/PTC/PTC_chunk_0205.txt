@@ -1,0 +1,18 @@
+[Company: PTC INC. | Ticker: PTC | Filing: 10-K]
+
+| (in thousands)         |     | September 30, 2024 |        |     |         |       |     |         |   |     |       |        |
+|:-----------------------|:----|:-------------------|-------:|:----|:--------|------:|:----|:--------|:--|:----|:------|-------:|
+|                        |     | Level 1            |        |     | Level 2 |       |     | Level 3 |   |     | Total |        |
+| Financial assets:      |     |                    |        |     |         |       |     |         |   |     |       |        |
+| Cash equivalents(1)    |     | $                  | 48,509 |     | $       |     — |     | $       | — |     | $     | 48,509 |
+| Forward contracts      |     |                    |      — |     |         | 1,202 |     |         | — |     |       |  1,202 |
+|                        |     | $                  | 48,509 |     | $       | 1,202 |     | $       | — |     | $     | 49,711 |
+| Financial liabilities: |     |                    |        |     |         |       |     |         |   |     |       |        |
+| Forward contracts      |     |                    |      — |     |         | 4,166 |     |         | — |     |       |  4,166 |
+|                        |     | $                  |      — |     | $       | 4,166 |     | $       | — |     | $     |  4,166 |
+
+(1) Money market funds and time deposits.
+
+15. Derivative Financial Instruments
+
+The following table shows our derivative instruments measured at gross fair value as reflected in the Consolidated Balance Sheets:

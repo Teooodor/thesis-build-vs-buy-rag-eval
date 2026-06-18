@@ -1,0 +1,20 @@
+[Company: ALIGN TECHNOLOGY INC | Ticker: ALGN | Filing: 10-K]
+
+|                                |     | December 31, 2025     |     |            |     |                                |         |
+|:-------------------------------|:----|:----------------------|:----|:-----------|:----|:-------------------------------|--------:|
+|                                |     | Local Currency Amount |     |            |     | Notional Contract Amount (USD) |         |
+| Euro                           |     |                       |     | €183,700   |     | $                              | 215,895 |
+| Canadian Dollar                |     |                       |     | C$90,000   |     |                                |  65,802 |
+| British Pound                  |     |                       |     | £38,500    |     |                                |  51,782 |
+| Polish Zloty                   |     |                       |     | PLN174,800 |     |                                |  48,605 |
+| Israeli Shekel                 |     |                       |     | ILS80,500  |     |                                |  25,283 |
+| Japanese Yen                   |     |                       |     | ¥3,200,000 |     |                                |  20,447 |
+| Brazilian Real                 |     |                       |     | R$63,500   |     |                                |  11,440 |
+| Chinese Yuan                   |     |                       |     | ¥52,000    |     |                                |   7,461 |
+| Swiss Franc                    |     |                       |     | CHF4,200   |     |                                |   5,316 |
+| New Taiwan Dollar              |     |                       |     | NT$121,500 |     |                                |   3,851 |
+| New Zealand Dollar             |     |                       |     | NZ$6,020   |     |                                |   3,474 |
+| Korean Won                     |     |                       |     | ₩4,600,000 |     |                                |   3,207 |
+| Australian Dollar              |     |                       |     | A$3,500    |     |                                |   2,337 |
+| Czech Koruna                   |     |                       |     | Kč26,000   |     |                                |   1,262 |
+| Total notional contract amount |     |                       |     |            |     | $                              | 466,162 |

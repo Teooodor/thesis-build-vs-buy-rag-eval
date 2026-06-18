@@ -1,0 +1,12 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+### EXHIBIT INDEX
+| Exhibit 
+ Number  |     | Description                                                                                                                                                      |     | Form |     | File No.   |     | Exhibit No. |     | Filing Date |
+| 3.1     |     | Third Amended and Restated Certificate of Incorporation                                                                                                          |     | 10-Q |     | 001-33812  |     |         3.1 |     | 5/4/2012    |
+| 3.2     |     | Amended and Restated Bylaws                                                                                                                                      |     | 10-K |     | 001-33812  |     |         3.2 |     | 2/9/2024    |
+| 4.1     |     | Form of Senior Indenture                                                                                                                                         |     | S-3  |     | 333-206232 |     |         4.1 |     | 8/7/2015    |
+| 4.2     |     | Form of Subordinated Indenture                                                                                                                                   |     | S-3  |     | 333-206232 |     |         4.2 |     | 8/7/2015    |
+| 4.3     |     | Form of Common Stock Certificate                                                                                                                                 |     | 10-Q |     | 001-33812  |     |         4.1 |     | 5/4/2012    |
+| 4.4     |     | Indenture, dated as of November 7, 2019, among MSCI Inc., each of the subsidiary guarantors party thereto and Wells Fargo Bank, National Association, as Trustee |     | 8-K  |     | 001-33812  |     |         4.1 |     | 11/7/2019   |
+| 4.5     |     | Form of Note for MSCI Inc. 4.000% Senior Notes due November 15, 2029 (included in Exhibit 4.4)                                                                   |     | 8-K  |     | 001-33812  |     |         4.2 |     | 11/7/2019   |

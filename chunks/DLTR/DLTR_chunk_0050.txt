@@ -1,0 +1,14 @@
+[Company: DOLLAR TREE, INC. | Ticker: DLTR | Filing: 10-K]
+
+No material cybersecurity incidents occurred in fiscal 2025,but future incidents cannot be predicted. Additionally, in “ Item 1A. Risk Factors ” under the heading “Cybersecurity and Technology Risks,” forward-looking cybersecurity threats that could have a material impact on our business are discussed. Those sections of Item 1A should be read in conjunction with this Item 1C.
+
+Although we have operational safeguards in place, we still face significant risks from cybersecurity threats, as the number of cyberattacks targeting retailers and corporate networks grows, and the volume, intensity and sophistication of attempted attacks, intrusions, and threats from around the world increase daily. We (and third parties upon whom we rely) may be unable to implement security controls fully, continuously, and effectively as intended. As described above, we utilize a risk-based approach that focuses on proactively preventing security risks followed by prompt detection and containment of risks identified. Security controls, no matter how well designed or implemented, may only mitigate, and not fully eliminate risks. In addition, events, when detected by security tools or third parties, may not always be immediately understood or acted upon. If our technology systems, networks, or information are compromised by malicious software, ransomware, or other cyberattacks, we could lose critical data or confidential information of our customers, vendors or associates, experience disruptions in our ability to distribute and sell merchandise and manage inventories, incur substantial remediation costs and/or become subject to negative publicity, costly government actions or litigation.
+
+Notwithstanding the deliberate approach we take to cybersecurity, we may not be successful in preventing or mitigating a cybersecurity incident that could have a material adverse effect on us. While we maintain cybersecurity insurance, the costs related to cybersecurity threats or disruptions may not be fully insured.
+
+#### Governance
+Our Audit Committee, which includes a member with cybersecurity experience, oversees our management of risks relating to information security and data privacy. At least semiannually, the Audit Committee is responsible for reviewing and discussing our risk exposures related to information security and data privacy with management. These management updates are designed to inform the Audit Committee of any potential risks relating to information security or data privacy and any relevant mitigation or remediation tactics being implemented. In addition, as part of our regular enterprise risk management assessments, cybersecurity risks are reported to and assessed by the Enterprise Risk Committee, comprised of senior leadership from key business functions.
+
+<div align='center'>23</div>
+
+{23}------------------------------------------------

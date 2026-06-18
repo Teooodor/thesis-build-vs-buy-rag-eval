@@ -1,0 +1,26 @@
+[Company: LINDE PLC | Ticker: LIN | Filing: 10-K]
+
+<div align='center'>68</div>
+
+{68}------------------------------------------------
+
+Expected maturities of long-term debt are as follows:
+
+| (Millions of dollars) |     |   |        |
+|:----------------------|:----|:--|-------:|
+| 2026                  |     | $ |  1,796 |
+| 2027                  |     |   |  2,311 |
+| 2028                  |     |   |  1,730 |
+| 2029                  |     |   |  2,168 |
+| 2030                  |     |   |  1,708 |
+| Thereafter            |     |   | 12,766 |
+|                       |     | $ | 22,479 |
+
+As of December 31, 2025, the amount of Linde's assets pledged as collateral was immaterial.
+
+See Note 13 for the fair value information related to debt.
+
+#### NOTE 12. FINANCIAL INSTRUMENTS
+In its normal operations, Linde is exposed to market risks relating to fluctuations in interest rates, foreign currency exchange rates, energy and commodity costs. The objective of financial risk management at Linde is to minimize the negative impact of such fluctuations on the company’s earnings and cash flows. To manage these risks, among other strategies, Linde routinely enters into various derivative financial instruments (“derivatives”) including interest-rate swap and treasury rate lock agreements, forward contracts, and commodity-swap agreements. These instruments are not entered into for trading purposes and Linde only uses commonly traded and non-leveraged instruments.
+
+There are threetypes of derivatives that the company enters into: (i) those relating to fair-value exposures, (ii) those relating to cash-flow exposures, and (iii) those relating to foreign currency net investment exposures. Fair-value exposures relate to recognized assets or liabilities, and firm commitments; cash-flow exposures relate to the variability of future cash flows associated with recognized assets or liabilities, or forecasted transactions; and net investment exposures relate to the impact of foreign currency exchange rate changes on the carrying value of net assets denominated in foreign currencies.

@@ -1,0 +1,15 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+| As of December 31, 2025                           | Carrying Value |     | Fair Value Hierarchy 
+              Level I |     |     Level II |     |   Level III |     |   Fair Value |
+|:--------------------------------------------------|---------------:|:----|---------------------:|:----|-------------:|:----|------------:|:----|-------------:|
+| ($ in thousands)                                  |                |     |                      |     |              |     |             |     |              |
+| Financial Assets:                                 |                |     |                      |     |              |     |             |     |              |
+| Insurance                                         |                |     |                      |     |              |     |             |     |              |
+| Mortgage and Other Loan Receivables               |    $42,484,070 |     |                   $— |     |           $— |     | $41,892,590 |     |  $41,892,590 |
+| Policy Loans                                      |      1,651,870 |     |                    — |     |            — |     |   1,622,702 |     |    1,622,702 |
+| FHLB Common Stock and OtherInvestments            |        165,117 |     |                    — |     |            — |     |     165,117 |     |      165,117 |
+| Funds Withheld Receivables at Interest            |      2,245,488 |     |                    — |     |    2,245,488 |     |           — |     |    2,245,488 |
+| Cash and Cash Equivalents                         |      7,511,273 |     |            7,511,273 |     |            — |     |           — |     |    7,511,273 |
+| Restricted Cash and Cash Equivalents              |        211,610 |     |              211,610 |     |            — |     |           — |     |      211,610 |
+| Total Financial Assets                            |    $54,269,428 |     |           $7,722,883 |     |   $2,245,488 |     | $43,680,409 |     |  $53,648,780 |

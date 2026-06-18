@@ -1,0 +1,15 @@
+[Company: WELLTOWER INC. | Ticker: WELL | Filing: 10-K]
+
+|                                                                                         |     | Year Ended December 31, |    2025 |     |   |    2024 |     |   |    2023 |
+|:----------------------------------------------------------------------------------------|:----|:------------------------|--------:|:----|:--|--------:|:----|:--|--------:|
+| Numerator for basic earnings per share - net income attributable to common stockholders |     | $                       | 936,845 |     | $ | 951,680 |     | $ | 340,094 |
+| Adjustment for net income (loss) attributable to OP Units and DownREIT Units            |     |                         |   7,246 |     |   |   1,700 |     |   |    -303 |
+| Numerator for diluted earnings per share                                                |     | $                       | 944,091 |     | $ | 953,380 |     | $ | 339,791 |
+| Denominator for basic earnings per share - weighted average shares                      |     |                         | 665,639 |     |   | 602,975 |     |   | 515,629 |
+| Effect of dilutive securities:                                                          |     |                         |         |     |   |         |     |   |         |
+| Employee stock options                                                                  |     |                         |     654 |     |   |     262 |     |   |      32 |
+| Unvested restricted shares and units                                                    |     |                         |   3,221 |     |   |   1,932 |     |   |   1,031 |
+| OP Units and DownREIT Units                                                             |     |                         |   4,068 |     |   |   2,207 |     |   |   1,983 |
+| Employee stock purchase program                                                         |     |                         |      19 |     |   |      21 |     |   |      26 |
+| Exchangeable Notes                                                                      |     |                         |   5,920 |     |   |   1,353 |     |   |       — |
+| Dilutive potential common shares                                                        |     |                         |  13,882 |     |   |   5,775 |     |   |   3,072 |

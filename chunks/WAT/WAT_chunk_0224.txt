@@ -1,0 +1,19 @@
+[Company: WATERS CORP /DE/ | Ticker: WAT | Filing: 10-K]
+
+| Deferred tax assets:                            |     | December 31, 
+ 2025         |          |   |     | 2024 |          |   |
+|:------------------------------------------------|:----|:-------------|---------:|:--|:----|:-----|---------:|:--|
+| Net operating losses and credits                |     | $            |  146,742 |   |     | $    |  118,854 |   |
+| Operating leases                                |     |              |   17,971 |   |     |      |   16,573 |   |
+| Amortization                                    |     |              |   12,047 |   |     |      |    9,006 |   |
+| Stock-based compensation                        |     |              |    6,913 |   |     |      |    6,343 |   |
+| Deferred compensation                           |     |              |   18,931 |   |     |      |   20,515 |   |
+| Deferred revenue                                |     |              |   14,516 |   |     |      |   15,707 |   |
+| Capitalized Section 174 Expenditures            |     |              |   63,535 |   |     |      |   51,514 |   |
+| Other                                           |     |              |   15,120 |   |     |      |   20,295 |   |
+| Total deferred tax assets                       |     |              |  295,775 |   |     |      |  258,807 |   |
+| Valuation allowance                             |     |              | (140,377 |   |     |      | (119,464 | ) |
+| Deferred tax assets, net of valuation allowance |     |              |  155,398 |   |     |      |  139,343 |   |
+| Deferred tax liabilities:                       |     |              |          |   |     |      |          |   |
+| Capitalized software                            |     |              |  (30,942 | ) |     |      |  (29,309 | ) |
+| Operating leases                                |     |              |  (17,775 | ) |     |      |  (16,312 | ) |

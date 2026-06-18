@@ -1,0 +1,22 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+<div align='center'>125</div>
+
+{125}------------------------------------------------
+
+The table below provides the computation for basic and diluted income per share.
+
+|                                                                                     |     | Years Ended December 31,              
+ 2025                                  
+ (Thousands, except per share amounts) |           |     | 2024 |         |     | 2023 |           |
+|:------------------------------------------------------------------------------------|:----|:--------------------------------------|----------:|:----|:-----|--------:|:----|:-----|----------:|
+| Net income attributable to EQT Corporation – Basic income available to shareholders |     | $                                     | 2,039,247 |     | $    | 230,577 |     | $    | 1,735,232 |
+| Add back: Interest expense on Convertible Notes, net of tax                         |     |                                       |         — |     |      |      86 |     |      |     7,551 |
+| Diluted income available to shareholders                                            |     | $                                     | 2,039,247 |     | $    | 230,663 |     | $    | 1,742,783 |
+| Weighted average common stock outstanding – Basic                                   |     |                                       |   611,571 |     |      | 509,597 |     |      |   380,902 |
+| Options, restricted stock, performance awards and stock appreciation rights         |     |                                       |     4,146 |     |      |   4,625 |     |      |     5,232 |
+| Convertible Notes                                                                   |     |                                       |         — |     |      |     371 |     |      |    27,090 |
+| Weighted average common stock outstanding – Diluted                                 |     |                                       |   615,717 |     |      | 514,593 |     |      |   413,224 |
+| Income per share of common stock attributable to EQT Corporation:                   |     |                                       |           |     |      |         |     |      |           |
+| Basic                                                                               |     | $                                     |      3.33 |     | $    |    0.45 |     | $    |      4.56 |
+| Diluted                                                                             |     | $                                     |      3.31 |     | $    |    0.45 |     | $    |      4.22 |

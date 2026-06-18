@@ -1,0 +1,15 @@
+[Company: MCCORMICK & CO INC | Ticker: MKC | Filing: 10-K]
+
+Stock Options (Other than Price-Vested Stock Options)
+
+Stock options are granted with an exercise price equal to the market price of the stock on the date of grant. Substantially all of the options, with the exception of price-vested options detailed below, vest ratably over a three-yearperiod or, if earlier, upon the retirement-eligibility dates of the holders and are exercisable over a 10-year period. Upon exercise of the option, shares are issued from our authorized and unissued shares.
+
+The fair value of the options is estimated with a lattice option pricing model which uses the assumptions in the following table. We believe the lattice model provides an appropriate estimate of fair value of our options as it allows for a range of possible outcomes over an option term and can be adjusted for changes in certain assumptions over time. Expected volatilities are based primarily on the historical performance of our stock. We also use historical data to estimate the timing and amount of option exercises and forfeitures within the valuation model. The expected term of the options is an output of the option pricing model and estimates the period of time that options are expected to remain unexercised. The risk-free interest rate is based on the U.S. Treasury yield curve in effect at the time of grant. Compensation expense is calculated based on the fair value of the options on the date of grant.
+
+The per share weighted-average fair value for all options granted was $ 17.63and $ 19.35in 2024 and 2023, respectively. No stock option awards were granted during 2025. These fair values were computed using the following range of assumptions for the years ended November 30:
+
+|                          |     |       2024 |      |           |       2023 |      |           |
+| Risk-free interest rates |     | 4.1% -5.5% |      |           | 3.5% -4.9% |      |           |
+| Dividend yield           |     |            |  2.3 | %         |            |  1.9 | %         |
+| Expected volatility      |     |            | 22.8 | %         |            | 21.8 | %         |
+| Expected lives           |     |            |      | 7.1 years |            |      | 7.3 years |

@@ -1,0 +1,17 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+The following tables present fair values and gross unrealized gains and losses recorded to AOCI, less any expected credit losses, aggregated by investment category (in millions):
+
+<div align='center'>62.</div>
+
+{63}------------------------------------------------
+
+#### Alphabet Inc.
+|                                                                                  |     | As of December 31, 2024 |        |        |     |                        |     |     |                         |      |     |            |        |
+|:---------------------------------------------------------------------------------|:----|:------------------------|-------:|-------:|:----|:-----------------------|----:|:----|:------------------------|-----:|:----|:-----------|-------:|
+|                                                                                  |     | Adjusted Cost           |        |        |     | Gross Unrealized Gains |     |     | Gross Unrealized Losses |      |     | Fair Value |        |
+| Time deposits                                                                    |     | $                       |  2,217 |        |     | $                      |   0 |     | $                       |    0 |     | $          |  2,217 |
+| Government bonds                                                                 |     |                         |        | 27,551 |     |                        |  83 |     |                         | -214 |     |            | 27,420 |
+| Corporate debt securities                                                        |     |                         | 18,300 |        |     |                        |  79 |     |                         | -222 |     |            | 18,157 |
+| Mortgage-backed and asset-backed securities                                      |     |                         | 14,437 |        |     |                        |  63 |     |                         | -385 |     |            | 14,115 |
+| Total investments with fair value change reflected in other comprehensive income |     | $                       | 62,505 |        |     | $                      | 225 |     | $                       | -821 |     | $          | 61,909 |

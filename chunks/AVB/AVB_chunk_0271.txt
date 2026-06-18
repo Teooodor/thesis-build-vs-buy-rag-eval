@@ -1,0 +1,27 @@
+[Company: AVALONBAY COMMUNITIES INC | Ticker: AVB | Filing: 10-K]
+
+11. Fair Value
+
+Financial Instruments Carried at Fair Value
+
+Derivative Financial Instruments
+
+Hedging Derivatives are carried at fair value in the Company's financial statements. The Company minimizes its credit risk on these transactions by dealing with major, creditworthy financial institutions which have an A- or better credit rating by the Standard & Poor's Ratings Group or equivalent, and monitors the credit ratings of counterparties and the exposure of the Company to any single entity. The Company believes the likelihood of realizing losses from counterparty nonperformance is remote. The Company determined that the majority of the inputs used to value its derivatives fall within Level 2 of the fair value hierarchy, such as interest rate, term to maturity and volatility. The Hedging Derivatives credit valuation adjustments associated with its derivatives use Level 3 inputs, such as estimates of current credit spreads, which the Company concluded are not significant. As a result, the Company determined that its derivative valuations are classified in Level 2 of the fair value hierarchy.
+
+The following table summarizes the consolidated derivative positions at December 31, 2025 (dollars in thousands):
+
+|                                               |     | Non-designated Hedges 
+ Interest Rate Caps    |         |               |     | Cash Flow Hedges    
+ Interest Rate Swaps |         |            |
+|:----------------------------------------------|:----|:----------------------|--------:|:--------------|:----|:--------------------|--------:|:-----------|
+| Notional balance                              |     | $                     | 391,846 |               |     | $                   | 550,000 |            |
+| Weighted average interest rate (1)            |     |                       |     4.0 | %             |     |                     |         | N/A        |
+| Weighted average capped/swapped interest rate |     |                       |     6.7 | %             |     |                     |     3.5 | %          |
+| Earliest maturity date                        |     |                       |         | February 2026 |     |                     |         | April 2029 |
+| Latest maturity date                          |     |                       |         | January 2027  |     |                     |         | April 2029 |
+
+_________________________________
+
+(1) For debt hedged by interest rate caps, represents the weighted average interest rate on the hedged debt prior to any impact of the associated interest rate caps.
+
+The following derivative activity occurred during the year ended December 31, 2025:

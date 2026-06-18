@@ -1,0 +1,19 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                                                   |     | Registrant |     |              |     |      |     |    |
+|                                                   |     | PPL        |     | PPL Electric |     | LG&E |     | KU |
+| 1. Summary of Significant Accounting Policies     |     | x          |     | x            |     | x    |     | x  |
+| 2. Segment and Related Information                |     | x          |     | x            |     | x    |     | x  |
+| 3. Revenue from Contracts with Customers          |     | x          |     | x            |     | x    |     | x  |
+| 4. Preferred Securities                           |     | x          |     | x            |     | x    |     | x  |
+| 5. Earnings Per Share                             |     | x          |     |              |     |      |     |    |
+| 6. Income and Other Taxes                         |     | x          |     | x            |     | x    |     | x  |
+| 7. Utility Rate Regulation                        |     | x          |     | x            |     | x    |     | x  |
+| 8. Financing Activities                           |     | x          |     | x            |     | x    |     | x  |
+| 9. Acquisitions, Development and Divestitures     |     | x          |     |              |     | x    |     | x  |
+| 10. Retirement and Postemployment Benefits        |     | x          |     | x            |     | x    |     | x  |
+| 11. Jointly Owned Facilities                      |     | x          |     |              |     | x    |     | x  |
+| 12. Commitments and Contingencies                 |     | x          |     | x            |     | x    |     | x  |
+| 13. Related Party Transactions                    |     |            |     | x            |     | x    |     | x  |
+| 14. Other Income (Expense) - net                  |     | x          |     | x            |     | x    |     | x  |
+| 15. Fair Value Measurements                       |     | x          |     | x            |     | x    |     | x  |

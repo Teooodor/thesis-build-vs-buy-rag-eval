@@ -1,0 +1,30 @@
+[Company: TAKE TWO INTERACTIVE SOFTWARE INC | Ticker: TTWO | Filing: 10-K]
+
+<div align='center'>103</div>
+
+{105}------------------------------------------------
+
+The acquisition-date fair value of the consideration totaled $ 410.4, which consisted of the following:
+
+|                                         |     | Fair value of purchase consideration |       |
+| Common stock (2.8shares)                |     |                                      | 448.6 |
+| Deferred payment                        |     |                                      |   1.0 |
+| Settlement of pre-existing relationship |     |                                      | -14.6 |
+| Transaction bonus                       |     |                                      | -24.6 |
+| Total                                   |     | $                                    | 410.4 |
+
+We used the acquisition method of accounting and recognized assets and liabilities at their fair value as of the date of acquisition, with the excess recorded to goodwill. As we finalize our estimation of the fair value of the assets acquired and liabilities assumed, additional adjustments may be recorded during the measurement period (a period not to exceed 12 months from the acquisition date). The following table summarizes the preliminary acquisition date fair value of net tangible and intangible assets acquired, net of liabilities assumed from Gearbox:
+
+|                           |     | Fair Value |        |     | Weighted average useful life |
+|:--------------------------|:----|:-----------|-------:|:----|-----------------------------:|
+| Cash acquired             |     | $          |    9.5 |     |                          N/A |
+| Other tangible assets     |     |            |  159.7 |     |                          N/A |
+| Other liabilities assumed |     |            | -155.7 |     |                          N/A |
+| Intangible assets         |     |            |        |     |                              |
+| Intellectual property     |     |            |   79.0 |     |                           14 |
+| Developed game technology |     |            |   72.0 |     |                            2 |
+| Games in development      |     |            |   36.0 |     |                          N/A |
+| Game engine technology    |     |            |    9.0 |     |                            2 |
+| Branding and trade names  |     |            |    8.0 |     |                            7 |
+| Goodwill                  |     |            |  192.9 |     |                          N/A |
+| Total                     |     | $          |  410.4 |     |                              |

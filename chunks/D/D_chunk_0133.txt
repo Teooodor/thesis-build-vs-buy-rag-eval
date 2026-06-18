@@ -1,0 +1,13 @@
+[Company: DOMINION ENERGY, INC | Ticker: D | Filing: 10-K]
+
+| Total Coal                                |     |                  |     |           1,694 |    |         25 |   |
+| Hydro                                     |     |                  |     |                 |    |            |   |
+| Fairfield                                 |     | Jenkinsville, SC |     |             576 |    |            |   |
+| Saluda                                    |     | Irmo, SC         |     |             190 |    |            |   |
+| Other                                     |     | Various          |     |              18 |    |            |   |
+| Total Hydro                               |     |                  |     |             784 |    |         12 |   |
+| Nuclear                                   |     |                  |     |                 |    |            |   |
+| Summer                                    |     | Jenkinsville, SC |     |             644 | -3 |          9 |   |
+| Total Excluding Power Purchase Agreements |     |                  |     |           5,680 |    |            |   |
+| Power Purchase Agreements                 |     |                  |     |           1,187 | -4 |         17 |   |
+| Total Utility Generation                  |     |                  |     |           6,867 |    |        100 | % |

@@ -1,0 +1,32 @@
+[Company: CDW Corp | Ticker: CDW | Filing: 10-K]
+
+Stock Options
+
+The exercise price of a stock option granted is equal to the fair value of the underlying stock on the date of the grant. Stock options granted under the LTIP have a contractual term of ten yearsand generally vest ratably over three years. To estimate the fair value of options granted, the Company uses the Black-Scholes option pricing model.
+
+<div align='center'>67</div>
+
+{68}------------------------------------------------
+
+### CDW CORPORATION AND SUBSIDIARIES
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+<div align='center'>(dollars in millions, except per share data, unless otherwise noted)</div>
+
+There were nostock options granted in the year ended December 31, 2025. The weighted-average assumptions used to value the stock options granted for the years ended December 31, 2024 and December 31, 2023 were as follows:
+
+|                                        |     |   |  2024 |     |     |   |  2023 |     |
+|:---------------------------------------|:----|:--|------:|----:|:----|:--|------:|----:|
+| Weighted average grant date fair value |     | $ | 76.21 |     |     | $ | 64.77 |     |
+| Expected volatility(1)                 |     |   | 29.32 |   % |     |   | 29.94 |   % |
+| Risk-free rate(2)                      |     |   |  4.07 |   % |     |   |  3.80 |   % |
+| Expected dividend yield                |     |   |  1.08 |   % |     |   |  1.24 |   % |
+| Expected term (in years)(3)            |     |   |       | 5.4 |     |   |       | 5.5 |
+
+(1) Based on a weighting of the historical volatility and implied volatility.
+
+(2) Based on a composite US Treasury rate.
+
+(3) Based on contractual term length and on historical experience of both exercised and unexercised options.
+
+Stock option activity for the year ended December 31, 2025, was as follows:

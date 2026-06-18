@@ -1,0 +1,20 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions        
+ As of December 2025  |     |   |         | Standardized |   |         | Advanced |
+|:---------------------|:----|:--|--------:|:-------------|:--|--------:|:---------|
+| CET1 capital         |     | $ |  64,071 |              | $ |  64,071 |          |
+| Tier 1 capital       |     | $ |  64,071 |              | $ |  64,071 |          |
+| Tier 2 capital       |     | $ |   2,052 |              | $ |     677 |          |
+| Total capital        |     | $ |  66,123 |              | $ |  64,748 |          |
+| RWAs                 |     | $ | 409,796 |              | $ | 306,699 |          |
+| CET1 capital ratio   |     |   |    15.6 | %            |   |    20.9 | %        |
+| Tier 1 capital ratio |     |   |    15.6 | %            |   |    20.9 | %        |
+| Total capital ratio  |     |   |    16.1 | %            |   |    21.1 | %        |
+| As of December 2024  |     |   |         |              |   |         |          |
+| CET1 capital         |     | $ |  62,022 |              | $ |  62,022 |          |
+| Tier 1 capital       |     | $ |  62,022 |              | $ |  62,022 |          |
+| Tier 2 capital       |     | $ |   4,209 |              | $ |     955 |          |
+| Total capital        |     | $ |  66,231 |              | $ |  62,977 |          |
+| RWAs                 |     | $ | 386,922 |              | $ | 284,624 |          |
+| CET1 capital ratio   |     |   |    16.0 | %            |   |    21.8 | %        |

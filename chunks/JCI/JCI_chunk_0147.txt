@@ -1,0 +1,35 @@
+[Company: Johnson Controls International plc | Ticker: JCI | Filing: 10-K]
+
+Upon completion of the performance period, earned PSUs are typically settled with shares of the Company's ordinary shares for employees in the U.S. and in cash for employees not in the U.S.
+
+The fair value of the portion of the PSU which is linked to the achievement of performance goals is based on the closing market value of the Company's ordinary shares on the date of grant. Share-based compensation expense for these PSUs is recognized over the performance period based on the probability of achieving the performance targets.
+
+The fair value of the portion of the PSU that is indexed to total shareholder return is estimated on the date of grant using a Monte Carlo simulation that uses the following assumptions:
+
+• The risk-free interest rate for periods during the contractual life of the PSU is based on the U.S. Treasury yield curve in effect at the time of grant.
+
+• The expected volatility is based on the historical volatility of the Company's stock over the most recent three-year period as of the grant date.
+
+Share-based compensation expense for PSUs which are indexed to total shareholder return is not adjusted for changes in performance subsequent to the grant date because the likelihood of achieving the market condition is incorporated in the grant date fair value of the award.
+
+Stock Options
+
+Stock options are granted with an exercise price equal to the market price of the Company’s stock at the date of grant. Stock option awards typically vest between twoand three yearsafter the grant date and expire ten yearsfrom the grant date.
+
+<div align='center'>62</div>
+
+{62}------------------------------------------------
+
+The fair value of each option is estimated on the date of grant using a Black-Scholes option valuation model that uses the following assumptions:
+
+• The expected life of options represents the period of time that options granted are expected to be outstanding.
+
+• The risk-free interest rate for periods during the contractual life of the option is based on the U.S. Treasury yield curve in effect at the time of grant.
+
+• Expected volatility is based on the historical volatility of the Company's stock corresponding to the expected life as of the grant date.
+
+• The expected dividend yield is based on the expected annual dividend as a percentage of the market value of the Company’s ordinary shares as of the grant date.
+
+The Company uses historical data to estimate option exercises and employee terminations within the valuation model.
+
+Earnings Per Share

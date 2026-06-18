@@ -1,0 +1,24 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+The revised net premiums are used to calculate an updated liability for future policy benefits as of the beginning of the reporting period, discounted at the original locked in rate (i.e., contract issuance rate). The updated liability for future policy benefits as of the beginning of the reporting period is then compared with the carrying amount of the liability as of that date prior to updating cash flow assumptions to determine the current period remeasurement gain or loss reflected in current period earnings. The revised net premiums are then applied as of the beginning of the quarter to calculate the benefit expense for the current reporting period.
+
+The difference between the updated carrying amount of the liability for future policy benefits measured using the current discount rate assumption and the original discount rate assumption is recognized in OCI. The interest accretion rate remains the original discount rate used at contract issue date.
+
+16
+
+{20}------------------------------------------------
+
+Index
+
+#### Ameriprise Financial, Inc.
+
+### Notes to Consolidated Financial Statements (Continued)
+If the updating of cash flow assumptions results in the present value of future benefits and expenses exceeding the present value of future gross premiums, a charge to net income is recorded for the current reporting period such that net premiums are set equal to gross premiums. In subsequent periods, the liability for future policy benefits is accrued with net premiums set equal to gross premiums.
+
+Contracts (except for life contingent payout annuities sold subsequent to December 31, 2020) are grouped into cohorts by contract type and issue year, as well as by legal entity and reportable segment. Life contingent payout annuities sold in periods beginning in 2021 are grouped into quarterly cohorts.
+
+See Note 11 for information regarding the liabilities for traditional long-duration products.
+
+Deferred Profit Liability
+
+For limited-payment products, gross premiums received in excess of net premiums are deferred at initial recognition as a deferred profit liability (“DPL”). Gross premiums are measured using assumptions consistent with those used in the measurement of the liability for future policy benefits, including discount rate, mortality, lapses and expenses.

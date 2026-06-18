@@ -1,0 +1,10 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+| Forward exchange contracts                         |                 | Other current liabilities     |                        |   |             1 |     |   |             1 |
+| Cross currency swaps                               |                 | Other current liabilities     |                        |   |           114 |     |   |             — |
+| Total current derivative contracts                 |                 |                               |                        |   |           416 |     |   |             5 |
+| Derivatives in fair value hedging relationships:   |                 |                               |                        |   |               |     |   |               |
+| Interest rate swaps                                |                 | Other non-current liabilities |                        |   |            63 |     |   |            92 |
+| Cross currency swaps                               |                 | Other non-current liabilities |                        |   |            89 |     |   |            16 |
+| Total non-current derivative contracts             |                 |                               |                        |   |           152 |     |   |           108 |
+| Total derivative liability contracts               |                 |                               |                        | $ |           568 |     | $ |           113 |

@@ -1,0 +1,5 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Nonperformance risk (1)         |     |                                     |      |     |                  |     |     |            |     |     |                   |      |
+| Effect of an increase by 50 bps |     | $                                   | -160 |     | $                | -21 |     | $          | -21 |     | $                 |  160 |
+| Effect of a decrease by 50 bps  |     | $                                   |  177 |     | $                |  24 |     | $          |  24 |     | $                 | -177 |

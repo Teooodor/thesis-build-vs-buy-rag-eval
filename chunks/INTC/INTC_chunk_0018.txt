@@ -1,0 +1,21 @@
+[Company: INTEL CORP | Ticker: INTC | Filing: 10-K]
+
+Competition
+
+CCG's primary competitor is AMD, which like us designs processors based on the x86 architecture. Client CPUs utilizing the x86 architecture remain the foundational computing platform for the majority of PCs, enabling a heterogeneous environment from which a deep and extensive software ecosystem has developed. We also face significant competition from companies that design processors based on the ARM architecture, such as Apple with its M series products, Qualcomm with its Snapdragon products and MediaTek with its Kompanio products. We operate in a highly competitive market and expect this environment to further intensify in 2026.
+
+DCAI
+
+Overview
+
+DCAI delivers workload-optimized solutions based upon our x86 architecture for data centers, including CPUs, AI accelerators, NICs, IPUs, and custom ASICs, enabling performance and scalability for cloud, enterprise, telecommunication and HPC environments. Our direct customers include global CSP/hyperscalers and OEMs. Our OEM customers, in turn, sell to multinational corporations, small- and medium-sized enterprises, independent hardware and software vendors, systems integrators, communications service providers and government entities. Our DCAI offerings are designed to support key workloads such as AI, analytics and networking and edge computing through a combination of hardware and software offerings.
+
+| Our Business |     | 6 |
+
+{8}------------------------------------------------
+
+Market Trends
+
+The data center market in 2025, consistent with the last few years, was driven by rapid growth in data generation and widespread adoption of AI across industries. AI workloads, spanning enterprise data centers to edge environments, have driven increased demand for power-efficient infrastructure and low-latency performance as automation continues to expand within business operations. Organizations sought scalable, secure and energy-efficient solutions to manage rising complexity and performance needs, prioritizing GPU systems offered by certain of our competitors to handle compute-heavy generative AI workloads, often at the expense of CPU investment. In addition, competition in the data center CPU market in which we compete remained intense. We believe system-level integration of hardware and software will continue to be essential, and we intend to address these trends through product development investments in heterogeneous compute, networking, memory technologies and open standards to enable capabilities such as AI to be deployed at scale.
+
+Competition

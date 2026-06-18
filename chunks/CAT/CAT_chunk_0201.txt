@@ -1,0 +1,13 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+We formally document all relationships between hedging instruments and hedged items, as well as the risk-management objective and strategy for undertaking various hedge transactions. This process includes linking all derivatives that are designated as fair value hedges to specific assets and liabilities in Statement 3 and linking cash flow hedges to specific forecasted transactions or variability of cash flow.
+
+We also formally assess, both at the hedge’s inception and on an ongoing basis, whether the designated derivatives that are used in hedging transactions are highly effective in offsetting changes in fair values or cash flow of hedged items. When a derivative is determined not to be highly effective as a hedge or the underlying hedged transaction is no longer probable, we discontinue hedge accounting prospectively, in accordance with the derecognition criteria for hedge accounting.
+
+A. Foreign currency exchange rate risk
+
+Foreign currency exchange rate movements create a degree of risk by affecting the U.S. dollar value of sales made and costs incurred in foreign currencies. Movements in foreign currency rates also affect our competitive position as these changes may affect business practices and/or pricing strategies of non-U.S.-based competitors. Additionally, we have balance sheet positions denominated in foreign currencies, thereby creating exposure to movements in exchange rates.
+
+Our MP&E operations purchase, manufacture and sell products in many locations around the world. As we have a diversified revenue and cost base, we manage our future foreign currency cash flow exposure on a net basis. We use foreign currency forward and option contracts to manage unmatched foreign currency cash inflow and outflow. Our objective is to minimize the risk of exchange rate movements that would reduce the U.S. dollar value of our foreign currency cash flow. Our policy allows for managing anticipated foreign currency cash flow for up to approximately five years. As of December 31, 2025, the maximum term of these outstanding contracts at inception was approximately 60months.
+
+We generally designate as cash flow hedges at inception of the contract any foreign currency forward or option contracts that meet the requirements for hedge accounting and the maturity extends beyond the current quarter-end. We perform designation on a specific exposure basis to support hedge accounting. The remainder of MP&E foreign currency contracts are undesignated.

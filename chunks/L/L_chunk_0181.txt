@@ -1,0 +1,22 @@
+[Company: LOEWS CORP | Ticker: L | Filing: 10-K]
+
+| 77 |
+
+{77}------------------------------------------------
+
+The following tables present the estimated effects on the fair value of our and our subsidiaries’ financial instruments as of December 31, 2025 and 2024 due to an increase in yield rates of 100 basis points, a 20% decline in foreign currency exchange rates and a 25% decline in the S&P 500, with all other variables held constant, on the basis of those entered into for trading purposes and other than trading purposes.
+
+Trading portfolio:
+
+| December 31, 2025        |     | Fair Value Asset (Liability) |       |     | Increase (Decrease) 
+ Interest Rate Risk  |    |     | Equity Price Risk |      |
+|:-------------------------|:----|:-----------------------------|------:|:----|:--------------------|---:|:----|:------------------|-----:|
+| (In millions)            |     |                              |       |     |                     |    |     |                   |      |
+| Fixed maturities – long  |     | $                            |   582 |     | $                   | -4 |     |                   |      |
+| Equity securities – long |     |                              |   522 |     |                     |    |     | $                 | -131 |
+| – short                  |     |                              |   -43 |     |                     |    |     |                   |   11 |
+| Options – purchased      |     |                              |     1 |     |                     |    |     |                   |   19 |
+| Other invested assets    |     |                              |    12 |     |                     |    |     |                   |      |
+| Short-term investments   |     |                              | 2,659 |     |                     | -6 |     |                   |      |
+
+Other than trading portfolio:

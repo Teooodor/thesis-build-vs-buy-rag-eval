@@ -1,0 +1,25 @@
+[Company: ONEOK INC /NEW/ | Ticker: OKE | Filing: 10-K]
+
+<div align='center'>72</div>
+
+{72}------------------------------------------------
+
+Table of C ontents
+
+margin requirements. We validate our valuation inputs with third-party information and settlement prices from other sources, where available.
+
+We compute the fair value of our derivative portfolio by discounting the projected future cash flows from our derivative assets and liabilities to present value using interest-rate yields to calculate present-value discount factors derived from the implied forward SOFR yield curve. The fair value of our forward-starting interest-rate swaps is determined using financial models that incorporate the implied forward SOFR yield curve for the same period as the future interest-rate swap settlements. We consider current market data in evaluating counterparties’, as well as our own, nonperformance risk, net of collateral, by using counterparty-specific bond yields. Although we use our best estimates to determine the fair value of the derivative contracts we have executed, the ultimate market prices realized could differ materially from our estimates.
+
+Fair Value Hierarchy - At each balance sheet date, we utilize a fair value hierarchy to classify fair value amounts recognized or disclosed in our financial statements based on the observability of inputs used to estimate such fair value. The levels of the hierarchy are described below:
+
+• Level 1 - fair value measurements are based on unadjusted quoted prices for identical securities in active markets. These balances are composed predominantly of exchange-traded derivative contracts for natural gas, Refined Products and crude oil.
+
+• Level 2 - fair value measurements are based on significant observable pricing inputs, including quoted prices for similar assets and liabilities in active markets and inputs from third-party pricing services supported with corroborative evidence. These balances are composed of exchange cleared and over-the-counter derivatives to hedge natural gas, NGLs, Refined Products and crude oil price risk and over-the-counter interest-rate derivatives.
+
+• Level 3 - fair value measurements are based on inputs that may include one or more unobservable inputs.
+
+Determining the appropriate classification of our fair value measurements within the fair value hierarchy requires management’s judgment regarding the degree to which market data is observable or corroborated by observable market data. We categorize derivatives based on the lowest level input that is significant to the fair value measurement in its entirety.
+
+See Note C for our fair value measurements disclosures.
+
+Cash and Cash Equivalents - Cash equivalents consist of highly liquid investments, which are readily convertible into cash and have original maturities of three months or less.

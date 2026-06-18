@@ -1,0 +1,11 @@
+[Company: CME GROUP INC. | Ticker: CME | Filing: 10-K]
+
+In addition, CME has a cross-margin arrangement with Fixed Income Clearing Corporation (FICC) whereby a clearing firm may be subject to reduced margin requirements for certain of its offsetting positions. Clearing firms maintain separate performance bond deposits with each clearing house, but based on the net offsetting positions between CME and FICC, each clearing house may reduce that firm's performance bond requirements. If a participating firm defaults, the gain or loss on the liquidation of the firm’s open positions and the proceeds from the liquidation of the cross margin account would be allocated between CME and FICC pursuant to a publicly-available cross-margining agreement. In the event of a remaining loss, CME would first apply assets of the defaulting clearing firm to satisfy its payment obligation. These assets include the defaulting firm's guaranty fund contributions, performance bonds and any other available assets, such as assets required for clearing membership and any associated trading rights. Thereafter, if the payment default remains unsatisfied, the clearing house would use its corporate contributions designated for the respective financial safeguard package. The clearing house would then use guaranty fund contributions of other clearing firms within the respective financial safeguard package and funds collected through an assessment against solvent clearing firms within the respective financial safeguard package to satisfy the deficit.
+
+Each clearing firm for futures and options is required to deposit and maintain specified guaranty fund contributions in the form of cash or U.S. Treasury securities (base guaranty fund). In the event that performance bonds, guaranty fund contributions and other assets required to support clearing membership of a defaulting clearing firm are inadequate to fulfill that clearing firm's outstanding financial obligation, the base guaranty fund for contracts other than interest rate swaps is available to cover
+
+<div align='center'>65</div>
+
+{65}------------------------------------------------
+
+potential losses after first utilizing $ 100.0million of corporate contributions designated by CME to be used in the event of a default of a clearing firm for the base guaranty fund.

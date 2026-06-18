@@ -1,0 +1,26 @@
+[Company: GLOBE LIFE INC. | Ticker: GL | Filing: 10-K]
+
+### Management's Discussion & Analysis
+(1) Represents the associated impact to OCI from updating the net premium ratio based upon the cash flow assumptions and the remeasurement of the liability for future policy benefits using the current discount rate.
+
+The liability for future policy benefits is discounted using a current upper-medium grade fixed-income instrument yield that reflects the duration characteristics of the liability for future policy benefits. Accordingly, the discount rate assumption is key in determining the change in the value of the liability for future benefits for long duration life and health contracts. Since the liability for future policy benefits for traditional and limited-payment long duration life and health products comprises approximately 93% of the total liability for future policy benefits, it is subject to interest rate risk. A decrease in discount rates will cause an increase in the obligation with a corresponding change in AOCI.
+
+The following table illustrates the interest rate sensitivity of our liability for future policy benefits as of December 31, 2025. This table measures the effect of a parallel shift in discount rates on the liability. The data measures the change in reported value arising from an immediate change in rates in increments of 50 and 100 basis points, which would be recorded as a component of OCI.
+
+#### Value of Liability for Future Policy Benefits
+<div align='center'>(Dollar amounts in thousands)</div>
+
+| Change in Discount Rates(1) |     | At December 31, 
+ 2025            |            |
+|:----------------------------|:----|:----------------|-----------:|
+| (200)                       |     | $               | 27,523,393 |
+| (100)                       |     |                 | 22,707,449 |
+| (50)                        |     |                 | 20,809,077 |
+| 0                           |     |                 | 19,169,687 |
+| 50                          |     |                 | 17,744,418 |
+| 100                         |     |                 | 16,497,497 |
+| 200                         |     |                 | 14,429,228 |
+
+(1) In basis points.
+
+Deferred Acquisition Costs. Certain costs of acquiring new insurance business are deferred and recorded as an asset. These costs are capitalized on a grouped contract basis and amortized over the expected term of the related contracts, and are essential for the acquisition of new insurance business.

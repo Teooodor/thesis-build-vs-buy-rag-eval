@@ -1,0 +1,20 @@
+[Company: NUCOR CORP | Ticker: NUE | Filing: 10-K]
+
+| Deferred tax assets:                          |     | December 31, 
+ 2025         |        |   |     | 2024 |        |   |
+|:----------------------------------------------|:----|:-------------|-------:|:--|:----|:-----|-------:|:--|
+| Accrued liabilities and reserves              |     | $            |    262 |   |     | $    |    248 |   |
+| Allowance for doubtful accounts               |     |              |     35 |   |     |      |     40 |   |
+| Inventory                                     |     |              |     83 |   |     |      |     87 |   |
+| Research and development expenditures         |     |              |     12 |   |     |      |    207 |   |
+| Post-retirement benefits                      |     |              |     12 |   |     |      |      9 |   |
+| Hedges                                        |     |              |      4 |   |     |      |      — |   |
+| Net operating loss carryforward               |     |              |    134 |   |     |      |    113 |   |
+| Tax credit carryforwards                      |     |              |    255 |   |     |      |    127 |   |
+| Other deferred tax assets                     |     |              |     18 |   |     |      |     14 |   |
+| Valuation allowance (1)                       |     |              |   (275 | ) |     |      |   (152 | ) |
+| Total deferred tax assets                     |     |              |    540 |   |     |      |    693 |   |
+| Deferred tax liabilities:                     |     |              |        |   |     |      |        |   |
+| Holdbacks and amounts not due under contracts |     |              |    (14 | ) |     |      |    (12 | ) |
+| Hedges                                        |     |              |      — |   |     |      |     (1 | ) |
+| Intangibles                                   |     |              |   (681 | ) |     |      |   (690 | ) |

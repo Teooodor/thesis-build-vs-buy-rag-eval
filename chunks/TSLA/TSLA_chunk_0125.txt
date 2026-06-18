@@ -1,0 +1,16 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+| Accounts receivable                                                                       |     |                         |    -261 |     |   |  -1,083 |     |   |    -586 |
+| Inventory                                                                                 |     |                         |    -630 |     |   |     937 |     |   |  -1,195 |
+| Operating lease vehicles                                                                  |     |                         |     -25 |     |   |    -590 |     |   |  -1,952 |
+| Prepaid expenses and other assets                                                         |     |                         |  -3,181 |     |   |  -3,273 |     |   |  -2,652 |
+| Accounts payable, accrued and other liabilities                                           |     |                         |   4,376 |     |   |   3,588 |     |   |   2,605 |
+| Deferred revenue                                                                          |     |                         |     363 |     |   |     502 |     |   |   1,532 |
+| Net cash provided by operating activities                                                 |     |                         |  14,747 |     |   |  14,923 |     |   |  13,256 |
+| Cash Flows from Investing Activities                                                      |     |                         |         |     |   |         |     |   |         |
+| Purchases of property and equipment excluding finance leases, net of sales                |     |                         |  -8,527 |     |   | -11,342 |     |   |  -8,899 |
+| Purchases of investments                                                                  |     |                         | -37,109 |     |   | -35,955 |     |   | -19,112 |
+| Proceeds from maturities of investments                                                   |     |                         |  30,158 |     |   |  28,310 |     |   |  12,353 |
+| Proceeds from sales of investments                                                        |     |                         |       — |     |   |     200 |     |   |     138 |
+| Business combinations, net of cash acquired                                               |     |                         |       — |     |   |       — |     |   |     -64 |
+| Net cash used in investing activities                                                     |     |                         | -15,478 |     |   | -18,787 |     |   | -15,584 |

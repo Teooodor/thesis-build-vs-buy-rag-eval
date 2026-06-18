@@ -1,0 +1,23 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                          
+ Year Ended December 2025               |     |   |        | Beginning 
+ balance   |   |        | Other         
+ comprehensive 
+ income/(loss) 
+ adjustments,  
+ net of tax    |   |        | Ending  
+ balance |
+|:---------------------------------------|:----|:--|-------:|:----------|:--|-------:|:--------------|:--|-------:|:--------|
+| Currency translation                   |     | $ |   -815 |           | $ |     11 |               | $ |   -804 |         |
+| Debt valuation adjustment              |     |   |   -386 |           |   |   -676 |               |   | -1,062 |         |
+| Pension and postretirement liabilities |     |   |   -528 |           |   |     32 |               |   |   -496 |         |
+| Available-for-sale securities          |     |   |   -972 |           |   |  1,075 |               |   |    103 |         |
+| Cash flow hedges                       |     |   |     -1 |           |   |      – |               |   |     -1 |         |
+| Total                                  |     | $ | -2,702 |           | $ |    442 |               | $ | -2,260 |         |
+| Year Ended December 2024               |     |   |        |           |   |        |               |   |        |         |
+| Currency translation                   |     | $ |   -847 |           | $ |     32 |               | $ |   -815 |         |
+| Debt valuation adjustment              |     |   |   -123 |           |   |   -263 |               |   |   -386 |         |
+| Pension and postretirement liabilities |     |   |   -575 |           |   |     47 |               |   |   -528 |         |
+| Available-for-sale securities          |     |   | -1,373 |           |   |    401 |               |   |   -972 |         |
+| Cash flow hedges                       |     |   |      – |           |   |     -1 |               |   |     -1 |         |

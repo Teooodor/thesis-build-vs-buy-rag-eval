@@ -1,0 +1,27 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+153 Fifth Third Bancorp
+
+{137}------------------------------------------------
+
+#### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+At December 31, 2025, the sensitivity of the current fair value of residual cash flows to immediate 10%, 20% and 50% adverse changes in prepayment speed assumptions and immediate 10% and 20% adverse changes in OAS for servicing rights related to residential mortgage loans are as follows:
+
+| ($ in millions)(a) 
+ Rate               |     | Fair Value               
+ Impact of Adverse Change 
+ on Fair Value            
+ 10%                      |       |     | Weighted-    
+ Average Life 
+ (in years)   
+ 20%          |     |     | Prepayment Speed Assumption 
+ 50%                         |      |   | OAS   
+ (bps) 
+ 10%   |     |     | Impact of Adverse    
+ Change on Fair Value 
+ 20%                  |     |     |      |     | OAS Assumption |     |   |     |     |     |
+|:-------------------|:----|:-------------------------|------:|:----|:-------------|:----|----:|:----------------------------|-----:|:--|:------|----:|:----|:---------------------|----:|:----|-----:|:----|---------------:|:----|:--|----:|:----|----:|
+| Fixed-rate         |     | $                        | 1,595 |     |              |     | 7.9 |                             |  7.2 | % | $     | -38 |     |                      | -73 |     | -171 |     |            441 |     | $ | -33 |     | -65 |
+| Adjustable-rate    |     |                          |     3 |     |              |     | 4.5 |                             | 19.5 |   |       |   — |     |                      |  -1 |     |   -2 |     |            719 |     |   |   — |     |  -1 |
+
+(a) The impact of the weighted-average default rate on the current fair value of residual cash flows for all scenarios is immaterial.

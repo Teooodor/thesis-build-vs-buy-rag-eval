@@ -1,0 +1,15 @@
+[Company: EVEREST GROUP, LTD. | Ticker: EG | Filing: 10-K]
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS
+None.
+
+#### ITEM 1C.CYBERSECURITY
+Cybersecurity Risk Management and Strategy
+
+Everest has aligned and operationalized its cybersecurity program and controls with the National Institute of Standards and Technology (“NIST”) Cybersecurity Incident Response Framework to provide preventative, detective and responsive measures that are timely, comprehensive, systematic, and in alignment with industry standards, regulatory requirements, and the Company’s risk management framework.As part of the Company’s cybersecurity program, Everest has established cross-functional teams with roles and responsibilities for cybersecurity incident response. The Company has a formal incident response escalation process, which involves a dedicated Security Operation Center (“SOC”) as well as an incident response team (“IRT”), to further escalate to senior management and the Board, as appropriate. While the actual methods of incident response employed may differ based on the type and nature of the incident, our approach uses a combination of internal teams, external advisors and vendors with specialized skills to support the response and recovery efforts, including a process for escalating issues as needed to senior management and providing timely notification of incidents to law enforcement and regulatory bodies, as appropriate.
+
+Everest uses a multi-layered process for assessing, identifying and managing material risks from cybersecurity threats and manages its systems and processes both internally and with the assistance of specialized third-party service providers. The Company obtains timely cyber-threat intelligence from various sources and maintains intrusion detection, network firewall protections, advanced threat protection, endpoint detection and response, email filtering, distributed denial-of-service and other protections to secure the company’s critical infrastructure. The SOC provides enhanced early detection of threat intelligence services, actively manages security tools, and monitors and responds to security alerts. The SOC also initiates incident response protocols, including escalating threats as needed to the IRT, including the Chief Information Security Officer (“CISO“), who can further escalate to other members of senior management and the Board, as may be appropriate. Additionally, as compromised credentials and unauthorized access remain prevalent vectors for
+
+<div align='center'>35</div>
+
+{39}------------------------------------------------

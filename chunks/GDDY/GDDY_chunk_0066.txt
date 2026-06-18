@@ -1,0 +1,9 @@
+[Company: GoDaddy Inc. | Ticker: GDDY | Filing: 10-K]
+
+<div align='center'>31</div>
+
+{31}------------------------------------------------
+
+provider, and our agreements may not provide us with adequate time to transfer operations to a new facility in the event of a termination. As a result, our reputation and brand may be harmed, engagement with our products and services may be reduced, and our revenue and profitability could be negatively impacted. We do not have redundancy for all our systems, many of our critical applications reside in only one of our data centers, and our disaster recovery planning may not account for all eventualities. In addition, we may have limited remedies against these third parties in the event of service disruptions. If third parties are unable to perform these functions on our behalf because of service interruptions or extended outages, or because those services are no longer available on commercially reasonable terms, our expenses could increase and our customers' use of our products could be impaired until equivalent services, if available, are identified, obtained and implemented, all of which could adversely affect our business.
+
+Enhancements or migration of information and data to new technology platforms, systems or applications may disrupt our operations or could expose us to a cyber attack or other cybersecurity incident which could delay or interrupt service to our customers, harm our reputation, cause us to incur substantial costs or subject us to significant liability.

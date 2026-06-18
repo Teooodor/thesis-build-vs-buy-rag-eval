@@ -1,0 +1,29 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+• For listed futures and options contracts: the most recent quarterly volumes and/or reported exchange fees.
+
+Run Rate excludes fees associated with one-time or other non-recurring transactions.
+
+We remove from Run Rate the annualized fee value associated with products or services under any Client Contracts when (i) we have received a notice of termination, reduction in fees, non-renewal or other clear indication that the client does not intend to continue its subscription at then current fees; and (ii) management has determined that such notice or indication reflects the client’s final decision to terminate, not renew or renew at a lower fee the applicable products or services, even if such termination or non-renewal is not yet effective (each such event, a “Subscription Cancellation”).
+
+<div align='center'>49</div>
+
+{51}------------------------------------------------
+
+In general, when a client reduces the fees paid to MSCI associated with a reduction in the number of products or services to which it subscribes within a segment, or a switch between products or services within a segment, unless the client switches to a product or service that management considers a replacement, such reduction or switch is treated as a Subscription Cancellation, including for purposes of calculating MSCI’s Retention Rate (as detailed below). In the cases where the client switches products or services to a replacement service, only the net decrease, if any, is reported as a cancellation.
+
+• In the Analytics and Sustainability and Climate operating segments, substantially all such product or service switches are treated as replacements and are netted accordingly.
+
+• In contrast, in the Index, Real Assets, and Private Capital Solutions operating segments, such netting treatment is applied only in limited circumstances.
+
+Run Rate may differ from revenues recognized in accordance with Accounting Standards Codification (“ASC”) Topic 606, Revenue from Contracts with Customers. Changes in our recurring revenues typically lag changes in Run Rate. Key factors include, but are not limited to:
+
+• Immediate recognition of the annualized value of newly executed recurring Client Contracts;
+
+• Immediate removal of the annualized value of Subscription Cancellations on Client Contracts;
+
+• Immediate updates to reflect modifications to existing Client Contracts, including changes in price or scope of services;
+
+• Timing differences between the effective date of service delivery and contract execution (e.g., Client Contracts with implementation periods, fee waivers or future-dated start terms);
+
+• Variability in revenues driven by exogenous factors, such as changes in reference asset values, currency exchange rates or investment flows;

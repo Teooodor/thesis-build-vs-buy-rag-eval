@@ -1,0 +1,21 @@
+[Company: Keysight Technologies, Inc. | Ticker: KEYS | Filing: 10-K]
+
+• Network Test Products – a range of systems to debug, validate, and characterize communication networks and network components across a range of operating conditions and measurement types.
+
+• Network Visibility Products – a portfolio of products and solutions delivering rich data insight about network traffic, applications, and users across any networking environment to ensure they remain connected and secure.
+
+This summary is only a subset of Keysight’s industry-leading array of hardware product offerings. More details can be found on our website using the link at the end of this section.
+
+<div align='center'>6</div>
+
+{7}------------------------------------------------
+
+Software represents a crucial component of our strategy to deliver differentiated, first-to-market solutions to our customers. Our open and scalable software platform accelerates our ability to deliver application-specific measurement solutions that integrate our instruments into connected workflows with automation, data management, and analytics. Keysight’s software products are characterized in the following three categories:
+
+• Instrument software applications are designed to maximize the value that our customers derive from our instruments, providing faster insight and analytics by integrating the instrument’s hardware and software into an application-focused solution. This approach typically builds on the basic software used to operate our instruments by adding software applications to deliver measurements tailored to a specific application. For example, customers may purchase a signal analyzer equipped with a software application to analyze specific signals such as those used in satellite communications.
+
+• Software application solutions unify multiple instruments into an application-specific measurement solution, providing faster time to insight across industry-specific applications, technologies, and lifecycle phases. An example of this is software that enables a signal generator and signal analyzer to be used as a stimulus-response tester for performance characterization of a communications component or device.
+
+• Our standalone software solutions enable customers to address their design, simulation, emulation, test automation, and quality assurance needs in the R&D lab and beyond. These solutions enable our customers to efficiently develop robust product designs and translate them into physical products. Solutions include physics-based virtual prototyping and computer-aided engineering (“CAE”), as well as process and data management.
+
+We have used AI capability, such as machine learning and neural network models, across many Keysight solutions to enhance our value to customers. The rapidly evolving AI ecosystem presents opportunities to enhance productivity for our customers as well as our own internal operations.

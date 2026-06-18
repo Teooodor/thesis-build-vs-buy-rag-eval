@@ -1,0 +1,17 @@
+[Company: Ingersoll Rand Inc. | Ticker: IR | Filing: 10-K]
+
+Stock-Based Compensation
+
+Stock-based compensation is measured for all stock-based equity awards made to employees and non-employee directors based on the estimated fair value as of the grant date. The determination of the fair values of stock-based awards at the grant date requires judgment, including estimating the expected term of the relevant stock-based payment awards and the expected volatility of the Company’s stock. The fair value of each stock option grant under the stock-based compensation plans is estimated on the date of grant or modification using the Black-Scholes-Merton option-pricing model. The expected stock volatility assumption was based on an average of the historical volatility over the expected term of the stock options. Forfeitures of stock options are accounted for as they occur. Restricted stock units and performance share units with internal performance metrics (i.e. EPS) are valued at the share price on the date of grant. The grant date fair value of performance share units with external performance metrics (i.e. TSR) is determined using a Monte Carlo simulation pricing model.
+
+See Note 18 “Stock-Based Compensation Plans” for additional information regarding the Company’s equity compensation plans.
+
+<div align='center'>47</div>
+
+{47}------------------------------------------------
+
+Table of Content
+
+Pension and Other Postretirement Benefits
+
+The Company sponsors a number of pension plans and other postretirement benefit plans worldwide. The calculation of the pension and other postretirement benefit obligations and net periodic benefit cost under these plans requires the use of actuarial valuation methods and assumptions. These assumptions include the discount rates used to value the projected benefit obligations, future rate of compensation increases, expected rates of return on plan assets and expected healthcare cost trend rates. The discount rates selected to measure the present value of the Company’s benefit obligations as of December 31, 2025 and 2024 were derived by examining the rates of high-quality, fixed income securities whose cash flows or duration match the timing and amount of expected benefit payments under the plans. In accordance with GAAP, actual results that differ from the Company’s assumptions are recorded in accumulated other comprehensive income (loss) and amortized through net periodic benefit cost over future periods. While management believes that the assumptions are appropriate, differences in actual experience or changes in assumptions may affect the Company’s pension and other postretirement benefit obligations and future net periodic benefit cost.

@@ -1,0 +1,6 @@
+locust
+pandas
+boto3
+botocore
+ragas
+langchain-aws

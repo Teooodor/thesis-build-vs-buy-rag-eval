@@ -1,0 +1,16 @@
+[Company: GoDaddy Inc. | Ticker: GDDY | Filing: 10-K]
+
+The following tables set forth our material assets and liabilities measured and recorded at fair value on a recurring basis:
+
+|                            |     | December 31, 2025 |       |     |         |       |     |         |   |     |       |       |
+|:---------------------------|:----|:------------------|------:|:----|:--------|------:|:----|:--------|:--|:----|:------|------:|
+|                            |     | Level 1           |       |     | Level 2 |       |     | Level 3 |   |     | Total |       |
+| Assets:                    |     |                   |       |     |         |       |     |         |   |     |       |       |
+| Cash and cash equivalents: |     |                   |       |     |         |       |     |         |   |     |       |       |
+| Commercial paper           |     | $                 |     — |     | $       | 208.9 |     | $       | — |     | $     | 208.9 |
+| Time deposits              |     |                   | 100.0 |     |         |     — |     |         | — |     |       | 100.0 |
+| Notice deposits            |     |                   | 250.0 |     |         |     — |     |         | — |     |       | 250.0 |
+| Derivative assets          |     |                   |     — |     |         |  49.2 |     |         | — |     |       |  49.2 |
+| Total assets               |     | $                 | 350.0 |     | $       | 258.1 |     | $       | — |     | $     | 608.1 |
+| Liabilities:               |     |                   |       |     |         |       |     |         |   |     |       |       |
+| Derivative liabilities     |     | $                 |     — |     | $       | 136.0 |     | $       | — |     | $     | 136.0 |

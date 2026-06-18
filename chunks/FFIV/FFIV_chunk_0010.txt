@@ -1,0 +1,16 @@
+[Company: F5, INC. | Ticker: FFIV | Filing: 10-K]
+
+#### F5 Products and Solutions
+F5’s portfolio of multicloud application delivery and security technologies enables customers to address the challenges of delivering differentiated digital experiences while safeguarding their applications across complex hybrid and multicloud environments. Our infrastructure-agnostic approach ensures customers can create a unified and optimized experience across diverse IT environments. We sell application delivery and security solutions for web application and API protection, hybrid multicloud networking, enterprise AI delivery and security, application migration, application modernization, zero trust architecture and post quantum cryptography readiness. Our product portfolio includes solutions across the following product families: F5 Distributed Cloud Services, F5 NGINX, F5 BIG-IP.
+
+<div align='center'>4</div>
+
+{4}------------------------------------------------
+
+F5 Distributed Cloud Services. A unified, security, networking, and application management service that enables customers to deploy, secure, and operate their applications wherever they may reside, regardless of platform or architecture. F5 Distributed Cloud Services leverages the F5 Global Network, a purpose-built, cloud-based, global private backbone to deliver performance, reliability, and control across hybrid, multicloud, or edge environments. F5 Distributed Cloud Service offerings are available as packaged software and SaaS-based consumption models and include the following:
+
+• F5 Distributed Cloud Web App and API Protection ("WAAP"). A comprehensive SaaS-based security solution, F5 Distributed Cloud WAAP allows our customers to accelerate time-to-service, lower total cost of ownership, and increase security efficacy on a cloud native platform that is fully integrated across a single policy engine and management console. F5 Distributed Cloud WAAP can be leveraged through multiple deployment options, allowing organizations to simplify security and improve visibility while reducing operational complexity. The solution provides the following F5 application security technologies:
+
+• Advanced Web Application Firewall ("WAF") capabilities through the F5 WAF engine available on BIG-IP and NGINX, allows our customers to quickly apply, secure, and manage uniform comprehensive security policies at scale, across data centers, public or private clouds, and edge computing environments.
+
+• Mitigation against OSI Model Layer 3-Layer 7 application-based and volumetric DDoS attacks through advanced F5 Distributed Cloud DDoS Mitigation, a managed, cloud-delivered mitigation service that detects and mitigates large-scale network, SSL, and application-targeted attacks in real time.

@@ -1,0 +1,20 @@
+[Company: DOW INC. | Ticker: DOW | Filing: 10-K]
+
+<div align='center'>158</div>
+
+{158}------------------------------------------------
+
+| 31.2*   |     | Certification Pursuant to Section 302 of the Sarbanes-Oxley Act of 2002.                                                                                                                                                                       |
+| 32.1*   |     | Certification Pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.                                                                                                                                                                       |
+| 32.2*   |     | Certification Pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.                                                                                                                                                                       |
+| 97.1    |     | Dow Inc. Compensation Clawback Policy effective as of December 1, 2023 (incorporated by reference to Exhibit 97 to Dow Inc. and The Dow Chemical Company’s Annual Report on Form 10-K filed with the SEC on January 31, 2024).                 |
+| 97.2    |     | The Dow Chemical Company Compensation Clawback Policy effective as of December 1, 2023 (incorporated by reference to Exhibit 97.2to Dow Inc. and The Dow Chemical Company’s Annual Report on Form 10-K filed with the SEC onFebruary 4, 2025). |
+| 101.INS |     | The instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document.                                                                                                         |
+| 101.SCH |     | Inline XBRL Taxonomy Extension Schema Document.                                                                                                                                                                                                |
+| 101.CAL |     | Inline XBRL Taxonomy Extension Calculation Linkbase Document.                                                                                                                                                                                  |
+| 101.DEF |     | Inline XBRL Taxonomy Extension Definition Linkbase Document.                                                                                                                                                                                   |
+| 101.LAB |     | Inline XBRL Taxonomy Extension Label Linkbase Document.                                                                                                                                                                                        |
+| 101.PRE |     | Inline XBRL Taxonomy Extension Presentation Linkbase Document.                                                                                                                                                                                 |
+| 104     |     | The cover page interactive data file does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document.                                                                                          |
+
+*Filed herewith

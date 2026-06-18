@@ -1,0 +1,15 @@
+[Company: Verisk Analytics, Inc. | Ticker: VRSK | Filing: 10-K]
+
+<div align='center'>18</div>
+
+{18}------------------------------------------------
+
+We may lose key business assets, through the loss of data center capacity or the interruption of cloud computing, telecommunications links, the internet, or power sources, which could significantly impede our ability to do business.
+
+Our operations depend on our ability, as well as that of third-party service providers to whom we have outsourced several critical functions, to protect data centers, whether in cloud or dedicated environments, and related technology against damage from hardware failure, fire, flood, power loss, telecommunications failure, impacts of terrorism, breaches in security (such as the actions of computer hackers), natural disasters, or other disasters. Certain of our facilities are located in areas that could be impacted by coastal flooding, earthquakes or other disasters. The online services we provide are dependent on links to telecommunications providers. In addition, we generate a significant amount of our revenues through websites and call centers that we utilize in the acquisition of new customers, fulfillment of solutions and services and responding to customer inquiries. We may not have sufficient redundant operations to cover a loss or failure in all of these areas in a timely manner. Certain of our customer contracts provide that our online servers may not be unavailable for specified periods of time. Any damage to our or our third-party service provider’s data centers, failure of our telecommunications links or inability to access these websites or call centers could cause interruptions in operations that materially adversely affect our ability to meet customers’ requirements, resulting in decreased revenue, operating income and earnings per share.
+
+A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.
+
+As our operations migrate to a cloud-based information technology infrastructure and delivery model (distributed computing infrastructure platform for business), systems are consolidated into a smaller number of large infrastructure suppliers. We cannot easily switch cloud providers, meaning that any disruption of or interference with our use of a particular supplier, would impact our operations and our business would be adversely impacted. Any of the few of these suppliers could suffer an outage which would in turn result in an outage for one or more of our products. These suppliers could also be subject to regulatory actions, or conflicts of interest which could force us to seek alternative suppliers in a short time period, at an economic disadvantage.
+
+AI use by our customers or other third parties could result in the replacement of our existing products and/or solutions or the reduction of their relevance.

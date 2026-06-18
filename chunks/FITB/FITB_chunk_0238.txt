@@ -1,0 +1,18 @@
+[Company: FIFTH THIRD BANCORP | Ticker: FITB | Filing: 10-K]
+
+The following table provides a rollforward of the Bancorp’s ACL:
+
+| TABLE 52:  Changes in Allowance for Credit Losses                 
+ For the years ended December 31 ($ in millions)                   
+ ALLL:                                                             |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:------------------------------------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Balance, beginning of period                                      |     | $    | 2,352 |     |      | 2,322 |     |      | 2,194 |
+| Losses charged-off(a)                                             |     |      |  -925 |     |      |  -686 |     |      |  -522 |
+| Recoveries of losses previously charged-off(a)                    |     |      |   187 |     |      |   154 |     |      |   134 |
+| Provision for loan and lease losses                               |     |      |   639 |     |      |   562 |     |      |   565 |
+| Impact of adoption of ASU 2022-02                                 |     |      |     — |     |      |     — |     |      |   -49 |
+| Balance, end of period                                            |     | $    | 2,253 |     |      | 2,352 |     |      | 2,322 |
+| Reserve for unfunded commitments:                                 |     |      |       |     |      |       |     |      |       |
+| Balance, beginning of period                                      |     | $    |   134 |     |      |   166 |     |      |   216 |
+| Provision for (benefit from) the reserve for unfunded commitments |     |      |    23 |     |      |   -32 |     |      |   -50 |
+| Balance, end of period                                            |     | $    |   157 |     |      |   134 |     |      |   166 |

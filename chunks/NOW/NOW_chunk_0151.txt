@@ -1,0 +1,23 @@
+[Company: ServiceNow, Inc. | Ticker: NOW | Filing: 10-K]
+
+(4) Fair Value Measurements
+
+The following table presents our fair value hierarchy for our assets measured at fair value on a recurring basis as of December 31, 2025 (in millions):
+
+| Cash equivalents:                           |     | Level 1 |       |     | Level 2 |       |     | Total |       |
+|:--------------------------------------------|:----|:--------|------:|:----|:--------|------:|:----|:------|------:|
+| Money market funds                          |     | $       | 2,055 |     | $       |     — |     | $     | 2,055 |
+| Commercial paper                            |     |         |     — |     |         |   137 |     |       |   137 |
+| Corporate notes and bonds                   |     |         |     — |     |         |     6 |     |       |     6 |
+| Deposits                                    |     |         |   219 |     |         |     — |     |       |   219 |
+| U.S. government and agency securities       |     |         |     — |     |         |   515 |     |       |   515 |
+| Marketable securities:                      |     |         |       |     |         |       |     |       |       |
+| Commercial paper                            |     |         |     — |     |         |   173 |     |       |   173 |
+| Corporate notes and bonds                   |     |         |     — |     |         | 4,793 |     |       | 4,793 |
+| Certificates of deposit                     |     |         |     — |     |         |    11 |     |       |    11 |
+| U.S. government and agency securities       |     |         |     — |     |         | 1,263 |     |       | 1,263 |
+| Mortgage-backed and asset-backed securities |     |         |     — |     |         |    89 |     |       |    89 |
+| Total                                       |     | $       | 2,274 |     | $       | 6,987 |     | $     | 9,261 |
+
+#### 83
+{85}------------------------------------------------

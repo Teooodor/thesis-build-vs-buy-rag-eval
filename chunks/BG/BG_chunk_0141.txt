@@ -1,0 +1,14 @@
+[Company: Bunge Global SA | Ticker: BG | Filing: 10-K]
+
+#### Commodities Risk
+We operate in many areas of the food industry, from agricultural raw materials to the production and sale of branded food products. As a result, we purchase and produce various materials, many of which are agricultural commodities, including soybeans, soybean oil, soybean meal, palm oil (from crude to various degrees of refined products), softseeds (including sunflower seed, rapeseed, and canola) and related oil and meal derived from them, wheat, barley, shea nut, corn, sugar, and cotton. Agricultural commodities are subject to price fluctuations due to a number of unpredictable factors, including inflationary pressures, that may create price risk. As described above, we are also subject to the risk of counterparty non-performance under forward purchase and sale contracts. From time to time, we have experienced instances of counterparty non-performance as a result of significant declines in counterparty profitability under these contracts due to movements in commodity prices between the time the contracts were executed and the contractual forward delivery period.
+
+We enter into various derivative contracts with the primary objective of managing our exposure to adverse price movements in the agricultural commodities used and produced in our business operations. We have established policies that limit the amount of unhedged fixed price agricultural commodity positions permissible for our operating companies, which are
+
+<div align='center'>56</div>
+
+{57}------------------------------------------------
+
+generally a combination of volumetric, drawdown, and value-at-risk ("VaR") limits. We measure and review our commodity positions on a daily basis. We also employ stress-testing techniques in order to quantify our exposures to price and liquidity risks under non-normal or event driven market conditions.
+
+Our daily net agricultural commodity position consists of inventory, forward purchase and sale contracts, and OTC and exchange-traded derivative instruments, including those used to hedge portions of our production requirements. The fair value of that position is a summation of the fair values of each agricultural commodity, calculated by valuing all of our commodity positions for the period at quoted market prices, where available, or by utilizing a close proxy. VaR is calculated on the net position and monitored at the 95% confidence interval. In addition, scenario analysis and stress testing are performed. For example, one measure of market risk is estimated as the potential loss in fair value resulting from a hypothetical 10% adverse change in prices. The results of this analysis, which may differ from actual results, are as follows:

@@ -1,0 +1,17 @@
+[Company: DECKERS OUTDOOR CORP | Ticker: DECK | Filing: 10-K]
+
+| Allowance for doubtful accounts(1) |     | Years Ended March 31, 
+ 2025                  |         |     | 2024 |         |     | 2023 |         |
+|:-----------------------------------|:----|:----------------------|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Beginning balance                  |     | $                     |  -9,109 |     | $    | -10,576 |     | $    |  -9,044 |
+| Additions                          |     |                       |  -4,869 |     |      |    -658 |     |      |  -1,983 |
+| Deductions                         |     |                       |     444 |     |      |   2,125 |     |      |     451 |
+| Ending balance                     |     | $                     | -13,534 |     | $    |  -9,109 |     | $    | -10,576 |
+| Allowance for sales discounts(2)   |     |                       |         |     |      |         |     |      |         |
+| Beginning balance                  |     | $                     |  -3,840 |     | $    |  -5,656 |     | $    |  -2,831 |
+| Additions                          |     |                       | -19,028 |     |      | -17,060 |     |      | -19,745 |
+| Deductions                         |     |                       |  21,502 |     |      |  18,876 |     |      |  16,920 |
+| Ending balance                     |     | $                     |  -1,366 |     | $    |  -3,840 |     | $    |  -5,656 |
+| Allowance for chargebacks(3)       |     |                       |         |     |      |         |     |      |         |
+| Beginning balance                  |     | $                     | -14,382 |     | $    | -16,272 |     | $    | -18,716 |
+| Additions                          |     |                       | -31,701 |     |      | -28,845 |     |      | -27,400 |

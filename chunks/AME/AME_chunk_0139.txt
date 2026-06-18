@@ -1,0 +1,12 @@
+[Company: AMETEK INC/ | Ticker: AME | Filing: 10-K]
+
+|                                                          |     | 2025 |       |     |     | 2024 |       |     |     | 2023 |       |     |
+| Expected volatility                                      |     |      |  22.7 |   % |     |      |  28.2 |   % |     |      |  26.0 |   % |
+| Expected term (years)                                    |     |      |       | 5.0 |     |      |       | 5.0 |     |      |       | 5.0 |
+| Risk-free interest rate                                  |     |      |  4.07 |   % |     |      |  4.31 |   % |     |      |  3.54 |   % |
+| Expected dividend yield                                  |     |      |  0.70 |   % |     |      |  0.62 |   % |     |      |  0.72 |   % |
+| Black-Scholes-Merton fair value per stock option granted |     |    $ | 46.21 |     |     |    $ | 56.42 |     |     |    $ | 38.11 |     |
+
+Expected volatility is based on the historical volatility of the Company’s stock over the stock options’ expected term. The Company used historical exercise data to estimate the stock options’ expected term, which represents the period of time that the stock options granted are expected to be outstanding. Management anticipates that the future stock option holding periods will be similar to the historical stock option holding periods. The risk-free interest rate for periods within the expected term of the stock option is based on the U.S. Treasury yield curve at the time of grant. The expected dividend yield is calculated by dividing the Company’s annual dividend, based on the most recent quarterly dividend rate, by the Company’s closing common stock price on the grant date. Compensation expense recognized for all share-based awards is net of estimated forfeitures. The Company’s estimated forfeiture rates are based on its historical experience.
+
+The following is a summary of the Company’s stock option activity and related information for the year ended December 31, 2025:

@@ -1,0 +1,28 @@
+[Company: GENERAL DYNAMICS CORP | Ticker: GD | Filing: 10-K]
+
+{72}------------------------------------------------
+
+The following is a reconciliation of future undiscounted cash flows to the operating and finance lease liabilities, and the related ROU assets, presented on the Consolidated Balance Sheet on December 31, 2025:
+
+| Year Ended December 31                    
+ 2026                                      |     | Operating Leases |   305 |     | Finance Leases |  55 |
+|:------------------------------------------|:----|:-----------------|------:|:----|:---------------|----:|
+| 2027                                      |     |                  |   265 |     |                |  46 |
+| 2028                                      |     |                  |   202 |     |                |  39 |
+| 2029                                      |     |                  |   156 |     |                |  36 |
+| 2030                                      |     |                  |   108 |     |                |  30 |
+| Thereafter                                |     |                  |   703 |     |                | 328 |
+| Total future lease payments               |     |                  | 1,739 |     |                | 534 |
+| Less imputed interest                     |     |                  |   355 |     |                | 142 |
+| Present value of future lease payments    |     |                  | 1,384 |     |                | 392 |
+| Less current portion of lease liabilities |     |                  |   260 |     |                |  39 |
+| Long-term lease liabilities               |     | $                | 1,124 |     | $              | 353 |
+| ROU assets                                |     | $                | 1,284 |     | $              | 392 |
+
+On December 31, 2024, operating and finance lease liabilities and the related ROU assets were as follows:
+
+|                                      |     | Operating Leases |       |     | Finance Leases |     |
+|:-------------------------------------|:----|:-----------------|------:|:----|:---------------|----:|
+| Current portion of lease liabilities |     | $                |   253 |     | $              |  66 |
+| Long-term lease liabilities          |     |                  | 1,133 |     |                | 462 |
+| ROU assets                           |     |                  | 1,295 |     |                | 501 |

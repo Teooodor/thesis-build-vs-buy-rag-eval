@@ -1,0 +1,15 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+<div align='center'>22</div>
+
+{24}------------------------------------------------
+
+Item 1A. Risk Factors
+
+Company cannot provide assurance that its risk management framework, including the underlying assumptions or strategies, will be accurate and effective.
+
+Management of operational, legal and regulatory risks requires, among other things, policies, procedures and controls to record properly and verify a large number of transactions and events, and these policies, procedures and controls may not be fully effective. The Company's businesses and corporate areas primarily use models to project future cash flows associated with pricing products, calculating reserves and valuing assets, and evaluating risk and determining capital requirements, among other uses. These models are utilized under a risk management policy approved by the Company's executive risk management committees, however, the models may not operate properly and rely on assumptions and projections that are inherently uncertain. As the Company's businesses continue to grow and evolve, the number and complexity of models the Company utilizes expands, increasing the Company's exposure to error in the design, implementation or use of models, including the associated input data and assumptions.
+
+Past or future misconduct by the Company's employees or employees of third parties (suppliers which are cost-based relationships and alliance partners which are revenue-generating relationships) could result in violations of law by the Company, regulatory sanctions and/or serious reputational or financial harm, and the precautions the Company takes to prevent and detect this activity may not be effective in all cases. Despite the Company's published Supplier Code of Conduct, due diligence of the Company's alliance partners, and rigorous contracting procedures (including financial, legal, IT security, AI and risk reviews), there can be no assurance that controls and procedures that the Company employs will be effective. Additionally, the use of third parties also poses operational risks that could result in financial loss, operational disruption, brand damage, or compliance issues. Inadequate oversight of the Company's third-party suppliers due to the lack of policies, procedures, training and governance may lead to financial loss or damage to the Aflac brand.
+
+The use of third-party vendors to support the Company's operations makes the Company susceptible to the operational risk of those third parties, which could lower revenues, increase costs, reduce profits, disrupt business, or damage the Company’s reputation.

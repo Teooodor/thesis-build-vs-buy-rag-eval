@@ -1,0 +1,28 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| 89 |     | December 2025 Form 10-K |
+
+{89}------------------------------------------------
+
+#### Notes to Consolidated Financial Statements
+• failure of the issuer of the security to make scheduled interest or principal payments;
+
+• the current rating and any changes to the rating of the security by a rating agency.
+
+If a credit loss exists, the Firm measures the credit loss as the difference between the present value of cash flows expected to be collected (discounted at the implicit interest rate at acquisition of the security or discounted at the effective yield for securities that incorporate changes in prepayment assumptions) and the amortized cost basis of the security. Changes in prepayment assumptions alone are not considered to result in a credit loss. When estimating the present value of expected cash flows, information utilized includes the remaining payment terms of the security, prepayment speeds, financial condition of the issuer, expected defaults and the value of any underlying collateral.
+
+Presentation of ACL and Provision for Credit Losses
+
+|                |     | ACL                          |     | Provision for 
+ Credit Losses |
+| AFS securities |     | Contra investment securities |     | Other revenue |
+
+Nonaccrual and ACL Charge-offs on AFS Securities
+
+AFS securities follow the nonaccrual and charge-off guidance as discussed in “Nonaccrual” and “ACL Charge-offs” herein.
+
+HTM Securities
+
+HTM securities are reported at amortized cost, net of any ACL, in the balance sheet. Refer to “Allowance for Credit Losses” herein for guidance on the ACL determination. Interest income, including amortization of premiums and accretion of discounts on HTM securities, is included in Interest income in the income statement.
+
+Loans The Firm accounts for loans based on the following categories: loans held for investment; loans held for sale; and loans at fair value. Nonaccrual and ACL Charge-offs on Loans All loan categories described below follow the nonaccrual guidance as discussed in “Nonaccrual” and loans held for investment follow the charge-off guidance as discussed in “ACL Charge-offs” herein. Loans Held for Investment Loans held for investment are reported at amortized cost, which consists of the outstanding principle balance adjusted for any charge-offs, the allowance for credit losses, any unamortized deferred fees or costs for originated loans, and any unamortized premiums or discounts for purchased loans. Interest Income. Interest income on performing loans held for investment is accrued and recognized as interest income at the

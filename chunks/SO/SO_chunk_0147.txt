@@ -1,0 +1,17 @@
+[Company: SOUTHERN CO | Ticker: SO | Filing: 10-K]
+
+|                           |     |         2025 |       |     |                |      |   |     |                   |      |   |
+|                           |     |        Total 
+         KWHs |       |     | Total KWH      
+ Percent Change |      |   |     | Weather-Adjusted  
+ Percent Change(*) |      |   |
+|                           |     | -in billions |       |     |                |      |   |     |                   |      |   |
+| Residential               |     |              |  49.8 |     |                |  1.1 | % |     |                   |  0.8 | % |
+| Commercial                |     |              |  51.4 |     |                |  2.5 |   |     |                   |  2.8 |   |
+| Industrial                |     |              |  49.6 |     |                |  1.4 |   |     |                   |  1.4 |   |
+| Other                     |     |              |   0.5 |     |                | -2.0 |   |     |                   | -2.0 |   |
+| Total retail energy sales |     |              | 151.3 |     |                |  1.6 | % |     |                   |  1.7 | % |
+
+(*) Weather-adjusted KWH sales are estimated using statistical models of the historical relationship between temperatures and energy sales, and then removing the estimated effect of deviations from normal temperature conditions. Normal temperature conditions are defined as those experienced in the applicable service territory over a specified historical period. This metric is useful because it allows trends in historical operations to be evaluated apart from the influence of weather conditions. Management also considers this metric in developing long-term capital and financial plans.
+
+Weather-adjusted retail energy sales increased by 2.5 billion KWHs in 2025 as compared to 2024. Weather-adjusted residential KWH sales increased 0.8% primarily due to customer growth. Weather-adjusted commercial KWH sales increased 2.8% primarily due to additional sales from new and existing data centers at Georgia Power. Industrial KWH sales increased 1.4% primarily due to increases in the electronics and primary metals sectors, partially offset by decreases in the pipeline and textiles sectors.

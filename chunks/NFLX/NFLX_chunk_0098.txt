@@ -1,0 +1,15 @@
+[Company: NETFLIX INC | Ticker: NFLX | Filing: 10-K]
+
+|                                                                                   |     | Year Ended December 31, |        2025 |     |   |        2024 |     |   |        2023 |
+|:----------------------------------------------------------------------------------|:----|:------------------------|------------:|:----|:--|------------:|:----|:--|------------:|
+| Cash flows from operating activities:                                             |     |                         |             |     |   |             |     |   |             |
+| Net income                                                                        |     | $                       |  10,981,201 |     | $ |   8,711,631 |     | $ |   5,407,990 |
+| Adjustments to reconcile net income to net cash provided by operating activities: |     |                         |             |     |   |             |     |   |             |
+| Additions to content assets                                                       |     |                         | -17,096,617 |     |   | -16,223,617 |     |   | -12,554,703 |
+| Change in content liabilities                                                     |     |                         |    -610,838 |     |   |    -779,135 |     |   |    -585,602 |
+| Amortization of content assets                                                    |     |                         |  16,422,166 |     |   |  15,301,517 |     |   |  14,197,437 |
+| Depreciation and amortization of property, equipment and intangibles              |     |                         |     333,389 |     |   |     328,914 |     |   |     356,947 |
+| Stock-based compensation expense                                                  |     |                         |     368,449 |     |   |     272,588 |     |   |     339,368 |
+| Foreign currency remeasurement loss (gain) on debt                                |     |                         |      72,348 |     |   |    -121,539 |     |   |     176,296 |
+| Other non-cash items                                                              |     |                         |     577,451 |     |   |     494,778 |     |   |     512,075 |
+| Deferred income taxes                                                             |     |                         |    -442,056 |     |   |    -590,698 |     |   |    -459,359 |

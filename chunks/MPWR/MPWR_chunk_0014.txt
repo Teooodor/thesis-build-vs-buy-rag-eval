@@ -1,0 +1,19 @@
+[Company: MONOLITHIC POWER SYSTEMS INC | Ticker: MPWR | Filing: 10-K]
+
+|                       |     |                                                                                                                          |     | Percentage of Total Revenue |   |     |      |   |     |      |   |
+| End Markets           |     | Applications                                                                                                             |     |                        2025 |   |     | 2024 |   |     | 2023 |   |
+| Storage and Computing |     | Memory, storage solutions, notebooks, and graphics cards                                                                 |     |                        26.3 | % |     | 22.7 | % |     | 27.0 | % |
+| Enterprise Data       |     | Cloud-based and on-premises CPU servers and workstations, and artificial intelligence (“AI”) systems                     |     |                        25.2 | % |     | 32.5 | % |     | 17.7 | % |
+| Automotive            |     | Advanced driver assistance systems, infotainment, USB connectors, body electronics, motion control, and lighting systems |     |                        21.2 | % |     | 18.8 | % |     | 21.7 | % |
+| Communications        |     | Network infrastructure, satellite communications, optical modules, switches, and other wireless solutions                |     |                        11.1 | % |     | 10.2 | % |     | 11.3 | % |
+| Consumer              |     | Home appliances, gaming, smart TVs, lighting, monitors, and stereos                                                      |     |                         9.1 | % |     |  9.1 | % |     | 12.9 | % |
+| Industrial            |     | Power sources, industrial meters, security, and other industrial equipment                                               |     |                         7.1 | % |     |  6.7 | % |     |  9.4 | % |
+
+<div align='center'>7</div>
+
+{7}------------------------------------------------
+
+Product Families
+Our proprietary process and packaging technologies enable us to design and deliver smaller, single-chip power management solutions. These technologies simplify the design process and are applicable across a wide range of analog applications within the storage and computing, enterprise data, automotive, communications, consumer, and industrial end markets.
+
+Our key product families include, but are not limited to, the Direct Current (“DC”) to DC, Alternating Current (“AC”) to DC, driver metal-oxide-semiconductor field-effect transistor, power management IC, current limit switch and lighting control products.

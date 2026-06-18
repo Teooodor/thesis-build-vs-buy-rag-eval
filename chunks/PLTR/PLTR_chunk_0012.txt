@@ -1,0 +1,19 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+#### Our Platforms
+We have built four principal software platforms: Gotham, Foundry, Apollo, and AIP. Our software platforms provide the critical infrastructure needed to integrate our customers’ data and operations and run their software in virtually any environment.
+
+The vertically integrated nature of these platforms allows users of varying technical abilities to collaborate effectively in our platforms. Using the Ontology, users can build out and integrate data, logic, and action into a decision-centric architecture, where data engineers can integrate new data sources, analysts can clean and transform data, data scientists can write models, business users can conduct daily workflows, and senior leaders can make critical decisions. With AIP, trusted data from relevant sources within an organization’s Ontology can be integrated into business logic, machine-language models, optimizers, and other computations spread across varying environments to power enterprise and government processes and help drive critical decisions. Customers may bundle these platforms together as a single ecosystem.
+
+Data, analyses, decisions, and the metadata around each are secured with fine-grained access controls that propagate from source data to shared analyses. Each platform is comprised of user-facing applications that may be targeted to the specific industries and sectors in which they are used.
+
+Despite their differences, Gotham and Foundry both serve as central operating systems for our customers. While they vary in specific functionality, they align in approach. AIP provides an integrated architecture to Gotham and Foundry that can bring AI to every decision. These platforms, backed by Apollo and with Ontology at their heart, can be deployed in almost any environment.
+
+Similarly, customers can now use Apollo to enable continuous deployment, configuration management, and central software operations management across almost any environment for their own software products.
+
+#### Gotham
+Gotham integrates with our other platforms, as well as our broader defense offerings, and enables users to see, understand, and act in the modern battlespace, from operations centers to the tactical edge, by integrating data from across domains and sensors in near real-time, improving situational awareness and accelerating operational decision-making. It also facilitates the hand-off between analysts and operational users, helping operators plan and execute real-world mission plans while maintaining a complete operational picture across echelons. Gotham is used broadly across government functions.
+
+<div align='center'>5</div>
+
+{5}------------------------------------------------

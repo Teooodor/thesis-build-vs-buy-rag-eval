@@ -1,0 +1,13 @@
+[Company: CARDINAL HEALTH INC | Ticker: CAH | Filing: 10-K]
+
+("RSUs") is determined by the grant date market price of our common shares. The fair value of performance share units ("PSUs"), which include a market-based condition, is determined using a Monte Carlo valuation model. The key assumptions for the Monte Carlo valuation model are as follows:
+
+| Award Year       |     | Risk-Free Interest Rate(2) |     | Expected Volatility(3) |       |   |
+| 2023             |     | 3.12%                      |     |                        | 32.41 | % |
+| 2023 Modified(1) |     | 5.13%                      |     |                        | 26.58 | % |
+| 2024             |     | 4.66%                      |     |                        | 23.99 | % |
+| 2025             |     | 3.89%                      |     |                        | 24.54 | % |
+
+(1) There was a modification of prior year awards in fiscal 2024 that required a new Monte Carlo Simulation valuation model.
+
+(2) Based on the U.S. Treasury yields over a term comparable to the remaining performance period.

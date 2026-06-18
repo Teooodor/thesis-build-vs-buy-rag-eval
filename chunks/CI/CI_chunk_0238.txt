@@ -1,0 +1,15 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+Accounting Policy. Derivatives are recorded in our Consolidated Balance Sheets at fair value and are classified as current or non-current according to their contractual maturities. Further information on our policies for determining fair value are discussed in Note 12. The Company applies hedge accounting when derivatives are designated, qualified and highly effective as hedges. Under hedge accounting, the changes in fair value of the derivative and the hedged risk are generally recognized together and offset each other when reported in Shareholders' net income. Various qualitative or quantitative methods appropriate for each hedge are used to formally assess and document hedge effectiveness at inception and each period throughout the life of a hedge.
+
+Fair Value Hedges of the Foreign Exchange-Related Changes in Fair Values of Certain Foreign-Denominated Bonds :
+
+This program hedges the foreign exchange-related changes in fair values of certain foreign-denominated bonds. The notional value of these derivatives matches the amortized cost of the hedged bonds. A majority of these instruments are denominated in Euros, with the remaining instruments denominated in British Pounds Sterling and Australian Dollars. Swap fair values are reported in Long-term investments or Other non-current liabilities. Offsetting changes in fair values attributable to the foreign exchange risk of the swap contracts and the hedged bonds are reported in Net investment gains/losses. The portion of the swap contracts' changes in fair value excluded from the assessment of hedge effectiveness is recorded in Other comprehensive loss and recognized in Net investment
+
+<div align='center'>80</div>
+
+{83}------------------------------------------------
+
+income/losses as swap coupon payments are accrued, offsetting the foreign-denominated coupons received on the designated bonds. Net cash flows are reported in Operating activities, while exchanges of notional principal amounts are reported in Investing activities.
+
+Fair Value Hedges of the Interest Rate Exposure on the Company's Long-Term Debt :

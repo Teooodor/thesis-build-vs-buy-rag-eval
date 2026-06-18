@@ -1,0 +1,20 @@
+[Company: STARBUCKS CORP | Ticker: SBUX | Filing: 10-K]
+
+|                                                                           |     |   | Sep 28, 2025 |     |   | Sep 29, 2024 |
+|:--------------------------------------------------------------------------|:----|:--|-------------:|:----|:--|-------------:|
+| Deferred tax assets:                                                      |     |   |              |     |   |              |
+| Operating lease liabilities                                               |     | $ |      2,646.7 |     | $ |      2,595.1 |
+| Stored value card liability and deferred revenue                          |     |   |      1,593.0 |     |   |      1,612.5 |
+| Intangible assets and goodwill                                            |     |   |        355.5 |     |   |        372.6 |
+| Other                                                                     |     |   |        780.9 |     |   |        692.2 |
+| Total                                                                     |     |   |      5,376.1 |     |   |      5,272.4 |
+| Valuation allowance                                                       |     |   |       -189.2 |     |   |       -194.5 |
+| Total deferred tax asset, net of valuation allowance                      |     |   |      5,186.9 |     |   |      5,077.9 |
+| Deferred tax liabilities:                                                 |     |   |              |     |   |              |
+| Operating lease, right-of-use assets                                      |     |   |     -2,466.8 |     |   |     -2,483.7 |
+| Property, plant and equipment                                             |     |   |       -641.3 |     |   |       -580.8 |
+| Other                                                                     |     |   |       -302.3 |     |   |       -267.8 |
+| Total                                                                     |     |   |     -3,410.4 |     |   |     -3,332.3 |
+| Net deferred tax asset (liability)                                        |     | $ |      1,776.5 |     | $ |      1,745.6 |
+| Reported as:                                                              |     |   |              |     |   |              |
+| Deferred income tax assets                                                |     | $ |      1,826.9 |     | $ |      1,766.7 |

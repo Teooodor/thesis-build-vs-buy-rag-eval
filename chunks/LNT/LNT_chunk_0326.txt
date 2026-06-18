@@ -1,0 +1,13 @@
+[Company: ALLIANT ENERGY CORP | Ticker: LNT | Filing: 10-K]
+
+| WPL                                |     | Defined Benefit Pension Plans |     |     |      |     |     |     |      |     |     |     |      |     | OPEB Plans |    |     |      |     |    |     |      |     |    |
+| 2025                               |     |                               |     |     | 2024 |     |     |     | 2023 |     |     |     | 2025 |     |            |    |     | 2024 |     |    |     | 2023 |     |    |
+| Service cost                       |     |                               |  $1 |     |      |     |  $2 |     |      |     |  $2 |     |      |     |            | $1 |     |      |     | $1 |     |      |     | $1 |
+| Interest cost                      |     |                               |  20 |     |      |     |  20 |     |      |     |  20 |     |      |     |            |  3 |     |      |     |  3 |     |      |     |  3 |
+| Expected return on plan assets (a) |     |                               | -23 |     |      |     | -23 |     |      |     | -22 |     |      |     |            | -1 |     |      |     | -1 |     |      |     | -1 |
+| Amortization of actuarial loss (c) |     |                               |  11 |     |      |     |  11 |     |      |     |  13 |     |      |     |            |  — |     |      |     |  — |     |      |     |  1 |
+|                                    |     |                               |  $9 |     |      |     | $10 |     |      |     | $13 |     |      |     |            | $3 |     |      |     | $3 |     |      |     | $4 |
+
+(a) The expected return on plan assets is based on the expected rate of return on plan assets and the fair value approach to the market-related value of plan assets.
+
+(b) Unrecognized prior service credits for the OPEB plans are amortized over the average future service period to full eligibility of the participants of each plan.

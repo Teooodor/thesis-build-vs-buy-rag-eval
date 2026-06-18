@@ -1,0 +1,11 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+<div align='center'>20</div>
+
+{22}------------------------------------------------
+
+coordinated attacks to compromise our services, disrupt our operations, damage our reputation, or gain access to our communications, networks and data centers.
+
+We have in the past experienced cybersecurity incidents and expect to continue to be the target of malicious attacks. Threats to information security evolve constantly and are increasingly sophisticated and complex, which makes detecting and successfully defending against them more difficult. Undetected vulnerabilities that persist in our network environment over long periods of time could spread within our networks or into the networks and systems of our suppliers and clients. An attack viewed as immaterial or isolated at the time of its occurrence can later become material or part of a larger and coordinated effort. We frequently update and improve our information security environment and assess and adopt new methods, devices, and technologies, but our policies and information security controls may not keep pace or be designed to detect emerging threats and our response to incidents may not be adequate, may fail to accurately assess the severity of an incident, may not be fast enough to prevent or limit harm, or may fail to sufficiently remediate an incident.
+
+Our ability to monitor our third-party suppliers’ information security systems is limited and we are not able to detect vulnerabilities in their systems until we are notified of the existence of those vulnerabilities. There have been and will continue to be attacks on our and third parties’ information security supply chains. We cannot guarantee that our information security supply chain has not been breached and does not contain exploitable defects, bugs, or vulnerabilities that could result in an incident, breach, or other disruption to our system or the systems of our clients or suppliers.

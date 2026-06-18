@@ -1,0 +1,13 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+| (In thousands, except per share amounts)                                               
+ 2025                                                                                   |     | Year Ended June 30, |           |     | 2024 |     |   |           |    | 2023 |     |   |           |   |
+|:---------------------------------------------------------------------------------------|:----|:--------------------|----------:|:----|:-----|:----|:--|----------:|---:|:-----|:----|:--|----------:|--:|
+| Numerator:                                                                             |     |                     |           |     |      |     |   |           |    |      |     |   |           |   |
+| Net income attributable to KLA                                                         |     | $                   | 4,061,643 |     |      |     | $ | 2,761,896 |    |      |     | $ | 3,387,277 |   |
+| Denominator:                                                                           |     |                     |           |     |      |     |   |           |    |      |     |   |           |   |
+| Weighted-average shares - basic, excluding unvested RSUs                               |     |                     |   133,030 |     |      |     |   |   135,345 |    |      |     |   |   139,483 |   |
+| Effect of dilutive RSUs and options                                                    |     |                     |       720 |     |      |     |   |       842 |    |      |     |   |       752 |   |
+| Weighted-average shares - diluted                                                      |     |                     |   133,750 |     |      |     |   |   136,187 |    |      |     |   |   140,235 |   |
+| Basic net income per share attributable to KLA                                         |     | $                   |     30.53 |     |      |     | $ |     20.41 |    |      |     | $ |     24.28 |   |
+| Diluted net income per share attributable to KLA                                       |     | $                   |     30.37 |     |      |     | $ |     20.28 |    |      |     | $ |     24.15 |   |

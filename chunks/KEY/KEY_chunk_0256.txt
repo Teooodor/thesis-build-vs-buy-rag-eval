@@ -1,0 +1,11 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+• Economic forecasts which are obtained from a third party provider, and
+
+• Qualitative factors, such as changes in current economic conditions, that may not be reflected in modeled results.
+
+As described in our accounting policy related to the ALLL in Note 1 (“Summary of Significant Accounting Policies”) of this report under the heading “Allowance for Loan and Lease Losses," we employ a disciplined process and methodology to establish our ALLL, which has three main components: (i) asset specific / individual loan reserves; (ii) quantitative (formulaic or pooled) reserves; and (iii) qualitative (judgmental) reserves.
+
+We use a non-DCF factor-based approach to estimate expected credit losses that include component PD/LGD/EAD models as well as less complex estimation methods for smaller loan portfolios. Probability of default models estimate the likelihood a borrower will cease making payments as agreed. These models use observed loan-level information and projected paths of macroeconomic variables. Borrower credit attributes including FICO scores of consumers and internally assigned risk ratings for commercial borrowers are significant inputs to the models. Consumer FICO scores are refreshed quarterly and commercial risk ratings are updated annually with select borrowers updated more frequently. The macroeconomic trends that have a significant impact on the probability of default vary by portfolio segment. Exposure at default models estimate the loan balance at the time of default. We use an amortization based formulaic approach to estimate account level EAD for all term loans. We use portfolio specific methods in each of our revolving product portfolios. LGD models estimate the loss we will suffer once a loan is in default. Account level inputs to LGD models include collateral attributes, such as loan to value.
+
+If we observe limitations in the data or models, we use model overlays to make adjustments to model outputs to capture a particular risk or compensate for a known limitation. These variables and others may result in actual loan losses that differ from the originally estimated amounts.

@@ -1,0 +1,24 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+<div align='center'>80</div>
+
+{81}------------------------------------------------
+
+The components of the provision for (benefit from) income taxes were as follows:
+
+| Current tax provision:                          |     | Fiscal Year   
+ 2025          
+ (In millions) |        |     | 2024 |       |     | 2023 |       |
+|:------------------------------------------------|:----|:--------------|-------:|:----|:-----|------:|:----|:-----|------:|
+| Federal                                         |     | $             |    660 |     | $    | 1,030 |     | $    |   952 |
+| State                                           |     |               |    185 |     |      |    52 |     |      |    23 |
+| Foreign                                         |     |               |    791 |     |      |   701 |     |      |   541 |
+| Total                                           |     |               |  1,636 |     |      | 1,783 |     |      | 1,516 |
+| Deferred tax provision (benefit):               |     |               |        |     |      |       |     |      |       |
+| Federal                                         |     |               | -1,844 |     |      | 1,855 |     |      |  -499 |
+| State                                           |     |               |   -257 |     |      |   -70 |     |      |   -31 |
+| Foreign                                         |     |               |     68 |     |      |   180 |     |      |    29 |
+| Total                                           |     |               | -2,033 |     |      | 1,965 |     |      |  -501 |
+| Total provision for (benefit from) income taxes |     | $             |   -397 |     | $    | 3,748 |     | $    | 1,015 |
+
+The following is a reconciliation of our effective tax rate to the statutory federal tax rate:

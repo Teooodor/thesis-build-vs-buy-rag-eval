@@ -1,0 +1,20 @@
+[Company: PNC FINANCIAL SERVICES GROUP, INC. | Ticker: PNC | Filing: 10-K]
+
+The PNC Financial Services Group, Inc. – 2025 Form 10-K 97
+
+{103}------------------------------------------------
+
+The following matrix describes the key economic variables that are consumed during our forecast period by loan class, as well as other assumptions that are used for our reversion and long-run average approaches.
+
+| Loan Class                                            |     | Forecast Period - Key Economic Variables                                                                               |     | Reversion Method            |     | Long-Run Average                                                                         |
+| Commercial                                            |     |                                                                                                                        |     |                             |     |                                                                                          |
+| Commercial and industrial / Equipment lease financing |     | •GDP and Gross Domestic Investment measures, employment related variables and personal income and consumption measures |     | •Immediate reversion        |     | •Average parameters determined based on internal and external historical data            
+ •Modeled parameters using long-run economic conditions for retail small balance obligors |
+| Commercial real estate (CRE)                          |     | • CRE Price Index, unemployment rates, GDP, corporate bond yield and interest rates                                    |     | • Immediate reversion       |     | • Average parameters determined based on internal and external historical data           |
+| Consumer                                              |     |                                                                                                                        |     |                             |     |                                                                                          |
+| Home equity / Residential real estate                 |     | •Unemployment rates, HPI and interest rates                                                                            |     | •Straight-line over 3 years |     | •Modeled parameters using long-run economic conditions                                   |
+| Automobile                                            |     | •Unemployment rates, HPI, disposable personal income and Manheim used car index                                        |     | •Straight-line over 1 year  |     | •Average parameters determined based on internal historical data                         |
+| Credit card                                           |     | •Unemployment rates, personal consumption expenditure and HPI                                                          |     | •Straight-line over 2 years |     | •Modeled parameters using long-run economic conditions                                   |
+| Education / Other consumer                            |     | •Modeled using either discrete risk parameters or analytical approaches based on net charge-offs and paydown rates     |     |                             |     |                                                                                          |
+
+After the forecast period, we revert to the long-run average over the reversion period noted above, which is the period between the end of the forecast period and when losses are estimated to have completely reverted to the long-run average.

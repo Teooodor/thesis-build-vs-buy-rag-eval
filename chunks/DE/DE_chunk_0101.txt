@@ -1,0 +1,31 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+| ● | Historical loss rate models are used on wholesale receivables, with consideration of current economic conditions and dealer financial risk. |
+
+39
+
+{40}------------------------------------------------
+
+Management reviews each model’s output quarterly, and qualitative adjustments are incorporated as necessary to arrive at management’s best estimate of expected credit losses. Allowance for Credit Losses During 2025, the allowance for credit losses increased, primarily due to higher expected losses on agriculture and turf customer accounts as a result of elevated delinquencies and a decline in market conditions. While we believe our allowance is sufficient to provide for losses over the life of our existing receivable portfolio, different assumptions would result in changes to the allowance for credit losses. Within the retail customer receivable portfolio, credit loss estimates are dependent on a number of factors, including credit quality at time of application, remaining account balances, current delinquency levels, various economic factors, and estimated recoveries on defaulted accounts. Changes in any of these factors could impact our credit losses. Conversely, within the wholesale receivable portfolio, changes in economic conditions have historically had limited impact on credit losses. Holding all other factors constant, a 10% increase in the linear regression models’ forecasted defaults and a simultaneous 10% decrease in recovery rates would have resulted in a $60 increase to the allowance for credit losses at November 2, 2025. Operating Lease Residual Values Equipment on operating leases is depreciated to the estimated residual value over the lease term. The residual values are based on several factors, including:
+
+| ● | lease term |
+
+| ● | expected hours of usage |
+
+| ● | historical wholesale sales prices |
+
+| ● | return experience |
+
+| ● | intended equipment use |
+
+| ● | market dynamics and trends |
+
+| ● | dealer residual value guarantees |
+
+We review residual value estimates during the lease term. Depreciation is adjusted over the remaining lease term if residual estimates are revised. Impairments are recorded when events or circumstances necessitate. At the end of the majority of leases, the equipment is disposed in the following sequence:
+
+| ● | The lessee has the option to purchase the equipment for the contractual residual value. |
+
+| ● | The dealer has the option to purchase the equipment. |
+
+| ● | The equipment is sold to a third party at the equipment’s fair value. In this situation, we may record a gain or a loss for the difference between the residual value and the sale price. |

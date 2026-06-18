@@ -1,0 +1,16 @@
+[Company: Verisk Analytics, Inc. | Ticker: VRSK | Filing: 10-K]
+
+A one percent change in discount rate and future rate of return on plan assets would have the following effects:
+
+|                                   |     | Pension               
+ 1% Decrease           
+ Benefit (Credit) Cost |      |   |     | Projected Benefit Obligation |      |     | 1% Increase           
+ Benefit (Credit) Cost |      |   |     | Projected Benefit Obligation |       |   |     | Postretirement        
+ 1% Decrease           
+ Benefit (Credit) Cost |     |     | Projected Benefit Obligation |     |     | 1% Increase           
+ Benefit (Credit) Cost |      |   |     | Projected Benefit Obligation |      |   |
+|:----------------------------------|:----|:----------------------|-----:|:--|:----|:-----------------------------|-----:|:----|:----------------------|-----:|:--|:----|:-----------------------------|:------|:--|:----|:----------------------|----:|:----|:-----------------------------|----:|:----|:----------------------|:-----|:--|:----|:-----------------------------|:-----|:--|
+| Discount Rate                     |     | $                     | (0.5 | ) |     | $                            | 23.4 |     | $                     |  0.4 |   |     | $                            | (20.4 | ) |     | $                     |   - |     | $                            | 0.1 |     | $                     | -    |   |     | $                            | (0.1 | ) |
+| Expected Rate of Return on Assets |     | $                     |  3.9 |   |     | $                            |    - |     | $                     | (3.9 | ) |     | $                            | -     |   |     | $                     | 0.1 |     | $                            |   - |     | $                     | (0.1 | ) |     | $                            | -    |   |
+
+Income Taxes

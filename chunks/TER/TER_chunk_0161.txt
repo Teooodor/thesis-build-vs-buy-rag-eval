@@ -1,0 +1,22 @@
+[Company: TERADYNE, INC | Ticker: TER | Filing: 10-K]
+
+<div align='center'>61</div>
+
+{63}------------------------------------------------
+
+The following table summarizes the effect of derivative instruments in the statements of operations recognized for the years ended December 31, 2025, 2024, and 2023:
+
+|                                                    |     | Location of (Gains) Losses  
+ Recognized in Statement     
+ of Operations               |     | December 31,  
+ 2025          |      |   |     | December 31, 
+ 2024         |        |   |     | December 31, 
+ 2023         |         |   |
+|:---------------------------------------------------|:----|:----------------------------|:----|:--------------|-----:|:--|:----|:-------------|-------:|:--|:----|:-------------|:--------|:--|
+|                                                    |     |                             |     | -in thousands |      |   |     |              |        |   |     |              |         |   |
+| Derivatives not designated as hedging instruments: |     |                             |     |               |      |   |     |              |        |   |     |              |         |   |
+| Foreign exchange forward contracts (1)             |     | Other (income) expense, net |     | $             |  217 |   |     | $            |  3,226 |   |     | $            | (1,843  | ) |
+| Foreign exchange option contracts                  |     | Other (income) expense, net |     |               | (561 | ) |     |              |  9,764 |   |     |              | (7,464  | ) |
+| Derivatives designated as hedging instruments:     |     |                             |     |               |      |   |     |              |        |   |     |              |         |   |
+| Foreign exchange forward and option contracts      |     | Revenue                     |     |               | (449 | ) |     |              | (2,402 | ) |     |              | (3,127  | ) |
+| Total derivatives                                  |     |                             |     | $             | (793 | ) |     | $            | 10,588 |   |     | $            | (12,434 | ) |

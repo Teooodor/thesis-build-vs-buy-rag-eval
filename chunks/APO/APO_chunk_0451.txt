@@ -1,0 +1,17 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+Hedge Documentation and Hedge Effectiveness
+
+To qualify for hedge accounting, at the inception of the hedging relationship, Athene formally documents its designation of the hedge as a cash flow, fair value or net investment hedge and risk management objective and strategy for undertaking the hedging transaction. This documentation identifies how the hedging instrument is expected to hedge the designated risks related to the hedged item and the method that will be used to retrospectively and prospectively assess the hedge effectiveness and the method which will be used to measure ineffectiveness. A derivative designated as a hedging instrument must be assessed as being highly effective in offsetting the designated risk of the hedged item. Hedge effectiveness is formally assessed at inception and periodically throughout the life of the hedge accounting relationship.
+
+For a cash flow hedge, all changes in the fair value of the hedging derivative are reported within AOCI and the related gains or losses on the derivative are reclassified into the consolidated statements of operations when the cash flows of the hedged item affect earnings.
+
+For a fair value hedge, changes in the fair value of the hedging derivative and changes in the fair value of the hedged item related to the designated risk being hedged are reported on the consolidated statements of operations according to the nature of the risk being hedged. Additionally, changes in the fair value of amounts excluded from the assessment of effectiveness are recorded in AOCI and amortized into income over the life of the hedge accounting relationship.
+
+For a net investment hedge, changes in the fair value of the hedging derivative are reported within AOCI to offset the translation adjustments for subsidiaries with functional currencies other than the U.S. dollar.
+
+Athene discontinues hedge accounting prospectively when: (1) it determines the derivative is no longer highly effective in offsetting changes in the estimated cash flows or fair value of a hedged item; (2) the derivative expires, is sold, terminated, or exercised; or (3) the derivative is de-designated as a hedging instrument. When hedge accounting is discontinued, the derivative continues to be carried on the consolidated statements of financial condition at fair value, with changes in fair value recognized in investment related gains (losses) on the consolidated statements of operations.
+
+For a derivative not designated as a hedge, changes in the derivative’s fair value and any income received or paid on derivatives at the settlement date are included in investment related gains (losses) on the consolidated statements of operations.
+
+Embedded Derivatives

@@ -1,0 +1,21 @@
+[Company: Arthur J. Gallagher & Co. | Ticker: AJG | Filing: 10-K]
+
+#### 18. Accumulated Other Comprehensive Loss
+The after-tax components of our accumulated comprehensive loss attributable to controlling interests consist of the following (in millions):
+
+|                                 |     | Pension   
+ Liability |     |     | Foreign     
+ Currency    
+ Translation |        |     | Fair Value    
+ of Derivative 
+ Instruments   |     |     | Accumulated   
+ Comprehensive 
+ Loss          |        |
+|:--------------------------------|:----|:----------|----:|:----|:------------|-------:|:----|:--------------|----:|:----|:--------------|-------:|
+| Balance as of January 1, 2022   |     | $         | -49 |     | $           | -1,125 |     | $             |  34 |     | $             | -1,140 |
+| Net change in period            |     |           |  12 |     |             |    258 |     |               |  78 |     |               |    348 |
+| Balance as of December 31, 2023 |     |           | -37 |     |             |   -867 |     |               | 112 |     |               |   -792 |
+| Net change in period            |     |           |  14 |     |             |   -365 |     |               |  -8 |     |               |   -359 |
+| Balance as of December 31, 2024 |     |           | -23 |     |             | -1,232 |     |               | 104 |     |               | -1,151 |
+| Net change in period            |     |           |   — |     |             |    630 |     |               |  -4 |     |               |    626 |
+| Balance as of December 31, 2025 |     | $         | -23 |     | $           |   -602 |     | $             | 100 |     | $             |   -525 |

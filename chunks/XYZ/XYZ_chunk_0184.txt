@@ -1,0 +1,15 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                                                                                                   |     | Year Ended December 31, |       2025 |     |   |       2024 |     |   |       2023 |
+|:--------------------------------------------------------------------------------------------------|:----|:------------------------|-----------:|:----|:--|-----------:|:----|:--|-----------:|
+| Revenue:                                                                                          |     |                         |            |     |   |            |     |   |            |
+| Commerce enablement revenue                                                                       |     | $                       | 11,514,162 |     | $ | 10,512,453 |     | $ |  9,530,040 |
+| Financial solutions revenue                                                                       |     |                         |  4,176,734 |     |   |  3,250,817 |     |   |  2,717,261 |
+| Bitcoin ecosystem revenue                                                                         |     |                         |  8,502,787 |     |   | 10,357,783 |     |   |  9,668,322 |
+| Total net revenue                                                                                 |     |                         | 24,193,683 |     |   | 24,121,053 |     |   | 21,915,623 |
+| Cost of revenue:                                                                                  |     |                         |            |     |   |            |     |   |            |
+| Commerce enablement costs                                                                         |     |                         |  5,353,254 |     |   |  4,913,124 |     |   |  4,692,094 |
+| Financial solutions costs                                                                         |     |                         |    339,878 |     |   |    311,209 |     |   |    292,017 |
+| Bitcoin ecosystem costs                                                                           |     |                         |  8,083,772 |     |   |  9,939,320 |     |   |  9,353,797 |
+| Amortization of acquired technology assets                                                        |     |                         |     56,850 |     |   |     68,364 |     |   |     72,829 |
+| Total cost of revenue                                                                             |     |                         | 13,833,754 |     |   | 15,232,017 |     |   | 14,410,737 |

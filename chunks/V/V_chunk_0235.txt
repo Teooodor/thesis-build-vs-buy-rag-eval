@@ -1,0 +1,27 @@
+[Company: VISA INC. | Ticker: V | Filing: 10-K]
+
+(3) Based on the Company’s implied and historical volatilities.
+
+(4) Based on the Company’s annual dividend rate on the date of grant.
+
+The following table summarizes the Company’s option activity:
+
+|                                                                      |     | Options |            |     | Weighted-      
+ Average        
+ Exercise Price |        |     | Weighted-   
+ Average     
+ Remaining   
+ Contractual 
+ Term        
+ (in years)  |     |      |     | Aggregate     
+ Intrinsic     
+ Value(1)      
+ (in millions) |     |
+|:---------------------------------------------------------------------|:----|:--------|-----------:|:----|:---------------|-------:|:----|:------------|:----|-----:|:----|:--------------|----:|
+| Outstanding as of September 30, 2024                                 |     |         |  5,364,732 |     | $              | 183.02 |     |             |     |      |     |               |     |
+| Granted                                                              |     |         |    643,847 |     | $              | 311.85 |     |             |     |      |     |               |     |
+| Forfeited                                                            |     |         |    -67,105 |     | $              | 262.89 |     |             |     |      |     |               |     |
+| Exercised                                                            |     |         | -1,317,262 |     | $              | 155.33 |     |             |     |      |     |               |     |
+| Outstanding as of September 30, 2025                                 |     |         |  4,624,212 |     | $              | 207.69 |     |             |     | 5.92 |     | $             | 618 |
+| Options exercisable as of September 30, 2025                         |     |         |  3,320,491 |     | $              | 182.37 |     |             |     | 4.94 |     | $             | 528 |
+| Options exercisable and expected to vest as of September 30, 2025(2) |     |         |  4,590,205 |     | $              | 207.06 |     |             |     | 5.90 |     | $             | 617 |

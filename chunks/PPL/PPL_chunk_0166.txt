@@ -1,0 +1,32 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+The following interest rate hedges were outstanding at December 31:
+
+| PPL and LG&E                  
+ Cash flow hedges              |     | 2025     
+ Exposure 
+ Hedged   |    |     | Fair Value,     
+ Net - Asset     
+ (Liability) (a) |    |     | Effect of a  
+ 10% Adverse  
+ Movement     
+ in Rates (b) |    |     | Maturities 
+ Ranging    
+ Through    |     |      |     | 2024     
+ Exposure 
+ Hedged   |    |     | Fair Value,     
+ Net - Asset     
+ (Liability) (a) |    |     | Effect of a  
+ 10% Adverse  
+ Movement     
+ in Rates (b) |    |
+|:------------------------------|:----|:---------|---:|:----|:----------------|---:|:----|:-------------|---:|:----|:-----------|:----|-----:|:----|:---------|---:|:----|:----------------|---:|:----|:-------------|---:|
+| Interest rate derivatives     |     | $        | 20 |     | $               |  — |     | $            | -1 |     |            |     | 2026 |     | $        |  — |     | $               |  — |     | $            |  — |
+| Economic hedges               |     |          |    |     |                 |    |     |              |    |     |            |     |      |     |          |    |     |                 |    |     |              |    |
+| Interest rate derivatives (c) |     | $        | 64 |     | $               | -5 |     | $            | -1 |     |            |     | 2033 |     | $        | 64 |     | $               | -3 |     | $            | -1 |
+
+(a) Includes accrued interest, if applicable.
+
+(b) Effects of adverse movements decrease assets or increase liabilities, as applicable, which could result in an asset becoming a liability. Sensitivities represent a 10% adverse movement in interest rates.
+
+(c) Realized changes in the fair value of such economic hedges are recoverable through regulated rates and any subsequent changes in the fair value of these derivatives are included in regulatory assets or regulatory liabilities.

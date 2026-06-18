@@ -1,0 +1,9 @@
+[Company: Dell Technologies Inc. | Ticker: DELL | Filing: 10-K]
+
+<div align='center'>19</div>
+
+{19}------------------------------------------------
+
+We are targeted by criminal and other threat actors that conduct cyber-attacks of our systems and networks on an ongoing basis. We have experienced cyber-attacks that leveraged compromised credentials of our partners, vendors, employees, and customers to gain unauthorized access to Dell Technologies, partner, and vendor systems and confidential information, including information about our customers, employees, and partners. These incidents have caused, and may in the future cause, disruption to parts of our business operations, and to the environments and operations of our partners, vendors, and customers, and such incidents could result in regulatory, investigative, recovery, remediation, contractual, and litigation expenses. We anticipate that our systems, networks, and employees will continue to be targeted by criminal and other threat actors with increasing frequency and potential harm. We expect attacks by nation state actors and their agents to intensify during periods of geopolitical conflict. We also expect threat tactics leveraging AI to increase as AI technology availability and capability expand.
+
+The costs to address cybersecurity risks, both before and after a security incident, could be significant, regardless of whether incidents result from an attack on us directly, on customers we service, or on partners or third-party vendors upon which we rely. The costs associated with cybersecurity tools and infrastructure and competition for scarce cybersecurity and IT resources have at times limited, and in the future may limit, our ability to identify, eliminate, or remediate cybersecurity or other security vulnerabilities or problems or enact changes to minimize the attack surface of our network.

@@ -1,0 +1,15 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                                                                                                  |     | Year Ended December 31, 
+ 2025                    |            |     | 2024 |            |     | 2023 |            |
+|:-------------------------------------------------------------------------------------------------|:----|:------------------------|-----------:|:----|:-----|-----------:|:----|:-----|-----------:|
+| Cash flows from financing activities:                                                            |     |                         |            |     |      |            |     |      |            |
+| Proceeds from issuance of senior notes                                                           |     |                         |  2,200,000 |     |      |  2,000,000 |     |      |          — |
+| Payments of debt issuance costs from issuance of senior notes                                    |     |                         |    -28,346 |     |      |    -26,619 |     |      |          — |
+| Payments to redeem convertible notes                                                             |     |                         | -1,000,624 |     |      |          — |     |      |   -461,761 |
+| Proceeds from warehouse facilities borrowings                                                    |     |                         |  1,305,288 |     |      |  1,255,745 |     |      |  1,387,662 |
+| Repayments of warehouse facilities borrowings                                                    |     |                         | -1,456,869 |     |      | -1,329,729 |     |      | -1,118,083 |
+| Proceeds from the exercise of stock options and purchases under the employee stock purchase plan |     |                         |     88,943 |     |      |    154,779 |     |      |    130,433 |
+| Net increase in interest-bearing deposits                                                        |     |                         |     55,548 |     |      |     74,856 |     |      |     25,135 |
+| Repurchases of common stock                                                                      |     |                         | -2,330,661 |     |      | -1,170,339 |     |      |   -156,812 |
+| Other financing activities                                                                       |     |                         |    -35,330 |     |      |    -18,473 |     |      |    -36,817 |

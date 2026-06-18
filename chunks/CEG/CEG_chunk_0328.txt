@@ -1,0 +1,26 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+__________
+
+(a) As of December 31, 2025, credit collateral held from counterparties was entirely in the form of letters of credit.
+
+| Net Credit Exposure by Type of Counterparty          |     | As of December 31, 2025 |       |
+|:-----------------------------------------------------|:----|:------------------------|------:|
+| Investor-owned utilities, marketers, power producers |     | $                       | 1,052 |
+| Energy cooperatives and municipalities               |     |                         |    89 |
+| Financial Institutions                               |     |                         |    48 |
+| Other                                                |     |                         |    75 |
+| Total                                                |     | $                       | 1,264 |
+
+Credit-Risk-Related Contingent Features
+
+As part of the normal course of business, we routinely enter into physically and financially settled contracts for the purchase and sale of capacity, electricity, fuels, emissions allowances, and other energy-related products. Certain of our derivative instruments contain provisions that require us to post collateral. We also enter into commodity transactions on exchanges where the exchanges act as the counterparty to each trade. Transactions on the exchanges must adhere to comprehensive collateral and margining requirements. This collateral may be posted in the form of cash or credit support with thresholds contingent upon our credit ratings from S&P and Moody's. The collateral and credit support requirements vary by contract and by counterparty. These credit-risk-related contingent features stipulate that if we were to be downgraded or lose our investment grade credit ratings (based on our senior unsecured debt rating), we would be required to provide additional collateral. This incremental collateral requirement allows for the offsetting of derivative instruments that are assets with the same counterparty, where the contractual right of offset exists under applicable master netting agreements. In the absence of expressly agreed-to provisions that specify the collateral that must be provided, collateral requested will be a function of the facts and circumstances of the situation at the time of the demand. In such cases, we believe an amount of several months of future payments (e.g., capacity payments) rather than a calculation of fair value is a reasonable estimate for the contingent collateral obligation, which has been factored into the disclosure below.
+
+<div align='center'>134</div>
+
+{138}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, unless otherwise noted)</div>
+
+Note 15 — Derivative Financial Instruments

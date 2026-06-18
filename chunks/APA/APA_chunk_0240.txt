@@ -1,0 +1,23 @@
+[Company: APA Corp | Ticker: APA | Filing: 10-K]
+
+| Deferred tax assets:                                            |     | 2025          
+ (In millions) |        |     | 2024 |        |
+|:----------------------------------------------------------------|:----|:--------------|-------:|:----|:-----|-------:|
+| U.S. and state net operating losses                             |     | $             |  2,298 |     | $    |  2,487 |
+| Capital losses                                                  |     |               |     13 |     |      |     14 |
+| Foreign net operating losses                                    |     |               |     76 |     |      |     55 |
+| Tax credits and other tax incentives                            |     |               |     36 |     |      |    105 |
+| Foreign tax credits                                             |     |               |  1,935 |     |      |  2,204 |
+| Accrued expenses and liabilities                                |     |               |     96 |     |      |     76 |
+| Asset retirement obligation                                     |     |               |  1,021 |     |      |    952 |
+| Property and equipment                                          |     |               |     16 |     |      |     45 |
+| Equity investments                                              |     |               |      1 |     |      |      1 |
+| Net interest expense limitation                                 |     |               |    130 |     |      |    287 |
+| Lease liability                                                 |     |               |     93 |     |      |    114 |
+| Decommissioning contingency for sold Gulf of America properties |     |               |    200 |     |      |    232 |
+| Other                                                           |     |               |     51 |     |      |      — |
+| Total deferred tax assets                                       |     |               |  5,966 |     |      |  6,572 |
+| Valuation allowance                                             |     |               | -2,401 |     |      | -2,623 |
+| Net deferred tax assets                                         |     |               |  3,565 |     |      |  3,949 |
+| Deferred tax liabilities:                                       |     |               |        |     |      |        |
+| Property and equipment                                          |     |               |  1,108 |     |      |  1,060 |

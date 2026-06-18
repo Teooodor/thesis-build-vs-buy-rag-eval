@@ -1,0 +1,21 @@
+[Company: Allegion plc | Ticker: ALLE | Filing: 10-K]
+
+(a) Transactions with related parties and subsidiaries include intercompany interest and fees.
+
+Selected Condensed Balance Sheet Information
+
+|                                                   |     | December 31, 2025 |         |     |                     |         |
+|:--------------------------------------------------|:----|:------------------|--------:|:----|:--------------------|--------:|
+| In millions                                       |     | Allegion plc      |         |     | Allegion US Hold Co |         |
+| Current assets:                                   |     |                   |         |     |                     |         |
+| Amounts due from related parties and subsidiaries |     | $                 |     1.2 |     | $                   |   781.3 |
+| Total current assets                              |     |                   |     8.2 |     |                     |   835.2 |
+| Noncurrent assets:                                |     |                   |         |     |                     |         |
+| Amounts due from related parties and subsidiaries |     |                   |       — |     |                     | 1,299.1 |
+| Total noncurrent assets                           |     |                   | 1,792.7 |     |                     | 1,425.7 |
+| Current liabilities:                              |     |                   |         |     |                     |         |
+| Amounts due to related parties and subsidiaries   |     | $                 |    10.8 |     | $                   |   702.1 |
+| Total current liabilities                         |     |                   |    31.7 |     |                     |   730.4 |
+| Noncurrent liabilities:                           |     |                   |         |     |                     |         |
+| Amounts due to related parties and subsidiaries   |     |                   |   484.0 |     |                     | 2,737.6 |
+| Total noncurrent liabilities                      |     |                   | 1,073.0 |     |                     | 4,124.4 |

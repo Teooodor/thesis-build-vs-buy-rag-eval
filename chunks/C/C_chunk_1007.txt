@@ -1,0 +1,15 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+(1) Net of mark-to-market amounts on the unfunded portion of loans HFS recognized as Other liabilities on the Consolidated Balance Sheet.
+
+(2) Represents collateral-dependent loans held-for-investment for which the fair value of collateral is used to estimate expected credit losses, and whose carrying amount is based on the fair value of the underlying collateral less costs to sell, as applicable (primarily real estate).
+
+The fair value of loans HFS is determined where possible using quoted secondary-market prices. If no such quoted price exists, the fair value of a loan is determined using quoted prices for a similar asset or assets, adjusted for the specific attributes of that loan. Fair value for the other real estate owned is based on appraisals. For loans whose carrying amount is based on the fair value of the underlying collateral, the fair values depend on the type of collateral. Fair value of the collateral is typically estimated based on quoted market prices if available, appraisals or other internal valuation techniques. Where the fair value of the related collateral is based on an appraised value, the loan is generally classified as Level 3. In addition, for corporate loans, appraisals of the collateral are often based on sales of similar assets; however, because the prices of similar assets require significant adjustments to reflect the unique features of the underlying collateral, these fair value measurements are generally classified as Level 3. The fair value of non-marketable equity securities under the measurement alternative is based on observed transaction prices for the identical or similar investment of the same issuer, or an internal valuation technique in the case of an impairment. Where there are insufficient market observations to conclude the inputs are observable, where significant adjustments are made to the observed transaction prices or when an internal valuation technique is used, the security is classified as Level 3. Fair value may differ from the observed transaction price due to a number of factors, including marketability adjustments and differences in rights and obligations when the observed transaction is not for the identical investment held by Citi.
+
+<div align='center'>272</div>
+
+{272}------------------------------------------------
+
+Valuation Techniques and Inputs for Level 3 Nonrecurring Fair Value Measurements
+
+The following tables present the valuation techniques covering the majority of Level 3 nonrecurring fair value measurements and the most significant unobservable inputs used in those measurements:

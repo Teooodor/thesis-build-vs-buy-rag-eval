@@ -1,0 +1,20 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+The Allstate Corporation 165
+
+{167}------------------------------------------------
+
+2025 Form 10-K Notes to Consolidated Financial Statements
+
+| Changes in performance stock awards    |     | For the year ended December 31, 2025 |      |     |                                        |        |
+|:---------------------------------------|:----|:-------------------------------------|-----:|:----|:---------------------------------------|-------:|
+|                                        |     | Number                               
+ (in thousands)                       |      |     | Weighted average grant date fair value |        |
+| Nonvested as of January 1, 2025        |     |                                      |  642 |     | $                                      | 140.46 |
+| Granted                                |     |                                      |  182 |     |                                        | 189.25 |
+| Adjustment for performance achievement |     |                                      |  -75 |     |                                        | 122.81 |
+| Vested                                 |     |                                      | -123 |     |                                        | 122.81 |
+| Forfeited                              |     |                                      |  -23 |     |                                        | 151.57 |
+| Nonvested as of December 31, 2025      |     |                                      |  603 |     |                                        | 160.61 |
+
+The fair value of performance stock awards includes a component with market-based condition measured on the grant date using a Monte Carlo simulation model. Market-based condition measures the Company’s total shareholder return (“TSR”) relative to the TSR of peer companies, expressed in terms of the Company’s TSR percentile rank among the peer companies, over a three-calendar-year performance period. The Monte Carlo simulation model uses a risk-neutral framework to model future stock price movements based upon the risk-free rate of return at the time of grant, volatilities of the Company and the peer companies, and expected term assumed to be equal to the remaining measurement period. The market value in part reflects the payment of future dividends expected.

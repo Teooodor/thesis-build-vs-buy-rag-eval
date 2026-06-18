@@ -1,0 +1,13 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+The following table presents the reconciliation of Level 3 assets and liabilities for Exelon measured at fair value for pension and OPEB plans for the years ended December 31, 2025 and 2024:
+
+| Pension Assets                                         |     | Fixed Income |    |     | Equities |    |     | Private Equity |    |     | Total |    |
+|:-------------------------------------------------------|:----|:-------------|---:|:----|:---------|---:|:----|:---------------|---:|:----|:------|---:|
+| Balance as of January 1, 2025                          |     | $            | 16 |     | $        |  1 |     | $              |  — |     | $     | 17 |
+| Actual return on plan assets:                          |     |              |    |     |          |    |     |                |    |     |       |    |
+| Relating to assets still held as of the reporting date |     |              |  — |     |          | -1 |     |                |  — |     |       | -1 |
+| Purchases, sales and settlements:                      |     |              |    |     |          |    |     |                |    |     |       |    |
+| Settlements                                            |     |              | -4 |     |          |  — |     |                |  — |     |       | -4 |
+| Level 3 transfers in                                   |     |              |  — |     |          |  — |     |                | 17 |     |       | 17 |
+| Balance as of December 31, 2025                        |     | $            | 12 |     | $        |  — |     | $              | 17 |     | $     | 29 |

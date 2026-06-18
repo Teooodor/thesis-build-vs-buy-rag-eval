@@ -1,0 +1,17 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+Actuarial assumptions, including contractholder behavior and mortality, are reviewed at least annually, and updated based upon Company emerging experience and industry studies, future expectations and other data, including any observable market data. These assumptions are generally updated annually unless a material change that the Company feels is indicative of a long-term trend is observed in an interim period.
+
+Policyholders’ Account Balances —The liability for policyholders’ account balances is related to certain embedded derivative instruments associated with certain universal life and annuity products that provide policyholders with index-linked interest credited over contract specified term periods. The fair values of these liabilities are determined using discounted cash
+
+<div align='center'>192</div>
+
+{194}------------------------------------------------
+
+flow models which include capital market assumptions such as interest rates and equity index volatility assumptions, the Company’s market-perceived NPR and actuarially determined assumptions for mortality, lapses and projected hedge costs.
+
+As there is no observable active market for these liabilities, the fair value is determined as the present value of account balances paid to policyholders in excess of contractually guaranteed minimums using option pricing techniques for index term periods that contain deposits as of the valuation date, and the expected option cost for future index term periods, where the terms of index crediting rates have not yet been declared by the Company. Premiums for risks inherent in valuation techniques, inputs, and the general uncertainty around the timing and amount of future cash flows are also incorporated in the fair value of these liabilities. Since the valuation of these liabilities require the use of management’s judgement to determine these risk premiums and the use of unobservable inputs, these liabilities are reflected within Level 3 in the fair value hierarchy.
+
+Capital market inputs, including interest rates and equity market volatility, and actual policyholders’ account values are updated each quarter. Actuarial assumptions are reviewed at least annually and updated based upon emerging experience, future expectations and other data, including any observable market data. Aside from these annual updates, assumptions are generally updated only if a material change is observed in an interim period that the Company believes is indicative of a long-term trend.
+
+Reinsurance and Funds Withheld Payables —Reinsurance and funds withheld payables primarily includes an embedded derivative associated with certain funds withheld reinsurance arrangements that are described in Note 15 which represents a total return swap associated with the assets supporting the liability to the reinsurer. The fair value is determined based on the valuation of the underlying funds withheld assets identified to support the payable due to the applicable reinsurance counterparties.

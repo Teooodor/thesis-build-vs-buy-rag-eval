@@ -1,0 +1,22 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+Cash Flow Hedges of Interest Rate Risk
+
+Beginning in 2025, the Company uses cleared interest rate swaps designated as cash flows hedges as part of its interest rate risk management strategy to add stability to interest revenue and to manage its exposure to interest rate movements. Interest rate swaps designated as cash flow hedges involve the receipt of fixed-rate amounts from a CCP in exchange for the Company’s floating-rate payments over the life of the agreements without exchange of the underlying notional amount. Such derivatives are used to hedge the variable cash flows associated with Schwab’s PALs.
+
+The Company had outstanding interest rate swaps with aggregate notional amounts of $ 18.7billion at December 31, 2025 that were designated as cash flow hedges of interest rate risk.
+
+Fair Values of Derivative Instruments
+
+The table below presents the gross fair values of the Company’s interest rate swaps designated as hedging instruments on the consolidated balance sheets:
+
+|                          |     | December 31, 2025 |   |     |             |   |     | December 31, 2024 |   |     |             |   |
+|:-------------------------|:----|:------------------|--:|:----|:------------|--:|:----|:------------------|:--|:----|:------------|:--|
+|                          |     | Assets            |   |     | Liabilities |   |     | Assets            |   |     | Liabilities |   |
+| Interest rate swaps(1,2) |     | $                 | 1 |     | $           | 1 |     | $                 | — |     | $           | — |
+
+(1) Derivative assets are included in other assets and derivative liabilities are included in accrued expenses and other liabilities on the consolidated balance sheets. Derivative assets and liabilities were less than $ 500thousand as of December 31, 2024.
+
+(2) Includes reductions related to variation margin settlements. Settlements on derivative positions cleared through CCPs are reflected as reductions to the associated derivative asset and liability balances. As of December 31, 2025, there was a $ 93million reduction of derivative assets and a $ 21million reduction of derivative liabilities related to variation margin settlements. At December 31, 2024, there was a $ 295million reduction of derivative assets and a $ 10million reduction of derivative liabilities related to variation margin settlements.
+
+Effects of Fair Value Hedge Accounting

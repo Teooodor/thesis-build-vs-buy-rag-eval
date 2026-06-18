@@ -1,0 +1,21 @@
+[Company: AMGEN INC | Ticker: AMGN | Filing: 10-K]
+
+|                                                                                                              |     | Year ended December 31, 2023 |        |     |                   |       |     |                       |        |
+|:-------------------------------------------------------------------------------------------------------------|:----|:-----------------------------|-------:|:----|:------------------|------:|:----|:----------------------|-------:|
+|                                                                                                              |     | Product sales                |        |     | Other income, net |       |     | Interest expense, net |        |
+| Total amounts recorded in income and (expense) line items presented in the Consolidated Statements of Income |     | $                            | 26,910 |     | $                 | 2,833 |     | $                     | -2,875 |
+| The effects of cash flow and fair value hedging:                                                             |     |                              |        |     |                   |       |     |                       |        |
+| Gains on cash flow hedging relationships reclassified out of AOCI:                                           |     |                              |        |     |                   |       |     |                       |        |
+| Foreign currency forward contracts                                                                           |     | $                            |    180 |     | $                 |     — |     | $                     |      — |
+| Cross-currency swap contracts                                                                                |     | $                            |      — |     | $                 |    42 |     | $                     |      — |
+| (Losses) gains on fair value hedging relationships—interest rate swap agreements:                            |     |                              |        |     |                   |       |     |                       |        |
+| Hedged items(1)                                                                                              |     | $                            |      — |     | $                 |     — |     | $                     |   -118 |
+| Derivatives designated as hedging instruments                                                                |     | $                            |      — |     | $                 |     — |     | $                     |    205 |
+
+__________
+
+(1) Gains (losses) on hedged items do not exactly offset losses (gains) on the related designated hedging instruments due to amortization of the cumulative amounts of fair value hedging adjustments included in the carrying amount of the hedged debt for discontinued hedging relationships and the recognition of gains on terminated hedges when the corresponding hedged item was paid down in the period.
+
+<div align='center'>F-47</div>
+
+{150}------------------------------------------------

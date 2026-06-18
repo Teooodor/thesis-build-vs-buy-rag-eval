@@ -1,0 +1,33 @@
+[Company: Elevance Health, Inc. | Ticker: ELV | Filing: 10-K]
+
+<div align='center'>-95-</div>
+
+{96}------------------------------------------------
+
+<div align='center'>Elevance Health, Inc.</div>
+
+### Notes to Consolidated Financial Statements (continued)
+Non-Hedging Derivatives
+
+A summary of the effect of non-hedging derivatives on our consolidated statements of income for the years ended December 31, 2025, 2024 and 2023 is as follows:
+
+| Type of Non-hedging Derivatives                
+ Year ended December 31, 2025                   |     | Income Statement Location of        
+ Gain (Loss) Recognized              |     | Derivative  
+ (Loss) Gain 
+ Recognized  |    |
+|:-----------------------------------------------|:----|:------------------------------------|:----|:------------|---:|
+| Interest rate swaps                            |     | Net losses on financial instruments |     |             | -1 |
+| Futures                                        |     | Net losses on financial instruments |     |             | -1 |
+| Total                                          |     |                                     |     | $           | -2 |
+| Year ended December 31, 2024                   |     |                                     |     |             |    |
+| Options (including swaptions)                  |     | Net losses on financial instruments |     | $           | -1 |
+| Collars                                        |     | Net losses on financial instruments |     |             | 14 |
+| Futures                                        |     | Net losses on financial instruments |     |             | -3 |
+| Total                                          |     |                                     |     | $           | 10 |
+| Year ended December 31, 2023                   |     |                                     |     |             |    |
+| Derivatives embedded in convertible securities |     | Net losses on financial instruments |     | $           | -2 |
+| Options (including swaptions)                  |     | Net losses on financial instruments |     |             |  3 |
+| Collars                                        |     | Net losses on financial instruments |     |             | -3 |
+| Futures                                        |     |                                     |     |             | 10 |
+| Total                                          |     |                                     |     | $           |  8 |

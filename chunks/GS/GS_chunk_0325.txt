@@ -1,0 +1,18 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+Daily net revenues for positions included in VaR are compared with VaR calculated as of the end of the prior business day. Net losses incurred on a single day for such positions did not exceed our 95% one-day VaR (i.e., a VaR exception) during 2025. There were two VaR exceptions during 2024. During periods in which we have significantly more positive net revenue days than net revenue loss days, we expect to have fewer VaR exceptions because, under normal conditions, our business model generally produces positive net revenues. In periods in which our franchise revenues are adversely affected, we generally have more loss days, resulting in more VaR exceptions. The daily net revenues for positions included in VaR used to determine VaR exceptions reflect the impact of any intraday activity, including bid/offer net revenues, which are more likely than not to be positive by their nature.
+
+| Goldman Sachs 2025 Form 10-K |     | 117 |
+
+{120}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+Sensitivity Measures Certain portfolios and individual positions are not included in VaR because VaR is not the most appropriate risk measure. Other sensitivity measures we use to analyze market risk are described below. 10% Sensitivity Measures. The table below presents our market risk by asset category for positions accounted for at fair value or accounted for at the lower of cost or fair value, that are not included in VaR.
+
+| $ in millions |     | As of December |       | 2025 |     |   |       | 2024 |
+|:--------------|:----|:---------------|------:|:-----|:----|:--|------:|:-----|
+| Equity        |     | $              | 1,886 |      |     | $ | 1,567 |      |
+| Debt          |     |                | 3,798 |      |     |   | 1,904 |      |
+| Total         |     | $              | 5,684 |      |     | $ | 3,471 |      |

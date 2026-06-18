@@ -1,0 +1,15 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+With respect to routed U.S. equity transactions, Cboe Trading has counterparty credit risk exposure to Wedbush and Morgan Stanley related to clearing until the trade has been processed and validated by the NSCC on the trade date. Cboe Trading uses Wedbush to clear trades routed through affiliates of Bank of America Corporation as well as for trades routed directly to other exchanges and, optionally, dark pools. Morgan Stanley clears trades routed through the Morgan Stanley routing brokers and also clears executions routed to most dark pools.
+
+Our exposure to credit risk may be further impacted by volatile securities markets that may affect the ability of our customers, counterparties, and other third parties to satisfy their obligations to us. Moreover, we may not be successful in managing our credit risk through mitigating measures, policies, safeguards and risk management procedures, reporting and control procedures, or by maintaining credit standards. Any losses arising from such defaults or other credit losses could materially adversely affect our financial condition and operating results.
+
+While neither Cboe FX nor Cboe SEF has direct counterparty risk, Cboe FX or Cboe SEF may suffer a decrease in transaction volume if a bank or prime broker experiences an event that causes other prime brokers to decrease or revoke the credit available to the prime broker experiencing the event. Therefore, Cboe FX and Cboe SEF may have risk that is
+
+<div align='center'>36</div>
+
+{36}------------------------------------------------
+
+related to the credit of the banks and prime brokers that trade spot FX on the Cboe FX platform, or NDFs on Cboe SEF. In addition, disruptions at third parties may necessitate coordinated responses across multiple market participants and may impact our ability to maintain orderly markets in dependent products.
+
+We may be required to assume ownership of a position in securities in connection with our order routing service, which could subject us to trading losses when our broker-dealer disposes of that position.

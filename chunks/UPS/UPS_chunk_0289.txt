@@ -1,0 +1,18 @@
+[Company: UNITED PARCEL SERVICE INC | Ticker: UPS | Filing: 10-K]
+
+The following table sets forth the computation of basic and diluted earnings per share (in millions, except per share amounts):
+
+| Numerator:                                            |     | 2025 |       |     | 2024 |       |     | 2023 |       |
+|:------------------------------------------------------|:----|:-----|------:|:----|:-----|------:|:----|:-----|------:|
+| Net income attributable to common shareowners         |     | $    | 5,572 |     | $    | 5,782 |     | $    | 6,708 |
+| Denominator:                                          |     |      |       |     |      |       |     |      |       |
+| Weighted-average shares                               |     |      |   848 |     |      |   854 |     |      |   855 |
+| Vested portion of restricted shares                   |     |      |     1 |     |      |     1 |     |      |     4 |
+| Denominator for basic earnings per share              |     |      |   849 |     |      |   855 |     |      |   859 |
+| Effect of Dilutive Securities:                        |     |      |       |     |      |       |     |      |       |
+| Restricted performance units and contingent shares(1) |     |      |     1 |     |      |     1 |     |      |     1 |
+| Denominator for diluted earnings per share            |     |      |   850 |     |      |   856 |     |      |   860 |
+| Basic Earnings Per Share                              |     | $    |  6.56 |     | $    |  6.76 |     | $    |  7.81 |
+| Diluted Earnings Per Share                            |     | $    |  6.56 |     | $    |  6.75 |     | $    |  7.80 |
+
+(1) Contingent shares relate to MIP awards that may be settled in cash or class A common stock at the employees' election - see note 13.

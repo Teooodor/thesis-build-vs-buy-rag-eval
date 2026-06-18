@@ -1,0 +1,25 @@
+[Company: BEST BUY CO INC | Ticker: BBY | Filing: 10-K]
+
+Recurring Fair Value Measurements
+
+Financial assets and liabilities accountedfor at fair value were as follows ($ in millions):
+
+|                                                          | Assets |                           | Balance Sheet Location(1) | Fair Value | Hierarchy | Fair Value at | February 1, 2025 |     |   | February 3, 2024 |
+|:---------------------------------------------------------|:-------|:--------------------------|:--------------------------|:-----------|:----------|:--------------|-----------------:|:----|:--|-----------------:|
+| Money market funds(2)                                    |        | Cash and cash equivalents |                           | Level 1    |           | $             |              439 |     | $ |              330 |
+| Time deposits(3)                                         |        | Cash and cash equivalents |                           | Level 2    |           |               |              150 |     |   |               60 |
+| Money market funds(2)                                    |        | Other current assets      |                           | Level 1    |           |               |              140 |     |   |              182 |
+| Time deposits(3)                                         |        | Other current assets      |                           | Level 2    |           |               |               50 |     |   |               50 |
+| Marketable securities that fund deferred compensation(4) |        | Other assets              |                           | Level 1    |           |               |               39 |     |   |               48 |
+| Liabilities                                              |        |                           |                           |            |           |               |                  |     |   |                  |
+| Interest rate swap derivative instruments(5)             |        | Long-term liabilities     |                           | Level 2    |           |               |               14 |     |   |               11 |
+
+(1)Balance sheet location is determined by the length to maturity at date of purchase and whether the assets are restricted for particular use.
+
+(2)Valued at quoted market prices in active markets at period end.
+
+(3)Valued at face value plus accrued interest at period end, which approximates fair value.
+
+(4)Valuedusing the performance of mutual funds that trade with sufficient frequency and volume to obtain pricing information on an ongoing basis.
+
+(5)Valued using readily observable market inputs. These instruments are custom, over-the-counter contracts with various bank counterparties that are not traded on an active market. See Note 5,Derivative Instruments, for additional information.

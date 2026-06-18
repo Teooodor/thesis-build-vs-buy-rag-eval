@@ -1,0 +1,22 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+<div align='center'>F-44</div>
+
+{95}------------------------------------------------
+
+The table below presents the Company’s revenues by client location for the years ended December 31, 2025, 2024 and 2023:
+
+|                 |     | For the Years Ended December 31, |      2025 |     |   |      2024 |     |   |      2023 |
+|:----------------|:----|:---------------------------------|----------:|:----|:--|----------:|:----|:--|----------:|
+| United States   |     | $                                | 2,834,343 |     | $ | 2,680,063 |     | $ | 2,633,730 |
+| United Kingdom  |     |                                  |   597,317 |     |   |   523,369 |     |   |   585,172 |
+| Switzerland     |     |                                  |   438,495 |     |   |   407,849 |     |   |   367,121 |
+| Germany         |     |                                  |   233,429 |     |   |   206,129 |     |   |   178,492 |
+| Netherlands     |     |                                  |   229,785 |     |   |   188,576 |     |   |   236,292 |
+| Other locations |     |                                  | 1,123,687 |     |   |   721,954 |     |   |   689,733 |
+| Revenues        |     | $                                | 5,457,056 |     | $ | 4,727,940 |     | $ | 4,690,540 |
+
+#### 20.
+
+#### ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)
+The following table summarizes the changes in the accumulated balances for each component of accumulated other comprehensive income (loss):

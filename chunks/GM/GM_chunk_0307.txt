@@ -1,0 +1,20 @@
+[Company: General Motors Co | Ticker: GM | Filing: 10-K]
+
+|                                                                   |     |   | December 31, 2025 |     |   | December 31, 2024 |
+|:------------------------------------------------------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Deferred tax assets                                               |     |   |                   |     |   |                   |
+| Postretirement benefits other than pensions                       |     | $ |             1,062 |     | $ |             1,024 |
+| Pension and other employee benefit plans                          |     |   |               989 |     |   |             1,421 |
+| Warranties, dealer and customer allowances, claims, and discounts |     |   |             4,803 |     |   |             4,215 |
+| U.S. capitalized research expenditures                            |     |   |             9,704 |     |   |            10,111 |
+| U.S. operating loss and tax credit carryforwards(a)               |     |   |             7,237 |     |   |             6,582 |
+| Non-U.S. operating loss and tax credit carryforwards(b)           |     |   |             5,550 |     |   |             5,239 |
+| Deferred revenue                                                  |     |   |             2,162 |     |   |             1,565 |
+| Miscellaneous                                                     |     |   |             3,429 |     |   |             2,737 |
+| Total deferred tax assets before valuation allowances             |     |   |            34,936 |     |   |            32,894 |
+| Less: valuation allowances                                        |     |   |            -6,842 |     |   |            -6,529 |
+| Total deferred tax assets                                         |     |   |            28,094 |     |   |            26,365 |
+| Deferred tax liabilities                                          |     |   |                   |     |   |                   |
+| Property, plant, and equipment                                    |     |   |             5,087 |     |   |             5,111 |
+| Intangible assets                                                 |     |   |               631 |     |   |               635 |
+| Total deferred tax liabilities                                    |     |   |             5,718 |     |   |             5,746 |

@@ -1,0 +1,21 @@
+[Company: ELECTRONIC ARTS INC. | Ticker: EA | Filing: 10-K]
+
+The components of net deferred tax assets, as of March 31, 2025 and 2024 consisted of (in millions):
+
+| Deferred tax assets:                                                         |     | As of March 31, 
+ 2025            |       |     | 2024 |       |
+|:-----------------------------------------------------------------------------|:----|:----------------|------:|:----|:-----|------:|
+| Accruals, reserves and other expenses                                        |     | $               |   227 |     | $    |   200 |
+| Tax credit carryforwards                                                     |     |                 |   235 |     |      |   222 |
+| Research and development capitalization                                      |     |                 |   523 |     |      |   375 |
+| Stock-based compensation                                                     |     |                 |    43 |     |      |    41 |
+| Net operating loss and capital loss carryforwards                            |     |                 |   450 |     |      |   403 |
+| Swiss intra-entity tax asset                                                 |     |                 | 1,485 |     |      | 1,618 |
+| Total                                                                        |     |                 | 2,963 |     |      | 2,859 |
+| Valuation allowance                                                          |     |                 |  -534 |     |      |  -464 |
+| Deferred tax assets, net of valuation allowance                              |     |                 | 2,429 |     |      | 2,395 |
+| Deferred tax liabilities:                                                    |     |                 |       |     |      |       |
+| Amortization and depreciation                                                |     |                 |    -7 |     |      |   -10 |
+| Other                                                                        |     |                 |    -3 |     |      |    -6 |
+| Total                                                                        |     |                 |   -10 |     |      |   -16 |
+| Deferred tax assets, net of valuation allowance and deferred tax liabilities |     | $               | 2,419 |     | $    | 2,379 |

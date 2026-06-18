@@ -1,0 +1,22 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+Stressed VaR-based measures
+
+Stressed VaR, another component of market risk capital, is calculated using the same internal models as used for the VaR-based measure. Stressed VaR is calculated over a ten-day holding period at a one-tail, 99% confidence level and employs a historical simulation approach based on a continuous twelve-month historical window selected to reflect a period of significant financial stress for the Company’s trading portfolio. The following table summarizes Stressed VaR-based measures:
+
+| Table 32: Stressed VaR-based Measures - 10 Day Holding Period | (Dollars in millions) | Year Ended December 31, |     |   | 2025 |     |   | 2024 |
+|:--------------------------------------------------------------|:----------------------|:------------------------|:----|:--|-----:|:----|:--|-----:|
+| Maximum                                                       |                       |                         |     | $ |  287 |     | $ |  234 |
+| Average                                                       |                       |                         |     |   |  120 |     |   |  145 |
+| Minimum                                                       |                       |                         |     |   |   45 |     |   |   69 |
+| Period-end                                                    |                       |                         |     |   |   52 |     |   |  105 |
+
+Specific Risk Measures
+
+Specific risk is a measure of idiosyncratic risk that could result from risk factors other than broad market movements (e.g., default or event risks). The Market Risk Rule provides fixed risk weights under a standardized measurement method while also allowing a model-based approach, subject to regulatory approval. Truist utilizes the standardized measurement method to calculate the specific risk component of market risk regulatory capital. As such, incremental risk capital requirements do not apply.
+
+Truist Financial Corporation 79
+
+{82}------------------------------------------------
+
+VaR Model Backtesting

@@ -1,0 +1,30 @@
+[Company: Cigna Group | Ticker: CI | Filing: 10-K]
+
+<div align='center'>91</div>
+
+{94}------------------------------------------------
+
+C. Cost of Our Plans
+
+Net pension cost (benefit) was as follows:
+
+|                                          | (In millions) | For the Years Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:-----------------------------------------|:--------------|:---------------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Service cost                             |               | $                                |    — |     | $ |    1 |     | $ |    1 |
+| Interest cost                            |               |                                  |  196 |     |   |  194 |     |   |  204 |
+| Expected long-term return on plan assets |               |                                  | -232 |     |   | -247 |     |   | -204 |
+| Amortization of:                         |               |                                  |      |     |   |      |     |   |      |
+| Prior actuarial losses, net              |               |                                  |   38 |     |   |   39 |     |   |   52 |
+| Curtailment loss                         |               |                                  |    — |     |   |    1 |     |   |    — |
+| Net cost (benefit)                       |               | $                                |    2 |     | $ |  -12 |     | $ |   53 |
+
+D. Assumptions Used for Pension
+
+|                                           |     |                           For the Years Ended December 31, |     |                                                            |
+|                                           |     |                                                       2025 |     |                                                       2024 |
+| Discount rate:                            |     |                                                            |     |                                                            |
+| Pension benefit obligation                |     |                                                      5.27% |     |                                                      5.57% |
+| Pension benefit cost                      |     |                                                      5.57% |     |                                                      5.10% |
+| Expected long-term return on plan assets: |     |                                                            |     |                                                            |
+| Pension benefit cost                      |     |                                                      6.50% |     |                                                      6.50% |
+| Mortality table for pension obligations   |     | White Collar mortality table with MP 2021 projection scale |     | White Collar mortality table with MP 2021 projection scale |

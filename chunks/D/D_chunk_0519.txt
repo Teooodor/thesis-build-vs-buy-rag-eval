@@ -1,0 +1,24 @@
+[Company: DOMINION ENERGY, INC | Ticker: D | Filing: 10-K]
+
+As described in Note 18, Virginia Power formed VPFS in October 2023, a wholly-owned special purpose subsidiary which is considered to be a VIE, for the sole purpose of securitizing certain of Virginia Power’s under-recovered deferred fuel balance through the issuance of senior secured deferred fuel cost bonds.The Companies’ Consolidated Balance Sheets included balances for VPFS as follows:
+
+|                              |     | December 31, 2025 |       |     | December 31, 2024 |       |
+|:-----------------------------|:----|:------------------|------:|:----|:------------------|------:|
+| (millions)                   |     |                   |       |     |                   |       |
+| Assets                       |     |                   |       |     |                   |       |
+| Prepayments                  |     | $                 |     1 |     | $                 |     — |
+| Regulatory assets-current    |     |                   |   125 |     |                   |   124 |
+| Other current assets(1)      |     |                   |    51 |     |                   |    41 |
+| Regulatory assets-noncurrent |     |                   |   868 |     |                   | 1,040 |
+| Total assets                 |     | $                 | 1,045 |     | $                 | 1,205 |
+| Liabilities                  |     |                   |       |     |                   |       |
+| Securities due within one    
+ year                         |     | $                 |   171 |     | $                 |   163 |
+| Accrued interest, payroll    
+ and taxes                    |     |                   |     9 |     |                   |    10 |
+| Securitization bonds         |     |                   |   883 |     |                   | 1,054 |
+| Total liabilities            |     | $                 | 1,063 |     | $                 | 1,227 |
+
+(1) See Note 2 for additional information about restricted cash and equivalents at VPFS.
+
+As described in Note 10, in October 2024 Virginia Power completed the sale of a50% noncontrolling interest in the CVOW Commercial Project to Stonepeak through the sale of an interest in OSWP, which is considered to be a VIE.The Companies’ Consolidated Balance Sheets included balances for OSWP as follows:

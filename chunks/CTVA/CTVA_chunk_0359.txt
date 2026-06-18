@@ -1,0 +1,20 @@
+[Company: Corteva, Inc. | Ticker: CTVA | Filing: 10-K]
+
+3. See Note 19 - Financial Instruments, to the Consolidated Financial Statements, for the classification of derivatives in the Consolidated Balance Sheets.
+
+For assets and liabilities classified as Level 1 measurements (measured using quoted prices in active markets), total fair value is either the price of the most recent trade at the time of the market close or the official close price, as defined by the exchange on which the asset is most actively traded on the last trading day of the period, multiplied by the number of units held without consideration of transaction costs.
+
+For assets and liabilities classified as Level 2 measurements, where the security is frequently traded in less active markets, fair value is based on the closing price at the end of the period; where the security is less frequently traded, fair value is based on the price a dealer would pay for the security or similar securities, adjusted for any terms specific to that asset or liability, or by using observable market data points of similar, more liquid securities to imply the price. For time deposits classified as held-to-maturity investments and reported at amortized cost, fair value is based on an observable interest rate for similar securities. Market inputs are obtained from well-established and recognized vendors of market data and subjected to tolerance and quality checks.
+
+For derivative assets and liabilities, standard industry models are used to calculate the fair value of the various financial instruments based on significant observable market inputs, such as foreign exchange rates, commodity prices, swap rates and implied volatilities obtained from various market sources. Market inputs are obtained from well-established and recognized vendors of market data and subjected to tolerance/quality checks.
+
+<div align='center'>F-63</div>
+
+{136}------------------------------------------------
+
+#### Corteva, Inc.
+
+### Notes to the Consolidated Financial Statements (continued)
+For all other assets and liabilities for which observable inputs are used, fair value is derived through the use of fair value models, such as a discounted cash flow model or other standard pricing models. See Note 19 - Financial Instruments, to the Consolidated Financial Statements, for further information on the types of instruments used by the company for risk management.
+
+There were no transfers between Levels 1 and 2 during the years ended December 31, 2025 and 2024.

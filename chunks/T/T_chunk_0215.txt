@@ -1,0 +1,19 @@
+[Company: AT&T INC. | Ticker: T | Filing: 10-K]
+
+Periodically, we enter into and designate interest rate locks to partially hedge the risk of changes in interest payments attributable to increases in the benchmark interest rate during the period leading up to the probable issuance of fixed-rate debt. We designate our interest rate locks as cash flow hedges. Gains and losses when we settle our interest rate locks are amortized into income over the life of the related debt. Over the next 12 months, we expect to reclassify $ 59from accumulated OCI to “Interest expense” due to the amortization of net losses on historical interest rate locks.
+
+Collateral and Credit-Risk Contingency We have entered into agreements with our derivative counterparties establishing collateral thresholds based on respective credit ratings and netting agreements. At December 31, 2025, we had posted collateral of $ 513(a deposit asset) and held collateral of $ 314(a receipt liability). Under the agreements, if AT&T’s credit rating had been downgraded two ratings levels by Fitch Ratings, one level by S&P and one level by Moody’s, before the final collateral exchange in December, we would have been required to post additional collateral of $ 49. If AT&T’s credit rating had been downgraded three ratings levels by Fitch Ratings, two levels by S&P and two levels by Moody’s, we would have been required to post additional collateral of $ 1,405. At December 31, 2024, we had posted collateral of $ 188(a deposit asset) and held collateral of $ 0(a receipt liability). We do not offset the fair value of collateral, whether the right to reclaim cash collateral (a receivable) or the obligation to return cash collateral (a payable) exists, against the fair value of the derivative instruments.
+
+<div align='center'>68</div>
+
+{71}------------------------------------------------
+
+| AT&T Inc.                                    |
+| Dollars in millions except per share amounts |
+
+Following are the notional amounts of our outstanding derivative positions at December 31:
+
+|                      |     |   |   2025 |     |   |   2024 |
+|:---------------------|:----|:--|-------:|:----|:--|-------:|
+| Cross-currency swaps |     | $ | 35,741 |     | $ | 34,884 |
+| Total                |     | $ | 35,741 |     | $ | 34,884 |

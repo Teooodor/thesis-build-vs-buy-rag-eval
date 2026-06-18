@@ -1,0 +1,17 @@
+[Company: VERISIGN INC/CA | Ticker: VRSN | Filing: 10-K]
+
+• Networking: We deploy and maintain a redundant and diverse global network, maintain high-speed, redundant connections to numerous internet service providers, and maintain hundreds of network interconnection relationships globally to ensure that our critical services are readily accessible to end users.
+
+• Security and Availability: We incorporate architectural concepts such as protected domains, restricted nodes, and distributed access control in our system architecture. In addition, we employ firewalls and intrusion detection software, endpoint and network detection and response systems as well as proprietary security mechanisms at many points across our infrastructure. We perform continuous internal vulnerability testing and periodic controls, audits, and also contract with third-party security organizations to perform periodic penetration tests and security risk assessments on our systems. Software undergoes application security testing prior to deployment and our responsible disclosure program provides an opportunity for external security researchers to be compensated for submitting vulnerabilities to our Information Security team. We have engineered resiliency and diversity across our set of interconnected sites to reduce the risk of unknown vendor defects and zero-day security vulnerabilities. For our critical services, our change management and core rollout processes include testing and validation in multiple test environments, along with a careful phased rollout to the production environment.
+
+<div align='center'>4</div>
+
+{4}------------------------------------------------
+
+• Data Integrity: We use several proprietary systemic integrity checks and validations to ensure data correctness when updating and publishing the DNS records for the registries we operate. These steps include multiple stages of DNSSEC validation to ensure correctness, all of which exist to ensure that the zone can be validated cryptographically so that any changes would be rejected in the event of an error or corruption.
+
+We continuously seek to enhance our infrastructure and capabilities to support both normal and peak system load plus attack volumes based on historical experience, as well as to address reported and projected internet attack trends.
+
+Call Centers and Service Desk: We provide customer support services over the phone, by email, by chat, and through web-based self-help systems. Our support teams are staffed with trained technical customer support personnel. Support is available for customers 24 hours a day.
+
+Operations Support and Monitoring: Through our network operations center, we have an extensive monitoring capability that enables us to track the status and performance of our critical systems, network and services. Our network operations center monitors our systems continuously. We subscribe to an industry leading Managed Detection and Response (MDR) service providing increased security monitoring 24/7/365, in addition to our own internal Verisign Incident Response Team.

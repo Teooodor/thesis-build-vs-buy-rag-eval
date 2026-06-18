@@ -1,0 +1,24 @@
+[Company: HUMANA INC | Ticker: HUM | Filing: 10-K]
+
+<div align='center'>89</div>
+
+{89}------------------------------------------------
+
+#### Humana Inc.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS—(Continued)
+The significant unobservable inputs utilized in these Level 3 fair value measurements (and selected values) include the enterprise value, annualized volatility and credit spread. Enterprise value was derived from a discounted cash flow model, which utilized significant unobservable inputs for long-term revenue, to measure underlying cash flows, weighted average cost of capital and long term growth rate. The table below presents the assumptions used for December 31, 2025 and 2024, respectively:
+
+|                                  |     | December 31, 2025 |     |   | December 31, 2024 |     |   |
+|:---------------------------------|:----|:------------------|----:|:--|:------------------|----:|:--|
+| Annualized volatility            |     | 18.8% -19.9%      |     |   | 17.5% to18.9%     |     |   |
+| Credit spread                    |     | 1.1% -1.6%        |     |   | 0.9% to1.5%       |     |   |
+| Revenue exit multiple            |     | 1.5x -2.5x        |     |   | 1.5x -2.5x        |     |   |
+| Weighted average cost of capital |     | 10.5% -14.5%      |     |   | 11.0% to14.5%     |     |   |
+| Long term growth rate            |     |                   | 3.0 | % |                   | 3.0 | % |
+
+The assumptions used for annualized volatility, credit spread and weighted average cost of capital reflect the lowest and highest values where they differ significantly across the series of put and call options due to their expected exercise dates.
+
+Assets and Liabilities Measured at Fair Value on a Nonrecurring Basis
+
+Certain assets and liabilities are measured at fair value on a non-recurring basis subject to fair value adjustment only in certain circumstances.

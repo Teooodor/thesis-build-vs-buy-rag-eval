@@ -1,0 +1,11 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+We rely on third parties to perform some key functions, and their failure to perform those functions could adversely affect our business, financial condition and results of operations.
+
+We rely on certain third-party computer systems or third-party service providers, including several cloud technology providers such as AWS (on which we primarily rely to deliver our services to customers on our platforms), internet service providers, payment services providers, market and third-party data providers, regulatory services providers, clearing systems, Liquidity Providers, securities and cryptocurrency exchanges, facilitators of cryptocurrency staking services, alternative trading systems (such as BOATS with respect to Robinhood 24 Hour Market), exchange systems (such as ForecastEx, LLC and KalshiEx LLC, with respect to certain event contracts), banking systems, payment gateways that link us to the payment card and bank clearing networks to process transactions, co-location facilities, communications facilities, and other third-party facilities to run our platforms, facilitate trades by our customers (such as Wells Fargo Clearing Services, LLC for TradePMR customers), provide the technology we use to manage some of our cryptocurrency custody, transfer, and settlement operations and support or carry out some regulatory obligations. In addition, external content providers provide us with financial information, market news, charts, option and stock quotes, cryptocurrency quotes, research reports, and other fundamental data that we provide to our customers. These providers have been and are susceptible to processing, operational, technological and security vulnerabilities, including security breaches, which might impact our business, and our ability to monitor our third-party service providers’
+
+<div align='center'>61</div>
+
+{63}------------------------------------------------
+
+data security is limited. In addition, these third-party service providers might rely on subcontractors to provide services to us that face similar risks.

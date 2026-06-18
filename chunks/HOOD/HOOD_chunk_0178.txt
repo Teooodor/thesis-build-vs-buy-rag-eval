@@ -1,0 +1,11 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+Our Crypto Transfers, crypto staking and lending, Robinhood Wallet, and Robinhood Connect features could result in loss of customer assets, customer disputes, and other liabilities, which could harm our reputation and adversely impact trading volumes and transaction-based revenues.
+
+In the U.S., we allow customers to deposit and withdraw cryptocurrencies to and from our RHC and Bitstamp platforms through our Crypto Transfers feature in the states in which RHC or Bitstamp operates. We also allow customers of RHEU to deposit and withdraw crypto to and from our RHEU platform. Bitstamp also allows its customers to deposit and withdraw crypto to and from the Bitstamp platform. Crypto Transfers are processed using Robinhood’s or Bitstamp’s general custodial infrastructure in which we hold some cryptocurrencies on behalf of customers; when transactions are completed, coins are allocated to and from individuals’ accounts in our customer records. Additionally, RHC U.S. customers have access to Robinhood Connect, allowing their customers to use their RHC accounts to buy and transfer crypto, and fund their self-custody wallets.
+
+Crypto Transfers initiated by users are subject to a heightened risk of user error. Under blockchain protocol, recording a transfer of cryptocurrency on the blockchain involves both the private key of the sending wallet and the unique public key of the receiving wallet. Such keys are strings of alphanumeric characters. In order for a customer to receive cryptocurrency on our platforms, the customer will need to arrange for the owner of an external source wallet to “sign” a transaction with the private key of that external wallet, directing a transfer of the cryptocurrency to our receiving custodial wallet by inputting the public key (which we will provide to the customer) of our custodial wallet. Similarly, in order to withdraw cryptocurrency from our platforms, the customer will need to provide us with the public key of the external wallet to which the cryptocurrency is to be transferred, and we will “sign” the transaction using the private key of our wallet. Some crypto networks might require additional information to be provided in connection
+
+<div align='center'>80</div>
+
+{82}------------------------------------------------

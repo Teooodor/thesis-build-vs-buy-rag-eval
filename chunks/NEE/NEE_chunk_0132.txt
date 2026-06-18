@@ -1,0 +1,30 @@
+[Company: NEXTERA ENERGY INC | Ticker: NEE | Filing: 10-K]
+
+NEE utilizes in its determination of pension income a market-related valuation of plan assets. This market-related valuation reduces year-to-year volatility and recognizes investment gains or losses over a five-year period following the year in which they occur. Investment gains or losses for this purpose are the difference between the expected return calculated using the market-related value of plan assets and the actual return realized on those plan assets. Since the market-related value of plan assets recognizes gains or losses over a five-year period, the future value of plan assets will be affected as previously deferred gains or losses are recognized. Such gains and losses together with other differences between actual results and the estimates used in the actuarial valuations are deferred and recognized in determining pension income only to the extent they exceed 10% of the greater of projected benefit obligations or the market-related value of plan assets.
+
+The following table illustrates the effect on net periodic pension income of changing the critical actuarial assumptions discussed above, while holding all other assumptions constant:
+
+|                                   |     | Change in  
+ Assumption |     | Increase (Decrease) in 2025 
+ Net Periodic Pension Income 
+ NEE                         
+ (millions)                  |    |     | FPL |    |
+|:----------------------------------|:----|:-----------|:----|:----------------------------|---:|:----|:----|---:|
+| Expected long-term rate of return |     | 0.5%       |     | $                           | 26 |     | $   | 15 |
+| Discount rate                     |     | (0.5)%     |     | $                           |  1 |     | $   |  1 |
+| Salary increase                   |     | 0.5%       |     | $                           | -2 |     | $   | -1 |
+
+NEE also utilizes actuarial assumptions about mortality to help estimate obligations of the pension plan. NEE has adopted the latest mortality tables released by the Society of Actuaries and an actuarially adjusted mortality improvement scale that incorporates recent experience. The annual update to the mortality assumptions did not have a material impact on the pension plan's obligation.
+
+See Note 12.
+
+<div align='center'>52</div>
+
+{52}------------------------------------------------
+
+#### Table of Contents
+
+#### Carrying Value of Long-Lived Assets
+NEE evaluates long-lived assets for impairment when events or changes in circumstances indicate that the carrying amount may not be recoverable.
+
+Nature of Accounting Estimates

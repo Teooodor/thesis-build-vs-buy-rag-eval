@@ -1,0 +1,16 @@
+[Company: CVS HEALTH Corp | Ticker: CVS | Filing: 10-K]
+
+| Foreign currency translation adjustments:                                                          |     |                 |      |     |      |      |     |      |        |
+| Beginning of year balance                                                                          |     |                 |   -4 |     |      |    — |     |      |      — |
+| Other comprehensive income (loss)                                                                  |     |                 |   11 |     |      |   -4 |     |      |      — |
+| Other comprehensive income (loss)                                                                  |     |                 |   11 |     |      |   -4 |     |      |      — |
+| End of year balance                                                                                |     |                 |    7 |     |      |   -4 |     |      |      — |
+| Net cash flow hedges:                                                                              |     |                 |      |     |      |      |     |      |        |
+| Beginning of year balance                                                                          |     |                 |  229 |     |      |  244 |     |      |    239 |
+| Other comprehensive income before reclassifications($5, $0and $25pretax)                           |     |                 |    3 |     |      |    — |     |      |     19 |
+| Amounts reclassified from accumulated other comprehensive income($(23), $(20) and $(19) pretax)(2) |     |                 |  -16 |     |      |  -15 |     |      |    -14 |
+| Other comprehensive income (loss)                                                                  |     |                 |  -13 |     |      |  -15 |     |      |      5 |
+| End of year balance                                                                                |     |                 |  216 |     |      |  229 |     |      |    244 |
+| Pension and other postretirement benefits:                                                         |     |                 |      |     |      |      |     |      |        |
+| Beginning of year balance                                                                          |     |                 | -211 |     |      | -264 |     |      |   -203 |
+| Other comprehensive income (loss)($(37), $71and $(81) pretax)                                      |     |                 |  -27 |     |      |   53 |     |      |    -61 |

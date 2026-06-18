@@ -1,0 +1,20 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+| Deferred tax assets                                            |     | 2024 |        |     | 2025 |        |
+|:---------------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Net operating loss carryforwards                               |     | $    |  7,458 |     | $    |  7,196 |
+| Tax credit carryforwards                                       |     |      |  7,993 |     |      |  7,500 |
+| Research expenditures                                          |     |      |  4,873 |     |      |  5,184 |
+| Dealer and dealers’ customer allowances and claims             |     |      |  3,498 |     |      |  4,088 |
+| Employee benefit plans                                         |     |      |  2,010 |     |      |  1,906 |
+| Other foreign deferred tax assets                              |     |      |  2,691 |     |      |  3,418 |
+| All other                                                      |     |      |  1,995 |     |      |  3,031 |
+| Total gross deferred tax assets                                |     |      | 30,518 |     |      | 32,323 |
+| Less:  Valuation allowances                                    |     |      | -3,856 |     |      |   -628 |
+| Total net deferred tax assets                                  |     |      | 26,662 |     |      | 31,695 |
+| Deferred tax liabilities                                       |     |      |        |     |      |        |
+| Leasing transactions                                           |     |      |  3,523 |     |      |  2,718 |
+| Depreciation and amortization (excluding leasing transactions) |     |      |  3,590 |     |      |  1,855 |
+| Flow-through operations                                        |     |      |    891 |     |      |  2,370 |
+| Other foreign deferred tax liabilities                         |     |      |  1,381 |     |      |  2,066 |
+| All other                                                      |     |      |  1,976 |     |      |  2,087 |

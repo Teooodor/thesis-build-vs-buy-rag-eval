@@ -1,0 +1,16 @@
+[Company: Arista Networks, Inc. | Ticker: ANET | Filing: 10-K]
+
+The Arista Etherlink portfolio comprises a family of over twenty products designed to support the diverse range of AI Scale Out and Scale Across use cases today and Scale Up in the future. Our portfolio of 800G switches, coupled with Arista's EOS innovations such as Smart System Upgrades (SSU), AI Analyzer, and optimal load-balancing, offers compelling solutions for contemporary AI applications and deployments. Arista also continues to be innovative in areas such as deep packet buffer architectures, virtual output queuing, non-disruptive upgrades, optics, reversible cooling, and overall system power efficiency. The Arista 7800R AI Spine, 7060 AI Leaf, and the 7700R4 Distributed Etherlink Switch ("DES") are designed to address the demanding scale and performance requirements of AI Scale Out, Scale Up and Scale Across networking.
+
+#### Next Generation Campus and Routing
+The traditional concept of a “campus” has been redefined in the post-pandemic world, and the boundaries between the office, home, teleworker, and user have converged. At the same time, the proliferation and sophistication of devices that connect the campus, such as smart devices, security cameras, and the Internet of Things ("IoT"), have grown dramatically. The
+
+<div align='center'>3</div>
+
+{7}------------------------------------------------
+
+challenge lies in successfully transitioning the existing siloed campus into a data-driven, distributed campus with a common operating model, while addressing the growing security and availability needs.
+
+Arista’s cognitive campus portfolio was driven by customers seeking the same quality and operational efficiency available in the data center across their enterprise networks. We offer a robust set of solutions, ranging from modular and fixed-form-factor campus spine switches to Power-over-Ethernet ("PoE") leaf switches and Wi-Fi access points, all managed through CloudVision®.
+
+Recently, we also added the VeloCloud SD-WAN portfolio, which complements our wired and wireless campus portfolio by enhancing the branch center by providing leading cloud-delivered SD-WAN solutions with integrated security. This portfolio of solutions offers expanded choice and enhanced performance for our customers, enabling global WAN services that seamlessly interconnect data centers and distributed campus offices.

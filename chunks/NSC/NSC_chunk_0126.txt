@@ -1,0 +1,26 @@
+[Company: NORFOLK SOUTHERN CORP | Ticker: NSC | Filing: 10-K]
+
+#### 6. Income Taxes
+| Current:             |     | 2025            
+ ($ in millions) |     |     | 2024 |     |     | 2023 |     |
+|:---------------------|:----|:----------------|----:|:----|:-----|----:|:----|:-----|----:|
+| Federal              |     | $               | 410 |     | $    | 445 |     | $    | 437 |
+| State                |     |                 | 105 |     |      |  86 |     |      | 105 |
+| Total current taxes  |     |                 | 515 |     |      | 531 |     |      | 542 |
+| Deferred:            |     |                 |     |     |      |     |     |      |     |
+| Federal              |     |                 | 312 |     |      | 198 |     |      | -27 |
+| State                |     |                 | -35 |     |      | -22 |     |      | -22 |
+| Total deferred taxes |     |                 | 277 |     |      | 176 |     |      | -49 |
+| Income taxes         |     | $               | 792 |     | $    | 707 |     | $    | 493 |
+
+We recorded a $ 50million discrete benefit in 2025 resulting from the resolution of a state tax matter and recorded a $ 27million deferred income tax benefit in 2024 as a result of a subsidiary restructuring. Both amounts are presented net of federal effects.
+
+On July 4, 2025, the OBBBA was signed into law. The OBBBA makes permanent or introduces certain changes to the Internal Revenue Code, including 100% bonus depreciation, the deductibility of business interest expense, and expensing of domestic research costs. FASB ASC 740 “ Income Taxes ” requires that the effect of changes in tax rates and laws be recognized in the period in which the legislation is enacted. The impact of this change is primarily a reclassification from current to deferred taxes.
+
+<div align='center'>K60</div>
+
+{60}------------------------------------------------
+
+Reconciliation of Statutory Rate to Effective Rate
+
+“Income taxes” on the Consolidated Statements of Income differs from the amounts computed by applying the statutory federal corporate tax rate as follows:

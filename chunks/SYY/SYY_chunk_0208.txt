@@ -1,0 +1,19 @@
+[Company: SYSCO CORP | Ticker: SYY | Filing: 10-K]
+
+|                        |     |                                           | Balance Sheet location | Derivative Fair Value | Jun. 28, 2025 |     |   | Jun. 29, 2024 |
+|:-----------------------|:----|:------------------------------------------|:-----------------------|:----------------------|--------------:|:----|:--|--------------:|
+|                        |     |                                           |                        | -In millions          |               |     |   |               |
+| Fair Value Hedges:     |     |                                           |                        |                       |               |     |   |               |
+| Interest rate swaps    |     | Other assets                              |                        | $                     |            31 |     | $ |             6 |
+| Interest rate swaps    |     | Accrued expenses                          |                        |                       |             1 |     |   |             1 |
+| Cross currency swaps   |     | Prepaid expenses and other current assets |                        |                       |             — |     |   |             2 |
+| Cross currency swaps   |     | Accrued expenses                          |                        |                       |             — |     |   |             3 |
+| Cash Flow Hedges:      |     |                                           |                        |                       |               |     |   |               |
+| Fuel swaps             |     | Prepaid expenses and other current assets |                        | $                     |             — |     | $ |             1 |
+| Fuel swaps             |     | Other assets                              |                        |                       |             — |     |   |             1 |
+| Fuel swaps             |     | Accrued expenses                          |                        |                       |             7 |     |   |             2 |
+| Fuel swaps             |     | Other long-term liabilities               |                        |                       |             2 |     |   |             — |
+| Net Investment Hedges: |     |                                           |                        |                       |               |     |   |               |
+| Cross currency swaps   |     | Prepaid expenses and other current assets |                        | $                     |            11 |     | $ |             4 |
+| Cross currency swaps   |     | Other assets                              |                        |                       |            55 |     |   |             — |
+| Cross currency swaps   |     | Accrued expenses                          |                        |                       |             2 |     |   |             — |

@@ -1,0 +1,11 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+<div align='center'>49</div>
+
+{49}------------------------------------------------
+
+Capacity Trends:
+
+Our cabinet utilization rate represents the percentage of cabinet space billed versus total cabinet capacity, which is used to measure how efficiently we are managing our cabinet capacity. Our cabinet utilization rate varies from market to market among our IBX data centers across our Americas, EMEA and Asia-Pacific regions. Our cabinet utilization rates were approximately 77% and 78%, as of December 31, 2025 and 2024, respectively. We continue to monitor the available capacity in each of our selected markets. To the extent we have limited capacity available in a given market, it may limit our ability for growth in that market. We perform demand studies on an ongoing basis to determine if future expansion is warranted in a market. In addition, power and cooling requirements for most customers are growing on a per unit basis. As a result, customers are consuming an increasing amount of power per cabinet. Although we generally do not control the amount of power our customers draw from installed circuits, we have negotiated power consumption limitations with certain high power-demand customers. This increased power consumption, which we expect to accelerate with the adoption of AI, has driven us to build out our new IBX data centers to support power and cooling needs twice that of previous IBX data centers. We could face power limitations in our existing IBX data centers, even though we may have additional physical cabinet capacity available within a specific IBX data center, and in our ability to expand our footprint in existing and new markets. Additionally, global supply chain challenges could result in a lack of availability or delays in the delivery of data center equipment. These challenges have driven us to invest in and commit to future purchases in advance of our standard practice to mitigate risks associated with these supply chain issues. These constraints could have a negative impact on our ability to grow revenues, affecting our financial performance, results of operations and cash flows and the growth opportunities presented by the adoption of new technologies, including AI.
+
+Expansion Opportunities:

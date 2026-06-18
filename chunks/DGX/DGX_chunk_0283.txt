@@ -1,0 +1,22 @@
+[Company: QUEST DIAGNOSTICS INC | Ticker: DGX | Filing: 10-K]
+
+As of December 31, 2025, there was $ 5million of unrecognized stock-based compensation cost related to nonvested stock options which is expected to be recognized over a weighted average period of 1.6years.
+
+The fair value of restricted stock awards and restricted stock units is the average market price of the Company's common stock at the date of grant. For performance share units with a goal based on the financial performance of the Company, the fair value is based on the average market price of the Company's common stock at the date of grant, adjusted for the present value of dividends expected to be paid on the Company's common stock during the vesting period. For performance share units with a market-based relative TSR goal, the fair value is estimated on the date of grant using a Monte Carlo valuation model. The expected volatility under the Monte Carlo valuation model is based on the historical volatility of the common stock of the Company and the common stock of the companies in the peer index. The dividend yield is based on the approved annual dividend rate in effect and current market price of the underlying common stock at the time of grant. The risk-free interest rate is based on the U.S. Treasury yield curve in effect at the time of grant for bonds with maturities consistent with the performance period of the related award.
+
+<div align='center'>F-43</div>
+
+{121}------------------------------------------------
+
+### QUEST DIAGNOSTICS INCORPORATED AND SUBSIDIARIES
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS – CONTINUED
+<div align='center'>(in millions unless otherwise indicated)</div>
+
+The weighted average assumptions used in valuing performance share units with a market-based relative TSR goal in the periods presented were:
+
+|                          |     |    2025 |     |    2024 |     |    2023 |
+| Fair value at grant date |     | $223.75 |     | $130.17 |     | $171.58 |
+| Expected volatility      |     |   21.0% |     |   21.3% |     |   25.0% |
+| Dividend yield           |     |    2.0% |     |    2.4% |     |    2.0% |
+| Risk-free interest rate  |     |    4.3% |     |    4.4% |     |    4.4% |

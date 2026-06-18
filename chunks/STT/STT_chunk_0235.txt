@@ -1,0 +1,15 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+We maintain policies and procedures requiring that documentation used to collateralize a transaction is legal, valid, binding and enforceable in the relevant jurisdictions. We also conduct legal reviews to assess whether our documentation meets these standards on an ongoing basis.
+
+Netting
+
+Netting is a mechanism that allows institutions and counterparties to net offsetting exposures and payment obligations against one another through the use of qualifying master netting agreements. A master netting agreement allows for certain rights and remedies upon a counterparty default, including the right to net obligations arising under derivatives or other transactions under such agreement. In such an event, the netting of obligations would result in a single net claim owed by, or to, the counterparty. This is commonly referred to as “close-out netting,” and is pursued wherever possible. We may also enter into master agreements that allow for the netting of amounts payable on a given day and in the same currency, reducing our settlement risk. This is commonly referred to as “payment netting,” and is widely used in our foreign exchange activities.
+
+As with collateral, we have policies and procedures in place to apply close-out and payment netting only to the extent that we have verified legal
+
+validity and enforceability of the master agreement. In the case of payment netting, operational constraints may preclude us from reducing settlement risk, notwithstanding the legal right to require the same under the master netting agreement. In the event we become unable, due to operational constraints, actions by regulators, changes in accounting principles, law or regulation (or related interpretations) or other factors, to net some or all of our offsetting exposures and payment obligations under those agreements, we would be required to gross up our assets and liabilities on our statement of condition and our calculation of RWA, accordingly. This would result in a potentially material change in our regulatory ratios, including LCR, and present increased credit, liquidity, asset and liability management and operational risks, some of which could be material.
+
+Guarantees
+
+A guarantee is a financial instrument that results in credit support being provided by a third party, (i.e., the protection provider) to the underlying obligor (the beneficiary of the provided protection) on account of an exposure owing by the obligor. The protection provider may support the underlying exposure either in whole or in part. Support of this kind may take different forms. Typical forms of guarantees provided to us include financial guarantees, letters of credit, bankers’ acceptances, purchase undertaking agreement contracts and insurance.

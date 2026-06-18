@@ -1,0 +1,15 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+|                                                          | $ in millions |   |   2025 |     |   |   2024 |     |   |   2023 |
+|:---------------------------------------------------------|:--------------|:--|-------:|:----|:--|-------:|:----|:--|-------:|
+| Net revenues                                             |               | $ | 70,645 |     | $ | 61,761 |     | $ | 54,143 |
+| Adjustment for mark-to-market losses (gains) on DCP1     |               |   |   -471 |     |   |   -363 |     |   |   -434 |
+| Adjusted Net revenues—non-GAAP                           |               | $ | 70,174 |     | $ | 61,398 |     | $ | 53,709 |
+| Compensation expense                                     |               | $ | 29,216 |     | $ | 26,178 |     | $ | 24,558 |
+| Adjustment for mark-to-market gains (losses) on DCP1     |               |   |   -764 |     |   |   -672 |     |   |   -668 |
+| Adjusted Compensation expense—non-GAAP                   |               | $ | 28,452 |     | $ | 25,506 |     | $ | 23,890 |
+| Wealth Management Net revenues                           |               | $ | 31,754 |     | $ | 28,420 |     | $ | 26,268 |
+| Adjustment for mark-to-market losses (gains) on DCP1     |               |   |   -348 |     |   |   -239 |     |   |   -282 |
+| Adjusted Wealth Management Net revenues—non-GAAP         |               | $ | 31,406 |     | $ | 28,181 |     | $ | 25,986 |
+| Wealth Management Compensation expense                   |               | $ | 16,950 |     | $ | 15,207 |     | $ | 13,972 |
+| Adjustment for mark-to-market gains (losses) on DCP1     |               |   |   -535 |     |   |   -431 |     |   |   -412 |

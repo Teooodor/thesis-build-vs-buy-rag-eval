@@ -1,0 +1,16 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+| Cash flows from financing activities:                                             |     |      |        |     |      |       |     |      |      |
+| Proceeds from short-term borrowings, maturities greater than 90 days              |     |      |    600 |     |      |     — |     |      |    — |
+| Repayments of short-term borrowings, maturities greater than 90 days              |     |      |   -600 |     |      |     — |     |      |    — |
+| Net change in other short-term borrowings                                         |     |      |    234 |     |      |   192 |     |      | -117 |
+| Repayment of long-term debt                                                       |     |      |   -250 |     |      |     — |     |      | -300 |
+| Proceeds from long-term debt                                                      |     |      |    648 |     |      |     — |     |      |    — |
+| Acquisition of treasury stock                                                     |     |      |      — |     |      |  -400 |     |      |    — |
+| Dividends paid                                                                    |     |      |   -378 |     |      |  -404 |     |      | -420 |
+| Other, net                                                                        |     |      |    -15 |     |      |    -6 |     |      |   -6 |
+| Cash provided by (used for) financing activities                                  |     |      |    239 |     |      |  -618 |     |      | -843 |
+| Effect of exchange rate changes on cash, cash equivalents, and restricted cash    |     |      |    -14 |     |      |    -6 |     |      |    3 |
+| Net increase (decrease) in cash, cash equivalents, and restricted cash            |     |      |   -490 |     |      |    72 |     |      |    7 |
+| Cash, cash equivalents, and restricted cash at beginning of period                |     |      |    874 |     |      |   384 |     |      |  456 |
+| Cash, cash equivalents, and restricted cash at end of period                      |     |      |    384 |     |      |   456 |     |      |  463 |

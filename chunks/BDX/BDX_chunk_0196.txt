@@ -1,0 +1,23 @@
+[Company: BECTON DICKINSON & CO | Ticker: BDX | Filing: 10-K]
+
+Stock Appreciation Rights
+
+SARs represent the right to receive, upon exercise, shares of common stock having a value equal to the difference between the market price of common stock on the date of exercise and the exercise price on the date of grant. SARs generally vest over a period of four yearsand have a term of ten years. The fair value of awards was estimated on the date of grant using a lattice-based binomial option valuation model and these valuations were largely based upon the following weighted-average assumptions:
+
+|                         |     |      2025 |     |      2024 |     |      2023 |
+| Risk-free interest rate |     |     4.24% |     |     4.51% |     |     3.78% |
+| Expected volatility     |     |     21.0% |     |     22.0% |     |     21.0% |
+| Expected dividend yield |     |     1.86% |     |     1.59% |     |     1.53% |
+| Expected life           |     | 7.0 years |     | 7.0 years |     | 7.0 years |
+| Fair value derived      |     |    $54.39 |     |    $63.05 |     |    $57.80 |
+
+Expected volatility is based upon historical volatility for the Company’s common stock and other factors. The expected life of SARs granted is derived from the output of the lattice-based model, using assumed exercise rates based on historical exercise and termination patterns, and represents the period of time that SARs granted are expected to be outstanding. The risk-free interest rate used is based upon the published U.S. Treasury yield curve in effect at the time of grant for instruments with a similar life. The dividend yield is based upon the most recently declared quarterly dividend as of the grant date. The Company issued 0.1million shares during 2025 to satisfy the SARs exercised.
+
+<div align='center'>91</div>
+
+{93}------------------------------------------------
+
+### Notes to Consolidated Financial Statements — (Continued)
+
+#### Becton, Dickinson and Company
+A summary of SARs outstanding as of September 30, 2025 and changes during the year then ended is as follows:

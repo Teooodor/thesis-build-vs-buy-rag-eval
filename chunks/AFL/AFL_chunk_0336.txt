@@ -1,0 +1,21 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+The following table presents the carrying value and balance sheet caption in which the assets and liabilities of consolidated VIEs are reported as of December 31.
+
+<div align='center'>Investments in Consolidated Variable Interest Entities</div>
+
+| (In millions)                                
+ Assets:                                      |     | 2025 |     |   |        |     | 2024 |     |   |        |
+|:---------------------------------------------|:----|:-----|:----|:--|-------:|:----|:-----|:----|:--|-------:|
+| Fixed maturity securities available-for-sale |     |      |     | $ |  3,636 |     |      |     | $ |  3,428 |
+| Commercial mortgage and other loans          |     |      |     |   |  7,896 |     |      |     |   |  8,693 |
+| Other investments(1)                         |     |      |     |   |  2,320 |     |      |     |   |  2,176 |
+| Other assets(2)                              |     |      |     |   |     45 |     |      |     |   |     53 |
+| Total assets of consolidated VIEs            |     |      |     | $ | 13,897 |     |      |     | $ | 14,350 |
+| Liabilities:                                 |     |      |     |   |        |     |      |     |   |        |
+| Other liabilities(2)                         |     |      |     | $ |    765 |     |      |     | $ |    604 |
+| Total liabilities of consolidated VIEs       |     |      |     | $ |    765 |     |      |     | $ |    604 |
+
+(1) Consists entirely of alternative investments in limited partnerships, which represent VIEs where the Company is not the primary beneficiary and therefore are not consolidated
+
+(2) Consists entirely of derivatives

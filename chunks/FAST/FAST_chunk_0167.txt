@@ -1,0 +1,18 @@
+[Company: FASTENAL CO | Ticker: FAST | Filing: 10-K]
+
+|                                     |     | Options     
+ Outstanding |            |     | ExercisePrice(1) |       |     | Remaining 
+ Life(2)   |     |      |
+|:------------------------------------|:----|:------------|-----------:|:----|:-----------------|------:|:----|:----------|:----|-----:|
+| Outstanding as of January 1, 2024   |     |             |  9,948,156 |     | $                | 19.35 |     |           |     | 5.99 |
+| Granted                             |     |             |  1,629,824 |     | $                | 32.00 |     |           |     | 9.00 |
+| Exercised                           |     |             | -2,676,170 |     | $                | 14.86 |     |           |     |      |
+| Cancelled/forfeited                 |     |             |   -445,956 |     | $                | 24.06 |     |           |     |      |
+| Outstanding as of December 31, 2024 |     |             |  8,455,854 |     | $                | 22.96 |     |           |     | 6.28 |
+| Exercisable as of December 31, 2024 |     |             |  3,560,662 |     | $                | 19.04 |     |           |     | 4.94 |
+
+(1) Weighted average exercise price.
+
+(2) Weighted average remaining contractual life in years.
+
+The total intrinsic value of stock options exercised during the years ended December 31, 2025, 2024, and 2023 was $ 34.6, $ 57.6, and $ 38.1, respectively. The intrinsic value represents the difference between the exercise price and fair value of the underlying shares at the date of exercise.

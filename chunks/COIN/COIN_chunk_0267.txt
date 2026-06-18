@@ -1,0 +1,24 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+The Company recognizes an allowance for doubtful accounts for accounts receivable based on expected credit losses. In determining expected credit losses, the Company considers historical loss experience and the aging of its accounts receivable balances.
+
+Crypto assets held for investment
+
+Crypto assets held for investment are primarily held long term. The Company does not engage in regular trading of these assets but may lend them or stake them. When crypto assets that were loaned are returned, they continue to be held for investment. See Note 5. Collateralized Arrangements and Financing for details on institutional financing activities.
+
+Crypto assets held for investment are initially recorded at cost and are subsequently remeasured at fair value at the end of each reporting period, with changes in fair value recognized in Losses (gains) on crypto assets held for investment, net in the Consolidated Statements of Operations. Realized gains and losses on disposition are recognized on a specific identification basis. Fair value is measured using quoted crypto asset prices within the Company’s principal market at the time of measurement.
+
+Crypto assets held for investment that are loaned are derecognized and related crypto asset loan receivables are recognized for the period that the loan is outstanding. See discussion of accounting for crypto asset loan receivables under —Lending and related collateral above.
+
+Crypto assets held for investment that are staked remain recorded within Crypto assets held for investment in the Consolidated Balance Sheets. Staking rewards earned by the Company through staking of these assets are recognized as an addition to Crypto assets held for investment and in Other income, net in the Consolidated Statements of Operations in the period received.
+
+<div align='center'>129</div>
+
+{130}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+Software and equipment, net
+
+Software and equipment, net is stated at cost less associated accumulated depreciation and amortization, and consists mainly of capitalized internally developed software. Depreciation and amortization is computed using the straight-line method over the lesser of the estimated useful life of the asset or the remaining lease term, as applicable. The estimated useful lives of capitalized internally developed software is three years. The remaining balance of software and equipment consists of furniture and fixtures, computer equipment, and leasehold improvements, for which the useful lives generally range from oneto 10years.

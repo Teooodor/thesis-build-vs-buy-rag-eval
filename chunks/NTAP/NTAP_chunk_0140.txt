@@ -1,0 +1,24 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+<div align='center'>60</div>
+
+{60}------------------------------------------------
+
+Inventories — Inventories are stated at the lower of cost or net realizable value, which approximates actual cost on a first-in, first-out basis. We write down excess and obsolete inventory based on the difference between the cost of inventory and the estimated net realizable value. Net realizable value is estimated using management’s best estimate of forecasts for future demand and expectations regarding market conditions. At the point of a loss recognition, a new, lower cost basis for that inventory is established, and subsequent changes in facts or circumstances do not result in the restoration or increase in that newly established basis. In addition, we record a liability for firm, non-cancelable and unconditional purchase commitments with contract manufacturers and suppliers for quantities in excess of our future demand forecasts consistent with our valuation of excess and obsolete inventory.
+
+Property and Equipment— Property and equipment are recorded at cost.
+
+Depreciation and amortization is computed using the straight-line method, generally over the following periods:
+
+|                                                       |     | Depreciation Life                              |
+| Buildings and improvements                            |     | 10 to 40 years                                 |
+| Furniture and fixtures                                |     | 5 years                                        |
+| Computer, production, engineering and other equipment |     | 2 to 3 years                                   |
+| Computer software                                     |     | 3 to 5 years                                   |
+| Leasehold improvements                                |     | Shorter of remaining lease term or useful life |
+
+Construction in progress will be depreciated over the estimated useful lives of the respective assets when they are ready for use. We capitalize interest on significant facility assets under construction and on significant software development projects. Interest capitalized during the periods presented was not material.
+
+Software Development Costs — The costs for the development of new software products and substantial enhancements to existing software products are expensed as incurred until technological feasibility has been established, at which time any additional costs would be capitalized in accordance with the accounting guidance for software. Because our current process for developing software is essentially completed concurrently with the establishment of technological feasibility, which occurs upon the completion of a working model, no costs have been capitalized for any of the periods presented.
+
+Internal-Use Software Development Costs — We capitalize qualifying costs, which are incurred during the application development stage, for computer software developed or obtained for internal-use to property and equipment, net and amortize them over the software’s estimated useful life.

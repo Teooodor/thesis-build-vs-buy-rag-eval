@@ -1,0 +1,15 @@
+[Company: Moderna, Inc. | Ticker: MRNA | Filing: 10-K]
+
+<div align='center'>70</div>
+
+{70}------------------------------------------------
+
+The integration of AI Technologies into our and our vendors’ systems (potentially without the vendor disclosing such use to us) subjects us to the risk that the providers of AI Technologies may not meet existing or evolving legal, regulatory or industry standards relating to privacy, data protection, cybersecurity, intellectual property, product safety, human oversight, or algorithmic accountability. Compliance with these requirements may require substantial investments in governance, documentation, monitoring, testing, or operational controls, and may limit our ability to deploy or scale certain AI-enabled tools or features.
+
+In addition, bad actors globally use increasingly sophisticated methods, including AI Technologies, to engage in illegal activities involving the theft and misuse of personal information, confidential information and intellectual property. The use of GenAI models in our internal or third-party systems may create new attack surfaces or methods for adversaries, which could impact us and our vendors. These factors may lead to breaches of security or privacy, reduced system performance or availability, loss of intellectual property, unauthorized disclosure of confidential or proprietary information. Sophisticated cyber-attacks, including those leveraging AI, could exacerbate these risks.
+
+Further, GenAI’s potential for producing false, misleading or biased outputs, or to generate content that may not be subject to IP protection or that may infringe the proprietary rights of third parties, poses additional risks to our business. Regulatory changes or reinterpretations could introduce new compliance risks, including potential government enforcement actions or civil lawsuits. Our competitors’ faster or more effective adoption of AI could also disadvantage us.
+
+We could be adversely affected by outbreaks of epidemic, pandemic or other contagious diseases.
+
+I n the event of a future epidemic or pandemic, our clinical trials could be paused or delayed due to restrictions (such as quarantines or travel limitations) or re prioritization of resources . T ravel limitations could also create challenges and potential delays in our development and production activities, increasing the expense and timelines for producing our products and product candidates.

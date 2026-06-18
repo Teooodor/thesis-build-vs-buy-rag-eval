@@ -1,0 +1,15 @@
+[Company: DELTA AIR LINES, INC. | Ticker: DAL | Filing: 10-K]
+
+We are also subject to evolving global privacy and security regulatory obligations and an increasing customer focus on privacy issues and data security in the United States and abroad, as well as to geopolitical risks associated with international data transfer. The compromise of our or our business partners’ or third-party service providers’ technology systems could result in disruption to our operations, damage to our reputation and legal claims or proceedings, liability, fines or other regulatory enforcement actions, any or all of which could adversely affect our business. The costs to remediate these incidents could be material.
+
+| Delta Air Lines, Inc. | 2025 Form 10-K |     | 16 |
+
+{19}------------------------------------------------
+
+Item 1A. Risk Factors
+
+Disruptions of our information technology infrastructure could interfere with our operations, possibly having a material adverse effect on our business.
+
+Disruptions in our information technology capability could result from a technology error or failure impacting our internal systems, whether hosted internally at our data centers or externally at third-party locations, or large-scale external interruption in technology infrastructure support on which we depend, such as power, telecommunications or the internet. The operation of our technology systems and the use of related data may also be vulnerable to a variety of other sources of interruption, including natural disasters, terrorist attacks, computer viruses, hackers and other security issues. A significant individual, sustained or repeated failure of our information technology infrastructure, including third-party networks, software-as-a-service applications, cloud services, or technology that we utilize and on which we depend, could impact our operations and our customer service, result in loss of revenue and increased costs, and damage our reputation. While we have initiatives and disaster recovery plans in place to prevent or mitigate disruptions, we have experienced a significant disruption in the past, such as the global outage caused by a faulty update by cybersecurity vendor CrowdStrike in July 2024 that resulted in global information technology outages of Windows-based systems and significantly affected our information technology systems, disrupting our operations. While we continue to invest in improvements to our preventative initiatives and disaster recovery plans, the measures we have in place may not be adequate to prevent future business disruptions and any material adverse financial and reputational consequences to our business.
+
+Failure of the technology we use to perform effectively could have a material adverse effect on our business.

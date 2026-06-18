@@ -1,0 +1,26 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+Debt
+
+<div align='center'>50</div>
+
+{51}------------------------------------------------
+
+We maintain debt obligations that are subject to market interest risk, as follows (in millions):
+
+| Instrument                                  
+ 364-day Informatica Credit Agreement (1)    |     | Maturity Date 
+ November 2026 |     | Principal Outstanding as of January 31, 2026 | 4,000 |     | Interest Terms 
+ Floating       |     | Contractual Interest Rate 
+                     4.42% |
+|:--------------------------------------------|:----|:--------------|:----|:---------------------------------------------|------:|:----|:---------------|:----|--------------------------:|
+| Three-year Informatica Credit Agreement (1) |     | November 2028 |     |                                              | 2,000 |     | Floating       |     |                      4.42 |
+| Revolving Loan Credit Agreement             |     | October 2029  |     |                                              |     0 |     | Floating       |     |                       N/A |
+| 2028 Senior Notes                           |     | April 2028    |     |                                              | 1,500 |     | Fixed          |     |                      3.70 |
+| 2028 Senior Sustainability Notes            |     | July 2028     |     |                                              | 1,000 |     | Fixed          |     |                      1.50 |
+| 2031 Senior Notes                           |     | July 2031     |     |                                              | 1,500 |     | Fixed          |     |                      1.95 |
+| 2041 Senior Notes                           |     | July 2041     |     |                                              | 1,250 |     | Fixed          |     |                      2.70 |
+| 2051 Senior Notes                           |     | July 2051     |     |                                              | 2,000 |     | Fixed          |     |                      2.90 |
+| 2061 Senior Notes                           |     | July 2061     |     |                                              | 1,250 |     | Fixed          |     |                      3.05 |
+
+(1) The 364-day and Three-year Informatica Credit Agreements were drawn in November 2025 upon the acquisition of Informatica. The contractual interest rate represents the weighted-average for the period outstanding.

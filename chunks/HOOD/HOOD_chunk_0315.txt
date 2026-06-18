@@ -1,0 +1,23 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+Deposits With Clearing Organizations
+
+We are required to maintain collateral deposits with clearing organizations such as Depository Trust & Clearing Corporation and Options Clearing Corporation which allow us to use their security transactions services for trade comparison, clearance, and settlement. The clearing organizations establish financial requirements, including deposit requirements, to reduce their risk. The required level of deposits may fluctuate significantly from time to time based upon the nature, size of users’ trading activity, and market volatility. As we have not experienced historic defaults, we do not have an expectation of credit losses for these arrangements.
+
+Fractional Share Program
+
+We operate our fractional share program for the benefit of our users and maintain an inventory of securities held exclusively for the fractional share program. This proprietary inventory is recorded within other current assets on our consolidated balance sheets.
+
+When a user purchases a fractional share, we record the cash received for the user-held fractional share as pledged collateral and an offsetting liability to repurchase the shares as we concluded that we did not meet the criteria for derecognition under the accounting guidance. We measure our inventory of securities, user-held fractional shares and our repurchase obligation at fair value at each reporting period via the election of the fair value option, with realized and unrealized gains and losses recorded in brokerage and transaction expenses in our consolidated statement of operations. We do not earn revenue from our users when they purchase or sell fractional shares from us. We earn transaction-based revenue when shares are purchased from or routed to market makers to fulfill fractional share transactions.
+
+<div align='center'>147</div>
+
+{149}------------------------------------------------
+
+Other Current Assets
+
+Other current assets include stablecoin assets owned by us that are considered financial assets, restricted cash subject to restrictions that expire within one year, other receivables, deferred costs of Robinhood Match Incentive Program (defined below), interest and dividends receivable, and securities owned by us used for the fractional share program.
+
+Property, Software, and Equipment
+
+Property, software, and equipment are stated at cost, net of accumulated depreciation and amortization. Depreciation and amortization is recorded on a straight-line basis over the useful life of the asset, which is as follows:

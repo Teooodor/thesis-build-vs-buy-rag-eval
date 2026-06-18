@@ -1,0 +1,14 @@
+[Company: DEVON ENERGY CORP/DE | Ticker: DVN | Filing: 10-K]
+
+Performance Share Units
+
+Performance share units are granted to certain members of Devon’s management and employees. Each unit that vests entitles the recipient to one share of Devon common stock. The vesting of these units is based on comparing Devon’s TSR to the TSR of a predetermined group of peer companies and certain indices over the specifiedthree-yearperformance period. Subject to certain limits, the vesting of units may be betweenzeroand200% of the units granted depending on Devon’s TSR as compared to the peer group as of the end of the performance period.
+
+At vesting, recipients receive dividend equivalents with respect to the number of units vested. The fair value of each performance share unit is estimated as of the date of grant using a Monte Carlo simulation with the following assumptions used for all grants made under the plan: (i) a risk-free interest rate based on U.S. Treasury rates as of the grant date; (ii) a volatility assumption based on the historical realized price volatility of Devon and the designated peer group; and (iii) an estimated ranking of Devon among the designated peer group. The fair value of the unit on the date of grant is expensed over the applicable vesting period.The following table presents the assumptions related to performance share units granted.
+
+|                          |     |   |  2025 |   |     |   |  2024 |   |     |   |  2023 |   |
+|:-------------------------|:----|:--|------:|:--|:----|:--|------:|:--|:----|:--|------:|:--|
+| Grant-date fair value    |     | $ | 45.92 |   |     | $ | 56.99 |   |     | $ | 81.70 |   |
+| Risk-free interest rate  |     |   |  4.29 | % |     |   |  4.28 | % |     |   |  4.15 | % |
+| Volatility factor        |     |   | 38.70 | % |     |   | 46.03 | % |     |   | 61.43 | % |
+| Contractual term (years) |     |   |  2.89 |   |     |   |  2.89 |   |     |   |  2.89 |   |

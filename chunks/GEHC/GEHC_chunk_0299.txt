@@ -1,0 +1,20 @@
+[Company: GE HealthCare Technologies Inc. | Ticker: GEHC | Filing: 10-K]
+
+<div align='center'>96</div>
+
+{96}------------------------------------------------
+
+| Stock Option Activity               |     | Shares         
+ (in thousands) |       |     | Weighted average exercise price 
+ (in dollars)                    |     |     | Weighted average contractual term 
+ (in years)                        |     |     | Intrinsic value 
+ (in millions)   |    |
+|:------------------------------------|:----|:---------------|------:|:----|:--------------------------------|----:|:----|:----------------------------------|:----|----:|:----------------|---:|
+| Outstanding as of January 1, 2025   |     |                | 4,246 |     | $                               |  82 |     |                                   |     |     |                 |    |
+| Granted                             |     |                |   666 |     |                                 |  85 |     |                                   |     |     |                 |    |
+| Exercised/Vested                    |     |                |  -606 |     |                                 |  61 |     |                                   |     |     |                 |    |
+| Forfeited                           |     |                |  -208 |     |                                 |  79 |     |                                   |     |     |                 |    |
+| Expired                             |     |                |  -339 |     |                                 | 126 |     |                                   |     |     |                 |    |
+| Outstanding as of December 31, 2025 |     |                | 3,760 |     | $                               |  82 |     |                                   |     | 6.0 | $               | 28 |
+| Exercisable as of December 31, 2025 |     |                | 2,219 |     | $                               |  83 |     |                                   |     | 4.6 | $               | 20 |
+| Expected to vest                    |     |                | 3,634 |     | $                               |  82 |     |                                   |     | 5.9 | $               | 28 |

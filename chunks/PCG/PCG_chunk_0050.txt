@@ -1,0 +1,25 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+<div align='center'>23</div>
+
+{23}------------------------------------------------
+
+The Utility calculates net deliveries of electricity according to the Power Content Label methodology based on CEC guidelines.
+
+Owned Generation Facilities
+
+As of December 31, 2025, the Utility owned the following generation facilities, all located in California, listed by energy source and further described below:
+
+| Generation Type                       |     | County Location                                |     | Number of Units |     |     | Net Operating Capacity (MW) |       |
+| Nuclear(1):                           |     |                                                |     |                 |     |     |                             |       |
+| Diablo Canyon                         |     | San Luis Obispo                                |     |                 |   2 |     |                             | 2,240 |
+| Hydroelectric(2):                     |     |                                                |     |                 |     |     |                             |       |
+| Conventional                          |     | 16 counties in northern and central California |     |                 |  91 |     |                             | 2,628 |
+| Helms pumped storage                  |     | Fresno                                         |     |                 |   3 |     |                             | 1,212 |
+| Fossil fuel-fired:                    |     |                                                |     |                 |     |     |                             |       |
+| Colusa Generating Station             |     | Colusa                                         |     |                 |   1 |     |                             |   657 |
+| Gateway Generating Station            |     | Contra Costa                                   |     |                 |   1 |     |                             |   580 |
+| Humboldt Bay Generating Station       |     | Humboldt                                       |     |                 |  10 |     |                             |   163 |
+| Elkhorn Battery Energy Storage System |     | Monterey County                                |     |                 |   1 |     |                             |   183 |
+| Photovoltaic(3):                      |     | Various                                        |     |                 |  12 |     |                             |   152 |
+| Total                                 |     |                                                |     |                 | 121 |     |                             | 7,815 |

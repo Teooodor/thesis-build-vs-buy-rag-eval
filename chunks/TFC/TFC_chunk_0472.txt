@@ -1,0 +1,22 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+|                                                | (Dollars in millions) |   | Dec 31, 2025 |     |   | Dec 31, 2024 |
+|:-----------------------------------------------|:----------------------|:--|-------------:|:----|:--|-------------:|
+| DTAs:                                          |                       |   |              |     |   |              |
+| Net unrealized losses in AOCI                  |                       | $ |        1,805 |     | $ |        2,541 |
+| ALLL                                           |                       |   |        1,201 |     |   |        1,150 |
+| Employee compensation and benefits             |                       |   |          753 |     |   |          705 |
+| Federal and state NOLs and other carryforwards |                       |   |          599 |     |   |          163 |
+| Operating lease liability                      |                       |   |          314 |     |   |          319 |
+| Accruals and reserves                          |                       |   |          233 |     |   |          265 |
+| Research or experimental expenditures          |                       |   |          209 |     |   |          365 |
+| Other                                          |                       |   |           14 |     |   |           15 |
+| Total gross DTAs                               |                       |   |        5,128 |     |   |        5,523 |
+| Valuation allowance                            |                       |   |         -106 |     |   |         -104 |
+| Total DTAs net of valuation allowance          |                       |   |        5,022 |     |   |        5,419 |
+| DTLs:                                          |                       |   |              |     |   |              |
+| Pension                                        |                       |   |        2,010 |     |   |        1,914 |
+| Goodwill and other intangible assets           |                       |   |          392 |     |   |          409 |
+| MSRs                                           |                       |   |          329 |     |   |          286 |
+| ROU assets                                     |                       |   |          254 |     |   |          245 |
+| Equipment and auto leasing                     |                       |   |          232 |     |   |          269 |

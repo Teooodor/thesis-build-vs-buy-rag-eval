@@ -1,0 +1,17 @@
+[Company: GENUINE PARTS CO | Ticker: GPC | Filing: 10-K]
+
+The components of income tax expense are as follows:
+
+| (in thousands) 
+ Current:       |     | 2025 |          |     | 2024 |         |     | 2023 |         |
+|:---------------|:----|:-----|---------:|:----|:-----|--------:|:----|:-----|--------:|
+| Federal        |     | $    |   81,244 |     | $    | 129,542 |     | $    | 201,929 |
+| State          |     |      |   36,534 |     |      |  41,344 |     |      |  51,244 |
+| Foreign        |     |      |  125,396 |     |      | 123,048 |     |      | 130,538 |
+| Deferred:      |     |      |          |     |      |         |     |      |         |
+| Federal        |     |      | -165,112 |     |      |  -3,774 |     |      |  26,166 |
+| State          |     |      |  -58,834 |     |      |  -1,477 |     |      |  10,241 |
+| Foreign        |     |      |  -33,005 |     |      | -16,791 |     |      |   5,706 |
+|                |     | $    |  -13,777 |     | $    | 271,892 |     | $    | 425,824 |
+
+The reasons for the difference between total tax expense and the amount computed by applying the statutory Federal income tax rate to income before income taxes are as follows:

@@ -1,0 +1,17 @@
+[Company: Sandisk Corp | Ticker: SNDK | Filing: 10-K]
+
+Accumulated other comprehensive loss (“AOCL”), net of tax, refers to expenses, gains, and losses that are recorded as an element of equity but are excluded from net income. The components of AOCL were as follows:
+
+|                                                                   |     | Foreign Currency Translation Adjustment 
+ (in millions)                           |      |     | Unrealized Income (Losses) on Derivative Contracts |      |     | Total Accumulated Comprehensive Loss |      |
+|:------------------------------------------------------------------|:----|:----------------------------------------|-----:|:----|:---------------------------------------------------|-----:|:----|:-------------------------------------|-----:|
+| Balance at June 30, 2023                                          |     | $                                       | -165 |     | $                                                  | -178 |     | $                                    | -343 |
+| Other comprehensive loss                                          |     |                                         |  -43 |     |                                                    |  -87 |     |                                      | -130 |
+| Income tax benefit related to items of other comprehensive loss   |     |                                         |    — |     |                                                    |   21 |     |                                      |   21 |
+| Net current-period other comprehensive loss                       |     |                                         |  -43 |     |                                                    |  -66 |     |                                      | -109 |
+| Balance at June 28, 2024                                          |     | $                                       | -208 |     | $                                                  | -244 |     | $                                    | -452 |
+| Other comprehensive income                                        |     |                                         |   10 |     |                                                    |  222 |     |                                      |  232 |
+| Income tax expense related to items of other comprehensive income |     |                                         |    — |     |                                                    |  -19 |     |                                      |  -19 |
+| Net current-period other comprehensive income                     |     |                                         |   10 |     |                                                    |  203 |     |                                      |  213 |
+| Net transfer to Western Digital Corporation                       |     |                                         |   -4 |     |                                                    |   -6 |     |                                      |  -10 |
+| Balance at June 27, 2025                                          |     | $                                       | -202 |     | $                                                  |  -47 |     | $                                    | -249 |

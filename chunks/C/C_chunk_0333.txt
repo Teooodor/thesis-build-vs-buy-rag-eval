@@ -1,0 +1,20 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+(2) Includes the effect of changes in interest rates on AOCI related to investment securities, cash flow hedges and pension plans.
+
+(3) Excludes the effect of changes in interest rates on AOCI related to cash flow hedges, as those changes are excluded from CET1 Capital.
+
+As presented in the table above, Citi’s balance sheet is asset sensitive (assets reprice faster than liabilities), resulting in higher net interest income in increasing interest rate scenarios. The estimated impact to Citi’s net interest income in a 100 bps upward and downward rate shock scenario as of December 31, 2025 remained relatively stable year-over-year. At progressively higher interest rate levels, the marginal net interest income benefit is lower, as Citi assumes it will pass on a larger share of rate changes to depositors (i.e., higher betas), reducing Citi’s IRE sensitivity. At current rate levels Citi assumes it will be unable to pass on a larger share of initial rate declines to depositors, increasing Citi’s IRE sensitivity to a 100 bps downward shock. Currency-specific interest rate changes and balance sheet factors may drive quarter-to-quarter volatility in Citi’s estimated IRE for a 100 bps upward rate shock.
+
+In a 100 bps upward rate shock scenario, Citi expects that the approximate $2.6 billion initial negative impact to AOCI could potentially be offset in shareholders’ equity through the forecasted interest income and paydowns from Citi’s investment portfolio over a period of approximately 14 months.
+
+<div align='center'>99</div>
+
+{99}------------------------------------------------
+
+#### Scenario Analysis
+The following table presents the estimated impact to Citi’s net interest income and AOCI under eight different interest rate scenarios for the U.S. dollar and all other currencies as of December 31, 2025. The 100 bps and 200 bps downward rate scenarios potentially may be impacted by the low level of interest rates in several countries and the assumption that market interest rates, as well as rates paid to depositors and charged to borrowers, do not fall below zero (i.e., the “flooring assumption”). The interest rate scenarios are also impacted by convexity related to mortgage products and deposit pricing.
+
+These scenarios include the following:
+
+• a parallel shift involving changes to both short-term and long-term rates by an equal amount

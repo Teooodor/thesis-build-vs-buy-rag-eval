@@ -1,0 +1,13 @@
+[Company: Interactive Brokers Group, Inc. | Ticker: IBKR | Filing: 10-K]
+
+|                                                     |     | Financial Assets at Fair Value as of December 31, 2024 |     |       |     |         |     |    |     |         |     |   |     |       |     |       |
+|:----------------------------------------------------|:----|:-------------------------------------------------------|:----|------:|:----|:--------|:----|---:|:----|:--------|:----|:--|:----|:------|:----|------:|
+|                                                     |     | Level 1                                                |     |       |     | Level 2 |     |    |     | Level 3 |     |   |     | Total |     |       |
+|                                                     |     | -in millions                                           |     |       |     |         |     |    |     |         |     |   |     |       |     |       |
+| Securities segregated for regulatory purposes       |     |                                                        |     |       |     |         |     |    |     |         |     |   |     |       |     |       |
+| U.S. and foreign government securities              |     | $                                                      |     | 6,460 |     | $       |     |  — |     | $       |     | — |     | $     |     | 6,460 |
+| Municipal securities                                |     |                                                        |     |     — |     |         |     | 33 |     |         |     | — |     |       |     |    33 |
+| Total securities segregated for regulatory purposes |     |                                                        |     | 6,460 |     |         |     | 33 |     |         |     | — |     |       |     | 6,493 |
+| Financial instruments owned, at fair value          |     |                                                        |     |       |     |         |     |    |     |         |     |   |     |       |     |       |
+| Stocks                                              |     |                                                        |     | 1,763 |     |         |     |  — |     |         |     | — |     |       |     | 1,763 |
+| Options                                             |     |                                                        |     |    84 |     |         |     |  — |     |         |     | — |     |       |     |    84 |

@@ -1,0 +1,19 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+| CMRC           |     | Credit and Market Risk Committee                                  |     | OCC           |     | Office of the Comptroller of the Currency                          |
+| CODM           |     | Chief Operating Decision Maker                                    |     | OFAC          |     | Office of Foreign Assets Control                                   |
+| COSO           |     | Committee of Sponsoring Organizations of the Treadway Commission  |     | ORM           |     | Operational risk management                                        |
+| CC             |     | Credit Committee                                                  |     | OTC           |     | Over-the-counter                                                   |
+| CRD            |     | Charles River Development                                         |     | PCA           |     | Prompt corrective action                                           |
+| CRO            |     | Chief Risk Officer                                                |     | PCAOB         |     | Public Company Accounting Oversight Board                          |
+| CVA            |     | Credit valuation adjustment                                       |     | PD(1)         |     | Probability-of-default                                             |
+| DFAST          |     | Dodd-Frank Act Stress Test                                        |     | P&L           |     | Profit-and-loss                                                    |
+| Dodd-Frank Act |     | Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010 |     | RC            |     | Risk Committee                                                     |
+| DORA           |     | Digital Operational Resilience Act                                |     | RMBS          |     | Residential mortgage-backed securities                             |
+| E&A Committee  |     | Examining and Audit Committee                                     |     | RWA(1)        |     | Risk-weighted assets                                               |
+| ECB            |     | European Central Bank                                             |     | SA-CCR        |     | Standardized approach for counterparty credit risk                 |
+| EGRRCPA        |     | Economic Growth, Regulatory Relief, and Consumer Protection Act   |     | SaaS          |     | Software as a service                                              |
+| EPS            |     | Earnings per share                                                |     | SCB           |     | Stress Capital Buffer                                              |
+| ERC            |     | Enterprise Risk Committee                                         |     | SEC           |     | Securities and Exchange Commission                                 |
+| ERM            |     | Enterprise Risk Management                                        |     | SIFI          |     | Systemically important financial institutions                      |
+| ESG            |     | Environmental, social and governance                              |     | SLB           |     | Stress Leverage Buffer                                             |

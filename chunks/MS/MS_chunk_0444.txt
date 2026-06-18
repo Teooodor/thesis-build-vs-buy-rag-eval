@@ -1,0 +1,9 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| HTM securities                 |     |                      |         |     |            |    |     |            |        |     |       |         |
+| U.S. Treasury securities       |     |                      |  16,885 |     |            |  — |     |            |  1,082 |     |       |  15,803 |
+| U.S. agency securities2        |     |                      |  41,582 |     |            |  4 |     |            |  8,592 |     |       |  32,994 |
+| Agency CMBS                    |     |                      |   1,154 |     |            |  — |     |            |     88 |     |       |   1,066 |
+| Non-agency CMBS                |     |                      |   1,450 |     |            |  3 |     |            |    113 |     |       |   1,340 |
+| Total HTM securities           |     |                      |  61,071 |     |            |  7 |     |            |  9,875 |     |       |  51,203 |
+| Total investment securities    |     | $                    | 163,031 |     | $          | 96 |     | $          | 13,316 |     | $     | 149,811 |

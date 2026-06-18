@@ -1,0 +1,20 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+The following is a summary of income taxes paid for the year ended December 31, 2025 (in thousands):
+
+|                                             |     | Year Ended December 31, 2025 |         |
+|:--------------------------------------------|:----|:-----------------------------|--------:|
+| Federal                                     |     | $                            |  35,000 |
+| State and local                             |     |                              |         |
+| California                                  |     |                              |  19,465 |
+| Other state and local                       |     |                              |  31,869 |
+| Foreign                                     |     |                              |         |
+| United Kingdom                              |     |                              |  33,665 |
+| Other foreign                               |     |                              |   9,391 |
+| Total income taxes, net of amounts refunded |     | $                            | 129,390 |
+
+<div align='center'>134</div>
+
+{134}------------------------------------------------
+
+The tax effects of temporary differences and related deferred tax assets and liabilities were as follows (in thousands):

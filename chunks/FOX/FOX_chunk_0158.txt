@@ -1,0 +1,13 @@
+[Company: Fox Corp | Ticker: FOX | Filing: 10-K]
+
+|                                     |     | Fair value measurements 
+ As of June 30, 2024     |      |     |         |     |     |    |     |         |   |     |         |      |     |    |
+|:------------------------------------|:----|:------------------------|-----:|:----|:--------|----:|:----|:---|:----|:--------|:--|:----|:--------|-----:|:----|:---|
+|                                     |     | Total                   |      |     | Level 1 |     |     |    |     | Level 2 |   |     | Level 3 |      |     |    |
+|                                     |     | -in millions            |      |     |         |     |     |    |     |         |   |     |         |      |     |    |
+| Investments in equity securities    |     | $                       |  797 |     | $       | 797 |     | -a |     | $       | — |     | $       |    — |     |    |
+| Redeemable noncontrolling interests |     |                         | -242 |     |         |   — |     |    |     |         | — |     |         | -242 |     | -b |
+| Total                               |     | $                       |  555 |     | $       | 797 |     |    |     | $       | — |     | $       | -242 |     |    |
+
+| (a) |     | The investments categorized as Level 1 primarily represents an investment in equity securities of Flutter Entertainment plc (“Flutter”) with a readily determinable fair value.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| (b) |     | The Company utilizes both the market and income approach valuation techniques for its Level 3 fair value measures. Inputs to such measures could include observable market data obtained from independent sources such as broker quotes and recent market transactions for similar assets. It is the Company’s policy to maximize the use of observable inputs in the measurement of its Level 3 fair value measurements. To the extent observable inputs are not available, the Company utilizes unobservable inputs based upon the assumptions market participants would use in valuing the redeemable noncontrolling interests. Examples of utilized unobservable inputs are future cash flows and long-term growth rates. |

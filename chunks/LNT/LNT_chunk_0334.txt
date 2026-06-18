@@ -1,0 +1,15 @@
+[Company: ALLIANT ENERGY CORP | Ticker: LNT | Filing: 10-K]
+
+|                                          |     | Defined Benefit Pension Plans |      |     |      |      |     | OPEB Plans |      |     |      |      |
+| WPL                                      |     |                          2025 |      |     | 2024 |      |     |       2025 |      |     | 2024 |      |
+| Change in benefit obligation:            |     |                               |      |     |      |      |     |            |      |     |      |      |
+| Net benefit obligation at January 1      |     |                               | $365 |     |      | $381 |     |            |  $56 |     |      |  $61 |
+| Service cost                             |     |                               |    1 |     |      |    2 |     |            |    1 |     |      |    1 |
+| Interest cost                            |     |                               |   20 |     |      |   20 |     |            |    3 |     |      |    3 |
+| Plan participants’ contributions         |     |                               |    — |     |      |    — |     |            |    1 |     |      |    1 |
+| Actuarial (gain) loss                    |     |                               |    9 |     |      |   -8 |     |            |    2 |     |      |   -3 |
+| Gross benefits paid                      |     |                               |  -33 |     |      |  -30 |     |            |   -8 |     |      |   -7 |
+| Net benefit obligation at December 31    |     |                               |  362 |     |      |  365 |     |            |   55 |     |      |   56 |
+| Change in plan assets:                   |     |                               |      |     |      |      |     |            |      |     |      |      |
+| Fair value of plan assets at January 1   |     |                               |  303 |     |      |  306 |     |            |   13 |     |      |   14 |
+| Actual return on plan assets             |     |                               |   41 |     |      |   17 |     |            |    2 |     |      |    — |

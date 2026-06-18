@@ -1,0 +1,13 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+| Noncurrent Liabilities                          |     |                         |        |     |      |        |
+| Long-term debt                                  |     |                         |  5,622 |     |      |  5,612 |
+| Other noncurrent liabilities                    |     |                         |    151 |     |      |    141 |
+| Total noncurrent liabilities                    |     |                         |  5,773 |     |      |  5,753 |
+| Shareholders’ Equity                            |     |                         |        |     |      |        |
+| Mandatory convertible preferred stock           |     |                         |  1,579 |     |      |  1,579 |
+| Common stock                                    |     |                         | 39,168 |     |      | 39,086 |
+| Reinvested earnings                             |     |                         |   -650 |     |      | -2,966 |
+| Accumulated other comprehensive loss            |     |                         |    -32 |     |      |    -21 |
+| Total shareholders’ equity                      |     |                         | 40,065 |     |      | 37,678 |
+| TOTAL LIABILITIES AND EQUITY                    |     | $                       | 46,428 |     | $    | 43,888 |

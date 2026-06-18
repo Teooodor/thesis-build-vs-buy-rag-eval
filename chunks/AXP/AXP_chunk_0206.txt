@@ -1,0 +1,17 @@
+[Company: AMERICAN EXPRESS CO | Ticker: AXP | Filing: 10-K]
+
+Within the R&S Period, our models use past loss experience and current and future economic conditions to estimate the probability of default, exposure at default and expected recoveries to estimate net losses at default. A significant area of judgment relates to how we apply future Card Member payments to the reporting period balances when determining the exposure at default. The nature of revolving loan products inherently includes a relationship between future payments and spend behavior, which creates complexity in the application of how future payments are either partially or entirely attributable to the existing balance at the end of the reporting period. Using historical customer behavior and other factors, we have assumed that future payments are first allocated to interest and fees associated with the reporting period balance and future spend. We then allocate a portion of the payment to the estimated higher minimum payment amount due because of any future spend. Any remaining portion of the future payment is then allocated to the remaining reporting period balance.
+
+CECL requires that the R&S Period include an assumption about current and future economic conditions. We incorporate multiple macroeconomic scenarios provided to us by an independent third party. The estimated credit losses calculated from each macroeconomic scenario are reviewed each period and weighted to reflect management’s judgment about uncertainty surrounding these scenarios. These macroeconomic scenarios contain certain variables, including unemployment rates and real GDP, that are significant to our models.
+
+<div align='center'>77</div>
+
+{80}------------------------------------------------
+
+Table of Contents
+
+Macroeconomic Sensitivity
+
+To demonstrate the sensitivity of estimated credit losses to the macroeconomic scenarios, we compared our modeled estimates under a baseline scenario to that under a pessimistic downside scenario. As of December 31, 2025, for every 10 percentage points change in weighting from the baseline scenario to the pessimistic downside scenario, the estimated credit losses increased by approximately $220 million.
+
+The modeled estimates under these scenarios were influenced by the duration, severity and timing of changes in economic variables within each scenario and these macroeconomic scenarios, under different conditions or using different assumptions, could result in significantly different estimated credit losses. It is difficult to estimate how potential changes in specific factors might affect the estimated credit losses, and current results may not be indicative of the potential future impact of macroeconomic forecast changes.

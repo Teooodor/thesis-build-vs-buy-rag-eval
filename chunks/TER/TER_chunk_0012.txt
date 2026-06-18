@@ -1,0 +1,13 @@
+[Company: TERADYNE, INC | Ticker: TER | Filing: 10-K]
+
+Our ETS platform is used by semiconductor manufacturers and assembly and test subcontractors, primarily in the analog/mixed signal markets that cover cost sensitive applications. Our proprietary SmartPintechnology enables high efficiency multi-site testing on an individual test system permitting greater test throughput. Semiconductors tested by ETS platform systems are incorporated into a wide range of products in historically high-growth markets including mobile devices, automotive electronics, computer peripherals, data center platforms, and notebook and desktop computers. The Eagle platform includes the ETS-88 which is a high performance multi-site production test system designed to test a wide variety of high volume power and precision devices including Silicon Carbide (“SiC”) and Gallium Nitride (“GaN”) power devices used in vehicle electrification and data center power delivery and conversion. The ETS-800, a high performance multi-site production test system, is used to test high complexity power devices in automotive, industrial and consumer applications.
+
+The Integrated System Test group is comprised of our system level test (“SLT”) testers and our HDD and SSD testers. Our SLT testers for the semiconductor production market are used to test devices following wafer and package test. SLT testers address customer requirements related to factory density, throughput and thermal performance. HDD products address the high throughput and automated manufacturing test requirements of hard disk drive and semiconductor manufacturers. Our HDD products address the client and enterprise storage markets. The client market is driven by the needs of desktop, laptop, and external HDD storage products. The enterprise market is driven by the needs of data centers and cloud storage.
+
+Robotics
+
+Our Robotics segment is comprised of two product lines, our cobot arms under Universal Robots branding and our autonomous mobile robots under Mobile Industrial Robots branding.
+
+Since introducing the world's first commercially viable cobot in 2008, Teradyne Robotics has sold over 110,000 cobots worldwide and has developed a product portfolio reflecting a range of reaches and payloads. All models, including the UR8 Long, UR15, UR18, UR20, UR30, UR3e, UR7e, UR12e, and UR16e are built to withstand a wide range of industrial environments, and can be easily integrated into existing production setups, providing a number of game-changing benefits:
+
+Straightforward programming – UR's intuitive software, PolyScope, enables users to program a cobot easily and have an application up and running within a few hours.

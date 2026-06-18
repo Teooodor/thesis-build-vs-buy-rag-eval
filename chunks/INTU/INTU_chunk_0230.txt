@@ -1,0 +1,18 @@
+[Company: INTUIT INC. | Ticker: INTU | Filing: 10-K]
+
+We estimate the fair value of stock options granted using a lattice binomial model and a multiple option award approach. Our stock options have various restrictions, including vesting provisions and restrictions on transfer, and are often exercised prior to their contractual maturity. We believe that lattice binomial models are more capable of incorporating the features of our stock options than closed-form models such as the Black Scholes model. The use of a lattice binomial model requires the use of extensive actual employee exercise behavior and a number of complex assumptions, including the expected volatility of our stock price over the term of the options, risk-free interest rates, and expected dividends. We amortize the fair value of options on a straight-line basis over the requisite service periods of the awards, which are generally the vesting periods.
+
+#### 88IntuitFiscal 2025 Form 10-K
+{88}------------------------------------------------
+
+Table of Contents
+
+Expected Term . The expected term of options granted represents the period of time that they are expected to be outstanding and is a derived output of the lattice binomial model. The expected term of stock options is impacted by all of the underlying assumptions and calibration of our model. The lattice binomial model assumes that option exercise behavior is a function of the option’s remaining life and the extent to which the market price of our common stock exceeds the option exercise price. The lattice binomial model estimates the probability of exercise as a function of these two variables based on the history of exercises and cancellations on all past option grants made by us.
+
+Expected Volatility . We estimate the volatility of our common stock at the date of grant based on the implied volatility of one-year publicly traded options on our common stock. Our decision to use implied volatility was based on the availability of actively traded options on our common stock and our assessment that implied volatility is more representative of future stock price trends than historical volatility.
+
+Risk-Free Interest Rate . We base the risk-free interest rate that we use in our option valuation model on the implied yield in effect at the time of option grant on constant maturity U.S. Treasury issues with equivalent remaining terms.
+
+Dividends . We use an annualized expected dividend yield in our option valuation model. We paid quarterly cash dividends during all years presented and currently expect to continue to pay cash dividends in the future.
+
+Forfeitures . We adjust share-based compensation expense for actual forfeitures as they occur.

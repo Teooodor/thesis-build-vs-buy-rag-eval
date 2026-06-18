@@ -1,0 +1,16 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+{123}------------------------------------------------
+
+### FORD MOTOR COMPANY AND SUBSIDIARIES
+
+### NOTES TO THE FINANCIAL STATEMENTS
+NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Alternative Assets. Hedge funds generally hold liquid and readily-priced securities, such as public equities, exchange-traded derivatives, and corporate bonds. Private equity and real estate investments are less liquid. External investment managers typically report valuations reflecting initial cost or updated appraisals, which are adjusted for cash flows, and realized and unrealized gains/losses. All alternative assets are valued at the most recent NAV (which may not coincide with our balance sheet date) provided by the investment sponsor or third-party administrator, as they do not have readily available market quotations. The NAV will be adjusted for cash flows (additional investments or contributions and distributions) through year end. We may make further adjustments for any known substantive valuation changes not reflected in the NAV.
+
+We may hold annuity contracts within some of our non-U.S. pension plans (see Note 16). The contract valuation method is applied for markets where we have purchased annuity contracts from an insurer as a plan asset. We measure the fair value of the insurance asset by projecting expected future cash flows from the contract and discounting them to present value based on current market rates. The assumptions used to project expected future cash flows are based on actuarial estimates. We include all annuity contracts within Level 3 of the hierarchy.
+
+Finance Receivables. We measure finance receivables at fair value using internal valuation models (see Note 10). These models project future cash flows of financing contracts based on scheduled contract payments (including principal and interest) and assumptions regarding expected credit losses and pre-payment speed. The projected cash flows are discounted to present value at current rates that incorporate present yield curve and credit spread assumptions. The fair value of finance receivables is categorized within Level 3 of the hierarchy.
+
+On a nonrecurring basis, we also measure at fair value retail contracts 120days past due or deemed to be uncollectible and individual dealer loans probable of foreclosure. We use the fair value of collateral, adjusted for estimated costs to sell, to determine the fair value of these receivables. The collateral for a retail financing or wholesale receivable is the vehicle financed and for dealer loans is real estate or other property.

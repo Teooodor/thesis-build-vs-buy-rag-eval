@@ -1,0 +1,16 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| PSO                                      |     |       |     |       |     |                     |     |                |       |     |                            |
+| Plant Name                               |     | Units |     | State |     | Fuel Type           |     | Net Maximum    
+ Capacity (MWs) |       |     |                 Year Plant 
+ or First Unit Commissioned |
+| Comanche                                 |     |     3 |     | OK    |     | Natural Gas         |     |                |   228 |     |                       1973 |
+| Green Country                            |     |     3 |     | OK    |     | Natural Gas         |     |                |   904 |     |                       2002 |
+| Northeastern, Unit 1                     |     |     3 |     | OK    |     | Natural Gas         |     |                |   470 |     |                       1961 |
+| Riverside, Units 3 and 4                 |     |     2 |     | OK    |     | Natural Gas         |     |                |   160 |     |                       2008 |
+| Southwestern, Units 4 and 5              |     |     2 |     | OK    |     | Natural Gas         |     |                |   166 |     |                       2008 |
+| Weleetka                                 |     |     2 |     | OK    |     | Natural Gas         |     |                |    90 |     |                       1975 |
+| Northeastern, Unit 3 (a)                 |     |     1 |     | OK    |     | Steam - Coal        |     |                |   472 |     |                       1979 |
+| Northeastern, Unit 2                     |     |     1 |     | OK    |     | Steam - Natural Gas |     |                |   435 |     |                       1961 |
+| Riverside, Units 1 and 2                 |     |     2 |     | OK    |     | Steam - Natural Gas |     |                |   879 |     |                       1974 |
+| Southwestern, Units 1, 2 and 3           |     |     3 |     | OK    |     | Steam - Natural Gas |     |                |   446 |     |                       1952 |

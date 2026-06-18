@@ -1,0 +1,22 @@
+[Company: CSX CORP | Ticker: CSX | Filing: 10-K]
+
+{95}------------------------------------------------
+
+### CSX CORPORATION
+
+# PART II
+
+## Item 8. Financial Statements and Supplementary Data
+NOTE 10. Debt and Credit Agreements, continued
+
+Gains and losses resulting from changes in fair value of the interest rate swaps offset changes in the fair value of the hedged portion of the underlying debt with no gain or loss recognized due to hedge ineffectiveness. The difference in the net fixed-to-float interest settlement on the derivatives is recognized in interest expense and is summarized as follows.
+
+|                                             | (Dollars in Millions) |   | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------------------------------------|:----------------------|:--|-----:|:----|:--|-----:|:----|:--|-----:|
+| Interest Expense Impact (Increase) Decrease |                       | $ |  -21 |     | $ |  -31 |     | $ |  -28 |
+
+Cash Flow Hedges
+
+The Company had forward starting interest rate swaps, classified as cash flow hedges, that had an aggregate notional value of $ 500million at inception. These swaps were effected to hedge the benchmark interest rate associated with future interest payments related to the anticipated refinancing of $ 850million of 3.25% notes due in 2027. In accordance with the Derivatives and Hedging Topic in the ASC, the Company has designated these swaps as cash flow hedges. Under the terms of the Adjustable Interest Rate (LIBOR) Act, the reference rate on the swaps were automatically replaced with daily compounded SOFR plus the fallback spread on July 1, 2023, the LIBOR replacement date.
+
+The Company executed settlements of $ 114million and $ 226million of the aggregate $ 500million notional value of cash flow hedges in 2024 and 2023, respectively. These settlements resulted in CSX receiving cash payments of $ 52million in 2024 and $ 95million in 2023, which are included in other operating activities on the consolidated cash flow statement. A partial settlement also took place in 2022. As of December 31, 2025, and December 31, 2024, nounsettled aggregate notional value of these swaps remained and there was no related asset or liability.

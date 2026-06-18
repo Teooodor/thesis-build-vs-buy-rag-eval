@@ -1,0 +1,19 @@
+[Company: REGIONS FINANCIAL CORP | Ticker: RF | Filing: 10-K]
+
+Commercial mortgage banking through non-DUS agency programs
+
+The fair value of commercial MSRs through non-DUS agency programs is calculated using various assumptions including future cash flows, market discount rates, expected prepayment rates, servicing costs and other factors. A significant change in prepayments of mortgages in this servicing portfolio could result in significant changes in the valuation adjustments, thus creating potential volatility in the carrying amount of these commercial MSRs. Commercial mortgages commonly have protection against prepayments in the forms of lockout periods and prepayment penalty features, which reduce the likelihood of prepayment. The Company compares fair value estimates and assumptions to observable market data where available, and also considers recent market activity and actual portfolio experience. Regions assumes a loss share guarantee associated with loans sold to Fannie Mae. See Note 1 for additional information. Also see Note 23 for additional information related to the guarantee.
+
+The table below presents an analysis of commercial MSRs through non-DUS agency programs under the fair value measurement method for the years ended December 31:
+
+|                                                              |     | 2025          
+ (In millions) |     |     | 2024 |     |    |     | 2023 |     |   |
+|:-------------------------------------------------------------|:----|:--------------|----:|:----|:-----|----:|---:|:----|:-----|----:|--:|
+| Carrying value, beginning of year                            |     | $             |  97 |     | $    |  81 |    |     | $    |  78 |   |
+| Additions                                                    |     |               |  12 |     |      |     | 23 |     |      |     | 5 |
+| Increase (decrease) in fair value(1):                        |     |               |     |     |      |     |    |     |      |     |   |
+| Due to change in valuation inputs or assumptions             |     |               |   2 |     |      |   9 |    |     |      |  13 |   |
+| Economic amortization associated with borrower repayments(2) |     |               | -18 |     |      | -16 |    |     |      | -15 |   |
+| Carrying value, end of year                                  |     | $             |  93 |     | $    |  97 |    |     | $    |  81 |   |
+
+_____

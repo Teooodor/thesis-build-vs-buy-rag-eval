@@ -1,0 +1,13 @@
+[Company: TRACTOR SUPPLY CO /DE/ | Ticker: TSCO | Filing: 10-K]
+
+Performance-Based Restricted Share Units
+
+We issue performance-based restricted share units to senior executives that represent shares potentially issuable in the future, subject to the achievement of specified performance goals. The performance metrics for the units are growth in net sales and growth in earnings per diluted share over a specified performance period. The performance metrics for the performance-based restricted share units also include a relative total shareholder return (“TSR”) modifier such that the actual number of shares that vest at the end of the respective three-year period is determined based on the Company's TSR performance relative to the constituents of the S&P 500 as well as the level of achievement of the performance goals. If the performance targets are achieved, the performance-based restricted share units will be issued based on the achievement level, inclusive of the relative TSR modifier and the grant date fair value, and will cliff vest in full on the third anniversary of the date of the grant. The fair value of the performance-based restricted share units is estimated using a Monte Carlo simulation model on the grant date. Key assumptions used in the Monte Carlo simulation for the performance shares with a TSR modifier granted during fiscal 2025 and during fiscal 2024 are presented below:
+
+|                           |     | Fiscal Year |       |   |     |      |       |   |
+| Assumption                |     |        2025 |       |   |     | 2024 |       |   |
+| Expected volatility       |     |             | 28.47 | % |     |      | 28.32 | % |
+| Risk-free interest rate   |     |             |  4.14 | % |     |      |  4.06 | % |
+| Compounded dividend yield |     |             |  1.59 | % |     |      |  1.95 | % |
+
+A summary of performance-based restricted share unit activity is presented below:

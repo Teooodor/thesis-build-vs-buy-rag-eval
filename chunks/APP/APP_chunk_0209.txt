@@ -1,0 +1,21 @@
+[Company: AppLovin Corp | Ticker: APP | Filing: 10-K]
+
+| Deferred tax assets:                |     | As of December 31, 
+ 2025               |          |     | 2024 |         |
+|:------------------------------------|:----|:-------------------|---------:|:----|:-----|--------:|
+| Accrued expenses and reserves       |     | $                  |   20,525 |     | $    |  11,975 |
+| Stock-based compensation            |     |                    |   26,849 |     |      |  10,063 |
+| Tax credit carryforwards            |     |                    |  103,416 |     |      |  99,314 |
+| Net operating loss                  |     |                    |   25,735 |     |      |  38,354 |
+| Depreciation and amortization       |     |                    |    5,350 |     |      |   2,382 |
+| Operating lease liability           |     |                    |    4,967 |     |      |  10,437 |
+| Foreign tax deduction               |     |                    |    3,904 |     |      |   1,900 |
+| Capital loss                        |     |                    |  222,425 |     |      |  18,075 |
+| Capitalized R&D expenses            |     |                    |  250,493 |     |      | 260,308 |
+| Valuation allowance                 |     |                    | -291,382 |     |      | -75,690 |
+| Total deferred tax assets           |     |                    |  372,282 |     |      | 377,118 |
+| Deferred tax liabilities:           |     |                    |          |     |      |         |
+| Identified intangibles              |     |                    | -105,314 |     |      | -98,933 |
+| Other comprehensive income (loss)   |     |                    |   -6,888 |     |      |  37,811 |
+| Operating lease right-of-use assets |     |                    |   -4,362 |     |      |  -8,144 |
+| Other                               |     |                    |   -3,371 |     |      |  -5,025 |

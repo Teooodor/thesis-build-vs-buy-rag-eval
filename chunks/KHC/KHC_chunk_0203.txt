@@ -1,0 +1,25 @@
+[Company: Kraft Heinz Co | Ticker: KHC | Filing: 10-K]
+
+Deferred Income Tax Assets and Liabilities:
+
+The tax effects of temporary differences and carryforwards that gave rise to deferred income tax assets and liabilities consisted of the following (in millions):
+
+|                                     |     |   | December 27, 2025 |     |   | December 28, 2024 |
+|:------------------------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Deferred income tax liabilities:    |     |   |                   |     |   |                   |
+| Intangible assets                   |     | $ |             8,697 |     | $ |             9,310 |
+| Property, plant and equipment, net  |     |   |               768 |     |   |               673 |
+| Right-of-use assets                 |     |   |               101 |     |   |               104 |
+| Other                               |     |   |               344 |     |   |               400 |
+| Deferred income tax liabilities     |     |   |             9,910 |     |   |            10,487 |
+| Deferred income tax assets:         |     |   |                   |     |   |                   |
+| Intangible assets                   |     |   |            -3,171 |     |   |            -2,959 |
+| Deferred income                     |     |   |              -317 |     |   |              -328 |
+| Loss carryforwards                  |     |   |              -317 |     |   |              -277 |
+| Lease liabilities                   |     |   |              -109 |     |   |              -114 |
+| Other                               |     |   |              -545 |     |   |              -441 |
+| Deferred income tax assets          |     |   |            -4,459 |     |   |            -4,119 |
+| Valuation allowance                 |     |   |               932 |     |   |               851 |
+| Net deferred income tax liabilities |     | $ |             6,383 |     | $ |             7,219 |
+
+The decrease in net deferred income tax liabilities from December 28, 2024 to December 27, 2025 was primarily driven by a reduction of $ 625million due to the impairment of intangible assets.

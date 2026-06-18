@@ -1,0 +1,9 @@
+[Company: Apple Inc. | Ticker: AAPL | Filing: 10-K]
+
+| Level 2(1):                               |     |          |         |     |            |     |     |            |        |     |       |         |     |             |        |     |            |        |     |             |        |
+| U.S. Treasury securities                  |     |          |  16,150 |     |            |  45 |     |            |   -516 |     |       |  15,679 |     |             |    212 |     |            |  4,087 |     |             | 11,380 |
+| U.S. agency securities                    |     |          |   5,431 |     |            |   — |     |            |   -272 |     |       |   5,159 |     |             |    155 |     |            |    703 |     |             |  4,301 |
+| Non-U.S. government securities            |     |          |  17,959 |     |            |  93 |     |            |   -484 |     |       |  17,568 |     |             |  1,158 |     |            | 10,810 |     |             |  5,600 |
+| Certificates of deposit and time deposits |     |          |     873 |     |            |   — |     |            |      — |     |       |     873 |     |             |    387 |     |            |    478 |     |             |      8 |
+| Commercial paper                          |     |          |   1,066 |     |            |   — |     |            |      — |     |       |   1,066 |     |             |     28 |     |            |  1,038 |     |             |      — |
+| Corporate debt securities                 |     |          |  65,622 |     |            | 270 |     |            | -1,953 |     |       |  63,939 |     |             |     26 |     |            | 16,027 |     |             | 47,886 |

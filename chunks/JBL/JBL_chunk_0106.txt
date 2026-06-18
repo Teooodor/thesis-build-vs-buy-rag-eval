@@ -1,0 +1,17 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+<div align='center'>46</div>
+
+{49}------------------------------------------------
+
+|                                                          |     | Payments due by period (in millions) 
+ Total                                |       |     | Less than 1 
+ year        |       |     | 1-3 years |       |     | 3-5 years |       |     | After 5 years |     |
+|:---------------------------------------------------------|:----|:-------------------------------------|------:|:----|:------------|------:|:----|:----------|------:|:----|:----------|------:|:----|:--------------|----:|
+| Notes payable and long-term debt                         |     | $                                    | 2,885 |     | $           |   499 |     | $         |   996 |     | $         |   795 |     | $             | 595 |
+| Future interest on notes payable and long-term debt(1)   |     |                                      |   322 |     |             |    99 |     |           |   148 |     |           |    68 |     |               |   7 |
+| Operating lease obligations(2)                           |     |                                      |   594 |     |             |   112 |     |           |   165 |     |           |   118 |     |               | 199 |
+| Finance lease obligations(2)(3)(4)                       |     |                                      |   422 |     |             |   208 |     |           |    65 |     |           |    30 |     |               | 119 |
+| Non-cancelable purchase order obligations(5)             |     |                                      |   625 |     |             |   313 |     |           |   254 |     |           |    58 |     |               |   — |
+| Pension and postretirement contributions and payments(6) |     |                                      |    68 |     |             |    32 |     |           |     6 |     |           |     7 |     |               |  23 |
+| Total contractual obligations(7)                         |     | $                                    | 4,916 |     | $           | 1,263 |     | $         | 1,634 |     | $         | 1,076 |     | $             | 943 |

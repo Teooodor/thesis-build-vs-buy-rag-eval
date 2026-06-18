@@ -1,0 +1,17 @@
+[Company: CHEVRON CORP | Ticker: CVX | Filing: 10-K]
+
+2 Volatility rate is based on historical stock prices over an appropriate period, generally equal to the expected term.
+
+A summary of option activity during 2025 is presented below:
+
+|                                  |     |        | Shares (Thousands) |     |   |        | Weighted-Average 
+ Exercise Price   |     | Averaged Remaining Contractual Term (Years) |     |   |     | Aggregate Intrinsic Value |
+|:---------------------------------|:----|-------:|:-------------------|:----|:--|-------:|:-----------------|:----|--------------------------------------------:|:----|:--|----:|:--------------------------|
+| Outstanding at January 1, 2025   |     | 23,168 |                    |     | $ | 122.62 |                  |     |                                             |     |   |     |                           |
+| Granted                          |     |  3,879 |                    |     | $ | 130.05 |                  |     |                                             |     |   |     |                           |
+| Exercised                        |     | -3,801 |                    |     | $ |  98.52 |                  |     |                                             |     |   |     |                           |
+| Forfeited                        |     | -1,082 |                    |     | $ | 209.13 |                  |     |                                             |     |   |     |                           |
+| Outstanding at December 31, 2025 |     | 22,164 |                    |     | $ | 123.78 |                  |     |                                        5.10 |     | $ | 704 |                           |
+| Exercisable at December 31, 2025 |     | 18,050 |                    |     | $ | 116.44 |                  |     |                                        4.32 |     | $ | 703 |                           |
+
+The total intrinsic value (i.e., the difference between the exercise price and the market price) of options exercised during 2025, 2024 and 2023 was $ 227, $ 190and $ 167, respectively. During this period, the company continued its practice of issuing treasury shares upon exercise of these awards.

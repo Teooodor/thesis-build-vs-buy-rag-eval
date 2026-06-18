@@ -1,0 +1,18 @@
+[Company: MCDONALDS CORP | Ticker: MCD | Filing: 10-K]
+
+| In millions                                          |     | 'December 31,2025 |     |   |        |     |   |        | 2024 |
+|:-----------------------------------------------------|:----|:------------------|:----|:--|-------:|:----|:--|-------:|:-----|
+| Lease right-of-use asset                             |     |                   |     | $ |  3,533 |     | $ |  3,213 |      |
+| Property and equipment                               |     |                   |     |   |  1,588 |     |   |  1,568 |      |
+| Intangible assets                                    |     |                   |     |   |     91 |     |   |    187 |      |
+| Other                                                |     |                   |     |   |     25 |     |   |    437 |      |
+| Total deferred tax liabilities                       |     |                   |     |   |  5,237 |     |   |  5,405 |      |
+| Lease liability                                      |     |                   |     |   | -3,615 |     |   | -3,292 |      |
+| Intangible assets                                    |     |                   |     |   | -3,582 |     |   | -3,495 |      |
+| Property and equipment                               |     |                   |     |   |   -488 |     |   |   -469 |      |
+| Deferred foreign tax credits                         |     |                   |     |   |    -69 |     |   |    -50 |      |
+| Employee benefit plans                               |     |                   |     |   |   -168 |     |   |   -168 |      |
+| Deferred revenue                                     |     |                   |     |   |   -141 |     |   |   -113 |      |
+| Operating loss carryforwards                         |     |                   |     |   |   -197 |     |   |   -195 |      |
+| Other                                                |     |                   |     |   |   -155 |     |   |   -170 |      |
+| Total deferred tax assets before valuation allowance |     |                   |     |   | -8,415 |     |   | -7,951 |      |

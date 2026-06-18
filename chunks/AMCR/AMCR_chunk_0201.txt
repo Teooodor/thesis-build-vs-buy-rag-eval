@@ -1,0 +1,27 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+Supplemental balance sheet information related to leases:
+
+| ($ in millions)                          
+ Assets                                   |     | Balance Sheet Location               |     | June 30, 
+ 2025     |       |     | 2024 |     |
+|:-----------------------------------------|:----|:-------------------------------------|:----|:---------|------:|:----|:-----|----:|
+| Operating lease right-of-use assets, net |     | Operating lease assets               |     | $        | 1,116 |     | $    | 567 |
+| Finance lease assets, net (1)            |     | Property, plant, and equipment, net  |     |          |    75 |     |      |  57 |
+| Total lease assets, net                  |     |                                      |     | $        | 1,191 |     | $    | 624 |
+| Liabilities                              |     |                                      |     |          |       |     |      |     |
+| Operating leases:                        |     |                                      |     |          |       |     |      |     |
+| Current operating lease liabilities      |     | Other current liabilities            |     | $        |   240 |     | $    | 114 |
+| Non-current operating lease liabilities  |     | Operating lease liabilities          |     |          |   910 |     |      | 488 |
+| Finance leases:                          |     |                                      |     |          |       |     |      |     |
+| Current finance lease liabilities        |     | Current portion of long-term debt    |     |          |    15 |     |      |  11 |
+| Non-current finance lease liabilities    |     | Long-term debt, less current portion |     |          |    41 |     |      |  32 |
+| Total lease liabilities                  |     |                                      |     | $        | 1,206 |     | $    | 645 |
+
+(1) Finance lease assets are recorded net of accumulated amortization of $ 15million and $ 11million as of June 30, 2025 and 2024, respectively.
+
+<div align='center'>95</div>
+
+{95}------------------------------------------------
+
+Supplemental cash flow information related to leases:

@@ -1,0 +1,19 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+Average Annual Percentage Payout
+
+The following is supplementary information about average historical claims duration at December 31, 2025:
+
+|                   |     | Average Annual Percentage Payout of Incurred Claims by Age, Net of Reinsurance |     |       |     |      |     |      |     |      |     |      |     |      |     |      |     |      |     |      |
+| Years             |     |                                                                              1 |     |     2 |     |    3 |     |    4 |     |    5 |     |    6 |     |    7 |     |    8 |     |    9 |     |   10 |
+| Protection Health |     |                                                                          83.5% |     | 13.5% |     | 1.1% |     | 0.5% |     | 0.5% |     | 0.2% |     | 0.5% |     | 0.2% |     | 0.2% |     | 0.3% |
+
+Significant Methodologies and Assumptions
+
+The Latin America segment establishes liabilities for unpaid losses, which are equal to the accumulation of unpaid reported claims, plus an estimate for IBNR claims.
+
+In general terms, for both the Protection Life and Protection Health products, the methodology for IBNR is the Bornhuetter-Ferguson Method, with factors derived by examining the experience of historical claims. In the more recent incurral months, the credibility is higher on expected loss ratios and lower on claims calculated using the experience-derived factors. The credibility grows for the factors as incurral months become older.
+
+For Protection Health products, claim duration can be very long due to the multiple incidences that may occur over time for a single claim. Depending on the characteristics of the product, the number of claims reported per year may or may not be based on the original claim occurrence date for each individual claim. For Protection Life products, claims are based upon individual death claims.
+
+The assumptions used in calculating the unpaid claims and claim adjustment expenses for Protection Life and Protection Health are updated annually to reflect emerging trends in claim experience.

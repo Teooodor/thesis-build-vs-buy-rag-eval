@@ -1,0 +1,24 @@
+[Company: Bunge Global SA | Ticker: BG | Filing: 10-K]
+
+| (US$ in millions)                               
+ Deferred income tax assets:                     |     | December 31, 
+ 2025         |       |     | 2024 |       |
+|:------------------------------------------------|:----|:-------------|------:|:----|:-----|------:|
+| Net operating loss carryforwards                |     | $            |   746 |     | $    |   548 |
+| Operating lease obligations                     |     |              |   277 |     |      |   124 |
+| Employee benefits                               |     |              |    73 |     |      |    58 |
+| Tax credit carryforwards                        |     |              |   471 |     |      |   410 |
+| Interest deduction carryforwards                |     |              |   298 |     |      |   119 |
+| Accrued expenses and other                      |     |              |   219 |     |      |   140 |
+| Total deferred tax assets                       |     |              | 2,084 |     |      | 1,399 |
+| Less valuation allowances                       |     |              |  -890 |     |      |  -595 |
+| Deferred tax assets, net of valuation allowance |     |              | 1,194 |     |      |   804 |
+| Deferred income tax liabilities:                |     |              |       |     |      |       |
+| Property, plant and equipment                   |     |              |   874 |     |      |   317 |
+| Inventories                                     |     |              |     3 |     |      |     1 |
+| Operating lease assets                          |     |              |   282 |     |      |   123 |
+| Undistributed earnings of affiliates            |     |              |    19 |     |      |     — |
+| Investments                                     |     |              |    51 |     |      |    18 |
+| Intangibles                                     |     |              |    63 |     |      |    79 |
+| Total deferred tax liabilities                  |     |              | 1,292 |     |      |   538 |
+| Net deferred tax (liabilities) assets           |     | $            |   -98 |     | $    |   266 |

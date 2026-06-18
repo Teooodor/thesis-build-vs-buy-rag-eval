@@ -1,0 +1,9 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+We place great importance on securely storing crypto assets we custody and keeping them bankruptcy remote from our general creditors, and in June 2022 we updated our Retail User Agreement to clarify the applicability of Uniform Commercial Code (“UCC”) Article 8 to custodied crypto assets – the same legal protection that our institutional custody and prime broker clients also rely upon. UCC Article 8 provides that financial assets held by Coinbase are not property of Coinbase and not subject to the claims of its general creditors. In light of UCC Article 8, we believe that a court would not treat custodied crypto assets as part of our general estate; however, due to the novelty of crypto assets, courts have not yet considered this type of treatment for custodied crypto assets. Our MiCA-authorized entity in the E.U. securely stores client assets in dedicated, segregated custody vaults with separate books-and-records
+
+<div align='center'>42</div>
+
+{43}------------------------------------------------
+
+from Coinbase’s own and other client funds, and uses tightly controlled settlement flows to preserve access to global liquidity and fast execution.

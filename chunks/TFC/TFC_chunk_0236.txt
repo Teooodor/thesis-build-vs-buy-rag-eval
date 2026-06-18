@@ -1,0 +1,12 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+#### Market Risk - Interest Rate
+As a financial institution, Truist is exposed to interest rate risk from assets, liabilities, and off-balance sheet positions. Truist primarily monitors this risk through two measurement types, (i) NII at risk and (ii) economic value of equity. Truist manages this interest rate risk with securities, derivatives, and broader asset liability management activities. Truist uses derivatives to hedge interest income variability of floating rate loans and to hedge valuation changes of long-term debt and investment securities.
+
+76 Truist Financial Corporation
+
+{79}------------------------------------------------
+
+Corporate Treasury is responsible for the management of Truist’s IRR position as part of an integrated balance sheet management strategy. The TMRO team within the RMO monitors Corporate Treasury’s execution of these responsibilities. The ALCO and the BRC approve the policies governing interest rate management and, along with the ERC, receive periodic updates. IRR measurement is reported monthly through the ALCO. Monthly IRR reporting includes exposure and historical trends relative to risk limit scenarios, impacts to a wide range of rate scenarios, and sensitivity tests of key assumptions. IRR reporting is provided to the BRC quarterly.
+
+IRR measurement is influenced by data, assumptions, and models. Due to their high sensitivity to market rates, mortgage (loan and security) prepayments leverage an industry model that results in varying prepayment speeds across rate scenarios. Prepayments for non-mortgage loans leverage a mix of dynamic models (varying results based on market rates) and static prepayment assumptions based on historical experience. Our analysis incorporates dynamic client deposit balance levels, the mix across product types, and deposit rate paid across alternate rate scenarios based on modeled changes in client and bank behavior. The use of dynamic deposit balance models results in rotation to higher cost funding products (e.g., CDs) when market rates increase and to lower cost funding products (e.g., non-maturity deposits) when market rates decrease. The use of dynamic rate paid models results in varying deposit betas based on the timing and conditions within market rate cycles.

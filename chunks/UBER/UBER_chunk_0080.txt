@@ -1,0 +1,13 @@
+[Company: Uber Technologies, Inc | Ticker: UBER | Filing: 10-K]
+
+<div align='center'>28</div>
+
+{30}------------------------------------------------
+
+advertisements may be adversely affected, which could decrease the effectiveness of our advertising, and increase our costs to acquire and engage users on our platform. We rely upon certain third parties to provide software for our products and offerings, including Google Maps for the mapping function that is critical to the functionality of our platform. We do not believe that an alternative mapping solution exists that can provide the global functionality that we require to offer our platform in all of the markets in which we operate. We do not control all mapping functions employed by our platform or Drivers using our platform, and it is possible that such mapping functions may not be reliable. If such third parties cease to provide access to the third-party software that we and Drivers use, do not provide access to such software on terms that we believe to be attractive or reasonable, or do not provide us with the most current version of such software, we may be required to seek comparable software from other sources, which may be more expensive or inferior, or may not be available at all, any of which would adversely affect our business.
+
+Our business depends upon the interoperability of our platform across devices, operating systems, and third-party applications that we do not control.
+
+One of the most important features of our platform is its broad interoperability with a range of devices, operating systems, and third-party applications. Our platform is accessible from the web and from devices running various operating systems such as iOS and Android. We depend on the accessibility of our platform across these third-party operating systems and applications that we do not control. Moreover, third-party services and products are constantly evolving, and we may not be able to modify our platform to assure its compatibility with that of other third parties following development changes. The loss of interoperability, whether due to actions of third parties or otherwise, could adversely affect our business.
+
+We rely on third parties for elements of the payment processing infrastructure underlying our platform. If these third-party elements become unavailable or unavailable on favorable terms, our business could be adversely affected.

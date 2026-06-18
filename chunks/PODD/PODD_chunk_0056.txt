@@ -1,0 +1,23 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+## Item 1B. Unresolved Staff Comments
+None.
+
+## Item 1C. Cybersecurity
+Risk Management and Strategy
+
+Like other companies, we currently operate in an environment characterized by increasing global cybersecurity vulnerabilities and threats. Accordingly, we have invested in people, processes, and technology aimed at identifying, assessing, and responding to cybersecurity threats. We take a holistic, layered approach to cybersecurity, with a strategy focused on prevention, detection, and mitigation. Our cybersecurity team assesses, monitors, and manages cybersecurity risk through a combination of technical, physical, and administrative controls. These controls include the implementing of cybersecurity policies, procedures, and strategies designed to prevent cybersecurity incidents to the extent feasible and to enhance the resilience of our systems to minimize business impact should a cybersecurity incident occur. We maintain a cybersecurity risk register, and cybersecurity team leaders meet monthly to discuss and prioritize cybersecurity threats, review risk assessments, and monitor progress on remediation activities. We leverage the National Institute of Standards and Technology (“NIST”) Cybersecurity Framework 2.0 to manage and respond to cybersecurity threats. Additionally, Insulet’s information security management system is ISO 27001 and 27701 certified and we hold ISO certifications specific to Cloud Computing and Health Informatics.
+
+Key facets of our cybersecurity program include:
+
+• Ongoing Cybersecurity Threat Monitoring. Our cybersecurity operations centers operate across multiple time zones to support continuous monitoring, enabling timely detection, investigation, and response to cybersecurity threats.
+
+• External Threat Landscape Assessment. Insulet employs multiple third-partythreat intelligence services to monitor for cybersecurity threats and cybersecurity incidents. In addition, we participate in a third-partyhealthcare industry cybersecurity threat intelligence data-sharing organization.
+
+<div align='center'>25</div>
+
+{25}------------------------------------------------
+
+• Insider Risk Detection. We use targeted third-party tools aimed at detecting insider cybersecurity threats and suspicious data movement.
+
+• Cloud and Vulnerability Management. To enhance cloud and data security, we work to reduce our potential attack surface by establishing secure defaults, implementing least privilege access principles, and continuously monitoring cloud and system configurations. As part of our vulnerability and overall security posture management, a cross-functional team meets regularly to review and remediate issues identified through security scans and security configuration checks. This ongoing effort helps to maintain the security hygiene of our computing devices and supports the resilience of our technology environment.

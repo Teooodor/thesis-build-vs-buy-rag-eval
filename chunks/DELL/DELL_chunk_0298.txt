@@ -1,0 +1,17 @@
+[Company: Dell Technologies Inc. | Ticker: DELL | Filing: 10-K]
+
+The following table presents the disaggregation of net revenue by reportable segment and by major product categories within the segments for the periods indicated:
+
+|                                    |     | Fiscal Year Ended |     | January 30, 2026 |        |     | January 31, 2025 |        |     | February 2, 2024 |        |
+|:-----------------------------------|:----|:------------------|:----|:-----------------|-------:|:----|:-----------------|-------:|:----|:-----------------|-------:|
+|                                    |     |                   |     | -in millions     |        |     |                  |        |     |                  |        |
+| Net revenue:                       |     |                   |     |                  |        |     |                  |        |     |                  |        |
+| Infrastructure Solutions Group:    |     |                   |     |                  |        |     |                  |        |     |                  |        |
+| AI-optimized servers               |     |                   |     | $                | 24,683 |     | $                |  9,286 |     | $                |  1,873 |
+| Traditional servers and networking |     |                   |     |                  | 19,512 |     |                  | 17,850 |     |                  | 15,751 |
+| Storage                            |     |                   |     |                  | 16,631 |     |                  | 16,457 |     |                  | 16,261 |
+| Total ISG net revenue              |     |                   |     | $                | 60,826 |     | $                | 43,593 |     | $                | 33,885 |
+| Client Solutions Group:            |     |                   |     |                  |        |     |                  |        |     |                  |        |
+| Commercial                         |     |                   |     | $                | 44,062 |     | $                | 40,844 |     | $                | 39,814 |
+| Consumer                           |     |                   |     |                  |  6,922 |     |                  |  7,549 |     |                  |  9,102 |
+| Total CSG net revenue              |     |                   |     | $                | 50,984 |     | $                | 48,393 |     | $                | 48,916 |

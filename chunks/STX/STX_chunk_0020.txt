@@ -1,0 +1,17 @@
+[Company: Seagate Technology Holdings plc | Ticker: STX | Filing: 10-K]
+
+Commodity and Other Manufacturing Costs. The production of disk drives requires rare earth elements, precious metals, scarce alloys and industrial commodities, which are subject to fluctuations in price and the supply of which has at times been constrained. In addition to increased costs of components and commodities, volatility in fuel and other transportation costs may also increase our costs related to commodities, manufacturing and freight. As a result, we may increase our use of alternative shipment methods to help offset any increase in freight costs, and we will continually review various forms of shipments and routes to minimize the exposure to higher freight costs.
+
+#### Products
+We offer a broad range of storage solutions for mass capacity storage and legacy applications. We differentiate products on the basis of capacity, performance, product quality, reliability, price, form factor, interface, power consumption efficiency, security features and other customer integration requirements. Our industry is characterized by continuous and significant advances in technology that contribute to rapid product life cycles. Currently our product offerings include:
+
+<div align='center'>8</div>
+
+{8}------------------------------------------------
+
+#### Mass Capacity Storage
+Enterprise Nearline HDDs. Our high-capacity enterprise HDDs, including HAMR-based Mozaic drives, ship in capacities of up to 35TB. These products are designed for mass capacity data storage in the cloud and at the edge, as well as server environments and cloud systems that require high capacity, enterprise reliability, energy efficiency and integrated security. They are available in SATA and SAS interfaces. Additionally, certain customers can utilize many of our HDDs with SMR technology enabled which increases the available storage capacity of the drive with certain performance trade-offs.
+
+Enterprise SSDs. Our enterprise SSDs are designed for high-performance, hyperscale, high-density and cloud applications. They are offered with multiple interfaces, including SATA and NVMe, and in capacities up to 30TB.
+
+Enterprise Systems. Our systems portfolio provides modular storage arrays, storage server platforms, multi-level configuration for disks (commonly referred as JBODs) and expansion shelves to expand and upgrade data center storage infrastructure and other enterprise applications. They feature speed, scalability and security. Our capacity-optimized systems feature multiple scalable configurations and can accommodate up to 2.5 petabytes of HDDs per chassis. We offer capacity and performance-optimized systems that include all-flash, all-disk and hybrid arrays for workloads demanding high performance, capacity and efficiency.

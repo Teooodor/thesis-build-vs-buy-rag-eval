@@ -1,0 +1,27 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+<div align='center'>71</div>
+
+{72}------------------------------------------------
+
+#### 3. Investments
+Marketable Securities
+
+As of January 31, 2026, marketable securities consisted of the following (in millions):
+
+|                                 |     | Amortized 
+ Cost      |       |     | Unrealized 
+ Gains      |    |     | Unrealized 
+ Losses     |    |     | Fair Value |       |
+|:--------------------------------|:----|:----------|------:|:----|:-----------|---:|:----|:-----------|---:|:----|:-----------|------:|
+| Corporate notes and obligations |     | $         | 1,343 |     | $          | 10 |     | $          |  0 |     | $          | 1,353 |
+| U.S. treasury securities        |     |           |   168 |     |            |  2 |     |            |  0 |     |            |   170 |
+| Mortgage-backed obligations     |     |           |    32 |     |            |  0 |     |            | -1 |     |            |    31 |
+| Asset-backed securities         |     |           |   618 |     |            |  4 |     |            |  0 |     |            |   622 |
+| Municipal securities            |     |           |    17 |     |            |  0 |     |            |  0 |     |            |    17 |
+| Commercial paper                |     |           |    30 |     |            |  0 |     |            |  0 |     |            |    30 |
+| Covered bonds                   |     |           |     1 |     |            |  0 |     |            |  0 |     |            |     1 |
+| Other                           |     |           |    14 |     |            |  0 |     |            |  0 |     |            |    14 |
+| Total marketable securities     |     | $         | 2,223 |     | $          | 16 |     | $          | -1 |     | $          | 2,238 |
+
+As of January 31, 2025, marketable securities consisted of the following (in millions):

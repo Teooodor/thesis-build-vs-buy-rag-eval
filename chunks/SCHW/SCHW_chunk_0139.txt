@@ -1,0 +1,18 @@
+[Company: SCHWAB CHARLES CORP | Ticker: SCHW | Filing: 10-K]
+
+| December 31,                 |     | 2025   |     | 2024   |
+|:-----------------------------|:----|:-------|:----|:-------|
+| Increase of 200 basis points |     | 8.6%   |     | 8.6%   |
+| Increase of 100 basis points |     | 4.1%   |     | 4.6%   |
+| Increase of 50 basis points  |     | 1.7%   |     | 2.5%   |
+| Decrease of 50 basis points  |     | (2.2)% |     | (2.3)% |
+| Decrease of 100 basis points |     | (4.4)% |     | (4.6)% |
+| Decrease of 200 basis points |     | (8.8)% |     | (9.3)% |
+
+The Company’s simulated incremental increases and decreases in market interest rates had an overall smaller impact on net interest revenue as of December 31, 2025 compared to December 31, 2024. These changes were primarily due to the use of cash flow hedges related to PALs beginning in 2025 and additional hedging of Senior Notes, partially offset by higher concentrations of both margin loan and cash balances.
+
+Effective Duration
+
+Effective duration measures price sensitivity relative to a change in prevailing interest rates, taking account of amortizing cash flows and prepayment optionality for mortgage-related securities and loans. Duration is measured in years and commonly interpreted as the average timing of principal and interest cash flows. We seek to manage the Company’s asset duration in relation to management’s estimate of the Company’s liability duration. The Company’s liability duration is impacted by the composition of funding sources and typically decreases in periods of rising market interest rates and increases in periods of declining market interest rates. The Company also utilizes derivative hedging instruments such as interest rate swaps in managing its asset and liability duration.
+
+The following table presents the Company’s estimated effective durations, which reflect anticipated future payments, by category:

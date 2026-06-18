@@ -1,0 +1,20 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+<div align='center'>258</div>
+
+{258}------------------------------------------------
+
+The table below summarizes pretax gains (losses) related to changes in CVA and FVA on derivative instruments, net of hedges (recorded in Principal transactions revenue in the Consolidated Statement of Income), and changes in debt valuation adjustments (DVA) on Citi’s own fair value option (FVO) liabilities (recorded in Other comprehensive income in the Consolidated Statement of Comprehensive Income) for the years indicated:
+
+|                                          | In millions of dollars | Credit/funding/debt valuation 
+ adjustments gain (loss)       |   2025 |     |   | 2024 |     |   |   2023 |
+|:-----------------------------------------|:-----------------------|:------------------------------|-------:|:----|:--|-----:|:----|:--|-------:|
+| Counterparty CVA                         |                        | $                             |    -90 |     | $ |  -63 |     | $ |    -31 |
+| Asset FVA                                |                        |                               |     22 |     |   |   68 |     |   |     64 |
+| Own credit CVA                           |                        |                               |    -18 |     |   |  -56 |     |   |   -212 |
+| Liability FVA                            |                        |                               |     14 |     |   |  -46 |     |   |    -23 |
+| Total CVA and FVA—derivative instruments |                        | $                             |    -72 |     | $ |  -97 |     | $ |   -202 |
+| DVA related to own FVO liabilities(1)    |                        | $                             | -1,285 |     | $ | -573 |     | $ | -2,078 |
+| Total CVA, DVA and FVA                   |                        | $                             | -1,357 |     | $ | -670 |     | $ | -2,280 |
+
+(1) See Note 21.

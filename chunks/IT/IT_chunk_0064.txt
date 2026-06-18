@@ -1,0 +1,12 @@
+[Company: GARTNER INC | Ticker: IT | Filing: 10-K]
+
+nm = not meaningful
+
+Total revenues for 2025 were $6.5 billion, an increase of $229.8 million compared to 2024, or 4% on a reported basis and 3% excluding the foreign currency impact. The tables below present (i) revenues by geographic region (based on where the sale is fulfilled) and (ii) revenues by segment for the years indicated (in thousands).
+
+| Primary Geographic Market      |     | Year Ended December 31, 2025 |           |     | Year Ended December 31, 2024 |           |     | Increase |         |     | Percentage Increase |    |   |
+|:-------------------------------|:----|:-----------------------------|----------:|:----|:-----------------------------|----------:|:----|:---------|--------:|:----|:--------------------|---:|:--|
+| United States and Canada       |     | $                            | 4,032,601 |     | $                            | 4,017,730 |     | $        |  14,871 |     |                     |  — | % |
+| Europe, Middle East and Africa |     |                              | 1,693,732 |     |                              | 1,517,815 |     |          | 175,917 |     |                     | 12 |   |
+| Other International            |     |                              |   770,893 |     |                              |   731,866 |     |          |  39,027 |     |                     |  5 |   |
+| Total revenues                 |     | $                            | 6,497,226 |     | $                            | 6,267,411 |     | $        | 229,815 |     |                     |  4 | % |

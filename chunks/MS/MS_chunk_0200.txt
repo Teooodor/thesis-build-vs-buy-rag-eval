@@ -1,0 +1,15 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+| $ in millions                   |     | 2024   
+ Period 
+ End    |     |     | Average |     |     | High1 |    |     | Low1 |    |     |
+|:--------------------------------|:----|:-------|----:|:----|:--------|----:|:----|:------|---:|:----|:-----|---:|:----|
+| Interest rate and credit spread |     | $      |  23 |     | $       |  31 |     | $     | 52 |     | $    | 19 |     |
+| Equity price                    |     |        |  21 |     |         |  23 |     |       | 39 |     |      | 17 |     |
+| Foreign exchange rate           |     |        |  10 |     |         |  10 |     |       | 15 |     |      |  6 |     |
+| Commodity price                 |     |        |  18 |     |         |  15 |     |       | 23 |     |      | 10 |     |
+| Less: Diversification benefit2  |     |        | -37 |     |         | -37 |     |       |    | N/A |      |    | N/A |
+| Primary Risk Categories         |     | $      |  35 |     | $       |  42 |     | $     | 59 |     | $    | 32 |     |
+| Credit Portfolio                |     |        |  20 |     |         |  24 |     |       | 26 |     |      | 20 |     |
+| Less: Diversification benefit2  |     |        | -16 |     |         | -17 |     |       |    | N/A |      |    | N/A |
+| Total Management VaR            |     | $      |  39 |     | $       |  49 |     | $     | 66 |     | $    | 39 |     |

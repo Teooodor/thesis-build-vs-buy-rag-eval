@@ -1,0 +1,27 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+#### Adjusted EBITDA
+The table below presents reconciliations of Adjusted EBITDA, a non-GAAP financial measure, to net income, the most directly comparable financial measure prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”):
+
+|                                   | (in millions) | Years Ended December 31, |  2025 |     |   |   2024 |
+|:----------------------------------|:--------------|:-------------------------|------:|:----|:--|-------:|
+| Net income                        |               | $                        | 247.1 |     | $ |  418.3 |
+| Interest expense, net             |               |                          |  24.7 |     |   |    3.2 |
+| Income tax expense (benefit)      |               |                          |  92.4 |     |   | -118.1 |
+| Depreciation and amortization     |               |                          |  90.4 |     |   |   80.8 |
+| Stock-based compensation(1)       |               |                          |  62.7 |     |   |   69.3 |
+| CEO and CFO transition(2)         |               |                          |   9.3 |     |   |      — |
+| Loss on extinguishment of debt(3) |               |                          | 123.9 |     |   |      — |
+| Gain on derivative asset(4)       |               |                          | -12.5 |     |   |      — |
+| Loss on investments(5)            |               |                          |   7.5 |     |   |    3.8 |
+| Adjusted EBITDA                   |               | $                        | 645.5 |     | $ |  457.2 |
+
+(1) 2025 includes $11.7 million reversal of stock-based compensation expense associated with the departure of the Company’s former Chief Executive Officer and Chief Financial Officer.
+
+(2) Represents severance benefits for the Company’s former Chief Executive Officer and Chief Financial Officer.
+
+(3) Relates to the repurchase of Convertible Senior Notes.
+
+(4) Represents the change in fair value of the derivative asset associated with the redemption of Convertible Senior Notes.
+
+(5) Represents losses associated with debt and equity investments.

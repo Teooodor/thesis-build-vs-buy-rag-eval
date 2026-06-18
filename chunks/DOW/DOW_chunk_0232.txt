@@ -1,0 +1,19 @@
+[Company: DOW INC. | Ticker: DOW | Filing: 10-K]
+
+| Geographic Allocation of Income and Provision (Credit) for Income Taxes 
+ In millions                                                             
+ Income (loss) before income taxes                                       |     | 2025 |        |     | 2024 |       |     | 2023 |        |
+|:------------------------------------------------------------------------|:----|:-----|-------:|:----|:-----|------:|:----|:-----|-------:|
+| Domestic                                                                |     | $    | -1,814 |     | $    |   492 |     | $    |   -602 |
+| Foreign                                                                 |     |      |   -697 |     |      | 1,108 |     |      |  1,258 |
+| Income (loss) before income taxes                                       |     | $    | -2,511 |     | $    | 1,600 |     | $    |    656 |
+| Current tax expense (benefit)                                           |     |      |        |     |      |       |     |      |        |
+| Federal                                                                 |     | $    |   -132 |     | $    |  -137 |     | $    |    249 |
+| State and local                                                         |     |      |      5 |     |      |    12 |     |      |     18 |
+| Foreign                                                                 |     |      |    401 |     |      |   389 |     |      |    951 |
+| Total current tax expense                                               |     | $    |    274 |     | $    |   264 |     | $    |  1,218 |
+| Deferred tax expense (benefit)                                          |     |      |        |     |      |       |     |      |        |
+| Federal                                                                 |     | $    |   -484 |     | $    |   218 |     | $    |   -445 |
+| State and local                                                         |     |      |     -7 |     |      |    51 |     |      |      3 |
+| Foreign                                                                 |     |      |    150 |     |      |  -134 |     |      |   -780 |
+| Total deferred tax expense (benefit)                                    |     | $    |   -341 |     | $    |   135 |     | $    | -1,222 |

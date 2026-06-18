@@ -1,0 +1,11 @@
+[Company: AFLAC INC | Ticker: AFL | Filing: 10-K]
+
+| Banks/financial institutions:                         |     |                      |     |   |        |     |             |     |   |        |     |              |     |   |       |     |       |     |   |        |
+| Third-party pricing vendor                            |     |                      |     |   |      0 |     |             |     |   |  4,975 |     |              |     |   |     0 |     |       |     |   |  4,975 |
+| Internal                                              |     |                      |     |   |      0 |     |             |     |   |  3,971 |     |              |     |   |     5 |     |       |     |   |  3,976 |
+| Broker/other                                          |     |                      |     |   |      0 |     |             |     |   |      0 |     |              |     |   |     5 |     |       |     |   |      5 |
+| Total banks/financial institutions                    |     |                      |     |   |      0 |     |             |     |   |  8,946 |     |              |     |   |    10 |     |       |     |   |  8,956 |
+| Other corporate:                                      |     |                      |     |   |        |     |             |     |   |        |     |              |     |   |       |     |       |     |   |        |
+| Third-party pricing vendor                            |     |                      |     |   |      0 |     |             |     |   | 20,051 |     |              |     |   |     0 |     |       |     |   | 20,051 |
+| Internal                                              |     |                      |     |   |      0 |     |             |     |   |  5,127 |     |              |     |   |   116 |     |       |     |   |  5,243 |
+| Broker/other                                          |     |                      |     |   |      0 |     |             |     |   |      0 |     |              |     |   |   115 |     |       |     |   |    115 |

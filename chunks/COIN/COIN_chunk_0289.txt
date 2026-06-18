@@ -1,0 +1,37 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+__________________
+
+nm - not meaningful
+
+(1) Includes various other crypto asset balances, none of which individually represented more than 5% of the fair value of total Crypto assets borrowed.
+
+The following table provides a reconciliation of Crypto assets borrowed (in thousands):
+
+|                                           |     | Year Ended December 31, |       2025 |     |   |       2024 |
+|:------------------------------------------|:----|:------------------------|-----------:|:----|:--|-----------:|
+| Beginning balance                         |     | $                       |    261,052 |     | $ |     45,212 |
+| Borrowing activity:                       |     |                         |            |     |   |            |
+| Borrowings                                |     |                         |  4,293,287 |     |   |    844,717 |
+| Repayment of borrowings                   |     |                         | -4,239,621 |     |   |   -579,210 |
+| Lending activity:                         |     |                         |            |     |   |            |
+| Origination of loan receivables(1)        |     |                         | -2,205,275 |     |   | -1,346,485 |
+| Customer repayment of loan receivables(1) |     |                         |  2,226,076 |     |   |  1,322,636 |
+| Gains                                     |     |                         |     15,996 |     |   |      4,023 |
+| Losses                                    |     |                         |    -32,666 |     |   |    -29,841 |
+| Ending balance                            |     | $                       |    318,849 |     | $ |    261,052 |
+
+__________________
+
+(1) Represents loans originated from borrowed assets. See Note 8. Crypto Assets Held for Investment for loans originated from assets held for investment.
+
+No cumulative realized gains or losses occurred during the periods presented as no Crypto assets borrowed were sold.
+
+<div align='center'>138</div>
+
+{139}------------------------------------------------
+
+#### Coinbase Global, Inc.
+
+### Notes to Consolidated Financial Statements
+The following table summarizes the units, cost basis, and fair value of Short-term borrowings (in thousands, except units):

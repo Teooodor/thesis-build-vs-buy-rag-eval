@@ -1,0 +1,23 @@
+[Company: WEST PHARMACEUTICAL SERVICES INC | Ticker: WST | Filing: 10-K]
+
+<div align='center'>71</div>
+
+{71}------------------------------------------------
+
+| ($ in millions)                                 |     | Balance at   
+ December 31, 
+ 2024         |      |     | Basis of Fair Value Measurements 
+ Level 1                          |     |     | Level 2 |      |     | Level 3 |   |
+|:------------------------------------------------|:----|:-------------|-----:|:----|:---------------------------------|----:|:----|:--------|-----:|:----|:--------|:--|
+| Cash                                            |     | $            |  0.6 |     | $                                | 0.6 |     | $       |    — |     | $       | — |
+| Equity securities:                              |     |              |      |     |                                  |     |     |         |      |     |         |   |
+| International mutual funds                      |     |              |  6.2 |     |                                  |   — |     |         |  6.2 |     |         | — |
+| Fixed income securities:                        |     |              |      |     |                                  |     |     |         |      |     |         |   |
+| International mutual funds                      |     |              | 21.8 |     |                                  |   — |     |         | 21.8 |     |         | — |
+| Other mutual funds                              |     |              |  0.6 |     |                                  |   — |     |         |  0.6 |     |         | — |
+| Pension plan assets in the fair value hierarchy |     | $            | 29.2 |     | $                                | 0.6 |     | $       | 28.6 |     | $       | — |
+| Pension plan assets measured at NAV             |     |              |    — |     |                                  |     |     |         |      |     |         |   |
+| Pension plan assets at fair value               |     | $            | 29.2 |     |                                  |     |     |         |      |     |         |   |
+
+#### Note 16: Other Expense (Income)
+Other expense (income) consisted of:

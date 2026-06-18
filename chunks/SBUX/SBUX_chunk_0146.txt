@@ -1,0 +1,15 @@
+[Company: STARBUCKS CORP | Ticker: SBUX | Filing: 10-K]
+
+<div align='center'>56</div>
+
+{59}------------------------------------------------
+
+Stock-based Compensation
+
+We maintain several equity incentive plans under which we may grant non-qualified stock options, incentive stock options, restricted stock, restricted stock units (“RSUs”), or stock appreciation rights to employees, non-employee directors, and consultants; stock options have not been broadly used as part of our compensation strategy in recent years. We also have an employee stock purchase plan (“ESPP”). RSUs issued by us are equivalent to nonvested shares under the applicable accounting guidance. We record stock-based compensation expense based on the fair value of stock awards at the grant date and recognize the expense over the related service period following a graded vesting expense schedule. Expense for performance-based RSUs is recognized when it is probable the performance goal will be achieved. Performance goals are determined by the Board and may include measures such as earnings per share, comparable store sales, operating income, return on invested capital, total shareholder return, and metrics focused on achievement of key components of the “Back to Starbucks” plan. The fair value of RSUs is based on the closing price of Starbucks common stock on the award date, less the present value of the dividends expected to be paid on the underlying shares during the vesting period. The fair value of each stock option granted is estimated on the grant date using the Black-Scholes-Merton option valuation model. The assumptions used to calculate the fair value of options granted are evaluated and revised, as necessary, to reflect market conditions and our historical experience. If applicable, our total shareholder return relative to our peer group is incorporated into the underlying assumptions using a Monte Carlo simulation valuation model to calculate grant date fair value. The related assumptions used in the Monte Carlo simulation valuation model include expected term, volatility, dividend yield, and risk-free interest rate. Compensation expense is recognized over the requisite service period for each separately vesting portion of the award, and only for those awards expected to vest, with forfeitures estimated at the date of grant based on our historical experience and future expectations.
+
+Foreign Currency Translation
+
+Our international operations generally use their local currency as their functional currency. Assets and liabilities are translated at exchange rates in effect at the balance sheet date. Income and expense accounts are translated at the average monthly exchange rates during the year. Resulting translation adjustments are reported as a component of OCI and recorded in AOCI on our consolidated balance sheets.
+
+Income Taxes

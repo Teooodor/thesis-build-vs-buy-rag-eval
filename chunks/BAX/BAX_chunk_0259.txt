@@ -1,0 +1,19 @@
+[Company: BAXTER INTERNATIONAL INC | Ticker: BAX | Filing: 10-K]
+
+Income Tax Expense (Benefit)
+
+| years ended December 31 (in millions) 
+ Current                               
+ United States                         |     | 2025 |     |     | 2024 |      |     | 2023 |      |
+|:--------------------------------------|:----|:-----|----:|:----|:-----|-----:|:----|:-----|-----:|
+| Federal                               |     | $    | 118 |     | $    |   19 |     | $    |    1 |
+| State and local                       |     |      |  29 |     |      |   21 |     |      |    9 |
+| Foreign                               |     |      | 171 |     |      |  259 |     |      |  307 |
+| Current income tax expense (benefit)  |     |      | 318 |     |      |  299 |     |      |  317 |
+| Deferred                              |     |      |     |     |      |      |     |      |      |
+| United States                         |     |      |     |     |      |      |     |      |      |
+| Federal                               |     |      | -34 |     |      | -197 |     |      | -123 |
+| State and local                       |     |      |  37 |     |      |  -21 |     |      |  -25 |
+| Foreign                               |     |      |  74 |     |      |  -44 |     |      | -108 |
+| Deferred income tax expense (benefit) |     |      |  77 |     |      | -262 |     |      | -256 |
+| Income tax expense (benefit)          |     | $    | 395 |     | $    |   37 |     | $    |   61 |

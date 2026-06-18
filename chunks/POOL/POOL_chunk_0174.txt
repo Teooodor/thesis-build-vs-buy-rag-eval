@@ -1,0 +1,13 @@
+[Company: POOL CORP | Ticker: POOL | Filing: 10-K]
+
+| Deferred tax liabilities:                   |     |              |          |   |     |      |          |   |
+| Prepaid expenses                            |     |              |   11,324 |   |     |      |    9,380 |   |
+| Leases                                      |     |              |   76,988 |   |     |      |   73,583 |   |
+| Intangible assets, primarily goodwill       |     |              |   84,572 |   |     |      |   73,334 |   |
+| Depreciation                                |     |              |   36,372 |   |     |      |   28,541 |   |
+| Interest rate swaps                         |     |              |    2,279 |   |     |      |    5,153 |   |
+| Total non-current                           |     |              |  211,535 |   |     |      |  189,991 |   |
+| Component reclassified for net presentation |     |              | (115,902 | ) |     |      | (108,583 | ) |
+| Total non-current, net                      |     |              |   95,633 |   |     |      |   81,408 |   |
+| Total deferred tax liabilities              |     |              |   95,633 |   |     |      |   81,408 |   |
+| Net deferred tax liability                  |     | $            |   94,589 |   |     | $    |   80,489 |   |

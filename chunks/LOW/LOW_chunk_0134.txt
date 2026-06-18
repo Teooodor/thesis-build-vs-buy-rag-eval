@@ -1,0 +1,21 @@
+[Company: LOWES COMPANIES INC | Ticker: LOW | Filing: 10-K]
+
+Other Fair Value Disclosures
+
+| 50 |
+
+{53}------------------------------------------------
+
+The Company’s financial assets and liabilities not measured at fair value on a recurring basis include cash and cash equivalents, accounts receivable, short-term borrowings, accounts payable, and long-term debt and are reflected in the financial statements at cost. With the exception of long-term debt, cost approximates fair value for these items due to their short-term nature. As further described in Note 8 , certain long-term debt is associated with a fair value hedge, and the changes in fair value of the hedged debt is included in the carrying value of long-term debt on the consolidated balance sheets. The fair values of the Company’s unsecured notes were estimated using quoted market prices. The fair values of the Company’s mortgage notes were estimated using discounted cash flow analyses, based on the future cash outflows associated with these arrangements and discounted using the applicable incremental borrowing rate.
+
+Carrying amounts and the related estimated fair value of the Company’s long-term debt, excluding finance lease obligations, are as follows:
+
+|                                                      |     |                 | January 31, 2025 |     |            |        |     |                 | February 2, 2024 |     |            |        |
+|:-----------------------------------------------------|:----|:----------------|-----------------:|:----|:-----------|-------:|:----|:----------------|-----------------:|:----|:-----------|-------:|
+| (In millions)                                        |     | Carrying Amount |                  |     | Fair Value |        |     | Carrying Amount |                  |     | Fair Value |        |
+| Unsecured notes (Level 1)                            |     | $               |           35,011 |     | $          | 31,557 |     | $               |           35,409 |     | $          | 32,757 |
+| Mortgage notes (Level 2)                             |     |                 |                1 |     |            |      1 |     |                 |                2 |     |            |      2 |
+| Long-term debt (excluding finance lease obligations) |     | $               |           35,012 |     | $          | 31,558 |     | $               |           35,411 |     | $          | 32,759 |
+
+#### NOTE 4: Property and Accumulated Depreciation
+Property is summarized by major class in the following table:

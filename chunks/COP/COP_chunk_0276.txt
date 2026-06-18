@@ -1,0 +1,21 @@
+[Company: CONOCOPHILLIPS | Ticker: COP | Filing: 10-K]
+
+Deferred income taxes reflect the net tax effect of temporary differences between the carrying amounts of assets and liabilities for financial reporting purposes and the amounts used for tax purposes. Major components of deferred tax liabilities and assets at December 31 were:
+
+| Deferred Tax Liabilities                                     |     | Millions of Dollars |        | 2025 |     |        | 2024 |
+|:-------------------------------------------------------------|:----|:--------------------|-------:|:-----|:----|-------:|:-----|
+| PP&E and intangibles                                         |     | $                   | 16,244 |      |     | 15,609 |      |
+| Inventory                                                    |     |                     |     15 |      |     |     91 |      |
+| Other                                                        |     |                     |    160 |      |     |    155 |      |
+| Total deferred tax liabilities                               |     |                     | 16,419 |      |     | 15,855 |      |
+| Deferred Tax Assets                                          |     |                     |        |      |     |        |      |
+| Benefit plan accruals                                        |     |                     |    330 |      |     |    432 |      |
+| Asset retirement obligations and accrued environmental costs |     |                     |  2,985 |      |     |  2,799 |      |
+| Investments in joint ventures                                |     |                     |  2,356 |      |     |  2,269 |      |
+| Other financial accruals and deferrals                       |     |                     |    507 |      |     |    497 |      |
+| Loss and credit carryforwards                                |     |                     |  4,048 |      |     |  4,910 |      |
+| Other                                                        |     |                     |    103 |      |     |    187 |      |
+| Total deferred tax assets                                    |     |                     | 10,329 |      |     | 11,094 |      |
+| Less: valuation allowance                                    |     |                     | -5,926 |      |     | -6,435 |      |
+| Total deferred tax assets net of valuation allowance         |     |                     |  4,403 |      |     |  4,659 |      |
+| Net deferred tax liabilities                                 |     | $                   | 12,016 |      |     | 11,196 |      |

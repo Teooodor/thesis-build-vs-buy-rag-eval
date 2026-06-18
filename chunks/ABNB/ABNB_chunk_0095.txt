@@ -1,0 +1,23 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+We believe these provisions may benefit us by providing increased consistency in the application of Delaware law and federal securities laws by chancellors and judges, as applicable, particularly experienced in resolving corporate disputes, efficient administration of cases on a more expedited schedule relative to other forums, and protection against the burdens of multi-forum litigation. If a court were to find the choice of forum provision that is contained in our restated certificate of incorporation or amended and restated bylaws to be inapplicable or unenforceable in an action, we may incur additional costs associated with resolving such action in other jurisdictions, which could materially adversely affect our business, results of operations, and financial condition. For example, Section 22 of the Securities Act creates concurrent jurisdiction for federal and state courts over all suits brought to enforce any duty or liability created by the Securities Act or the rules and regulations thereunder. Accordingly, there is uncertainty as to whether a court would enforce such a forum selection provision as written in connection with claims arising under the Securities Act.
+
+The choice of forum provisions may limit a stockholder’s ability to bring a claim in a judicial forum that it finds favorable for disputes with us or any of our current or former directors, officers, other employees, agents, or stockholders of the Company, which may discourage such claims against us or any of our current or former directors, officers, other employees, agents, or stockholders of the Company and result in increased costs for investors to bring a claim.
+
+<div align='center'>30</div>
+
+{32}------------------------------------------------
+
+## Item 1B. Unresolved Staff Comments
+None.
+
+## Item 1C. Cybersecurity
+
+#### Cybersecurity Risk Management and Strategy
+We have developed and implemented a cybersecurity risk management program intended to protect the confidentiality, integrity, and availability of our critical systems and information, including information pertaining to hosts, guests, employees, and other users. Our cybersecurity risk management program includes a cybersecurity incident response plan (“Incident Response Plan”).
+
+Our cybersecurity risk management program is integrated into our overall enterprise risk management program and, while distinct in certain aspects described below, the program shares common methodologies, reporting channels and governance processes that apply across the enterprise risk management program to other legal, compliance, strategic, operational, and financial risk areas.
+
+Our cybersecurity risk management program includes:
+
+• risk assessments designed to help identify material cybersecurity risks to our critical systems, information, products, services, and our broader enterprise IT environment;

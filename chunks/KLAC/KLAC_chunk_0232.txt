@@ -1,0 +1,15 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+The offering period (or length of the look-back period) under the ESPP has a duration of six months, and the purchase price with respect to each offering period beginning on or after such date is, until otherwise amended, equal to 85% of the lesser of (i) the fair market value of our common stock at the commencement of the applicable six-monthoffering period or (ii) the fair market value of our common stock on the purchase date. We estimate the fair value of purchase rights under the ESPP using a Black-Scholes model.
+
+The fair value of each purchase right under the ESPP was estimated on the date of grant using the Black-Scholes model and the straight-line attribution approach with the following weighted-average assumptions:
+
+|                                 |     | Year Ended June 30, | 2025 |      |     |     | 2024 |      |     |     | 2023 |      |
+|:--------------------------------|:----|:--------------------|-----:|-----:|:----|:----|-----:|-----:|:----|:----|-----:|-----:|
+| Stock purchase plan:            |     |                     |      |      |     |     |      |      |     |     |      |      |
+| Expected stock price volatility |     |                     | 33.8 |    % |     |     | 32.2 |    % |     |     | 42.7 |    % |
+| Risk-free interest rate         |     |                     |  5.0 |    % |     |     |  5.3 |    % |     |     |  2.5 |    % |
+| Dividend yield                  |     |                     |  0.9 |    % |     |     |  1.1 |    % |     |     |  1.6 |    % |
+| Expected life (in years)        |     |                     |      | 0.50 |     |     |      | 0.50 |     |     |      | 0.50 |
+
+The following table shows total cash received from employees for the issuance of shares under the ESPP, the number of shares purchased by employees through the ESPP, the tax benefits realized by us in connection with the disqualifying dispositions of shares purchased under the ESPP and the weighted-average fair value per share for the indicated periods:

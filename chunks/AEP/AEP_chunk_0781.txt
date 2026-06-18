@@ -1,0 +1,13 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+PSO
+
+|                                         |     | December 31, 2025 |   |     |         |    |     |         |    |     |       |    |     |       |    |
+|:----------------------------------------|:----|:------------------|:--|:----|:--------|---:|:----|:--------|---:|:----|:------|---:|:----|:------|---:|
+|                                         |     | Level 1           |   |     | Level 2 |    |     | Level 3 |    |     | Other |    |     | Total |    |
+| Assets:                                 |     | -in millions      |   |     |         |    |     |         |    |     |       |    |     |       |    |
+| Risk Management Assets                  |     |                   |   |     |         |    |     |         |    |     |       |    |     |       |    |
+| Risk Management Commodity Contracts (c) |     | $                 | — |     | $       |  1 |     | $       | 43 |     | $     | -2 |     | $     | 42 |
+| Liabilities:                            |     |                   |   |     |         |    |     |         |    |     |       |    |     |       |    |
+| Risk Management Liabilities             |     |                   |   |     |         |    |     |         |    |     |       |    |     |       |    |
+| Risk Management Commodity Contracts (c) |     | $                 | — |     | $       | 28 |     | $       |  2 |     | $     | -2 |     | $     | 28 |

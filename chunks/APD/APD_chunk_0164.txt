@@ -1,0 +1,23 @@
+[Company: Air Products & Chemicals, Inc. | Ticker: APD | Filing: 10-K]
+
+77
+
+{77}------------------------------------------------
+
+The following details the accounting treatment of our cash flow, fair value, net investment, and non-designated hedges:
+
+• Changes in the fair value of a derivative that is designated as and meets the cash flow hedge criteria are recorded in accumulated other comprehensive loss ("AOCL") to the extent effective and then recognized in earnings when the hedged items affect earnings.
+
+• Changes in the fair value of a derivative that is designated as and meets all the required criteria for a fair value hedge, along with the gain or loss on the hedged asset or liability that is attributable to the hedged risk, are recorded in current period earnings.
+
+• Changes in the fair value of a derivative and foreign currency debt that are designated as and meet all the required criteria for a hedge of a net investment are recorded as translation adjustments in AOCL.
+
+• Changes in the fair value of a derivative that is not designated as a hedge are recorded immediately in earnings.
+
+We formally document the relationships between hedging instruments and hedged items, as well as our risk management objective and strategy for undertaking various hedge transactions. This process includes relating derivatives that are designated as fair value or cash flow hedges to specific assets and liabilities on the balance sheet or to specific firm commitments or forecasted transactions. We also formally assess, at the inception of the hedge and on an ongoing basis, whether derivatives are highly effective in offsetting changes in fair values or cash flows of the hedged item. If it is determined that a derivative is not highly effective as a hedge, or if a derivative ceases to be a highly effective hedge, we will discontinue hedge accounting with respect to that derivative prospectively.
+
+Foreign Currency
+
+Since we do business in many foreign countries, fluctuations in currency exchange rates affect our financial position and results of operations.
+
+In most of our foreign operations, the local currency is considered the functional currency. Foreign subsidiaries translate their assets and liabilities into U.S. dollars at current exchange rates in effect as of the balance sheet date. The gains or losses that result from this process are shown as translation adjustments in AOCL in the equity section of the balance sheet.

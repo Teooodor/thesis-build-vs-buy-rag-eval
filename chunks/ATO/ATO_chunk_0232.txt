@@ -1,0 +1,24 @@
+[Company: ATMOS ENERGY CORP | Ticker: ATO | Filing: 10-K]
+
+| September 30, 2024                |     | Balance Sheet Location                 |     | Assets         
+ (In thousands) |        |     | Liabilities |        |
+|:----------------------------------|:----|:---------------------------------------|:----|:---------------|-------:|:----|:------------|-------:|
+| Designated As Hedges:             |     |                                        |     |                |        |     |             |        |
+| Interest rate contracts           |     | Deferred charges and other assets /    
+ Deferred credits and other liabilities |     | $              | 91,981 |     | $           |      — |
+| Total                             |     |                                        |     |                | 91,981 |     |             |      — |
+| Not Designated As Hedges:         |     |                                        |     |                |        |     |             |        |
+| Commodity contracts               |     | Other current assets /                 
+ Other current liabilities              |     |                |  2,091 |     |             | -7,324 |
+| Commodity contracts               |     | Deferred charges and other assets /    
+ Deferred credits and other liabilities |     |                |  2,216 |     |             |   -313 |
+| Total                             |     |                                        |     |                |  4,307 |     |             | -7,637 |
+| Gross / Net Financial Instruments |     |                                        |     | $              | 96,288 |     | $           | -7,637 |
+
+Impact of Financial Instruments on the Statement of Comprehensive Income
+
+Cash Flow Hedges
+
+As discussed above, our distribution segment has interest rate agreements, which we designate as cash flow hedges at the time the agreements were executed. The net (gain) loss on settled interest rate agreements reclassified from AOCI into interest charges on our consolidated statements of comprehensive income for the years ended September 30, 2025, 2024, and 2023 was $( 20.5) million, $( 12.8) million, and $( 2.7) million.
+
+The following table summarizes the gains and losses arising from hedging transactions that were recognized as a component of other comprehensive income, net of taxes, for the years ended September 30, 2025 and 2024.

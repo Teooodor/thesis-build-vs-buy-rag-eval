@@ -1,0 +1,22 @@
+[Company: UNITEDHEALTH GROUP INC | Ticker: UNH | Filing: 10-K]
+
+| (in millions)                                           
+ Deferred income tax assets:                             |     | 2025 |        |     | 2024 |        |
+|:--------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Accrued expenses and allowances                         |     | $    |  1,282 |     | $    |  1,055 |
+| U.S. federal and state net operating loss carryforwards |     |      |    566 |     |      |    442 |
+| Share-based compensation                                |     |      |    210 |     |      |    189 |
+| Nondeductible liabilities                               |     |      |    355 |     |      |    343 |
+| Lease liability                                         |     |      |    850 |     |      |    846 |
+| Unrecognized tax benefits                               |     |      |    430 |     |      |    358 |
+| Net unrealized losses on investments                    |     |      |    326 |     |      |    669 |
+| Other-domestic                                          |     |      |    291 |     |      |    239 |
+| Other-non-U.S.                                          |     |      |    275 |     |      |     80 |
+| Subtotal                                                |     |      |  4,585 |     |      |  4,221 |
+| Less: valuation allowances                              |     |      |   -478 |     |      |   -397 |
+| Total deferred income tax assets                        |     |      |  4,107 |     |      |  3,824 |
+| Deferred income tax liabilities:                        |     |      |        |     |      |        |
+| U.S. federal and state intangible assets                |     |      | -4,347 |     |      | -4,479 |
+| Capitalized software                                    |     |      |   -152 |     |      |   -288 |
+| Depreciation and amortization                           |     |      |   -435 |     |      |   -400 |
+| Prepaid expenses                                        |     |      |   -333 |     |      |   -374 |

@@ -1,0 +1,11 @@
+[Company: BlackRock, Inc. | Ticker: BLK | Filing: 10-K]
+
+<div align='center'>27</div>
+
+{29}------------------------------------------------
+
+Key technology partnerships may expose BlackRock to increased regulatory oversight, as well as migration, execution, technology and operational risks.
+
+BlackRock has a number of key strategic partnerships, including with Microsoft. For instance, the Aladdin infrastructure and environment for BlackRock and its external Aladdin clients are hosted on Microsoft Azure and Amazon Web Services. BlackRock has also migrated certain systems that support its corporate functions to cloud-based platforms. The benefits of cloud-based platforms are significant and BlackRock has adopted a robust risk-based approach to its migration strategies. However, these partnerships also introduce risks, including: (1) risks associated with relying on third-parties for aspects of infrastructure reliability and stability; (2) software and information security risks arising from the use of cloud technology; (3) operational and execution risks; and (4) risks related to increased regulatory oversight and new compliance obligations, which may be further exacerbated as BlackRock and the Aladdin platform continue to grow. A prolonged global failure of cloud services could also impact BlackRock’s other systems. Failures by BlackRock to manage these risks, and/or risks associated with future technology partnerships, may result in escalating costs, financial loss, client dissatisfaction or attrition, regulatory fines and/or sanctions, reputational harm or legal liability, which, in turn, may cause BlackRock’s AUM, revenue and earnings to decline.
+
+Disruption to the operations of third parties whose functions are integral to BlackRock’s exchange-traded product (“ETP”) platform may adversely affect the prices at which ETPs trade, particularly during periods of market volatility.

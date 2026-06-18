@@ -1,0 +1,18 @@
+[Company: FIRSTENERGY CORP | Ticker: FE | Filing: 10-K]
+
+#### System Demand
+The maximum hourly demand in 2025, 2024 and 2023 for each of the Electric Companies was:
+
+|               |     | For the Years Ended December 31, |        |     |      |        |     |      |        |
+| System Demand |     |                             2025 |        |     | 2024 |        |     | 2023 |        |
+|               |     |                          -In MWs |        |     |      |        |     |      |        |
+| CEI           |     |                                  |  4,031 |     |      |  3,971 |     |      |  3,868 |
+| FE PA         |     |                                  | 10,505 |     |      | 10,404 |     |      | 10,058 |
+| JCP&L         |     |                                  |  6,076 |     |      |  6,184 |     |      |  5,731 |
+| MP            |     |                                  |  2,187 |     |      |  2,096 |     |      |  2,051 |
+| OE            |     |                                  |  5,744 |     |      |  5,582 |     |      |  5,192 |
+| PE            |     |                                  |  3,692 |     |      |  3,860 |     |      |  3,103 |
+| TE            |     |                                  |  2,004 |     |      |  2,074 |     |      |  2,220 |
+
+#### Regional Reliability
+All of the Registrants' facilities are located within the PJM Region and operate under the reliability oversight of a regional entity known as RFC. This regional entity operates under the oversight of NERC in accordance with a delegation agreement approved by FERC.

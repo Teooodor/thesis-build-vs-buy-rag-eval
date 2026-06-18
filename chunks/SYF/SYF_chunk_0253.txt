@@ -1,0 +1,21 @@
+[Company: Synchrony Financial | Ticker: SYF | Filing: 10-K]
+
+If a loan is transferred from held for investment to held for sale, any associated allowance for credit loss is reversed through earnings, and the loan is transferred to held for sale at amortized cost. The amount by which amortized cost basis exceeds fair value is accounted for as a valuation allowance. The loan is carried at the lower of amortized cost or fair value.
+
+Acquired Loans
+
+To determine the fair value of loans at acquisition, we estimate expected cash flows and discount those cash flows using an observable market rate of interest, when available, adjusted for factors that a market participant would consider in determining fair value. In determining fair value, expected cash flows are adjusted to include prepayment, default rate, and loss severity estimates. The difference between the fair value and the amount contractually due is recorded as a loan discount or premium at acquisition.
+
+Loans acquired that have experienced more-than-insignificant deterioration in credit quality since origination (referred to as “purchased credit deteriorated” or “PCD” assets) are subject to specific guidance upon acquisition. An allowance for PCD assets is added to the purchase price or fair value of the acquired loans to arrive at the amortized cost basis. Subsequent to initial recognition, the accounting for the PCD asset will generally follow the Allowance for Credit Losses model described below.
+
+Loans acquired without a more-than-insignificant credit deterioration since origination are measured under the Allowance for Credit Losses model described below.
+
+Allowance for Credit Losses
+
+Losses on loan receivables are estimated and recognized upon origination of the loan, and updated based on expected credit losses for the life of the loan balance at the period end date. Expected credit loss estimates involve modeling loss projections attributable to existing loan balances, considering historical experience, current conditions and future expectations for pools of loans with similar risk characteristics, such as retailer, performance and credit
+
+<div align='center'>114</div>
+
+{114}------------------------------------------------
+
+attributes, over the reasonable and supportable forecast period and considers historical loss information beyond the reasonable and supportable period.

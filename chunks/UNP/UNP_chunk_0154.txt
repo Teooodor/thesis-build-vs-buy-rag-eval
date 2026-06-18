@@ -1,0 +1,25 @@
+[Company: UNION PACIFIC CORP | Ticker: UNP | Filing: 10-K]
+
+The following table discloses only the PBO, ABO, and fair value of plan assets for pension plans where the accumulated benefit obligation is in excess of the fair value of the plan assets as of December 31:
+
+| Underfunded accumulated benefit obligation 
+ Millions                                   |     |   |      | 2025 |   |      | 2024 |
+|:-------------------------------------------|:----|:--|-----:|:-----|:--|-----:|:-----|
+| Projected benefit obligation               |     | $ |  380 |      | $ |  395 |      |
+| Accumulated benefit obligation             |     | $ |  376 |      | $ |  389 |      |
+| Fair value of plan assets                  |     |   |    - |      |   |    - |      |
+| Underfunded accumulated benefit obligation |     | $ | -376 |      | $ | -389 |      |
+
+The ABO for all defined benefit pension plans was $ 3.2billion and $ 3.3billion at December 31, 2025 and 2024, respectively.
+
+Assumptions – The weighted-average actuarial assumptions used to determine benefit obligations at December 31:
+
+| Percentages           |     |      | 2025 |     |      | 2024 |
+| Discount rate         |     | 5.53 |    % |     | 5.61 |    % |
+| Compensation increase |     | 3.60 |    % |     | 4.00 |    % |
+
+Expense
+
+Pension expense is determined based upon the annual service cost of benefits (the actuarial cost of benefits earned during a period) and the interest cost on those liabilities, less the expected return on plan assets. The expected long-term rate of return on plan assets is applied to a calculated value of plan assets that recognizes changes in fair value over a 5-year period. This practice is intended to reduce year-to-year volatility in pension expense, but it can have the effect of delaying the recognition of differences between actual returns on assets and expected returns based on long-term rate of return assumptions. Differences in actual experience in relation to assumptions are not recognized in net income immediately but are deferred in accumulated other comprehensive income/loss and, if necessary, amortized as pension expense.
+
+The components of our net periodic pension benefit/cost were as follows for the years ended December 31:

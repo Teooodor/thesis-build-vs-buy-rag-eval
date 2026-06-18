@@ -1,0 +1,15 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+Net pension cost (credit) for DTE Energy includes the following components:
+
+|                                |     | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:-------------------------------|:----|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+|                                |     | -In millions            |      |     |   |      |     |   |      |
+| Service cost                   |     | $                       |   49 |     | $ |   58 |     | $ |   57 |
+| Interest cost                  |     |                         |  216 |     |   |  208 |     |   |  214 |
+| Expected return on plan assets |     |                         | -291 |     |   | -341 |     |   | -352 |
+| Amortization of:               |     |                         |      |     |   |      |     |   |      |
+| Net actuarial loss             |     |                         |   87 |     |   |   59 |     |   |    7 |
+| Prior service credit           |     |                         |   -1 |     |   |   -2 |     |   |   -2 |
+| Settlements                    |     |                         |    — |     |   |    — |     |   |    7 |
+| Net pension cost (credit)      |     | $                       |   60 |     | $ |  -18 |     | $ |  -69 |

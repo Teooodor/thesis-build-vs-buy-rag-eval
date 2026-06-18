@@ -1,0 +1,19 @@
+[Company: NORDSON CORP | Ticker: NDSN | Filing: 10-K]
+
+The fair value of each option grant was estimated at the date of the grant using the Black-Scholes option-pricing model with the following assumptions:
+
+|                                        |     |        2025 |     |        2024 |     |        2023 |
+| Expected volatility                    |     | 30.3%-31.2% |     | 30.3%-31.7% |     | 30.4%-31.8% |
+| Expected dividend yield                |     |       1.51% |     | 1.15%-1.20% |     | 1.12%-1.27% |
+| Risk-free interest rate                |     | 4.43%-4.48% |     | 4.22%-4.52% |     | 3.79%-4.21% |
+| Expected life of the option (in years) |     |     5.0-6.3 |     |     5.0-6.2 |     |     5.0-6.2 |
+
+Other details regarding stock options as follows:
+
+|                                                                    |     |    2025 |     |    2024 |     |    2023 |
+| Recognized compensation expense before tax                         |     |  $3,131 |     |  $4,616 |     |  $6,655 |
+| Income tax benefit associated with stock option exercises          |     |  $1,734 |     |  $4,568 |     |  $3,717 |
+| Weighted-average expected volatility used to value options granted |     |   30.5% |     |   30.7% |     |   30.6% |
+| Weighted average grant date fair value of stock options granted    |     |  $68.11 |     |  $79.84 |     |  $77.99 |
+| Intrinsic value of options exercised                               |     | $10,553 |     | $35,620 |     | $23,706 |
+| Cash received from the exercise of stock options                   |     |  $9,014 |     | $31,067 |     | $21,373 |

@@ -1,0 +1,22 @@
+[Company: Coterra Energy Inc. | Ticker: CTRA | Filing: 10-K]
+
+<div align='center'>85</div>
+
+{85}------------------------------------------------
+
+#### 10. Income Taxes
+Income tax expense is summarized as follows:
+
+|                    | (In millions) | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:-------------------|:--------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Current            |               |                         |      |     |   |      |     |   |      |
+| Federal            |               | $                       |   99 |     | $ |  343 |     | $ |  387 |
+| State              |               |                         |   12 |     |   |   26 |     |   |   42 |
+|                    |               |                         |  111 |     |   |  369 |     |   |  429 |
+| Deferred           |               |                         |      |     |   |      |     |   |      |
+| Federal            |               |                         |  372 |     |   |  -72 |     |   |   52 |
+| State              |               |                         |   63 |     |   |  -73 |     |   |   22 |
+|                    |               |                         |  435 |     |   | -145 |     |   |   74 |
+| Income tax expense |               | $                       |  546 |     | $ |  224 |     | $ |  503 |
+
+Income tax expense was different than the amounts computed by applying the statutory federal income tax rate as follows:

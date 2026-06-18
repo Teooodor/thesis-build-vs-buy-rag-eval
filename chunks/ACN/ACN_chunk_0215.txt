@@ -1,0 +1,13 @@
+[Company: Accenture plc | Ticker: ACN | Filing: 10-K]
+
+| Valuation allowance                             |     |   | -1,689,015 |                 |     |   | -1,618,414 |                     |
+| Deferred tax assets, net of valuation allowance |     |   |  5,989,793 |                 |     |   |  6,362,718 |                     |
+| Deferred tax liabilities                        |     |   |            |                 |     |   |            |                     |
+| Pensions                                        |     |   |   -156,872 |                 |     |   |   -162,221 |                     |
+| Investments in subsidiaries                     |     |   |   -226,901 |                 |     |   |   -243,796 |                     |
+| Intangibles                                     |     |   |   -813,876 |                 |     |   |   -826,078 |                     |
+| Leases                                          |     |   |   -635,331 |                 |     |   |   -677,569 |                     |
+| Revenue recognition                             |     |   |   -255,333 |                 |     |   |    -99,317 |                     |
+| Other                                           |     |   |   -582,196 |                 |     |   |   -635,086 |                     |
+| Total deferred tax liabilities                  |     |   | -2,670,509 |                 |     |   | -2,644,067 |                     |
+| Net deferred tax assets                         |     | $ |  3,319,284 |                 |     | $ |  3,718,651 |                     |

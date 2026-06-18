@@ -1,0 +1,14 @@
+[Company: CATERPILLAR INC | Ticker: CAT | Filing: 10-K]
+
+| (Millions of dollars)                                                                               |     | Fair Value | December 31, 2025 |     |              |      |     |         | December 31, 2024 |     |              |      |
+|:----------------------------------------------------------------------------------------------------|:----|:-----------|------------------:|:----|:-------------|-----:|:----|:--------|------------------:|:----|:-------------|-----:|
+|                                                                                                     |     | Assets1    |                   |     | Liabilities2 |      |     | Assets1 |                   |     | Liabilities2 |      |
+| Designated derivatives                                                                              |     |            |                   |     |              |      |     |         |                   |     |              |      |
+| Foreign exchange contracts                                                                          |     | $          |               364 |     | $            | -147 |     | $       |               357 |     | $            | -275 |
+| Interest rate contracts                                                                             |     |            |                59 |     |              |  -99 |     |         |                10 |     |              | -201 |
+| Total                                                                                               |     | $          |               423 |     | $            | -246 |     | $       |               367 |     | $            | -476 |
+| Undesignated derivatives                                                                            |     |            |                   |     |              |      |     |         |                   |     |              |      |
+| Foreign exchange contracts                                                                          |     | $          |                62 |     | $            |  -75 |     | $       |                91 |     | $            |  -56 |
+| Commodity contracts                                                                                 |     |            |                10 |     |              |   -2 |     |         |                 4 |     |              |   -6 |
+| Total return swap contracts                                                                         |     |            |                 1 |     |              |   -2 |     |         |                 — |     |              |  -33 |
+| Total                                                                                               |     | $          |                73 |     | $            |  -79 |     | $       |                95 |     | $            |  -95 |

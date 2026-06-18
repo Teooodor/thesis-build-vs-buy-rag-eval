@@ -1,0 +1,16 @@
+[Company: T-Mobile US, Inc. | Ticker: TMUS | Filing: 10-K]
+
+Changes in the fair value of the swaps may be different from the current period transaction gain or loss on remeasurement of the debt, in which case the difference will remain in Accumulated other comprehensive loss on our Consolidated Balance Sheets. These differences generally represent credit or liquidity risk, referred to as a basis spread, and the time value of money (“excluded components”). The value of the excluded components is recognized in earnings using a systematic and rational method by accruing the current-period swap settlements into Interest expense, net, on our Consolidated Statements of Comprehensive Income. If an amount remains in Accumulated other comprehensive loss on our Consolidated Balance Sheets upon settlement of the derivative, those amounts will be reclassified to earnings at that time.
+
+The following table summarizes the activity of our cross-currency swaps:
+
+|                                                                                                                                 | (in millions) | Year Ended December 31, |     |   | 2025 |     |   | 2024 |
+|:--------------------------------------------------------------------------------------------------------------------------------|:--------------|:------------------------|:----|:--|-----:|:----|:--|-----:|
+| Other (expense) income, net                                                                                                     |               |                         |     |   |      |     |   |      |
+| Pre-tax transaction (loss) gain on remeasurement of EUR-denominated debt                                                        |               |                         |     | $ | -661 |     | $ |   79 |
+| Amount recognized in Other (expense) income, net reclassified from Accumulated other comprehensive loss                         |               |                         |     |   |  661 |     |   |  -79 |
+| Accumulated other comprehensive loss                                                                                            |               |                         |     |   |      |     |   |      |
+| Amount recognized in Accumulated other comprehensive loss reclassified to Other (expense) income, net                           |               |                         |     | $ | -661 |     | $ |   79 |
+| Gain (loss) associated with the change in fair value of cross-currency swaps recognized in Accumulated other comprehensive loss |               |                         |     |   |  410 |     |   |  -58 |
+
+Interest Rate Lock Derivatives

@@ -1,0 +1,23 @@
+[Company: EOG RESOURCES INC | Ticker: EOG | Filing: 10-K]
+
+<div align='center'>47</div>
+
+{50}------------------------------------------------
+
+| Ethane Financial Price Swap Contracts 
+ Period                                |     | Settlement Index              |     | Contracts Sold 
+ Volume         
+ (MBbld)        |    |     | Weighted Average Price 
+ ($/Bbl)                |       |
+|:--------------------------------------|:----|:------------------------------|:----|:---------------|---:|:----|:-----------------------|------:|
+| August - December 2025 (closed)       |     | Mont Belvieu Ethane (non-Tet) |     |                | 11 |     | $                      | 10.46 |
+| January 2026 (closed)                 |     | Mont Belvieu Ethane (non-Tet) |     |                | 11 |     |                        | 10.94 |
+| February - December 2026              |     | Mont Belvieu Ethane (non-Tet) |     |                | 11 |     |                        | 10.94 |
+
+| Butane Financial Price Swap Contracts 
+ Period                                |     | Settlement Index              |     | Contracts Sold 
+ Volume         
+ (MBbld)        |   |     | Weighted Average Price 
+ ($/Bbl)                |       |
+|:--------------------------------------|:----|:------------------------------|:----|:---------------|--:|:----|:-----------------------|------:|
+| August - December 2025 (closed)       |     | Mont Belvieu Butane (non-Tet) |     |                | 7 |     | $                      | 36.28 |

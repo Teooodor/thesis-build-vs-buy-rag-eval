@@ -1,0 +1,19 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| OTC-cleared                 |     |                                 |      2,710 |      |   |      3,087 |      |
+| Bilateral OTC               |     |                                 |    186,420 |      |   |    183,174 |      |
+| Total commodities           |     |                                 |    555,133 |      |   |    510,420 |      |
+| Exchange-traded             |     |                                 |  2,327,060 |      |   |  1,868,855 |      |
+| OTC-cleared                 |     |                                 |      1,062 |      |   |      1,475 |      |
+| Bilateral OTC               |     |                                 |  1,634,183 |      |   |  1,256,905 |      |
+| Total equities              |     |                                 |  3,962,305 |      |   |  3,127,235 |      |
+| Subtotal                    |     |                                 | 43,211,153 |      |   | 36,861,600 |      |
+| Accounted for as hedges     |     |                                 |            |      |   |            |      |
+| OTC-cleared                 |     |                                 |    294,278 |      |   |    246,765 |      |
+| Bilateral OTC               |     |                                 |      1,157 |      |   |      3,588 |      |
+| Total interest rates        |     |                                 |    295,435 |      |   |    250,353 |      |
+| OTC-cleared                 |     |                                 |      6,105 |      |   |      5,041 |      |
+| Bilateral OTC               |     |                                 |     18,188 |      |   |     10,328 |      |
+| Total currencies            |     |                                 |     24,293 |      |   |     15,369 |      |
+| Subtotal                    |     |                                 |    319,728 |      |   |    265,722 |      |
+| Total notional amounts      |     | $                               | 43,530,881 |      | $ | 37,127,322 |      |

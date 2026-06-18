@@ -1,0 +1,20 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+Note 12 — Retirement Benefits
+
+Exelon presents its benefit obligations and plan assets net on its Consolidated Balance Sheets within the following line items:
+
+|                                                                |     | Pension Benefits |   2025 |     |   |   2024 |     | OPEB | 2025 |     |   | 2024 |
+|:---------------------------------------------------------------|:----|:-----------------|-------:|:----|:--|-------:|:----|:-----|-----:|:----|:--|-----:|
+| Other noncurrent assets                                        |     | $                |      — |     | $ |      — |     | $    |   44 |     | $ |   10 |
+| Other current liabilities                                      |     |                  |    -13 |     |   |    -15 |     |      |  -18 |     |   |  -20 |
+| Pension obligations                                            |     |                  | -1,749 |     |   | -1,745 |     |      |    — |     |   |    — |
+| Non-pension postretirement benefit obligations                 |     |                  |      — |     |   |      — |     |      | -546 |     |   | -472 |
+| Unfunded status, net (net benefit obligation less plan assets) |     | $                | -1,762 |     | $ | -1,760 |     | $    | -520 |     | $ | -482 |
+
+The following table provides the ABO and fair value of plan assets for all pension plans with an ABO in excess of plan assets. Information for pension and OPEB plans with projected benefit obligations (PBO) and accumulated postretirement benefit obligations (APBO), respectively, in excess of plan assets have been disclosed in the Obligations and Plan Assets table above as all pension and a majority of the OPEB plans are underfunded.
+
+|                               |     | Exelon |   2025 |     |   |   2024 |
+|:------------------------------|:----|:-------|-------:|:----|:--|-------:|
+| ABO                           |     | $      | 10,294 |     | $ | 10,076 |
+| Fair value of net plan assets |     |        |  8,975 |     |   |  8,785 |

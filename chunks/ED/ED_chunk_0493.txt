@@ -1,0 +1,16 @@
+[Company: CONSOLIDATED EDISON INC | Ticker: ED | Filing: 10-K]
+
+{166}------------------------------------------------
+
+|                                   |     | Fair Value of Level 3 at December 31, 2025 |     |            |                      |     |                                                                                    |     |                       |     |      Average 
+ Market Price |
+|:----------------------------------|:----|:-------------------------------------------|:----|:-----------|:---------------------|:----|:-----------------------------------------------------------------------------------|:----|:----------------------|:----|-------------:|
+|                                   |     | -Millions of Dollars                       |     |            | Valuation Techniques |     | Unobservable Inputs                                                                |     | Range                 |     |              |
+| Con Edison—Commodity              |     |                                            |     |            |                      |     |                                                                                    |     |                       |     |              |
+| Electricity                       |     |                                            |     | $(5)       | Discounted Cash Flow |     | Forward capacity prices ($/kW-month) (a)                                           |     | $1.36- $13.76per kW   |     |        $4.33 |
+| Transmission Congestion Contracts |     |                                            |     | Immaterial | Discounted Cash Flow |     | Inter-zonal forward price curves adjusted for historical zonal losses ($/MWh)  (b) |     | $(2.04) -$3.03per MWh |     |        $1.15 |
+| Total Con Edison—Commodity        |     |                                            |     | $(5)       |                      |     |                                                                                    |     |                       |     |              |
+| CECONY — Commodity                |     |                                            |     |            |                      |     |                                                                                    |     |                       |     |              |
+| Electricity                       |     |                                            |     | $(3)       | Discounted Cash Flow |     | Forward capacity prices ($/kW-month) (a)                                           |     | $1.36- $13.76per kW   |     |        $4.72 |
+| Transmission Congestion Contracts |     |                                            |     | Immaterial | Discounted Cash Flow |     | Inter-zonal forward price curves adjusted for historical zonal losses ($/MWh) (b)  |     | $(2.04) -$3.03per MWh |     |        $1.15 |
+| Total CECONY—Commodity            |     |                                            |     | $(3)       |                      |     |                                                                                    |     |                       |     |              |

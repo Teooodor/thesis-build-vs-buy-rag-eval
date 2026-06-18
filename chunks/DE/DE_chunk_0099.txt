@@ -1,0 +1,23 @@
+[Company: DEERE & CO | Ticker: DE | Filing: 10-K]
+
+| ​                         
+ ​                         | ​ 
+ ​ | ​          
+ ​          | ​ 
+ ​ | ​                
+ November 2, 2025 | ​         | ​ 
+ ​ | ​         
+ 2026      | ​       | ​ 
+ ​ |
+|:--------------------------|:--|:-----------|:--|:-----------------|:----------|:--|:----------|:--------|:--|
+| ​                         | ​ | ​          | ​ | Increase         |           | ​ | Increase  |         | ​ |
+| ​                         | ​ | Percentage | ​ | -Decrease        |           | ​ | -Decrease |         | ​ |
+| Assumptions               |   | Change     | ​ | PBO/APBO*        |           | ​ | Expense   |         |   |
+| Pensions:                 | ​ | ​          | ​ | ​                | ​         | ​ | ​         | ​       | ​ |
+| Discount rate**           |   | +/-.5      | ​ | $                | (474)/524 | ​ | $         | 8/20    | ​ |
+| Expected return on assets | ​ | +/-.5      | ​ | ​                | ​         | ​ |           | (63)/63 | ​ |
+| OPEB:                     | ​ | ​          | ​ | ​                | ​         | ​ | ​         | ​       | ​ |
+| Discount rate**           |   | +/-.5      | ​ |                  | (134)/145 | ​ |           | (5)/1   | ​ |
+| Expected return on assets |   | +/-.5      | ​ | ​                | ​         | ​ |           | (14)/14 | ​ |
+| Health care cost          
+ trend rate**              |   | +/-1.0     | ​ |                  | 255/(223) | ​ |           | 31/(36) | ​ |

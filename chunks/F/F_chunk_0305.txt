@@ -1,0 +1,13 @@
+[Company: FORD MOTOR CO | Ticker: F | Filing: 10-K]
+
+Transfers into and transfers out of the hierarchy levels are recognized as if they had taken place at the end of the reporting period.
+
+Valuation Method
+
+Fixed Income Securities . Fixed income securities primarily include government securities, government agency securities, corporate bonds, and asset-backed securities. We generally measure fair value using prices obtained from pricing services or quotes from dealers that make markets in such securities. Pricing methods and inputs to valuation models used by the pricing services depend on the security type (i.e., asset class). Where possible, fair values are generated using market inputs, including quoted prices (the closing price in an exchange market), bid prices (the price at which a buyer stands ready to purchase), and other market information. For fixed income securities that are not actively traded, the pricing services use alternative methods to determine fair value for the securities, including quotes for similar fixed income securities, matrix pricing, discounted cash flow using benchmark curves, or other factors. In certain cases, when market data are not available, we may use broker quotes or pricing services that use proprietary pricing models to determine fair value. The proprietary models incorporate unobservable inputs primarily consisting of prepayment curves, discount rates, default assumptions, recovery rates, yield assumptions, and credit spread assumptions.
+
+An annual review is performed on the security prices received from our pricing services, which includes discussion and analysis of the inputs used by the pricing services to value our securities. We also compare the price of certain securities sold close to the quarter end to the price of the same security at the balance sheet date to ensure the reported fair value is reasonable.
+
+Equities. Equity securities are primarily exchange-traded and are valued based on the closing bid, official close, or last trade pricing on an active exchange. If closing prices are not available, securities are valued at the last quoted bid price or may be valued using the last available price. Securities that are thinly traded or delisted are valued using pricing data not observable in the market.
+
+Commingled Funds. Fixed income and public equity securities may each be combined into commingled fund investments. Most commingled funds are valued to reflect our interest in the fund based on the reported year-end net asset value (“NAV”).

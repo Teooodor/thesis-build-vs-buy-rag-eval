@@ -1,0 +1,20 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions                                |     | As of December |         | 2025 |   |         | 2024 |
+|:---------------------------------------------|:----|:---------------|--------:|:-----|:--|--------:|:-----|
+| Common shareholders’ equity                  |     | $              | 109,819 |      | $ | 108,743 |      |
+| Impact of CECL transition                    |     |                |       – |      |   |     276 |      |
+| Deduction for goodwill                       |     |                |  -5,244 |      |   |  -5,159 |      |
+| Deduction for identifiable intangible assets |     |                |    -642 |      |   |    -638 |      |
+| Other adjustments                            |     |                |     364 |      |   |    -157 |      |
+| CET1 capital                                 |     |                | 104,297 |      |   | 103,065 |      |
+| Preferred stock                              |     |                |  15,153 |      |   |  13,253 |      |
+| Deduction for investments in covered funds   |     |                |    -504 |      |   |    -669 |      |
+| Other adjustments                            |     |                |      -3 |      |   |      -2 |      |
+| Tier 1 capital                               |     | $              | 118,943 |      | $ | 115,647 |      |
+| Standardized Tier 2 and Total capital        |     |                |         |      |   |         |      |
+| Tier 1 capital                               |     | $              | 118,943 |      | $ | 115,647 |      |
+| Qualifying subordinated debt                 |     |                |   8,856 |      |   |   9,124 |      |
+| Allowance for credit losses                  |     |                |   2,879 |      |   |   5,011 |      |
+| Other adjustments                            |     |                |     -13 |      |   |     -10 |      |
+| Standardized Tier 2 capital                  |     |                |  11,722 |      |   |  14,125 |      |

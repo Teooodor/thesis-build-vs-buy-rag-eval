@@ -1,0 +1,33 @@
+[Company: Fortinet, Inc. | Ticker: FTNT | Filing: 10-K]
+
+RSUs and PSUs settle into shares of common stock upon vesting. Upon the vesting of the RSUs and PSUs, we net-settle the RSUs and PSUs and withhold a portion of the shares to satisfy employee withholding tax requirements. The payment of the withheld taxes to the tax authorities is reflected as a financing activity within the consolidated statements of cash flows.
+
+The following summarizes the number and value of the shares withheld for employee taxes (in millions):
+
+|                           |     | Year Ended December 31, |  2025 |     |   |  2024 |     |   |  2023 |
+|:--------------------------|:----|:------------------------|------:|:----|:--|------:|:----|:--|------:|
+| Shares withheld for taxes |     |                         |   1.3 |     |   |   1.5 |     |   |   1.8 |
+| Amount withheld for taxes |     | $                       | 126.5 |     | $ | 101.0 |     | $ | 112.5 |
+
+Stock Options
+
+In determining the fair value of our stock options, we use the Black-Scholes model, which employs the following assumptions.
+
+Expected Term —The expected term represents the period that our stock-based awards are expected to be outstanding. We believe that we have sufficient historical experience for determining the expected term of the stock option award, and therefore, we calculated our expected term based on historical experience instead of using the simplified method.
+
+Expected Volatility —The expected volatility of our common stock is based on our weighted-average implied and historical volatility.
+
+Fair Value of Common Stock —The fair value of our common stock is the closing sales price of the common stock effective on the date of grant.
+
+Risk-Free Interest Rate —We base the risk-free interest rate on the implied yield available on U.S. Treasury zero-coupon issues with an equivalent remaining term.
+
+<div align='center'>105</div>
+
+{108}------------------------------------------------
+
+#### FORTINET, INC.
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS—(Continued)
+Expected Dividend —The expected dividend weighted-average assumption is zero.
+
+The following table summarizes the weighted-average assumptions relating to our stock options:

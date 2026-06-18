@@ -1,0 +1,13 @@
+[Company: ALLSTATE CORP | Ticker: ALL | Filing: 10-K]
+
+| Change in fair value of interest-sensitive assets(1) (2) | ($ in millions) | As of December 31, |   2025 |     |   |   2024 |
+|:---------------------------------------------------------|:----------------|:-------------------|-------:|:----|:--|-------:|
+| -100 bps interest rate change                            |                 | $                  |  3,252 |     | $ |  2,996 |
+| +100 bps interest rate change                            |                 |                    | -3,021 |     |   | -2,765 |
+| +200 bps interest rate change                            |                 |                    | -5,812 |     |   | -5,298 |
+
+(1) Includes the effects of interest rate derivatives. (2) As of December 31, 2025, we held fixed income securities of $59.11 billion compared to $52.75 billion as of December 31, 2024. Credit spread risk is the risk that we will incur a loss due to adverse changes in credit spreads (“spreads”). A credit spread is the additional yield on fixed income securities and loans above the risk-free rate that market participants require to compensate them for assuming credit, liquidity or prepayment risks. This risk arises from many of our primary activities, as we invest substantial funds in spread-sensitive fixed income assets. Our assessment of credit spread risk reflects the effect of changing credit spreads on spread-sensitive assets, including investments with callable or prepayable features. As of December 31, 2025 and 2024, the spread duration (1) was 4.6 and 4.7, respectively.
+
+| Change in fair value of spread-sensitive assets(1) | ($ in millions) | As of December 31, |   2025 |     |   |   2024 |
+|:---------------------------------------------------|:----------------|:-------------------|-------:|:----|:--|-------:|
+| +100 bps credit spread change                      |                 | $                  | -2,125 |     | $ | -2,118 |

@@ -1,0 +1,19 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+#### Volatility Trading
+Cboe pioneered the trading of exchange-traded volatility products with its introduction of VIX futures in 2004 and VIX options in 2006. The VIX Index, although not directly tradable, is based on the mid-point of real-time quotes of SPX options and is designed to reflect investors’ consensus view of future 30-day expected stock market volatility. The VIX Index methodology provides the basis for the creation of VIX options and futures. The final settlement value of VIX options and futures is determined on their expiration date through a Special Opening Quotation (“SOQ”) of the VIX Index. The SOQ calculation uses opening trade prices of selected options unless there is no opening price, in which case the opening price used in the SOQ calculation is the midpoint of the highest bid and lowest offer at the time of the opening. Since we started offering these products, we have seen trading from a number of different customer segments utilizing a number of different trading strategies, including hedging extreme stock market declines, also known as “tail risk” hedging, and risk-managed strategies that seek to capture the relative price changes of expected volatility at different times in the future.
+
+To help investors better manage market volatility, we also offer the VIX1D, the U.S. Treasury Market Volatility Index (VIXTLT), VIX Weeklys options and futures, mini VIX futures, nearly 24x5 trading in VIX options and futures, Cboe S&P 500 Variance Futures, and Options on VIX futures.
+
+#### Proprietary Indices
+We also calculate and disseminate proprietary indices that are licensed for use by third parties or are used as the basis for Cboe proprietary products. These proprietary indices are built through our in-house Cboe Labs research and development and Cboe Data Vantage business teams, often in connection with our strategic relationships and license agreements with index providers. Our proprietary indices include:
+
+• volatility indices based on broad-based market indices, such as the S&P 500 and the Russell 2000;
+
+• volatility indices based on ETFs;
+
+• indices based on Bitcoin ETFs;
+
+• the Cboe Magnificent 10 Index; and
+
+• options strategy benchmark indices, such as the Cboe BuyWrite, PutWrite, and Collar indices based on the S&P 500 and Russell 2000 and BuyWrite indices based on other broad-based market indices.

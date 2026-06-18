@@ -1,0 +1,25 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+Privately placed fixed maturity securities are valued based on the credit quality and duration of comparable marketable securities, which may be securities of another issuer with similar characteristics. In some instances, a matrix-based pricing model is used. These models consider the current level of risk-free interest rates, corporate spreads, credit quality of the issuer and cash flow characteristics of the security. Additional factors such as net worth of the borrower, value of collateral, capital structure of the borrower, presence of guarantees and Athene’s evaluation of the borrower’s ability to compete in its relevant market are also considered. Privately placed fixed maturity securities are classified as Level 2 or 3.
+
+Equity securities
+
+Fair values of publicly traded equity securities are based on quoted market prices and classified as Level 1. Other equity securities, typically private equities or equity securities not traded on an exchange, are valued based on other sources, such as commercial pricing services or brokers, and are classified as Level 2 or 3.
+
+Mortgage loans
+
+Athene estimates fair value monthly using discounted cash flow analysis and rates being offered for similar loans to borrowers with similar credit ratings. Loans with similar characteristics are aggregated for purposes of the calculations. The discounted cash flow model uses unobservable inputs, including estimates of discount rates and loan prepayments. For mortgage loans that Athene has entered into an agreement to sell at a specified price, the fair value is based on the agreed upon price. Mortgage loans are classified as Level 3.
+
+Investment funds
+
+Investment funds are typically measured using NAV as a practical expedient in determining fair value and are not classified in the fair value hierarchy. The carrying value reflects a pro rata ownership percentage as indicated by NAV in the investment fund financial statements, which may be adjusted if it is determined NAV is not calculated consistent with investment company fair value principles. The underlying investments of the investment funds may have significant unobservable inputs, which may include but are not limited to, comparable multiples and WACC rates applied in valuation models or a discounted cash flow model.
+
+Certain investment funds for which Athene has elected the fair value option are included in Level 3 and are priced based on market accepted valuation models. The valuation models use significant unobservable inputs, which include material non-public financial information, estimation of future distributable earnings and demographic assumptions.
+
+Other investments
+
+The fair values of other investments are determined using a discounted cash flow model using discount rates for similar investments.
+
+<div align='center'>211</div>
+
+{211}------------------------------------------------

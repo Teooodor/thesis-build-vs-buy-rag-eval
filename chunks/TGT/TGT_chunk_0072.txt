@@ -1,0 +1,15 @@
+[Company: TARGET CORP | Ticker: TGT | Filing: 10-K]
+
+|                                                        | Denominator |   | January 31, 2026 |     |   | February 1, 2025 |     |   | February 3, 2024 |
+|:-------------------------------------------------------|:------------|:--|-----------------:|:----|:--|-----------------:|:----|:--|-----------------:|
+| Current portion of long-term debt and other borrowings |             | $ |            2,130 |     | $ |            1,636 |     | $ |            1,116 |
+| + Noncurrent portion of long-term debt                 |             |   |           14,326 |     |   |           14,304 |     |   |           14,922 |
+| + Shareholders' investment                             |             |   |           16,165 |     |   |           14,666 |     |   |           13,432 |
+| + Operating lease liabilities(c)                       |             |   |            3,834 |     |   |            3,935 |     |   |            3,608 |
+| - Cash and cash equivalents                            |             |   |            5,488 |     |   |            4,762 |     |   |            3,805 |
+| Invested capital                                       |             | $ |           30,967 |     | $ |           29,779 |     | $ |           29,273 |
+| Average invested capital(d)                            |             | $ |           30,373 |     | $ |           29,526 |     |   |                  |
+
+| After-tax return on invested capital(e) |     | 13.8 | % |     | 15.4 | % |
+
+(a) Represents the add-back to operating income driven by the hypothetical interest expense we would incur if the property under our operating leases were owned or accounted for as finance leases. Calculated using the discount rate for each lease and recorded as a component of rent expense within Operating Income. Operating lease interest is added back to Operating Income in the ROIC calculation to control for differences in capital structure between us and our competitors.

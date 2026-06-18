@@ -1,0 +1,15 @@
+[Company: EXPAND ENERGY Corp | Ticker: EXE | Filing: 10-K]
+
+|                            |     |                 | December 31, 2025 |     |            |     |     |                 | December 31, 2024 |     |            |     |
+|:---------------------------|:----|:----------------|------------------:|:----|:-----------|----:|:----|:----------------|------------------:|:----|:-----------|----:|
+|                            |     | Notional Volume |                   |     | Fair Value |     |     | Notional Volume |                   |     | Fair Value |     |
+| Natural gas (Bcf):         |     |                 |                   |     |            |     |     |                 |                   |     |            |     |
+| Fixed-price swaps          |     |                 |               756 |     | $          | 128 |     |                 |               369 |     | $          | -28 |
+| Two-way collars            |     |                 |             1,143 |     |            | 212 |     |                 |             1,098 |     |            | -27 |
+| Three-way collars          |     |                 |               175 |     |            |  32 |     |                 |               161 |     |            |  60 |
+| Call options (purchased)   |     |                 |                 — |     |            |   — |     |                 |                73 |     |            |   1 |
+| Call options (sold)        |     |                 |                73 |     |            |  -1 |     |                 |               219 |     |            | -16 |
+| Basis protection swaps     |     |                 |               337 |     |            | -66 |     |                 |               279 |     |            | -39 |
+| Total natural gas          |     |                 |             2,484 |     |            | 305 |     |                 |             2,199 |     |            | -49 |
+| Oil (MMBbls):              |     |                 |                   |     |            |     |     |                 |                   |     |            |     |
+| Three-way collars          |     |                 |                 — |     | $          |   2 |     |                 |                 2 |     | $          |   4 |

@@ -1,0 +1,24 @@
+[Company: COPART INC | Ticker: CPRT | Filing: 10-K]
+
+<div align='center'>67</div>
+
+{69}------------------------------------------------
+
+The components of right-of-use assets and lease liabilities on the consolidated balance sheets were as follows (In thousands):
+
+|                                           | Lease Asset and Liabilities |                                                                 | Balance Sheet Classification (In thousands) |   | July 31, 2025 |     |   | July 31, 2024 |
+|:------------------------------------------|:----------------------------|:----------------------------------------------------------------|:--------------------------------------------|:--|--------------:|:----|:--|--------------:|
+| Operating lease right-of-use assets       |                             | Operating lease right-of-use assets                             |                                             | $ |        99,708 |     | $ |       116,301 |
+| Finance lease right-of-use assets         |                             | Property and equipment, net                                     |                                             |   |         2,648 |     |   |             — |
+| Total lease assets, net                   |                             |                                                                 |                                             | $ |       102,356 |     | $ |       116,301 |
+| Operating lease liabilities - current     |                             | Current portion of operating and finance lease liabilities      |                                             | $ |        19,810 |     | $ |        21,304 |
+| Finance lease liabilities - current       |                             | Current portion of operating and finance lease liabilities      |                                             |   |            59 |     |   |             — |
+| Operating lease liabilities - non-current |                             | Operating and finance lease liabilities, net of current portion |                                             |   |        81,224 |     |   |        97,429 |
+| Finance lease liabilities - non-current   |                             | Operating and finance lease liabilities, net of current portion |                                             |   |         2,646 |     |   |             — |
+| Total lease liabilities                   |                             |                                                                 |                                             | $ |       103,739 |     | $ |       118,733 |
+
+The weighted-average remaining lease terms and discount rates as of July 31, 2025 were as follows:
+
+|                  |     | Weighted-Average Remaining Lease Term (In years) |     | Weighted-Average Discount Rate(1) |      |   |
+| Operating leases |     |                                             8.52 |     |                                   | 4.29 | % |
+| Finance leases   |     |                                            30.35 |     |                                   | 4.48 | % |

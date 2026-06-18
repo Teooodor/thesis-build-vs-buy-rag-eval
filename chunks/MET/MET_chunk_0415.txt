@@ -1,0 +1,13 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Effect of changes in cash flow assumptions (1)                                               |     |                       |     |                          |     28 |          |     |      |     36 |          |     |      |     58 |          |
+| Effect of actual variances from expected experience (2)                                      |     |                       |     |                          |   -108 |          |     |      |   -135 |          |     |      |    -30 |          |
+| Adjusted balance                                                                             |     |                       |     |                          | 15,172 |          |     |      | 17,099 |          |     |      | 18,237 |          |
+| Issuances                                                                                    |     |                       |     |                          |    630 |          |     |      |    558 |          |     |      |    729 |          |
+| Interest accrual                                                                             |     |                       |     |                          |    383 |          |     |      |    368 |          |     |      |    370 |          |
+| Benefit payments                                                                             |     |                       |     |                          |   -970 |          |     |      |   -958 |          |     |      | -1,174 |          |
+| Effect of foreign currency translation                                                       |     |                       |     |                          |    143 |          |     |      | -1,815 |          |     |      |   -964 |          |
+| Balance at December 31, at original discount rate                                            |     |                       |     |                          | 15,358 |          |     |      | 15,252 |          |     |      | 17,198 |          |
+| Effect of changes in discount rate assumptions                                               |     |                       |     |                          | -1,390 |          |     |      |     11 |          |     |      |    224 |          |
+| Effect of foreign currency translation on the effect of changes in discount rate assumptions |     |                       |     |                          |     82 |          |     |      |    -73 |          |     |      |     13 |          |
+| Balance at December 31, at current discount rate at balance sheet date                       |     |                       |     |                          | 14,050 |          |     |      | 15,190 |          |     |      | 17,435 |          |

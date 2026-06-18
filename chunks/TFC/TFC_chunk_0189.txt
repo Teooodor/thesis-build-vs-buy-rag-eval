@@ -1,0 +1,23 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Table 16: Asset Quality                                 | (Dollars in millions) |   | Dec 31, 2025 |     |   | Dec 31, 2024 |
+|:--------------------------------------------------------|:----------------------|:--|-------------:|:----|:--|-------------:|
+| NPAs:                                                   |                       |   |              |     |   |              |
+| NPLs:                                                   |                       |   |              |     |   |              |
+| Commercial and industrial                               |                       | $ |          839 |     | $ |          521 |
+| CRE                                                     |                       |   |           47 |     |   |          298 |
+| Commercial construction                                 |                       |   |           41 |     |   |            3 |
+| Residential mortgage                                    |                       |   |          213 |     |   |          166 |
+| Home equity                                             |                       |   |           99 |     |   |          116 |
+| Indirect auto                                           |                       |   |          267 |     |   |          259 |
+| Other consumer                                          |                       |   |           71 |     |   |           66 |
+| Total NPLs HFI                                          |                       |   |        1,577 |     |   |        1,429 |
+| Loans held for sale                                     |                       |   |            — |     |   |            — |
+| Total nonperforming loans and leases                    |                       |   |        1,577 |     |   |        1,429 |
+| Foreclosed real estate                                  |                       |   |            3 |     |   |            3 |
+| Other foreclosed property                               |                       |   |           53 |     |   |           45 |
+| Total nonperforming assets                              |                       | $ |        1,633 |     | $ |        1,477 |
+| Loans 90 days or more past due and still accruing:      |                       |   |              |     |   |              |
+| Commercial and industrial                               |                       | $ |            3 |     | $ |           19 |
+| CRE                                                     |                       |   |            — |     |   |            1 |
+| Lease financing                                         |                       |   |              |     |   |              |

@@ -1,0 +1,15 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+| As of December 31, 2025   |     | Amounts Presented on the Consolidated Balance Sheet 
+ (In millions)                                       |     |     | Amounts Not Offset on the Consolidated Balance Sheets 
+ Financial Instruments(1)                              |    |     | Collateral Pledged(2) |     |     | Net Amounts |    |
+|:--------------------------|:----|:----------------------------------------------------|----:|:----|:------------------------------------------------------|---:|:----|:----------------------|----:|:----|:------------|---:|
+| Derivative liabilities(3) |     | $                                                   | 158 |     | $                                                     | 13 |     | $                     | 122 |     | $           | 23 |
+| As of December 31, 2024   |     |                                                     |     |     |                                                       |    |     |                       |     |     |             |    |
+| Derivative liabilities(3) |     | $                                                   |  37 |     | $                                                     | 23 |     | $                     |   7 |     | $           |  7 |
+
+(1) For derivative positions, this includes any derivative fair value that could be offset in the event of counterparty default. For reverse repurchase positions this includes any receivable that could be offset in the event of counterparty default.
+
+(2) Includes cash and the fair value of securities exchanged with the counterparty. For reverse repurchase agreements, these securities are not included in the consolidated balance sheet unless the counterparty defaults.
+
+(3) We received cash collateral from derivative counterparties totaling $ 2million and $ 162million as of December 31, 2025 and 2024, respectively, and securities from derivative counterparties with a fair value of $ 90million and $ 30million as of December 31, 2025 and 2024, respectively. We posted $ 156million and $ 7million of cash collateral as of December 31, 2025 and 2024, respectively, and securities to derivative counterparties with a fair value of $ 91million and nilas of December 31, 2025 and 2024, respectively.

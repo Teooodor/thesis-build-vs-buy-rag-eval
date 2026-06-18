@@ -1,0 +1,19 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+Investments in Debt and Equity Securities
+
+The fair values of our investments in debt and equity securities using quoted market prices from daily exchange traded markets are based on the closing price as of the balance sheet date and are classified as Level 1. The fair values of our investments in debt and equity securities classified as Level 2 are priced using quoted market prices for similar instruments or nonbinding market prices that are corroborated by observable market data. Inputs into these valuation techniques include actual trade data, benchmark yields, broker/dealer quotes and other similar data. These inputs are obtained from quoted market prices, independent pricing vendors or other sources.
+
+Derivative Financial Instruments
+
+The fair values of our futures contracts are primarily determined using quoted contract prices on futures exchange markets. The fair values of these instruments are based on the closing contract prices as of the balance sheet date and are classified as Level 1.
+
+The fair values of our derivative instruments other than futures are determined using standard valuation models. The significant inputs used in these models are readily available in public markets, or can be derived from observable market transactions, and therefore have been classified as Level 2. Inputs used in these standard valuation models for derivative instruments other than futures include the applicable exchange rates, forward rates, interest rates, discount rates and commodity prices. The standard valuation model for options also uses implied volatility as an additional input. The discount rates are based on the historical U.S. Deposit or U.S. Treasury rates, and the implied volatility specific to options is based on quoted rates from financial institutions.
+
+Included in the fair values of derivative instruments is an adjustment for nonperformance risk. The adjustment is based on current credit default swap (“CDS”) rates applied to each contract, by counterparty. We use our counterparty’s CDS rate when we are in an asset position and our own CDS rate when we are in a liability position. The adjustment for nonperformance risk did not have a significant impact on the estimated fair values of our derivative instruments.
+
+<div align='center'>110</div>
+
+{112}------------------------------------------------
+
+The following tables summarize those assets and liabilities measured at fair value on a recurring basis (in millions):

@@ -1,0 +1,16 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+Table 29: Amount of Uninsured Time Deposits by Contractual Maturity (1)
+
+|                         |     |        | December 31, 2025 |     |            |       |   |     |        | December 31, 2024 |     |            |       |   |
+|:------------------------|:----|:-------|------------------:|:----|:-----------|------:|:--|:----|:-------|------------------:|:----|:-----------|------:|:--|
+| (Dollars in millions)   |     | Amount |                   |     | % of Total |       |   |     | Amount |                   |     | % of Total |       |   |
+| Up to three months      |     | $      |             3,537 |     |            |  27.4 | % |     | $      |             4,619 |     |            |  45.6 | % |
+| > 3 months to 6 months  |     |        |             3,410 |     |            |  26.5 |   |     |        |             1,675 |     |            |  16.6 |   |
+| > 6 months to 12 months |     |        |             4,221 |     |            |  32.8 |   |     |        |             2,596 |     |            |  25.6 |   |
+| > 12 months             |     |        |             1,718 |     |            |  13.3 |   |     |        |             1,230 |     |            |  12.2 |   |
+| Total                   |     | $      |            12,886 |     |            | 100.0 | % |     | $      |            10,120 |     |            | 100.0 | % |
+
+__________
+
+(1) Some customers have time deposits in excess of the federal deposit insurance limit, making a portion of the deposit uninsured. As of December 31, 2025 and 2024, the total time deposit amount with some portion in excess of the insured amount was $17.4 billion and $15.2 billion, respectively.

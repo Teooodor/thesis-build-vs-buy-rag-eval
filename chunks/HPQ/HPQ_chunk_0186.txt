@@ -1,0 +1,21 @@
+[Company: HP INC | Ticker: HPQ | Filing: 10-K]
+
+RSU and stock option grants provide for accelerated vesting in certain circumstances as defined in the plans and related grant agreements, including termination in connection with a change in control.
+
+Restricted Stock Units
+
+HP uses the closing stock price on the grant date to estimate the fair value of service-based restricted stock units. HP estimates the fair value of restricted stock units subject to performance-adjusted vesting conditions using a combination of the closing stock price on the grant date and a Monte Carlo simulation model. The assumptions used to measure the fair value of restricted stock units subject to performance-adjusted vesting conditions in the Monte Carlo simulation model were as follows:
+
+|                                         |     | For the fiscal years ended October 31 |      |     |     |      |      |     |     |      |      |     |
+|                                         |     |                                  2025 |      |     |     | 2024 |      |     |     | 2023 |      |     |
+| Expected volatility(1)                  |     |                                       | 34.0 |   % |     |      | 33.9 |   % |     |      | 44.4 |   % |
+| Risk-free interest rate(2)              |     |                                       |  4.0 |   % |     |      |  4.1 |   % |     |      |  4.0 |   % |
+| Expected performance period in years(3) |     |                                       |      | 2.9 |     |      |      | 2.9 |     |      |      | 2.9 |
+
+(1) The expected volatility was estimated using the historical volatility derived from HP’s common stock.
+
+(2) The risk-free interest rate was estimated based on the yield on U.S. Treasury zero-coupon issues.
+
+(3) The expected performance period was estimated based on the length of the remaining performance period from the grant date.
+
+A summary of restricted stock units activity is as follows:

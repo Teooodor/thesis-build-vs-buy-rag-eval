@@ -1,0 +1,13 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+We do not have counterparty credit risk with respect to institutional spot FX trades occurring on our platform because Cboe FX is not a counterparty to any FX transactions. All transactions occurring on our platform occur bilaterally between two banks or prime brokers as counterparties to the trade. While Cboe FX does not have direct counterparty risk, Cboe FX may suffer a decrease in transaction volume if a bank or prime broker experiences an event that causes other prime brokers to decrease or revoke the credit available to the prime broker experiencing the event. Therefore, Cboe FX may have risk that is related to the credit of the banks and prime brokers that trade FX on the Cboe FX platform.
+
+We also have credit risk related to transaction fees that are billed in arrears to customers on a monthly basis. Our potential exposure to credit losses on these transactions is represented by the receivable balances in our balance sheet. Our customers are financial institutions whose ability to satisfy their contractual obligations may be impacted by volatile securities markets.
+
+The Company is exposed to further credit and investment risk through our clearing operations. Cboe Clear Europe holds material amounts of clearing member collateral, both cash and non-cash deposits, which are held or invested primarily to provide security of capital while minimizing credit risk as well as liquidity and market risks. Cboe Clear U.S. holds amounts of clearing member collateral in the form of cash. The following is a summary of the risks associated with these deposits and how these risks are mitigated:
+
+• Credit Risk – The credit risk is predominantly in the event a clearing member fails to meet a financial or contractual obligation and relates to custodians and settlement banks. Cboe Clear Europe attempts to mitigate this risk through minimum participant requirements for existing clearing members and SFT's special clearing members and monitoring their financial health. To cover potential loss to Cboe Clear Europe in the event of a clearing member default, collateral is required from clearing members. Besides potential defaults of clearing members, the main credit risk faced by the clearinghouse is exposure to clearing members when a trade fails to settle. To help mitigate this risk, a fail fee is charged to discourage late settlements. This fee covers Cboe Clear Europe’s costs but also acts as a deterrent as required by applicable settlement efficiency regulation. Cboe Clear U.S. sets minimum
+
+<div align='center'>83</div>
+
+{83}------------------------------------------------

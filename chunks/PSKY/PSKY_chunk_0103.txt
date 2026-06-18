@@ -1,0 +1,17 @@
+[Company: Paramount Skydance Corp | Ticker: PSKY | Filing: 10-K]
+
+|                                   |     | Year Ended December 31, 2024 |     |                                     |     | Impact from Items Affecting Comparability 
+ Predecessor                               |     |   |        |     |     |   |     |
+|:----------------------------------|:----|:-----------------------------|:----|:------------------------------------|:----|:------------------------------------------|:----|:--|-------:|:----|:----|:--|----:|
+|                                   |     |                              |     | Earnings (Loss) Before Income Taxes |     | Benefit from (Provision for) Income Taxes |     |   |        |     |     |   |     |
+| Programming charges (Note 4)      |     |                              |     |                                     |     |                                           |     | $ | -1,118 |     |     | $ | 275 |
+| Impairment charges (Note 4)       |     |                              |     |                                     |     |                                           |     | $ | -6,130 |     |     | $ | 380 |
+| Restructuring charges (Note6)     |     |                              |     |                                     |     |                                           |     | $ |   -554 |     |     | $ | 120 |
+| Transaction-related items (Note6) |     |                              |     |                                     |     |                                           |     | $ |    -62 |     |     | $ |   3 |
+| Other corporate matters (Note6)   |     |                              |     |                                     |     |                                           |     | $ |   -131 |     |     | $ |  32 |
+| Loss from investments             |     |                              |     |                                     |     |                                           |     | $ |    -17 |     |     | $ |  -7 |
+| Net discrete tax provision(a)     |     |                              |     |                                     |     |                                           |     |   |        | n/a |     | $ | -36 |
+
+n/a - not applicable
+
+(a) The net discrete tax provision for 2024 is primarily attributable to the establishment of a valuation allowance on our interest limitation carryforward deferred tax asset that was not expected to be realized because of a reduction in our deferred tax liabilities caused by the goodwill impairment charge in the second quarter of 2024. This impact was partially offset by amounts realized in connection with the filing of our tax returns in certain international jurisdictions.

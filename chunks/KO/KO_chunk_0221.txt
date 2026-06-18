@@ -1,0 +1,21 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+The following table presents the fair values of the Company’s derivative instruments that were designated and qualified as part of a hedging relationship (in millions):
+
+| Derivatives Designated as Hedging Instruments |     | Financial Statement Line Item Impacted1   |     | Fair Value1,2 |     | December 31, 
+ 2025         |   |     | December 31, 
+ 2024         |
+|:----------------------------------------------|:----|:------------------------------------------|:----|:--------------|----:|:-------------|:--|----:|:-------------|
+| Assets:                                       |     |                                           |     |               |     |              |   |     |              |
+| Foreign currency contracts                    |     | Prepaid expenses and other current assets |     | $             | 125 |              | $ | 311 |              |
+| Foreign currency contracts                    |     | Other noncurrent assets                   |     |               |  31 |              |   |  82 |              |
+| Commodity contracts                           |     | Prepaid expenses and other current assets |     |               |   — |              |   |   2 |              |
+| Interest rate contracts                       |     | Other noncurrent assets                   |     |               | 142 |              |   |  27 |              |
+| Total assets                                  |     |                                           |     | $             | 298 |              | $ | 422 |              |
+| Liabilities:                                  |     |                                           |     |               |     |              |   |     |              |
+| Foreign currency contracts                    |     | Accounts payable and accrued expenses     |     | $             | 205 |              | $ |  14 |              |
+| Foreign currency contracts                    |     | Other noncurrent liabilities              |     |               |  28 |              |   |  39 |              |
+| Commodity contracts                           |     | Accounts payable and accrued expenses     |     |               |   9 |              |   |   — |              |
+| Interest rate contracts                       |     | Accounts payable and accrued expenses     |     |               |  17 |              |   |   — |              |
+| Interest rate contracts                       |     | Other noncurrent liabilities              |     |               | 700 |              |   | 922 |              |
+| Total liabilities                             |     |                                           |     | $             | 959 |              | $ | 975 |              |

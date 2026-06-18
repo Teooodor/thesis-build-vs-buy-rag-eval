@@ -1,0 +1,19 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+<div align='center'>5</div>
+
+{5}------------------------------------------------
+
+#### Foundry
+Foundry transforms the ways organizations operate by creating a central operating system for their interconnected data, logic, and action. Individual users can integrate and analyze the data they need in one place, connecting models across workflows, teams, and organization units for continuous decision optimization. The speed with which users can experiment and test new ideas is what makes the software stick.
+
+Data projects often fail because data pipelines are often devoid of value creation and disconnected from analytical and operational domains. The Ontology aims to solve the root of this problem, by providing a common system for data, analytics, and operations. Foundry’s multimodal interfaces allow users to build data pipelines, perform high-scale analytics, and build rich operational applications – all through intuitive graphical interfaces, fully-featured application programming interfaces, and software development kits. All of our commercial customers now use it, as do many of our government customers.
+
+#### AIP
+AIP enables responsible AI-advantage across the enterprise and government by using primary, core components built to effectively activate LLMs and other AI within any organization. It provides unified access to open-source, self-hosted, and commercially available LLMs that can transform structured and unstructured data into LLM-understandable objects and can turn organizations’ actions and processes into tools for humans and LLM-driven agents. AIP can allow organizations to power operational use of AI and LLMs with interfaces for decision making, feedback, and safe hand-off among AI agents and human operators with wide-spectrum security and audit controls, which allow for granular control over model usage and integrated human review checkpoints throughout the workflows. AIP is seamlessly bundled with existing Palantir offerings such as the Foundry, Gotham, and Apollo platforms.
+
+#### Apollo
+We have always prioritized meeting our customers wherever they need us most. We originally built Apollo to enable the continuous delivery of our software wherever our customers are: in the cloud, on-premises, or even more rugged environments. Today, Apollo enables the rapid, secure delivery of our software and updates across our business, and also enables our customers to securely deploy their own software in virtually any environment. Apollo provides a single control layer to coordinate ongoing delivery of new features, security updates, and platform configurations.
+
+#### Our Customers
+We work with many of the world’s leading government and commercial institutions. As of December 31, 2025, we had 954 customers.

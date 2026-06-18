@@ -1,0 +1,15 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+• Our calculations of net present value apply appropriate spreads over the benchmark yield curve for select assets and liabilities to capture the inherent risks (including credit risk) to discount expected interest and principal cash flows.
+
+• In instances where an interest rate scenario would result in a rate less than 0%, we assume a rate of 0% for that scenario. This assumption applies only to jurisdictions that do not have a practice of employing negative policy rates. In jurisdictions that have negative policy rates, we do not floor interest rates at 0%.
+
+Our current economic value of equity sensitivity profile demonstrates that our economic value of equity decreases in higher interest rate scenarios and increases in lower interest rate scenarios. The decrease in higher rate scenarios is due to the declines in the projected value of our fixed rate assets being only partially offset by corresponding movements in the projected value of our deposits and other liabilities. The pace of economic value of equity decrease is larger for the +200 bps scenario as our deposits are assumed to reprice more rapidly in higher interest rate environments.
+
+Our combined economic value of equity sensitivity decreased as compared to December 31, 2024, driven largely by the Transaction. Discover’s assets had a large concentration of short duration, floating rate Credit Card balances and we terminated Discover’s existing interest rate swaps in cash flow hedging relationships as they no longer met the conditions of a qualifying accounting hedge at the Closing Date.
+
+| 124 |     | Capital One Financial Corporation (COF) |
+
+{125}------------------------------------------------
+
+Table 32 shows the estimated percentage impact on our projected baseline net interest income and our current economic value of equity calculated under the methodology described above as of December 31, 2025 and 2024.

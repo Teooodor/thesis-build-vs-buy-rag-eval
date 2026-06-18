@@ -1,0 +1,10 @@
+[Company: Fox Corp | Ticker: FOXA | Filing: 10-K]
+
+| Borrowings                                                                       |     |                              |      — |     |      |  1,232 |     |      |      — |
+| Dividends paid and distributions                                                 |     |                              |   -277 |     |      |   -281 |     |      |   -299 |
+| Sale of subsidiary noncontrolling interest                                       |     |                              |      — |     |      |      — |     |      |     35 |
+| Other financing activities, net                                                  |     |                              |    122 |     |      |    -42 |     |      |    -26 |
+| Net cash used in financing activities                                            |     |                              | -1,755 |     |      | -1,341 |     |      | -2,290 |
+| Net increase (decrease) in cash and cash equivalents                             |     |                              |  1,032 |     |      |     47 |     |      |   -928 |
+| Cash and cash equivalents, beginning of year                                     |     |                              |  4,319 |     |      |  4,272 |     |      |  5,200 |
+| Cash and cash equivalents, end of year                                           |     | $                            |  5,351 |     | $    |  4,319 |     | $    |  4,272 |

@@ -1,0 +1,17 @@
+[Company: YUM BRANDS INC | Ticker: YUM | Filing: 10-K]
+
+| Assets                                           |     | 2025 |       |      |     | 2024 |       |      |     | Consolidated Balance Sheet                     |
+|:-------------------------------------------------|:----|:-----|------:|-----:|:----|:-----|------:|-----:|:----|:-----------------------------------------------|
+| Operating lease right-of-use assets              |     | $    | 1,213 |      |     | $    |   881 |      |     | Other assets                                   |
+| Finance lease right-of-use assets                |     |      |   128 |      |     |      |    49 |      |     | Property, plant and equipment, net             |
+| Total right-of-use assets(a)                     |     | $    | 1,341 |      |     | $    |   930 |      |     |                                                |
+| Liabilities                                      |     |      |       |      |     |      |       |      |     |                                                |
+| Current                                          |     |      |       |      |     |      |       |      |     |                                                |
+| Operating                                        |     | $    |   105 |      |     | $    |    91 |      |     | Accounts payable and other current liabilities |
+| Finance                                          |     |      |    11 |      |     |      |     8 |      |     | Short-term borrowings                          |
+| Non-current                                      |     |      |       |      |     |      |       |      |     |                                                |
+| Operating                                        |     |      | 1,174 |      |     |      |   862 |      |     | Other liabilities and deferred credits         |
+| Finance                                          |     |      |   137 |      |     |      |    59 |      |     | Long-term debt                                 |
+| Total lease liabilities(a)                       |     | $    | 1,427 |      |     | $    | 1,020 |      |     |                                                |
+| Weighted-average Remaining Lease Term (in years) |     |      |       |      |     |      |       |      |     |                                                |
+| Operating leases                                 |     |      |       | 12.6 |     |      |       | 10.9 |     |                                                |

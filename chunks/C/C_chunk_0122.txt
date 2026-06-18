@@ -1,0 +1,11 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+<div align='center'>38</div>
+
+{38}------------------------------------------------
+
+quantitative measure intended to assess a GSIB’s reliance on short-term wholesale funding. In addition, method 1 incorporates relative measures of systemic importance across certain global banking organizations and a year-end spot foreign exchange rate, whereas method 2 uses fixed measures of systemic importance and application of an average foreign exchange rate over a three-year period. The GSIB surcharges calculated under both method 1 and method 2 are based on measures of systemic importance from the year immediately preceding that in which the GSIB surcharge calculations are being performed (e.g., the method 1 and method 2 GSIB surcharges calculated during 2026 will be based on 2025 systemic indicator data). Generally, Citi’s surcharge determined under method 2 will be higher than its surcharge determined under method 1. Should Citi’s systemic importance change year-over-year, such that it becomes subject to a higher GSIB surcharge, the higher surcharge would become effective on January 1 of the year that is one full calendar year after the increased GSIB surcharge was calculated (e.g., a higher surcharge calculated in 2026 using data as of December 31, 2025 would not become effective until January 1, 2028). However, if Citi’s systemic importance changes such that Citi would be subject to a lower surcharge, Citi would be subject to the lower surcharge on January 1 of the year immediately following the calendar year in which the decreased GSIB surcharge was calculated (e.g., a lower surcharge calculated in 2026 using data as of December 31, 2025 would become effective January 1, 2027). The following table presents Citi’s GSIB surcharge as determined under method 1 and method 2 for 2025 and 2024:
+
+|          |     | 2025 |     | 2024 |
+| Method 1 |     | 2.0% |     | 2.0% |
+| Method 2 |     |  3.5 |     |  3.5 |

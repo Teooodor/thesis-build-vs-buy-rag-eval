@@ -1,0 +1,27 @@
+[Company: TERADYNE, INC | Ticker: TER | Filing: 10-K]
+
+Products
+
+Semiconductor Test
+
+We design, manufacture, sell and support Semiconductor, Hard Disk Drive (“HDD”), and Solid State Disk (“SSD”) test systems and related services on a worldwide basis. The test systems we provide are used for wafer level, device package testing, and system level testing. These devices are used in AI, automotive, industrial, communications, consumer, smartphones, cloud, computer and electronic game applications, among others. Semiconductor devices span a broad range of functionality, from very simple low-cost devices such as microcontrollers, operational amplifiers or voltage regulators to complex digital signal processors, Artificial Intelligence/Machine Learning (“AI/ML”) training ASICs, high performance computing and microprocessors as well as memory devices. Semiconductor Test products and services are sold to integrated device manufacturers (“IDMs”) that integrate the fabrication of silicon wafers into their business, “Fabless” companies that outsource the manufacturing of silicon wafers, “Foundries” that cater to the processing and manufacturing of silicon wafers, and semiconductor assembly and test providers (“OSATs”) that provide test and assembly services for the final packaged devices to both Fabless companies and IDMs. Fabless companies perform the design of integrated circuits and use Foundries for wafer manufacturing and OSATs for test and assembly. Our customers obtain the overall benefit of comprehensively testing devices and reducing the total costs associated with testing by using our Semiconductor Test systems to:
+
+improve and control product quality;
+
+measure and enhance product performance;
+
+reduce time to market; and
+
+increase production yields.
+
+Our FLEX Test Platform architecture advances our core technologies to produce test equipment that is designed for high efficiency multi-site testing. Multi-site testing involves the simultaneous testing of many devices in parallel. Leading semiconductor manufacturers are using multi-site testing to significantly improve their “cost of test” economics. The FLEX Test Platform architecture addresses customer requirements through the following key capabilities:
+
+A high efficiency multi-site architecture that reduces tester overhead such as instrument setup, synchronization and data movement, and signal processing;
+
+The IG-XL software operating system which provides fast program development, including instant conversion from single to multi-site test; and
+
+<div align='center'>3</div>
+
+{5}------------------------------------------------
+
+Broad technology coverage by instruments designed to cover the range of test parameters, coupled with a universal slot test head design that allows easy test system reconfiguration to address changing test needs.

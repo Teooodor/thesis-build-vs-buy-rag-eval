@@ -1,0 +1,14 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+| $ in millions                                                                                                               
+ Assets at fair value on a recurring basis:                                                                                  
+ Trading assets:                                                                                                             |     | Level 1 |     |     | Level 2 |       |     | Level 3 |    |     | Netting        
+ adjustments(1) |      |     | Balance as of September 30, 2025 |       |
+|:----------------------------------------------------------------------------------------------------------------------------|:----|:--------|----:|:----|:--------|------:|:----|:--------|---:|:----|:---------------|-----:|:----|:---------------------------------|------:|
+| Municipal and provincial obligations                                                                                        |     | $       |   6 |     | $       |   403 |     | $       |  — |     | $              |    — |     | $                                |   409 |
+| Corporate obligations                                                                                                       |     |         |  11 |     |         |   659 |     |         |  — |     |                |    — |     |                                  |   670 |
+| Government and agency obligations                                                                                           |     |         |  41 |     |         |   108 |     |         |  — |     |                |    — |     |                                  |   149 |
+| Agency mortgage-backed securities (“MBS”), collateralized mortgage obligations (“CMOs”) and asset-backed securities (“ABS”) |     |         |   — |     |         |   231 |     |         |  — |     |                |    — |     |                                  |   231 |
+| Non-agency CMOs and ABS                                                                                                     |     |         |   — |     |         |    36 |     |         |  — |     |                |    — |     |                                  |    36 |
+| Total debt securities                                                                                                       |     |         |  58 |     |         | 1,437 |     |         |  — |     |                |    — |     |                                  | 1,495 |
+| Equity securities                                                                                                           |     |         |  17 |     |         |     3 |     |         |  — |     |                |    — |     |                                  |    20 |

@@ -1,0 +1,23 @@
+[Company: HORMEL FOODS CORP /DE/ | Ticker: HRL | Filing: 10-K]
+
+Fair Value Hedge - Assets (Liabilities): The carrying amount of the Company’s fair value hedged assets (liabilities) are:
+
+|                     | In thousands |                     | Location on Consolidated         
+ Statements of Financial Position |   | October 26, 2025 |     |   | October 27, 2024 |
+|:--------------------|:-------------|:--------------------|:---------------------------------|:--|-----------------:|:----|:--|-----------------:|
+| Commodity Contracts |              | Accounts Payable(1) |                                  | $ |             -157 |     | $ |           -2,902 |
+
+(1) Represents the carrying amount of fair value hedged assets and liabilities, which are offset by other assets included in master netting arrangements described above.
+
+Accumulated Other Comprehensive Loss Impact: As of October 26, 2025, the Company included in AOCL pre-tax hedging gains of $ 5.4million on commodity contracts and gains of $ 10.5million related to interest rate settled positions. The Company expects to recognize the majority of the gains on commodity contracts over the next twelve months. Gains on interest rate contracts offset the hedged interest payments over the tenor of the associated debt instruments.
+
+The pre-tax gains (losses) recognized in AOCL related to the Company’s derivative instruments are:
+
+| In thousands          |     | October 26, 2025 |     | Fiscal Year Ended |        |     | October 27, 2024 |     |   |         |
+|:----------------------|:----|:-----------------|:----|:------------------|-------:|:----|:-----------------|:----|:--|--------:|
+| Commodity Contracts   |     |                  |     | $                 | 19,637 |     |                  |     | $ | -12,898 |
+| Excluded Component(1) |     |                  |     |                   |    -74 |     |                  |     |   |   2,136 |
+
+(1) Represents the time value of commodity options excluded from the assessment of effectiveness for which the difference between changes in fair value and periodic amortization is recorded in AOCL.
+
+The pre-tax gains (losses) reclassified from AOCL into earnings related to the Company’s derivative instruments are:

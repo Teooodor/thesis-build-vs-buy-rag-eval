@@ -1,0 +1,20 @@
+[Company: ABBOTT LABORATORIES | Ticker: ABT | Filing: 10-K]
+
+| (in millions)      
+ Taxes on Earnings: 
+ Current:           |     | 2025 |       |     | 2024 |        |     | 2023 |       |
+|:-------------------|:----|:-----|------:|:----|:-----|-------:|:----|:-----|------:|
+| Domestic           |     | $    |     — |     | $    |    497 |     | $    |   528 |
+| Federal            |     |      |   302 |     |      |        |     |      |       |
+| State              |     |      |    85 |     |      |        |     |      |       |
+| Foreign            |     |      | 1,114 |     |      |  1,075 |     |      |   874 |
+| Total current      |     |      | 1,501 |     |      |  1,572 |     |      | 1,402 |
+| Deferred:          |     |      |       |     |      |        |     |      |       |
+| Domestic           |     |      |     — |     |      |   -459 |     |      |  -382 |
+| Federal            |     |      |  -217 |     |      |        |     |      |       |
+| State              |     |      |   -40 |     |      |        |     |      |       |
+| Foreign            |     |      |   698 |     |      | -7,502 |     |      |   -79 |
+| Total deferred     |     |      |   441 |     |      | -7,961 |     |      |  -461 |
+| Total              |     | $    | 1,942 |     | $    | -6,389 |     | $    |   941 |
+
+Income taxes paid (net of refunds received) were as follows:

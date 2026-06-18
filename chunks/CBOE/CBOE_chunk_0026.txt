@@ -1,0 +1,10 @@
+[Company: Cboe Global Markets, Inc. | Ticker: CBOE | Filing: 10-K]
+
+<div align='center'>11</div>
+
+{11}------------------------------------------------
+
+#### Clearing
+Our subsidiary Cboe Clear Europe, a European central counterparty (“CCP”), provides post-trade clearing services, to stock exchanges, multilateral trading facilities and for over-the-counter equities trades and exchange-traded derivatives trades. Cboe Clear Europe acts as a central counterparty that, for its clearing members, becomes the buyer to every seller and the seller to every buyer. As a result, it guarantees the timely performance of the settlement obligations of buyers and sellers and takes on the risk of the performance of the transactions that it clears. Additionally, as a Financial Market Infrastructure, Cboe Clear Europe is subject to strict business continuity requirements and regulatory oversight. Cboe Clear Europe clears equities and equity like instruments traded on 47 European trading segments. Cboe Clear Europe also clears equity derivative instruments traded on Cboe NL. Additionally, Cboe Clear Europe clears SFTs in cash equities and ETFs. In 2025, Cboe Clear Europe provided CCP protection for an average of €69 billion of cleared value on a daily basis. Through the process of netting, in 2025, Cboe Clear Europe eliminated 73%, or €50 billion of the average daily cleared value, leaving an average daily settlement value of €19 billion.
+
+Cboe Clear U.S. is a CFTC-registered derivatives clearing organization (“DCO”) that provides clearing and settlement for a number of CFE products, including financially settled and continuous futures on Bitcoin and Ether.

@@ -1,0 +1,9 @@
+[Company: Medtronic plc | Ticker: MDT | Filing: 10-K]
+
+| Mortgage-backed securities                |     |                |   692 |     |            | 1 |     |            |  -50 |     |            |   643 |     |                              |   643 |     |              |  — |
+| Non-U.S. government and agency securities |     |                |     5 |     |            | — |     |            |    — |     |            |     5 |     |                              |     5 |     |              |  — |
+| Other asset-backed securities             |     |                |   941 |     |            | 2 |     |            |   -9 |     |            |   934 |     |                              |   934 |     |              |  — |
+| Total Level 2                             |     |                | 6,438 |     |            | 7 |     |            | -227 |     |            | 6,218 |     |                              | 6,218 |     |              |  — |
+| Level 3:                                  |     |                |       |     |            |   |     |            |      |     |            |       |     |                              |       |     |              |    |
+| Auction rate securities                   |     |                |    36 |     |            | — |     |            |   -3 |     |            |    33 |     |                              |     — |     |              | 33 |
+| Total available-for-sale debt securities  |     | $              | 6,968 |     | $          | 7 |     | $          | -252 |     | $          | 6,723 |     | $                            | 6,690 |     | $            | 33 |

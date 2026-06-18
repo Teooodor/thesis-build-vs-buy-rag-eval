@@ -1,0 +1,23 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+(1) As of October 10, 2025, 0.6 million shares had been repurchased for $135 million through open market transactions under the 2026 Share Repurchase Program.
+
+Warrants
+
+On December 27, 2024, we issued a warrant (the “Warrant”) to Amazon.com NV Investment Holdings LLC (“Warrantholder”) to acquire up to 1,158,539 of our ordinary shares (“Warrant Shares”) at an initial exercise price of $137.7671 per share, which is the preceding 30 trading day VWAP. The Warrant allows for cashless exercise and expires December 27, 2031. The Warrant Shares are subject to vesting for payments for purchased products and services over the seven-year Warrant term, with 59,582 of the Warrant Shares having vested upon issuance.
+
+Upon the consummation of an acquisition transaction (as defined in the Warrant), subject to certain exceptions, the unvested portion of the Warrant will vest in full. So long as the Warrant is unexercised, the Warrant does not entitle the Warrantholder to any voting rights or any other common stockholder rights. The exercise price and the number of Warrant Shares are subject to customary anti-dilution adjustments.
+
+The estimated fair value of the Warrant was determined as of the issuance date, using the Black-Scholes option pricing model. The following assumptions were used in the model:
+
+|                         |     | December 27, 2024 |      |           |
+|:------------------------|:----|:------------------|-----:|----------:|
+| Stock price             |     | $                 |      |    145.92 |
+| Exercise price          |     | $                 |      |    137.77 |
+| Expected life           |     |                   |      | 7.0 years |
+| Expected volatility(1)  |     |                   | 34.4 |         % |
+| Risk-free interest rate |     |                   |  4.5 |         % |
+
+(1) The expected volatility was estimated using the historical volatility derived from the Company’s common stock.
+
+The following table summarizes the Warrant activity for the fiscal year ended August 31, 2025:

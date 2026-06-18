@@ -1,0 +1,24 @@
+[Company: NORTHROP GRUMMAN CORP /DE/ | Ticker: NOC | Filing: 10-K]
+
+| $ in millions                                      
+ Deferred Tax Assets                                |     | December 31 
+ 2025        |       |     | 2024 |       |
+|:---------------------------------------------------|:----|:------------|------:|:----|:-----|------:|
+| Capitalized research and experimental expenditures |     | $           | 3,473 |     | $    | 4,816 |
+| Accrued employee compensation                      |     |             |   378 |     |      |   386 |
+| Provisions for accrued liabilities                 |     |             |   488 |     |      |   468 |
+| Inventory                                          |     |             |    11 |     |      |    36 |
+| Stock-based compensation                           |     |             |    45 |     |      |    37 |
+| Operating lease liabilities                        |     |             |   569 |     |      |   557 |
+| Tax credits                                        |     |             |   829 |     |      |   562 |
+| Other                                              |     |             |   301 |     |      |   241 |
+| Gross deferred tax assets                          |     |             | 6,094 |     |      | 7,103 |
+| Less: valuation allowance                          |     |             |  -582 |     |      |  -526 |
+| Net deferred tax assets                            |     |             | 5,512 |     |      | 6,577 |
+| Deferred Tax Liabilities                           |     |             |       |     |      |       |
+| Retiree benefits                                   |     |             |   409 |     |      |   153 |
+| Goodwill                                           |     |             |   535 |     |      |   534 |
+| Purchased intangibles                              |     |             |    58 |     |      |    69 |
+| Property, plant and equipment, net                 |     |             |   983 |     |      |   827 |
+| Operating lease right-of-use assets                |     |             |   582 |     |      |   554 |
+| Contract accounting differences                    |     |             | 1,760 |     |      | 2,714 |

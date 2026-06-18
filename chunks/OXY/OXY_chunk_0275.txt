@@ -1,0 +1,19 @@
+[Company: OCCIDENTAL PETROLEUM CORP /DE/ | Ticker: OXY | Filing: 10-K]
+
+#### OXY2025 FORM 10-K103
+{106}------------------------------------------------
+
+#### table of contentsFINANCIAL STATEMENTSFOOTNOTES
+The fair values of TSRIs are initially determined on the grant date using a Monte Carlo simulation model based on the Company’s assumptions, noted in the following table, and the volatility from corresponding peer group companies. The expected life is based on the Term. The risk-free interest rate is the implied yield available on zero coupon Treasury notes at the time of grant with a remaining term equal to the Term. The dividend yield is the expected annual dividend yield over the Term, expressed as a percentage of the stock price on the grant date. Estimates of fair value may not accurately predict the value ultimately realized by the employees who receive the awards, and the ultimate value may not be indicative of the reasonableness of the original estimates of fair value made by the Company.
+
+The grant-date assumptions used in the Monte Carlo simulation models for the estimated payout level of TSRIs were as follows:
+
+|                                                             |     |   |     |       |   |     |       |   |     | TSRIs |
+|                                                             |     |   |     |  2025 |   |     |  2024 |   |     |  2023 |
+| Assumptions used:                                           |     |   |     |       |   |     |       |   |     |       |
+| Risk-free interest rate                                     |     |   |     |  4.0% |   |     |  4.3% |   |     |  4.6% |
+| Volatility factor                                           |     |   |     |   32% |   |     |   45% |   |     |   64% |
+| Expected life, years                                        |     |   |     |  2.83 |   |     |  2.83 |   |     |  2.84 |
+| Grant-date fair value of underlying Occidental common stock |     | $ |     | 48.84 | $ |     | 61.36 | $ |     | 59.71 |
+
+A summary of changes in the Company’s unvested TSRIs in 2025 is presented below:

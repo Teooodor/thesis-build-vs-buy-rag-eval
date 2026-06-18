@@ -1,0 +1,21 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+The above items are excluded from our Adjusted EBITDA measure because these items are non-cash in nature, or because the amount and timing of these items are unpredictable, are not driven by core results of operations, and render comparisons with prior periods and competitors less meaningful. We believe Adjusted EBITDA provides useful information to investors and others in understanding and evaluating our results of operations, as well as providing a useful measure for period-to-period comparisons of our business performance. Moreover, Adjusted EBITDA is a key measurement used by our management internally to make operating decisions, including those related to operating expenses, evaluate performance, and perform strategic planning and annual budgeting.
+
+The following table presents a reconciliation of Adjusted EBITDA to the most directly comparable GAAP measure, net income:
+
+|                                                         | (in millions) | Year Ended December 31, |  2024 |     |   |  2025 |
+|:--------------------------------------------------------|:--------------|:------------------------|------:|:----|:--|------:|
+| Net income                                              |               | $                       | 1,411 |     | $ | 1,883 |
+| Add:                                                    |               |                         |       |     |   |       |
+| Interest expenses related to credit facilities          |               |                         |    24 |     |   |    32 |
+| Provision for (benefit from) income taxes               |               |                         |  -347 |     |   |   225 |
+| Depreciation and amortization                           |               |                         |    77 |     |   |    86 |
+| EBITDA (non-GAAP)                                       |               |                         | 1,165 |     |   | 2,226 |
+| Add:                                                    |               |                         |       |     |   |       |
+| SBC                                                     |               |                         |   304 |     |   |   305 |
+| Significant legal and tax settlements and reserves(1)   |               |                         |   -40 |     |   |     — |
+| Unrealized gains in non-marketable equity securities(2) |               |                         |     — |     |   |    -9 |
+| Adjusted EBITDA (non-GAAP)                              |               | $                       | 1,429 |     | $ | 2,522 |
+
+_______________

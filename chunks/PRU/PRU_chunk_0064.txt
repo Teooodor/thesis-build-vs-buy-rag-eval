@@ -1,0 +1,19 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+• Nation-state sponsored or affiliated organizations, or politically motivated actors, are engaged in cyber-attacks, not only for monetization purposes, but also to gain information about foreign citizens, businesses and governments, or to influence or cause disruptions in commerce or political affairs. In light of recent geopolitical events, including conflicts in Europe and the Middle East, state-sponsored or affiliated parties and/or their supporters may launch retaliatory cyber-attacks, and may attempt to cause supply chain and other third-party service provider disruptions, or take other geopolitically motivated retaliatory actions that may disrupt our business operations, and/or result in the compromise of our systems or data.
+
+• Increasingly, malicious actors can be in companies’ systems for an extended period of time before being detected. Even if the malicious actors are discovered quickly, it could take considerable additional time for us to determine the scope of compromise, and the extent, amount, and type of information compromised, if any, and to fully contain the malicious actors, remediate and recover.
+
+• Employees, third-party service providers or other individuals purportedly acting on behalf of the Company may fail (as a result of human error or misconduct) to comply with applicable policies and procedures, and/or intentionally circumvent controls or safeguards for unauthorized purposes. Our adoption of remote working increases these risks, as our interaction with employees and external service providers occur on information systems, networks and environments over which we have less control and which may be more difficult to monitor.
+
+<div align='center'>29</div>
+
+{31}------------------------------------------------
+
+• We rely on third parties to provide services, as described further below. While we maintain certain standards for all vendors that provide us services, our vendors, and in turn, their own service providers, have become subject to security breaches, including as a result of their failure to perform in accordance with their contractual obligations.
+
+• Hardware, software or applications developed by, obtained from, or implemented in accordance with specifications provided by third parties may contain vulnerabilities in design, maintenance or manufacturing that could be exploited to compromise the Company’s information security.
+
+• Continuing use of remote or flexible work arrangements, including remote access tools and mobile technology (including use of personal devices), have expanded potential attack surfaces.
+
+• The proliferation of third-party financial data aggregators and emerging technologies, including the development and use of AI, increase our information security risks and exposure.

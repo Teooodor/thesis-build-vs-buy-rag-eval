@@ -1,0 +1,16 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+The following table includes the fair value and unpaid principal balance of the acquired loans held for investment:
+
+Table 2.3: Acquired Loans Held for Investment
+
+| (Dollars in millions)                                            |     | Unpaid Principal Balance |         |       |     | Premium/(Discount)(1) |       |     | Loans held for investment |         |       |     | Allowance for credit losses |        |     | Net loans held for investment |         |       |
+|:-----------------------------------------------------------------|:----|:-------------------------|--------:|------:|:----|:----------------------|------:|:----|:--------------------------|--------:|------:|:----|:----------------------------|-------:|:----|:------------------------------|--------:|------:|
+| Non-PCD loans                                                    |     | $                        | 101,614 |       |     | $                     | 1,069 |     | $                         | 102,683 |       |     | $                           |      0 |     | $                             | 102,683 |       |
+| PCD loans                                                        |     |                          |         | 6,894 |     |                       |  -538 |     |                           |         | 6,356 |     |                             | -2,870 |     |                               |         | 3,486 |
+| Recoveries on acquired Discover loans that are fully charged off |     |                          |         |   N/A |     |                       |  -865 |     |                           |    -865 |       |     |                             |  3,305 |     |                               |   2,440 |       |
+| Total                                                            |     | $                        | 108,508 |       |     | $                     |  -334 |     | $                         | 108,174 |       |     | $                           |    435 |     | $                             | 108,609 |       |
+
+________
+
+(1) The premium of $ 1.1billion for Non-PCD loans and non-credit discount of $ 1.4billion for PCD loans will be amortized over the period of expected cash flows of the applicable loans.

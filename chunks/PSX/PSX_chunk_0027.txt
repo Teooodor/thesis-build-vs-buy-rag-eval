@@ -1,0 +1,8 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+| Beaumont       |     | Texas      |     | Crude Oil                                         |     |          | 100 |   |     |                         | 20 |     |
+| Ferndale       |     | Washington |     | Crude Oil                                         |     |          | 100 |   |     |                         | 35 |     |
+| Missoula       |     | Montana    |     | Refined Petroleum Products                        |     |          |  50 |   |     |                         | 41 |     |
+| Thompson Falls |     | Montana    |     | Refined Petroleum Products                        |     |          |  50 |   |     |                         | 41 |     |
+| Petroleum Coke |     |            |     |                                                   |     |          |     |   |     |                         |    |     |
+| Lake Charles   |     | Louisiana  |     | Petroleum Coke                                    |     |          |  50 |   |     |                         |    | N/A |

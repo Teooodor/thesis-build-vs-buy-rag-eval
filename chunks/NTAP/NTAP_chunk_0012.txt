@@ -1,0 +1,17 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+ONTAP also includes industry-leading cyber resilience solutions that are designed to maximize data protection and security and increase data governance and compliance. NetApp keeps data protected and secured by aligning with the National Institute of Standards and Technology cybersecurity framework, working to block cybersecurity threats and mitigate the high cost of downtime. The built-in, AI-powered Autonomous Ransomware Protection operates natively in the storage layer, combating evolving threats with real-time detection for rapid response and recovery.
+
+Storage infrastructure
+
+NetApp All-Flash FAS (AFF A-Series)is a scale-out platform built for virtualized and containerized environments, combining low-latency performance via performance-optimized flash solid state drives with best-in-class data management, built-in efficiencies, integrated data protection, multiprotocol support, and nondisruptive operations. AFF A-Series, powered by ONTAP, allows customers to connect to clouds for more data services, data tiering, caching, and disaster recovery. The AFF A-Series has a portfolio of products designed for multiple markets and price/performance considerations, from smaller channel commercial market offerings to large-scale, global enterprises.
+
+NetApp All-Flash FAS with capacity flash (AFF C-Series)provides customers with capacity-optimized flash solid state drives which balance performance and affordability. AFF C-Series arrays, powered by ONTAP, are sustainable, scalable, and secure solutions for Tier 1 and Tier 2 applications. The AFF C-Series is ideal for transitioning from hybrid/HDD to all-flash storage; running non-latency sensitive VMware database applications and file environments; and providing a solution for secondary storage targets for disaster recovery, backup, and tiering.
+
+NetApp All-Flash SAN Array (ASA A-Series & C-Series)is NetApp’s modern block storage with best-in-class speed, efficiency, security, sustainability, and cloud integration to accelerate virtual machines and databases. ASA arrays are also powered by NetApp ONTAP but optimized and simplified for SAN workloads. The ASA includes a 99.9999% guaranteed uptime and guaranteed 4:1 storage efficiency.
+
+NetApp Fabric Attached Storage (FAS)seriesare high-capacity data storage devices powered by NetApp ONTAP. NetApp FAS Storage Arrays provide customers with a balance of performance and capacity running disk drives or hybrid-flash configurations. FAS systems are suitable for secondary storage targets for disaster recovery, backup, and tiering.
+
+<div align='center'>7</div>
+
+{7}------------------------------------------------

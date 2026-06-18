@@ -1,0 +1,24 @@
+[Company: CHARTER COMMUNICATIONS, INC. /MO/ | Ticker: CHTR | Filing: 10-K]
+
+<div align='center'>9</div>
+
+{12}------------------------------------------------
+
+#### Our Network Technology
+Our network includes three key components: a national backbone, regional/metro networks and a “last-mile” network. Both our national backbone and regional/metro network components utilize a redundant IP ring/mesh fiber architecture. The national backbone component provides connectivity from regional demarcation points to nationally centralized content, connectivity and services. The regional/metro network components provide connectivity between the regional demarcation points and headends within a specific geographic area and enable the delivery of content and services between these network components.
+
+Our last-mile network largely utilizes a hybrid fiber coaxial cable (“HFC”) architecture, which combines the use of fiber optic cable with coaxial cable, together creating our fiber-powered network. In most systems, we deliver our signals via fiber optic cable from the headend to a group of nodes, and use coaxial cable to deliver the signal from individual nodes to the homes served by that node. Our design standard allows spare fiber strands to each node to be utilized for additional residential traffic capacity, and mid-market & large business customer needs as they arise. For our mid-market & large business customers, fiber optic cable is extended to the customer’s site. For most new buildouts, including for our rural construction initiative, and MDU sites, we utilize an all-fiber deployment. We believe that our fiber-powered network design provides high capacity and signal quality with a cost-efficient path to increased speeds.
+
+Our fiber-powered network benefits include:
+
+• bandwidth capacity to enable video and broadband services;
+
+• dedicated bandwidth for delivering higher signal quality and service reliability, which provides an advantage over cell phone home Internet offerings;
+
+• the ability to upgrade capacity at a lower incremental capital cost relative to our competitors;
+
+• a powered network enabling out-of-home Advanced WiFi and 5G small cell access points; and
+
+• existing infrastructure with connections capable of self installation by the customer in most of our passings.
+
+Our systems currently provide a two-way all-digital platform, leveraging DOCSIS 3.1 technology and bandwidth of 750 megahertz or greater, to virtually all of our passings not yet part of our network evolution initiative. This bandwidth-rich network enables us to offer Spectrum Internet Gig across all of our footprint which enables us to provide fast, reliable and secure online connections, meeting current customer demands.

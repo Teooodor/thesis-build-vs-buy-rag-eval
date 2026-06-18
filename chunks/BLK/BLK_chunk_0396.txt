@@ -1,0 +1,18 @@
+[Company: BlackRock, Inc. | Ticker: BLK | Filing: 10-K]
+
+Disclosures of Fair Value for Financial Instruments Not Held at Fair Value. At December 31, 2025 and 2024, the fair value of the Company’s financial instruments not held at fair value are categorized in the table below:
+
+|                           |     |          | December 31, 2025 |     |            |        |     |          | December 31, 2024 |     |            |        |     |            |       |
+|:--------------------------|:----|:---------|------------------:|:----|:-----------|-------:|:----|:---------|------------------:|:----|:-----------|-------:|:----|:-----------|------:|
+| (in millions)             |     | Carrying 
+ Amount   |                   |     | Estimated  
+ Fair Value |        |     | Carrying 
+ Amount   |                   |     | Estimated  
+ Fair Value |        |     | Fair Value 
+ Hierarchy  |       |
+| Financial assets(1):      |     |          |                   |     |            |        |     |          |                   |     |            |        |     |            |       |
+| Cash and cash equivalents |     | $        |            11,468 |     | $          | 11,468 |     | $        |            12,762 |     | $          | 12,762 |     | Level 1    | -2)(3 |
+| Other assets              |     |          |               103 |     |            |    103 |     |          |                86 |     |            |     86 |     | Level 1    | -2)(4 |
+| Financial liabilities:    |     |          |                   |     |            |        |     |          |                   |     |            |        |     |            |       |
+| Long-term borrowings      |     | $        |            12,768 |     | $          | 12,546 |     | $        |            12,314 |     | $          | 11,680 |     | Level 2    |    -5 |
+| Other liabilities         |     |          |               302 |     |            |    302 |     |          |                 — |     |            |      — |     | Level 2    |    -6 |

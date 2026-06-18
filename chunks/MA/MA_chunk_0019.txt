@@ -1,0 +1,10 @@
+[Company: Mastercard Inc | Ticker: MA | Filing: 10-K]
+
+We guarantee the settlement of many of the transactions from issuers to acquirers to help ensure the integrity of our payment network. We refer to the amount of this guarantee as our settlement exposure. We do not, however, guarantee payments to merchants by their acquirers or the availability of unspent prepaid account holder account balances.
+
+Payment Network Architecture. Our payment network features a globally integrated structure that provides scale for our issuers, enabling them to expand into regional and global markets. It is based largely on a distributed (peer-to-peer) architecture that enables the network to adapt to the needs of each transaction. The network accomplishes this by performing intelligent routing and applying multiple services (such as fraud scoring, tokenization services, etc.) to appropriate transactions in real time. This architecture enables us to connect all parties regardless of where or how the transaction is occurring. It has 24-hour a day availability and world-class response time.
+
+#### Account-Based Payments Capabilities
+We offer ACH batch and real-time account-based payments capabilities, enabling payments for ACH transactions between bank accounts in real-time. Our real-time account-based payments capabilities provide consumers and businesses the ability to make instant (faster) payments while providing enhanced data and messaging capabilities. We build, implement, enhance and operate real-time clearing and settlement infrastructure, payment platforms and direct debit systems for jurisdictions globally. We operate real-time payments infrastructure in several countries around the world. We also use our real-time account-based payments capabilities to enable consumers, businesses, governments and merchants to send and receive money directly from account to account.
+
+We discuss below under “Our Payment Products and Applications” the ways in which we apply our real-time account-based payments capabilities to capture new payment flows.

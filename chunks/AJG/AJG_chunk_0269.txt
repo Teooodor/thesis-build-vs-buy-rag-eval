@@ -1,0 +1,12 @@
+[Company: Arthur J. Gallagher & Co. | Ticker: AJG | Filing: 10-K]
+
+|                                  |     | Year Ended December 31, | 2025 |     |     |     | 2024 |     |     |     | 2023 |     |
+|:---------------------------------|:----|:------------------------|-----:|----:|:----|:----|-----:|----:|:----|:----|-----:|----:|
+| Expected dividend yield          |     |                         |  0.8 |   % |     |     |  1.0 |   % |     |     |  1.2 |   % |
+| Expected risk-free interest rate |     |                         |  4.1 |   % |     |     |  4.2 |   % |     |     |  3.6 |   % |
+| Volatility                       |     |                         | 25.4 |   % |     |     | 25.3 |   % |     |     | 25.0 |   % |
+| Expected life (in years)         |     |                         |      | 5.5 |     |     |      | 5.5 |     |     |      | 5.5 |
+
+Option valuation models require the input of highly subjective assumptions including the expected stock price volatility. The Black‑Scholes option pricing model was developed for use in estimating the fair value of traded options which have no vesting restrictions and are fully transferable. The weighted average fair value per option for all options granted during 2025, 2024 and 2023, as determined on the grant date using the Black-Scholes option pricing model, was $ 98.27, $ 69.55and $ 46.48, respectively.
+
+The following is a summary of our stock option activity and related information for 2025 and 2024 (in millions, except exercise price and year data):

@@ -1,0 +1,11 @@
+[Company: lululemon athletica inc. | Ticker: LULU | Filing: 10-K]
+
+As of February 2, 2025 and January 28, 2024, the Company held certain assets and liabilities that are required to be measured at fair value on a recurring basis:
+
+|                                       |     | February 2, 2025 |         |     | Level 1 |         |     | Level 2 |        |     | Level 3 |   |     | Balance Sheet Classification              |
+|:--------------------------------------|:----|:-----------------|--------:|:----|:--------|--------:|:----|:--------|-------:|:----|:--------|:--|:----|:------------------------------------------|
+|                                       |     | -In thousands    |         |     |         |         |     |         |        |     |         |   |     |                                           |
+| Money market funds                    |     | $                | 240,918 |     | $       | 240,918 |     | $       |      — |     | $       | — |     | Cash and cash equivalents                 |
+| Term deposits                         |     |                  |       8 |     |         |       — |     |         |      8 |     |         | — |     | Cash and cash equivalents                 |
+| Forward currency contract assets      |     |                  |  76,848 |     |         |       — |     |         | 76,848 |     |         | — |     | Prepaid expenses and other current assets |
+| Forward currency contract liabilities |     |                  |  74,638 |     |         |       — |     |         | 74,638 |     |         | — |     | Other current liabilities                 |

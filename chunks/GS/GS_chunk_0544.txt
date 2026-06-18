@@ -1,0 +1,19 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| $ in millions               
+ Not accounted for as hedges |     | Notional Amounts as of December |            | 2025 |   |            | 2024 |
+|:----------------------------|:----|:--------------------------------|-----------:|:-----|:--|-----------:|:-----|
+| Exchange-traded             |     | $                               |  1,983,652 |      | $ |  2,332,117 |      |
+| OTC-cleared                 |     |                                 | 16,533,168 |      |   | 12,571,690 |      |
+| Bilateral OTC               |     |                                 | 10,705,896 |      |   | 10,569,501 |      |
+| Total interest rates        |     |                                 | 29,222,716 |      |   | 25,473,308 |      |
+| Exchange-traded             |     |                                 |        332 |      |   |        322 |      |
+| OTC-cleared                 |     |                                 |    986,680 |      |   |    660,181 |      |
+| Bilateral OTC               |     |                                 |    758,385 |      |   |    619,068 |      |
+| Total credit                |     |                                 |  1,745,397 |      |   |  1,279,571 |      |
+| Exchange-traded             |     |                                 |      9,555 |      |   |      9,264 |      |
+| OTC-cleared                 |     |                                 |    523,741 |      |   |    429,858 |      |
+| Bilateral OTC               |     |                                 |  7,192,306 |      |   |  6,031,944 |      |
+| Total currencies            |     |                                 |  7,725,602 |      |   |  6,471,066 |      |
+| Exchange-traded             |     |                                 |    366,003 |      |   |    324,159 |      |
+| OTC-cleared                 |     |                                 |      2,710 |      |   |      3,087 |      |

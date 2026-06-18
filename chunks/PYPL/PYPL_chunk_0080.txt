@@ -1,0 +1,15 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+#### FY 2025 FORM 10-K34
+{34}------------------------------------------------
+
+• Number of payment transactions per active account reflects the total number of payment transactions within the previous 12-month period, divided by active accounts at the end of the period. The number of payment transactions per active account provides management with insight into the average number of times an account engages in payments activity on our payments platform in a given period. The number of times a consumer account or a merchant account transacts on our platform may vary significantly from the average number of payment transactions per active account.
+
+As our transaction revenue growth is typically correlated with TPV growth and the number of payment transactions completed on our payments platform, management uses these metrics to gain insights into the scale and strength of our payments platform, the engagement level of our customers, and underlying activity and trends which may be indicators of current and future performance. We present these key metrics to enhance investors’ evaluation of the performance of our business and operating results.
+
+Our key metrics are calculated using internal company data based on the activity we measure on our payments platform and compiled from multiple systems, including systems that are internally developed or acquired through business combinations. While the measurement of our key metrics is based on what we believe to be reasonable methodologies and estimates, there are inherent challenges and limitations in measuring our key metrics globally at scale. The methodologies used to calculate our key metrics require significant judgment.
+
+We regularly review our processes for calculating these key metrics, and from time to time we may make adjustments to improve the accuracy or relevance of our metrics. For example, we continuously apply models, processes, and practices designed to detect and prevent fraudulent account creation on our platforms, and work to improve and enhance those capabilities. When we detect a significant volume of illegitimate activity, we generally remove the activity identified from our key metrics. Although such adjustments may impact key metrics reported in prior periods, we generally do not update previously reported key metrics to reflect these subsequent adjustments unless the retrospective impact of process improvements or enhancements is determined by management to be material.
+
+#### NET REVENUES
+Our revenues are classified into the following two categories:

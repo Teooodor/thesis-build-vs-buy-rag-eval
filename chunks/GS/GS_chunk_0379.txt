@@ -1,0 +1,20 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+In addition, we have a series of committees and steering groups that oversee the implementation of our cybersecurity risk management strategy and framework. These committees and steering groups are informed about cybersecurity incidents and risks by designated members of Technology Risk, who periodically report to these committees and steering groups about the Cybersecurity Program, including the efforts of the Technology Risk teams to prevent, detect, mitigate and remediate incidents and threats. These committees and steering groups enable formal escalation and reporting of risks, and our CISO and other members of Technology Risk provide regular briefings to senior management. The Firmwide Technology Risk Committee is responsible for reviewing matters related to the design, development, deployment and use of technology. This committee oversees cybersecurity matters, as well as technology risk management frameworks and methodologies, and monitors their effectiveness. This committee is co-chaired by our CISO and our chief technology officer, and reports to the Firmwide Enterprise Risk Committee. To assist the Firmwide Technology Risk Committee in carrying out its mandate, the Firmwide Artificial Intelligence Risk and Controls Committee, which oversees risks associated with the use of AI, reports to the Firmwide Technology Risk Committee . The Digital Risk Office Steering Group oversees Engineering risk decisions, monitors control performance and reviews approaches to comply with current and emerging regulation applicable to Engineering. This steering group is chaired by our chief digital risk officer and reports to the Firmwide Technology Risk Committee.
+
+Our CISO, senior management within Technology Risk and Operational Risk, as well as management personnel overseeing the Cybersecurity Program, all have substantial relevant expertise in the areas of information security and cybersecurity risk management.
+
+| Goldman Sachs 2025 Form 10-K |     | 131 |
+
+{134}------------------------------------------------
+
+THE GOLDMAN SACHS GROUP, INC. AND SUBSIDIARIES
+
+#### Management’s Discussion and Analysis
+
+### Model Risk Management
+
+### Overview
+Model risk is the potential for adverse consequences from decisions made based on model outputs that may be incorrect or used inappropriately. We rely on quantitative models across our business activities primarily to value certain financial assets and liabilities, to monitor and manage our risk, and to measure and monitor our regulatory capital.
+
+Model Risk, which is part of our second line of defense, is independent of our model developers, model owners and model users, and reports to our chief risk officer, has primary responsibility for independently assessing, monitoring and managing our model risk by providing firmwide review and challenge across our global businesses.

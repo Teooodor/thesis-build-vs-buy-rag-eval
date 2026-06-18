@@ -1,0 +1,19 @@
+[Company: WILLIAMS SONOMA INC | Ticker: WSM | Filing: 10-K]
+
+| (In thousands)                                                                           |     | Foreign Currency 
+ Translation      |         |     | Cash Flow 
+ Hedges    |      |     | Accumulated Other 
+ Comprehensive     
+ Income (Loss)     |         |
+|:-----------------------------------------------------------------------------------------|:----|:-----------------|--------:|:----|:----------|-----:|:----|:------------------|--------:|
+| Balance at January 30, 2022                                                              |     | $                | -10,886 |     | $         |   58 |     | $                 | -10,828 |
+| Foreign currency translation adjustments                                                 |     |                  |  -3,572 |     |           |    — |     |                   |  -3,572 |
+| Change in fair value of derivative financial instruments                                 |     |                  |       — |     |           |  932 |     |                   |     932 |
+| Reclassification adjustment for realized (gain) loss on derivative financial instruments |     |                  |       — |     |           | -341 |     |                   |    -341 |
+| Other comprehensive income (loss)                                                        |     |                  |  -3,572 |     |           |  591 |     |                   |  -2,981 |
+| Balance at January 29, 2023                                                              |     |                  | -14,458 |     |           |  649 |     |                   | -13,809 |
+| Foreign currency translation adjustments                                                 |     |                  |    -999 |     |           |    — |     |                   |    -999 |
+| Change in fair value of derivative financial instruments                                 |     |                  |       — |     |           |  160 |     |                   |     160 |
+| Reclassification adjustment for realized (gain) loss on derivative financial instruments |     |                  |       — |     |           | -904 |     |                   |    -904 |
+| Other comprehensive income (loss)                                                        |     |                  |    -999 |     |           | -744 |     |                   |  -1,743 |
+| Balance at January 28, 2024                                                              |     |                  | -15,457 |     |           |  -95 |     |                   | -15,552 |

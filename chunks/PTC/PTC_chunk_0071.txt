@@ -1,0 +1,13 @@
+[Company: PTC INC. | Ticker: PTC | Filing: 10-K]
+
+Our sources of revenue include: (1) subscriptions, (2) perpetual licenses, (3) support for perpetual licenses, and (4) professional services. Subscriptions include term-based on-premises licenses and related support, Software-as-a-Service (SaaS), and hosting services.
+
+<div align='center'>33</div>
+
+{35}------------------------------------------------
+
+Judgments and Estimates
+
+Determination of performance obligations.Our subscriptions are frequently sold as a bundle of products and services, typically pairing on-premises term software licenses with support and, for certain offerings, cloud services over the same term. Significant judgment is used in determining the performance obligations related to these bundled products and services. On-premises software is typically determined to be a distinct performance obligation and is thus recognized separately from the support and cloud components. On-premises software revenue is generally recognized at the point in time that the software is made available to the customer, while the support and cloud software revenue components are recognized ratably over the term of the contract. In cases where subscriptions include cloud functionality and on-premises software, an assessment has been performed to determine whether the cloud services are distinct from the on-premises software. In the substantial majority of instances, cloud services provide incremental functionality to customers and have been considered distinct and recognized separately from the on-premises software. This assessment could have a significant impact on the timing of revenue recognition and may change as our product offerings evolve.
+
+Allocation of transaction price.We estimate the standalone selling price of each identified performance obligation and use that estimate to allocate the transaction price among the performance obligations. The estimated standalone selling price is determined using all information reasonably available to us, including market conditions and other observable inputs. Significant judgment is used in determining the standalone selling prices of the on-premises license, support, and cloud components of our subscription products. These estimates are subject to change as our product offerings change and could have a significant impact due to the difference in the timing of revenue recognition for on-premises licenses versus support and cloud.

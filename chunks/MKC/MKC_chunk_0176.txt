@@ -1,0 +1,21 @@
+[Company: MCCORMICK & CO INC | Ticker: MKC | Filing: 10-K]
+
+Our population of assets and liabilities subject to fair value measurements on a recurring basis are as follows:
+
+|                              |     |            |       |     | Fair value measurements using fair 
+ value hierarchy as of              
+ November 30, 2025                  |      |     |         |       |
+|:-----------------------------|:----|:-----------|------:|:----|:-----------------------------------|-----:|:----|:--------|------:|
+| (millions)                   |     | Fair value |       |     | Level 1                            |      |     | Level 2 |       |
+| Assets:                      |     |            |       |     |                                    |      |     |         |       |
+| Cash and cash equivalents    |     | $          |  95.9 |     | $                                  | 95.9 |     | $       |     — |
+| Insurance contracts          |     |            | 131.0 |     |                                    |    — |     |         | 131.0 |
+| Bonds and money market fund  |     |            |   1.9 |     |                                    |  1.9 |     |         |     — |
+| Foreign currency derivatives |     |            |   6.5 |     |                                    |    — |     |         |   6.5 |
+| Cross currency contracts     |     |            |   8.5 |     |                                    |    — |     |         |   8.5 |
+| Total                        |     | $          | 243.8 |     | $                                  | 97.8 |     | $       | 146.0 |
+| Liabilities:                 |     |            |       |     |                                    |      |     |         |       |
+| Interest rate derivatives    |     | $          |  20.8 |     | $                                  |    — |     | $       |  20.8 |
+| Foreign currency derivatives |     |            |   0.7 |     |                                    |    — |     |         |   0.7 |
+| Cross currency contracts     |     |            |  18.1 |     |                                    |    — |     |         |  18.1 |
+| Total                        |     | $          |  39.6 |     | $                                  |    — |     | $       |  39.6 |

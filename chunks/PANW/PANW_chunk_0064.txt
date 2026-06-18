@@ -1,0 +1,8 @@
+[Company: Palo Alto Networks Inc | Ticker: PANW | Filing: 10-K]
+
+In addition to risks related to license requirements, usage of open source software can lead to greater risks than use of third-party commercial software, as open source licensors generally do not provide warranties or assurance of title or controls on origin of the software. In addition, many of the risks associated with usage of open source software, such as the lack of warranties or assurances of title, cannot be eliminated, and could, if not properly addressed, negatively affect our business. We have established processes to help alleviate these risks, including a review process for screening requests from our development organizations for the use of open source software, but we cannot be sure that our processes for controlling our use of open source software in our products and subscriptions will be effective.
+
+#### - 27-
+{27}------------------------------------------------
+
+We license technology from third parties, and our inability to maintain those licenses could harm our business.

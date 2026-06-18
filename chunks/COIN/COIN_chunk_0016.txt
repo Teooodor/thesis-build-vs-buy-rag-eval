@@ -1,0 +1,16 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+• Base App (formerly Coinbase Wallet) : The Base App is a self-custodial wallet product. It is the evolution of our prior Coinbase Wallet offering, which we offer globally, subject to applicable laws and app availability. The Base App integrates trading, payments, a social feed, and access to decentralized applications. Built on open protocols, users maintain ownership of their identity, assets, and social connections across the onchain ecosystem. Base App users have sole control over the cryptographic keys to access their assets, which are stored directly on their mobile devices or personal storage accounts and not with a centralized entity. Coinbase is unable by default to assist in recovery if a user loses access to their wallet, because the cryptographic key
+
+<div align='center'>8</div>
+
+{9}------------------------------------------------
+
+is unilaterally controlled by the user. Users do, however, have an option in the Base App to add a recovery signer that would allow them to recover access.
+
+#### Subscription products and other services
+Stablecoins
+
+Stablecoins play a key role in updating the financial system and advancing economic freedom by combining the benefits of crypto rails, which are global, cheap, and fast, with an asset that is stable relative to fiat currencies. We offer a variety of stablecoins denominated in multiple fiat currencies on our platform, and we continue to explore partnerships with a number of stablecoin issuers to expand our offerings.
+
+In 2018, we partnered with Circle Internet Financial, LLC (“Circle”) to launch USDC, with the goal of driving global, mainstream adoption of stablecoins. Circle and its affiliate, Circle Internet Financial Europe SAS, are the issuers of USDC, a stablecoin redeemable on a one-to-one basis for U.S. dollars, and Circle Internet Financial Europe SAS is the issuer of EURC, a stablecoin redeemable on a one-to-one basis for Euros. In August 2023, we entered into an updated arrangement with Circle to (i) support USDC; (ii) help drive long-term success of the stablecoin ecosystem; and (iii) share in the economics of the reserves backing stablecoins in circulation both on and off our platform (the “Circle Agreement”). Pursuant to the Circle Agreement, Circle is the issuer of USDC, holds the relevant trademarks which we can use, and pays us for our role in the growth of USDC: the greater the proportion of USDC in circulation generally and on our platform, the greater our revenue generated under the Circle Agreement.

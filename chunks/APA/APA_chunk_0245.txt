@@ -1,0 +1,21 @@
+[Company: APA Corp | Ticker: APA | Filing: 10-K]
+
+|                              |     | 2025          
+ (In millions) |       |     | 2024 |       |     | 2023 |        |
+|:-----------------------------|:----|:--------------|------:|:----|:-----|------:|:----|:-----|-------:|
+| Balance at beginning of year |     | $             | 2,623 |     | $    | 2,630 |     | $    |  4,918 |
+| State(1)                     |     |               |    33 |     |      |   -51 |     |      |    -63 |
+| U.S.                         |     |               |  -270 |     |      |    26 |     |      | -2,235 |
+| Foreign                      |     |               |    15 |     |      |    18 |     |      |     10 |
+| Balance at end of year       |     | $             | 2,401 |     | $    | 2,623 |     | $    |  2,630 |
+
+(1) Reported as a component of state income taxes.
+
+On December 31, 2025, the Company had net operating losses as follows:
+
+|         |     | Amount        
+ (In millions) |       |     | Expiration        |
+|:--------|:----|:--------------|------:|:----|:------------------|
+| U.S.    |     | $             | 9,463 |     | 2029 - Indefinite |
+| State   |     |               | 6,523 |     | Various           |
+| Foreign |     |               |   211 |     | 2026 - Indefinite |

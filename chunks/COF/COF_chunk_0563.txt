@@ -1,0 +1,12 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+| (Dollars in millions)     
+ As of December 31, 2025   |     | Gross Amounts |       |     | Financial Instruments |     | Gross Amounts Offset in the Balance Sheet |      |     | Cash Collateral Pledged |     |   |      |     | Net Amounts as Recognized |       |     | Securities Collateral Pledged Under Master Netting Agreements |      |     | Net Exposure |       |
+|:--------------------------|:----|:--------------|------:|:----|:----------------------|:----|:------------------------------------------|-----:|:----|:------------------------|:----|:--|-----:|:----|:--------------------------|------:|:----|:--------------------------------------------------------------|-----:|:----|:-------------|------:|
+| Derivative liabilities(1) |     | $             | 2,129 |     |                       |     | $                                         | -302 |     |                         |     | $ | -199 |     | $                         | 1,628 |     | $                                                             |    0 |     | $            | 1,628 |
+| Repurchase agreements(2)  |     |               |   587 |     |                       |     |                                           |    0 |     |                         |     |   |    0 |     |                           |   587 |     |                                                               | -587 |     |              |     0 |
+| As of December 31, 2024   |     |               |       |     |                       |     |                                           |      |     |                         |     |   |      |     |                           |       |     |                                                               |      |     |              |       |
+| Derivative liabilities(1) |     |               | 2,032 |     |                       |     |                                           | -202 |     |                         |     |   | -102 |     |                           | 1,728 |     |                                                               |  -53 |     |              | 1,675 |
+| Repurchase agreements(2)  |     |               |   562 |     |                       |     |                                           |    0 |     |                         |     |   |    0 |     |                           |   562 |     |                                                               | -562 |     |              |     0 |
+
+__________

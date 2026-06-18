@@ -1,0 +1,23 @@
+[Company: Air Products & Chemicals, Inc. | Ticker: APD | Filing: 10-K]
+
+The methods and assumptions used to measure the fair value of financial instruments are as follows:
+
+Short-term Investments
+
+Short-term investments primarily include time deposits with original maturities greater than three months and less than one year. We estimated the fair value of our short-term investments, which approximates carrying value as of the balance sheet date, using Level 2 inputs within the fair value hierarchy. Level 2 measurements were based on current interest rates for similar investments with comparable credit risk and time to maturity.
+
+Derivatives
+
+The fair value of our interest rate management contracts and forward exchange contracts are quantified using the income approach and are based on estimates using standard pricing models. These models consider the value of future cash flows as of the balance sheet date, discounted to a present value using discount factors that match both the time to maturity and currency of the underlying instruments. These standard pricing models utilize inputs that are derived from or corroborated by observable market data such as interest rate yield curves as well as currency spot and forward rates; therefore, the fair value of our derivatives is classified as a Level 2 measurement. On an ongoing basis, we randomly test a subset of our valuations against valuations received from the transaction’s counterparty to validate the accuracy of our standard pricing models. Counterparties to these derivative contracts are highly rated financial institutions.
+
+Refer to Note 15, Financial Instruments , for a description of derivative instruments, including details related to the balance sheet line classifications.
+
+113
+
+{113}------------------------------------------------
+
+Long-term Debt, Including Related Party
+
+The fair value of our debt is based on estimates using standard pricing models that consider the value of future cash flows as of the balance sheet date, discounted to a present value using discount factors that match both the time to maturity and currency of the underlying instruments. These standard valuation models utilize observable market data such as interest rate yield curves and currency spot rates; therefore, the fair value of our debt is classified as a Level 2 measurement.
+
+The carrying values and fair values of financial instruments were as follows:

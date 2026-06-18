@@ -1,0 +1,14 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                             |     | December 31, 2025 |         |     |                        |     |     |                         |      |     |            |         |
+|:----------------------------|:----|:------------------|--------:|:----|:-----------------------|----:|:----|:------------------------|-----:|:----|:-----------|--------:|
+|                             |     | Amortized Cost    |         |     | Gross Unrealized Gains |     |     | Gross Unrealized Losses |      |     | Fair Value |         |
+| Short-term debt securities: |     |                   |         |     |                        |     |     |                         |      |     |            |         |
+| U.S. agency securities      |     | $                 |  19,017 |     | $                      |  18 |     | $                       |    — |     | $          |  19,035 |
+| Corporate bonds             |     |                   |  58,954 |     |                        | 165 |     |                         |    — |     |            |  59,119 |
+| Commercial paper            |     |                   |  92,655 |     |                        |   — |     |                         |    — |     |            |  92,655 |
+| Municipal securities        |     |                   |     130 |     |                        |   — |     |                         |    — |     |            |     130 |
+| Certificates of deposit     |     |                   |   2,211 |     |                        |   — |     |                         |    — |     |            |   2,211 |
+| U.S. government securities  |     |                   | 343,923 |     |                        | 707 |     |                         |   -3 |     |            | 344,627 |
+| Total                       |     | $                 | 516,890 |     | $                      | 890 |     | $                       |   -3 |     | $          | 517,777 |
+| Long-term debt securities:  |     |                   |         |     |                        |     |     |                         |      |     |            |         |

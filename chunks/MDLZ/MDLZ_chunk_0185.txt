@@ -1,0 +1,22 @@
+[Company: Mondelez International, Inc. | Ticker: MDLZ | Filing: 10-K]
+
+| Derivatives designated as     
+ accounting hedges(2):         |     | Type of Hedge(1) |     | As of December 31, 
+ 2025               
+ Asset              
+ Derivatives        
+ (in millions)      |     |     | Liability   
+ Derivatives |       |     | 2024        
+ Asset       
+ Derivatives |       |     | Liability   
+ Derivatives |       |
+|:------------------------------|:----|:-----------------|:----|:-------------------|----:|:----|:------------|------:|:----|:------------|------:|:----|:------------|------:|
+| Foreign currency contracts    |     | NIH              |     | $                  |   3 |     | $           |   300 |     | $           |     5 |     | $           |     5 |
+| Interest rate contracts       |     | CF               |     |                    |   1 |     |             |     3 |     |             |     2 |     |             |    11 |
+| Cross-currency swap contracts |     | CF/NIH           |     |                    | 238 |     |             |   370 |     |             |   382 |     |             |    69 |
+|                               |     |                  |     |                    | 242 |     |             |   673 |     |             |   389 |     |             |    85 |
+| Derivatives not designated as 
+ accounting hedges:            |     |                  |     |                    |     |     |             |       |     |             |       |     |             |       |
+| Foreign currency contracts    |     |                  |     | $                  | 161 |     | $           |   182 |     | $           |   302 |     | $           |   118 |
+| Commodity contracts           |     |                  |     |                    | 422 |     |             |   924 |     |             | 2,205 |     |             | 1,522 |
+| Interest rate contracts       |     |                  |     |                    |   1 |     |             |     1 |     |             |     3 |     |             |     — |

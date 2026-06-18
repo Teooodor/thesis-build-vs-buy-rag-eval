@@ -1,0 +1,22 @@
+[Company: Tesla, Inc. | Ticker: TSLA | Filing: 10-K]
+
+|                                                               |     | Amount |       |     | Percent |      |   |
+|:--------------------------------------------------------------|:----|:-------|------:|:----|:--------|-----:|:--|
+| U.S. federal statutory tax rate                               |     | $      | 1,108 |     |         | 21.0 | % |
+| Foreign tax effects                                           |     |        |       |     |         |      |   |
+| China                                                         |     |        |       |     |         |      |   |
+| Statutory tax rate difference between China and United States |     |        |    60 |     |         |  1.1 |   |
+| Withholding tax                                               |     |        |   361 |     |         |  6.8 |   |
+| Other                                                         |     |        |   -37 |     |         | -0.7 |   |
+| Other foreign jurisdictions                                   |     |        |   331 |     |         |  6.3 |   |
+| Tax credits                                                   |     |        |       |     |         |      |   |
+| Research and development tax credits                          |     |        |  -352 |     |         | -6.7 |   |
+| Foreign tax credits                                           |     |        |  -327 |     |         | -6.2 |   |
+| Changes in valuation allowances                               |     |        |   389 |     |         |  7.5 |   |
+| Nontaxable or nondeductible items                             |     |        |       |     |         |      |   |
+| Nontaxable manufacturing credits                              |     |        |  -354 |     |         | -6.7 |   |
+| Stock-based compensation                                      |     |        |  -172 |     |         | -3.3 |   |
+| Other                                                         |     |        |    83 |     |         |  1.6 |   |
+| Changes in unrecognized tax benefits                          |     |        |   194 |     |         |  3.7 |   |
+| Other adjustments                                             |     |        |   139 |     |         |  2.6 |   |
+| Effective tax rate                                            |     | $      | 1,423 |     |         | 27.0 | % |

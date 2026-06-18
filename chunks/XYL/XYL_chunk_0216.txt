@@ -1,0 +1,22 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+<div align='center'>85</div>
+
+{85}------------------------------------------------
+
+#### Note 8. Earnings Per Share
+The following is a reconciliation of the shares used in calculating basic and diluted EPS:
+
+|                                                                       |     | Year Ended December 31, |    2025 |     |   |    2024 |     |   |    2023 |
+|:----------------------------------------------------------------------|:----|:------------------------|--------:|:----|:--|--------:|:----|:--|--------:|
+| Net income attributable to Xylem (in millions)                        |     | $                       |     957 |     | $ |     890 |     | $ |     609 |
+| Shares (in thousands):                                                |     |                         |         |     |   |         |     |   |         |
+| Weighted average common shares outstanding                            |     |                         | 243,345 |     |   | 242,557 |     |   | 216,982 |
+| Add: Participating securities (a)                                     |     |                         |      21 |     |   |      26 |     |   |      30 |
+| Weighted average common shares outstanding — Basic                    |     |                         | 243,366 |     |   | 242,583 |     |   | 217,012 |
+| Plus incremental shares from assumed conversions: (b)                 |     |                         |         |     |   |         |     |   |         |
+| Dilutive effect of stock options                                      |     |                         |     345 |     |   |     526 |     |   |     768 |
+| Dilutive effect of restricted stock units and performance share units |     |                         |     283 |     |   |     412 |     |   |     400 |
+| Weighted average common shares outstanding — Diluted                  |     |                         | 243,994 |     |   | 243,521 |     |   | 218,180 |
+| Basic earnings per share                                              |     | $                       |    3.93 |     | $ |    3.67 |     | $ |    2.81 |
+| Diluted earnings per share                                            |     | $                       |    3.92 |     | $ |    3.65 |     | $ |    2.79 |

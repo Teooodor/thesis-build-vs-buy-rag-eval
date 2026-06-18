@@ -1,0 +1,13 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+| U.S. Treasury securities(2)                                                            |     |                   |   200 |     |         | — |     |         |   — |     |       |   200 |
+| Stablecoin                                                                             |     |                   |   152 |     |         | — |     |         |   — |     |       |   152 |
+| Equity securities - securities owned                                                   |     |                   |    28 |     |         | — |     |         |   — |     |       |    28 |
+| Other non-current assets:                                                              |     |                   |       |     |         |   |     |         |     |     |       |       |
+| Non-marketable securities(3)                                                           |     |                   |     — |     |         | — |     |         | 232 |     |       |   232 |
+| Money market funds - escrow account                                                    |     |                   |     2 |     |         | — |     |         |   — |     |       |     2 |
+| User-held fractional shares                                                            |     |                   | 3,782 |     |         | — |     |         |   — |     |       | 3,782 |
+| Total financial assets                                                                 |     | $                 | 4,581 |     | $       | — |     | $       | 232 |     | $     | 4,813 |
+| Liabilities                                                                            |     |                   |       |     |         |   |     |         |     |     |       |       |
+| Fractional shares repurchase obligations                                               |     | $                 | 3,782 |     | $       | — |     | $       |   — |     | $     | 3,782 |
+| Total financial liabilities                                                            |     | $                 | 3,782 |     | $       | — |     | $       |   — |     | $     | 3,782 |

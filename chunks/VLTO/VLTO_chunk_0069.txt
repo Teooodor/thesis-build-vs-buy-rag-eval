@@ -1,0 +1,16 @@
+[Company: Veralto Corp | Ticker: VLTO | Filing: 10-K]
+
+<div align='center'>30</div>
+
+{33}------------------------------------------------
+
+### Water Quality Selected Financial Data
+|                                   | ($ in millions) | Year Ended December 31 |  2025 |   |     |   |  2024 |   |     |   |  2023 |   |
+|:----------------------------------|:----------------|:-----------------------|------:|:--|:----|:--|------:|:--|:----|:--|------:|:--|
+| Sales                             |                 | $                      | 3,321 |   |     | $ | 3,138 |   |     | $ | 3,039 |   |
+| Operating profit                  |                 |                        |   844 |   |     |   |   768 |   |     |   |   730 |   |
+| Depreciation                      |                 |                        |    26 |   |     |   |    25 |   |     |   |    24 |   |
+| Amortization of intangible assets |                 |                        |    10 |   |     |   |    16 |   |     |   |    21 |   |
+| Operating profit as a % of sales  |                 |                        |  25.4 | % |     |   |  24.5 | % |     |   |  24.0 | % |
+| Depreciation as a % of sales      |                 |                        |   0.8 | % |     |   |   0.8 | % |     |   |   0.8 | % |
+| Amortization as a % of sales      |                 |                        |   0.3 | % |     |   |   0.5 | % |     |   |   0.7 | % |

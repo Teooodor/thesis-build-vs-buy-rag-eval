@@ -1,0 +1,19 @@
+[Company: Hilton Worldwide Holdings Inc. | Ticker: HLT | Filing: 10-K]
+
+|                    |     | December 31, 2024 |        |     |                 |       |     |         |    |     |         |       |
+|:-------------------|:----|:------------------|-------:|:----|:----------------|------:|:----|:--------|---:|:----|:--------|------:|
+|                    |     |                   |        |     | Hierarchy Level |       |     |         |    |     |         |       |
+|                    |     | Carrying Value(1) |        |     | Level 1         |       |     | Level 2 |    |     | Level 3 |       |
+|                    |     | -in millions      |        |     |                 |       |     |         |    |     |         |       |
+| Assets:            |     |                   |        |     |                 |       |     |         |    |     |         |       |
+| Interest rate swap |     | $                 |     45 |     | $               |     — |     | $       | 45 |     | $       |     — |
+| Liabilities:       |     |                   |        |     |                 |       |     |         |    |     |         |       |
+| Long-term debt(2)  |     |                   | 11,119 |     |                 | 7,560 |     |         |  — |     |         | 3,140 |
+
+____________
+
+(1) The fair values of cash equivalents and restricted cash equivalents approximate their carrying values due to their short-term maturities. The fair values of all other financial instruments not included in these tables are estimated to be equal to their carrying values.
+
+(2) The carrying values and fair values exclude the deduction for unamortized deferred financing costs and any applicable discounts, as well as all finance lease liabilities; refer to Note 10: "Debt" for additional information.
+
+We measured our interest rate swap at fair value, which was determined using a discounted cash flow analysis that reflects the contractual term of the interest rate swap, including the period to maturity, and uses observable market-based inputs of similar instruments, including interest rate curves, as applicable.

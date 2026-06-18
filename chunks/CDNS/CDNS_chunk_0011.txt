@@ -1,0 +1,13 @@
+[Company: CADENCE DESIGN SYSTEMS INC | Ticker: CDNS | Filing: 10-K]
+
+For high-performance chips like microprocessors, graphics processing units (“GPUs”), and AI processors, hardware acceleration and software prototyping are essential to handle and reduce the time necessary for large-scale functional tests that could otherwise take weeks or months. Our Palladium® Enterprise Emulation Platform and Protium™ field programmable gate arrays (“FPGA”)-Based Prototyping Platforms significantly reduce simulation times, enabling comprehensive chip verification, early bug detection, and hardware/software co-verification. The Palladium platform delivers high throughput, capacity, and reliability for global design teams, while the Protium platform accelerates the transition from emulation to prototyping, allowing earlier software development.
+
+In fiscal 2025, we acquired industry‑leading technology that expands our AI‑driven design and verification capabilities to include advanced agentic AI technology purpose‑built for semiconductor development. This technology leverages deep design understanding, intelligent test planning, automated test generation, and AI‑assisted debugging to accelerate functional verification workflows. This technology, deployed at leading chip companies and hyperscalers, is integrated with our Xcelium Logic Simulator, Jasper Formal Verification Platform, and other front-end verification technologies, reducing verification cycles from weeks to days and enabling customers to scale productivity.
+
+With our acquisition of VLAB Works in fiscal 2025, we expanded our automotive electronic software and hardware development capabilities to include advanced virtual prototyping technology. VLAB Works’ industry-leading solutions include a high-performance virtual development environment (“VDE”) and an extensive catalog of virtual model components and integrated platforms. These solutions, along with the rest of VLAB Works’ portfolio, address embedded software development challenges across several markets, including automotive OEMs, Tier 1 suppliers, and semiconductor companies, supporting trends like software-defined vehicles (“SDVs”) and software-defined systems (“SDx”).
+
+<div align='center'>3</div>
+
+{5}------------------------------------------------
+
+Table of Contents

@@ -1,0 +1,13 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+| As of June 30, 2025 (In thousands) |     | Amortized Cost |           |     | Gross Unrealized Gains |       |     | Gross Unrealized Losses |        |     | Fair Value |           |
+|:-----------------------------------|:----|:---------------|----------:|:----|:-----------------------|------:|:----|:------------------------|-------:|:----|:-----------|----------:|
+| Corporate debt securities          |     | $              |   957,256 |     | $                      | 4,456 |     | $                       |    -66 |     | $          |   961,646 |
+| Money market funds and other       |     |                | 1,531,022 |     |                        |     — |     |                         |      — |     |            | 1,531,022 |
+| Municipal securities               |     |                |    57,445 |     |                        |   129 |     |                         |     -1 |     |            |    57,573 |
+| U.S. Government agency securities  |     |                |   116,436 |     |                        |   458 |     |                         |    -58 |     |            |   116,836 |
+| U.S. Treasury securities           |     |                |   885,101 |     |                        | 2,787 |     |                         |   -329 |     |            |   887,559 |
+| Subtotal                           |     |                | 3,547,260 |     |                        | 7,830 |     |                         |   -454 |     |            | 3,554,636 |
+| Add: Time deposits(1)              |     |                |   478,191 |     |                        |     — |     |                         |      — |     |            |   478,191 |
+| Less: Cash equivalents             |     |                | 1,641,074 |     |                        |     1 |     |                         |     -1 |     |            | 1,641,074 |
+| Marketable securities(2)           |     | $              | 2,384,377 |     | $                      | 7,829 |     | $                       |   -453 |     | $          | 2,391,753 |

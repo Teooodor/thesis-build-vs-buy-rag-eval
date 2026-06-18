@@ -1,0 +1,15 @@
+[Company: MSCI Inc. | Ticker: MSCI | Filing: 10-K]
+
+Retention Rate is a key performance metric that provides insight into the stability and durability of MSCI’s recurring revenue base. Subscription cancellations reduce Run Rate and, over time, lower future operating revenues.
+
+For full-year periods, Retention Rate is calculated as the retained subscription Run Rate, which is defined as the subscription Run Rate at the beginning of the fiscal year minus actual subscription cancellations during the fiscal year, expressed as a percentage of the subscription Run Rate at the beginning of the fiscal year.
+
+For interim (non-annual) periods, Retention Rate is presented on an annualized basis. The annualized Retention Rate is calculated by:
+
+1. Dividing annualized subscription cancellations in the period by the subscription Run Rate at the beginning of the fiscal year, to determine a cancellation rate; and
+
+2. Subtracting that rate from 100%, to derive the annualized Retention Rate.
+
+Retention Rate is calculated by operating segment and is based on an individual product or service level within each segment. We do not calculate Retention Rate for the portion of Run Rate attributable to Asset-based Fees.
+
+For example, in the fourth quarter of 2025, we recorded cancellations of $36.9 million . To derive the Retention Rate for the fourth quarter, we annualized the actual cancellations during the quarter of $36.9 million to derive $147.6 million of annualized cancellations. This $147.6 million was then divided by the $2,243.1 million subscription Run Rate at the beginning of the year to derive a cancellation rate of 6.6%. The 6.6% was then subtracted from 100.0% to derive a Retention Rate of 93.4% for the fourth quarter.

@@ -1,0 +1,47 @@
+[Company: SYSCO CORP | Ticker: SYY | Filing: 10-K]
+
+<div align='center'>121</div>
+
+{123}------------------------------------------------
+
+| 21.1
+
+#    |     | — |     | Subsidiaries of the Registrant.                                                                                                                                                                              |
+| 22.1
+
+#    |     | — |     | Subsidiary Guarantors and Issuers of Guaranteed Securities.                                                                                                                                                  |
+| 23.1
+
+#    |     | — |     | Consent of Independent Registered Public Accounting Firm.                                                                                                                                                    |
+| 31.1
+
+#    |     | — |     | CEO Certification Pursuant to Section 302 of the Sarbanes-Oxley Act of 2002.                                                                                                                                 |
+| 31.2
+
+#    |     | — |     | CFO Certification Pursuant to Section 302 of the Sarbanes-Oxley Act of 2002.                                                                                                                                 |
+| 32.1
+
+#    |     | — |     | CEO Certification Pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.                                                                                                                                 |
+| 32.2
+
+#    |     | — |     | CFO Certification Pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.                                                                                                                                 |
+| 97.1     |     | — |     | Sysco Corporation Executive Officer Incentive Payment Clawback Policy incorporated by reference to Exhibit 97.1 to the Form 10-K for the year ended June 29, 2024 filed on August 28 2024 (File No. 1-6544). |
+| 101.SCH
+
+# |     | — |     | Inline XBRL Taxonomy Extension Schema Document                                                                                                                                                               |
+| 101.CAL
+
+# |     | — |     | Inline XBRL Taxonomy Extension Calculation Linkbase Document                                                                                                                                                 |
+| 101.DEF
+
+# |     | — |     | Inline XBRL Taxonomy Extension Definition Linkbase Document                                                                                                                                                  |
+| 101.LAB
+
+# |     | — |     | Inline XBRL Taxonomy Extension Labels Linkbase Document                                                                                                                                                      |
+| 101.PRE
+
+# |     | — |     | Inline XBRL Taxonomy Extension Presentation Linkbase Document                                                                                                                                                |
+| 104
+
+#     |     | — |     | Cover Page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101)                                                                                                                     |
+_________

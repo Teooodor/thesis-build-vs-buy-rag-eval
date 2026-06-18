@@ -1,0 +1,14 @@
+[Company: Evergy, Inc. | Ticker: EVRG | Filing: 10-K]
+
+| 31.6    |     |     |     | Rule 13a-14(a)/15d-14(a) Certification of W. Bryan Buckler.                                                                                                                       |     | Evergy Kansas Central |
+| 32.1    |     | **  |     | Section 1350 Certifications.                                                                                                                                                      |     | Evergy                |
+| 32.2    |     | **  |     | Section 1350 Certifications.                                                                                                                                                      |     | Evergy Metro          |
+| 32.3    |     | **  |     | Section 1350 Certifications.                                                                                                                                                      |     | Evergy Kansas Central |
+| 97      |     | *   |     | Evergy, Inc. Compensation Recoupment (Mandatory Clawback) Policy effective as of October 31, 2023 (Exhibit 97 to Evergy's Form 10-K for the fiscal year ended December 31, 2023). |     | Evergy                |
+| 101.INS |     | *** |     | XBRL Instance Document.                                                                                                                                                           |     | n/a                   |
+| 101.SCH |     |     |     | Inline XBRL Taxonomy Extension Schema Document.                                                                                                                                   |     | Evergy                
+ Evergy Metro          
+ Evergy Kansas Central |
+| 101.CAL |     |     |     | Inline XBRL Taxonomy Extension Calculation Linkbase Document.                                                                                                                     |     | Evergy                
+ Evergy Metro          
+ Evergy Kansas Central |

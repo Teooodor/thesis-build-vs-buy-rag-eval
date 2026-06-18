@@ -1,0 +1,18 @@
+[Company: Palantir Technologies Inc. | Ticker: PLTR | Filing: 10-K]
+
+#### Research and Development
+We believe that in order to fully address the most complex and valuable challenges that our customers face, we must experience and understand their problems firsthand. To do so, we embed with our users. Our research and development function is responsible for the design, development, testing, validation, and refinement of our platforms, and embedding with our users allows us to identify research and development opportunities for our platforms or new products. We focus on innovating and developing new features and modules for our new and existing platforms, including AIP, or new products, and further enhancing the functionality, compatibility, reliability, usability, and performance of our platforms. By leveraging the tens of thousands of front-line hours across various industries and using emerging technologies, we can better anticipate customer needs and bring new use cases and new applications of services to our existing and potential customers. Our AIP bootcamps have and may continue to provide a forum to experience these new use cases and applications. Many of our current research and development efforts are focused on deploying software, models, and other critical assets at the edge. This includes integrations with complex hardware, operations in disconnected environments, and more. We have made, and will continue to make, significant investments in research and development to broaden our platform capabilities, strengthen our existing platforms and innovate.
+
+#### Privacy and Civil Liberties
+We are committed to ensuring that our software is as effective as possible while preserving individuals’ fundamental rights, including privacy and civil liberties. We have made deep investments to ensure that privacy, civil liberties, and other fundamental rights protections remain central to our software and business practices.
+
+Our platforms were built from the start to protect individual privacy and prevent the misuse of information. We are not in the business of collecting, mining, or selling data. We build software platforms that enable our customers to integrate their own data — data to which they already have access.
+
+<div align='center'>8</div>
+
+{8}------------------------------------------------
+
+The same technology that makes Palantir’s software platforms so analytically powerful — the ability to construct a model of the real world from countless data points — is what enables our customers to monitor and control access to that data and its use, while responsibly deploying increasingly advanced tools and capabilities, such as LLMs and other AI models.
+
+#### Principles
+As we build and implement technology to answer questions of increasing significance and complexity, we follow a set of principles that help us ensure we are doing so responsibly, including the consideration of AI ethics and best practices.

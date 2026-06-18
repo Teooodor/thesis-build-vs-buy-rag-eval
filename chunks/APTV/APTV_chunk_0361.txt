@@ -1,0 +1,14 @@
+[Company: Aptiv PLC | Ticker: APTV | Filing: 10-K]
+
+The following summarizes the weighted average inputs used in the Black-Scholes model to value the Subsidiary Awards granted during the years ended December 31, 2025, 2024 and 2023:
+
+|                         |     | Year Ended December 31, |  2025 |           |     |   |  2024 |           |     |   |  2023 |           |
+|:------------------------|:----|:------------------------|------:|:----------|:----|:--|------:|:----------|:----|:--|------:|:----------|
+| Expected volatility (1) |     |                         | 35.22 | %         |     |   | 35.16 | %         |     |   | 42.99 | %         |
+| Expected term           |     |                         |       | 3.5 years |     |   |       | 3.5 years |     |   |       | 3.5 years |
+| Expected dividends      |     | $                       |     — |           |     | $ |     — |           |     | $ |     — |           |
+| Risk-free interest rate |     |                         |  3.99 | %         |     |   |  4.05 | %         |     |   |  4.41 | %         |
+
+(1) Expected volatility was primarily based on the historical volatility of a group of comparable publicly traded entities as determined by the Company.
+
+Aptiv recognized share-based compensation expense related to these Subsidiary Awards of $ 7million, $ 8million and $ 8million during the years ended December 31, 2025, 2024 and 2023, respectively. Aptiv will continue to recognize compensation expense based on the grant date fair value of the Subsidiary Awards over the requisite service period. As of December 31, 2025, unrecognized compensation expense on a pre-tax basis related to unvested Subsidiary Awards of approximately $ 3million is anticipated to be recognized over a period of approximately one year.

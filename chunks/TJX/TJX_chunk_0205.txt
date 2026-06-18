@@ -1,0 +1,23 @@
+[Company: TJX COMPANIES INC /DE/ | Ticker: TJX | Filing: 10-K]
+
+|                                                                   | In millions | Fiscal Year Ended | February 1, 
+        2025 |     |   | February 3, 
+        2024 |
+|:------------------------------------------------------------------|:------------|:------------------|------------:|:----|:--|------------:|
+| Deferred tax assets:                                              |             |                   |             |     |   |             |
+| Net operating loss carryforward                                   |             | $                 |         104 |     | $ |         137 |
+| Pension, stock compensation, postretirement and employee benefits |             |                   |         392 |     |   |         388 |
+| Operating lease liabilities                                       |             |                   |       2,634 |     |   |       2,589 |
+| Accruals and reserves                                             |             |                   |         300 |     |   |         274 |
+| Other                                                             |             |                   |          20 |     |   |          17 |
+| Total gross deferred tax assets                                   |             | $                 |       3,450 |     | $ |       3,405 |
+| Valuation allowance                                               |             |                   |         -51 |     |   |         -63 |
+| Total deferred tax asset                                          |             | $                 |       3,399 |     | $ |       3,342 |
+| Deferred tax liabilities:                                         |             |                   |             |     |   |             |
+| Property, plant and equipment                                     |             | $                 |         742 |     | $ |         701 |
+| Capitalized inventory                                             |             |                   |          73 |     |   |          68 |
+| Operating lease right of use assets                               |             |                   |       2,540 |     |   |       2,492 |
+| Tradename/intangibles                                             |             |                   |          24 |     |   |          23 |
+| Undistributed foreign earnings                                    |             |                   |          23 |     |   |          29 |
+| Other                                                             |             |                   |           5 |     |   |           5 |
+| Total deferred tax liabilities                                    |             | $                 |       3,407 |     | $ |       3,318 |

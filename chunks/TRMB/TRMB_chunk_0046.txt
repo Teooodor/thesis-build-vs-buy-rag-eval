@@ -1,0 +1,15 @@
+[Company: TRIMBLE INC. | Ticker: TRMB | Filing: 10-K]
+
+Many of our products rely on GNSS technology, GPS and other satellite systems, which may become degraded or inoperable and result in lost revenue
+
+GNSS technology, GPS satellites, and their ground support systems are complex electronic systems subject to electronic and mechanical failures and possible intentional disruption. Many of the GPS satellites currently in orbit have outlived their expected lifespans and are subject to damage by the hostile space environment in which they operate. If a significant number of satellites were to become inoperable, there could be a substantial delay before they are replaced with new satellites. A reduction in the number of operating satellites below the 24-satellite standard established for GPS may impair the utility of the GPS system and the growth of current and additional market opportunities. In addition, natural phenomena such as solar storms, software updates to GPS satellites and ground control segments, and infrequent known constellation-related events, such as GPS week number rollover, may adversely affect our products and customers. We depend on public access to open technical specifications in advance of system updates to mitigate these problems, which may not be available or complete.
+
+We are dependent on the continued operation of GPS, which is one of the principal GNSS currently in operation. The GPS constellation is operated by the U. S. government, which is committed to maintenance and improvement of GPS. If supporting policies were to change, or if user fees were imposed, it could have an adverse effect on our business, financial condition, and results of operations.
+
+Many of our products also use signals from systems that augment GPS, such as the Wide Area Augmentation System and National Differential GPS System, and satellites transmitting signal corrections data on mobile satellite services frequencies utilized by our RTX corrections services. Some of these augmentation systems are operated by the U.S. government and rely on continued funding and maintenance of these systems. Any curtailment of the operating capability of these systems or limitations on access to, or use of the signals, or discontinuance of service could result in degradation of our services or product performance, with an adverse effect on our business, financial condition, and results of operations.
+
+Many of our products use satellite signals available globally from the Russian GLONASS, China’s BeiDou, and the European Galileo GNSS Systems. Other countries have developed regional GNSS systems, such as India’s NavIC and Japan's QZSS,
+
+<div align='center'>18</div>
+
+{22}------------------------------------------------

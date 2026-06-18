@@ -1,0 +1,13 @@
+[Company: VISA INC. | Ticker: V | Filing: 10-K]
+
+Table of Contents
+
+These networks typically focus on debit payment products, and may have strong local acceptance and recognizable brands. Examples include NYCE, Pulse and STAR in the U.S.; Interac in Canada; and eftpos in Australia.
+
+Alternative Payments Providers: These providers, such as closed commerce ecosystems, BNPL solutions and cryptocurrency platforms (including stablecoins), often have a primary focus of enabling payments through ecommerce and mobile channels; however, they are expanding or may expand their offerings to the physical point of sale. These companies may process payments using in-house account transfers between parties, electronic funds transfer networks like the ACH, global or local networks like Visa, or some combination of the foregoing. In some cases, these entities can be both a partner and a competitor to Visa.
+
+RTP Networks: RTP networks have launched in at least 80 countries and continue to be driven by strong government sponsorship and regulatory initiatives to enable and drive adoption (e.g., FedNow in the U.S., PIX in Brazil and United Payments Interface (UPI) in India), increasing their position as an alternative to payment card schemes. These networks primarily focus on domestic transactions, with adoption varying by use cases and geographies. However, with linkages such as PayNow in Singapore and UPI in India, cross-border RTP networks are advancing and will compete with our cross-border business. RTP networks can compete with Visa on consumer payments and other payment flows (e.g., B2B and P2P) but can also be customers for value-added services, such as risk management.
+
+Digital Wallet Providers: Digital wallet providers continue to expand payment capabilities in person and online for consumers and sellers and provide consumers with additional ways to pay. While digital wallets can help drive Visa volumes, they can also be funded by non-card payment options. Digital wallet providers who utilize RTP networks provide additional competition.
+
+Payment Processors: Payment processors may perform processing services on third-party payments networks on behalf of issuers or acquirers . We compete with payment processors for the processing of Visa transactions. These processors may benefit from mandates requiring them to handle processing under local regulation. For example, as a result of the Interchange Fee Regulation (IFR) in Europe, we may face competition from other networks, processors and other third parties who could process Visa transactions directly with issuers and acquirers.

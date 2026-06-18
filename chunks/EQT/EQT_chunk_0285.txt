@@ -1,0 +1,21 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+The Company has netting agreements with financial institutions and its brokers that permit net settlement of gross commodity derivative assets against gross commodity derivative liabilities. The table below summarizes the impact of netting agreements and margin deposits on gross derivative assets and liabilities.
+
+<div align='center'>111</div>
+
+{111}------------------------------------------------
+
+| December 31, 2025                               |     | Gross derivative instruments recorded in the 
+ Consolidated Balance Sheet                   
+ (Thousands)                                  |         |     | Derivative instruments 
+ subject to master      
+ netting agreements     |          |     | Margin requirements with 
+ counterparties           |         |     | Net derivative 
+ instruments    |         |
+|:------------------------------------------------|:----|:---------------------------------------------|--------:|:----|:-----------------------|---------:|:----|:-------------------------|--------:|:----|:---------------|--------:|
+| Asset derivative instruments, at fair value     |     | $                                            | 202,390 |     | $                      |  -79,250 |     | $                        |       — |     | $              | 123,140 |
+| Liability derivative instruments, at fair value |     |                                              | 137,299 |     |                        |  -79,250 |     |                          | -36,810 |     |                |  21,239 |
+| December 31, 2024                               |     |                                              |         |     |                        |          |     |                          |         |     |                |         |
+| Asset derivative instruments, at fair value     |     | $                                            | 143,581 |     | $                      | -117,350 |     | $                        |       — |     | $              |  26,231 |
+| Liability derivative instruments, at fair value |     |                                              | 446,519 |     |                        | -117,350 |     |                          | -86,975 |     |                | 242,194 |

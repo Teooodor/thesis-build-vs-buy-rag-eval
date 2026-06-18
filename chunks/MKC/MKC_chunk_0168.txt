@@ -1,0 +1,18 @@
+[Company: MCCORMICK & CO INC | Ticker: MKC | Filing: 10-K]
+
+<div align='center'>62</div>
+
+{62}------------------------------------------------
+
+The following is a summary of our outstanding interest rate swaps as of November 30, 2025 and 2024 ($ amounts in millions).
+
+|              |     | Fair value hedge of changes in fair value of: |     | $2503.25% notes due 2025 |       |   |     | $7503.40% notes due 2027 |       |   |     | $5002.50% notes due 2030 |       |   |
+|:-------------|:----|:----------------------------------------------|:----|:-------------------------|------:|:--|:----|:-------------------------|------:|:--|:----|:-------------------------|------:|:--|
+| Notional     |     |                                               |     | $                        | 100.0 |   |     | $                        | 250.0 |   |     | $                        | 250.0 |   |
+| Receive rate |     |                                               |     |                          |  3.25 | % |     |                          |  3.40 | % |     |                          |  2.50 | % |
+| Pay rate     |     |                                               |     | SOFR +1.487%(1)          |       |   |     | SOFR +0.907%(2)          |       |   |     | SOFR +0.684%             |       |   |
+| Expiration   |     |                                               |     | November 2025            |       |   |     | August 2027              |       |   |     | April 2030               |       |   |
+
+(1) In 2023, we amended our $ 100million interest rate swaps which expired in November 2025 such that, effective February 15, 2023, we paid and received at USD SOFR plus 1.487% (previously U.S. three-month LIBOR plus 1.22%).
+
+(2) In 2023, we amended our $ 250million interest rate swaps which expire in August 2027 such that, effective February 15, 2023, we paid and received at USD SOFR plus 0.907% (previously U.S. three-month LIBOR plus 0.685%).

@@ -1,0 +1,18 @@
+[Company: DANAHER CORP /DE/ | Ticker: DHR | Filing: 10-K]
+
+<div align='center'>82</div>
+
+{85}------------------------------------------------
+
+The following is a rollforward of the Company’s goodwill by segment ($ in millions):
+
+|                                                               |     | Biotechnology |        |     | Life Sciences |        |     | Diagnostics |       |     | Total |        |
+|:--------------------------------------------------------------|:----|:--------------|-------:|:----|:--------------|-------:|:----|:------------|------:|:----|:------|-------:|
+| Balance, January 1, 2024                                      |     | $             | 22,477 |     | $             | 12,221 |     | $           | 6,910 |     | $     | 41,608 |
+| Attributable to 2024 acquisitions                             |     |               |      — |     |               |    305 |     |             |     — |     |       |    305 |
+| Adjustments due to finalization of purchase price adjustments |     |               |      — |     |               |    -23 |     |             |     — |     |       |    -23 |
+| Foreign currency translation and other                        |     |               | -1,040 |     |               |   -198 |     |             |  -155 |     |       | -1,393 |
+| Balance, December 31, 2024                                    |     |               | 21,437 |     |               | 12,305 |     |             | 6,755 |     |       | 40,497 |
+| Adjustments due to finalization of purchase price allocations |     |               |      — |     |               |      9 |     |             |     — |     |       |      9 |
+| Foreign currency translation and other                        |     |               |  1,876 |     |               |    542 |     |             |   227 |     |       |  2,645 |
+| Balance, December 31, 2025                                    |     | $             | 23,313 |     | $             | 12,856 |     | $           | 6,982 |     | $     | 43,151 |

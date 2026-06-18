@@ -1,0 +1,24 @@
+[Company: Datadog, Inc. | Ticker: DDOG | Filing: 10-K]
+
+The Company considers all highly liquid investments, including money market funds with an original maturity of three months or less at the date of purchase, to be cash equivalents. The Company uses quoted prices in active markets for assets to determine the fair value of its Level 1 investments in money market funds. The Company classifies its commercial paper, corporate debt securities, certificates of deposit, U.S. government treasury securities, and Non-U.S. government securities within Level 2 because they are valued using inputs other than quoted prices that are directly or indirectly observable in the market, including readily available pricing sources for the identical underlying security which may not be actively traded.
+
+In addition to its cash equivalents and marketable securities, the Company measures the fair value of its outstanding convertible senior notes on a quarterly basis for disclosure purposes. The Company considers the fair value of the convertible senior notes to be a Level 2 measurement due to limited trading activity of the convertible senior notes. Refer to Note 8, Convertible Senior Notes , to the consolidated financial statements for further details.
+
+<div align='center'>75</div>
+
+{76}------------------------------------------------
+
+#### 5. Property and Equipment, Net
+Property and equipment, net consisted of the following (in thousands):
+
+|                                                 |     |   | December 31, 
+         2025 |     |   | December 31, 
+         2024 |
+|:------------------------------------------------|:----|:--|-------------:|:----|:--|-------------:|
+| Computers and equipment                         |     | $ |       63,146 |     | $ |       46,155 |
+| Furniture and fixtures                          |     |   |       28,319 |     |   |       20,752 |
+| Leasehold improvements                          |     |   |       99,009 |     |   |       67,855 |
+| Capitalized software development costs          |     |   |      329,117 |     |   |      285,015 |
+| Total property and equipment                    |     | $ |      519,591 |     | $ |      419,777 |
+| Less: accumulated depreciation and amortization |     |   |     -181,498 |     |   |     -192,807 |
+| Total property and equipment, net               |     | $ |      338,093 |     | $ |      226,970 |

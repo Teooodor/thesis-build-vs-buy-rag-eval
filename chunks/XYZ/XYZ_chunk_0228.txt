@@ -1,0 +1,21 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+{107}------------------------------------------------
+
+Property and Equipment
+
+Property and equipment are recorded at historical cost less accumulated depreciation, which is computed on a straight-line basis over the asset’s estimated useful life. The estimated useful lives of property and equipment are described below:
+
+| Property and Equipment             |     | Useful Life                               |
+| Capitalized software               |     | 18 months                                 |
+| Computer and data center equipment |     | Three years                               |
+| Furniture and fixtures             |     | Seven years                               |
+| Leasehold improvements             |     | Lesser often yearsor remaining lease term |
+
+Capitalized Software
+
+The Company capitalizes certain costs incurred in developing internal-use software when capitalization requirements have been met. Costs prior to meeting the capitalization requirements are expensed as incurred. Capitalized costs are included in property and equipment, net, and amortized on a straight-lined basis over the estimated useful life of the software and included in product development costs on the consolidated statements of operations.
+
+Leases
+
+The Company leases office space and equipment under non-cancellable finance and operating leases with various expiration dates.

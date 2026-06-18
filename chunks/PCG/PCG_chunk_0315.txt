@@ -1,0 +1,25 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+Self-insurance investments
+
+Investments held in Pacific Energy Risk Solutions, LLC and Pacific Casualty Insurance Company, LLC primarily include short-term investments that are U.S. government securities classified as Level 1.
+
+Price Risk Management Instruments
+
+Price risk management instruments include physical and financial derivative contracts, such as power purchase agreements, forwards, futures, swaps, options, and CRRs that are traded either on an exchange or over-the-counter.
+
+Power purchase agreements, forwards, and swaps are valued using a discounted cash flow model. Exchange-traded futures that are valued using observable market forward prices for the underlying commodity are classified as Level 1. Over-the-counter forwards and swaps that are identical to exchange-traded futures or are valued using forward prices from broker quotes that are corroborated with market data are classified as Level 2. Exchange-traded options are valued using observable market data and market-corroborated data and are classified as Level 2.
+
+Long-dated power purchase agreements that are valued using significant unobservable data are classified as Level 3. These Level 3 contracts are valued using either estimated basis adjustments from liquid trading points or techniques, including extrapolation from observable prices, when a contract term extends beyond a period for which market data is available. The Utility utilizes models to derive pricing inputs for the valuation of the Utility’s Level 3 instruments using pricing inputs from brokers and historical data.
+
+The Utility holds CRRs to hedge the financial risk of CAISO-imposed congestion charges in the day-ahead market. Limited market data is available in the CAISO auction and between auction dates; therefore, the Utility utilizes historical prices to forecast forward prices. CRRs are classified as Level 3.
+
+Level 3 Measurements and Uncertainty Analysis
+
+Inputs used and the fair value of Level 3 instruments are reviewed period-over-period and compared with market conditions to determine reasonableness.
+
+<div align='center'>122</div>
+
+{122}------------------------------------------------
+
+Significant increases or decreases in any of those inputs would result in a significantly higher or lower fair value, respectively. All reasonable costs related to Level 3 instruments are expected to be recoverable through rates; therefore, there is no impact on net income resulting from changes in the fair value of these instruments. See Note 10 above.

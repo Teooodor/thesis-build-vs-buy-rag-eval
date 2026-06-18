@@ -1,0 +1,19 @@
+[Company: Alphabet Inc. | Ticker: GOOG | Filing: 10-K]
+
+The gross notional amounts of outstanding derivative instruments were as follows (in millions):
+
+| Derivatives designated as hedging instruments:     
+ Foreign exchange contracts                         |     | As of December 31, 
+ 2024               |        |     | 2025 |        |
+|:---------------------------------------------------|:----|:-------------------|-------:|:----|:-----|-------:|
+| Cash flow hedges                                   |     | $                  | 20,315 |     | $    | 23,852 |
+| Fair value hedges                                  |     | $                  |  1,562 |     | $    |      0 |
+| Net investment hedges                              |     | $                  |  6,986 |     | $    | 14,203 |
+| Derivatives not designated as hedging instruments: |     |                    |        |     |      |        |
+| Foreign exchange contracts                         |     | $                  | 44,227 |     | $    | 56,085 |
+| Credit derivatives(1)                              |     | $                  |      0 |     | $    | 16,940 |
+| Other contracts                                    |     | $                  | 15,082 |     | $    | 15,900 |
+
+(1) Notional amounts for credit derivatives are the backstop obligations related to certain third-party data center leases and represent the maximum potential amount of future payments that could be required in the event of certain default scenarios over remaining agreement periods of up to 15years. In the event we are required to make payments under certain backstop obligations, we may receive equity in or cash payments from certain counterparties, the amounts for which are not reflected in the notional amounts for credit derivatives. See Note 5 for further details.
+
+The fair values of outstanding derivative instruments were as follows (in millions):

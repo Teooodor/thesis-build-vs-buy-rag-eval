@@ -1,0 +1,24 @@
+[Company: DTE ENERGY CO | Ticker: DTE | Filing: 10-K]
+
+|                                                                       |     | DTE Energy    
+ 2025          
+ (In millions) |       |     | 2024 |       |
+|:----------------------------------------------------------------------|:----|:--------------|------:|:----|:-----|------:|
+| Accumulated benefit obligation, end of year                           |     | $             | 3,851 |     | $    | 3,803 |
+| Change in projected benefit obligation                                |     |               |       |     |      |       |
+| Projected benefit obligation, beginning of year                       |     | $             | 3,982 |     | $    | 4,318 |
+| Service cost                                                          |     |               |    49 |     |      |    58 |
+| Interest cost                                                         |     |               |   216 |     |      |   208 |
+| Actuarial (gain) loss                                                 |     |               |   111 |     |      |  -254 |
+| Benefits paid                                                         |     |               |  -315 |     |      |  -348 |
+| Projected benefit obligation, end of year                             |     | $             | 4,043 |     | $    | 3,982 |
+| Change in plan assets                                                 |     |               |       |     |      |       |
+| Plan assets at fair value, beginning of year                          |     | $             | 3,758 |     | $    | 3,960 |
+| Actual return on plan assets                                          |     |               |   343 |     |      |   137 |
+| Company contributions                                                 |     |               |     9 |     |      |     9 |
+| Benefits paid                                                         |     |               |  -315 |     |      |  -348 |
+| Plan assets at fair value, end of year                                |     | $             | 3,795 |     | $    | 3,758 |
+| Funded status                                                         |     | $             |  -248 |     | $    |  -224 |
+| Amount recorded as:                                                   |     |               |       |     |      |       |
+| Current liabilities                                                   |     | $             |   -13 |     | $    |   -10 |
+| Noncurrent liabilities                                                |     |               |  -235 |     |      |  -214 |

@@ -1,0 +1,27 @@
+[Company: Amcor plc | Ticker: AMCR | Filing: 10-K]
+
+(1) Represents the gains for amounts excluded from the effectiveness testing.
+
+<div align='center'>85</div>
+
+{85}------------------------------------------------
+
+The changes in AOCI for effective derivatives were as follows:
+
+| ($ in millions)                     
+ Amounts reclassified into earnings: |     | Years ended June 30, 
+ 2025                 |     |     | 2024 |     |     | 2023 |    |
+|:------------------------------------|:----|:---------------------|----:|:----|:-----|----:|:----|:-----|---:|
+| Commodity contracts                 |     | $                    |  -1 |     | $    |   2 |     | $    | -2 |
+| Forward exchange contracts          |     |                      |  -1 |     |      |  -1 |     |      |  2 |
+| Treasury locks                      |     |                      |   3 |     |      |   3 |     |      |  3 |
+| Fair value gains / (losses):        |     |                      |     |     |      |     |     |      |    |
+| Commodity contracts                 |     |                      |   2 |     |      |   1 |     |      | -2 |
+| Forward exchange contracts          |     |                      |  -2 |     |      |   1 |     |      | -3 |
+| Cross currency swaps                |     |                      | -75 |     |      | -10 |     |      |  — |
+| Tax effect                          |     |                      |  17 |     |      |  -1 |     |      |  1 |
+| Total                               |     | $                    | -57 |     | $    |  -5 |     | $    | -1 |
+
+<div align='center'>86</div>
+
+{86}------------------------------------------------

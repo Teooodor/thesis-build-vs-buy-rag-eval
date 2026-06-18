@@ -1,0 +1,18 @@
+[Company: Hewlett Packard Enterprise Co | Ticker: HPE | Filing: 10-K]
+
+<div align='center'>49</div>
+
+{51}------------------------------------------------
+
+### HEWLETT PACKARD ENTERPRISE COMPANY AND SUBSIDIARIES
+
+### Management's Discussion and Analysis of
+
+### Financial Condition and Results of Operations (Continued)
+(1) For purposes of calculating diluted net earnings (loss) per share (“EPS”), the 7.625% Series C mandatory convertible preferred stock (“Preferred Stock”) dividends are added back to the net earnings (loss) attributable to common stockholders and the diluted weighted-average share calculation assumes the Preferred Stock was converted at issuance or as of the beginning of the reporting period. For GAAP diluted net EPS, the effect of employee stock plans and Preferred Stock is excluded when calculating diluted net loss per share as it would be anti-dilutive.
+
+Each non-GAAP financial measure has been reconciled to the most directly comparable GAAP financial measure herein. Please refer to the section “GAAP to non-GAAP Reconciliations” included in this MD&A for these reconciliations, a discussion of the use, usefulness and economic substance of the non-GAAP financial measures, along with a discussion of material limitations, and compensation for those limitations, associated with the use of non-GAAP financial measures.
+
+Annualized Revenue Run-rate (“ARR”)
+
+ARR represents the annualized revenue of all net HPE GreenLake cloud services revenue, related financial services revenue (which includes rental income from operating leases and interest income from finance leases), and software-as-a-service, software consumption revenue, and other aaS offerings, by taking such revenue recognized during a quarter and multiplying by four. To better align the calculation of ARR with Juniper Networks’ business and offerings, beginning with the quarter ended July 31, 2025, we also included revenue from software licenses support and maintenance in our ARR calculation, and will continue to do so going forward. The impact of this change was not material to the current and prior periods presented. We believe that ARR is a metric that allows management to better understand and highlight the potential future performance of our aaS business. We also believe ARR provides investors with greater transparency to our financial information and of the performance metric used in our financial and operational decision making and allows investors to see our results “through the eyes of management.” We use ARR as a performance metric. ARR should be viewed independently of net revenue and is not intended to be combined with it.

@@ -1,0 +1,24 @@
+[Company: S&P Global Inc. | Ticker: SPGI | Filing: 10-K]
+
+Significant components of the Company’s deferred tax assets and liabilities consisted of the following:
+
+| (in millions)                                            
+ Deferred tax assets:                                     |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:---------------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Accrued expenses                                         |     | $            |    128 |     | $    |    114 |
+| Losses and other carryforwards                           |     |              |    636 |     |      |    695 |
+| Research & Development Expenditures                      |     |              |    420 |     |      |    350 |
+| Other                                                    |     |              |    434 |     |      |    423 |
+| Total deferred tax assets                                |     |              |  1,618 |     |      |  1,582 |
+| Deferred tax liabilities:                                |     |              |        |     |      |        |
+| Goodwill and intangible assets                           |     |              | -4,321 |     |      | -4,348 |
+| Other                                                    |     |              |   -186 |     |      |   -245 |
+| Total deferred tax liabilities                           |     |              | -4,507 |     |      | -4,593 |
+| Net deferred income tax asset before valuation allowance |     |              | -2,889 |     |      | -3,011 |
+| Valuation allowance                                      |     |              |   -302 |     |      |   -313 |
+| Net deferred income tax liability                        |     | $            | -3,191 |     | $    | -3,324 |
+| Reported as:                                             |     |              |        |     |      |        |
+| Non-current deferred tax assets                          |     | $            |     71 |     | $    |     73 |
+| Non-current deferred tax liabilities                     |     |              | -3,262 |     |      | -3,397 |
+| Net deferred income tax liability                        |     | $            | -3,191 |     | $    | -3,324 |

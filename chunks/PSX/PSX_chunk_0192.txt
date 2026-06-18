@@ -1,0 +1,26 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+<div align='center'>86</div>
+
+{88}------------------------------------------------
+
+## Item 7A. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+
+#### Financial Instrument Market Risk
+We and certain of our subsidiaries are exposed to market risks produced by changes in the prices of crude oil, refined petroleum products, NGL, natural gas, renewable feedstocks and renewable fuels, and electric power, as well as fluctuations in interest rates and foreign currency exchange rates. We and certain of our subsidiaries may hold and use derivative contracts to manage these risks.
+
+Commodity Price Risk
+
+Generally, our policy is to remain exposed to the market prices of commodities. Consistent with this policy, we use derivative contracts to convert our exposure from fixed-price sales or purchase contracts, often specified in contracts with refined product customers, back to floating market prices. We also use futures, forwards, swaps and options in various markets to accomplish the following objectives:
+
+• Balance physical systems or meet our asset requirements and market demand. In addition to cash settlement prior to contract expiration, certain exchange-traded futures may be settled by physical delivery of the underlying commodity.
+
+• Enable us to use the market knowledge gained from our physical commodity market activities to capture market opportunities, such as moving physical commodities to more profitable locations, storing commodities to capture seasonal or time premiums, and blending commodities to capture quality upgrades. Derivatives may be utilized to optimize these activities.
+
+• Manage the risk to our cash flows from price exposures on specific crude oil, refined petroleum product, NGL, renewable feedstocks and natural gas transactions.
+
+These objectives optimize the value of our supply chain and may reduce our exposure to fluctuations in market prices.
+
+Our use of derivative instruments is governed by an “Authority Limitations” document approved by our Board of Directors. This document prohibits the use of highly leveraged derivatives or derivative instruments without sufficient market liquidity for comparable valuations, and establishes Value at Risk (VaR) limits. Compliance with these limits is monitored daily by our global risk group.
+
+We use a VaR model to estimate the loss in fair value that could potentially result on a single day from the effect of adverse changes in market conditions on the derivative commodity instruments held or issued. Using Monte Carlo simulation, a 95% confidence level and a one-day holding period, the VaR for derivative commodity instruments issued or held at December 31, 2025 and 2024, was immaterial to our cash flows and results of operations.

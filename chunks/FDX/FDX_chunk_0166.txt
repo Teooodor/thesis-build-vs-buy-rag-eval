@@ -1,0 +1,21 @@
+[Company: FEDEX CORP | Ticker: FDX | Filing: 10-K]
+
+Our annual MTM adjustment is highly sensitive to the discount rate and EROA assumptions, which are as follows:
+
+|                                                           |     | U.S. Pension Plans |      |   |     |      |      |   |     | International Pension Plans |      |   |     |      |      |   |
+|                                                           |     |               2025 |      |   |     | 2024 |      |   |     |                        2025 |      |   |     | 2024 |      |   |
+| Discount rate used to determine benefit obligation        |     |                    | 5.94 | % |     |      | 5.58 | % |     |                             | 4.40 | % |     |      | 4.29 | % |
+| Discount rate used to determine net periodic benefit cost |     |                    | 5.58 |   |     |      | 5.20 |   |     |                             | 4.29 |   |     |      | 4.21 |   |
+| Expected long-term rate of return on assets               |     |                    | 6.75 |   |     |      | 6.50 |   |     |                             | 3.59 |   |     |      | 3.55 |   |
+
+The following sensitivity analysis shows the impact of a 50-basis-point change in the EROA and discount rate assumptions for our largest pension plan and the resulting increase (decrease) in our projected benefit obligation (“PBO”) as of May 31, 2025 and expense for the year ended May 31, 2025 (in millions):
+
+| Pension Plan              
+ EROA:                     |     | 50 Basis       
+ Point Increase |        |     | 50 Basis       
+ Point Decrease |       |
+|:--------------------------|:----|:---------------|-------:|:----|:---------------|------:|
+| Effect on pension expense |     | $              |   -131 |     | $              |   131 |
+| Discount Rate:            |     |                |        |     |                |       |
+| Effect on pension expense |     |                |     15 |     |                |   -17 |
+| Effect on PBO             |     |                | -1,275 |     |                | 1,397 |

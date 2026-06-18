@@ -1,0 +1,14 @@
+[Company: American Water Works Company, Inc. | Ticker: AWK | Filing: 10-K]
+
+| Utility plant:                        |     | 2025 |        |     | 2024 |        |     | Range of Remaining Useful Lives |     | Weighted Average Useful Life |
+|:--------------------------------------|:----|:-----|-------:|:----|:-----|-------:|:----|:--------------------------------|:----|:-----------------------------|
+| Land and other non-depreciable assets |     | $    |    317 |     | $    |    302 |     |                                 |     |                              |
+| Sources of supply                     |     |      |  1,252 |     |      |  1,124 |     | 20to114years                    |     | 45years                      |
+| Treatment and pumping                 |     |      |  5,093 |     |      |  4,786 |     | 2to119years                     |     | 40years                      |
+| Transmission and distribution         |     |      | 15,807 |     |      | 14,745 |     | 15to128years                    |     | 65years                      |
+| Services, meters and fire hydrants    |     |      |  7,046 |     |      |  6,356 |     | 2to109years                     |     | 28years                      |
+| General structures and equipment      |     |      |  3,116 |     |      |  2,813 |     | 2to109years                     |     | 16years                      |
+| Waste collection                      |     |      |  2,124 |     |      |  1,986 |     | 5to145years                     |     | 52years                      |
+| Waste treatment, pumping and disposal |     |      |  1,530 |     |      |  1,425 |     | 4to165years                     |     | 32years                      |
+| Construction work in progress         |     |      |  1,548 |     |      |  1,359 |     |                                 |     |                              |
+| Other plant                           |     |      |     19 |     |      |     22 |     | 1to54years                      |     | 18years                      |

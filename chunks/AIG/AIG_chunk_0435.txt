@@ -1,0 +1,27 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+When estimating future cash flows for structured fixed maturity securities (e.g., RMBS, CMBS, CLO, ABS) management considers the historical performance of underlying assets and available market information as well as bond-specific structural considerations, such as credit enhancement and the priority of payment structure of the security. In addition, the process of estimating future cash flows includes, but is not limited to, the following critical inputs, which vary by asset class:
+
+• Current delinquency rates;
+
+• Expected default rates and the timing of such defaults;
+
+• Loss severity and the timing of any recovery; and
+
+• Expected prepayment speeds.
+
+When estimating future cash flows for corporate, municipal and sovereign fixed maturity securities determined to be credit impaired, management considers:
+
+• Expected default rates and the timing of such defaults;
+
+• Loss severity and the timing of any recovery; and
+
+• Scenarios specific to the issuer and the security, which may also include estimates of outcomes of corporate restructurings, political and macroeconomic factors, stability and financial strength of the issuer, the value of any secondary sources of repayment and the disposition of assets.
+
+We consider severe price declines in our assessment of potential credit impairments. We may also modify our model inputs when we determine that price movements in certain sectors are indicative of factors not captured by the cash flow models.
+
+Under the current expected credit loss (CECL) model, credit losses are reassessed each period. The allowance for credit losses and the corresponding charge to Net realized gains (losses) can be reversed if conditions change, however, the allowance for credit losses will never be reduced below zero. When we determine that all or a portion of a fixed maturity security is uncollectable, the uncollectable amortized cost amount is written off with a corresponding reduction to the allowance for credit losses. If we collect cash flows that were previously written off, the recovery is recognized by recording a gain in Net realized gains (losses).
+
+Credit Impairments
+
+The following table presents a rollforward of the changes in allowance for credit losses on available for sale fixed maturity securities by major investment category:

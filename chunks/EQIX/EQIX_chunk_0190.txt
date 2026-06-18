@@ -1,0 +1,17 @@
+[Company: EQUINIX INC | Ticker: EQIX | Filing: 10-K]
+
+|                                                             |     | Years Ended December 31, |  2025 |     |   | 2024 |     |   |  2023 |
+|:------------------------------------------------------------|:----|:-------------------------|------:|:----|:--|-----:|:----|:--|------:|
+| Net income                                                  |     | $                        | 1,348 |     | $ |  814 |     | $ |   969 |
+| Other comprehensive income (loss), net of tax:              |     |                          |       |     |   |      |     |   |       |
+| Change in foreign currency translation adjustment ("CTA"):  |     |                          |       |     |   |      |     |   |       |
+| CTA gain (loss)                                             |     |                          |   753 |     |   | -772 |     |   |   250 |
+| Income tax effects                                          |     |                          |     — |     |   |    — |     |   |     — |
+| CTA gain (loss), net of tax                                 |     |                          |   753 |     |   | -772 |     |   |   250 |
+| Change in net investment hedge CTA gain (loss):             |     |                          |       |     |   |      |     |   |       |
+| Net investment hedge CTA gain (loss)                        |     |                          |  -317 |     |   |  289 |     |   |  -132 |
+| Income tax effects                                          |     |                          |    -5 |     |   |    6 |     |   |     — |
+| Net investment hedge CTA gain (loss), net of tax            |     |                          |  -322 |     |   |  295 |     |   |  -132 |
+| Change in unrealized gain (loss) on cash flow hedges:       |     |                          |       |     |   |      |     |   |       |
+| Unrealized gain (loss) on cash flow hedges                  |     |                          |   -89 |     |   |   47 |     |   |   -24 |
+| Income tax effects                                          |     |                          |    34 |     |   |  -15 |     |   |     5 |

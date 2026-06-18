@@ -1,0 +1,13 @@
+[Company: NEWS CORP | Ticker: NWS | Filing: 10-K]
+
+Risks Related to Information Technology, Cybersecurity and Data Protection
+
+A Breach, Failure, Misuse of or other Incident Involving the Company’s or its Third-Party Providers’ Network and Information Systems or Other Technologies Could Cause a Disruption of Services or Adversely Impact the Confidentiality, Integrity or Availability of Systems, Information or Data, Resulting in Increased Costs, Loss of Revenue, Reputational Damage or Other Harm to the Company’s Business.
+
+Network and information systems and other technologies used by the Company or used or supplied by third-party providers or partners, including those related to content delivery, network management and cloud-based services (collectively, the “Systems”), are critical to the Company’s business activities and contain its proprietary, confidential and sensitive business information, including personal data of its customers and personnel. Events affecting the Systems such as computer compromises, cyber threats and attacks, computer viruses or other destructive or disruptive software, process breakdowns, ransomware and denial of service attacks, malicious social engineering or other malicious activities by individuals (including employees) or state-sponsored or other groups, or any combination of the foregoing, as well as power, telecommunications and internet outages, equipment failure, fire, natural disasters, extreme weather (which may occur with increasing frequency and intensity), terrorist activities, war, human or technological error or malfeasance that may affect such systems, could cause a failure, compromise, breach or interruption of these Systems, adversely impact the confidentiality, integrity or availability of the Systems or information or data maintained in the Systems, disrupt the Company’s services and business, or otherwise negatively impact its business, results of operations and reputation. Unauthorized parties may also fraudulently induce the Company’s employees or other agents to disclose sensitive or confidential information in order to gain access to the Systems or the Company’s or third parties’ facilities or data. In addition, any “bugs,” errors or other defects in, or the improper implementation of, hardware or software applications the Company develops or procures from third parties could unexpectedly disrupt the Company’s network and information systems or other
+
+<div align='center'>21</div>
+
+{23}------------------------------------------------
+
+technologies or compromise information security. System resilience and/or redundancy, and the Company’s disaster recovery and business continuity planning, may not be sufficient to address all potential cyber events or other disruptions.

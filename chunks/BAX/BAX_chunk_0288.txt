@@ -1,0 +1,17 @@
+[Company: BAXTER INTERNATIONAL INC | Ticker: BAX | Filing: 10-K]
+
+As of December 31, 2025 and 2024, cash and cash equivalents of $ 1.97billion and $ 1.76billion, respectively, included money market and other short-term funds of approximately $ 832million and $ 583million, respectively, that are considered Level 2 in the fair value hierarchy.
+
+For assets that are measured using quoted prices in active markets, the fair value is the published market price per unit multiplied by the number of units held, without consideration of transaction costs. A majority of the derivatives entered into by us are valued using internal valuation techniques as no quoted market prices exist for such instruments. The principal techniques used to value these instruments are discounted cash flow and Black-Scholes models. The key inputs, which are considered observable and vary depending on the type of derivative, include contractual terms, interest rate yield curves, foreign exchange rates and volatility.
+
+Available-for-sale debt securities, which consist of convertible debt and convertible redeemable preferred shares issued by nonpublic entities, are measured using discounted cash flow and option pricing models. Those available-for-sale debt securities are classified as Level 3 fair value measurements when there are no observable transactions near the balance sheet date due to the lack of observable data over certain fair value inputs such as equity volatility. The fair values of available-for-sale debt securities increase when interest rates decrease, equity volatility increases, or the fair values of the equity shares underlying the conversion options increase.
+
+<div align='center'>109</div>
+
+{111}------------------------------------------------
+
+Contingent payments related to acquisitions, which consist of milestone payments and sales-based payments, are valued using discounted cash flow techniques incorporating management's expectations of future outcomes. The fair value of milestone payments increases as the estimated probability of payment increases or the expected timing of payments is accelerated. The fair value of sales-based payments is based upon probability-weighted future revenue estimates, and increases as revenue estimates increase, probability weighting of higher revenue scenarios increases or the expected timing of payment is accelerated.
+
+In addition, we have contingent payments related to the Kidney Care separation, which consist of reimbursements to Vantive for certain indemnifications contemplated in the EPA. For additional information on these items see Note 2.
+
+The following table is a reconciliation of recurring fair value measurements that use significant unobservable inputs (Level 3), which consist of indemnifications related to the Kidney Care separation, contingent payments related to acquisitions and available-for-sale debt securities.

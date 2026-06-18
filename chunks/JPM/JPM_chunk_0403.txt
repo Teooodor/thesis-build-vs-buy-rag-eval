@@ -1,0 +1,9 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+As VaR is based on historical data, it is an imperfect measure of market risk exposure and potential future losses. In addition, based on their reliance on available historical data, limited time horizons, and other factors, VaR measures are inherently limited in their ability to measure certain risks and to predict losses, particularly those associated with market illiquidity and sudden or severe shifts in market conditions.
+
+For certain products, specific risk parameters are not captured in VaR due to the lack of liquidity and availability of appropriate historical data. The Firm uses proxies to estimate the VaR for these and other products when daily time series are not available. It is likely that using an actual price-based time series for these products, if available, would affect the VaR results presented. The Firm therefore considers other nonstatistical measures such as stress testing, in addition to VaR, to capture and manage its market risk positions.
+
+As VaR model calculations require daily data and a consistent source for valuation, the daily market data used may be different than the independent third-party data collected for VCG price testing in its monthly valuation process. For example, in cases where market prices are not observable, or where proxies are used in VaR historical time series, the data sources may differ. Refer to Valuation process in Note 2 for further information on the Firm’s valuation process.
+
+The Firm’s VaR model calculations are periodically evaluated and enhanced in response to changes in the composition of the Firm’s portfolios, changes in market conditions, improvements in the Firm’s modeling techniques and measurements, and other factors. Such changes may affect historical comparisons of VaR results. Refer to Estimations and Model Risk Management on page 153 for information regarding model reviews and approvals.

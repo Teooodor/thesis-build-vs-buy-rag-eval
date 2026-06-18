@@ -1,0 +1,23 @@
+[Company: NetApp, Inc. | Ticker: NTAP | Filing: 10-K]
+
+<div align='center'>7</div>
+
+{7}------------------------------------------------
+
+NetApp E/EF seriesis built for dedicated, high-bandwidth applications that need simple, fast SAN storage with enterprise-grade reliability. The E-Series is available as a hybrid-flash platform, while the EF-Series is all-flash. Built on the SANtricity storage operating system, the E/EF-Series storage appliances are designed for performance-sensitive workloads like real-time analytics, high-performance computing, and databases.
+
+NetApp StorageGRIDis a software-defined object storage solution for large archives, media repositories, and web data stores. Using the industry-standard object APIs like the Amazon Simple Storage Service (S3), StorageGRID is provided as a NetApp-branded storage solution and as a software-defined solution on third-party hardware.
+
+Public Cloud
+
+Public Cloudoffers a portfolio of products delivered primarily as-a-service, including related support. This portfolio includes cloud storage, data services and operational services. As the only provider of enterprise-grade storage services natively embedded in the world’s largest public cloud providers, NetApp helps organizations harness the power of their data and applications. NetApp’s services leverage AI to maximize productivity across infrastructure and applications, boost team productivity, and reduce operations costs. These solutions and services are generally available on the leading public clouds, including Amazon AWS, Microsoft Azure, and Google Cloud.
+
+Cloud storage
+
+Fully managed cloud storage offerings are available natively on Microsoft Azure asAzure NetApp Files, on Amazon AWS asAmazon FSx for NetApp ONTAP, and on Google Cloud asGoogle Cloud NetApp Volumes.
+
+In addition, NetApp offersNetApp Cloud Volumes ONTAPon Amazon AWS, Google Cloud, and Microsoft Azure, a cloud-based software for customers who wish to manage their own cloud storage infrastructure.
+
+Our cloud storage services are based on the same ONTAP data management software that underpins our on-premises ONTAP storage infrastructure offerings.
+
+Manageability

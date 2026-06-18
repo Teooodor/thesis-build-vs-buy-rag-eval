@@ -1,0 +1,24 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+Natural Gas Cost — Delivered cost per MMBtu of natural gas consumed for owned electric generation and the percentage of total fuel requirements (nuclear, natural gas and coal):
+
+| Utility Subsidiary 
+ NSP System         |     | Natural Gas 
+ Cost        |      |     | Percent |    |   |
+|:-------------------|:----|:------------|-----:|:----|:--------|---:|:--|
+| 2025               |     | $           | 4.46 |     |         | 15 | % |
+| 2024               |     |             | 1.94 |     |         | 35 |   |
+| PSCo               |     |             |      |     |         |    |   |
+| 2025               |     |             | 3.63 |     |         | 58 |   |
+| 2024               |     |             | 2.77 |     |         | 56 |   |
+| SPS                |     |             |      |     |         |    |   |
+| 2025               |     |             | 1.99 |     |         | 79 |   |
+| 2024               |     |             | 0.94 |     |         | 66 |   |
+
+Capacity and Demand Uninterrupted system peak demand and occurrence date:
+
+|                    |     | 2025 |       |     |      |     |         |     | 2024 |       |     |      |     |         |
+| Utility Subsidiary |     |   MW |       |     | Date |     |         |     |   MW |       |     | Date |     |         |
+| NSP System         |     |      | 8,445 |     |      |     | July 15 |     |      | 8,822 |     |      |     | Aug. 26 |
+| PSCo               |     |      | 7,010 |     |      |     | July 28 |     |      | 7,084 |     |      |     | Aug. 1  |
+| SPS                |     |      | 4,519 |     |      |     | Aug. 8  |     |      | 4,437 |     |      |     | Aug. 19 |

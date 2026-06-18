@@ -1,0 +1,23 @@
+[Company: AMERICAN EXPRESS CO | Ticker: AXP | Filing: 10-K]
+
+The significant components of deferred tax assets and liabilities as of December 31, 2025 and 2024 are reflected in the following table:
+
+TABLE 19.5: COMPONENTS OF DEFERRED TAX ASSETS AND LIABILITIES
+
+| (Millions)                                      
+ Deferred tax assets:                            |     |   |       | 2025 |     |   |       | 2024 |
+|:------------------------------------------------|:----|:--|------:|:-----|:----|:--|------:|:-----|
+| Reserves not yet deducted for tax purposes      |     | $ | 5,529 |      |     | $ | 4,950 |      |
+| Employee compensation and benefits              |     |   |   443 |      |     |   |   343 |      |
+| Net operating loss and tax credit carryforwards |     |   |   511 |      |     |   |   464 |      |
+| Capitalized developed software                  |     |   |   995 |      |     |   | 1,084 |      |
+| Other                                           |     |   |   952 |      |     |   |   853 |      |
+| Gross deferred tax assets                       |     |   | 8,430 |      |     |   | 7,694 |      |
+| Valuation allowance                             |     |   |  -718 |      |     |   |  -655 |      |
+| Deferred tax assets after valuation allowance   |     |   | 7,712 |      |     |   | 7,039 |      |
+| Deferred tax liabilities:                       |     |   |       |      |     |   |       |      |
+| Intangibles and fixed assets                    |     |   |   733 |      |     |   |   673 |      |
+| Deferred interest                               |     |   |   112 |      |     |   |   113 |      |
+| Other                                           |     |   |   606 |      |     |   |   579 |      |
+| Gross deferred tax liabilities                  |     |   | 1,451 |      |     |   | 1,365 |      |
+| Net deferred tax assets                         |     | $ | 6,261 |      |     | $ | 5,674 |      |

@@ -1,0 +1,26 @@
+[Company: KEYCORP /NEW/ | Ticker: KEY | Filing: 10-K]
+
+<div align='center'>160</div>
+
+{160}------------------------------------------------
+
+Table of contents
+
+| December 31,              |     | 2025                      |     |     |                             |     |     | 2024                      |     |     |                             |     |
+|:--------------------------|:----|:--------------------------|----:|:----|:----------------------------|----:|:----|:--------------------------|----:|:----|:----------------------------|----:|
+| Dollars in millions       |     | Cash Balance Pension Plan |     |     | Other Defined Benefit Plans |     |     | Cash Balance Pension Plan |     |     | Other Defined Benefit Plans |     |
+| PBO                       |     | $                         | 705 |     | $                           | 117 |     | $                         | 725 |     | $                           | 121 |
+| ABO                       |     |                           | 705 |     |                             | 117 |     |                           | 725 |     |                             | 121 |
+| Fair value of plan assets |     |                           | 790 |     |                             |   — |     |                           | 805 |     |                             |   — |
+
+To determine the actuarial present value of benefit obligations, we assumed the following weighted-average rates.
+
+| December 31,                             |     | 2025 |      |   | 2024 |      |   |
+|:-----------------------------------------|:----|:-----|-----:|:--|:-----|-----:|:--|
+| Pension Plans:                           |     |      |      |   |      |      |   |
+| Discount rate                            |     |      | 5.05 | % |      | 5.33 | % |
+| Weighted-average interest crediting rate |     |      | 4.84 | % |      | 4.74 | % |
+| Postretirement Benefit Plan:             |     |      |      |   |      |      |   |
+| Discount rate                            |     |      | 4.50 | % |      | 4.50 | % |
+
+To determine net pension cost, we assumed the following weighted-average rates.

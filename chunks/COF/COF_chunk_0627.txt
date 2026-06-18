@@ -1,0 +1,12 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+| Total securities available for sale |     |                               | 10,147 |     |         | 80,756 |     |         | 148 |     |                        |      | 0 |       |     |   | 91,051 |
+| Loans held for sale                 |     |                               |      0 |     |         |    755 |     |         |   0 |     |                        |      | 0 |       |     |   |    755 |
+| Other assets:                       |     |                               |        |     |         |        |     |         |     |     |                        |      |   |       |     |   |        |
+| Derivative assets(2)                |     |                               |    918 |     |         |    839 |     |         | 444 |     |                        | -408 |   |       |     |   |  1,793 |
+| Other(3)                            |     |                               |    837 |     |         |      0 |     |         |  28 |     |                        |      | 0 |       |     |   |    865 |
+| Total assets                        |     | $                             | 11,902 |     | $       | 82,350 |     | $       | 620 |     | $                      | -408 |   |       |     | $ | 94,464 |
+| Liabilities:                        |     |                               |        |     |         |        |     |         |     |     |                        |      |   |       |     |   |        |
+| Other liabilities:                  |     |                               |        |     |         |        |     |         |     |     |                        |      |   |       |     |   |        |
+| Derivative liabilities(2)           |     | $                             |    500 |     | $       |  1,295 |     | $       | 334 |     | $                      | -501 |   |       |     | $ |  1,628 |
+| Total liabilities                   |     | $                             |    500 |     | $       |  1,295 |     | $       | 334 |     | $                      | -501 |   |       |     | $ |  1,628 |

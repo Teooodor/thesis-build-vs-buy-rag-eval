@@ -1,0 +1,18 @@
+[Company: Allegion plc | Ticker: ALLE | Filing: 10-K]
+
+<div align='center'>F-8</div>
+
+{58}------------------------------------------------
+
+value, not to exceed the carrying amount of the reporting unit's goodwill. Estimated fair value of the Company's reporting units is based on two valuation techniques, a discounted cash flow model (income approach) and a market multiple of earnings (market approach), with each method being weighted in the calculation.
+
+Intangible Assets: Similar to Goodwill, indefinite-lived intangible assets are not amortized, but are tested and reviewed annually for impairment during the fourth quarter or whenever there is a significant change in events or circumstances that indicate the fair value of the asset is more likely than not less than its carrying amount. Recoverability of indefinite-lived intangible assets (i.e. Trade names) is determined on a relief from royalty methodology, which is based on the implied royalty paid, at an appropriate discount rate, to license the use of an asset rather than owning the asset. The present value of the after-tax cost savings (i.e. royalty relief) indicates the estimated fair value of the asset. Any excess of the carrying value over the estimated fair value is recognized as an impairment loss equal to that excess.
+
+Intangible assets such as completed technologies, patents, customer-related intangible assets and other intangible assets with finite useful lives are amortized on a straight-line basis over their estimated economic lives. The weighted-average useful lives approximate the following:
+
+| Customer relationships         |     | 21 | years |
+| Trade names (finite-lived)     |     | 14 | years |
+| Completed technologies/patents |     | 11 | years |
+| Other                          |     |  5 | years |
+
+Recoverability of intangible assets with finite useful lives is assessed in the same manner as property, plant and equipment, as described above.

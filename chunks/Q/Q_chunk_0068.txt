@@ -1,0 +1,28 @@
+[Company: Qnity Electronics, Inc. | Ticker: Q | Filing: 10-K]
+
+## ITEM 1B. UNRESOLVED STAFF COMMENTS.
+None.
+
+<div align='center'>29</div>
+
+{29}------------------------------------------------
+
+## ITEM 1C. CYBERSECURITY.
+Risk Management and Strategy
+
+Cybersecurity is integrated into Qnity’s enterprise risk management framework. Under the leadership of our Chief Information Security Officer (CISO), we identify critical assets, assess vulnerabilities, and implement layered controls guided by recognized frameworks such as the National Institute of Standards and Technology (NIST) Cybersecurity Framework.Our controls include multi-factor authentication, privileged access management, network segmentation, continuous monitoring, and phishing simulations. We maintain documented policies governing remote access, encryption, device security, email usage, and data handling.
+
+Engagement of Third-Party Services
+
+We engage managed security service providers and independent experts for penetration testing, vulnerability assessments, and program reviews. These engagements supplement internal resources and help our cybersecurity posture to remain current. In addition, in connection with our Separation, we entered into Transition Services Agreements, pursuant to which DuPont will continue to provide certain information technology, administrative and other services on a transitional basis.
+
+Oversight of Third-Party Risk
+
+Qnity maintains a risk-based vendor risk management program that incorporates, as appropriate, pre-engagement due diligence, contractual security requirements, and ongoing monitoring of third-party providers. This process is designed to support the identification and mitigation of cybersecurity-related risks associated with external services.
+
+#### Governance
+Cybersecurity oversight resides with our Board’s Audit Committee, which receives periodic reports from senior leadership. Cybersecurity updates are also provided to the full Board as needed. The CISOreports to the Chief Information Officer (CIO). Updates include information related to threat trends, incident metrics, and third-party risk management activities. Our Board periodically reviews its composition to ensure appropriate cybersecurity expertise.
+
+Incident Response and Monitoring
+
+Our cybersecurity risk assessment and management processes are implemented and maintained by certain members of our management team, including our CISO and our CIO. Our CISO has over twenty years of experience in information security leadership, including serving as CISO of two other multinational companies, holds master’s degrees in computer science and mechanical engineering, and is CISSP certified. Our CIO has over five years of experience in senior executive roles that involve oversight of cybersecurity matters and holds a master’s degree in information and knowledge strategy.

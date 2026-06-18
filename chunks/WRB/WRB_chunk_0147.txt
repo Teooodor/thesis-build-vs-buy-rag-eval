@@ -1,0 +1,21 @@
+[Company: BERKLEY W R CORP | Ticker: WRB | Filing: 10-K]
+
+In addition, the fair value of the Company’s international investments is subject to currency risk. The Company attempts to manage its currency risk by matching its foreign currency assets and liabilities where considered appropriate.
+
+The following table outlines the groups of fixed maturity securities and their effective duration at December 31, 2025:
+
+| ($ in thousands)                        |     | Effective 
+  Duration 
+   (Years) |     | Fair Value |            |
+|:----------------------------------------|:----|----------:|:----|:-----------|-----------:|
+| U.S. government and government agencies |     |       4.7 |     | $          |  3,998,038 |
+| Mortgage-backed securities              |     |       4.3 |     |            |  4,810,392 |
+| Corporate                               |     |       3.0 |     |            |  8,687,411 |
+| Foreign government                      |     |       2.9 |     |            |  1,875,589 |
+| State and municipal                     |     |       2.7 |     |            |  1,866,758 |
+| Loans receivable                        |     |       2.4 |     |            |    419,074 |
+| Asset-backed securities                 |     |       1.3 |     |            |  3,810,346 |
+| Cash and cash equivalents               |     |       0.0 |     |            |  1,957,438 |
+| Total                                   |     |       3.0 |     | $          | 27,425,046 |
+
+Duration is a common measure of the price sensitivity of fixed maturity securities to changes in interest rates. The Company determines the estimated change in fair value of the fixed maturity securities, assuming parallel shifts in the yield curve for treasury securities while keeping spreads between individual securities and treasury securities static. The estimated fair value at specified levels at December 31, 2025 would be as follows:

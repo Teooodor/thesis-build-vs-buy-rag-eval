@@ -1,0 +1,13 @@
+[Company: CINCINNATI FINANCIAL CORP | Ticker: CINF | Filing: 10-K]
+
+| (Dollars in millions) |     | Maximum percentage of loss covered by reinsurance and company retention |       |   |     |             |       |   |     |                   |        |   |     |       |     |   |
+| Gross loss amount     |     | Property catastrophe treaty                                             |       |   |     | Catastrophe 
+ bond        |       |   |     | Company retention |        |   |     | Total |     |   |
+| $0 - $200             |     |                                                                         |     — | % |     |             |     — | % |     |                   | 100.00 | % |     |       | 100 | % |
+| $200 - $300           |     |                                                                         | 36.00 |   |     |             |     — |   |     |                   |  64.00 |   |     |       | 100 |   |
+| $300 - $400           |     |                                                                         | 82.00 |   |     |             |     — |   |     |                   |  18.00 |   |     |       | 100 |   |
+| $400 - $700           |     |                                                                         | 90.00 |   |     |             |     — |   |     |                   |  10.00 |   |     |       | 100 |   |
+| $700 - $1,000         |     |                                                                         | 90.00 |   |     |             |     — |   |     |                   |  10.00 |   |     |       | 100 |   |
+| $1,000 - $1,500       |     |                                                                         | 69.60 |   |     |             | 18.75 |   |     |                   |  11.65 |   |     |       | 100 |   |
+| $1,500 - $1,800       |     |                                                                         | 71.25 |   |     |             | 18.75 |   |     |                   |  10.00 |   |     |       | 100 |   |
+| $1,800 - $2,000       |     |                                                                         | 53.41 |   |     |             |     — |   |     |                   |  46.59 |   |     |       | 100 |   |

@@ -1,0 +1,14 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+|                                                                        |     | Year Ended December 31, |      2025 |     |   |       2024 |     |   |     2023 |
+|:-----------------------------------------------------------------------|:----|:------------------------|----------:|:----|:--|-----------:|:----|:--|---------:|
+| Net income attributable to common stockholders                         |     | $                       | 1,305,636 |     | $ |  2,897,047 |     | $ |    9,772 |
+| Less: Net loss attributable to noncontrolling interests                |     |                         |    -1,426 |     |   |    -30,550 |     |   |  -30,896 |
+| Net income (loss)                                                      |     |                         | 1,304,210 |     |   |  2,866,497 |     |   |  -21,124 |
+| Acquisition-related and integration costs                              |     |                         |     2,059 |     |   |     49,019 |     |   |   11,422 |
+| Contingencies, restructuring and other charges                         |     |                         |   168,509 |     |   |    302,446 |     |   |  239,582 |
+| Restructuring share-based compensation expense                         |     |                         |    12,260 |     |   |      8,071 |     |   |        — |
+| Goodwill and intangible asset impairment                               |     |                         |         — |     |   |    133,854 |     |   |  132,313 |
+| Amortization of intangible assets                                      |     |                         |   192,579 |     |   |    223,072 |     |   |  246,873 |
+| Amortization of debt discount and issuance costs                       |     |                         |    13,499 |     |   |     14,413 |     |   |   11,904 |
+| Loss (gain) on revaluation of equity investments                       |     |                         |  -172,256 |     |   |    -32,245 |     |   |   16,523 |

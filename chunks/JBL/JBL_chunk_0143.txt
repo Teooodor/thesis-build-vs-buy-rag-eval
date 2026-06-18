@@ -1,0 +1,9 @@
+[Company: JABIL INC | Ticker: JBL | Filing: 10-K]
+
+| Noncontrolling interests:                              |     |                              |        |     |   |        |     |   |        |
+| Beginning balances                                     |     |                              |      — |     |   |      1 |     |   |      1 |
+| Net income attributable to noncontrolling interests    |     |                              |      — |     |   |      — |     |   |      — |
+| Purchase of noncontrolling interest                    |     |                              |      — |     |   |     -1 |     |   |      — |
+| Capital contribution of noncontrolling interest        |     |                              |      4 |     |   |      — |     |   |      — |
+| Ending balances                                        |     |                              |      4 |     |   |      — |     |   |      1 |
+| Total stockholders’ equity, ending balances            |     | $                            |  1,517 |     | $ |  1,737 |     | $ |  2,867 |

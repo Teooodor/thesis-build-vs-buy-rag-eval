@@ -1,0 +1,22 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+|                                                   |     | December 31, 2024               |     |           |                                   |      |           |                       |     |    |
+|:--------------------------------------------------|:----|:--------------------------------|----:|:----------|:----------------------------------|-----:|:----------|:----------------------|:----|:---|
+|                                                   |     |                                 |     |           | Non-agency-sponsored mortgages(1) |      |           |                       |     |    |
+|                                                   |     | U.S. agency-sponsored mortgages |     |           | Seniorinterests                   |      |           | Subordinatedinterests |     |    |
+| Weighted-average discount rate                    |     |                                 | 7.2 | %         |                                   | 23.6 | %         |                       |     | NM |
+| Weighted-average constant prepayment rate         |     |                                 | 5.7 | %         |                                   | 16.4 | %         |                       |     | NM |
+| Weighted-average anticipated net credit losses(2) |     |                                 |     | NM        |                                   |      | NM        |                       |     | NM |
+| Weighted-average life                             |     |                                 |     | 7.6 years |                                   |      | 4.5 years |                       |     | NM |
+
+(1) Disclosure of non-agency-sponsored mortgages as senior and subordinated interests is indicative of the interests’ position in the capital structure of the securitization.
+
+(2) Anticipated net credit losses represent estimated loss severity associated with defaulted mortgage loans underlying the mortgage securitizations. Anticipated net credit losses, in this instance, do not represent total credit losses incurred to date, nor do they represent credit losses expected on retained interests in mortgage securitizations.
+
+NM Anticipated net credit losses are not meaningful due to U.S. agency guarantees.
+
+<div align='center'>241</div>
+
+{241}------------------------------------------------
+
+The sensitivity of the fair value to adverse changes of 10% and 20% in each of the key assumptions is presented in the tables below. The negative effect of each change is calculated independently, holding all other assumptions constant. Because the key assumptions may not be independent, the net effect of simultaneous adverse changes in the key assumptions may be less than the sum of the individual effects presented below.

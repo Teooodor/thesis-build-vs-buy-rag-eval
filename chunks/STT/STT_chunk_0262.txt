@@ -1,0 +1,25 @@
+[Company: STATE STREET CORP | Ticker: STT | Filing: 10-K]
+
+All VaR measures are subject to limitations and must be interpreted accordingly. Some, but not all, of the limitations of our VaR methodology include the following:
+
+• Compared to a shorter observation period, a two-year observation period is slower to reflect increases in market volatility (although temporary increases in market volatility will affect the calculation of VaR for a longer period); consequently, in periods of sudden increases in volatility or increasing volatility, in each case relative to the prior two-year period, the calculation of VaR may understate current risk;
+
+• Compared to a longer observation period, a two-year observation period may not reflect as many past periods of volatility in the markets, because such past volatility is no longer in the observation period; consequently, historical market scenarios of high volatility, even if similar to current or likely future market circumstances, may fall outside the two-year observation period, resulting in a potential understatement of current risk;
+
+• The VaR-based measure is calibrated to a specified level of confidence and does not indicate the potential magnitude of losses beyond this confidence level;
+
+• In certain cases, VaR-based measures approximate the impact of changes in risk factors on the values of positions and portfolios; this may happen because the number of inputs included in the VaR model is necessarily limited; for example, yield curve risk factors do not exist for all future dates;
+
+• The use of historical market information may not be predictive of future events, particularly those that are extreme in nature; this “backward-looking” limitation can cause VaR to understate or overstate risk;
+
+• The effect of extreme and rare market movements is difficult to estimate; this may result from non-linear risk sensitivities as well as the potential for actual volatility and correlation levels to differ from assumptions implicit in the VaR calculations; and
+
+• Intra-day risk is not captured.
+
+We calculate a stressed VaR-based measure using the same model we use to calculate VaR, but with model inputs calibrated to historical data from a range of continuous 12-month periods that reflect significant financial stress. The stressed VaR model is designed to identify the second-worst outcome occurring in the worst continuous one-year rolling period since July 2007. This stressed VaR meets the regulatory requirement as the rolling ten-day period with an outcome that is worse than 99% of other outcomes during that 12-month period of financial
+
+State Street Corporation | 97
+
+{97}------------------------------------------------
+
+### MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION

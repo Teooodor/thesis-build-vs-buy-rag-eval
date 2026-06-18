@@ -1,0 +1,25 @@
+[Company: EQT Corp | Ticker: EQT | Filing: 10-K]
+
+| Consideration:                                     |     | Purchase Price Allocation 
+ (Thousands)               |           |
+|:---------------------------------------------------|:----|:--------------------------|----------:|
+| Equity                                             |     | $                         | 1,471,365 |
+| Cash                                               |     |                           |   473,360 |
+| Total consideration                                |     | $                         | 1,944,725 |
+| Fair value of assets acquired:                     |     |                           |           |
+| Derivative instruments, at fair value              |     | $                         |    13,188 |
+| Prepaid expenses and other                         |     |                           |        18 |
+| Property, plant and equipment                      |     |                           | 2,019,892 |
+| Amount attributable to assets acquired             |     | $                         | 2,033,098 |
+| Fair value of liabilities assumed:                 |     |                           |           |
+| Accounts payable                                   |     | $                         |     3,082 |
+| Derivative instruments, at fair value              |     |                           |    66,711 |
+| Other current liabilities                          |     |                           |     3,657 |
+| Asset retirement obligations and other liabilities |     |                           |    14,923 |
+| Amount attributable to liabilities assumed         |     | $                         |    88,373 |
+
+The fair values of the developed and undeveloped natural gas properties acquired in the Olympus Energy Acquisition were measured using discounted cash flow valuation techniques based on inputs that are not observable in the market and, as such, are Level 3 fair value measurements. Significant inputs used in the valuation of developed and undeveloped properties included commodity prices, projected reserve quantities, estimated future rates of production, projected reserve recovery factors, development plans (including timing and amount of development), future development costs, operating costs and a weighted-average cost of capital. For undeveloped properties, significant inputs also included development plans evaluated from a market participant perspective.
+
+The fair value of the gathering system acquired in the Olympus Energy Acquisition was measured using the cost approach based on inputs that are not observable in the market and, as such, is a Level 3 fair value measurement. Significant inputs included the replacement cost of similar assets, adjusted for depreciation based on asset age and condition, and adjustments for functional and economic obsolescence based on estimated utilization, recoveries and technological differences relative to newly constructed assets.
+
+See Note 5 for a description of the fair value hierarchy.

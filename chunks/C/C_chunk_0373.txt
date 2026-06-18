@@ -1,0 +1,13 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+|                                                                                                                 | In millions of dollars |   | December 31, 2025 |     |   | 2025 Average |     |   | December 31, 2024 |     |   | 2024 Average |
+|:----------------------------------------------------------------------------------------------------------------|:-----------------------|:--|------------------:|:----|:--|-------------:|:----|:--|------------------:|:----|:--|-------------:|
+| Interest rate                                                                                                   |                        | $ |                95 |     | $ |           96 |     | $ |                96 |     | $ |           95 |
+| Credit spread                                                                                                   |                        |   |                68 |     |   |           74 |     |   |                77 |     |   |           67 |
+| Covariance adjustment(1)                                                                                        |                        |   |               -52 |     |   |          -60 |     |   |               -49 |     |   |          -52 |
+| Fully diversified interest rate and credit spread(2)                                                            |                        | $ |               111 |     | $ |          110 |     | $ |               124 |     | $ |          110 |
+| Foreign exchange                                                                                                |                        |   |                65 |     |   |           57 |     |   |                56 |     |   |           54 |
+| Equity                                                                                                          |                        |   |                31 |     |   |           24 |     |   |                29 |     |   |           31 |
+| Commodity                                                                                                       |                        |   |                42 |     |   |           33 |     |   |                25 |     |   |           22 |
+| Covariance adjustment(1)                                                                                        |                        |   |              -128 |     |   |         -105 |     |   |              -108 |     |   |          -92 |
+| Total trading VaR—all market risk factors, including general and specific risk (excluding credit portfolios)(2) |                        | $ |               121 |     | $ |          119 |     | $ |               126 |     | $ |          125 |

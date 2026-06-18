@@ -1,0 +1,17 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+#### Operational Risk Measurement
+Northern Trust utilizes the AMA capital quantification process to estimate required capital for the Corporation and applicable U.S. banking subsidiaries. Northern Trust’s AMA capital quantification process incorporates outputs from the Loss Event Data, Risk and Control Self-Assessment and Operational Risk Scenario Analysis programs to derive required capital. While internal loss data is the foundation for the capital quantification, external loss event data and qualitative risk and control self-assessments are also utilized to inform the creation of scenario analysis data employed in the capital quantification process. Business environment factor information is used to estimate loss frequency. The AMA capital quantification process uses a Loss Distribution Approach methodology to combine frequency and severity distributions to arrive at an estimate of the potential aggregate loss at the 99.9 th percentile of the aggregate loss distribution over a one-year time horizon.
+
+#### Operational Resilience and Recovery Management
+Northern Trust’s operational resilience approach encompasses operational resilience and recovery processes enterprise-wide (including staff, technology and facilities) to anticipate and limit disruptions and to ensure that following a disaster or business interruption Northern Trust is able to resume critical business functions and fulfill all regulatory and legal requirements.
+
+| 762025 ANNUAL REPORT | NORTHERN TRUST CORPORATION |
+
+{81}------------------------------------------------
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+Northern Trust’s operational resilience mitigation and preventative measures include sophisticated physical security, resilient designs and peer capacity for its corporate data centers, a highly redundant global network, robust network security, resilience centers that offer alternative workstations and transfer of work and work-from-home programs that provide further capability.
+
+All of Northern Trust’s businesses are required to risk-assess all of their functions regularly and develop business continuity plans covering resource requirements (people, systems, vendor relationships and other assets), arrangements for obtaining these resources and prioritizing the resumption of each function in compliance with corporate standards. The business continuity plans are required to be reviewed and tested at least annually. The ORC annually reviews and approves the corporate business continuity and disaster recovery policy.

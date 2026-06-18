@@ -1,0 +1,19 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+Changes in interest rates impact Citi’s net income, AOCI and CET1. These changes primarily affect Citi’s Banking Book through net interest income, due to a variety of risk factors, including:
+
+• differences in timing and amounts of the maturity or repricing of assets, liabilities and off-balance sheet instruments;
+
+• changes in the level and/or shape of interest rate curves;
+
+• client behavior in response to changes in interest rates (e.g., mortgage prepayments, deposit betas); and
+
+• changes in the maturity of instruments resulting from changes in the interest rate environment.
+
+As part of their ongoing activities, Citi’s businesses generate interest rate-sensitive positions from their client-facing products, such as loans and deposits. Interest rate risk is transferred via Citi’s funds transfer-pricing process to Treasury. Treasury uses various tools to manage the total interest rate risk position within the established risk appetite and target Citi’s desired risk profile, including its investment securities portfolio, company-issued debt and interest rate derivatives.
+
+In addition, Citi uses multiple metrics to measure its Banking Book interest rate risk. Interest Rate Exposure (IRE) is a key metric that analyzes the impact of a range of scenarios on Citi’s Banking Book net interest income versus a base case. IRE does not represent a forecast of Citi’s net interest income.
+
+The scenarios, methodologies and assumptions used in Citi’s IRE analysis are periodically evaluated and enhanced in response to changes in the market environment, changes in Citi’s balance sheet composition, enhancements in Citi’s modeling and other factors.
+
+Citi utilizes the most recent quarter-end balance sheet, assuming no changes to its composition and size over the forecasted horizon (holding the balance sheet static). The forecasts incorporate expectations and assumptions of deposit pricing, loan spreads and mortgage prepayment behavior implied by the interest rate curves in each scenario. The base case scenario reflects the market-implied forward interest rates, and sensitivity scenarios assume instantaneous shocks to the base case. The forecasts do not assume Citi takes any risk-mitigating actions in response to changes in the interest rate environment. Certain interest rates are subject to flooring assumptions in downward rate scenarios. Deposit pricing sensitivities (i.e., deposit betas) are informed by historical and expected behavior. Actual deposit pricing could differ from the assumptions used in these forecasts.

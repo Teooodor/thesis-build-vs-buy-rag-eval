@@ -1,0 +1,11 @@
+[Company: Targa Resources Corp. | Ticker: TRGP | Filing: 10-K]
+
+Some of our hedges are futures contracts executed through brokers that clear the hedges through an exchange. We maintain a margin deposit with the brokers in an amount sufficient to cover the fair value of our open futures positions. The margin deposit is considered collateral, which is included within Other current assets on our Consolidated Balance Sheets and is not offset against the fair value of our derivative instruments. Our derivative instruments other than our futures contracts are executed under International Swaps and Derivatives Association agreements (“ISDAs”), which govern the key terms with our counterparties. Our ISDAs contain credit-risk related contingent features and are not secured. As of December 31, 2025, we have outstanding net derivative positions that contain credit-risk related contingent features that are in a net liability position of $104.1million. We have not been required to post any collateral related to these positions due to our credit rating. If our credit rating was to be downgraded one notch below investment grade by both Moody’s and S&P, as defined in our ISDAs, we estimate that as of December 31, 2025, we wouldnot be required to post collateral to any counterparty and that no counterparty could request immediate, full settlement per the terms of our ISDAs.
+
+<div align='center'>F-35</div>
+
+{122}------------------------------------------------
+
+The fair value of our derivative instruments, depending on the type of instrument, was determined by the use of present value methods or standard option valuation models with assumptions about commodity prices based on those observed in underlying markets. The estimated fair value of our derivative instruments was a net liability of $66.9million as of December 31, 2025. The estimated fair value is net of an adjustment for credit risk based on the default probabilities as indicated by market quotes for our counterparties’ credit default swap rates. The credit risk adjustment was immaterial for all periods presented. Our futures contracts that are cleared through an exchange are margined daily and do not require any credit adjustment.
+
+The following tables reflect amounts recorded in OCI and amounts reclassified from OCI to revenue for the periods presented:

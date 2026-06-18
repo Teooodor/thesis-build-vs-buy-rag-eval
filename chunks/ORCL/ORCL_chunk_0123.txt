@@ -1,0 +1,18 @@
+[Company: ORACLE CORP | Ticker: ORCL | Filing: 10-K]
+
+<div align='center'>52</div>
+
+{54}------------------------------------------------
+
+Free cash flow : To supplement our statements of cash flows presented on a GAAP basis, we use non-GAAP measures of cash flows on a trailing 4-quarter basis to analyze cash flows generated from our operations. We believe that free cash flow is also useful as one of the bases for comparing our performance with that of our competitors. The presentation of non-GAAP free cash flow is not meant to be considered in isolation or as an alternative to net income as an indicator of our performance, or as an alternative to cash flows from operating activities as a measure of liquidity. We calculate free cash flow as follows:
+
+|                                                                      | (Dollars in millions) | Year Ended May 31, |    2025 |   |     |      | Change |      |   2024 |   |
+|:---------------------------------------------------------------------|:----------------------|:-------------------|--------:|:--|:----|:-----|:-------|:-----|-------:|:--|
+| Net cash provided by operating activities                            |                       | $                  |  20,821 |   |     | 12%  |        | $    | 18,673 |   |
+| Capital expenditures                                                 |                       |                    | (21,215 | ) |     | 209% |        |      | (6,866 | ) |
+| Free cash flow                                                       |                       | $                  |    (394 | ) |     | *    |        | $    | 11,807 |   |
+| Net income                                                           |                       | $                  |  12,443 |   |     |      |        | $    | 10,467 |   |
+| Net cash provided by operating activities as a percent of net income |                       | 167%               |         |   |     |      |        | 178% |        |   |
+| Free cash flow as percent of net income                              |                       | -3%                |         |   |     |      |        | 113% |        |   |
+
+| * | Not meaningful |

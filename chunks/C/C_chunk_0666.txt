@@ -1,0 +1,18 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+| In millions of dollars                         |     | Gross amounts 
+ of recognized 
+ liabilities   |         |     | Gross amountsoffset on theConsolidatedBalance Sheet(1) |         |     | Net amounts of          
+ liabilities included on 
+ the Consolidated        
+ Balance Sheet           |         |     | Amounts not offset on theConsolidated BalanceSheet but eligible foroffsetting uponcounterparty default(3) |         |     | Netamounts(4) |        |
+|:-----------------------------------------------|:----|:--------------|--------:|:----|:-------------------------------------------------------|--------:|:----|:------------------------|--------:|:----|:----------------------------------------------------------------------------------------------------------|--------:|:----|:--------------|-------:|
+| Securities sold under agreements to repurchase |     | $             | 563,539 |     | $                                                      | 323,772 |     | $                       | 239,767 |     | $                                                                                                         | 193,714 |     | $             | 46,053 |
+| Securities loaned                              |     |               |  34,315 |     |                                                        |  19,327 |     |                         |  14,988 |     |                                                                                                           |  12,317 |     |               |  2,671 |
+| Total                                          |     | $             | 597,854 |     | $                                                      | 343,099 |     | $                       | 254,755 |     | $                                                                                                         | 206,031 |     | $             | 48,724 |
+
+(1) Includes financial instruments subject to enforceable master netting agreements that are permitted to be offset under ASC 210-20-45.
+
+(2) Beginning January 1, 2025, excludes amounts relating to accrued interest. Accrued interest receivable on Securities purchased under agreements to resell (reverse repos) is presented in Other assets and accrued interest payable on Securities sold under agreements to repurchase (repos) is presented in Other liabilities .
+
+(3) Includes financial instruments subject to enforceable master netting agreements that are not permitted to be offset under ASC 210-20-45, but would be eligible for offsetting to the extent that an event of default has occurred and a legal opinion supporting enforceability of the offsetting right has been obtained.

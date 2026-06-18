@@ -1,0 +1,15 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+Derivative assets and liabilities: The Company holds derivative instruments for both trading and risk management purposes. These include exchange-traded futures or option contracts, OTC swaps, options, forwards, interest rate lock commitments, and risk participation agreements. The fair values of derivatives are determined based on quoted market prices and internal pricing models that use market observable assumptions for interest rates, foreign exchange, equity, and credit. The fair values of interest rate lock commitments, which are related to mortgage loan commitments and are categorized as Level 3, are based on quoted market prices adjusted for commitments that are not expected to fund and include the value attributable to the net servicing fees. Funding rates are based on the Company’s historical data. The fair value attributable to servicing is based on discounted cash flows and is impacted by prepayment assumptions, discount rates, delinquency rates, contractually specified servicing fees, servicing costs, and underlying portfolio characteristics. Refer to “Note 19. Derivative Financial Instruments” for additional information on derivative assets and liabilities.
+
+Truist Financial Corporation 153
+
+{156}------------------------------------------------
+
+Equity securities: Equity securities primarily consist of exchange-traded securities and are valued using quoted prices in active markets.
+
+Brokered time deposits: The Company has elected to measure certain CDs that contain embedded derivatives at fair value. This fair value election better aligns the economics of the CDs with the Company’s risk management strategies. The Company elects, on an instrument by instrument basis, whether a new issuance will be measured at fair value. The Company has classified CDs measured at fair value as level 2 instruments due to the Company’s ability to observe all significant inputs to model-derived valuations in active markets. The Company employs a discounted cash flow approach based on observable market interest rates for the term of the CD and an estimate of the Bank’s credit risk. For any embedded derivative features, the Company uses the same valuation methodologies as if the derivative feature were a standalone derivative.
+
+Securities sold short: Securities sold short represent debt securities sold short that are entered into as a hedging strategy for the purposes of supporting institutional and retail client trading activities. The fair value of securities sold short is determined in the same manner as trading securities.
+
+Other trading liabilities: Other trading liabilities includes loans sold, but not yet purchased in connection with the Company’s trading business primarily consisting of commercial and corporate leveraged loans. Loans sold, but not yet purchased are valued primarily using quoted prices for similar instruments in active markets.

@@ -1,0 +1,12 @@
+[Company: KLA CORP | Ticker: KLAC | Filing: 10-K]
+
+| As of June 30, 2024 (In thousands) |     | Amortized Cost |           |     | Gross Unrealized Gains |       |     | Gross Unrealized Losses |        |     | Fair Value |           |
+| Corporate debt securities          |     | $              |   775,277 |     | $                      |   973 |     | $                       | -2,018 |     | $          |   774,232 |
+| Money market funds and other       |     |                | 1,585,832 |     |                        |     — |     |                         |      — |     |            | 1,585,832 |
+| Municipal securities               |     |                |    41,343 |     |                        |    13 |     |                         |   -197 |     |            |    41,159 |
+| U.S. Government agency securities  |     |                |   106,101 |     |                        |    26 |     |                         |   -253 |     |            |   105,874 |
+| U.S. Treasury securities           |     |                |   754,505 |     |                        |   209 |     |                         | -3,408 |     |            |   751,306 |
+| Subtotal                           |     |                | 3,263,058 |     |                        | 1,221 |     |                         | -5,876 |     |            | 3,258,403 |
+| Add: Time deposits(1)              |     |                |   932,436 |     |                        |     — |     |                         |      — |     |            |   932,436 |
+| Less: Cash equivalents             |     |                | 1,689,540 |     |                        |     — |     |                         |     -1 |     |            | 1,689,539 |
+| Marketable securities(2)           |     | $              | 2,505,954 |     | $                      | 1,221 |     | $                       | -5,875 |     | $          | 2,501,300 |

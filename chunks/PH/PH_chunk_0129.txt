@@ -1,0 +1,19 @@
+[Company: Parker-Hannifin Corp | Ticker: PH | Filing: 10-K]
+
+<div align='center'>51</div>
+
+{52}------------------------------------------------
+
+The components of lease expense are as follows:
+
+|                               |     |   |    | 2025 |     |   |    | 2024 |     |   |    | 2023 |
+|:------------------------------|:----|:--|---:|:-----|:----|:--|---:|:-----|:----|:--|---:|:-----|
+| Operating lease expense       |     | $ | 64 |      |     | $ | 68 |      |     | $ | 60 |      |
+| Finance lease cost:           |     |   |    |      |     |   |    |      |     |   |    |      |
+| Amortization of lease assets  |     |   |  8 |      |     |   |  7 |      |     |   |  6 |      |
+| Interest on lease liabilities |     |   |  5 |      |     |   |  5 |      |     |   |  4 |      |
+| Short-term lease cost         |     |   | 13 |      |     |   |  9 |      |     |   |  8 |      |
+| Variable lease cost           |     |   |  6 |      |     |   |  6 |      |     |   |  6 |      |
+| Total lease cost              |     | $ | 96 |      |     | $ | 95 |      |     | $ | 84 |      |
+
+Supplemental cash flow information related to leases is as follows:

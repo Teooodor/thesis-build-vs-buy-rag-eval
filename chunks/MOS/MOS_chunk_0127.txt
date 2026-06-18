@@ -1,0 +1,22 @@
+[Company: MOSAIC CO | Ticker: MOS | Filing: 10-K]
+
+<div align='center'>55</div>
+
+{58}------------------------------------------------
+
+Table of Content
+
+#### Mineral Resource Estimates
+Mosaic’s phosphate mineral resources are reported as a beneficiation plant product (phosphate rock) tonnage and P 2 O 5 grade, including a total primary impurities ratio (“ MER ”).
+
+The geological information used to estimate the phosphate mineral resources for the mining facilities and exploration properties is based on drilling and sampling. The mineral resource estimates are completed using a proprietary software that applies specific grade, physical and impurity limits to the raw drill data of the property. These factors are used to select material that contains sufficient grade, limited impurities and is physically extractable to be included in the mineral resource estimate. The confidence and classification of the mineral resources is estimated based on the drill density of the evaluated area.
+
+Mineral resources that are not mineral reserves have not demonstrated economic viability utilizing the criteria and assumptions required.
+
+The methodology for estimating mineral resources consists of interpreting the available geological data to create composites of lithological units that meet the specified criteria. These composites are then mapped to determine the mineral resource boundary. The boundary is then trimmed to account for permit and mine boundary limitations. The composite data is also used to create a geologic model composed of volume, density, grade and impurity grids created using inverse distance weighted as the interpolation method. Elevation grids are created using triangulation based on LiDAR (Light Detection and Ranging) or survey data assigned to each drill hole. A utility macro is used to adjust elevations to account for holes with no matrix that meets the mine requirements. The data from each grid is then volumetrically combined using product volumes for the specific mineral resource shape and mineral resource classification creating a block of uniform constituents. Estimation of mineralization tonnage, grade and impurities is done by applying the volume weight percent of pebble, feed and clay for the given mineral resource shape.
+
+Additional details regarding the estimation methodology are listed in Section 11 of the 2022 Florida Phosphate Mining TRS filed as an Exhibit to this Form 10-K.
+
+Table 2.12 lists the total mineral resource estimates. Mineral resources are reported exclusive of the mineral reserves.
+
+Table 2.12: Mineral Resources at the End of the Fiscal Year Ended December 31, 2025 Based on a LOM Plan Phosphate Rock Price of $148 per tonne (a)(b)(c)(d)(f)

@@ -1,0 +1,21 @@
+[Company: COCA COLA CO | Ticker: KO | Filing: 10-K]
+
+As of December 31, 2025, we had $ 236million of total unrecognized compensation cost related to nonvested stock-based compensation awards granted under our plans, which we expect to recognize over a weighted-average period of 1.7years as stock‑based compensation expense. This expected cost does not include the impact of any future stock-based compensation awards.
+
+<div align='center'>92</div>
+
+{94}------------------------------------------------
+
+Stock Option Awards
+
+Stock option awards are generally granted with an exercise price equal to the average of the high and low market prices per share of the Company’s stock on the grant date. The fair value of each stock option award is estimated using a Black-Scholes-Merton option-pricing model and is expensed on a straight-line basis over the vesting period, which is generally four years.
+
+The weighted-average fair value of stock options granted during the years ended December 31, 2025, 2024 and 2023, and the weighted-average assumptions used in the Black-Scholes-Merton option-pricing model for such grants were as follows:
+
+| Year Ended December 31,                   |     |   |       | 2025    |   |       | 2024    |   |      | 2023    |
+|:------------------------------------------|:----|:--|------:|:--------|:--|------:|:--------|:--|-----:|:--------|
+| Fair value of stock options on grant date |     | $ | 11.97 |         | $ | 10.28 |         | $ | 9.84 |         |
+| Dividend yield1                           |     |   |   3.1 | %       |   |   3.2 | %       |   |  3.0 | %       |
+| Expected volatility2                      |     |   |  17.0 | %       |   |  17.0 | %       |   | 17.5 | %       |
+| Risk-free interest rate3                  |     |   |   4.2 | %       |   |   4.3 | %       |   |  4.1 | %       |
+| Expected term of stock options4           |     |   |       | 7 years |   |       | 6 years |   |      | 6 years |

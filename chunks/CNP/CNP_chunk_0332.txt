@@ -1,0 +1,22 @@
+[Company: CENTERPOINT ENERGY INC | Ticker: CNP | Filing: 10-K]
+
+| LIABILITIES AND MEMBER’S EQUITY                                    
+ Current Liabilities:                                               |     |   |        |     |   |        |
+|:-------------------------------------------------------------------|:----|:--|-------:|:----|:--|-------:|
+| Short-term borrowings                                              |     | $ |    500 |     | $ |    500 |
+| Current portion of VIE Securitization Bonds long-term debt         |     |   |     27 |     |   |      — |
+| Current portion of other long-term debt                            |     |   |    300 |     |   |      — |
+| Accounts payable                                                   |     |   |    579 |     |   |    681 |
+| Accounts and notes payable—affiliated companies                    |     |   |    151 |     |   |    119 |
+| Taxes accrued                                                      |     |   |    265 |     |   |    189 |
+| Interest accrued ($5and $0related to VIEs, respectively)           |     |   |    133 |     |   |    108 |
+| Other current liabilities ($17and $0related to VIEs, respectively) |     |   |    198 |     |   |    144 |
+| Total current liabilities                                          |     |   |  2,153 |     |   |  1,741 |
+| Other Liabilities:                                                 |     |   |        |     |   |        |
+| Deferred income taxes, net                                         |     |   |  1,609 |     |   |  1,502 |
+| Benefit obligations                                                |     |   |     38 |     |   |     32 |
+| Regulatory liabilities                                             |     |   |    850 |     |   |    861 |
+| Other non-current liabilities                                      |     |   |    144 |     |   |     95 |
+| Total other liabilities                                            |     |   |  2,641 |     |   |  2,490 |
+| Long-Term Debt, net:                                               |     |   |        |     |   |        |
+| VIE Securitization Bonds, net                                      |     |   |    369 |     |   |      — |

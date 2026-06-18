@@ -1,0 +1,21 @@
+[Company: Salesforce, Inc. | Ticker: CRM | Filing: 10-K]
+
+| Description                     
+ Cash equivalents (1):           |     | Quoted Prices in     
+ Active Markets       
+ for Identical Assets 
+ (Level 1)            |       |     | Significant Other           
+ Observable Inputs (Level 2) |       |     | Significant  
+ Unobservable 
+ Inputs       
+ (Level 3)    |   |     | Fair Value |        |
+|:--------------------------------|:----|:---------------------|------:|:----|:----------------------------|------:|:----|:-------------|--:|:----|:-----------|-------:|
+| Time deposits                   |     | $                    |     0 |     | $                           | 1,698 |     | $            | 0 |     | $          |  1,698 |
+| Money market mutual funds       |     |                      | 4,373 |     |                             |     0 |     |              | 0 |     |            |  4,373 |
+| Cash equivalent securities      |     |                      |     0 |     |                             |   686 |     |              | 0 |     |            |    686 |
+| Marketable securities:          |     |                      |       |     |                             |       |     |              |   |     |            |        |
+| Corporate notes and obligations |     |                      |     0 |     |                             | 2,557 |     |              | 0 |     |            |  2,557 |
+| U.S. treasury securities        |     |                      |     0 |     |                             |   542 |     |              | 0 |     |            |    542 |
+| Mortgage-backed obligations     |     |                      |     0 |     |                             |   122 |     |              | 0 |     |            |    122 |
+| Asset-backed securities         |     |                      |     0 |     |                             | 1,217 |     |              | 0 |     |            |  1,217 |
+| Municipal securities            |     |                      |     0 |     |                             |   107 |     |              | 0 |     |            |    107 |

@@ -1,0 +1,20 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+Our Custom Design Family is a unified suite of design and verification tools that accelerates the transistor-level design of robust analog, mixed-signal, and custom-digital ICs. This product family features visually assisted layout automation, high-performance circuit simulation, reliability-aware verification, and natively integrated parasitic RC extraction and physical verification. It includes Custom Compiler TM layout and schematic editor, StarRC parasitic extraction, IC Validator physical verification and PrimeSim TM . The PrimeSim solution provides a unified workflow of next-generation simulation technologies to accelerate the design and signoff of IC designs including PrimeSim SPICE, PrimeSimPro, PrimeSim HSPICE TM and PrimeSimXA. The PrimeWave TM design environment provides comprehensive analysis and improved productivity and ease of use across all tools in PrimeSim.
+
+Our Silicon Lifecycle Management (SLM) family of products improves silicon health and operational metrics at every phase of the device lifecycle. This family of products is built on a foundation of enriched in-chip observability, analytics and integrated automation. Synopsys' SLM in-chip monitoring enables deep insights from silicon to systems by providing meaningful data for continuous analysis and actionable feedback. The solution is integrated with the Digital Design Family for design calibration and analytics and includes Yield Explorer ® for product ramp analytics, Silicon.da for AI-driven test and production analytics, TestMAX ALE (adaptive learning engine) for intelligent data extraction and communication to the SLM database and PVT IP for in-chip monitoring and sensing.
+
+FPGA Design
+
+FPGAs are complex chips that can be customized or programmed to perform a specific function after they are manufactured. For the process of converting a high-level hardware description language design into an FPGA netlist, a process known as FPGA-logic synthesis, we offer Synplify ® FPGA synthesis tools that provide fast runtime, performance, area optimization for cost and power reduction, multi-FPGA vendor support, and incremental synthesis capabilities for faster FPGA design development.
+
+Verification
+
+Our Verification Family is built from our industry-leading verification technologies and provides virtual prototyping, static and formal verification, simulation, emulation, FPGA-based prototyping and debug in a unified environment with verification IP, planning, and coverage technology. By providing consistent compile, runtime and debug environments across the flow of verification tasks and by enabling seamless transitions across functions, the
+
+<div align='center'>5</div>
+
+{8}------------------------------------------------
+
+#### Table of Contents
+platform helps our customers accelerate chip verification, bring up software earlier, and get to market sooner with advanced SoCs.

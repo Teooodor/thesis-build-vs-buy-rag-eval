@@ -1,0 +1,19 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+#### Consolidated Statement of Changes in Total Equity
+| $ in millions                                                                                      
+ Preferred stock                                                                                    |     | 2025 |         |     | 2024 |         |     | 2023 |         |
+|:---------------------------------------------------------------------------------------------------|:----|:-----|--------:|:----|:-----|--------:|:----|:-----|--------:|
+| Beginning balance                                                                                  |     | $    |   9,750 |     | $    |   8,750 |     | $    |   8,750 |
+| Issuance of preferred stock                                                                        |     |      |       — |     |      |   1,000 |     |      |       — |
+| Ending balance                                                                                     |     |      |   9,750 |     |      |   9,750 |     |      |   8,750 |
+| Common stock                                                                                       |     |      |         |     |      |         |     |      |         |
+| Beginning and ending balance                                                                       |     |      |      20 |     |      |      20 |     |      |      20 |
+| Additional paid-in capital                                                                         |     |      |         |     |      |         |     |      |         |
+| Beginning balance                                                                                  |     |      |  30,179 |     |      |  29,832 |     |      |  29,339 |
+| Share-based award activity                                                                         |     |      |     974 |     |      |     352 |     |      |     493 |
+| Issuance of preferred stock                                                                        |     |      |       — |     |      |      -5 |     |      |       — |
+| Ending balance                                                                                     |     |      |  31,153 |     |      |  30,179 |     |      |  29,832 |
+| Retained earnings                                                                                  |     |      |         |     |      |         |     |      |         |
+| Beginning balance                                                                                  |     |      | 104,989 |     |      |  97,996 |     |      |  94,862 |
+| Cumulative adjustment related to the adoption of accounting standard update1                       |     |      |       — |     |      |     -60 |     |      |       — |

@@ -1,0 +1,20 @@
+[Company: TARGET CORP | Ticker: TGT | Filing: 10-K]
+
+|                                                             | Effect of Hedges on Debt 
+ (millions)               |   | January 31, 2026 |     |   | February 1, 2025 |
+|:------------------------------------------------------------|:-------------------------|:--|-----------------:|:----|:--|-----------------:|
+| Long-term debt and other borrowings                         |                          |   |                  |     |   |                  |
+| Carrying amount of hedged debt                              |                          | $ |            2,139 |     | $ |            2,069 |
+| Cumulative hedging adjustments, included in carrying amount |                          |   |              -55 |     |   |             -125 |
+
+| Effect of Hedges on Net Interest Expense                            
+ (millions)                                                          
+ Gain (loss) on fair value hedges recognized in Net Interest Expense |     | 2025 |     |     | 2024 |    |     | 2023 |     |
+|:--------------------------------------------------------------------|:----|:-----|----:|:----|:-----|---:|:----|:-----|----:|
+| Interest rate swaps designated as fair value hedges                 |     | $    |  69 |     | $    |  1 |     | $    | -52 |
+| Hedged debt                                                         |     |      | -69 |     |      | -1 |     |      |  52 |
+| Gain on cash flow hedges recognized in Net Interest Expense         |     |      |  23 |     |      | 23 |     |      |  24 |
+| Total                                                               |     | $    |  23 |     | $    | 23 |     | $    |  24 |
+
+#### 19. Leases
+We lease certain retail stores, supply chain facilities, office space, land, and equipment. Leases with an initial term of 12 months or less are not recorded on the Consolidated Statements of Financial Position; we recognize lease expense for these leases on a straight-line basis over the lease term. We combine lease and nonlease components for new and reassessed leases.

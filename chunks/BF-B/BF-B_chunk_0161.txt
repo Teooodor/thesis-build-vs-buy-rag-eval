@@ -1,0 +1,19 @@
+[Company: BROWN FORMAN CORP | Ticker: BF-B | Filing: 10-K]
+
+|                             |     | Pension Benefits | 2023 |     |   | 2024 |     |   | 2025 |
+|:----------------------------|:----|:-----------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Service cost                |     | $                |   20 |     | $ |   18 |     | $ |   16 |
+| Interest cost               |     |                  |   32 |     |   |   34 |     |   |   35 |
+| Expected return on assets   |     |                  |  -43 |     |   |  -40 |     |   |  -38 |
+| Amortization of:            |     |                  |      |     |   |      |     |   |      |
+| Prior service cost (credit) |     |                  |    1 |     |   |    1 |     |   |    1 |
+| Net actuarial loss (gain)   |     |                  |    9 |     |   |    6 |     |   |    2 |
+| Curtailment charge          |     |                  |    — |     |   |    — |     |   |    2 |
+| Settlement charge           |     |                  |   29 |     |   |    — |     |   |    — |
+| Net cost                    |     | $                |   48 |     | $ |   19 |     | $ |   18 |
+
+We determine the expected return on plan assets by applying our long-term rate of return assumption to the market-related value of plan assets, adjusted by earnings on contributions and benefit payments expected to be made during the year. We calculate the market-related value of plan assets by amortizing actual versus expected returns over five years.
+
+We amortize prior service costs and net actuarial gains or losses on straight-line basis over the average remaining service period of the employees expected to receive benefits under the plan. However, for net actuarial gains or losses, we use a corridor approach that amortizes them only to the extent the gain or loss exceeds 10% of the greater of the projected benefit obligation or market-related value of plan assets.
+
+The settlement charge recognized during 2023 was triggered by fiscal year-to-date lump-sum payments under certain pension plans surpassing total annual service and interest cost for those plans.

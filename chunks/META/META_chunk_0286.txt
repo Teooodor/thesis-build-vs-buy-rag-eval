@@ -1,0 +1,17 @@
+[Company: Meta Platforms, Inc. | Ticker: META | Filing: 10-K]
+
+The provision for income taxes consists of the following (in millions):
+
+|                                       |     | Year Ended December 31, |   2025 |     |   |   2024 |     |   |  2023 |
+|:--------------------------------------|:----|:------------------------|-------:|:----|:--|-------:|:----|:--|------:|
+| Current:                              |     |                         |        |     |   |        |     |   |       |
+| Federal                               |     | $                       |  2,820 |     | $ |  9,569 |     | $ | 4,934 |
+| State                                 |     |                         |    745 |     |   |    775 |     |   |   577 |
+| Foreign                               |     |                         |  3,154 |     |   |  2,696 |     |   | 2,688 |
+| Total current tax expense             |     |                         |  6,719 |     |   | 13,040 |     |   | 8,199 |
+| Deferred:                             |     |                         |        |     |   |        |     |   |       |
+| Federal                               |     |                         | 18,379 |     |   | -4,709 |     |   |    67 |
+| State                                 |     |                         |    395 |     |   |    -43 |     |   |   123 |
+| Foreign                               |     |                         |    -19 |     |   |     15 |     |   |   -59 |
+| Total deferred tax (benefits) expense |     |                         | 18,755 |     |   | -4,737 |     |   |   131 |
+| Provision for income taxes            |     | $                       | 25,474 |     | $ |  8,303 |     | $ | 8,330 |

@@ -1,0 +1,13 @@
+[Company: INSULET CORP | Ticker: PODD | Filing: 10-K]
+
+We rely on the proper function, availability, and security of our products and IT systems; a successful cyber-attack or other breach or disruption of our products or these systems could have a material adverse effect on our business and results of operations.
+
+We rely on IT systems to process, transmit, and store electronic information, including personal, financial, and sensitive medical information. Our IT systems support various business processes, including sales, shipping, billing, customer service, procurement, supply chain, manufacturing, and accounts payable. In addition, we use enterprise IT systems for internal financial reporting and to comply with external financial reporting, legal, and tax regulatory requirements. Many of our systems are cloud-hosted and managed by third-party vendors who may have access to confidential business, employee, healthcare professional, and/or customer information. Our IT systems are vulnerable to damage, disruptions, or shutdowns due to various factors such as viruses, hacking, power outages, user error, hardware failures, and catastrophic events. Failure to protect our IT systems could lead to unauthorized access to customer data, theft of intellectual property or other misappropriation of assets, loss of key data, or disruption of operations. Further, we expect that the breadth and complexity of our IT systems and infrastructure will increase as we utilize cloud technologies and AI, which present inherent enterprise technology risks, including those related to privacy, data protection, and cybersecurity, that need to be managed. The foregoing could expose us to further risk of potential breaches, failures, interruptions, and disruptions, which could result in adverse consequences, including regulatory inquiries or litigation, increased costs and expenses, reputational damage, lost revenue, and fines or penalties.
+
+If our product is breached or our IT systems are breached or suffer severe damage, disruption, or shutdown and we are unable to effectively resolve the issues in a timely manner, our reputation, business, and operating results may be materially adversely affected.
+
+<div align='center'>23</div>
+
+{23}------------------------------------------------
+
+Failure to maintain the privacy and security of our customer, third-party payor, employee, supplier, or Company information could result in substantial costs and/or subject us to litigation, enforcement actions, and reputational damage.

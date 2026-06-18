@@ -1,0 +1,13 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                                    |     | LG&E         |     |       |     |              |     |     |     | KU           |     |        |     |              |     |       |
+|                                    |     | Distribution |     |       |     | Transmission |     |     |     | Distribution |     |        |     | Transmission |     |       |
+| Electricity System                 |     |              |     |       |     |              |     |     |     |              |     |        |     |              |     |       |
+| Substations (a)                    |     |              |     |    97 |     |              |     |  79 |     |              |     |    460 |     |              |     |   216 |
+| Capacity (in millions of kVA)      |     |              |     |     6 |     |              |     |   8 |     |              |     |      8 |     |              |     |    16 |
+| Overhead lines (circuit miles)     |     |              |     | 3,890 |     |              |     | 662 |     |              |     | 14,104 |     |              |     | 4,064 |
+| Underground lines (circuit miles)  |     |              |     | 2,913 |     |              |     |   6 |     |              |     |  2,901 |     |              |     |     4 |
+| Natural Gas System                 |     |              |     |       |     |              |     |     |     |              |     |        |     |              |     |       |
+| Distribution mains (miles)         |     |              |     | 4,475 |     |              |     |   — |     |              |     |      — |     |              |     |     — |
+| Transmission pipeline (miles)      |     |              |     |     — |     |              |     | 230 |     |              |     |      — |     |              |     |     — |
+| Transmission storage lines (miles) |     |              |     |     — |     |              |     |  83 |     |              |     |      — |     |              |     |     — |

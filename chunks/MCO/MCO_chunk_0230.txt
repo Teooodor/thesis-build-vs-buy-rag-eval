@@ -1,0 +1,18 @@
+[Company: MOODYS CORP /DE/ | Ticker: MCO | Filing: 10-K]
+
+The following table summarizes the Company’s interest rate swaps designated as fair value hedges:
+
+| Hedged Item                
+ 2014 Senior Notes due 2044 |     | Nature of Swap             
+ Pay Floating/Receive Fixed |     | As of             
+ December 31, 2025 |     | Notional Amount |   300 |     | As of             
+ December 31, 2024 |     |   |   300 |     | Floating      
+ Interest Rate |     | SOFR |
+|:---------------------------|:----|:---------------------------|:----|:------------------|:----|:----------------|------:|:----|:------------------|:----|:--|------:|:----|:--------------|:----|:-----|
+| 2017 Senior Notes due 2028 |     | Pay Floating/Receive Fixed |     |                   |     |                 |   500 |     |                   |     |   |   500 |     |               |     | SOFR |
+| 2018 Senior Notes due 2029 |     | Pay Floating/Receive Fixed |     |                   |     |                 |   400 |     |                   |     |   |   400 |     |               |     | SOFR |
+| 2018 Senior Notes due 2048 |     | Pay Floating/Receive Fixed |     |                   |     |                 |   300 |     |                   |     |   |   300 |     |               |     | SOFR |
+| 2020 Senior Notes due 2025 |     | Pay Floating/Receive Fixed |     |                   |     |                 |     — |     |                   |     |   |   300 |     |               |     | SOFR |
+| 2022 Senior Notes due 2052 |     | Pay Floating/Receive Fixed |     |                   |     |                 |   500 |     |                   |     |   |   500 |     |               |     | SOFR |
+| 2022 Senior Notes due 2032 |     | Pay Floating/Receive Fixed |     |                   |     |                 |   250 |     |                   |     |   |   250 |     |               |     | SOFR |
+| Total                      |     |                            |     |                   |     | $               | 2,250 |     |                   |     | $ | 2,550 |     |               |     |      |

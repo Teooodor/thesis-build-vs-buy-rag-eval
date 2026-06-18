@@ -1,0 +1,16 @@
+[Company: Booking Holdings Inc. | Ticker: BKNG | Filing: 10-K]
+
+| (In millions)                                             
+ December 31, 2025                                         |     | Level 1 |        |     | Level 2 |       |     | Level 3 |     |     | Total |        |
+|:----------------------------------------------------------|:----|:--------|-------:|:----|:--------|------:|:----|:--------|----:|:----|:------|-------:|
+| Recurring fair value measurements                         |     |         |        |     |         |       |     |         |     |     |       |        |
+| ASSETS:                                                   |     |         |        |     |         |       |     |         |     |     |       |        |
+| Money market fund investments and certificates of deposit |     | $       | 15,316 |     | $       |     — |     | $       |   — |     | $     | 15,316 |
+| Equity securities                                         |     |         |    428 |     |         |     — |     |         |   — |     |       |    428 |
+| Foreign currency exchange derivatives                     |     |         |      — |     |         |    47 |     |         |   — |     |       |     47 |
+| LIABILITIES:                                              |     |         |        |     |         |       |     |         |     |     |       |        |
+| Foreign currency exchange derivatives                     |     | $       |      — |     | $       |    40 |     | $       |   — |     | $     |     40 |
+| Nonrecurring fair value measurements                      |     |         |        |     |         |       |     |         |     |     |       |        |
+| Investments in equity securities of private entities      |     | $       |      — |     | $       |    30 |     | $       |  13 |     | $     |     43 |
+| Long-lived assets(1)                                      |     |         |      — |     |         |     — |     |         | 179 |     |       |    179 |
+| Goodwill(1)                                               |     |         |      — |     |         |     — |     |         | 203 |     |       |    203 |

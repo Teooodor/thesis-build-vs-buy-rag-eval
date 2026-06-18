@@ -1,0 +1,39 @@
+[Company: EQUITY RESIDENTIAL | Ticker: EQR | Filing: 10-K]
+
+| December 31, 2025                              
+ Type of Cash Flow Hedge                        |     | Amount of         
+ Gain/(Loss)       
+ Recognized in OCI 
+ on Derivative     |        |   |     | Location of       
+ Gain/(Loss)       
+ Reclassified from 
+ Accumulated OCI   
+ into Income       |     | Amount of         
+ Gain/(Loss)       
+ Reclassified from 
+ Accumulated       
+ OCI into Income   |        |   |
+|:-----------------------------------------------|:----|:------------------|:-------|:--|:----|:------------------|:----|:------------------|:-------|:--|
+| Derivatives designated as hedging instruments: |     |                   |        |   |     |                   |     |                   |        |   |
+| Interest Rate Contracts:                       |     |                   |        |   |     |                   |     |                   |        |   |
+| Forward Starting Swaps                         |     | $                 | (3,550 | ) |     | Interest expense  |     | $                 | (1,511 | ) |
+| Total                                          |     | $                 | (3,550 | ) |     |                   |     | $                 | (1,511 | ) |
+
+| December 31, 2024                              
+ Type of Cash Flow Hedge                        |     | Amount of         
+ Gain/(Loss)       
+ Recognized in OCI 
+ on Derivative     |        |   |     | Location of       
+ Gain/(Loss)       
+ Reclassified from 
+ Accumulated OCI   
+ into Income       |     | Amount of         
+ Gain/(Loss)       
+ Reclassified from 
+ Accumulated       
+ OCI into Income   |        |   |
+|:-----------------------------------------------|:----|:------------------|:-------|:--|:----|:------------------|:----|:------------------|:-------|:--|
+| Derivatives designated as hedging instruments: |     |                   |        |   |     |                   |     |                   |        |   |
+| Interest Rate Contracts:                       |     |                   |        |   |     |                   |     |                   |        |   |
+| Forward Starting Swaps                         |     | $                 | (3,989 | ) |     | Interest expense  |     | $                 | (2,499 | ) |
+| Total                                          |     | $                 | (3,989 | ) |     |                   |     | $                 | (2,499 | ) |

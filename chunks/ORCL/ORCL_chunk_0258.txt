@@ -1,0 +1,20 @@
+[Company: ORACLE CORP | Ticker: ORCL | Filing: 10-K]
+
+| (in millions)                                                
+ Deferred tax assets:                                         |     | May 31, 
+ 2025    |         |   |     | 2024 |         |   |
+|:-------------------------------------------------------------|:----|:--------|--------:|:--|:----|:-----|--------:|:--|
+| Accruals and allowances                                      |     | $       |     790 |   |     | $    |     708 |   |
+| Employee compensation and benefits                           |     |         |   1,068 |   |     |      |     929 |   |
+| Differences in timing of revenue recognition                 |     |         |     894 |   |     |      |     781 |   |
+| Lease liabilities                                            |     |         |   3,279 |   |     |      |   1,553 |   |
+| Basis of property, plant and equipment and intangible assets |     |         |   7,800 |   |     |      |   9,315 |   |
+| Capitalized research and development                         |     |         |   4,153 |   |     |      |   2,574 |   |
+| Tax credit and net operating loss carryforwards              |     |         |   5,857 |   |     |      |   5,695 |   |
+| Other                                                        |     |         |       — |   |     |      |      15 |   |
+| Total deferred tax assets                                    |     |         |  23,841 |   |     |      |  21,570 |   |
+| Valuation allowance                                          |     |         |  (1,962 | ) |     |      |  (1,898 | ) |
+| Total deferred tax assets, net                               |     |         |  21,879 |   |     |      |  19,672 |   |
+| Deferred tax liabilities:                                    |     |         |         |   |     |      |         |   |
+| Unrealized gain on stock                                     |     |         |     (79 | ) |     |      |     (79 | ) |
+| Acquired intangible assets                                   |     |         |    (920 | ) |     |      |  (1,425 | ) |

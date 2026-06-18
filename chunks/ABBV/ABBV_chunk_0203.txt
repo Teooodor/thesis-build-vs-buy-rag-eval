@@ -1,0 +1,15 @@
+[Company: AbbVie Inc. | Ticker: ABBV | Filing: 10-K]
+
+| as of December 31 (in millions)             
+ Foreign currency forward exchange contracts |     | Fair value -                  
+ Derivatives in asset position 
+ Balance sheet caption         |     |                            | 2025 |    |     | 2024 |     |     | Fair value -                      
+ Derivatives in liability position 
+ Balance sheet caption             |     |                                          | 2025 |     |     | 2024 |     |
+|:--------------------------------------------|:----|:------------------------------|:----|:---------------------------|:-----|---:|:----|:-----|----:|:----|:----------------------------------|:----|:-----------------------------------------|:-----|----:|:----|:-----|----:|
+| Designated as cash flow hedges              |     |                               |     | Prepaid expenses and other | $    | 35 |     | $    | 119 |     |                                   |     | Accounts payable and accrued liabilities | $    |  51 |     | $    |   5 |
+| Designated as cash flow hedges              |     |                               |     | Other assets               |      |  1 |     |      |   — |     |                                   |     | Other long-term liabilities              |      |   — |     |      |   — |
+| Designated as net investment hedges         |     |                               |     | Prepaid expenses and other |      |  — |     |      |   4 |     |                                   |     | Accounts payable and accrued liabilities |      | 220 |     |      |   — |
+| Designated as net investment hedges         |     |                               |     | Other assets               |      |  — |     |      | 148 |     |                                   |     | Other long-term liabilities              |      | 228 |     |      |   — |
+| Not designated as hedges                    |     |                               |     | Prepaid expenses and other |      | 25 |     |      |  42 |     |                                   |     | Accounts payable and accrued liabilities |      |  20 |     |      |  30 |
+| Interest rate swap contracts                |     |                               |     |                            |      |    |     |      |     |     |                                   |     |                                          |      |     |     |      |     |

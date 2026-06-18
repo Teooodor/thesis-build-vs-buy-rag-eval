@@ -1,0 +1,23 @@
+[Company: CAMPBELL'S Co | Ticker: CPB | Filing: 10-K]
+
+Change in the fair value of pension plan assets:
+
+|                                         | (Millions) |   |  2025 |     |   |  2024 |
+|:----------------------------------------|:-----------|:--|------:|:----|:--|------:|
+| Fair value at beginning of year         |            | $ | 1,307 |     | $ | 1,316 |
+| Actual return on plan assets            |            |   |    45 |     |   |    86 |
+| Employer contributions                  |            |   |     1 |     |   |     1 |
+| Benefits paid                           |            |   |  -109 |     |   |   -91 |
+| Foreign currency translation adjustment |            |   |     — |     |   |    -5 |
+| Fair value at end of year               |            | $ | 1,244 |     | $ | 1,307 |
+
+Net amounts recognized in the Consolidated Balance Sheets:
+
+|                                            | (Millions) | Pension | 2025 |     |   | 2024 |     | Postretirement | 2025 |     |   | 2024 |
+|:-------------------------------------------|:-----------|:--------|-----:|:----|:--|-----:|:----|:---------------|-----:|:----|:--|-----:|
+| Other assets                               |            | $       |  128 |     | $ |  143 |     | $              |    — |     | $ |    — |
+| Accrued liabilities                        |            |         |   10 |     |   |   10 |     |                |   16 |     |   |   17 |
+| Other liabilities                          |            |         |   88 |     |   |   93 |     |                |  111 |     |   |  128 |
+| Net amounts recognized asset / (liability) |            | $       |   30 |     | $ |   40 |     | $              | -127 |     | $ | -145 |
+
+Amounts recognized in Accumulated other comprehensive income (loss) consist of:

@@ -1,0 +1,21 @@
+[Company: IDEX CORP /DE/ | Ticker: IEX | Filing: 10-K]
+
+The pretax change recognized in Accumulated other comprehensive income (loss) on the Consolidated Balance Sheet in 2025 is as follows:
+
+|                                                               |     | Pension Benefits 
+ U.S.             |      |     | Non-U.S. |      |     | Other    
+ Benefits |      |
+|:--------------------------------------------------------------|:----|:-----------------|-----:|:----|:---------|-----:|:----|:---------|-----:|
+| Net gain in current year                                      |     | $                | -0.6 |     | $        |  4.4 |     | $        | -0.3 |
+| Prior service credit                                          |     |                  |    — |     |          |    — |     |          |  0.1 |
+| Amortization of prior service credit                          |     |                  |    — |     |          | -0.1 |     |          |    — |
+| Amortization of net loss (gain)                               |     |                  |  0.3 |     |          | -0.2 |     |          | -0.8 |
+| Settlement gain recognized                                    |     |                  |    — |     |          | -0.1 |     |          |    — |
+| Exchange rate effect on amounts in other comprehensive income |     |                  |    — |     |          |  0.7 |     |          |    — |
+| Total                                                         |     | $                | -0.3 |     | $        |  4.7 |     | $        | -1.0 |
+
+The discount rates for the Company’s plans are derived by matching the plan’s cash flows to a yield curve that provides the equivalent yields on zero-coupon bonds for each maturity. The discount rate selected is the rate that produces the same present value of cash flows.
+
+In selecting the expected rate of return on plan assets, the Company considers the historical returns and expected returns on plan assets. The expected returns are evaluated using asset return class, variance and correlation assumptions based on the plan’s target asset allocation and current market conditions.
+
+Prior service costs are amortized on a straight-line basis over the average remaining service period of active participants. Gains and losses in excess of 10% of the greater of the benefit obligation or the market value of assets are amortized over the average remaining service period of active participants.

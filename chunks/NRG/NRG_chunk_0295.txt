@@ -1,0 +1,18 @@
+[Company: NRG ENERGY, INC. | Ticker: NRG | Filing: 10-K]
+
+The following table provides sensitivity of fair value measurements to increases/(decreases) in significant unobservable inputs as of December 31, 2025 and 2024:
+
+| Significant Unobservable Input                                                |     | Position |     | Change In Input     |     | Impact on Fair Value Measurement |
+| Forward Market Price Natural Gas/Power/Capacity/Renewable Energy Certificates |     | Buy      |     | Increase/(Decrease) |     | Higher/(Lower)                   |
+| Forward Market Price Natural Gas/Power/Capacity/Renewable Energy Certificates |     | Sell     |     | Increase/(Decrease) |     | Lower/(Higher)                   |
+| FTR Prices                                                                    |     | Buy      |     | Increase/(Decrease) |     | Higher/(Lower)                   |
+| FTR Prices                                                                    |     | Sell     |     | Increase/(Decrease) |     | Lower/(Higher)                   |
+| Volatilities                                                                  |     | Buy      |     | Increase/(Decrease) |     | Higher/(Lower)                   |
+| Volatilities                                                                  |     | Sell     |     | Increase/(Decrease) |     | Lower/(Higher)                   |
+| Collateral Default Rates                                                      |     | n/a      |     | Increase/(Decrease) |     | Higher/(Lower)                   |
+| Collateral Prepayment Rates                                                   |     | n/a      |     | Increase/(Decrease) |     | Lower/(Higher)                   |
+| Credit Loss Rates                                                             |     | n/a      |     | Increase/(Decrease) |     | Higher/(Lower)                   |
+
+Under the guidance of ASC 815, entities may choose to offset cash collateral posted or received against the fair value of derivative positions executed with the same counterparties under the same master netting agreements. The Company has chosen not to offset positions as defined in ASC 815. As of December 31, 2025, the Company recorded $ 365million of cash collateral posted and $ 260million of cash collateral received on its balance sheet.
+
+Concentration of Credit Risk

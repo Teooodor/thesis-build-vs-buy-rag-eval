@@ -1,0 +1,19 @@
+[Company: NEWMONT Corp /DE/ | Ticker: NEM | Filing: 10-K]
+
+#### ____________________________
+
+(1) Net cash provided by (used in) investing activities includes Additions to property, plant and mine development, which is included in the Company’s computation of Free cash flow.
+
+#### Net Debt
+Management uses Net debt to measure the Company’s liquidity and financial position. Net debt is calculated as Debt and Lease and other financing obligations less Cash and cash equivalents , as presented on the Consolidated Balance Sheets. Cash and cash equivalents are subtracted from Debt and Lease and other financing obligations as these could be used to reduce the Company's debt obligations. The Company believes that the use of Net debt provides investors and other stakeholders with a meaningful measure of financial flexibility and balance sheet strength, and is also a key metric used in the Company’s debt covenant calculations. The Company has also presented Net debt excluding Lease and other financing obligations to provide a supplemental view of evaluating the financial flexibility and strength of the Company's balance sheet. Net debt is intended to provide additional information only and does not have any standardized meaning prescribed by GAAP and should not be considered in isolation or as a substitute for measures of liquidity prepared in accordance with GAAP. Other companies may calculate this measure differently.
+
+The following table sets forth a reconciliation of Net debt, a non-GAAP financial measure, to Debt and Lease and other financing obligations , which the Company believes to be the GAAP financial measures most directly comparable to Net debt.
+
+|                                                                     |     |   | At December 31, 2025 |     |   | At December 31, 2024 |
+|:--------------------------------------------------------------------|:----|:--|---------------------:|:----|:--|---------------------:|
+| Debt                                                                |     | $ |                5,115 |     | $ |                8,476 |
+| Less: Cash and cash equivalents                                     |     |   |               -7,647 |     |   |               -3,619 |
+| Less: Cash and cash equivalents included in assets held for sale(1) |     |   |                    — |     |   |                  -45 |
+| Net debt excluding leases and other financing obligations           |     |   |               -2,532 |     |   |                4,812 |
+| Add: Lease and other financing obligations                          |     |   |                  474 |     |   |                  496 |
+| Net debt (cash)                                                     |     | $ |               -2,058 |     | $ |                5,308 |

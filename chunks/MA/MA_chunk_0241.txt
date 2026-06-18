@@ -1,0 +1,24 @@
+[Company: Mastercard Inc | Ticker: MA | Filing: 10-K]
+
+The following table summarizes the Company’s PSU activity for the year ended December 31, 2025:
+
+|                                            |     | Units         
+ (in millions) |      |     | Weighted-Average      
+ Grant-Date Fair Value |     |     | Aggregate Intrinsic Value 
+ (in millions)             |     |
+|:-------------------------------------------|:----|:--------------|-----:|:----|:----------------------|----:|:----|:--------------------------|----:|
+| Outstanding at January 1, 2025             |     |               |  0.6 |     | $                     | 396 |     |                           |     |
+| Granted                                    |     |               |  0.2 |     | $                     | 608 |     |                           |     |
+| Converted                                  |     |               | -0.2 |     | $                     | 335 |     |                           |     |
+| Other                                      |     |               |    — |     | $                     | 364 |     |                           |     |
+| Outstanding at December 31, 2025           |     |               |  0.6 |     | $                     | 472 |     | $                         | 335 |
+| PSUs expected to vest at December 31, 2025 |     |               |  0.6 |     | $                     | 472 |     | $                         | 331 |
+
+Since 2013, PSUs containing performance and market conditions have been issued. Performance measures used to determine the actual number of shares that vest after three years include net revenue growth, EPS growth and relative total shareholder return (“TSR”). Relative TSR is considered a market condition, while net revenue and EPS growth are considered performance conditions. The Monte Carlo simulation valuation model is used to determine the grant-date fair value.
+
+Compensation expense for PSUs is recognized over the requisite service period, or the date the individual becomes eligible to retire but not less than seven months, if it is probable that the performance target will be achieved and subsequently adjusted if the probability assessment changes. As of December 31, 2025, there was $ 31million of total unrecognized compensation cost related to non-vested PSUs. The cost is expected to be recognized over a weighted-average period of 1.6years.
+
+#### 97MASTERCARD 2025 FORM 10-K
+{97}------------------------------------------------
+
+PART II

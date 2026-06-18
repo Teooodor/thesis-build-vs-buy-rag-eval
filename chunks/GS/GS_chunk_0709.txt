@@ -1,0 +1,19 @@
+[Company: GOLDMAN SACHS GROUP INC | Ticker: GS | Filing: 10-K]
+
+| Series |     |                                                                                    |     | Per Annum Dividend Rate |
+| A      |     | 3 month term SOFR +1.01161%, with floor of3.75%, payable quarterly                 |     |                         |
+| C      |     | 3 month term SOFR +1.01161%, with floor of4.00%, payable quarterly                 |     |                         |
+| D      |     | 3 month term SOFR +0.93161%, with floor of4.00%, payable quarterly                 |     |                         |
+| E      |     | 3 month term SOFR +1.02911%, with floor of4.00%, payable quarterly                 |     |                         |
+| F      |     | 3 month term SOFR +1.03161%, with floor of4.00%, payable quarterly                 |     |                         |
+| O      |     | 5.30%, payable semi-annually, from issuance date to, but excluding,                
+ November 10, 2026; 3 month term SOFR +4.09561%, payable quarterly, thereafter      |     |                         |
+| Q      |     | 5 year treasury rate +3.623%, payable semi-annually                                |     |                         |
+| R      |     | 5 year treasury rate +3.224%, payable semi-annually                                |     |                         |
+| S      |     | 5 year treasury rate +2.85%, payable semi-annually                                 |     |                         |
+| T      |     | 3.80%, payable semi-annually, from issuance date to, but excluding,                
+ May 10, 2026; 5 year treasury rate +2.969%, payable semi-annually, thereafter      |     |                         |
+| U      |     | 3.65%, payable semi-annually, from issuance date to, but excluding,                
+ August 10, 2026; 5 year treasury rate +2.915%, payable semi-annually, thereafter   |     |                         |
+| V      |     | 4.125%, payable semi-annually, from issuance date to, but excluding,               
+ November 10, 2026; 5 year treasury rate +2.949%, payable semi-annually, thereafter |     |                         |

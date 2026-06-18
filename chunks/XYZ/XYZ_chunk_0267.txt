@@ -1,0 +1,16 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>120</div>
+
+{120}------------------------------------------------
+
+#### NOTE 10 - ACQUIRED INTANGIBLE ASSETS
+The following table details acquired intangible assets (in thousands):
+
+|                                        |     | Balance at December 31, 2025 |     |      |     |   |           |     |                          |     |   |          |     |     |     |   |           |
+|:---------------------------------------|:----|:-----------------------------|:----|:-----|:----|:--|----------:|:----|:-------------------------|:----|:--|---------:|:----|:----|:----|:--|----------:|
+| Weighted Average Estimated Useful Life |     |                              |     | Cost |     |   |           |     | Accumulated Amortization |     |   |          |     | Net |     |   |           |
+| Technology assets                      |     | 5 years                      |     |      |     | $ |   359,008 |     |                          |     | $ | -297,960 |     |     |     | $ |    61,048 |
+| Customer assets                        |     | 15 years                     |     |      |     |   | 1,401,701 |     |                          |     |   | -391,100 |     |     |     |   | 1,010,601 |
+| Trade names and other                  |     | 9 years                      |     |      |     |   |   389,137 |     |                          |     |   | -179,116 |     |     |     |   |   210,021 |
+| Total                                  |     |                              |     |      |     | $ | 2,149,846 |     |                          |     | $ | -868,176 |     |     |     | $ | 1,281,670 |

@@ -1,0 +1,21 @@
+[Company: RAYMOND JAMES FINANCIAL INC | Ticker: RJF | Filing: 10-K]
+
+|                                                                        | $ in millions |   | September 30, 2025 |     |   | September 30, 2024 |
+|:-----------------------------------------------------------------------|:--------------|:--|-------------------:|:----|:--|-------------------:|
+| Credit risk-weighted assets:                                           |               |   |                    |     |   |                    |
+| On-balance sheet assets:                                               |               |   |                    |     |   |                    |
+| Corporate exposures                                                    |               | $ |             20,621 |     | $ |             19,118 |
+| Exposures to sovereign and government-sponsored entities(1)            |               |   |              1,287 |     |   |              1,611 |
+| Exposures to depository institutions, foreign banks, and credit unions |               |   |              2,076 |     |   |              2,009 |
+| Exposures to public-sector entities                                    |               |   |                569 |     |   |                621 |
+| Residential mortgage exposures                                         |               |   |              5,193 |     |   |              4,760 |
+| Statutory multi-family mortgage exposures                              |               |   |                214 |     |   |                213 |
+| High volatility commercial real estate exposures                       |               |   |                 45 |     |   |                 83 |
+| Past due loans                                                         |               |   |                341 |     |   |                284 |
+| Equity exposures                                                       |               |   |                567 |     |   |                706 |
+| Securitization exposures                                               |               |   |                116 |     |   |                134 |
+| Other assets                                                           |               |   |             10,651 |     |   |              9,894 |
+| Off-balance sheet:                                                     |               |   |                    |     |   |                    |
+| Standby letters of credit                                              |               |   |                154 |     |   |                 83 |
+| Commitments with original maturity of one year or less                 |               |   |                180 |     |   |                181 |
+| Commitments with original maturity greater than one year               |               |   |              2,819 |     |   |              2,415 |

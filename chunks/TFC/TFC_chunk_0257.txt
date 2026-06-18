@@ -1,0 +1,12 @@
+[Company: TRUIST FINANCIAL CORP | Ticker: TFC | Filing: 10-K]
+
+| Table 35: Capital Requirements |     |                 |     |   |        |     |                  |      |    |             |     |      |    |     |                                               |      |    |
+|                                |     | Minimum Capital |     |   |        |     | Well-Capitalized |      |    |             |     |      |    |     | Minimum Capital Plus Stress Capital Buffer(1) |      |    |
+|                                |     |                 |     |   | Truist |     |                  |      |    | Truist Bank |     |      |    |     |                                               |      |    |
+| CET1                           |     |                 | 4.5 | % |        |     |                  |      | NA |             |     |  6.5 | %  |     |                                               |  7.0 | %  |
+| Tier 1 capital                 |     |                 | 6.0 |   |        |     |                  |  6.0 | %  |             |     |  8.0 |    |     |                                               |  8.5 |    |
+| Total capital                  |     |                 | 8.0 |   |        |     |                  | 10.0 |    |             |     | 10.0 |    |     |                                               | 10.5 |    |
+| Leverage ratio                 |     |                 | 4.0 |   |        |     |                  |      | NA |             |     |  5.0 |    |     |                                               |      | NA |
+| Supplementary leverage ratio   |     |                 | 3.0 |   |        |     |                  |      | NA |             |     |      | NA |     |                                               |      | NA |
+
+(1) Reflects an SCB requirement of 2.5% applicable to Truist as of December 31, 2025. Truist’s SCB requirement, received in the 2025 CCAR process, is effective from October 1, 2025 to September 30, 2027.

@@ -1,0 +1,13 @@
+[Company: NEXTERA ENERGY INC | Ticker: NEE | Filing: 10-K]
+
+| Liabilities:                                   |     |                   |       |     |         |       |     |         |       |     |            |        |     |       |       |
+| NEE:                                           |     |                   |       |     |         |       |     |         |       |     |            |        |     |       |       |
+| Commodity contracts                            |     | $                 | 2,082 |     | $       | 3,319 |     | $       | 1,168 |     | $          | -3,921 |     | $     | 2,648 |
+| Interest rate contracts                        |     | $                 |     — |     | $       |   563 |     | $       |     — |     | $          |    -77 |     |       |   486 |
+| Foreign currency contracts                     |     | $                 |     — |     | $       |   115 |     | $       |     — |     | $          |     12 |     |       |   127 |
+| Total derivative liabilities                   |     |                   |       |     |         |       |     |         |       |     |            |        |     | $     | 3,261 |
+| FPL – commodity contracts                      |     | $                 |     — |     | $       |    13 |     | $       |    16 |     | $          |    -13 |     | $     |    16 |
+| Net fair value by NEE balance sheet line item: |     |                   |       |     |         |       |     |         |       |     |            |        |     |       |       |
+| Current derivative assets(b)                   |     |                   |       |     |         |       |     |         |       |     |            |        |     | $     |   997 |
+| Noncurrent derivative assets(c)                |     |                   |       |     |         |       |     |         |       |     |            |        |     |       | 1,998 |
+| Total derivative assets                        |     |                   |       |     |         |       |     |         |       |     |            |        |     | $     | 2,995 |

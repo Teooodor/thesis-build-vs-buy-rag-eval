@@ -1,0 +1,20 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+<div align='center'>76</div>
+
+{76}------------------------------------------------
+
+The following table presents a reconciliation of operating income (loss) to Adjusted Operating Income (Loss) for each of the periods indicated (in thousands):
+
+|                                                               |     | Year Ended December 31, |      2025 |     |   |      2024 |     |   |     2023 |
+|:--------------------------------------------------------------|:----|:------------------------|----------:|:----|:--|----------:|:----|:--|---------:|
+| Operating income (loss)                                       |     | $                       | 1,708,406 |     | $ |   892,327 |     | $ | -278,839 |
+| Amortization of acquired technology assets                    |     |                         |    56,850 |     |   |    68,364 |     |   |   72,829 |
+| Acquisition-related and integration costs                     |     |                         |     2,059 |     |   |    49,019 |     |   |   11,422 |
+| Contingencies, restructuring and other charges                |     |                         |   168,509 |     |   |   302,446 |     |   |  239,582 |
+| Restructuring share-based compensation expense                |     |                         |    12,260 |     |   |     8,071 |     |   |        — |
+| Goodwill and intangible asset impairment                      |     |                         |         — |     |   |   133,854 |     |   |  132,313 |
+| Amortization of customer and other acquired intangible assets |     |                         |   135,729 |     |   |   154,709 |     |   |  174,044 |
+| Adjusted Operating Income                                     |     | $                       | 2,083,813 |     | $ | 1,608,790 |     | $ |  351,351 |
+
+The following table presents a reconciliation of net income (loss) to Adjusted EBITDA for each of the periods indicated (in thousands):

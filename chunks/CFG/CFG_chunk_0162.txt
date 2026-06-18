@@ -1,0 +1,19 @@
+[Company: CITIZENS FINANCIAL GROUP INC/RI | Ticker: CFG | Filing: 10-K]
+
+Stressed VaR
+
+SVaR is an extension of VaR and utilizes a longer historical look-back horizon, fixed from January 3, 2005, to identify headline risks from more volatile periods and to provide a counterbalance to VaR, which may be low during periods of low volatility. The holding period for profit and loss determination is ten days. In addition to its utilization for risk management purposes, SVaR is a component of market risk regulatory capital. We calculate SVaR daily under its own dynamic window regime whereby values of the ten-day, 99% VaR are calculated over all 260-day periods that can be obtained from the complete historical data set. Refer to “Market Risk Regulatory Capital” above for SVaR metrics.
+
+Sensitivity Analysis
+
+Sensitivity analysis is the measure of exposure to a single risk factor, such as a one basis point change in rates or credit spread. We conduct and monitor sensitivity on interest rates, basis spreads, foreign exchange exposures, option prices, and credit spreads. Since VaR is based on previous moves in market risk factors over recent periods, it may not be an accurate predictor of future market moves. Sensitivity analysis complements VaR as it provides an indication of risk relative to each factor irrespective of historical market moves and is an effective tool in evaluating the appropriateness of hedging strategies and concentrations.
+
+Stress Testing
+
+Conducting a stress test of a portfolio consists of running risk models with the inclusion of key variables that simulate various historical or hypothetical scenarios. For historical stress tests, profit and loss results are simulated for select time periods corresponding to the most volatile underlying returns, while hypothetical stress tests aim to consider concentration risk, illiquidity under stressed market conditions, and risk arising from our trading activities that may not be fully captured by our other risk-measurement methodologies. Hypothetical scenarios also assume that market moves occur simultaneously and no repositioning or hedging activity takes place to mitigate losses as market events unfold. Stress tests of our trading positions are generated daily.
+
+| Citizens Financial Group, Inc. | 66 |
+
+{67}------------------------------------------------
+
+VaR Model Review and Validation

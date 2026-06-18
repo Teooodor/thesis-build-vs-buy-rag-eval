@@ -1,0 +1,15 @@
+[Company: NVIDIA CORP | Ticker: NVDA | Filing: 10-K]
+
+| Description                      
+ Fiscal year 2026                 |     | Balance at          
+ Beginning of Period 
+ (In millions)       |       |     | Additions |     |     |    |     | Deductions |      |     |    |     | Balance at    
+ End of Period |       |
+|:---------------------------------|:----|:--------------------|------:|:----|:----------|----:|:----|---:|:----|:-----------|-----:|:----|---:|:----|:--------------|------:|
+| Allowance for doubtful accounts  |     | $                   |     4 |     | $         |   — |     | -1 |     | $          |    — |     | -1 |     | $             |     4 |
+| Sales return allowance           |     | $                   |    82 |     | $         | 188 |     | -2 |     | $          | -100 |     | -4 |     | $             |   170 |
+| Deferred tax valuation allowance |     | $                   | 1,610 |     | $         |  31 |     | -3 |     | $          | -873 |     | -3 |     | $             |   768 |
+| Fiscal year 2025                 |     |                     |       |     |           |     |     |    |     |            |      |     |    |     |               |       |
+| Allowance for doubtful accounts  |     | $                   |     4 |     | $         |   — |     | -1 |     | $          |    — |     | -1 |     | $             |     4 |
+| Sales return allowance           |     | $                   |   109 |     | $         | 151 |     | -2 |     | $          | -178 |     | -4 |     | $             |    82 |
+| Deferred tax valuation allowance |     | $                   | 1,552 |     | $         |  58 |     | -3 |     | $          |    — |     | -3 |     | $             | 1,610 |

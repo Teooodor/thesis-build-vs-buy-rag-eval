@@ -1,0 +1,21 @@
+[Company: YUM BRANDS INC | Ticker: YUM | Filing: 10-K]
+
+Award Valuation
+
+We estimated the fair value of each stock option and SAR award as of the date of grant using the Black-Scholes option-pricing model with the following weighted-average assumptions:
+
+|                         |     | 2025 |      |           |     | 2024 |      |           |     | 2023 |      |           |
+| Risk-free interest rate |     |      |  4.4 | %         |     |      |  4.0 | %         |     |      |  3.6 | %         |
+| Expected term           |     |      |      | 5.9 years |     |      |      | 5.9 years |     |      |      | 5.9 years |
+| Expected volatility     |     |      | 21.3 | %         |     |      | 20.6 | %         |     |      | 22.0 | %         |
+| Expected dividend yield |     |      |  1.9 | %         |     |      |  2.1 | %         |     |      |  1.8 | %         |
+
+Stock options and SAR grants made to executives typically have a graded vesting schedule of 25% per year over fouryears and expire tenyears after grant. We use a single weighted-average term for our awards that have a graded vesting schedule. Based on analysis of our historical exercise and post-vesting termination behavior, we have determined that our executives exercised the awards on average after 5.9years.
+
+When determining expected volatility, we consider both historical volatility of our stock as well as implied volatility associated with our publicly-traded options. The expected dividend yield is based on the annual dividend yield at the time of grant.
+
+The fair values of PSU awards without market-based conditions and RSU awards are based on the closing price of our Common Stock on the date of grant. The fair values of PSU awards with market-based conditions have been valued based on the outcome of a Monte Carlo simulation. The PSU awards have a vesting period of three years and RSU awards typically have a graded vesting schedule of 25% per year over four years and expire ten years after the grant.
+
+Award Activity
+
+Stock Options and SARs

@@ -1,0 +1,15 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+|                                                                     |     | Kentucky Regulated |       |     | Pennsylvania Regulated |       |     | Rhode Island Regulated |       |     | Total |       |
+|:--------------------------------------------------------------------|:----|:-------------------|------:|:----|:-----------------------|------:|:----|:-----------------------|------:|:----|:------|------:|
+| Operating Revenues from external customers (a)                      |     | $                  | 3,452 |     | $                      | 3,008 |     | $                      | 1,851 |     | $     | 8,311 |
+| Reconciliation of revenue                                           |     |                    |       |     |                        |       |     |                        |       |     |       |       |
+| Corporate and other revenues                                        |     |                    |       |     |                        |       |     |                        |       |     |       |     1 |
+| Total consolidated revenues                                         |     |                    |       |     |                        |       |     |                        |       |     | $     | 8,312 |
+| Less:                                                               |     |                    |       |     |                        |       |     |                        |       |     |       |       |
+| Fuel                                                                |     |                    |   733 |     |                        |     — |     |                        |     — |     |       |   733 |
+| Energy Purchases                                                    |     |                    |   192 |     |                        |   992 |     |                        |   658 |     |       | 1,842 |
+| Operation and maintenance                                           |     |                    |   826 |     |                        |   605 |     |                        |   705 |     |       | 2,136 |
+| Depreciation                                                        |     |                    |   696 |     |                        |   397 |     |                        |   156 |     |       | 1,249 |
+| Taxes, other than income                                            |     |                    |    93 |     |                        |   143 |     |                        |   156 |     |       |   392 |
+| Other (income) expense - net                                        |     |                    |   -12 |     |                        |   -39 |     |                        |   -19 |     |       |   -70 |

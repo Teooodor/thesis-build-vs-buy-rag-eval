@@ -1,0 +1,30 @@
+[Company: CBRE GROUP, INC. | Ticker: CBRE | Filing: 10-K]
+
+The following table summarizes the fair values assigned to the identified assets acquired and liabilities assumed at the acquisition date on January 16, 2025 (dollars in millions):
+
+| Assets Acquired:                            |     |   |       |
+|:--------------------------------------------|:----|:--|------:|
+| Current assets                              |     | $ |    98 |
+| Property, plant & equipment                 |     |   |    42 |
+| Intangible assets                           |     |   |   235 |
+| Goodwill                                    |     |   |   592 |
+| Right-of-use and other assets               |     |   |   694 |
+| Total assets acquired                       |     |   | 1,661 |
+| Liabilities Assumed:                        |     |   |       |
+| Current liabilities                         |     |   |   128 |
+| Operating lease and other liabilities       |     |   |   692 |
+| Total liabilities assumed                   |     |   |   820 |
+| Estimated Fair Value of Net Assets Acquired |     | $ |   841 |
+
+In connection with the Industrious acquisition, below is a summary of the value allocated to the intangible assets acquired (dollars in millions):
+
+| Asset Class                        |     | Amortization 
+ Period       |     | Amount Assigned at 
+ Acquisition Date   |     |
+|:-----------------------------------|:----|:-------------|:----|:-------------------|----:|
+| Customer relationships             |     | 8 years      |     | $                  |  78 |
+| Tradenames                         |     | 11-13years   |     |                    | 137 |
+| Management agreements              |     | 10 years     |     |                    |  20 |
+| Total identified intangible assets |     |              |     | $                  | 235 |
+
+The fair value of customer relationships and management agreements was determined using the Multi-Period Excess Earnings Method (MPEEM), a form of the Income Approach. The MPEEM is a specific application of the Discounted Cash Flow Method. The principle behind the MPEEM is that the value of an intangible asset is equal to the present value of the incremental cash flows attributable only to the subject intangible asset. This estimation used certain unobservable key inputs such as timing of projected cash flows, growth rates, expected contract renewal probabilities, discount rates, and the assessment of useful life.

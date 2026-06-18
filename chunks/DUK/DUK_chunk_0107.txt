@@ -1,0 +1,18 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+|                                |     |            |     |              |     |          |     | Owned MW |        |
+| Facility                       |     | Plant Type |     | Primary Fuel |     | Location |     | Capacity |        |
+| Duke Energy Florida            |     |            |     |              |     |          |     |          |        |
+| Hines CC                       |     | Fossil     |     | Gas/Oil      |     | FL       |     |          |  2,168 |
+| Citrus County CC               |     | Fossil     |     | Gas          |     | FL       |     |          |  1,854 |
+| Crystal River                  |     | Fossil     |     | Coal         |     | FL       |     |          |  1,442 |
+| Bartow CC                      |     | Fossil     |     | Gas/Oil      |     | FL       |     |          |  1,259 |
+| Intercession City CT           |     | Fossil     |     | Gas/Oil      |     | FL       |     |          |  1,126 |
+| Anclote                        |     | Fossil     |     | Gas          |     | FL       |     |          |  1,025 |
+| DeBary CT                      |     | Fossil     |     | Gas/Oil      |     | FL       |     |          |    661 |
+| Osprey CC                      |     | Fossil     |     | Gas/Oil      |     | FL       |     |          |    638 |
+| Tiger Bay CC                   |     | Fossil     |     | Gas/Oil      |     | FL       |     |          |    230 |
+| Bartow CT                      |     | Fossil     |     | Gas/Oil      |     | FL       |     |          |    212 |
+| Suwannee River CT              |     | Fossil     |     | Gas          |     | FL       |     |          |    194 |
+| Bayboro CT                     |     | Fossil     |     | Oil          |     | FL       |     |          |    139 |
+| University of Florida CoGen CT |     | Fossil     |     | Gas          |     | FL       |     |          |     50 |

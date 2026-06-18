@@ -1,0 +1,16 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+<div align='center'>125</div>
+
+{125}------------------------------------------------
+
+In general, the change in the fair value of the embedded derivatives will not directly correspond to the change in fair value of the hedging derivative assets. The derivatives are intended to hedge the index credits expected to be granted at the end of the current term. The options valued in the embedded derivatives represent the rights of the policyholder to receive index credits over the period indexed strategies are made available to the policyholder, which is typically longer than the current term of the options. From an economic basis, Athene believes it is suitable to hedge with options that align with the index terms of its indexed annuity products because policyholder accounts are credited with index performance at the end of each index term. However, because the value of an embedded derivative in an indexed annuity contract is longer-dated, there is a duration mismatch which may lead to differences in the recognition of income and expense for accounting purposes.
+
+A significant assumption in determining policy liabilities for indexed annuities is the vector of rates used to discount indexed strategy cash flows. The change in risk-free rates is expected to drive most of the movement in the discount rates between periods. Changes to credit spreads for a given credit rating, as well as any change to Athene’s credit rating requiring a revised level of nonperformance risk would also be factors in the changes to the discount rate. If the discount rates used to discount the indexed strategy cash flows were to fluctuate, there would be a resulting change in reserves for indexed annuities recorded through the consolidated statements of operations.
+
+As of December 31, 2025, Athene had embedded derivative liabilities classified as Level 3 in the fair value hierarchy of $14.7 billion. The increase (decrease) to the embedded derivatives on indexed annuity products from hypothetical changes in discount rates is summarized as follows:
+
+| (In millions)          |     | December 31, 2025 |      |
+|:-----------------------|:----|:------------------|-----:|
+| +100 bps discount rate |     | $                 | -714 |
+| –100 bps discount rate |     |                   |  783 |

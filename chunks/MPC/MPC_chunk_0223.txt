@@ -1,0 +1,18 @@
+[Company: Marathon Petroleum Corp | Ticker: MPC | Filing: 10-K]
+
+| (In millions)                         |     | As originally reported |       |     | Adjustments |     |     | As adjusted |       |
+|:--------------------------------------|:----|:-----------------------|------:|:----|:------------|----:|:----|:------------|------:|
+| Cash and cash equivalents             |     | $                      |    17 |     | $           |   — |     | $           |    17 |
+| Receivables                           |     |                        |    11 |     |             |   — |     |             |    11 |
+| Other current assets                  |     |                        |     1 |     |             |   — |     |             |     1 |
+| Property, plant and equipment         |     |                        | 1,182 |     |             | -13 |     |             | 1,169 |
+| Intangibles                           |     |                        |   951 |     |             |   — |     |             |   951 |
+| Other noncurrent assets               |     |                        |     2 |     |             |   — |     |             |     2 |
+| Total assets acquired                 |     |                        | 2,164 |     |             | -13 |     |             | 2,151 |
+| Liabilities assumed:                  |     |                        |       |     |             |     |     |             |       |
+| Accounts payable                      |     |                        |   105 |     |             |  10 |     |             |   115 |
+| Other current liabilities             |     |                        |     1 |     |             |   — |     |             |     1 |
+| Long-term operating lease liabilities |     |                        |     1 |     |             |   — |     |             |     1 |
+| Total liabilities assumed             |     |                        |   107 |     |             |  10 |     |             |   117 |
+| Total identifiable net assets         |     |                        | 2,057 |     |             | -23 |     |             | 2,034 |
+| Goodwill                              |     |                        |   356 |     |             |  23 |     |             |   379 |

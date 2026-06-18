@@ -1,0 +1,14 @@
+[Company: Uber Technologies, Inc | Ticker: UBER | Filing: 10-K]
+
+|                                                                             |     | Year Ended December 31, 2024 |         |     |          |        |     |         |        |     |       |         |
+|:----------------------------------------------------------------------------|:----|:-----------------------------|--------:|:----|:---------|-------:|:----|:--------|-------:|:----|:------|--------:|
+|                                                                             |     | Mobility                     |         |     | Delivery |        |     | Freight |        |     | Total |         |
+| Revenue                                                                     |     | $                            |  25,087 |     | $        | 13,750 |     | $       |  5,141 |     | $     |  43,978 |
+| Platform Participant direct transaction costs(1)                            |     |                              |  -6,884 |     |          | -5,591 |     |         | -4,652 |     |       | -17,127 |
+| Other(2)                                                                    |     |                              | -11,706 |     |          | -5,688 |     |         |   -563 |     |       | -17,957 |
+| Segment Adjusted EBITDA                                                     |     | $                            |   6,497 |     | $        |  2,471 |     | $       |    -74 |     |       |   8,894 |
+| Reconciling items:                                                          |     |                              |         |     |          |        |     |         |        |     |       |         |
+| Corporate G&A and Platform R&D(3)                                           |     |                              |         |     |          |        |     |         |        |     |       |  -2,410 |
+| Depreciation and amortization                                               |     |                              |         |     |          |        |     |         |        |     |       |    -711 |
+| Stock-based compensation expense                                            |     |                              |         |     |          |        |     |         |        |     |       |  -1,796 |
+| Legal, non-income tax, and regulatory reserve changes and settlements(4)    |     |                              |         |     |          |        |     |         |        |     |       |  -1,123 |

@@ -1,0 +1,15 @@
+[Company: SYNOPSYS INC | Ticker: SNPS | Filing: 10-K]
+
+We generate revenue from the licensing of our EDA software, IP products and S&A software solutions, as well as sale of hardware products, and maintenance and services. The various types are set forth below.
+
+Electronic Design Automation
+
+Software license revenue consists of fees associated with the licensing of our software and Ansys semiconductor products primarily through Technology Subscription License (TSL) contracts. TSLs are time-based licenses for a finite term and generally provide the customer with limited rights to receive, or to exchange certain quantities of licensed software for, unspecified future technology. The majority of our arrangements are TSLs due to the nature of our business and customer requirements. In addition to the licenses, the arrangements also include: post-contract customer support, which includes providing frequent updates and upgrades to maintain the utility of the software due to rapid changes in technology; other intertwined services such as multiple copies of the tools; assisting our customers in applying our technology in the customers' development environment; and rights to remix licenses for other licenses. Payments are generally received in equal or near equal installments over the term of the arrangement. We have concluded that our software licenses in TSL contracts are not distinct from our obligation to provide unspecified software updates to the licensed software throughout the license term. Such updates represent inputs to a single, combined performance obligation, commencing upon the later of the arrangement effective date or transfer of control to the software license. Remix rights are not an additional promised good or service in the contract, and where unspecified additional software product rights are part of the contract with the customer, such rights are accounted for as part of the single performance obligation that includes the licenses, updates, and technical support because such rights are provided for the same period of time and have the same pattern of transfer to the customer over the duration of the subscription term.
+
+Design IP Products
+
+We generally license IP under nonexclusive license agreements that provide usage rights for specific applications. Additionally, for certain IP license agreements, royalties are collected as customers sell their own products that incorporate our IP. These arrangements generally have two distinct performance obligations that consist of transferring the licensed IP and the post contract support service. Support services consist of a stand-ready
+
+<div align='center'>68</div>
+
+{71}------------------------------------------------

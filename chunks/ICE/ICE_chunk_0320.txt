@@ -1,0 +1,16 @@
+[Company: Intercontinental Exchange, Inc. | Ticker: ICE | Filing: 10-K]
+
+As of December 31, 2024, our cash and invested margin deposits were as follows (in millions):
+
+|                                            |     | ICE ClearEurope |        |     | ICE Clear 
+ Credit    |        |     | ICE Clear U.S. |       |     | ICE NGX |       |     | Other ICE Clearing Houses |   |     | Total |        |
+|:-------------------------------------------|:----|:----------------|-------:|:----|:----------|-------:|:----|:---------------|------:|:----|:--------|------:|:----|:--------------------------|--:|:----|:------|-------:|
+| Original margin                            |     | $               | 45,427 |     | $         | 23,843 |     | $              | 7,069 |     | $       |     — |     | $                         | 4 |     | $     | 76,343 |
+| Unsettled variation margin, net            |     |                 |      — |     |           |      — |     |                |     — |     |         |   934 |     |                           | — |     |       |    934 |
+| Guaranty fund                              |     |                 |  2,353 |     |           |  3,312 |     |                |   660 |     |         |     — |     |                           | 5 |     |       |  6,330 |
+| Delivery contracts receivable/payable, net |     |                 |      — |     |           |      — |     |                |     — |     |         |   705 |     |                           | — |     |       |    705 |
+| Total                                      |     | $               | 47,780 |     | $         | 27,155 |     | $              | 7,729 |     | $       | 1,639 |     | $                         | 9 |     | $     | 84,312 |
+
+<div align='center'>131</div>
+
+{133}------------------------------------------------

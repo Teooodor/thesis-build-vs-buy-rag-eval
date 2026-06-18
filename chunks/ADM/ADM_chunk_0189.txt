@@ -1,0 +1,23 @@
+[Company: Archer-Daniels-Midland Co | Ticker: ADM | Filing: 10-K]
+
+|                                                             |     |   | December 31, 2025 |     |   | December 31, 2024 |
+|:------------------------------------------------------------|:----|:--|------------------:|:----|:--|------------------:|
+| Deferred tax liabilities                                    |     |   |                   |     |   |                   |
+| Property, plant, and equipment                              |     | $ |               758 |     | $ |               808 |
+| Intangibles                                                 |     |   |               330 |     |   |               343 |
+| Right of use assets                                         |     |   |               313 |     |   |               317 |
+| Equity in earnings of affiliates                            |     |   |               195 |     |   |               236 |
+| Debt exchange                                               |     |   |                47 |     |   |                49 |
+| Reserves and other accruals                                 |     |   |                28 |     |   |               133 |
+| Other                                                       |     |   |                36 |     |   |                30 |
+|                                                             |     | $ |             1,707 |     | $ |             1,916 |
+| Deferred tax assets                                         |     |   |                   |     |   |                   |
+| Pension and postretirement benefits                         |     | $ |                85 |     | $ |                95 |
+| Inventories                                                 |     |   |                12 |     |   |                12 |
+| Lease liabilities                                           |     |   |               320 |     |   |               323 |
+| Stock compensation                                          |     |   |                22 |     |   |                36 |
+| Foreign tax loss carryforwards                              |     |   |               503 |     |   |               386 |
+| Foreign capital loss carryforwards                          |     |   |                45 |     |   |                41 |
+| State tax attributes                                        |     |   |                32 |     |   |                23 |
+| US carryforwards                                            |     |   |               113 |     |   |               196 |
+| Other                                                       |     |   |                81 |     |   |               111 |

@@ -1,0 +1,16 @@
+[Company: Apollo Global Management, Inc. | Ticker: APO | Filing: 10-K]
+
+The following table summarizes the securities pledged as collateral for repurchase agreements:
+
+|                                                      |     |                | December 31, 2025 |     |            |       |     |                | December 31, 2024 |     |            |       |
+|:-----------------------------------------------------|:----|:---------------|------------------:|:----|:-----------|------:|:----|:---------------|------------------:|:----|:-----------|------:|
+| (In millions)                                        |     | Amortized Cost |                   |     | Fair Value |       |     | Amortized Cost |                   |     | Fair Value |       |
+| AFS securities                                       |     |                |                   |     |            |       |     |                |                   |     |            |       |
+| U.S. government and agencies                         |     | $              |             2,780 |     | $          | 2,787 |     | $              |             3,253 |     | $          | 2,693 |
+| Foreign governments                                  |     |                |               241 |     |            |   185 |     |                |               159 |     |            |   107 |
+| Corporate                                            |     |                |             2,022 |     |            | 1,785 |     |                |             1,877 |     |            | 1,573 |
+| CLO                                                  |     |                |               611 |     |            |   608 |     |                |               587 |     |            |   588 |
+| ABS                                                  |     |                |               584 |     |            |   568 |     |                |               596 |     |            |   552 |
+| CMBS                                                 |     |                |               197 |     |            |   198 |     |                |                 — |     |            |     — |
+| RMBS                                                 |     |                |                93 |     |            |    94 |     |                |               369 |     |            |   365 |
+| Total securities pledged under repurchase agreements |     | $              |             6,528 |     | $          | 6,225 |     | $              |             6,841 |     | $          | 5,878 |

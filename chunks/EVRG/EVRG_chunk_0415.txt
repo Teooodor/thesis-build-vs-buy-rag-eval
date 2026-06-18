@@ -1,0 +1,25 @@
+[Company: Evergy, Inc. | Ticker: EVRG | Filing: 10-K]
+
+The Evergy Companies offset fair value amounts recognized for derivative instruments under master netting arrangements, which include rights to reclaim cash collateral (a receivable), or the obligation to return cash collateral (a payable).
+
+The gross notional contract amount by commodity type for non-hedging derivative instruments is summarized in the following table.
+
+|                         |     |                                 |     | December 31 |      |     |      |       |
+| Non-hedging derivatives |     | Notional volume unit of measure |     |        2025 |      |     | 2024 |       |
+| Evergy                  |     |                                 |     |   -millions |      |     |      |       |
+| Commodity contracts     |     |                                 |     |             |      |     |      |       |
+| Power                   |     | MWhs                            |     |             | 63.0 |     |      |  51.3 |
+| Natural gas             |     | MMBtu                           |     |             | 54.6 |     |      | 598.7 |
+| Evergy Kansas Central   |     |                                 |     |             |      |     |      |       |
+| Commodity contracts     |     |                                 |     |             |      |     |      |       |
+| Power                   |     | MWhs                            |     |             | 41.0 |     |      |  31.3 |
+| Natural gas             |     | MMBtu                           |     |             | 54.6 |     |      | 598.7 |
+| Evergy Metro            |     |                                 |     |             |      |     |      |       |
+| Commodity contracts     |     |                                 |     |             |      |     |      |       |
+| Power                   |     | MWhs                            |     |             | 16.5 |     |      |  15.3 |
+
+<div align='center'>135</div>
+
+{137}------------------------------------------------
+
+The fair values of Evergy's open non-hedging derivative positions and balance sheet classifications are summarized in the following tables. The fair values below are gross values before netting agreements and netting of cash collateral.

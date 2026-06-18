@@ -1,0 +1,22 @@
+[Company: PINNACLE WEST CAPITAL CORP | Ticker: PNW | Filing: 10-K]
+
+| Name                         |     | No. of 
+  Units |     | %         
+ Owned (a) |      |   |     | Principal 
+ Fuels     
+ Used      |     | Primary        
+ Dispatch       
+ Type           |     | Owned    
+ Capacity 
+ (MW)     |       |
+| Nuclear:                     |     |        |     |           |      |   |     |           |     |                |     |          |       |
+| Palo Verde (b)               |     |      3 |     |           | 29.1 | % |     | Uranium   |     | Base Load      |     |          | 1,146 |
+| Total Nuclear                |     |        |     |           |      |   |     |           |     |                |     |          | 1,146 |
+| Steam:                       |     |        |     |           |      |   |     |           |     |                |     |          |       |
+| Four Corners 4, 5 (c)        |     |      2 |     |           |   63 | % |     | Coal      |     | Base Load      |     |          |   970 |
+| Total Steam                  |     |        |     |           |      |   |     |           |     |                |     |          |   970 |
+| Combined Cycle:              |     |        |     |           |      |   |     |           |     |                |     |          |       |
+| Redhawk                      |     |      2 |     |           |      |   |     | Gas       |     | Load Following |     |          | 1,140 |
+| West Phoenix                 |     |      5 |     |           |      |   |     | Gas       |     | Load Following |     |          |   874 |
+| Total Combined Cycle         |     |        |     |           |      |   |     |           |     |                |     |          | 2,014 |
+| Combustion Turbine:          |     |        |     |           |      |   |     |           |     |                |     |          |       |

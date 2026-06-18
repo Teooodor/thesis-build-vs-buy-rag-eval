@@ -1,0 +1,24 @@
+[Company: PAYCHEX INC | Ticker: PAYX | Filing: 10-K]
+
+<div align='center'>61</div>
+
+{64}------------------------------------------------
+
+Other information pertaining to performance-based RSUs and RSAs is as follows:
+
+| In millions, except per share amounts                                 |     | Year ended May 31, 
+ 2025               |     |        |     | 2024 |     |        |     | 2023 |     |        |
+|:----------------------------------------------------------------------|:----|:-------------------|:----|-------:|:----|:-----|:----|-------:|:----|:-----|:----|-------:|
+| Weighted-average grant-date fair value per share of RSUs/RSAs granted |     | $                  |     | 125.17 |     | $    |     | 114.23 |     | $    |     | 108.31 |
+| Total fair value of RSUs/RSAs vested                                  |     | $                  |     |   14.6 |     | $    |     |    0.4 |     | $    |     |   13.1 |
+
+Monte Carlo simulation fair value assumptions:The fair value of performance-based RSUs, that include a market condition, was estimated at the date of grant using a Monte Carlo simulation.The weighted-average assumptions used for valuation are as follows:
+
+|                             |     | Year ended May 31, |     | 2025 |     |      |     |   |
+|:----------------------------|:----|:-------------------|:----|:-----|:----|-----:|:----|:--|
+| Risk-free interest rate     |     |                    |     |      |     |  4.2 |     | % |
+| Dividend yield              |     |                    |     |      |     |  3.3 |     | % |
+| Volatility factor           |     |                    |     |      |     | 0.24 |     |   |
+| Measurement period in years |     |                    |     |      |     |  2.9 |     |   |
+
+Risk-free interest rates are yields based on the U.S. Treasury Constant Maturity Treasury Yield Curve as of the grant date, based on the award measurement period. The estimated volatility factor is estimated based on historical volatility, using stock prices over a period equal to the measurement period. The measurement period is based on the remaining term from the date of grant to the end of the performance period.

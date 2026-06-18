@@ -1,0 +1,14 @@
+[Company: EPAM Systems, Inc. | Ticker: EPAM | Filing: 10-K]
+
+|                                                               |     | As of December 31, 2024 |        |     |         |   |     |         |        |     |         |        |
+|:--------------------------------------------------------------|:----|:------------------------|-------:|:----|:--------|:--|:----|:--------|-------:|:----|:--------|-------:|
+|                                                               |     | Balance                 |        |     | Level 1 |   |     | Level 2 |        |     | Level 3 |        |
+| Foreign exchange derivative liabilities                       |     | $                       | 14,650 |     | $       | — |     | $       | 14,650 |     | $       |      — |
+| Contingent consideration                                      |     |                         | 32,978 |     |         | — |     |         |      — |     |         | 32,978 |
+| Total liabilities measured at fair value on a recurring basis |     | $                       | 47,628 |     | $       | — |     | $       | 14,650 |     | $       | 32,978 |
+
+The foreign exchange derivatives are valued using pricing models and discounted cash flow methodologies based on observable foreign exchange data at the measurement date. See Note 6 “Derivative Financial Instruments” for additional information regarding derivative financial instruments.
+
+<div align='center'>F-21</div>
+
+{72}------------------------------------------------

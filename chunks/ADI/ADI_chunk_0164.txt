@@ -1,0 +1,13 @@
+[Company: ANALOG DEVICES INC | Ticker: ADI | Filing: 10-K]
+
+r. Stock-Based Compensation
+
+Stock-based compensation is measured at the grant date based on the grant-date fair value of the awards ultimately expected to vest and is recognized as an expense on a straight-line basis over the vesting period, which is generally four yearsfor stock options and restricted stock units, or in annual installments of 25% on each of the first, second, third and fourth anniversaries of the date of grant. Restricted stock units with service and performance or market conditions generally vest in oneinstallment on the third anniversary of the date of grant. The maximum contractual term of all stock options is ten years.
+
+Determining the amount of stock-based compensation expense to be recorded requires the Company to develop estimates used in calculating the grant-date fair value of awards. These estimates may be based on different valuation models depending upon the type of award and may include assumptions, such as expected volatility, expected term, risk-free interest rate, expected dividend yield, forfeiture rate and others. The Company uses the Black-Scholes valuation model to calculate the grant-date fair value of stock option awards. The grant-date fair value of restricted stock units with a service condition and restricted stock units with both service and performance conditions is calculated using the value of the Company’s common stock on the date of grant, reduced by the present value of dividends expected to be paid on the Company’s common stock prior to vesting. For restricted stock units with both service and performance conditions, this grant-date fair value is also impacted by the number of units that are expected to vest during the performance period and is adjusted through the related stock-based compensation expense at each reporting period based on the probability of achievement of that performance condition. If the Company determines that an award is unlikely to vest, any previously recorded stock-based compensation expense is reversed in the period of that determination. The grant date fair value of restricted stock units and performance-based stock options with both service and market conditions is calculated using the Monte Carlo simulation model to estimate the probability of satisfying the performance condition stipulated in the award grant, including the possibility that the market condition may not be satisfied.
+
+<div align='center'>62</div>
+
+{64}------------------------------------------------
+
+#### ANALOG DEVICES, INC.

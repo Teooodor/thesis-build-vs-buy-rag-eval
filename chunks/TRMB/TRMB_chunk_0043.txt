@@ -1,0 +1,13 @@
+[Company: TRIMBLE INC. | Ticker: TRMB | Filing: 10-K]
+
+• Any failure by our personnel, contractors, or partners to adhere to our AI policies, or otherwise use AI in an inappropriate manner, could result in violations of confidentiality obligations and laws or regulations, jeopardize our IP rights, expose us to data privacy risks, or expose our products or business systems to defects and malware.
+
+If we fail to navigate these challenges effectively, we could suffer reputational, technical, or competitive harm and our business and results of operations could be negatively affected.
+
+Some of our products rely on third-party technologies including open-source software, which could result in product incompatibilities or harm availability of our products and services
+
+We license software, technologies, and intellectual property underlying some of our software from third parties. The third-party licenses we rely upon may not continue to be available to us on commercially reasonable terms, or at all, and the software and technologies may not be appropriately supported, maintained, or enhanced by the licensors, resulting in development delays. Some software licenses are subject to annual renewals at the discretion of the licensors. In some cases, if we were to breach a provision of these license agreements, the licensor could terminate the agreement immediately. To the extent that the licensed software or technology is embedded in our products, the loss of licenses or a substantial increase in the cost of the license for, or the lack of support and maintenance of, such third-party software or technology could result in increased costs, delays in software releases or updates, or suspension of sales, until such issues have been resolved.
+
+We also incorporate open-source software into our products. Although we monitor our use of open-source software, the terms of many open-source licenses have not been interpreted by U.S. courts, and there is a risk that such licenses could be construed in a manner that could impose unanticipated conditions or restrictions on our ability to market or sell our products or to develop new products. In such event, we could be required to seek licenses from third parties in order to continue offering our products, to disclose and offer royalty-free licenses in connection with our own source code, to re-engineer our products, or to discontinue the sale of our products in the event re-engineering cannot be accomplished on a timely basis, any of which could adversely affect our business, financial condition, and results of operations.
+
+We are dependent on proprietary technology, which could result in litigation that could divert significant valuable resources

@@ -1,0 +1,16 @@
+[Company: GARMIN LTD | Ticker: GRMN | Filing: 10-K]
+
+{58}------------------------------------------------
+
+Property and Equipment
+
+Property and equipment is recorded at cost and typically depreciated using the straight-line method.The components of property and equipment were as follows and are generally depreciated over the following estimated useful lives:
+
+|                                   |     |                | Estimated Useful Life |   | December 27, 2025 |   |     |   | December 28, 2024 |   |
+|:----------------------------------|:----|:---------------|:----------------------|:--|------------------:|:--|:----|:--|------------------:|:--|
+| Land                              |     |                |                       | $ |           191,901 |   |     | $ |           184,884 |   |
+| Building and improvements         |     | 15 to 50 years |                       |   |         1,110,125 |   |     |   |           982,494 |   |
+| Machinery, equipment and software |     | 3 to 10 years  |                       |   |         1,365,572 |   |     |   |         1,208,662 |   |
+| Total, at cost                    |     |                |                       |   |         2,667,598 |   |     |   |         2,376,040 |   |
+| Accumulated depreciation          |     |                |                       |   |        (1,292,250 | ) |     |   |        (1,139,156 | ) |
+| Property and equipment, net       |     |                |                       | $ |         1,375,348 |   |     | $ |         1,236,884 |   |

@@ -1,0 +1,20 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+• Free-Standing Derivatives: Our free-standing derivatives primarily consist of our customer accommodation derivatives and other economic hedges. The customer accommodation derivatives and the related offsetting contracts are mainly interest rate, commodity and foreign currency contracts. The other free-standing derivatives are primarily used to economically hedge the risk of changes in the fair value of our commercial mortgage loan origination and purchase commitments as well as other interests held. Changes in the fair value of free-standing derivatives are recorded in earnings as a component of other non-interest income.
+
+| 207 |     | Capital One Financial Corporation (COF) |
+
+{208}------------------------------------------------
+
+### CAPITAL ONE FINANCIAL CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+Derivatives Counterparty Credit Risk
+
+Counterparty Types
+
+Derivative instruments contain an element of credit risk that stems from the potential failure of a counterparty to perform according to the terms of the contract, including making payments due upon maturity of certain derivative instruments. We execute our derivative contracts primarily in OTC markets. We also execute interest rate and commodity futures in the exchange-traded derivative markets. Our OTC derivatives consist of both trades cleared through central counterparty clearinghouses (“CCPs”) and uncleared bilateral contracts. The Chicago Mercantile Exchange (“CME”), the Intercontinental Exchange (“ICE”) and the LCH Group (“LCH”) are our CCPs for our centrally cleared contracts. In our uncleared bilateral contracts, we enter into agreements directly with our derivative counterparties.
+
+Counterparty Credit Risk Management
+
+We manage the counterparty credit risk associated with derivative instruments by entering into legally enforceable master netting agreements, where applicable, and exchanging collateral with our counterparties, typically in the form of cash or high-quality liquid securities. We exchange collateral in two primary forms: variation margin, which accounts for changes in market value due to daily market movements, and initial margin, which offsets the potential future exposure of a derivative. We exchange variation margin and initial margin on bilateral derivatives in scope for uncleared margin rules.

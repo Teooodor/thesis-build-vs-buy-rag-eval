@@ -1,0 +1,36 @@
+[Company: HUNT J B TRANSPORT SERVICES INC | Ticker: JBHT | Filing: 10-K]
+
+Our business could be materially impacted if and to the extent that we are unable to succeed in addressing any of these risks or other problems encountered in connection with an acquisition or business combination, many of which cannot be presently identified.
+
+ITEM 1B. UNRESOLVED STAFF COMMENTS
+
+None.
+
+ITEM 1C. CYBERSECURITY
+
+IT Risk Management
+
+The Company maintains an information technology (IT) risk identification process that encompasses risks associated with enterprise solutions and products and services provided by third-party service providers. Cybersecurity risks are considered a subcategory of IT risks and are therefore part of this process. The Company maintains a risk register to document and track IT risks, including factors such as:
+
+| ● | Categories (including but not limited to cybersecurity, data privacy, governance, application development, and AI) |
+
+<div align='center'>12</div>
+
+{14}------------------------------------------------
+
+| ● | Likelihood and impact                   |
+| ● | Initial risk score                      |
+| ● | Mitigating controls and/or remediations |
+| ● | Residual risk score                     |
+| ● | Plan for remediation                    |
+| ● | Risk stage                              |
+| ● | Reviewers/owners                        |
+| ● | Approvals/exceptions                    |
+
+Cybersecurity Operations and Incident Response Capabilities
+
+The Company maintains a Cybersecurity Operations Center (CSOC) comprised of in-house employees, contracted personnel, and other . Our CSOC provides constant monitoring, assessment, and defense of all enterprise information systems (including web sites, applications, databases, servers, clients, and data centers) as well as service provider connections and provides incident reporting as needed.
+
+The Company also maintains a Security Incident Response Team (SIRT) that responds to high-risk security incidents on a 24-hour basis. Members of this team include representatives of our CSOC and Networking Operations Center, as well as cloud/server engineering, network engineering, enterprise data, identity and access management, GRC, end-user computing, application development, and IT leadership teams.
+
+Assessments and Audits

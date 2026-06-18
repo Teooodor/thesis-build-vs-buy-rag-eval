@@ -1,0 +1,28 @@
+[Company: MORGAN STANLEY | Ticker: MS | Filing: 10-K]
+
+Lease Liabilities
+
+| $ in millions                      
+ 2025                               |     | At                
+ December 31, 2025 |        |     | At                
+ December 31, 2024 |    772 |
+|:-----------------------------------|:----|:------------------|-------:|:----|:------------------|-------:|
+| 2026                               |     | $                 |    819 |     |                   |    790 |
+| 2027                               |     |                   |    853 |     |                   |    736 |
+| 2028                               |     |                   |    751 |     |                   |    716 |
+| 2029                               |     |                   |    664 |     |                   |    562 |
+| 2030                               |     |                   |    612 |     |                   |    482 |
+| Thereafter                         |     |                   |  2,337 |     |                   |  1,923 |
+| Total undiscounted cash flows      |     | $                 |  6,036 |     | $                 |  5,981 |
+| Imputed interest                   |     |                   | -1,040 |     |                   | -1,044 |
+| Amount on balance sheet            |     | $                 |  4,996 |     | $                 |  4,937 |
+| Committed leases not yet commenced |     | $                 |    163 |     | $                 |     63 |
+
+Lease Costs
+
+|                       | $ in millions |   |  2025 |     |   |  2024 |     |   |  2023 |
+|:----------------------|:--------------|:--|------:|:----|:--|------:|:----|:--|------:|
+| Fixed costs           |               | $ |   831 |     | $ |   917 |     | $ |   938 |
+| Variable costs1       |               |   |   171 |     |   |   181 |     |   |   206 |
+| Less: Sublease income |               |   |    -2 |     |   |    -6 |     |   |   -10 |
+| Total lease cost, net |               | $ | 1,000 |     | $ | 1,092 |     | $ | 1,134 |

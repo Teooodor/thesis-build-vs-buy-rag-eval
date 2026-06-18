@@ -1,0 +1,20 @@
+[Company: ANALOG DEVICES INC | Ticker: ADI | Filing: 10-K]
+
+| Deferred tax assets:                   |     | 2025 |            |     | 2024 |            |
+|:---------------------------------------|:----|:-----|-----------:|:----|:-----|-----------:|
+| Inventory reserves                     |     | $    |     35,338 |     | $    |     29,139 |
+| Reserves for compensation and benefits |     |      |     56,983 |     |      |     48,801 |
+| Tax credit carryovers                  |     |      |    241,678 |     |      |    318,469 |
+| Stock-based compensation               |     |      |     23,812 |     |      |     22,290 |
+| Net operating losses                   |     |      |     33,461 |     |      |     41,340 |
+| Intangible assets                      |     |      |  1,684,244 |     |      |  1,871,218 |
+| Lease liability                        |     |      |     71,335 |     |      |     74,715 |
+| Capitalization of R&D expenses (1)     |     |      |    804,017 |     |      |    624,682 |
+| Other                                  |     |      |     68,118 |     |      |     71,049 |
+| Total gross deferred tax assets        |     |      |  3,018,986 |     |      |  3,101,703 |
+| Valuation allowance                    |     |      |   -263,875 |     |      |   -343,079 |
+| Total deferred tax assets              |     |      |  2,755,111 |     |      |  2,758,624 |
+| Deferred tax liabilities:              |     |      |            |     |      |            |
+| Depreciation                           |     |      |   -142,031 |     |      |   -139,556 |
+| Deferred GILTI tax liabilities (2)     |     |      | -2,272,775 |     |      | -2,442,068 |
+| Right of use asset                     |     |      |    -50,965 |     |      |    -53,303 |

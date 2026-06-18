@@ -1,0 +1,16 @@
+[Company: STRYKER CORP | Ticker: SYK | Filing: 10-K]
+
+|                                                   | Gross ProfitPercent Net Sales |
+| 2023                                              | 63.7%                         |
+| Sales pricing                                     | 40 bps                        |
+| Volume and mix                                    | 60 bps                        |
+| Manufacturing and supply chain costs              | (40) bps                      |
+| Inventory stepped up to fair value                | (20) bps                      |
+| Structural optimization and other special charges | (20) bps                      |
+| 2024                                              | 63.9%                         |
+| Sales pricing                                     | 10 bps                        |
+| Volume and mix                                    | 70 bps                        |
+| Manufacturing and supply chain costs              | 0 bps                         |
+| Inventory stepped up to fair value                | (60) bps                      |
+| Structural optimization and other special charges | (10) bps                      |
+| 2025                                              | 64.0%                         |

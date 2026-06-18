@@ -1,0 +1,28 @@
+[Company: XCEL ENERGY INC | Ticker: XEL | Filing: 10-K]
+
+Components of net deferred tax liability as of Dec. 31:
+
+| (Millions of Dollars)                              
+ Deferred tax liabilities:                          |     | 2025 |       |     | 2024(a) |       |
+|:---------------------------------------------------|:----|:-----|------:|:----|:--------|------:|
+| Differences between book and tax bases of property |     | $    | 7,587 |     | $       | 7,008 |
+| Regulatory assets                                  |     |      |   500 |     |         |   559 |
+| Operating lease assets                             |     |      |   232 |     |         |   282 |
+| Pension expense                                    |     |      |   171 |     |         |   155 |
+| Other                                              |     |      |    98 |     |         |    93 |
+| Total deferred tax liabilities                     |     | $    | 8,588 |     | $       | 8,097 |
+| Deferred tax assets:                               |     |      |       |     |         |       |
+| Tax credit carryforward                            |     | $    | 1,546 |     | $       | 1,589 |
+| Regulatory liabilities                             |     |      |   663 |     |         |   744 |
+| Operating lease liabilities                        |     |      |   231 |     |         |   282 |
+| Other employee benefits                            |     |      |   116 |     |         |   102 |
+| Deferred ITCs                                      |     |      |    10 |     |         |    11 |
+| NOL carryforward                                   |     |      |     1 |     |         |     1 |
+| NOL and tax credit valuation allowances            |     |      |   -74 |     |         |   -73 |
+| Other                                              |     |      |    91 |     |         |   122 |
+| Total deferred tax assets                          |     |      | 2,584 |     |         | 2,778 |
+| Net deferred tax liability                         |     | $    | 6,004 |     | $       | 5,319 |
+
+(a) Prior periods have been reclassified to conform to current year presentation.
+
+Cash received (paid) for income taxes for the years ended Dec. 31:

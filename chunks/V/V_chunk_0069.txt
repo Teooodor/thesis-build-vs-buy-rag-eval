@@ -1,0 +1,16 @@
+[Company: VISA INC. | Ticker: V | Filing: 10-K]
+
+Our indemnification obligation to fund settlement losses of our clients exposes us to significant risk of loss and may reduce our liquidity.
+
+We indemnify issuers and acquirers for settlement losses they may suffer due to the failure of another issuer or acquirer to honor its settlement obligations in accordance with the Visa operating rules. This indemnification creates settlement risk for us due to the timing difference between the date of a payment transaction and the date of subsequent settlement. Our indemnification exposure is generally limited to the amount of unsettled Visa card payment transactions at any point in time and any subsequent amounts that may fall due to adjustments for previously processed transactions. In addition, changes in the credit standing of our clients or concurrent settlement failures or insolvencies involving more than one of our largest clients, several of our smaller clients, significant sponsor banks through which non-financial institutions participate in the Visa network, or systemic operational
+
+<div align='center'>31</div>
+
+{31}------------------------------------------------
+
+Table of Contents
+
+failures could expose us to liquidity risk, and negatively impact our financial position. In certain instances, we may indemnify issuers or acquirers in situations in which a transaction is not processed by our system. Even if we have sufficient liquidity to cover a settlement failure or insolvency, we may be unable to recover the amount of such payment. This could expose us to significant losses and harm our business. See Note 12—Settlement Guarantee Management to our consolidated financial statements included in Item 8 of this report.
+
+#### Technology and Cybersecurity Risks
+Failure to anticipate, adapt to, or keep pace with, new technologies in the payments industry could harm our business and impact future growth.

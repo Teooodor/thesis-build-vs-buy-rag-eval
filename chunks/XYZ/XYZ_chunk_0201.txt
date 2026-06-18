@@ -1,0 +1,13 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+| Other financing activities                                                                       |     |                         |    -35,330 |     |      |    -18,473 |     |      |    -36,817 |
+| Change in customer funds, restricted from use in the Company's operations                        |     |                         |    588,952 |     |      |  1,012,442 |     |      |     -9,894 |
+| Net cash provided by (used in) financing activities                                              |     |                         |   -613,099 |     |      |  1,952,662 |     |      |   -240,137 |
+| Effect of foreign exchange rate on cash and cash equivalents                                     |     |                         |     86,081 |     |      |    -88,539 |     |      |     29,156 |
+| Net increase (decrease) in cash, cash equivalents, restricted cash, and customer funds           |     |                         |   -749,236 |     |      |  4,221,425 |     |      |    573,181 |
+| Cash, cash equivalents, restricted cash, and customer funds, beginning of the period             |     |                         | 13,230,512 |     |      |  9,009,087 |     |      |  8,435,906 |
+| Cash, cash equivalents, restricted cash, and customer funds, end of the period                   |     | $                       | 12,481,276 |     | $    | 13,230,512 |     | $    |  9,009,087 |
+| Reconciliation of cash, cash equivalents, restricted cash, and customer funds:                   |     |                         |            |     |      |            |     |      |            |
+| Cash and cash equivalents                                                                        |     | $                       |  6,564,092 |     | $    |  8,075,247 |     | $    |  4,996,465 |
+| Short-term restricted cash                                                                       |     |                         |  1,071,574 |     |      |    902,478 |     |      |    770,380 |
+| Long-term restricted cash                                                                        |     |                         |     73,786 |     |      |     69,915 |     |      |     71,812 |

@@ -1,0 +1,24 @@
+[Company: EXELON CORP | Ticker: EXC | Filing: 10-K]
+
+__________
+
+(a) Reflects delivery volumes from customers purchasing electricity directly from PECO and customers purchasing electricity from a competitive electric generation supplier as all customers are assessed distribution charges.
+
+(b) Reflects the change in delivery volumes assuming normalized weather based on the historical 30-year average.
+
+| Natural Gas Deliveries to Customers (in mmcf) |     | 2025 |        |     | 2024 |        |     | % Change |       |   |     | Weather - Normal % Change(b) |      |   |
+| Residential                                   |     |      | 43,189 |     |      | 38,328 |     |          |  12.7 | % |     |                              |  1.6 | % |
+| Small commercial & industrial                 |     |      | 23,709 |     |      | 21,906 |     |          |   8.2 | % |     |                              |  0.6 | % |
+| Large commercial & industrial                 |     |      |     15 |     |      |     17 |     |          | -11.8 | % |     |                              | -2.2 | % |
+| Transportation                                |     |      | 24,204 |     |      | 23,357 |     |          |   3.6 | % |     |                              |  0.7 | % |
+| Total natural gas deliveries(a)               |     |      | 91,117 |     |      | 83,608 |     |          |   9.0 | % |     |                              |  1.1 | % |
+
+|                                 |     | At December 31, |         |     |      |         |
+| Number of Natural Gas Customers |     |            2025 |         |     | 2024 |         |
+| Residential                     |     |                 | 510,959 |     |      | 508,224 |
+| Small commercial & industrial   |     |                 |  44,698 |     |      |  44,846 |
+| Large commercial & industrial   |     |                 |       7 |     |      |       7 |
+| Transportation                  |     |                 |     617 |     |      |     644 |
+| Total                           |     |                 | 556,281 |     |      | 553,721 |
+
+__________

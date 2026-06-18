@@ -1,0 +1,9 @@
+[Company: LOCKHEED MARTIN CORP | Ticker: LMT | Filing: 10-K]
+
+We utilized an expected long-term rate of return on plan assets of 6.50% at both December 31, 2025 and December 31, 2024. The long-term rate of return assumption represents the expected long-term rate of return on the funds invested or to be invested, to provide for the benefits included in the benefit obligations. This assumption is based on several factors including historical market index returns, the anticipated long-term allocation of plan assets, the historical return data for the trust funds, plan expenses and the potential to outperform market index returns. The difference between the expected and actual return affects both the funded status and the calculation of subsequent period FAS pension expense, where a market-related value of plan assets is determined using asset gains or losses over the prior three-year period. Although the actual return in any specific year likely will differ from the assumption, the average expected return over a long-term future horizon should be approximately equal to the assumption. Any variance in a particular year should not, by itself, suggest that the assumption should be changed. Patterns of variances are reviewed over time, and then combined with expectations for the future. As a result, changes in this assumption are less frequent than changes in the discount rate.
+
+<div align='center'>46</div>
+
+{46}------------------------------------------------
+
+Cumulative net gains and losses are amortized to expense using the corridor method, where they are recognized to the extent they exceed 10% of the greater of market-related value of plan assets or projected benefit obligations, over an average period of approximately twenty years.

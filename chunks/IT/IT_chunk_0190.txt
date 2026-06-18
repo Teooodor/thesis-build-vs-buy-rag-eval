@@ -1,0 +1,32 @@
+[Company: GARTNER INC | Ticker: IT | Filing: 10-K]
+
+#### Note 13 — Derivatives and Hedging
+The Company enters into a limited number of derivative contracts to mitigate the cash flow risk associated with changes in interest rates on variable-rate debt and changes in foreign exchange rates on forecasted foreign currency transactions. The Company accounts for its outstanding derivative contracts in accordance with FASB ASC Topic 815, which requires all derivatives, including derivatives designated as accounting hedges, to be recorded on the balance sheet at fair value. The tables below provide information regarding the Company’s outstanding derivative contracts as of the dates indicated (in thousands, except for number of contracts).
+
+December 31, 2025
+
+| Derivative Contract Type      |     | Number of 
+ Contracts |     |     | Notional 
+ Amounts  |         |     | Fair Value           
+ Asset                
+ (Liability), Net (3) |     |     | Balance Sheet        
+ Line Item            |
+| Foreign currency forwards (1) |     |           | 104 |     |          | 427,482 |     |                      | 230 |     | Other current assets |
+
+<div align='center'>72</div>
+
+{72}------------------------------------------------
+
+December 31, 2024
+
+| Derivative Contract Type      |     | Number of 
+ Contracts |     |     | Notional 
+ Amounts  |           |     | Fair Value           
+ Asset                
+ (Liability), Net (3) |       |     | Balance Sheet             
+ Line Item                 |     | Unrealized              
+ Loss Recorded in AOCI/L |        |
+|:------------------------------|:----|:----------|----:|:----|:---------|----------:|:----|:---------------------|------:|:----|:--------------------------|:----|:------------------------|-------:|
+| Interest rate swaps (2)       |     |           |   1 |     | $        |   350,000 |     | $                    | 3,095 |     | Other current assets      |     | $                       | -9,800 |
+| Foreign currency forwards (1) |     |           | 119 |     |          |   656,904 |     |                      |   -16 |     | Other current liabilities |     |                         |      — |
+| Total                         |     |           | 120 |     | $        | 1,006,904 |     | $                    | 3,079 |     |                           |     | $                       | -9,800 |

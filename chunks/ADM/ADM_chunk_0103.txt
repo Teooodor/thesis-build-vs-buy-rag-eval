@@ -1,0 +1,22 @@
+[Company: Archer-Daniels-Midland Co | Ticker: ADM | Filing: 10-K]
+
+### CONSOLIDATED BALANCE SHEETS
+|                                                               |     | December 31, 2025 |        |     | December 31, 2024 |        |
+|:--------------------------------------------------------------|:----|:------------------|-------:|:----|:------------------|-------:|
+|                                                               |     | -In millions      |        |     |                   |        |
+| Assets                                                        |     |                   |        |     |                   |        |
+| Current Assets                                                |     |                   |        |     |                   |        |
+| Cash and cash equivalents                                     |     | $                 |  1,015 |     | $                 |    611 |
+| Short-term marketable securities                              |     |                   |     32 |     |                   |    246 |
+| Segregated cash and investments                               |     |                   |  8,432 |     |                   |  7,212 |
+| Trade receivables - net                                       |     |                   |  3,021 |     |                   |  3,708 |
+| Inventories                                                   |     |                   | 10,369 |     |                   | 11,572 |
+| Other current assets                                          |     |                   |  3,796 |     |                   |  4,369 |
+| Total Current Assets                                          |     |                   | 26,665 |     |                   | 27,718 |
+| Non-Current Assets                                            |     |                   |        |     |                   |        |
+| Investments in affiliates                                     |     |                   |  5,560 |     |                   |  5,276 |
+| Goodwill                                                      |     |                   |  4,769 |     |                   |  4,509 |
+| Intangible assets, net                                        |     |                   |  1,976 |     |                   |  2,260 |
+| Right of use assets                                           |     |                   |  1,322 |     |                   |  1,358 |
+| Other non-current assets                                      |     |                   |    918 |     |                   |  1,313 |
+| Property, plant, and equipment, net                           |     |                   | 11,179 |     |                   | 10,837 |

@@ -1,0 +1,16 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+#### Bitcoin Ecosystem
+Square provides bitcoin functionality that enables eligible sellers in the United States to accept bitcoin as a form of payment. Sellers may accept bitcoin payments via the Lightning Network, a second-layer protocol built on the bitcoin blockchain that facilitates faster transactions with little to no fees. Sellers may elect to retain proceeds in bitcoin or automatically convert them into U.S. dollars. Additionally, Square allows sellers to acquire bitcoin by converting a portion of their daily card sales into bitcoin.
+
+#### Cash App
+With Cash App, we are building an ecosystem of financial products and services that helps consumers manage their money by making it more relatable, instantly available, and universally accessible. Cash App is primarily in the United States and has a diverse set of customers across demographics and regions. In addition, we offer BNPL products across the United States, Australia, Canada, New Zealand and the United Kingdom. We use our inflows framework to assess the performance of Cash App across transacting actives, inflows per active, and the monetization rate on inflows.
+
+Customers can fund their Cash App accounts in a variety of ways, including by receiving money from another Cash App customer through the app’s core peer-to-peer transfer service, transferring money from a bank account, depositing mobile checks, adding physical cash at participating retailers, receiving a recurring paycheck by direct deposit, and through other channels. These funds can then be sent to another customer through the app, spent anywhere that accepts Visa cards or Cash App Pay, withdrawn from an ATM using the Cash App Card, invested in stocks or exchange-traded funds (“ETFs”), used to buy bitcoin, or transferred to a bank account (either instantly for a fee or for free in one to three days).
+
+<div align='center'>11</div>
+
+{11}------------------------------------------------
+
+#### Strategic Priorities
+Cash App is building the financial operating system for the next generation through four integrated capabilities: networks, commerce, banking, and bitcoin. Each capability addresses a distinct financial need while reinforcing the others through shared infrastructure and automation. Together, these capabilities connect people to their communities, help customers manage and spend their money, support saving and borrowing, and enable easy access to bitcoin. We measure progress through network density, engagement, and product adoption across each capability.

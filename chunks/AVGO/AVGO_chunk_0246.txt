@@ -1,0 +1,5 @@
+[Company: Broadcom Inc. | Ticker: AVGO | Filing: 10-K]
+
+|                |       | 101.CAL |   |     | Inline XBRL Calculation Linkbase Document.                                                                                                                                                          |     |                           |     |            |     |         |     |             |     | X              |
+|                |       | 101.DEF |   |     | Inline XBRL Definition Linkbase Document.                                                                                                                                                           |     |                           |     |            |     |         |     |             |     | X              |
+|                |       | 101.LAB |   |     | Inline XBRL Labels Linkbase Document.                                                                                                                                                               |     |                           |     |            |     |         |     |             |     | X              |

@@ -1,0 +1,15 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Home Equity - Credit Quality Indicators                       
+ (Dollars in millions)                                         |     | Total             
+ December 31, 2025 |        |     | Home Equity Loans and Reverse Mortgages(1) |     |     | Revolving Loans |        |     | Revolving Loans Converted to Term Loans |       |
+|:--------------------------------------------------------------|:----|:------------------|-------:|:----|:-------------------------------------------|----:|:----|:----------------|-------:|:----|:----------------------------------------|------:|
+| Home Equity                                                   |     |                   |        |     |                                            |     |     |                 |        |     |                                         |       |
+| Refreshed LTV                                                 |     |                   |        |     |                                            |     |     |                 |        |     |                                         |       |
+| Less than or equal to 90 percent                              |     | $                 | 26,686 |     | $                                          | 687 |     | $               | 22,909 |     | $                                       | 3,090 |
+| Greater than 90 percent but less than or equal to 100 percent |     |                   |     70 |     |                                            |   3 |     |                 |     63 |     |                                         |     4 |
+| Greater than 100 percent                                      |     |                   |     67 |     |                                            |   7 |     |                 |     51 |     |                                         |     9 |
+| Total Home Equity                                             |     | $                 | 26,823 |     | $                                          | 697 |     | $               | 23,023 |     | $                                       | 3,103 |
+| Home Equity                                                   |     |                   |        |     |                                            |     |     |                 |        |     |                                         |       |
+| Refreshed FICO score                                          |     |                   |        |     |                                            |     |     |                 |        |     |                                         |       |
+| Less than 620                                                 |     | $                 |    701 |     | $                                          |  67 |     | $               |    399 |     | $                                       |   235 |

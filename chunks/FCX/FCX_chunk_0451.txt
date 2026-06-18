@@ -1,0 +1,25 @@
+[Company: FREEPORT-MCMORAN INC | Ticker: FCX | Filing: 10-K]
+
+<div align='center'>150</div>
+
+{152}------------------------------------------------
+
+The components of deferred taxes follow:
+
+| Deferred tax assets:                                  |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:------------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Accrued expenses                                      |     | $            |  1,845 |     | $    |  1,657 |
+| Net operating losses                                  |     |              |  1,805 |     |      |  1,814 |
+| Foreign tax credits                                   |     |              |    159 |     |      |    184 |
+| Employee benefit plans                                |     |              |     72 |     |      |     76 |
+| Other                                                 |     |              |    199 |     |      |    214 |
+| Deferred tax assets                                   |     |              |  4,080 |     |      |  3,945 |
+| Valuation allowances                                  |     |              | -3,079 |     |      | -2,984 |
+| Net deferred tax assets                               |     |              |  1,001 |     |      |    961 |
+| Deferred tax liabilities:                             |     |              |        |     |      |        |
+| Property, plant, equipment and mine development costs |     |              | -4,335 |     |      | -4,193 |
+| Undistributed earnings                                |     |              | -1,037 |     |      |   -981 |
+| Other                                                 |     |              |   -241 |     |      |   -155 |
+| Total deferred tax liabilities                        |     |              | -5,613 |     |      | -5,329 |
+| Net deferred tax liabilities                          |     | $            | -4,612 |     | $    | -4,368 |

@@ -1,0 +1,18 @@
+[Company: Duke Energy CORP | Ticker: DUK | Filing: 10-K]
+
+|                                    |     |            |     |              |     |          |     |        | Owned MW |
+| Facility                           |     | Plant Type |     | Primary Fuel |     | Location |     |        | Capacity |
+| Duke Energy Carolinas              |     |            |     |              |     |          |     |        |          |
+| Oconee                             |     | Nuclear    |     | Uranium      |     | SC       |     |  2,688 |          |
+| McGuire                            |     | Nuclear    |     | Uranium      |     | NC       |     |  2,386 |          |
+| Catawba(a)                         |     | Nuclear    |     | Uranium      |     | SC       |     |    600 |          |
+| Belews Creek                       |     | Fossil     |     | Coal/Gas     |     | NC       |     |  2,220 |          |
+| Marshall                           |     | Fossil     |     | Coal/Gas     |     | NC       |     |  2,078 |          |
+| Lincoln CT                         |     | Fossil     |     | Gas/Oil      |     | NC       |     |  1,907 |          |
+| J.E. Rogers                        |     | Fossil     |     | Coal/Gas     |     | NC       |     |  1,395 |          |
+| Rockingham CT                      |     | Fossil     |     | Gas/Oil      |     | NC       |     |    895 |          |
+| Mill Creek CT                      |     | Fossil     |     | Gas/Oil      |     | SC       |     |    751 |          |
+| Buck CC                            |     | Fossil     |     | Gas          |     | NC       |     |    718 |          |
+| Dan River CC                       |     | Fossil     |     | Gas          |     | NC       |     |    718 |          |
+| W.S. Lee CC(b)                     |     | Fossil     |     | Gas          |     | SC       |     |    709 |          |
+| W.S. Lee CT                        |     | Fossil     |     | Gas/Oil      |     | SC       |     |     96 |          |

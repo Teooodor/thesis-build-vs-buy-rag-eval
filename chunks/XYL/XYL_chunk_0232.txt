@@ -1,0 +1,21 @@
+[Company: Xylem Inc. | Ticker: XYL | Filing: 10-K]
+
+The table below presents the effect of our derivative financial instruments on the Consolidated Income Statements and Consolidated Statements of Comprehensive Income:
+
+|                                                                    | (in millions) | Year Ended December 31, | 2025 |     |   | 2024 |     |   | 2023 |
+|:-------------------------------------------------------------------|:--------------|:------------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| Derivatives in Cash Flow Hedges                                    |               |                         |      |     |   |      |     |   |      |
+| Foreign Exchange Contracts                                         |               |                         |      |     |   |      |     |   |      |
+| Amount of gain/(loss) recognized in OCI/L                          |               | $                       |   35 |     | $ |  -17 |     | $ |   -2 |
+| Amount of (gain)/loss reclassified from OCI/L into Revenue         |               |                         |   -4 |     |   |    1 |     |   |    3 |
+| Amount of (gain)/loss reclassified from OCI/L into Cost of revenue |               |                         |   -5 |     |   |    1 |     |   |    4 |
+| Derivatives in Net Investment Hedges                               |               |                         |      |     |   |      |     |   |      |
+| Cross-Currency Swaps                                               |               |                         |      |     |   |      |     |   |      |
+| Amount of (loss)/gain recognized in OCI/L                          |               | $                       | -344 |     | $ |   62 |     | $ | -121 |
+| Amount of income recognized in Interest expense                    |               |                         |   42 |     |   |   32 |     |   |   30 |
+
+As of December 31, 2025, $ 9million of net gain on cash flow hedges are expected to be reclassified into earnings in the next 12 months.
+
+As of December 31, 2025, no gains or losses on the net investment hedges are expected to be reclassified into earnings over their duration.
+
+The fair values of our derivative assets and liabilities are measured on a recurring basis using Level 2 inputs and are determined through the use of models that consider various assumptions including yield curves, time value and other measurements.

@@ -1,0 +1,21 @@
+[Company: AMAZON COM INC | Ticker: AMZN | Filing: 10-K]
+
+The components of the provision for income taxes, net are as follows (in millions):
+
+|                                 |     | Year Ended December 31, |   2023 |     |   |   2024 |     |   |   2025 |
+|:--------------------------------|:----|:------------------------|-------:|:----|:--|-------:|:----|:--|-------:|
+| U.S. Federal:                   |     |                         |        |     |   |        |     |   |        |
+| Current                         |     | $                       |  8,652 |     | $ |  9,039 |     | $ |  1,220 |
+| Deferred                        |     |                         | -5,505 |     |   | -4,101 |     |   | 11,134 |
+| Total                           |     |                         |  3,147 |     |   |  4,938 |     |   | 12,354 |
+| U.S. State:                     |     |                         |        |     |   |        |     |   |        |
+| Current                         |     |                         |  2,158 |     |   |  2,109 |     |   |  2,067 |
+| Deferred                        |     |                         |   -498 |     |   |   -453 |     |   |    984 |
+| Total                           |     |                         |  1,660 |     |   |  1,656 |     |   |  3,051 |
+| International:                  |     |                         |        |     |   |        |     |   |        |
+| Current                         |     |                         |  2,186 |     |   |  2,765 |     |   |  4,330 |
+| Deferred                        |     |                         |    127 |     |   |    -94 |     |   |   -648 |
+| Total                           |     |                         |  2,313 |     |   |  2,671 |     |   |  3,682 |
+| Provision for income taxes, net |     | $                       |  7,120 |     | $ |  9,265 |     | $ | 19,087 |
+
+U.S. and international components of income before income taxes are as follows (in millions):

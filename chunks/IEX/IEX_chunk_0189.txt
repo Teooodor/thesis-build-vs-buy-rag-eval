@@ -1,0 +1,27 @@
+[Company: IDEX CORP /DE/ | Ticker: IEX | Filing: 10-K]
+
+<div align='center'>73</div>
+
+{76}------------------------------------------------
+
+The service period for certain retiree eligible participants is accelerated. The assumptions used in determining the fair value of the stock options granted during December 31, 2025, 2024 and 2023 were as follows:
+
+|                                       |     | Years Ended December 31, |     |        |     |        |
+|                                       |     |                     2025 |     |   2024 |     |   2023 |
+| Weighted average fair value of grants |     |                   $46.74 |     | $63.61 |     | $59.77 |
+| Dividend yield                        |     |                    1.41% |     |  1.09% |     |  1.09% |
+| Volatility                            |     |                   23.06% |     | 26.66% |     | 27.14% |
+| Risk-free interest rate               |     |                    4.28% |     |  4.31% |     |  4.15% |
+| Expected life (in years)              |     |                     4.70 |     |   4.60 |     |   4.50 |
+
+The assumptions were determined as follows:
+
+• The Company estimated volatility using its historical share price performance over the expected life of the option.
+
+• The Company uses historical data to estimate the expected life of the option based on IDEX’s own exercise and cancellation history adjusted for current vesting schedules.
+
+• The risk-free interest rate is based on the U.S. Treasury yield curve commensurate with the expected life of the option. The Company presents the spot rate used in the Black Scholes valuation model.
+
+• The expected dividend yield is based on the Company’s current dividend yield as the best estimate of projected dividend yield for periods within the contractual life of the option.
+
+A summary of the Company’s stock option activity as of December 31, 2025, and changes during the year ended December 31, 2025, are presented in the following table:

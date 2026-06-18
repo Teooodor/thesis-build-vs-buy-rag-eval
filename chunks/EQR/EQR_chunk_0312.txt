@@ -1,0 +1,19 @@
+[Company: EQUITY RESIDENTIAL | Ticker: EQR | Filing: 10-K]
+
+(2) A restricted unit will automatically convert to an OP Unit when the capital account of each restricted unit increases (“books-up”) to a specified target. The probability of a book-up occurring within the ten-year contractual life along with the liquidity risk associated with various hold period restrictions are both reflected in the discount. If the capital target is not attained within ten years following the date of issuance, the restricted unit will automatically be canceled and no compensation will be payable to the holder of such canceled restricted unit. If the capital target is attained and the restricted unit is converted to an OP Unit, it will not expire.
+
+<div align='center'>F-48</div>
+
+{103}------------------------------------------------
+
+Valuation Method of Share Options
+
+The fair value of the Option grants is recognized over the requisite service/vesting period of the Options. The fair value for the Company’s Options was estimated at the time the Options were granted using the Black-Scholes option pricing model with the primary grant in each year having the following weighted average assumptions:
+
+|                              |     |    2025 |       |   |     |    2024 |       |   |     |    2023 |       |   |
+| Expected volatility (1)      |     |         |  23.8 | % |     |         |  23.6 | % |     |         |  23.8 | % |
+| Expected life (2)            |     | 5 years |       |   |     | 5 years |       |   |     | 5 years |       |   |
+| Expected dividend yield (3)  |     |         |  3.70 | % |     |         |  3.48 | % |     |         |  3.30 | % |
+| Risk-free interest rate (4)  |     |         |  4.24 | % |     |         |  3.80 | % |     |         |  4.04 | % |
+| Exercise price per share (5) |     |       $ | 71.93 |   |     |       $ | 60.96 |   |     |       $ | 66.59 |   |
+| Option valuation per share   |     |       $ | 13.21 |   |     |       $ | 11.01 |   |     |       $ | 12.67 |   |

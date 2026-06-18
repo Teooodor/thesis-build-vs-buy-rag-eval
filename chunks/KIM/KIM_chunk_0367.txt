@@ -1,0 +1,17 @@
+[Company: KIMCO REALTY CORP | Ticker: KIM | Filing: 10-K]
+
+|                                              |     |            |     |          | December 31, 2025 |     |            |           |     |          | December 31, 2024 |     |            |           |
+|:---------------------------------------------|:----|:-----------|:----|:---------|------------------:|:----|:-----------|----------:|:----|:---------|------------------:|:----|:-----------|----------:|
+|                                              |     | Fair Value 
+ Hierarchy  |     | Carrying 
+ Amount   |                   |     | Estimated  
+ Fair Value |           |     | Carrying 
+ Amount   |                   |     | Estimated  
+ Fair Value |           |
+| Assets:                                      |     |            |     |          |                   |     |            |           |     |          |                   |     |            |           |
+| Mortgage and other financing receivables (1) |     | Level 3    |     | $        |           383,935 |     | $          |   392,222 |     | $        |           444,966 |     | $          |   443,234 |
+| Liabilities:                                 |     |            |     |          |                   |     |            |           |     |          |                   |     |            |           |
+| Notes payable, net (2)                       |     |            |     |          |                   |     |            |           |     |          |                   |     |            |           |
+| Senior unsecured notes                       |     | Level 2    |     | $        |         6,859,458 |     | $          | 6,550,537 |     | $        |         7,106,835 |     | $          | 6,538,784 |
+| Unsecured term loans                         |     | Level 3    |     | $        |           859,272 |     | $          |   860,685 |     | $        |           857,903 |     | $          |   861,296 |
+| Mortgages payable, net (3)                   |     | Level 3    |     | $        |           467,203 |     | $          |   455,214 |     | $        |           496,438 |     | $          |   469,734 |

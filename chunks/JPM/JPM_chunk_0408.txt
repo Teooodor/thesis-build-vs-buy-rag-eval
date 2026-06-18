@@ -1,0 +1,21 @@
+[Company: JPMORGAN CHASE & CO | Ticker: JPM | Filing: 10-K]
+
+(a) Diversification benefit represents the difference between the portfolio VaR and the sum of its individual components. This reflects the non-additive nature of VaR due to imperfect correlation across LOBs, Corporate, and risk types. For maximum and minimum VaR, diversification benefit is not meaningful as the maximum and minimum VaR for each portfolio may have occurred on different trading days than the components.
+
+(b) Includes the derivative CVA, hedges of the CVA and credit protection purchased against certain retained loans and lending-related commitments, which are reported in principal transactions revenue. This VaR does not include the retained loan portfolio, which is not reported at fair value.
+
+(c) Includes credit protection purchased against certain retained loans and lending-related commitments. This VaR does not include the retained loan portfolio, which is not reported at fair value.
+
+(d) Includes Visa Class C common shares which the Firm disposed of in the second and third quarters of 2024 that resulted in elevated average and maximum Corporate VaR, Other VaR and Total VaR.
+
+(e) The elevated maximum VaR was due to a client-driven equity position that has since matured.
+
+Effective April 1, 2025, the Firm refined the historical proxy time series inputs to one of its VaR models to more appropriately reflect the risk exposure from certain securitization warehousing loan positions. If this refined time series was effective at the beginning of each year presented, the average Total VaR and each of the components would have been lower by the amounts reported in the following table:
+
+| (In millions)                              
+ December 31, 2025                          |     | Amounts by which reported average VaR would have been lower for the years ended: |    |     | December 31, 2024 |     |   |    |
+|:-------------------------------------------|:----|:---------------------------------------------------------------------------------|---:|:----|:------------------|:----|:--|---:|
+| CIB trading VaR by risk type: Fixed income |     | $                                                                                | -1 |     |                   |     | $ | -3 |
+| CIB trading VaR                            |     |                                                                                  | -2 |     |                   |     |   | -3 |
+| CIB VaR                                    |     |                                                                                  | -1 |     |                   |     |   | -3 |
+| Total VaR                                  |     |                                                                                  | -1 |     |                   |     |   | -2 |

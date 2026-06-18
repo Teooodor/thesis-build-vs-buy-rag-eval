@@ -1,0 +1,13 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+| Effect of foreign currency translation and other - net                                       |     |                          |    292 |          |     |      | -2,058 |          |     |      | -1,321 |          |
+| Balance at December 31, at original discount rate                                            |     |                          | 18,243 |          |     |      | 18,820 |          |     |      | 21,232 |          |
+| Effect of changes in discount rate assumptions                                               |     |                          | -2,895 |          |     |      | -1,772 |          |     |      | -1,449 |          |
+| Effect of foreign currency translation on the effect of changes in discount rate assumptions |     |                          |     41 |          |     |      |    155 |          |     |      |     52 |          |
+| Balance at December 31, at current discount rate at balance sheet date                       |     | $                        | 15,389 |          |     | $    | 17,203 |          |     | $    | 19,835 |          |
+| Present Value of Expected FPBs                                                               |     |                          |        |          |     |      |        |          |     |      |        |          |
+| Balance at January 1, at current discount rate at balance sheet date                         |     | $                        | 26,565 |          |     | $    | 30,480 |          |     | $    | 30,879 |          |
+| Balance at January 1, at original discount rate                                              |     | $                        | 32,838 |          |     | $    | 36,010 |          |     | $    | 37,189 |          |
+| Effect of changes in cash flow assumptions (1)                                               |     |                          |   -186 |          |     |      |    439 |          |     |      |    898 |          |
+| Effect of actual variances from expected experience (2)                                      |     |                          |   -362 |          |     |      |   -203 |          |     |      |   -180 |          |
+| Adjusted balance                                                                             |     |                          | 32,290 |          |     |      | 36,246 |          |     |      | 37,907 |          |

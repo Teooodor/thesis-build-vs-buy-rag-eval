@@ -1,0 +1,20 @@
+[Company: Vulcan Materials CO | Ticker: VMC | Filing: 10-K]
+
+#### Form 10-K54
+{56}------------------------------------------------
+
+# Part II
+
+### NET DEBT TO ADJUSTED EBITDA
+Net debt to Adjusted EBITDA is not a GAAP measure and should not be considered as an alternative to metrics defined by GAAP. We, the investment community and credit rating agencies use this metric to assess our leverage. Net debt subtracts cash and cash equivalents and restricted cash from total debt. Reconciliation of this metric to its nearest GAAP measure is presented below:
+
+| in millions                                   |     |   |         | 2025 |     |   |         | 2024 |
+|:----------------------------------------------|:----|:--|--------:|:-----|:----|:--|--------:|:-----|
+| Current maturities of long-term debt          |     | $ |     0.4 |      |     | $ |   400.5 |      |
+| Long-term debt                                |     |   | 4,361.7 |      |     |   | 4,906.9 |      |
+| Total debt                                    |     | $ | 4,362.1 |      |     | $ | 5,307.4 |      |
+| Cash and cash equivalents and restricted cash |     |   |  -189.4 |      |     |   |  -600.8 |      |
+| Net debt                                      |     | $ | 4,172.7 |      |     | $ | 4,706.6 |      |
+| Adjusted EBITDA                               |     |   | 2,323.6 |      |     |   | 2,057.2 |      |
+| Total Debt to Adjusted EBITDA                 |     |   |         | 1.9x |     |   |         | 2.6x |
+| Net Debt to Adjusted EBITDA                   |     |   |         | 1.8x |     |   |         | 2.3x |

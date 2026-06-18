@@ -1,0 +1,18 @@
+[Company: Trane Technologies plc | Ticker: TT | Filing: 10-K]
+
+Derivative instruments include forward foreign currency contracts and instruments related to non-functional currency balance sheet exposures and commodity swaps. The fair value of the foreign exchange derivative instruments is determined based on a pricing model that uses spot rates and forward prices from actively quoted currency markets that are readily accessible and observable. The fair value of the commodity derivatives is valued under a market approach using published prices, where applicable, or dealer quotes.
+
+The carrying values of cash and cash equivalents, short-term investments, accounts receivable and accounts payable are a reasonable estimate of their fair value due to the short-term nature of these instruments. There have been no transfers between levels of the fair value hierarchy.
+
+The Company agreed to two contingent consideration arrangements based on the attainment of key revenue targets in connection with the acquisition of Nuvolo Technologies Corporation (Nuvolo) in November 2023. These targets were not met as of April 4, 2025. As a result, the arrangements expired with no payments made and the remaining liability for contingent consideration was derecognized in March 2025.
+
+The changes in the fair value of the Company's Level 3 liabilities during the years ended December 31, 2025 and 2024 are as follows:
+
+|                                                  | In millions |   |  2025 |     |   |  2024 |
+|:-------------------------------------------------|:------------|:--|------:|:----|:--|------:|
+| Balance at beginning of period                   |             | $ |  61.2 |     | $ |  90.3 |
+| Change in fair value of contingent consideration |             |   | -61.2 |     |   | -25.0 |
+| Measurement period adjustment                    |             |   |     — |     |   |  -4.1 |
+| Balance at end of period                         |             | $ |     — |     | $ |  61.2 |
+
+Refer to Note 17, "Acquisitions and Divestitures" for more information regarding the contingent consideration .

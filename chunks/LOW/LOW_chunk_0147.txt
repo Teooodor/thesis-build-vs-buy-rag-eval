@@ -1,0 +1,17 @@
+[Company: LOWES COMPANIES INC | Ticker: LOW | Filing: 10-K]
+
+The indenture governing the 2023 Notes contains a provision that allows the Company to redeem these notes at any time, in whole or in part, at specified redemption prices, plus accrued interest, if any, up to the date of redemption. The indenture also contains a provision that allows the holders of the notes to require the Company to repurchase all or any part of their notes if a change of control triggering event occurs. If elected under the change of control provisions, the repurchase of the notes will occur at a purchase price of 101% of the principal amount, plus accrued interest, if any, on such notes up to the date of purchase. The indenture governing the notes does not limit the aggregate principal amount of debt securities that the Company may issue and does not require the Company to maintain specified financial ratios or levels of net worth or liquidity. However, the indenture includes various restrictive covenants, none of which is expected to impact the Company’s liquidity or capital resources.
+
+The discounts associated with these issuances, which include the underwriting and issuance discounts, are recorded in long-term debt and are being amortized over the respective terms of the notes using the effective interest method.
+
+#### NOTE 8: Derivative Instruments
+The notional amounts of the Company’s material derivative instruments are as follows:
+
+|                                                 | (In millions) |   | January 31, 2025 |     |   | February 2, 2024 |
+|:------------------------------------------------|:--------------|:--|-----------------:|:----|:--|-----------------:|
+| Fair value hedges:                              |               |   |                  |     |   |                  |
+| Fixed-to-floating interest rate swap agreements |               | $ |              850 |     | $ |              850 |
+
+See Note 3 for the gross fair values of the Company’s outstanding derivative financial instruments and corresponding fair value classifications. The cash flows related to settlement of the Company’s hedging derivatives financial instruments are classified in the consolidated statements of cash flows based on the nature of the underlying hedged items.
+
+The Company accounts for the fixed-to-floating interest rate swap agreements as fair value hedges using the shortcut method of accounting under which the hedges are assumed to be perfectly effective. Thus, the change in fair value of the derivative instruments offsets the change in fair value on the hedged debt, and there is no net impact in the consolidated statements of earnings from the fair value of the derivatives.

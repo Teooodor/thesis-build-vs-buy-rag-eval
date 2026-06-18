@@ -1,0 +1,12 @@
+[Company: Block, Inc. | Ticker: XYZ | Filing: 10-K]
+
+| Restricted Cash:                           |     |         |                   |     |         |         |     |         |   |     |         |                   |     |         |         |     |         |   |
+| Money market funds                         |     |         |           293,514 |     |         |       — |     |         | — |     |         |           319,800 |     |         |       — |     |         | — |
+| Customer funds:                            |     |         |                   |     |         |         |     |         |   |     |         |                   |     |         |         |     |         |   |
+| Money market funds                         |     |         |                 — |     |         |       — |     |         | — |     |         |             4,645 |     |         |       — |     |         | — |
+| Reverse repurchase agreement               |     |         |         1,108,097 |     |         |       — |     |         | — |     |         |           982,974 |     |         |       — |     |         | — |
+| Short-term debt securities:                |     |         |                   |     |         |         |     |         |   |     |         |                   |     |         |         |     |         |   |
+| U.S. government securities                 |     |         |           344,627 |     |         |       — |     |         | — |     |         |           206,785 |     |         |       — |     |         | — |
+| Corporate bonds                            |     |         |                 — |     |         |  59,119 |     |         | — |     |         |                 — |     |         | 160,390 |     |         | — |
+| U.S. agency securities                     |     |         |                 — |     |         |  19,035 |     |         | — |     |         |                 — |     |         |  34,468 |     |         | — |
+| Commercial paper                           |     |         |                 — |     |         |  92,655 |     |         | — |     |         |                 — |     |         |     333 |     |         | — |

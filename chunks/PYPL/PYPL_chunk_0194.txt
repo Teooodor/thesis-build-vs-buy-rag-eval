@@ -1,0 +1,14 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+| Details about AOCI Components                                     |     | Amount of Gains (Losses) Reclassified from AOCI 
+ Year Ended December 31,                         | 2025 |     |   | 2024 |     |   | 2023 |     | Affected Line Item in the Statements of Income (Loss) |
+|:------------------------------------------------------------------|:----|:------------------------------------------------|-----:|:----|:--|-----:|:----|:--|-----:|:----|:------------------------------------------------------|
+|                                                                   |     | -In millions                                    |      |     |   |      |     |   |      |     |                                                       |
+| Net gains (losses) on cash flow hedges—foreign exchange contracts |     | $                                               | -166 |     | $ |   48 |     | $ |  111 |     | Net revenues                                          |
+| Net gains (losses) on cash flow hedges—foreign exchange contracts |     |                                                 |   -2 |     |   |    — |     |   |    — |     | Customer support and operations                       |
+| Net gains (losses) on cash flow hedges—foreign exchange contracts |     |                                                 |   -3 |     |   |    — |     |   |    — |     | Technology and development                            |
+| Net gains (losses) on cash flow hedges—foreign exchange contracts |     |                                                 |   -1 |     |   |    — |     |   |    — |     | General and administrative                            |
+| Net gains (losses) on investments                                 |     |                                                 |    — |     |   |  -40 |     |   |  -21 |     | Net revenues                                          |
+| Net gains (losses) on investments                                 |     |                                                 |    1 |     |   |    — |     |   |   -2 |     | Other income (expense), net                           |
+|                                                                   |     |                                                 | -171 |     |   |    8 |     |   |   88 |     | Income before income taxes                            |
+|                                                                   |     |                                                 |    — |     |   |    — |     |   |    — |     | Income tax expense                                    |

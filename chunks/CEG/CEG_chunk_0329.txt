@@ -1,0 +1,28 @@
+[Company: Constellation Energy Corp | Ticker: CEG | Filing: 10-K]
+
+{138}------------------------------------------------
+
+### Combined Notes to Consolidated Financial Statements
+<div align='center'>(Dollars in millions, unless otherwise noted)</div>
+
+Note 15 — Derivative Financial Instruments
+
+The aggregate fair value of all derivative instruments with credit-risk-related contingent features in a liability position that are not fully collateralized (excluding transactions on the exchanges that are fully collateralized) is detailed in the table below:
+
+|                                                                      | Credit-Risk-Related Contingent Features | As of December 31, |   2025 |     |   |   2024 |
+|:---------------------------------------------------------------------|:----------------------------------------|:-------------------|-------:|:----|:--|-------:|
+| Gross fair value of derivative contracts containing this feature     |                                         | $                  | -1,307 |     | $ | -1,346 |
+| Offsetting fair value of contracts under master netting arrangements |                                         |                    |    554 |     |   |    602 |
+| Net fair value of derivative contracts containing this feature       |                                         | $                  |   -753 |     | $ |   -744 |
+
+As of December 31, 2025 and 2024, we posted or held the following amounts of cash collateral and letters of credit on derivative contracts with external counterparties, after giving consideration to offsetting derivative and non-derivative positions under master netting agreements.
+
+|                                                                                                                |     | As of December 31, |  2025 |     |   |  2024 |
+|:---------------------------------------------------------------------------------------------------------------|:----|:-------------------|------:|:----|:--|------:|
+| Cash collateral posted                                                                                         |     | $                  | 1,399 |     | $ |   635 |
+| Letters of credit posted                                                                                       |     |                    |   718 |     |   |   890 |
+| Cash collateral held                                                                                           |     |                    |    47 |     |   |    49 |
+| Letters of credit held                                                                                         |     |                    |   115 |     |   |    91 |
+| Additional collateral required in the event of a credit downgrade below investment grade (at BB+/Ba1)(a)(b)(c) |     |                    | 2,670 |     |   | 1,949 |
+
+_________

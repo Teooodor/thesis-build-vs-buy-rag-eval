@@ -1,0 +1,16 @@
+[Company: DEXCOM INC | Ticker: DXCM | Filing: 10-K]
+
+Limitations of Existing Glucose Monitoring Products
+
+Single-point finger stick devices are the most prevalent devices for glucose monitoring. These devices require taking a blood sample with a finger stick, placing a drop of blood on a test strip and inserting the strip into a glucose meter that yields a single point in time blood glucose measurement. We believe that these devices suffer from several limitations, including:
+
+• Limited Information. Even if people with diabetes test several times each day, each measurement represents a single blood glucose value at a single point in time. Given the many factors that can affect blood glucose levels, excursions above and below the normal range often occur between these discrete measurement points in time. Without the ability to determine whether their blood glucose level is rising, falling or holding constant, and the rate at which their blood glucose level is changing, the individual’s ability to effectively manage and maintain blood glucose levels within normal ranges is severely limited. Further, people with diabetes cannot test themselves during sleep, when the risk of hypoglycemia is significantly increased.
+
+The illustrative graph below shows the limited information provided by four single-point measurements during a single day using a traditional single-point finger stick device, compared to the data provided by our continuous sensor. The continuous data indicates that, even with four finger sticks in one day, the patient’s blood glucose levels were above the target range of 80-140 milligrams per deciliter (“mg/dl”) for a period of 13.5 hours.
+
+<div align='center'>9</div>
+
+{9}------------------------------------------------
+
+#### Single Day Continuous Data
+• Inconvenience. The process of measuring blood glucose levels with single-point finger stick devices can cause significant disruption in the daily activities of people with diabetes and their families. People with diabetes using single-point finger stick devices must stop whatever they are doing several times per day, self-inflict a painful prick and draw blood to measure blood glucose levels. To do so, people with diabetes must always carry a fully supplied kit that may include a spring-loaded needle, or lancet, disposable test strips, cleansing wipes and the meter, and then safely dispose of the used supplies. This process is inconvenient and may cause uneasiness in social situations.

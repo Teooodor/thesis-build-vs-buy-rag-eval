@@ -1,0 +1,23 @@
+[Company: PG&E Corp | Ticker: PCG | Filing: 10-K]
+
+The fair value of each stock option on the grant date is estimated using the Black-Scholes valuation method. Nostock options were granted in 2025 or 2024.
+
+Expected volatilities are based on historical volatility of PG&E Corporation’s common stock. The expected dividend payment is the dividend yield at the grant date. The risk-free interest rate for periods within the contractual term of the stock option is based on the U.S. Treasury rates in effect at the grant date. The expected life of stock options is derived from historical data that estimates stock option exercises and employee departure behavior.
+
+There was no tax benefit recognized from stock options for the year ended December 31, 2025.
+
+The following table summarizes stock option activity for PG&E Corporation and the Utility for 2025:
+
+|                                           |     | Number of     
+ Stock Options |          |     | Weighted Average Grant- 
+ Date Fair Value         |       |     | Weighted Average Remaining Contractual Term (Years) |     |      |
+|:------------------------------------------|:----|:--------------|---------:|:----|:------------------------|------:|:----|:----------------------------------------------------|:----|-----:|
+| Outstanding at January 1                  |     |               |  743,963 |     | $                       | 10.23 |     |                                                     |     |      |
+| Granted(1)                                |     |               |        — |     |                         |     — |     |                                                     |     |      |
+| Exercised                                 |     |               |        — |     |                         |     — |     |                                                     |     |      |
+| Forfeited or expired                      |     |               | -111,495 |     |                         | 10.23 |     |                                                     |     |      |
+| Outstanding at December 31                |     |               |  632,468 |     |                         | 10.23 |     |                                                     |     | 1.91 |
+| Vested or expected to vest at December 31 |     |               |  632,468 |     |                         | 10.23 |     |                                                     |     | 1.91 |
+| Exercisable at December 31                |     |               |  632,468 |     | $                       | 10.23 |     |                                                     |     | 1.91 |
+
+(1) Represents additional payout of existing stock option grants.

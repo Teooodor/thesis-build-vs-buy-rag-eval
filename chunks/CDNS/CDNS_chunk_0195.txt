@@ -1,0 +1,32 @@
+[Company: CADENCE DESIGN SYSTEMS INC | Ticker: CDNS | Filing: 10-K]
+
+2023 Acquisitions
+
+Acquisition of IP Assets from Rambus Inc.
+
+On September 6, 2023, Cadence acquired the serializer/deserializer (“SerDes”) and memory interface physical layer (“Memory”) IP business from Rambus Inc. (“Rambus”) for an aggregate cash consideration of $ 108.6million. Memory and SerDes IP design and integration continues to be integral to the design of artificial intelligence, data center and hyperscale applications, CPU architectures and networking devices. The addition of the Rambus IP and seasoned team accelerates Cadence’s ISD strategy and strengthens Cadence's IP technology portfolio.
+
+<div align='center'>78</div>
+
+{80}------------------------------------------------
+
+Table of Contents
+
+The total purchase consideration was allocated to the assets acquired and liabilities assumed based on their respective fair values on the acquisition date as follows:
+
+|                              |     | Fair Value     
+ (In thousands) |         |
+|:-----------------------------|:----|:---------------|--------:|
+| Current assets               |     | $              |   1,460 |
+| Goodwill                     |     |                |  80,999 |
+| Acquired intangibles         |     |                |  26,000 |
+| Other long-term assets       |     |                |   2,798 |
+| Total assets acquired        |     |                | 111,257 |
+| Current liabilities          |     |                |   2,531 |
+| Long-term liabilities        |     |                |     142 |
+| Total liabilities assumed    |     |                |   2,673 |
+| Total purchase consideration |     | $              | 108,584 |
+
+The recorded goodwill is attributed to intangible assets that do not qualify for separate recognition, including the acquired assembled workforce, and will be deductible for tax purposes.
+
+Definite-lived intangible assets acquired with Cadence’s acquisition of the SerDes and Memory business from Rambus were as follows:

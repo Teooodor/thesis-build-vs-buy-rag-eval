@@ -1,0 +1,24 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+The following weighted average assumptions were used for stock option grants:
+
+|                                       |     | 2025 |     |     |     | 2024 |     |     |     | 2023 |     |     |
+| Dividend yield                        |     |      | 1.5 |   % |     |      | 1.8 |   % |     |      | 2.0 |   % |
+| Expected volatility                   |     |      |  31 |   % |     |      |  31 |   % |     |      |  33 |   % |
+| Risk-free interest rate               |     |      | 4.3 |   % |     |      | 4.0 |   % |     |      | 3.6 |   % |
+| Expected life of stock option (years) |     |      |     | 5.0 |     |      |     | 5.0 |     |      |     | 5.0 |
+
+The dividend yield assumption represents the Company’s expected dividend yield based on its historical dividend payouts and management’s expectations. The expected volatility is based on the Company’s historical and implied volatilities. The risk-free interest rate for periods within the expected option life is based on the U.S. Treasury yield curve at the grant date. The expected life of the option is based on the Company’s past experience and other considerations.
+
+The weighted average grant date fair value for options granted during 2025, 2024 and 2023 was $ 164.48, $ 112.88and $ 99.86, respectively.
+
+73
+
+{77}------------------------------------------------
+
+Index
+
+#### Ameriprise Financial, Inc.
+
+### Notes to Consolidated Financial Statements (Continued)
+A summary of the Company’s stock option activity for 2025 is presented below (shares and intrinsic value in millions):

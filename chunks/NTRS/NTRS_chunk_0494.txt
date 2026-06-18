@@ -1,0 +1,20 @@
+[Company: NORTHERN TRUST CORP | Ticker: NTRS | Filing: 10-K]
+
+| (In Millions)                                 
+ Deferred Tax Liabilities:                     |     | DECEMBER 31, |        | 2025 |   |        | 2024 |
+|:----------------------------------------------|:----|:-------------|-------:|:-----|:--|-------:|:-----|
+| Software Development                          |     | $            |  423.6 |      | $ |  419.9 |      |
+| Compensation and Benefits                     |     |              |   61.0 |      |   |    9.5 |      |
+| State Taxes, net                              |     |              |   74.1 |      |   |   46.7 |      |
+| Other Liabilities                             |     |              |  108.9 |      |   |   85.2 |      |
+| Gross Deferred Tax Liabilities                |     | $            |  667.6 |      | $ |  561.3 |      |
+| Deferred Tax Assets:                          |     |              |        |      |   |        |      |
+| Depreciation and Amortization                 |     |              |   39.7 |      |   |   38.4 |      |
+| Allowance for Credit Losses                   |     |              |   41.5 |      |   |   43.2 |      |
+| Unrealized Losses on Securities, net          |     |              |   73.7 |      |   |  143.3 |      |
+| Tax Credit and Loss Carryforwards             |     |              |  217.7 |      |   |  157.9 |      |
+| Other Assets                                  |     |              |   94.0 |      |   |  117.2 |      |
+| Gross Deferred Tax Assets                     |     | $            |  466.6 |      | $ |  500.0 |      |
+| Valuation Reserve                             |     |              | -217.7 |      |   | -157.9 |      |
+| Deferred Tax Assets, net of Valuation Reserve |     |              |  248.9 |      |   |  342.1 |      |
+| Net Deferred Tax Assets (Liabilities)         |     | $            | -418.7 |      | $ | -219.2 |      |

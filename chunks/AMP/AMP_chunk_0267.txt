@@ -1,0 +1,19 @@
+[Company: AMERIPRISE FINANCIAL INC | Ticker: AMP | Filing: 10-K]
+
+Liabilities
+
+Policyholder Account Balances, Future Policy Benefits and Claims
+
+There is no active market for the transfer of the Company’s embedded derivatives attributable to the provisions of fixed deferred indexed annuity, structured variable annuity and IUL products.
+
+The Company uses discounted cash flow models to determine the fair value of the embedded derivatives associated with the provisions of its fixed deferred indexed annuity, structured variable annuity and IUL products. The fair value of fixed deferred indexed annuity, structured variable annuity and IUL embedded derivatives includes significant observable interest rates, volatilities and equity index levels and significant unobservable surrender rates and the estimate of the Company’s nonperformance risk. Given the significance of the unobservable surrender rates and the nonperformance risk assumption, the fixed deferred indexed annuity, structured variable annuity and IUL embedded derivatives are classified as Level 3.
+
+The embedded derivatives attributable to these provisions are recorded in Policyholder account balances, future policy benefits and claims.
+
+Customer Deposits
+
+The Company uses Black-Scholes models to determine the fair value of the embedded derivative liability associated with the provisions of its stock market certificates (“SMC”). The inputs to these calculations are primarily market observable and include interest rates, volatilities and equity index levels. As a result, these measurements are classified as Level 2.
+
+Other Liabilities
+
+Derivatives that are measured using quoted prices in active markets, such as derivatives that are exchange-traded, are classified as Level 1 measurements. The variation margin on futures contracts is also classified as Level 1. The fair value of derivatives that are traded in less active OTC markets is generally measured using pricing models with market observable inputs such as interest rates and equity index levels. These measurements are classified as Level 2 within the fair value hierarchy and include swaps, foreign currency forwards and the majority of options. The Company’s nonperformance risk associated with uncollateralized derivative liabilities was immaterial as of both December 31, 2025 and 2024. See Note 17 and Note 18 for further information on the credit risk of derivative instruments and related collateral.

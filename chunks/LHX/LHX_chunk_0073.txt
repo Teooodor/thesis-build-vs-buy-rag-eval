@@ -1,0 +1,21 @@
+[Company: L3HARRIS TECHNOLOGIES, INC. /DE/ | Ticker: LHX | Filing: 10-K]
+
+{29}------------------------------------------------
+
+#### Cash Flow
+The following table provides a summary of our cash flow information:
+
+|                                                              | (In millions) | Fiscal Year |   2025 |     |   |   2024 |
+|:-------------------------------------------------------------|:--------------|:------------|-------:|:----|:--|-------:|
+| Cash and cash equivalents, beginning of period               |               | $           |    615 |     | $ |    560 |
+| Operating Activities:                                        |               |             |        |     |   |        |
+| Net income                                                   |               |             |  1,606 |     |   |  1,512 |
+| Non-cash adjustments                                         |               |             |  1,551 |     |   |  1,576 |
+| Changes in working capital                                   |               |             |     -7 |     |   |     66 |
+| Other, net                                                   |               |             |    -44 |     |   |   -595 |
+| Net cash provided by operating activities                    |               |             |  3,106 |     |   |  2,559 |
+| Net cash provided by (used in) investing activities          |               |             |    407 |     |   |   -263 |
+| Net cash used in financing activities                        |               |             | -3,082 |     |   | -2,224 |
+| Effect of exchange rate changes on cash and cash equivalents |               |             |     23 |     |   |    -17 |
+| Net increase (decrease) in cash and cash equivalents         |               |             |    454 |     |   |     55 |
+| Cash and cash equivalents, end of period                     |               | $           |  1,069 |     | $ |    615 |

@@ -1,0 +1,20 @@
+[Company: CAMPBELL'S Co | Ticker: CPB | Filing: 10-K]
+
+{71}------------------------------------------------
+
+The following table shows the effect of our derivative instruments designated as cash-flow hedges in other comprehensive income (loss) (OCI) and the Consolidated Statements of Earnings:
+
+|                                                               | (Millions) |                       |     | Total Cash-Flow Hedge 
+ OCI Activity          | 2025 |     |   | 2024 |     |   | 2023 |
+|:--------------------------------------------------------------|:-----------|:----------------------|:----|:----------------------|-----:|:----|:--|-----:|:----|:--|-----:|
+| OCI derivative gain (loss) at beginning of year               |            |                       |     | $                     |  -11 |     | $ |   -5 |     | $ |    — |
+| Effective portion of changes in fair value recognized in OCI: |            |                       |     |                       |      |     |   |      |     |   |      |
+| Foreign exchange contracts                                    |            |                       |     |                       |   -3 |     |   |    6 |     |   |    5 |
+| Forward starting interest rate swaps                          |            |                       |     |                       |    — |     |   |  -11 |     |   |    — |
+| Amount of loss (gain) reclassified from OCI to earnings:      |            | Location in Earnings  |     |                       |      |     |   |      |     |   |      |
+| Commodity contracts                                           |            | Cost of products sold |     |                       |    — |     |   |    — |     |   |   -3 |
+| Foreign exchange contracts                                    |            | Cost of products sold |     |                       |   -3 |     |   |   -3 |     |   |   -8 |
+| Forward starting interest rate swaps                          |            | Interest expense      |     |                       |    3 |     |   |    2 |     |   |    1 |
+| OCI derivative gain (loss) at end of year                     |            |                       |     | $                     |  -14 |     | $ |  -11 |     | $ |   -5 |
+
+Based on current valuations, the amount expected to be reclassified from OCI into earnings within the next 12 months is a loss of $ 6million.

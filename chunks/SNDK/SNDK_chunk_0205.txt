@@ -1,0 +1,30 @@
+[Company: Sandisk Corp | Ticker: SNDK | Filing: 10-K]
+
+ESPP - Black-Scholes-Merton Model
+
+The fair value of ESPP purchase rights issued is estimated at the grant date of the purchase rights using the Black-Scholes-Merton option pricing model. The Black-Scholes-Merton option pricing model requires the input of assumptions such as the expected stock price volatility and the expected period until options are exercised. Purchase rights under the ESPP are generally granted on either June 1st or December 1st of each year.
+
+The fair values of ESPP purchase rights have been estimated at the grant date using a Black-Scholes-Merton option pricing model with the following weighted average assumptions:
+
+| Weighted-average expected term (in years) 
+ Risk-free interest rate                   
+ Stock price volatility                    
+ Dividend yield                            |     | 2025 |  4.02 
+  0.56 
+     — | 0.93 
+ %    
+ %    |
+|:------------------------------------------|:----|:-----|------:|:-----|
+| Fair value                                |     | $    | 11.85 |      |
+
+#### Note 13. Net Income (loss) per Common Share
+The separation was executed through WDC’s pro rata distribution of 80.1% of the outstanding shares of common stock of the Company to holders of WDC’s common stock as of February 21, 2025. On the separation date, the Company issued 145million shares of common stock, par value $ 0.01per share. This share amount is utilized for the calculation of basic and diluted earnings per share for all periods presented prior to the separation, and these shares are treated as issued and outstanding for purposes of calculating historical earnings per share. For periods prior to the separation, it is assumed that there are no dilutive equity instruments as there were no equity awards of Sandisk outstanding prior to the separation.
+
+<div align='center'>93</div>
+
+{93}------------------------------------------------
+
+### SANDISK CORPORATION
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+The following table presents the computation of basic and diluted income (loss) per common share:

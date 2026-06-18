@@ -1,0 +1,13 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+• Consumer banking loans: We generally charge off consumer banking loans at the earlier of the date when the account is a specified number of days past due or upon repossession of the underlying collateral. Our charge-off period for auto loans is 120days past due. Small business banking loans generally charge off at 120days past due or based on the date the amortized cost basis is deemed uncollectible. Auto loans that have not been previously charged off where the borrower has filed for bankruptcy and the loan has not been reaffirmed charge off in the period that is 60days from the bankruptcy notification date, regardless of delinquency status. Auto loans that have not been previously charged off and have been discharged under Chapter 7 bankruptcy are charged off at the end of the month in which the bankruptcy discharge occurs. Remaining consumer loans generally are charged off within 40days of receipt of notification from the bankruptcy court. In certain bankruptcy discharges, the loan is written down to the collateral value and the charged off amount is reported as principal reduction. Charge-off is determined using the present value of expected cash flows or a collateral evaluation for certain auto loans where the collateral value is lower than the amortized cost basis. Consumer loans of deceased account holders are charged off by the end of the month following 60days of receipt of notification.
+
+• Commercial banking loans: We charge off commercial loans in the period we determine that the amortized cost basis is uncollectible.
+
+Allowance for Credit Losses - Loans Held for Investment
+
+We maintain an allowance for credit losses (“allowance”) that represents management’s current estimate of expected credit losses over the contractual terms of our loans held for investment. We measure the allowance on a quarterly basis through consideration of past events, including historical experience, current conditions and reasonable and supportable forecasts.
+
+We measure current expected credit losses (“CECL”) over the contractual terms of our loans. The contractual terms are adjusted for expected prepayments but are not extended for renewals or extensions, except when an extension or renewal arises from a borrower option that is not unconditionally cancellable.
+
+We aggregate loans sharing similar risk characteristics into pools for purposes of measuring expected credit losses. Pools are reassessed periodically to confirm that all loans within each pool continue to share similar risk characteristics. Expected credit losses for loans that do not share similar risk characteristics with other financial assets are measured individually.

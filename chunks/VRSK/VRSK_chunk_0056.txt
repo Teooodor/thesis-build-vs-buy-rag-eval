@@ -1,0 +1,13 @@
+[Company: Verisk Analytics, Inc. | Ticker: VRSK | Filing: 10-K]
+
+We have adopted a defense-in-depth strategy with a wide range of measures to secure our technology infrastructure and data as per our Framework. Security measures cover the following key areas as aligned with NIST CSF: risk identification and management, risk prevention and protection, monitoring and detection, and response and recovery planning. Key control functions that comprise the security measures include but are not limited to: risk assessment, asset management, supply chain risk management, identity and access management, customer credentialing, physical security, application and infrastructure security, perimeter and network security, secure development and change management, configuration management, endpoint security, security audit logging and monitoring, security operations center, incident response, business continuity and disaster recovery.
+
+Our cybersecurity strategy includes the engagement of strategic providers, consultants and independent assessors to inform us of cyber threats and assess the effectiveness of control design and implementation. Strategic providers include, but are not limited to, a Managed Security Service Provider for our security operations center, as well as service providers that supplement incident response processes related to threat intelligence and dark web monitoring. Independent assessors include, but are not limited to, our Internal Audit Department which provides reports to the Audit Committee, as well as assessors that are engaged directly to perform external audits and penetration tests. Through independent assessors, our commitment to security has earned ISO 27001:2013 Certification for our core ERM centrally provided cybersecurity services, which is an international standard for best practices associated with our Information Security Management System.
+
+<div align='center'>24</div>
+
+{24}------------------------------------------------
+
+| Item 2. | Properties |
+
+Our headquarters are in Jersey City, New Jersey. As of December 31, 2025, our principal offices consisted of the following properties:

@@ -1,0 +1,18 @@
+[Company: AMEREN CORP | Ticker: AEE | Filing: 10-K]
+
+| Security Type             
+ 2025                      |     | Cost |     |     | Gross Unrealized Gain |     |     | Gross Unrealized Loss |    |     | Fair Value |       |
+|:--------------------------|:----|:-----|----:|:----|:----------------------|----:|:----|:----------------------|---:|:----|:-----------|------:|
+| Debt securities           |     | $    | 488 |     | $                     |   7 |     | $                     |  9 |     | $          |   486 |
+| Equity securities         |     |      | 179 |     |                       | 858 |     |                       |  9 |     |            | 1,028 |
+| Cash and cash equivalents |     |      |   8 |     |                       |   — |     |                       |  — |     |            |     8 |
+| Other(a)                  |     |      |   4 |     |                       |   — |     |                       |  — |     |            |     4 |
+| Total                     |     | $    | 679 |     | $                     | 865 |     | $                     | 18 |     | $          | 1,526 |
+| 2024                      |     |      |     |     |                       |     |     |                       |    |     |            |       |
+| Debt securities           |     | $    | 437 |     | $                     |   2 |     | $                     | 17 |     | $          |   422 |
+| Equity securities         |     |      | 179 |     |                       | 740 |     |                       |  8 |     |            |   911 |
+| Cash and cash equivalents |     |      |  10 |     |                       |   — |     |                       |  — |     |            |    10 |
+| Other(a)                  |     |      |  -1 |     |                       |   — |     |                       |  — |     |            |    -1 |
+| Total                     |     | $    | 625 |     | $                     | 742 |     | $                     | 25 |     | $          | 1,342 |
+
+(a) Represents net receivables and payables relating to pending securities sales, interest, and securities purchases.

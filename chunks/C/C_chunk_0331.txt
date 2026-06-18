@@ -1,0 +1,21 @@
+[Company: CITIGROUP INC | Ticker: C | Filing: 10-K]
+
+Citi’s IRE analysis primarily reflects the impacts from the following Banking Book assets and liabilities: loans, client deposits, Citi’s deposits with other banks, investment securities, LTD, any related interest rate hedges and the funds transfer pricing of positions in total trading and credit portfolio value at risk (VaR). It excludes impacts from any positions that are included in total trading and credit portfolio VaR.
+
+In addition to IRE, Citi analyzes economic value sensitivity (EVS) as a longer-term interest rate risk metric. EVS is a net present value (NPV)–based measure of the lifetime cash flows of Citi’s Banking Book. It estimates the interest rate sensitivity of the Banking Book’s economic value
+
+<div align='center'>98</div>
+
+{98}------------------------------------------------
+
+from longer-term assets being potentially funded with shorter-term liabilities, or vice versa. Citi manages EVS within risk limits approved by Citigroup’s Board of Directors that are aligned with Citi’s risk appetite.
+
+Interest Rate Risk of Investment Portfolios—Impact on AOCI
+
+Citi measures the potential impacts of changes in interest rates on the value of its AOCI , which can in turn impact Citi’s common equity and tangible common equity. This will impact Citi’s CET1 and other regulatory capital ratios. Citi seeks to manage its exposure to changes in the market level of interest rates, while limiting the potential impact on its AOCI and regulatory capital position.
+
+AOCI at risk is managed as part of the Company-wide interest rate risk position. AOCI at risk considers potential changes in AOCI (and the corresponding impact on the CET1 Capital ratio) relative to Citi’s capital generation capacity.
+
+Citi uses 100 basis point (bps) shocks in each scenario to reflect its net interest income sensitivity to unanticipated changes in market interest rates, as potential monetary policy decisions and changes in economic conditions may be reflected in current market-implied forward rates.
+
+The following table presents the 12-month estimated impact to Citi’s net interest income, AOCI and the CET1 Capital ratio, each assuming an unanticipated parallel instantaneous 100 bps increase in interest rates:

@@ -1,0 +1,12 @@
+[Company: AMERICAN ELECTRIC POWER CO INC | Ticker: AEP | Filing: 10-K]
+
+| Company |     | Type of          
+ Input            |     | Fair Value    
+ Assets        
+ (in millions) |     |     | Liabilities |     |     | Valuation |     | Technique            |     | Unobservable |     | Significant          
+ Input (a)            |     | Input/Range 
+ Low         |        |     | High |        |     | Weighted |     | Average (b) |       |
+|:--------|:----|:-----------------|:----|:--------------|----:|:----|:------------|----:|:----|:----------|:----|:---------------------|:----|:-------------|:----|:---------------------|:----|:------------|-------:|:----|:-----|-------:|:----|:---------|:----|:------------|------:|
+| AEP     |     | Energy Contracts |     | $             | 221 |     | $           | 145 |     |           |     | Discounted Cash Flow |     |              |     | Forward Market Price |     | $           |   2.75 |     | $    | 149.30 |     |          |     | $           | 49.34 |
+| AEP     |     | FTRs             |     |               |  93 |     |             |   3 |     |           |     | Discounted Cash Flow |     |              |     | Forward Market Price |     |             | -29.48 |     |      |  19.70 |     |          |     |             |  0.24 |
+| APCo    |     | FTRs             |     |               |  35 |     |             |   — |     |           |     | Discounted Cash Flow |     |              |     | Forward Market Price |     |             |  -0.25 |     |      |   9.32 |     |          |     |             |  1.56 |

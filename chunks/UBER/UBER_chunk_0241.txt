@@ -1,0 +1,19 @@
+[Company: Uber Technologies, Inc | Ticker: UBER | Filing: 10-K]
+
+Performance-Based Awards
+
+We have granted restricted common stock awards (“RSA(s)”), RSUs, stock appreciation rights (“SAR(s)”), and stock options that vest upon the satisfaction of both service-based and performance-based conditions. The service-based condition for these awards generally is satisfied over threeor four years. The performance-based conditions generally are satisfied upon achieving specified performance targets, such as our financial or operating metrics. We record stock-based compensation expense for performance-based equity awards such as RSAs, RSUs, SARs, and stock options on an accelerated attribution method over the requisite service period, which is generally threeor four years, and only if performance-based conditions are considered probable to be satisfied.
+
+For performance-based awards and RSUs, we determine the grant-date fair value to be the fair value of our common stock on the grant date.
+
+For performance-based SARs, stock options, and warrants, we determine the grant-date fair value utilizing the valuation model as described above for service-based awards.
+
+Market-Based Awards
+
+We have granted RSUs and stock options that vest only upon the satisfaction of the following conditions: service-based conditions, performance-based conditions, and/or market-based conditions. The service-based condition for these awards generally is satisfied over threeor four years. The performance-based conditions generally are satisfied upon achieving specified performance targets. The market-based conditions are satisfied upon our achievement of specified fully-diluted equity values, as determined based on our stock price.
+
+For market-based awards, we determine the grant-date fair value utilizing a Monte Carlo valuation model, which incorporates various assumptions including expected stock price volatility, expected term, and risk-free interest rates. We estimate the volatility of common stock on the date of grant based on historical volatility of Uber’s stock price. We estimate the expected term based on various exercise scenarios. The risk-free interest rate is based on the U.S. Treasury yield curve in effect at the time of grant.
+
+We record stock-based compensation expense for market-based equity awards such as RSUs and stock options on an accelerated attribution method over the requisite service period, and only if performance-based conditions are considered probable to be satisfied. We determine the requisite service period by comparing the derived service period to achieve the market-based condition and the explicit service-based period, using the longer of the twoservice periods as the requisite service period.
+
+Employee Stock Purchase Plan (“ESPP”)

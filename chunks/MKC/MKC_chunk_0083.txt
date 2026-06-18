@@ -1,0 +1,18 @@
+[Company: MCCORMICK & CO INC | Ticker: MKC | Filing: 10-K]
+
+Our working capital management – principally related to inventory, trade accounts receivable, and accounts payable – impacts our operating cash flow. The change in inventory was a moderate source of cash from operations in 2025, a significant use of cash in 2024, and a significant source of cash from operations in 2023. The change in trade accounts receivable was a moderate use of cash in 2025 and 2024, and a source of cash in 2023. The change in accounts payable was a source of cash in 2025, significant source of cash in 2024, and a use of cash in 2023.
+
+In addition to operating cash flow, we also use a cash conversion cycle (CCC) to measure our working capital management. This metric is different than operating cash flow in that it uses average balances instead of specific point in time measures. CCC is a calculation of the number of days, on average, that it takes us to convert a cash outlay for resources, such as raw materials, to a cash inflow from collection of accounts receivable. Our goal is to lower our CCC over time. We calculate CCC as follows:
+
+<div align='center'>32</div>
+
+{32}------------------------------------------------
+
+Days sales outstanding (average trade accounts receivable divided by average daily net sales) plus days in inventory (average inventory divided by average daily cost of goods sold) less days payable outstanding (average trade accounts payable divided by average daily cost of goods sold plus the average daily change in inventory).
+
+The following table outlines our cash conversion cycle (in days) over the last three years:
+
+|                       |     | 2025 |    |     | 2024 |    |     | 2023 |    |
+| Cash Conversion Cycle |     |      | 42 |     |      | 36 |     |      | 40 |
+
+The increase in CCC in 2025 from 2024 was primarily due to an increase in our days in inventory as a result of inventory management including the impacts of strategic forward purchases and inventory acquired in conjunction with the Jurado acquisition. The decrease in CCC in 2024 from 2023 was primarily due to a reduction in our days in inventory as a result of inventory management based on demand planning.

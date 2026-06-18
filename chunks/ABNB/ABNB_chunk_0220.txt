@@ -1,0 +1,27 @@
+[Company: Airbnb, Inc. | Ticker: ABNB | Filing: 10-K]
+
+<div align='center'>Notes to Consolidated Financial Statements</div>
+
+The components of deferred tax assets and liabilities consisted of the following (in millions):
+
+| Deferred tax assets:                       |     | December 31, 
+ 2024         |       |     | 2025 |       |
+|:-------------------------------------------|:----|:-------------|------:|:----|:-----|------:|
+| Loss carryforwards                         |     | $            |   462 |     | $    |   253 |
+| Tax credit carryforwards                   |     |              |   999 |     |      |   806 |
+| Accruals and reserves                      |     |              |   122 |     |      |   153 |
+| Non-income tax accruals                    |     |              |    84 |     |      |    81 |
+| Stock-based compensation                   |     |              |    70 |     |      |    75 |
+| Operating lease liabilities                |     |              |    61 |     |      |    51 |
+| Intangible assets                          |     |              |   140 |     |      |   111 |
+| Capitalized research and development costs |     |              |   882 |     |      | 1,049 |
+| Other, net                                 |     |              |    62 |     |      |   187 |
+| Gross deferred tax assets                  |     |              | 2,882 |     |      | 2,766 |
+| Valuation allowance                        |     |              |  -395 |     |      |  -626 |
+| Total deferred tax assets                  |     |              | 2,487 |     |      | 2,140 |
+| Deferred tax liabilities:                  |     |              |       |     |      |       |
+| Property and equipment basis differences   |     |              |   -20 |     |      |    -7 |
+| Operating lease assets                     |     |              |   -25 |     |      |   -25 |
+| Other, net                                 |     |              |    -7 |     |      |    -9 |
+| Total deferred tax liabilities             |     |              |   -52 |     |      |   -41 |
+| Total net deferred tax assets              |     | $            | 2,435 |     | $    | 2,099 |

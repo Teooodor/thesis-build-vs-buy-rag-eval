@@ -1,0 +1,13 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+| Commercial mortgage-backed securities            |     | $                 |    853 |     | Discounted           
+ cash flow            |     | Liquidity premium       |     |                          1.00% |     |   1.00% |     |    1.00% |     | Decrease    |
+| Market risk benefit assets(6)                    |     | $                 |  2,331 |     | Discounted cash flow |     | Lapse rate(8)           |     |                             1% |     |     20% |     |          |     | Increase    |
+|                                                  |     |                   |        |     |                      |     | Spread over SOFR(9)     |     |                          0.29% |     |   1.71% |     |          |     | Increase    |
+|                                                  |     |                   |        |     |                      |     | Utilization rate(10)    |     |                            37% |     |     94% |     |          |     | Decrease    |
+|                                                  |     |                   |        |     |                      |     | Withdrawal rate         |     | See table footnote (11) below. |     |         |     |          |     |             |
+|                                                  |     |                   |        |     |                      |     | Mortality rate(12)      |     |                             0% |     |     16% |     |          |     | Increase    |
+|                                                  |     |                   |        |     |                      |     | Equity volatility curve |     |                            16% |     |     25% |     |          |     | Decrease    |
+| Equity securities                                |     | $                 |    209 |     | Discounted           
+ cash flow            |     | Discount rate(5)        |     |                          0.16% |     |     40% |     |          |     | Decrease    |
+|                                                  |     |                   |        |     | Market comparables   |     | EBITDA multiple(4)      |     |                           5.5X |     |   12.2X |     |     6.0X |     | Increase    |

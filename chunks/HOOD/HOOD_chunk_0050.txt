@@ -1,0 +1,22 @@
+[Company: Robinhood Markets, Inc. | Ticker: HOOD | Filing: 10-K]
+
+#### Our Technology
+The Robinhood apps and Robinhood Legend are the core front-end pathways through which our customers engage with us. Our self-clearing system, order routing system, data platform, and other back-end infrastructure deliver the capabilities that allow our customers to focus on investing, saving, and spending, while also enabling us to rapidly develop products that our customers love to use.
+
+Some of our most critical technologies include:
+
+• Core Infrastructure and Data Platform. Our core infrastructure and data platform are built on Amazon Web Services, and our platform enables application developers to define their microservices in a simple, standardized manner while also providing built-in scalability and resiliency.
+
+• Self-Clearing System. Our self-clearing services allow us to clear and settle trades across stocks, ETFs, and options without relying on a third-party clearing firm, an approach that provides increased internal visibility and stronger oversight and control over clearing and settlement functions.
+
+<div align='center'>19</div>
+
+{21}------------------------------------------------
+
+• Order Routing System. We built a proprietary order routing system that uses statistical models to evaluate past orders and execution quality data, and automatically routes customer orders to the market makers that have historically given customers the best prices. This competition-based system creates an incentive for market makers to provide better prices for our customers, in order to receive more orders in the future. We are committed to seeking a quality execution on every order, and our routing protocols are designed with this in mind.
+
+• Machine Learning. We currently use machine learning and AI to improve our products and processes in certain circumstances. Our machine learning models and AI contribute to multiple capabilities across our business. For example, we use machine learning and AI to increase the efficiency of our in-app chat support, customer support workflows, fraud detection systems, and even to improve the customer experience in our newsfeed by expanding the number of sources we can pull from, parsing and categorizing these articles, and delivering highly relevant and varied news to our customers for companies, stocks, or cryptocurrencies.
+
+• Experiments Infrastructure. To enable our rapid product development cycle, we’ve built a proprietary experimentation infrastructure that enables us to test product changes through the build process and validate research hypotheses. The iterative, customer-centric product development approach that is so core to our success is enabled by this robust internal technology.
+
+Looking ahead, we believe we are strategically positioned at the center of two major platform shifts—AI and cryptocurrency and blockchain technology—which have the potential to transform the industry.

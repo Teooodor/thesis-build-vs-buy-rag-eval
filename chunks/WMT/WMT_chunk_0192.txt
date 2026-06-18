@@ -1,0 +1,29 @@
+[Company: Walmart Inc. | Ticker: WMT | Filing: 10-K]
+
+The aggregate annual lease obligations at January 31, 2026, are as follows:
+
+| (Amounts in millions)                
+ Fiscal Year                          |     | Operating Leases |        |     | Finance Leases |        |
+|:-------------------------------------|:----|:-----------------|-------:|:----|:---------------|-------:|
+| 2027                                 |     | $                |  2,453 |     | $              |  1,228 |
+| 2028                                 |     |                  |  2,361 |     |                |  1,132 |
+| 2029                                 |     |                  |  2,214 |     |                |    955 |
+| 2030                                 |     |                  |  2,008 |     |                |    805 |
+| 2031                                 |     |                  |  1,796 |     |                |    692 |
+| Thereafter                           |     |                  | 11,792 |     |                |  6,003 |
+| Total undiscounted lease obligations |     |                  | 22,624 |     |                | 10,815 |
+| Less imputed interest                |     |                  | -7,052 |     |                | -4,054 |
+| Net lease obligations                |     | $                | 15,572 |     | $              |  6,761 |
+
+<div align='center'>68</div>
+
+{68}------------------------------------------------
+
+#### Note 7. Fair Value Measurements
+Assets and liabilities recorded at fair value are measured using the fair value hierarchy, which prioritizes the inputs used in measuring fair value. The levels of the fair value hierarchy are:
+
+• Level 1: observable inputs such as quoted prices in active markets;
+
+• Level 2: inputs other than quoted prices in active markets that are either directly or indirectly observable; and
+
+• Level 3: unobservable inputs for which little or no market data exists, therefore requiring the Company to develop its own assumptions.

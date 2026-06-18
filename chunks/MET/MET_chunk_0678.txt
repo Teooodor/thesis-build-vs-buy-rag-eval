@@ -1,0 +1,22 @@
+[Company: METLIFE INC | Ticker: MET | Filing: 10-K]
+
+Credit Derivatives
+
+The Company enters into purchased credit default swaps to hedge against credit-related changes in the value of its investments. In a credit default swap transaction, the Company agrees with another party to pay, at specified intervals, a premium to hedge credit risk. If a credit event occurs, as defined by the contract, the contract may be cash settled or it may be settled gross by the delivery of par quantities of the referenced investment equal to the specified swap notional amount in exchange for the payment of cash amounts by the counterparty equal to the par value of the investment surrendered. Credit events vary by type of issuer but typically include bankruptcy, failure to pay debt obligations and involuntary restructuring for corporate obligors, as well as repudiation, moratorium or governmental intervention for sovereign obligors. In each case, payout on a credit default swap is triggered only after the relevant third party, Credit Derivatives Determinations Committee determines that a credit event has occurred. The Company utilizes credit default swaps in nonqualifying hedging relationships.
+
+The Company enters into written credit default swaps to synthetically create credit investments that are either more expensive to acquire or otherwise unavailable in the cash markets. These transactions are a combination of a derivative and one or more cash instruments, such as U.S. government and agency, or other fixed maturity securities AFS. These credit default swaps are not designated as hedging instruments.
+
+The Company enters into forwards to lock in the price to be paid for forward purchases of certain securities. The price is agreed upon at the time of the contract and payment for the contract is made at a specified future date. When the primary purpose of entering into these transactions is to hedge against the risk of changes in purchase price due to changes in credit spreads, the Company designates these transactions as credit forwards. The Company utilizes credit forwards in cash flow hedging relationships.
+
+<div align='center'>238</div>
+
+{239}------------------------------------------------
+
+#### MetLife, Inc.
+
+### Notes to the Consolidated Financial Statements — (continued)
+
+#### 12. Derivatives (continued)
+Equity Derivatives
+
+The Company uses a variety of equity derivatives to reduce its exposure to equity market risk, including equity index options, equity variance swaps, exchange-traded equity futures and equity total return swaps.

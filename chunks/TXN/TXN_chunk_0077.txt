@@ -1,0 +1,26 @@
+[Company: TEXAS INSTRUMENTS INC | Ticker: TXN | Filing: 10-K]
+
+We account for all awards granted under our various stock compensation plans at fair value.
+
+We estimate the fair values for stock options using the Black-Scholes-Merton option-pricing model with the following weighted average assumptions:
+
+|                                                   |     | For Years Ended December 31, |  2025 |     |     |   |  2024 |     |     |   |  2023 |     |
+|:--------------------------------------------------|:----|:-----------------------------|------:|----:|:----|:--|------:|----:|:----|:--|------:|----:|
+| Weighted average grant date fair value, per share |     | $                            | 44.97 |     |     | $ | 37.58 |     |     | $ | 46.23 |     |
+| Weighted average assumptions used:                |     |                              |       |     |     |   |       |     |     |   |       |     |
+| Expected volatility                               |     |                              |    27 |   % |     |   |    27 |   % |     |   |    31 |   % |
+| Expected lives (in years)                         |     |                              |       | 5.6 |     |   |       | 5.6 |     |   |       | 6.1 |
+| Risk-free interest rates                          |     |                              |  4.34 |   % |     |   |  4.04 |   % |     |   |  3.60 |   % |
+| Expected dividend yields                          |     |                              |  2.92 |   % |     |   |  3.11 |   % |     |   |  2.86 |   % |
+
+We use market-based measures of implied volatility to determine expected volatility. We determine expected lives of options based on historical option exercises using a rolling 10-yearaverage.
+
+Expected dividend yields are based on the annualized approved quarterly dividend rate and the current market price of our common stock at the time of grant. No assumption for a future dividend rate change is included unless there is an approved plan to change the dividend in the near term.
+
+<div align='center'>39</div>
+
+{39}------------------------------------------------
+
+Long-term incentive and director compensation plans
+
+Stock option and RSU transactions under our long-term incentive and director compensation plans are as follows:

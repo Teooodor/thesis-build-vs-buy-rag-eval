@@ -1,0 +1,11 @@
+[Company: PRUDENTIAL FINANCIAL INC | Ticker: PRU | Filing: 10-K]
+
+cash flow            |     | Discount rate        |     | 2.10%                          |     | 10.05%  |     | 6.10%    |     | Decrease    |
+|                                       |     |                   |       |     |                      |     | Liquidity premium    |     | 1.50%                          |     | 2.60%   |     | 1.89%    |     | Decrease    |
+| Commercial mortgage-backed securities |     | $                 |   853 |     | Discounted           
+ cash flow            |     | Liquidity premium    |     | 0.90%                          |     | 0.90%   |     | 0.90%    |     | Decrease    |
+| Market risk benefit assets(6)         |     | $                 | 2,330 |     | Discounted cash flow |     | Lapse rate(8)        |     | 1%                             |     | 20%     |     |          |     | Increase    |
+|                                       |     |                   |       |     |                      |     | Spread over SOFR(9)  |     | 0.38%                          |     | 1.61%   |     |          |     | Increase    |
+|                                       |     |                   |       |     |                      |     | Utilization rate(10) |     | 37%                            |     | 94%     |     |          |     | Decrease    |
+|                                       |     |                   |       |     |                      |     | Withdrawal rate      |     | See table footnote (11) below. |     |         |     |          |     |             |
+|                                       |     |                   |       |     |                      |     | Mortality rate(12)   |     | 0%                             |     | 16%     |     |          |     | Increase    |

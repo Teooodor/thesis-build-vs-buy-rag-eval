@@ -1,0 +1,23 @@
+[Company: SYSCO CORP | Ticker: SYY | Filing: 10-K]
+
+|                                                          |     |              | Jun. 28, 2025 |     |   | Jun. 29, 2024 |
+|:---------------------------------------------------------|:----|:-------------|--------------:|:----|:--|--------------:|
+|                                                          |     | -In millions |               |     |   |               |
+| Deferred tax assets:                                     |     |              |               |     |   |               |
+| Net operating tax loss carryforwards                     |     | $            |           595 |     | $ |           534 |
+| Operating lease liabilities                              |     |              |           291 |     |   |           237 |
+| Interest carryforwards                                   |     |              |           263 |     |   |           228 |
+| Pension                                                  |     |              |           124 |     |   |           121 |
+| Receivables                                              |     |              |            56 |     |   |            52 |
+| Inventory                                                |     |              |            32 |     |   |            30 |
+| Deferred compensation                                    |     |              |            27 |     |   |            28 |
+| Share-based compensation                                 |     |              |            25 |     |   |            27 |
+| Other                                                    |     |              |            74 |     |   |            67 |
+| Deferred tax assets before valuation allowances          |     |              |         1,487 |     |   |         1,324 |
+| Valuation allowances                                     |     |              |          -328 |     |   |          -278 |
+| Total deferred tax assets                                |     |              |         1,159 |     |   |         1,046 |
+| Deferred tax liabilities:                                |     |              |               |     |   |               |
+| Goodwill and intangible assets                           |     |              |           384 |     |   |           374 |
+| Excess tax depreciation and basis differences of assets  |     |              |           286 |     |   |           285 |
+| Operating lease assets                                   |     |              |           282 |     |   |           231 |
+| Foreign currency remeasurement losses and currency hedge |     |              |             1 |     |   |            20 |

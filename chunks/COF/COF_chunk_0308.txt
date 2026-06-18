@@ -1,0 +1,16 @@
+[Company: CAPITAL ONE FINANCIAL CORP | Ticker: COF | Filing: 10-K]
+
+As of June 30, 2025, we integrated the acquired assets and assumed liabilities of Discover that are part of our continuing operations into our interest rate risk framework. The Transaction, and subsequent business actions, have resulted in modest impacts to both our net interest income and economic value of equity sensitivities.
+
+#### Net Interest Income Sensitivity
+Our net interest income sensitivity measure estimates the impact of hypothetical instantaneous movements in interest rates relative to our baseline interest rate forecast on our projected 12-month net interest income. Net interest income sensitivity metrics are derived using the following key assumptions :
+
+• As of December 31, 2025, our metrics assume a market implied baseline interest rate projection for the upper limit of the Federal Funds Target Rate of 3.25% at both December 31, 2026 and 2027.
+
+• In addition to our existing assets, liabilities and derivative positions, we incorporate expected future business growth assumptions. These assumptions include loan and deposit growth, pricing, plans for projected changes in our funding mix and our securities and cash position from our internal corporate outlook that is used in our financial planning process.
+
+• The analysis assumes this forecast of expected future business growth remains unchanged between the baseline rate forecast and rate shock scenarios, including no changes to our interest rate risk management activities like securities and hedging actions.
+
+• We incorporate the dynamic nature of deposit re-pricing, which includes pricing lags and changes in deposit beta and mix as interest rates change, and the prepayment sensitivity of our mortgage securities to the level of interest rates. In our models, deposit betas and mortgage security prepayments vary dynamically based on the level of interest rates and by product type. In the contexts used in this section, “beta” refers to the change in deposit rate paid relative to the change in the federal funds rate.
+
+• In instances where an interest rate scenario would result in a rate less th an 0%, we assume a rate of 0% for that scenario. This assumption applies only to jurisdictions that do not have a practice of employing negative policy rates. In jurisdictions that have negative policy rates, we do not floor interest rates a t 0%.

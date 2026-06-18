@@ -1,0 +1,14 @@
+[Company: WYNN RESORTS LTD | Ticker: WYNN | Filing: 10-K]
+
+#### WYNN RESORTS, LIMITED AND SUBSIDIARIES
+
+### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (continued)
+Note 8 - Derivative Instruments
+
+WML Convertible Bond Conversion Option
+
+An embedded derivative is a feature contained within a contract that affects some or all of the cash flows or the value of other exchanges required by the contract in a manner similar to a derivative instrument. Embedded derivatives are required to be bifurcated and accounted for separately from the host contract and carried at fair value when: (a) the embedded derivative possesses economic characteristics that are not clearly and closely related to the economic characteristics of the host contract; and (b) a separate, freestanding instrument with the same terms would qualify as a derivative instrument. The Company determined that the conversion feature contained within the WML Convertible Bonds is not indexed to WML's equity and, as such, is required to be bifurcated from the debt host contract and accounted for as a free-standing derivative. In accordance with applicable accounting standards, the WML Convertible Bond Conversion Option Derivative is reported at fair value as of the end of each reporting period, with changes recognized in the statements of income.
+
+The Company used a binomial lattice model in order to estimate the fair value of the embedded derivative in the WML Convertible Bonds. Inherent in a binomial options pricing model are unobservable (Level 3) inputs and assumptions related to expected share-price volatility, risk-free interest rate, expected term, and dividend yield. The Company estimates the volatility of shares of WML common stock based on historical volatility that matches the expected remaining term to maturity of the WML Convertible Bonds. The risk-free interest rate is based on the Hong Kong and U.S. benchmark yield curves on the valuation date for a maturity similar to the expected remaining term of the WML Convertible Bonds. The expected life of the WML Convertible Bonds is assumed to be equivalent to their remaining term to maturity. Dividend yield is assumed to be zero due to a dividend protection feature in the WML Convertible Bond Agreement.
+
+The following table sets forth the inputs to the lattice models that were used to value the embedded derivative:

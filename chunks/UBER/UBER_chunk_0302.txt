@@ -1,0 +1,19 @@
+[Company: Uber Technologies, Inc | Ticker: UBER | Filing: 10-K]
+
+The components of the provision for (benefit from) income taxes for the years ended December 31, 2023, 2024, and 2025 are as follows (in millions):
+
+|                                                 |     | Year Ended December 31, | 2023 |     |   |   2024 |     |   |   2025 |
+|:------------------------------------------------|:----|:------------------------|-----:|:----|:--|-------:|:----|:--|-------:|
+| Current                                         |     |                         |      |     |   |        |     |   |        |
+| Federal                                         |     | $                       |    1 |     | $ |     22 |     | $ |    164 |
+| State                                           |     |                         |   16 |     |   |     42 |     |   |    116 |
+| Foreign                                         |     |                         |  170 |     |   |    205 |     |   |    153 |
+| Total current tax expense                       |     |                         |  187 |     |   |    269 |     |   |    433 |
+| Deferred                                        |     |                         |      |     |   |        |     |   |        |
+| Federal                                         |     |                         |   11 |     |   | -5,154 |     |   |   -118 |
+| State                                           |     |                         |   12 |     |   |   -857 |     |   |     98 |
+| Foreign                                         |     |                         |    3 |     |   |    -16 |     |   | -4,759 |
+| Total deferred tax expense (benefit)            |     |                         |   26 |     |   | -6,027 |     |   | -4,779 |
+| Total provision for (benefit from) income taxes |     | $                       |  213 |     | $ | -5,758 |     | $ | -4,346 |
+
+The following is a reconciliation of the statutory federal income tax rate to our effective tax rate for the years ended December 31, 2023 and 2024:

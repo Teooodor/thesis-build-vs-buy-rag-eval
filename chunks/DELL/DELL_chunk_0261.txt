@@ -1,0 +1,26 @@
+[Company: Dell Technologies Inc. | Ticker: DELL | Filing: 10-K]
+
+The following table presents the components of the Company’s net deferred tax assets (liabilities) as of the dates indicated:
+
+|                                                 |     |              | January 30, 2026 |     |   | January 31, 2025 |
+|:------------------------------------------------|:----|:-------------|-----------------:|:----|:--|-----------------:|
+|                                                 |     | -in millions |                  |     |   |                  |
+| Deferred tax assets:                            |     |              |                  |     |   |                  |
+| Deferred revenue and warranty provisions        |     | $            |            2,104 |     | $ |            1,769 |
+| Credit carryforwards                            |     |              |              778 |     |   |              670 |
+| Loss carryforwards                              |     |              |              847 |     |   |              697 |
+| Operating and compensation related accruals     |     |              |              470 |     |   |              482 |
+| Capitalized research and development            |     |              |              111 |     |   |              291 |
+| Other                                           |     |              |              334 |     |   |              256 |
+| Deferred tax assets (a)                         |     |              |            4,644 |     |   |            4,165 |
+| Valuation allowance                             |     |              |           -1,709 |     |   |           -1,368 |
+| Deferred tax assets, net of valuation allowance |     |              |            2,935 |     |   |            2,797 |
+| Deferred tax liabilities:                       |     |              |                  |     |   |                  |
+| Leasing and financing                           |     |              |             -305 |     |   |             -285 |
+| Property and equipment                          |     |              |             -278 |     |   |             -273 |
+| Intangibles                                     |     |              |             -218 |     |   |             -240 |
+| Other                                           |     |              |             -396 |     |   |             -393 |
+| Deferred tax liabilities (a)                    |     |              |           -1,197 |     |   |           -1,191 |
+| Net deferred tax assets                         |     | $            |            1,738 |     | $ |            1,606 |
+
+____________________

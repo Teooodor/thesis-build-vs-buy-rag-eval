@@ -1,0 +1,23 @@
+[Company: Coinbase Global, Inc. | Ticker: COIN | Filing: 10-K]
+
+While we support a diverse portfolio of crypto assets for trading, staking and custody, our net revenue is concentrated in a limited number of areas, such as transactions in Bitcoin and Ethereum for transaction revenue and stablecoin revenue in connection with payment stablecoins for subscription and services revenue. For the years ended December 31, 2025 and 2024, we derived a meaningful amount of our net revenue from transaction fees generated in connection with the trading of Bitcoin and Ethereum; these trading pairs drove approximately 45% and 46% of total Trading Volume on our platform during these periods, respectively. In addition to the factors impacting the broader onchain economy described in this section, our revenue may be adversely affected if the markets for Bitcoin and Ethereum deteriorate or if their prices decline, including as a result of the following factors:
+
+• the reduction in blockchain transaction fees of Bitcoin, including block reward halving events, which are events that occur after a specific period of time and reduce the block reward earned by miners;
+
+• public sentiment related to the actual or perceived environmental impact of Bitcoin, Ethereum, and related activities, including environmental concerns raised by private individuals and governmental actors related to the energy resources consumed in the Bitcoin mining process;
+
+• disruptions, hacks, splits in the underlying networks also known as “forks,” attacks by malicious actors who control a significant portion of the networks’ hash rate such as double spend or 51% attacks, or other similar incidents affecting the Bitcoin or Ethereum blockchain networks;
+
+• hard “forks” resulting in the creation of and divergence into multiple separate networks, such as Bitcoin Cash and Ethereum Classic;
+
+• informal governance led by Bitcoin and Ethereum’s core developers that lead to revisions to the underlying source code or inactions that prevent network scaling, and which evolve over time largely based on self-determined participation, which may result in new changes or updates that affect their speed, security, usability, or value;
+
+• the ability for Bitcoin and Ethereum blockchain networks to resolve significant scaling challenges and increase the volume and speed of transactions;
+
+<div align='center'>24</div>
+
+{25}------------------------------------------------
+
+• the ability to attract and retain customers and developers to use Bitcoin and Ethereum for payment, store of value, unit of accounting, and other intended uses and the absence of another supported crypto asset to attract and retain developers and customers for the same;
+
+• transaction congestion and fees associated with processing transactions on the Bitcoin and Ethereum networks and the absence of another supported crypto asset to replace these transactions;

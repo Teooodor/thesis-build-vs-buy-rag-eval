@@ -1,0 +1,25 @@
+[Company: CBRE GROUP, INC. | Ticker: CBRE | Filing: 10-K]
+
+Deferred Taxes
+
+Cumulative tax effects of temporary differences are shown below (dollars in millions):
+
+| Assets:                                         |     | December 31, 
+ 2025         |        |     | 2024 |        |
+|:------------------------------------------------|:----|:-------------|-------:|:----|:-----|-------:|
+| Tax losses and tax credits                      |     | $            |    959 |     | $    |    747 |
+| Operating lease liabilities                     |     |              |    640 |     |      |    407 |
+| Bonus and deferred compensation                 |     |              |    404 |     |      |    372 |
+| Bad debt and other reserves                     |     |              |    191 |     |      |    130 |
+| All other                                       |     |              |    182 |     |      |    139 |
+| Deferred tax assets, before valuation allowance |     |              |  2,376 |     |      |  1,795 |
+| Less: Valuation allowance                       |     |              |   -442 |     |      |   -396 |
+| Deferred tax assets                             |     |              |  1,934 |     |      |  1,399 |
+| Liabilities:                                    |     |              |        |     |      |        |
+| Property and equipment                          |     |              |    -23 |     |      |    -34 |
+| Unconsolidated affiliates and partnerships      |     |              |   -128 |     |      |   -104 |
+| Capitalized costs and intangibles               |     |              |   -694 |     |      |   -555 |
+| Operating lease assets                          |     |              |   -574 |     |      |   -351 |
+| All other                                       |     |              |    -57 |     |      |    -64 |
+| Deferred tax liabilities                        |     |              | -1,476 |     |      | -1,108 |
+| Net deferred tax assets                         |     | $            |    458 |     | $    |    291 |

@@ -1,0 +1,11 @@
+[Company: Diamondback Energy, Inc. | Ticker: FANG | Filing: 10-K]
+
+|                  |     |                 |     |                  |     |                    |     |                   |     |                         Swaps |     | Collars |     |                              |     |                                |
+| Settlement Month |     | Settlement Year |     | Type of Contract |     | Bbls/MMBtu Per Day |     | Index             |     | Weighted Average Differential |     |         |     | Weighted Average Floor Price |     | Weighted Average Ceiling Price |
+| OIL              |     |                 |     |                  |     |                    |     |                   |     |                               |     |         |     |                              |     |                                |
+| Jan. - Jun.      |     |            2026 |     | Basis Swap(1)    |     |             35,000 |     | Argus WTI Midland |     |                         $0.94 |     |         |     |                           $— |     |                             $— |
+| Jul. - Dec.      |     |            2026 |     | Basis Swap(1)    |     |             30,000 |     | Argus WTI Midland |     |                         $0.93 |     |         |     |                           $— |     |                             $— |
+| NATURAL GAS      |     |                 |     |                  |     |                    |     |                   |     |                               |     |         |     |                              |     |                                |
+| Jan. - Dec.      |     |            2026 |     | Costless Collar  |     |            840,000 |     | Henry Hub         |     |                            $— |     |         |     |                        $2.87 |     |                          $6.35 |
+| Jan. - Dec.      |     |            2027 |     | Costless Collar  |     |            640,000 |     | Henry Hub         |     |                            $— |     |         |     |                        $2.90 |     |                          $6.41 |
+| Jan. - Dec.      |     |            2026 |     | Basis Swap(1)    |     |            650,000 |     | Waha Hub          |     |                       $(1.69) |     |         |     |                           $— |     |                             $— |

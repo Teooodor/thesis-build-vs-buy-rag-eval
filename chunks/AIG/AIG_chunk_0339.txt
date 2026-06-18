@@ -1,0 +1,15 @@
+[Company: AMERICAN INTERNATIONAL GROUP, INC. | Ticker: AIG | Filing: 10-K]
+
+• Level 3: Fair value measurements based on valuation techniques that use significant inputs that are unobservable. Both observable and unobservable inputs may be used to determine the fair values of positions classified in Level 3. The circumstances for using these measurements include those in which there is little, if any, market activity for the asset or liability. Therefore, we must make certain assumptions about the inputs a hypothetical market participant would use to value that asset or liability.
+
+In certain cases, the inputs used to measure fair value may fall into different levels of the fair value hierarchy. In such cases, the level in the fair value hierarchy within which the fair value measurement in its entirety falls is determined based on the lowest level input that is significant to the fair value measurement in its entirety.
+
+The following is a description of the valuation methodologies used for instruments carried at fair value. These methodologies are applied to assets and liabilities across the levels discussed above, and the observability of the inputs used determines the appropriate level in the fair value hierarchy for the respective asset or liability.
+
+VALUATION METHODOLOGIES OF FINANCIAL INSTRUMENTS MEASURED AT FAIR VALUE
+
+Incorporation of Credit Risk in Fair Value Measurements
+
+• Our Own Credit Risk. Fair value measurements for certain liabilities incorporate our own credit risk by determining the explicit cost for each counterparty to protect against its net credit exposure to us at the balance sheet date by reference to observable AIG credit default swaps (CDS) or cash bond spreads. We calculate the effect of credit spread changes using discounted cash flow techniques that incorporate current market interest rates. A derivative counterparty’s net credit exposure to us is determined based on master netting agreements, when applicable, which take into consideration all derivative positions with us, as well as collateral we post with the counterparty at the balance sheet date.
+
+• Counterparty Credit Risk. Fair value measurements for freestanding derivatives incorporate counterparty credit by determining the explicit cost for us to protect against our net credit exposure to each counterparty at the balance sheet date by reference to observable counterparty CDS spreads, when available. When not available, other directly or indirectly observable credit spreads will be used to derive the best estimates of the counterparty spreads. Our net credit exposure to a counterparty is determined based on master netting agreements, which take into consideration all derivative positions with the counterparty, as well as collateral posted by the counterparty at the balance sheet date.

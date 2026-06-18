@@ -1,0 +1,17 @@
+[Company: Phillips 66 | Ticker: PSX | Filing: 10-K]
+
+Physical commodity forward purchase and sales contracts and over-the-counter (OTC) financial swaps are generally valued using forward quotes provided by brokers and price index developers, such as Platts and Oil Price Information Service. We corroborate these quotes with market data and classify the resulting fair values as Level 2. When forward market prices are not available, we estimate fair value using the forward price of a similar commodity, adjusted for the difference in quality or location. In certain less liquid markets or for longer-term contracts, forward prices are not as readily available. In these circumstances, physical commodity purchase and sales contracts and OTC swaps are valued using internally developed methodologies that consider historical relationships among various commodities that result in management’s best estimate of fair value. We classify these contracts as Level 3. Physical and OTC commodity options are valued using industry-standard models that consider various assumptions, including quoted forward prices for commodities, time value, volatility factors and contractual prices for the underlying instruments, as well as other relevant economic measures. The degree to which these inputs are observable in the forward markets determines whether the options are classified as Level 2 or Level 3. We use a midmarket pricing convention (the midpoint between bid and ask prices). When appropriate, valuations are adjusted to reflect credit considerations, generally based on available market evidence.
+
+When applicable, we determine the fair value of interest rate swaps based on observable market valuations for interest rate swaps that have notional amounts, terms and pay and reset frequencies similar to ours.
+
+<div align='center'>139</div>
+
+{141}------------------------------------------------
+
+When applicable, we determine the fair value of foreign currency derivatives based on observable market data. Management’s best estimate of transaction dates may be used if relevant to the instrument valuation. The degree to which these inputs are observable in the forward markets determines whether the instruments are classified as Level 2 or Level 3.
+
+• Rabbi trust assets —These deferred compensation investments are measured at fair value using unadjusted quoted prices available from national securities exchanges and are therefore categorized as Level 1 in the fair value hierarchy.
+
+• Investment in NOVONIX —At December 31, 2025, our investment in NOVONIX Limited (NOVONIX) was 14.29%, which is measured at fair value using unadjusted quoted prices available from the Australian Securities Exchange and is therefore categorized as Level 1 in the fair value hierarchy.
+
+• Other investments —Includes other marketable securities with observable market prices.

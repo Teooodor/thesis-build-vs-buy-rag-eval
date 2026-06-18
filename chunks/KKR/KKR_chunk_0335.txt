@@ -1,0 +1,15 @@
+[Company: KKR & Co. Inc. | Ticker: KKR | Filing: 10-K]
+
+|                           |     | As of December 31, 2025 |     |                         |
+|:--------------------------|:----|------------------------:|:----|------------------------:|
+| ($ in thousands)          |     |  Fixed-IndexedAnnuities |     | Interest Sensitive Life |
+| Balance                   |     |              $7,355,480 |     |                $485,025 |
+| Hypothetical Change:      |     |                         |     |                         |
+| +50 bps Interest Rates    |     |                -114,795 |     |                  -4,764 |
+| -50 bps Interest Rates    |     |                 120,381 |     |                   4,962 |
+| +50 bps Credit Spreads    |     |                -147,200 |     |                  -4,764 |
+| -50 bps Credit Spreads    |     |                 152,548 |     |                   4,962 |
+| +10% Equity Market Prices |     |                 699,869 |     |                  27,081 |
+| -10% Equity Market Prices |     |                -751,468 |     |                 -61,947 |
+
+Note: Hypothetical changes to the market risk benefits liability balance do not reflect the impact of related hedges. As of December 31, 2025 , the embedded derivative balance for modified coinsurance or funds withheld arrangements was a $2.4 billion net asset ( $78.9 million in funds withheld receivables at interest, and $(2.3) billion in funds withheld payable at interest). The increase (decrease) to the embedded derivatives on fixed-indexed annuity and interest-sensitive life products as a result of hypothetical changes in interest rates and investment credit spreads are summarized in the table below. This sensitivity considers the direct effect of such changes only and not changes in any other assumptions used in or items considered in the measurement of such balances.

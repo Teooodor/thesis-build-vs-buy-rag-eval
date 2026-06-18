@@ -1,0 +1,24 @@
+[Company: PPL Corp | Ticker: PPL | Filing: 10-K]
+
+| Liabilities and Equity                                  
+ Current Liabilities                                     |     | 2025 |        |     | 2024 |        |
+|:--------------------------------------------------------|:----|:-----|-------:|:----|:-----|-------:|
+| Short-term debt                                         |     | $    |      — |     | $    |    140 |
+| Notes payable with affiliates                           |     |      |     36 |     |      |     73 |
+| Long-term debt due within one year                      |     |      |    164 |     |      |    250 |
+| Accounts payable                                        |     |      |    137 |     |      |     96 |
+| Accounts payable to affiliates                          |     |      |    106 |     |      |    100 |
+| Customer deposits                                       |     |      |     41 |     |      |     39 |
+| Taxes                                                   |     |      |     63 |     |      |     37 |
+| Regulatory liabilities                                  |     |      |     16 |     |      |     22 |
+| Interest                                                |     |      |     38 |     |      |     24 |
+| Asset retirement obligations                            |     |      |      6 |     |      |     10 |
+| Other current liabilities                               |     |      |     69 |     |      |     58 |
+| Total Current Liabilities                               |     |      |    676 |     |      |    849 |
+| Long-term Debt                                          |     |      |  3,346 |     |      |  2,816 |
+| Deferred Credits and Other Noncurrent Liabilities       |     |      |        |     |      |        |
+| Deferred income taxes                                   |     |      |    956 |     |      |    924 |
+| Investment tax credits                                  |     |      |     79 |     |      |     81 |
+| Asset retirement obligations                            |     |      |     51 |     |      |     54 |
+| Regulatory liabilities                                  |     |      |    997 |     |      |  1,009 |
+| Other deferred credits and noncurrent liabilities       |     |      |     44 |     |      |     41 |

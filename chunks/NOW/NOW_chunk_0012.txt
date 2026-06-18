@@ -1,0 +1,17 @@
+[Company: ServiceNow, Inc. | Ticker: NOW | Filing: 10-K]
+
+#### IT Service Management
+IT Service Management, or ITSM, provides predictive intelligence, incident management and response, routine task and request automation, performance analytics and process optimization. ITSM’s real-time tracking and validation enable quick, controlled IT service deployment for change management, development and operations, which helps organizations manage their IT risk and regulatory requirements. ITSM also includes integrated knowledge management and collaboration tools to streamline issue resolution. By adopting ITSM, organizations can optimize their IT operations, reduce downtime, mitigate risks and drive down costs, with an aim to improve employee and customer experiences.
+
+Now Assist and AI agents for ITSM can help automate incident triage, generate summaries and provide intelligent resolution recommendations. These tools reduce routine work for IT staff, allowing them to focus on higher- value activities.
+
+#### Operational Technology Management
+Operational Technology (“OT”) Management products provide visibility and context into technology assets used for operational purposes and devices connected to those assets. They help organizations with OT vulnerability management, issue resolution and lifecycle management. For example, when an OT issue is identified, it provides operators with the business context to assess its criticality and then triggers incident management, so the appropriate team can resolve it at the right time.
+
+Now Assist for OT Management can summarize incident history to support faster resolution. After incident closure, these tools can also generate solution notes or knowledge-based articles to help reduce administrative work and capture resolution steps for future use.
+
+#### Risk Management
+Risk Management, or RM, products, formerly known as Integrated Risk Management, provide capabilities to manage enterprise-wide risks, including those related to compliance, operational resilience, cyber, technology, business continuity, corporate sustainability, privacy and reliance on third parties. RM products also include the AI Control Tower, a dashboard designed to offer organizations a comprehensive view of their AI governance status. This tool delivers insight into an organization’s compliance metrics, risk scores, and performance data, enabling effective monitoring and optimization of AI workflows. These solutions integrate risk management and compliance into daily operations, helping provide real-time visibility, quick issue resolution and resilient risk administration.
+
+#### 6
+{8}------------------------------------------------

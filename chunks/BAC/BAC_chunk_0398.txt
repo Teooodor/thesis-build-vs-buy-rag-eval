@@ -1,0 +1,16 @@
+[Company: BANK OF AMERICA CORP /DE/ | Ticker: BAC | Filing: 10-K]
+
+| Loans held-for-sale                                                                       |     |      |    4,215 |     |      |   -4,321 |     |      |      641 |
+| Other assets                                                                              |     |      |  -19,584 |     |      |   -4,515 |     |      |  -24,304 |
+| Accrued expenses and other liabilities                                                    |     |      |   17,315 |     |      |    1,025 |     |      |  -18,148 |
+| Other operating activities, net                                                           |     |      |    3,739 |     |      |    7,522 |     |      |    7,708 |
+| Net cash provided by (used in) operating activities                                       |     |      |   12,613 |     |      |   -8,805 |     |      |   44,982 |
+| Investing activities                                                                      |     |      |          |     |      |          |     |      |          |
+| Net change in:                                                                            |     |      |          |     |      |          |     |      |          |
+| Time deposits placed and other short-term investments                                     |     |      |   -1,102 |     |      |    1,974 |     |      |   -1,087 |
+| Federal funds sold and securities borrowed or purchased under agreements to resell        |     |      |  -45,856 |     |      |    8,415 |     |      |  -13,050 |
+| Debt securities carried at fair value:                                                    |     |      |          |     |      |          |     |      |          |
+| Proceeds from sales                                                                       |     |      |  129,779 |     |      |   69,925 |     |      |  101,165 |
+| Proceeds from paydowns and maturities                                                     |     |      |  100,313 |     |      |  237,939 |     |      |  148,699 |
+| Purchases                                                                                 |     |      | -263,483 |     |      | -390,911 |     |      | -290,959 |
+| Held-to-maturity debt securities:                                                         |     |      |          |     |      |          |     |      |          |

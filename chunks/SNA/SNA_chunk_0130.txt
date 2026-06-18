@@ -1,0 +1,11 @@
+[Company: Snap-on Inc | Ticker: SNA | Filing: 10-K]
+
+Snap-on utilizes a Value-at-Risk (“VAR”) model to determine the potential one-day loss in the fair value of its interest rate and foreign exchange-sensitive financial instruments from adverse changes in market factors. The VAR model estimates were made assuming normal market conditions and a 95% confidence level. Snap-on’s computations are based on the inter-relationships among movements in various currencies and interest rates (variance/co-variance technique). These inter-relationships were determined by observing interest rate and foreign currency market changes over the preceding quarter.
+
+As of year end 2025 and 2024, the estimated maximum potential net one-day loss in fair value, calculated using the VAR model, was $4.7 million and $9.8 million, respectively. For 2025, the estimated loss consisted entirely of a $4.7 million loss on interest rate-sensitive financial instruments. For 2024, the estimated loss of $9.8 million was comprised of a $10.0 million loss on interest rate-sensitive financial instruments, partially offset by a $0.2 million gain on foreign currency-sensitive financial instruments. The VAR model is a risk management tool and does not purport to represent actual losses in fair value that will be incurred by Snap-on, nor does it consider the potential effect of favorable changes in market factors.
+
+### Stock-based Deferred Compensation Risk Management
+Snap-on manages market risk associated with the stock-based portion of its deferred compensation plans through the use of equity forwards. Equity forwards are used to aid in offsetting the potential mark-to-market effect on stock-based deferred compensation from changes in Snap-on’s stock price. Since stock-based deferred compensation liabilities increase as the company’s stock price rises and decrease as the company’s stock price declines, the equity forwards are intended to mitigate the potential impact on deferred compensation expense that may result from such mark-to-market changes. See Note 10 to the Consolidated Financial Statements for additional information on stock-based deferred compensation risk management.
+
+#### 2025 ANNUAL REPORT51
+{51}------------------------------------------------

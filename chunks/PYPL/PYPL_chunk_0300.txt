@@ -1,0 +1,22 @@
+[Company: PayPal Holdings, Inc. | Ticker: PYPL | Filing: 10-K]
+
+| Deferred tax assets:                                  |     | As of December 31, 
+ 2025               
+ (In millions)      |       |     | 2024 |       |
+|:------------------------------------------------------|:----|:-------------------|------:|:----|:-----|------:|
+| Tax attribute carryforwards                           |     | $                  |   911 |     | $    |   265 |
+| Accruals and allowances                               |     |                    |   603 |     |      |   546 |
+| Lease liabilities                                     |     |                    |   168 |     |      |   194 |
+| Stock-based compensation                              |     |                    |    83 |     |      |    93 |
+| Capitalized research and development                  |     |                    |   715 |     |      | 1,077 |
+| Other items                                           |     |                    |    54 |     |      |    63 |
+| Total deferred tax assets                             |     |                    | 2,534 |     |      | 2,238 |
+| Valuation allowance(1)                                |     |                    |  -736 |     |      |  -240 |
+| Total deferred tax assets, net of valuation allowance |     | $                  | 1,798 |     | $    | 1,998 |
+| Deferred tax liabilities:                             |     |                    |       |     |      |       |
+| ROU lease assets                                      |     | $                  |  -131 |     | $    |  -153 |
+| Capitalized software development costs                |     |                    |  -184 |     |      |  -176 |
+| Net unrealized gains                                  |     |                    |  -119 |     |      |   -97 |
+| Other items                                           |     |                    |  -111 |     |      |   -74 |
+| Total deferred tax liabilities                        |     |                    |  -545 |     |      |  -500 |
+| Net deferred tax assets                               |     | $                  | 1,253 |     | $    | 1,498 |

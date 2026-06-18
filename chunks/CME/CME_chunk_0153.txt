@@ -1,0 +1,12 @@
+[Company: CME GROUP INC. | Ticker: CME | Filing: 10-K]
+
+In September 2025, the FASB issued an accounting standards update that clarifies and modernizes the accounting for costs related to internal-use software. The guidance removes all references to project stages and clarifies the threshold entities apply to begin capitalizing costs. With the removal of all references to project stages, the new guidance requires entities to begin capitalizing software costs when both of the following occur: (a) management, with the relevant authority, implicitly or explicitly authorizes and commits to funding a computer software project and (b) it is probable that the project will be completed and the software will be used to perform the function intended. The guidance specifies that the property, plant, and equipment disclosure requirements apply to capitalized software costs, regardless of how those costs are presented in the financial statements. The guidance is effective beginning in 2028, on an interim and annual basis. Entities may apply the guidance using a prospective, retrospective, or modified transition approach. Early adoption is permitted. Adoption of this guidance is not expected to have a material impact on our consolidated financial statements.
+
+<div align='center'>62</div>
+
+{62}------------------------------------------------
+
+#### 3. REVENUE RECOGNITION
+The company generates revenue from customers from the following sources:
+
+Clearing and transaction fees. Clearing and transaction fees include per-contract charges for trade matching, clearing, trading on the company's electronic trading platforms, portfolio reconciliation and compression services, risk mitigation, and other fees. Clearing and transaction fees are assessed upfront at the time of trade execution. As such, the company recognizes the majority of the fee revenue upon successful execution of the trade. The minimal remaining portion of the fee revenue related to settlement activities performed after trade execution is recognized over the short-term period that the contract is outstanding, based on management’s estimates of the average contract lifecycle. These estimates are based on various assumptions to approximate the amount of fee revenue to be attributed to services performed through contract settlement, expiration, or termination. For cleared trades, these assumptions include the average number of days that a contract remains in open interest, contract turnover, average revenue per day, and revenue remaining in open interest at the end of each period.

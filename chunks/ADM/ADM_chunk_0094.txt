@@ -1,0 +1,21 @@
+[Company: Archer-Daniels-Midland Co | Ticker: ADM | Filing: 10-K]
+
+<div align='center'>42</div>
+
+{42}------------------------------------------------
+
+#### ARCHER-DANIELS-MIDLAND COMPANY
+
+#### PART II
+The Company’s commodity position consists of merchandisable agricultural commodity inventories, related purchase and sales contracts, energy and freight contracts, and exchange-traded and over-the-counter commodity instruments, including contracts used to hedge anticipated transactions. The fair value of the Company’s commodity position is a summation of the fair values calculated for each commodity by valuing all of the commodity positions at quoted market prices for the period, where available, or utilizing a close proxy. The weekly highest, lowest, and average long (short) positions, for the years ended December 31, 2025 and 2024 together with a risk of a hypothetical 10% adverse price change in market prices is as follows (in millions):
+
+|                  |     |            | December 31, 2025 |     |             |    |     |            | December 31, 2024 |     |             |     |
+|:-----------------|:----|:-----------|------------------:|:----|:------------|---:|:----|:-----------|------------------:|:----|:------------|----:|
+|                  |     | Fair Value |                   |     | Market Risk |    |     | Fair Value |                   |     | Market Risk |     |
+| Highest position |     | $          |               541 |     | $           | 54 |     | $          |               543 |     | $           |  54 |
+| Lowest position  |     |            |               -37 |     |             | -4 |     |            |              -265 |     |             | -27 |
+| Average position |     |            |               279 |     |             | 28 |     |            |               168 |     |             |  17 |
+
+The Company monitors market risk exposure through various metrics such as volumetric limits and the value-at-risk (VaR) limits. Volumetric limits are monitored on a daily basis. VaR and related sensitivity analysis, measuring the potential loss in fair value resulting from a hypothetical 10% adverse change in market prices, is monitored on a weekly basis.
+
+Foreign Currency Exchange Risk

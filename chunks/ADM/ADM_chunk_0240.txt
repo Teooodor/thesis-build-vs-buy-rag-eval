@@ -1,0 +1,20 @@
+[Company: Archer-Daniels-Midland Co | Ticker: ADM | Filing: 10-K]
+
+The following geographic data include revenues from external customers attributed to the countries based on the location of the subsidiary making the sale (in millions).
+
+|                |     |  Year Ended |        |     |      |        |     |      |        |
+|:---------------|:----|------------:|-------:|:----|-----:|-------:|:----|-----:|-------:|
+|                |     | December 31 |        |     |      |        |     |      |        |
+|                |     |        2025 |        |     | 2024 |        |     | 2023 |        |
+| Revenues       |     |             |        |     |      |        |     |      |        |
+| United States  |     |           $ | 31,175 |     |    $ | 33,550 |     |    $ | 38,783 |
+| Switzerland    |     |             | 17,793 |     |      | 19,877 |     |      | 19,898 |
+| Cayman Islands |     |             |  6,093 |     |      |  5,603 |     |      |  7,646 |
+| Brazil         |     |             |  3,358 |     |      |  3,353 |     |      |  3,361 |
+| Mexico         |     |             |  2,741 |     |      |  3,209 |     |      |  3,185 |
+| Canada         |     |             |  1,767 |     |      |  2,055 |     |      |  2,400 |
+| United Kingdom |     |             |  2,115 |     |      |  2,186 |     |      |  2,219 |
+| Other Foreign  |     |             | 15,227 |     |      | 15,697 |     |      | 16,443 |
+| Total Revenues |     |           $ | 80,269 |     |    $ | 85,530 |     |    $ | 93,935 |
+
+Long-lived assets represent the net book value of property, plant, and equipment and right-of-use (ROU) assets based on physical location (in millions).
